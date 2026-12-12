@@ -274,6 +274,111 @@ function assist.party_focus(me, members, lead, R)
     return best, n
 end
 
+-- ---- 0.2.64: THE LEADER CHOOSES, THE FOLLOWER FOLLOWS ------------------------------------------------------------------------
+-- (user 2026-12-11: "Ensure the party members attack the same target, the Follower should let the Leader choose the enemy
+-- targets. If the Follower is attacked then the Leader should attack the target attacking the follower. Use more intelligent
+-- party targeting logic")
+--
+-- assist.leader_choice(me, members, R) -> unit | nil, reason      (the leader's client)
+--   The enemies whose target is a FOLLOWER (any member but me) or a follower's pet, in combat, attackable, within lim.from_me
+--   of me and lim.leader of the follower, not polymorphed, not claimed by an outside player (targeting.claimed_by_other):
+--     1. STICKY: my current target when it is one of them ("keep") - no swap while it lives (no ping-pong on health ticks);
+--     2. else the attackers of the follower in the most danger (the lowest health %), and of those the lowest health % mob
+--        (it dies first), then the nearest to me, then the lower GUID ("protect").
+--   nil when no follower is attacked: the leader's own choice (its cascade / party_focus) stands.
+--
+-- assist.follower_choice(me, lead, members, R) -> unit | nil, reason    (a follower's client)
+--   1. the leader's current target (preferred_target with focus = true: valid, alive, attackable, near me and the leader, not
+--      polymorphed) - taken even while a mob hits me: the leader comes to my attacker (leader_choice) and I follow it there;
+--   2. else (the leader has no usable target, or is out of object range): the party focus (party_focus) - defend the party.
+assist.leader_choice_reason, assist.follower_choice_reason = nil, nil
+
+local function claimed(mine, u)
+    local tgm = package.loaded["targeting"]
+    if type(tgm) ~= "table" or type(tgm.claimed_by_other) ~= "function" then return false end
+    local ok, why = pcall(tgm.claimed_by_other, mine, u)
+    return ok and why ~= nil
+end
+
+--- Ranking keys { follower health %, mob health %, yards from me, guid }: lower first; numbers within 0.01 are equal.
+local function rank_less(a, b)
+    for i = 1, 3 do
+        if math.abs(a[i] - b[i]) > 0.01 then return a[i] < b[i] end
+    end
+    return a[4] < b[4]
+end
+
+function assist.leader_choice(me, members, R)
+    local lim = limits(R)
+    if type(me) ~= "table" or type(members) ~= "table" then return nil end
+    local mine = me.unit
+    if not valid(mine) then return nil end
+    local my_guid = guid_of(mine)
+    local victims = {}                      -- guid of a follower or its pet -> that follower's unit
+    for _, m in ipairs(members) do
+        if type(m) == "table" and m ~= me and m.is_self ~= true and m.online ~= false and valid(m.unit) then
+            local g = guid_of(m.unit)
+            if g ~= nil and g ~= my_guid then
+                victims[g] = m.unit
+                local okf, has_pet = pcall(function() return type(m.unit.get_pet) == "function" end)
+                local pet = okf and has_pet and call(m.unit, "get_pet") or nil
+                local pg = valid(pet) and guid_of(pet) or nil
+                if pg ~= nil then victims[pg] = m.unit end
+            end
+        end
+    end
+    if next(victims) == nil then return nil end
+    local targeting = module("targeting")
+    if not targeting or type(targeting.area_units) ~= "function" then return nil end
+    local ok, list = pcall(targeting.area_units, mine, lim.from_me)
+    if not ok then report("leader_choice.area_units", list) return nil end
+    local sheep = type(targeting.is_polymorphed) == "function" and targeting.is_polymorphed or nil
+    local found, any = {}, false            -- guid -> { u, victim }
+    for _, u in ipairs(type(list) == "table" and list or {}) do
+        if alive(u) and call(u, "is_in_combat") == true then
+            local victim = victims[guid_of(call(u, "get_target")) or ""]
+            if victim ~= nil and call(mine, "can_attack", u) == true then
+                local poly = false
+                if sheep then
+                    local okp, v = pcall(sheep, u)
+                    poly = okp and v == true
+                end
+                local d_me, d_v = call(mine, "distance_to", u), call(victim, "distance_to", u)
+                local g = guid_of(u)
+                if g ~= nil and not poly and type(d_me) == "number" and d_me <= lim.from_me and type(d_v) == "number"
+                    and d_v <= lim.leader and not claimed(mine, u) then
+                    found[g] = { u = u, victim = victim, d = d_me }
+                    any = true
+                end
+            end
+        end
+    end
+    if not any then return nil end
+    local cur = guid_of(call(mine, "get_target"))
+    if cur ~= nil and found[cur] then
+        assist.leader_choice_reason = "keep"
+        return found[cur].u, "keep"
+    end
+    local best, bk
+    for g, f in pairs(found) do
+        local k = { health_pct(f.victim), health_pct(f.u), f.d, tostring(g) }
+        if best == nil or rank_less(k, bk) then best, bk = f.u, k end
+    end
+    assist.leader_choice_reason = "protect"
+    return best, "protect"
+end
+
+function assist.follower_choice(me, lead, members, R)
+    local t = assist.preferred_target(me, lead, R, true)
+    if t ~= nil then
+        assist.follower_choice_reason = "leader"
+        return t, "leader"
+    end
+    local f = assist.party_focus(me, members, lead, R)
+    assist.follower_choice_reason = f and "focus" or nil
+    return f, f and "focus" or nil
+end
+
 -- ---- the objective step ----------------------------------------------------------------------------------------------------
 local function id_set(list)
     local set = {}

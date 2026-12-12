@@ -985,11 +985,47 @@ local function party_focus(me, members, lead)
 end
 party._party_focus = party_focus
 
+--- 0.2.64 (user 2026-12-11: "the Follower should let the Leader choose the enemy targets. If the Follower is attacked then the
+--- Leader should attack the target attacking the follower"): am I the leader? Then a mob on a follower is my target
+--- (assist.leader_choice: keep my own when it is one, else protect the follower in the most danger). A follower takes the
+--- leader's current target (assist.follower_choice), else the party focus. One trail line per change of choice.
+local function is_leading(me, lead)
+    return type(me) == "table" and type(lead) == "table" and lead.key ~= nil and lead.key == me.key
+end
+party._is_leading = is_leading
+
+local function said_choice(who, u, why)
+    local g = tostring(ucall(u, "get_guid"))
+    if P.choice_said == who .. g .. tostring(why) then return end
+    P.choice_said = who .. g .. tostring(why)
+    trail("party target (%s): %s - %s", who, tostring(ucall(u, "get_name")), tostring(why))
+end
+
+local function leader_target(me, members)
+    local ok, t, why = pcall(assist.leader_choice, me, members, P.R)
+    if not ok then report("assist.leader_choice", t) return nil end
+    if t ~= nil then said_choice("leader", t, why == "keep" and "keeps the enemy on a follower" or "protects the follower") end
+    return t
+end
+party._leader_target = leader_target
+
+local function follower_target(me, lead, members)
+    local ok, t, why = pcall(assist.follower_choice, me, lead, members, P.R)
+    if not ok then report("assist.follower_choice", t) return nil end
+    if t ~= nil then said_choice("follower", t, why == "leader" and "the leader's target" or "no leader target - party focus") end
+    return t
+end
+party._follower_target = follower_target
+
 local function ally_target(player, me, lead, members)
     if type(me) ~= "table" or type(lead) ~= "table" or type(members) ~= "table" then return nil end
     -- 0.2.56 (log 2026-12-11 17:04:04-17:04:50: the leader was in combat after its own kill, this returned nil, and it walked
     -- to loot 5 yd from the follower that 3 enemies were killing): the party focus first, whatever my own combat state; the
     -- 0.2.45 "the leader helps only out of combat" gate is gone
+    if is_leading(me, lead) then                              -- 0.2.64: the leader defends a follower first
+        local lt = leader_target(me, members)
+        if lt ~= nil then return lt end
+    end
     local focus = party_focus(me, members, lead)
     if focus ~= nil then return focus end
     for _, m in ipairs(members) do
@@ -1145,8 +1181,9 @@ local function act_follower(player, d, me, lead, members, now)
 
     -- the kill target: 0.2.56 the party focus (an enemy attacking any member, the leader's target first), then the leader's
     -- target (its pull), else the "do" kill request
-    local target = party_focus(me, members, lead)
-    if target == nil then target = assist.preferred_target(me, lead, P.R, true) end
+    -- 0.2.64: the LEADER chooses - its current target first, even while a mob hits me (the leader comes to my attacker,
+    -- assist.leader_choice), else the party focus
+    local target = follower_target(me, lead, members)
     if target == nil then
         -- 0.2.39 (user: "attack the enemy target or targets attacking the party member"): a mob hitting the leader that the
         -- leader has not targeted (no target, a friendly NPC, a quest object)
@@ -1549,7 +1586,12 @@ function party.urgent(player)
     end
     if in_fight and not others then return false end
     -- the party focus: every member fights the same enemy (party/assist party_focus)
-    target = party_focus(me, members, lead)
+    -- 0.2.64: the leader takes a mob on a follower first (leader_choice); a follower the leader's target (follower_choice)
+    if is_leading(me, lead) then
+        target = leader_target(me, members) or party_focus(me, members, lead)
+    else
+        target = follower_target(me, lead, members)
+    end
     if target ~= nil and in_fight then
         -- potions first (healing.tick in combat uses potions only; it runs after urgent in main.lua)
         local hl = mod("healing")

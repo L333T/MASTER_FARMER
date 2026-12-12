@@ -195,6 +195,16 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.64 (2026-12-11, user: "Ensure the party members attack the same target, the Follower should let the Leader choose the
+-- enemy targets. If the Follower is attacked then the Leader should attack the target attacking the follower. Use more intelligent
+-- party targeting logic"):
+--   * party/assist.leader_choice (the leader's client, party.urgent + ally_target): a mob on a follower or a follower's pet is
+--     the leader's target - its own current target is kept when it is one of them (sticky, no ping-pong), else the follower in
+--     the most danger (lowest health) is protected, hitting its lowest-health attacker (then nearest, then GUID); polymorphed
+--     mobs and mobs claimed by an outside player are skipped.
+--   * party/assist.follower_choice (a follower's client, party.urgent + act_follower): the leader's current target first, even
+--     while a mob hits the follower (the leader comes to that attacker and the follower follows it there); without a usable
+--     leader target, the party focus. One trail line per change of choice. Readable release. Untested in game.
 -- 0.2.63 (2026-12-11, user: "Ensure players chase fleeing enemy targets, and keep casting until the enemy target is dead. Use
 -- the player class to determine how a specific player should chase ... melee ... within melee range ... a casting class
 -- ... within there casting range, and use instant cast spells on fleeing enemy targets"):
@@ -251,6 +261,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.63",
+    version = "0.2.64",
     folder = "Polestar_Party",
 }
