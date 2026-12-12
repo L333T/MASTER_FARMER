@@ -796,7 +796,7 @@ function PT.teleport_tick(player, goal, kind, wps, label)
     end
     if safe(function() return spell:cooldown_up() end) == false then return false end
     if T.key ~= name then
-        T.key, T.tries = name, 0
+        T.key, T.tries, T.refused_t = name, 0, nil
         trail("travel", "the guide suggests %s (%s) - casting it (%s)", name, why, tostring(label))
     end
     if T.tries >= PT.TP_TRIES then
@@ -819,13 +819,30 @@ function PT.teleport_tick(player, goal, kind, wps, label)
         C.state.set_note("Travel", "Stopping to cast " .. name)
         return true
     end
+    -- 0.1.86 (log 2026-12-11 21:32:45: "Teleport: Stormwind did not take 3 times - walking for 600 s" ONE second after the
+    -- first "Casting" - three refusals of cast_safe on three ticks in a row, no cast sent, then a 1167 yd walk): a refused cast
+    -- waits PT.TP_GAP s before the next try, and the refusal is logged with its reason.
+    if T.refused_t and now - T.refused_t < PT.TP_GAP and now >= T.refused_t then
+        C.state.set_note("Travel", "Waiting to cast " .. name)
+        return true
+    end
     local sc = mod("spellcheck")
-    local sent = sc and type(sc.cast_safe) == "function" and safe(function() return sc.cast_safe(spell, player, name) end) == true
+    local sent, meta = false, nil
+    if sc and type(sc.cast_safe) == "function" then
+        local okc, a, b = pcall(sc.cast_safe, spell, player, name)
+        sent, meta = okc and a == true, okc and b or a
+    end
     T.tries = T.tries + 1
     T.cast_t = now
     if sent then
+        T.refused_t = nil
         T.from, T.cast_seen, T.cast_end = pos_of(player), nil, nil
         trail("travel", "%s cast (try %d)", name, T.tries)
+    else
+        T.refused_t = now
+        local why_not = type(meta) == "table" and (meta.reason or meta.why) or meta
+        trail("travel", "%s refused (try %d of %d): %s - trying again in %d s", name, T.tries, PT.TP_TRIES,
+            tostring(why_not), PT.TP_GAP)
     end
     C.state.set_note("Travel", "Casting " .. name)
     return true

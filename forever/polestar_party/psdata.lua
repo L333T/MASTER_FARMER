@@ -29,6 +29,7 @@ M.FILES = {
     builds = "Polestar/Talents/Builds.lua",
     travel = "Polestar/Nav/TravelData.lua",
     npcs = { "Polestar_Codex/Npcs1.lua", "Polestar_Codex/Npcs2.lua", "Polestar_Codex/Npcs3.lua" },
+    quests = { "Polestar_Codex/Quests1.lua", "Polestar_Codex/Quests2.lua" },   -- 0.1.86: quest prerequisites
     items = { "Polestar_Codex/Items1.lua", "Polestar_Codex/Items2.lua", "Polestar_Codex/Items3.lua",
         "Polestar_Codex/Items4.lua", "Polestar_Codex/Items5.lua", "Polestar_Codex/Items6.lua" },
 }
@@ -36,7 +37,8 @@ M.PROBE = "Polestar/Polestar.toc"
 
 local find, sub, gsub, gmatch, match = string.find, string.sub, string.gsub, string.gmatch, string.match
 
-local S = { root = nil, said = {}, spells = nil, builds = nil, taxi = nil, npcs = nil, item_vendors = {}, item_ranges = nil }
+local S = { root = nil, said = {}, spells = nil, builds = nil, taxi = nil, npcs = nil, item_vendors = {}, item_ranges = nil,
+    quest_pre = {} }
 
 local function say(key, msg)
     if S.said[key] then return end
@@ -353,8 +355,54 @@ function M.item_vendors(ids)
     return out
 end
 
+-- ---------------------------------------------------------------------------------------------------------------------
+-- Codex quest prerequisites (0.1.86)
+-- ---------------------------------------------------------------------------------------------------------------------
+-- A Codex quest record (Polestar/Lookup/Codex.lua decodeQuest): level;minLevel;faction;races;classes;zone;start npc;
+-- start object;start item;end npc;end object;PRE;rewards;choices;PREANY;objectives... - `pre` lists quests that must ALL be
+-- done, `preAny` quests of which ONE must be done (Plague Spreader 58: preAny 57, The Night Watch).
+
+local function id_list(field)
+    local out = {}
+    for tok in gmatch(field or "", "[^,]+") do
+        local n = tonumber(tok)
+        if n then out[#out + 1] = n end
+    end
+    return out
+end
+
+--- The prerequisites of quest `id` from the Codex quest records: { pre = { id, ... }, any = { id, ... } } (empty lists when
+--- the quest has none or is not found), or nil when the Polestar files cannot be read. Each pack file is read at most once
+--- per call and the reading stops at the record; answers are cached.
+function M.quest_pre(id)
+    id = tonumber(id)
+    if not id then return nil end
+    if S.quest_pre[id] ~= nil then return S.quest_pre[id] or nil end
+    local read_any = false
+    for _, rel in ipairs(M.FILES.quests) do
+        local text = M.read(rel)
+        if text then read_any = true end
+        for _, call in ipairs(M.codex_calls(text)) do
+            if call.group == "quest" and (call.lo == nil or (id >= call.lo and id <= call.hi)) then
+                local _, e = find(call.recs, "\n" .. id .. "\t", 1, true)
+                if e then
+                    local stop = find(call.recs, "\n", e + 1, true) or (#call.recs + 1)
+                    local t = split(sub(call.recs, e + 1, stop - 1), ";")
+                    local r = { pre = id_list(t[12]), any = id_list(t[15]) }
+                    S.quest_pre[id] = r
+                    return r
+                end
+            end
+        end
+    end
+    if not read_any then return nil end            -- unreadable: asked again later
+    S.quest_pre[id] = { pre = {}, any = {} }
+    return S.quest_pre[id]
+end
+
 function M.reset()
     S.root, S.said, S.spells, S.builds, S.taxi, S.npcs, S.item_vendors = nil, {}, nil, nil, nil, nil, {}
+    S.quest_pre = {}
 end
 
 return M

@@ -81,8 +81,9 @@ local FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX = 6, 60      -- 0.1.83: yd inside the 
 C.FLEE_RANGED_MARGIN, C.FLEE_FOLLOW_MAX = FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX
 local PENDING_MAX = 3.0        -- audit 1.19.0: s a kite / flee answer is waited for (a lost callback held it forever)
 
+C.ENGAGE_GAP = 2.0           -- 0.1.86: s without a combat_engage call that restart the "no way closer" clock
 local st = {
-    guid = nil, unit = nil, yards = nil,
+    guid = nil, unit = nil, yards = nil, seen = nil,
     latched = false,
     best = nil, best_t = 0,
     retreat_until = 0, kite_pending = false, kite_t = 0,
@@ -330,6 +331,12 @@ function C.combat_engage(player, unit, yards)
     R.combat_until = t + COMBAT_HOLD
 
     local guid = R.guid(unit)
+    -- 0.1.86 (log 2026-12-11 20:47:27): "no way closer to Venom Web Spider for 73 s" on the FIRST call after a death and a
+    -- corpse run - the same spider had been fought before the death and its clock ran on while nothing called this. A gap
+    -- of more than C.ENGAGE_GAP s between two calls restarts the "no way closer" clock for the same target too.
+    local gap = st.seen ~= nil and (t - st.seen > C.ENGAGE_GAP or t < st.seen)
+    st.seen = t
+    if gap and guid ~= nil and guid == st.guid then st.best, st.best_t, st.pend0 = nil, t, nil end
     if guid == nil or guid ~= st.guid then
         st.guid, st.latched, st.best, st.best_t = guid, false, nil, t
         -- 2026-10-28 (user: "AXIOM Kiting is not being used in combat"): the

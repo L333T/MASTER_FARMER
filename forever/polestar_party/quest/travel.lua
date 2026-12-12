@@ -1095,7 +1095,11 @@ local function far_travel(player, goal, kind, wps, label)
     local sp = trip.start
     local to_start = d2(here, sp)
     if to_start > FM_SEARCH * 0.5 and not trip.fm_guid then
-        C.walk_to({ x = sp.x, y = sp.y, z = sp.z }, "flight master at " .. sp.name)
+        -- 0.1.86 (log 2026-12-11 21:36-21:42: "To Stormwind, Elwynn flight master 494y" for 6 minutes, AXIOM 0 walks issued):
+        -- the flight point record had no height (sp.z nil) - the walk went out without one. The player's height stands in
+        -- (the walk picks the mesh floor nearest it), as for the guide's own points.
+        local sz = tonumber(sp.z) or (here and tonumber(here.z)) or 0
+        C.walk_to({ x = sp.x, y = sp.y, z = sz }, "flight master at " .. sp.name)
         state.set_note("Travel", string.format("To %s flight master  %.0fy", sp.name, to_start))
         return true
     end

@@ -425,6 +425,15 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.86 (2026-12-11, user: "Check the past few log files examine closely for issues, Correct errors polstar_questing and push";
+--   session log 20:45-21:43, Mage 27, Duskwood): the idle guard counted fights, a death and loot walks as idle and ignored
+--   progress ("idle 153 s" at 1/6 Gooey Spider Leg -> goal held, step skipped; Rot Blossoms the same) - a gap between calls
+--   and any progress restart it; combat "no way closer" clock ran across a death (73 s on the first call) - a gap restarts
+--   it; accepts whose prerequisite (Polestar_Codex pre / preAny, psdata.quest_pre) is in the log and not done are held at
+--   once (Plague Spreader asked 9 times, Juice Delivery walked 1413 yd for); final holds skip the step at once instead of
+--   after 90-120 s; a refused teleport cast waits 6 s (Teleport: Stormwind "did not take 3 times" in 1 s, 1167 yd walked);
+--   a flight point with no height gets the player's (6 minutes standing at "To Stormwind flight master 494y").
+--   test_polestar_log_fixes_0186.lua. Untested in game.
 -- 0.1.85 (2026-12-11, user: "Check the following Sylvanas API's if logic can be improved" - Health Prediction, Target Selector,
 --   Buff Manager, Spell Queue docs): targeting.is_polymorphed also reads the debuff rows (get_debuff_data counts only the
 --   player's own debuffs on an attackable unit, so a party partner's Polymorph was missed); potions/Healthstone and COND.heal
@@ -497,6 +506,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.85",
+    version = "0.1.86",
     folder = "Polestar_Questing",
 }

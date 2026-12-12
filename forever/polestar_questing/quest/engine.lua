@@ -725,6 +725,12 @@ end
 
 local function walk_to(pos, note, arrive, exact)
     pos = TK.depth_hint(pos)
+    -- 0.1.86: a destination without a height (a flight point record with no z, log 2026-12-11 21:36) gets the player's own
+    -- height - the floor nearest it is picked below - instead of going out with z nil (the trail line failed on it too).
+    if type(pos) == "table" and type(pos.x) == "number" and type(pos.y) == "number" and type(pos.z) ~= "number" then
+        local me = safe(function() local m = izi.me() return m and m:get_position() end)
+        pos = { x = pos.x, y = pos.y, z = me and tonumber(me.z) or 0 }
+    end
     local indoor = indoors()
     local floor_required = true
     arrive = arrive or ARRIVE
@@ -1621,6 +1627,43 @@ function TK.turnin_not_ready(goal, qid, label, st, ready)
     return true
 end
 
+-- 0.1.86 (log 2026-12-11 20:57-20:58: Commander Althea Ebonlocke asked for Plague Spreader (58) three times, three interacts
+-- each, 100 s, while The Night Watch (57) - its prerequisite - was still in the log, not complete): an accept whose earlier
+-- quest (Polestar_Codex pre: all needed / preAny: one needed, psdata.quest_pre) is still IN THE LOG and not done, with no
+-- alternative done, is held at once. Only a prerequisite seen in the log counts: missing or unreadable data never holds.
+function IS.prereq_block(qid)
+    local okp, psdata = pcall(require, "psdata")
+    if not okp or type(psdata) ~= "table" or type(psdata.quest_pre) ~= "function" then return nil end
+    local okr, r = pcall(psdata.quest_pre, qid)
+    if not okr or type(r) ~= "table" then return nil end
+    local function done(id) return IS.DONE.done(id) == true end
+    local function pending(id)
+        return not done(id) and safe(function() return core.quests.is_on_quest(id) end) == true
+    end
+    for _, p in ipairs(r.pre or {}) do
+        if pending(p) then return p end
+    end
+    local any = r.any or {}
+    if #any > 0 then
+        local waiting = nil
+        for _, p in ipairs(any) do
+            if done(p) then return nil end
+            if not waiting and pending(p) then waiting = p end
+        end
+        return waiting
+    end
+    return nil
+end
+function IS.prereq_hold(goal, qid)
+    if goal.held then return false end
+    local p = IS.prereq_block(qid)
+    if not p then return false end
+    local why = "quest " .. tostring(qid) .. " needs quest " .. tostring(p) .. " turned in first"
+    trail("act", "accept %d: %s (in the log, not complete) - holding the goal, no NPC asked", qid, why)
+    guide.hold_goal(guide.step_num(), goal.index, "blocked: " .. why)
+    return true
+end
+
 local function dialog_goal(player, goal, kind, wps, label)
     local now = izi.now()
     local qid = nil
@@ -1636,6 +1679,7 @@ local function dialog_goal(player, goal, kind, wps, label)
             -- No quest id at all: an NPC to speak to is all that is known.
         end
     end
+    if kind == "accept" and qid and IS.prereq_hold(goal, qid) then return true end     -- 0.1.86
     if kind == "accept" and qid and TK.ground_accept(player, goal, label, qid) then return true end
     if kind == "accept" and qid and TK.item_accept(player, qid, label, goal) then return true end   -- 1.29.4
     if kind == "turnin" and qid then
@@ -2639,8 +2683,19 @@ end
 -- A kill / collect / use / xp goal with the player standing out of combat, with no walk and nothing else to do, for IDLE.S
 -- seconds: first the route moves on to its next waypoint with a fresh path (IS.idle_next, read where the route walks); still
 -- idle IDLE.S seconds later on the same goal, the goal is held "blocked:" and the 2-minute blocked-goal rule skips the step.
-IS.IDLE = { S = 75, YD = 8, KINDS = { kill = true, collect = true, object = true, xp = true } }
-IS.idle = { key = nil, x = nil, y = nil, t = 0, level = 0 }
+-- 0.1.86 (log 2026-12-11 20:45 Duskwood, "Gooey Spider Leg"): the guard is only called while the guide goal owns the tick, so
+-- a fight, a death + corpse run or a loot walk in between (nothing calls it) counted as idle - "idle 131 s" the moment the bot
+-- came back from a death, and "idle 153 s" with the goal at 1/6 and a spider just killed: the goal was held and the step
+-- skipped while it was progressing. A gap of more than IDLE.GAP s between two calls, and any change of the goal's progress,
+-- now restart the clock (and the level).
+IS.IDLE = { S = 75, YD = 8, GAP = 2, KINDS = { kill = true, collect = true, object = true, xp = true } }
+IS.idle = { key = nil, x = nil, y = nil, t = 0, level = 0, seen = nil, prog = nil }
+local function goal_progress(goal)
+    if type(goal) ~= "table" then return nil end
+    if goal.progress ~= nil then return tostring(goal.progress) end
+    local text = tostring(goal.text or "")
+    return text:match("(%d+%s*/%s*%d+)")
+end
 IS.idle_next = false
 --- Pure: the idle level the clock has reached (0 none, 1 next waypoint, 2 hold) for `idle_s` seconds.
 function IS.idle_level(idle_s) return idle_s >= 2 * IS.IDLE.S and 2 or (idle_s >= IS.IDLE.S and 1 or 0) end
@@ -2648,6 +2703,11 @@ function IS.idle_guard(player, goal, kind)
     local w, now = IS.idle, izi.now()
     local me = safe(function() return player:get_position() end)
     local key = tostring(guide.step_num()) .. "|" .. tostring(goal and goal.index)
+    local gap = w.seen ~= nil and (now - w.seen > IS.IDLE.GAP or now < w.seen)
+    w.seen = now
+    local prog = goal_progress(goal)
+    if gap or (w.key == key and prog ~= w.prog) then w.t, w.level = now, 0 end
+    w.prog = prog
     local busy = not IS.IDLE.KINDS[tostring(kind)] or not me
         or safe(function() return player:is_in_combat() end) == true
         or safe(function() return player:is_moving() end) == true
@@ -3430,6 +3490,19 @@ end
 -- individual goals, so siblings are attempted first. Combat/rest gaps do not age it.
 IS.PLAYER_VERBS = { wait = true, buff = true, learn = true, spec = true, craft = true }
 IS.HELD_ONLY_S = 90
+-- 0.1.86 (log 2026-12-11 20:59-21:02, steps 15 and 17: "WAITING for Polestar ... quest 57 is not complete and the bot cannot
+-- finish it from here", 90 s each with nothing to do): when every open goal is held for a reason that cannot change while the
+-- bot stands there - a turn-in of a quest it cannot finish here, an accept whose earlier quest is not turned in - the step is
+-- skipped after IS.HELD_FINAL_S active seconds. Holds that may clear by themselves (idle, an NPC that offered nothing) keep 90.
+IS.HELD_FINAL_S = 10
+IS.FINAL_HOLD = { "cannot finish it from here", "turned in first" }
+function IS.final_hold(reason)
+    if type(reason) ~= "string" then return false end
+    for _, p in ipairs(IS.FINAL_HOLD) do
+        if reason:find(p, 1, true) then return true end
+    end
+    return false
+end
 function IS.step_watchdog(player)
     local now = izi.now()
     local key = guide.context_key()
@@ -3440,7 +3513,7 @@ function IS.step_watchdog(player)
     -- every goal Polestar's own progress counter. A step whose open goal is something only the player can do (wait,
     -- buff, learn, spec, craft) is never skipped here: Polestar saves a skip, and a skipped "learn" step is not undone.
     local wants_xp, wants_gold, player_step = false, false, nil
-    local held_n, open_n = 0, 0
+    local held_n, open_n, all_final = 0, 0, true
     for i = 1, #goals do
         local g = goals[i]
         local done = g.is_complete == true or guide.goal_completed(g)
@@ -3448,6 +3521,8 @@ function IS.step_watchdog(player)
         if not done then
             if type(guide.goal_held) == "function" and guide.goal_held(g.index or i, g) == true then
                 held_n = held_n + 1
+                local why = type(guide.held_reason) == "function" and guide.held_reason(g.index or i) or nil
+                if not IS.final_hold(why) then all_final = false end
             else
                 open_n = open_n + 1
             end
@@ -3497,7 +3572,7 @@ function IS.step_watchdog(player)
     if movement.boat_active and movement.boat_active() then w.t = now return false end      -- 1.2.32: waiting for / riding the ship is no stall
     -- 0.1.68 (B1): every goal still open is one the bot holds (it gave up on each) - the step can only move by a skip,
     -- so it is skipped after IS.HELD_ONLY_S active seconds instead of the full 300
-    local limit = (held_n > 0 and open_n == 0) and IS.HELD_ONLY_S or 300
+    local limit = (held_n > 0 and open_n == 0) and (all_final and IS.HELD_FINAL_S or IS.HELD_ONLY_S) or 300
     if now - w.t < limit or now < (w.retry or 0) then return false end
     w.retry = now + 30
     if player_step then
@@ -3509,7 +3584,8 @@ function IS.step_watchdog(player)
         state.set_note("Quest", "Guide: \"" .. player_step .. "\" step needs the player (skip it in Polestar to go on)")
         return false
     end
-    local reason = (limit < 300) and string.format("every open goal held by the bot, no progress for %d active seconds", limit)
+    local reason = (limit < 300) and string.format("every open goal held by the bot%s, no progress for %d active seconds",
+        limit == IS.HELD_FINAL_S and " for a reason that cannot change here" or "", limit)
         or "no objective or destination progress for 300 active seconds"
     trail("quest", "step %s: %s; requesting final step skip", tostring(guide.step_num()), reason)
     if guide.skip_current(reason) then
@@ -3696,7 +3772,9 @@ tick_inner = function(player)
                 end
                 -- 0.1.66 (log 2026-12-09 20:40 / 21:23: "buy Soothing Spices - vendor items cannot be read on WoW Forever" waited
                 -- 2.5 minutes, twice): a block that cannot clear by waiting skips the step at once
-                local permanent = why:find("cannot be read on WoW Forever", 1, true) ~= nil
+                -- 0.1.86: and a final hold (IS.FINAL_HOLD: a turn-in the bot cannot finish here, an accept whose earlier quest is
+                -- not turned in) - 90-120 s of standing still in the 2026-12-11 20:45 log, steps 15 and 17
+                local permanent = why:find("cannot be read on WoW Forever", 1, true) ~= nil or IS.final_hold(why)
                 if permanent then
                     IS.stuck_skip("goal blocked (" .. why .. ")", true)
                 elseif nowb - IS.blocked_since >= 120 then IS.stuck_skip("goal blocked for 2 min (" .. why .. ")") end

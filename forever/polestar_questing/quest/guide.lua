@@ -982,6 +982,15 @@ end
 --- count every held goal as an open one and read a step that waits on the user
 --- as a step that moved on its own. Index-and-goal, so diag needs nothing of
 --- this file's internals.
+--- 0.1.86: why the bot holds goal `index` of the live step ("held" when no reason was given), or nil when it is not held.
+function guide.held_reason(index)
+    local step = snap.step
+    if type(step) ~= "table" or done_step ~= guide.context_key() then return nil end
+    local k = guide.context_key() .. "|" .. tostring(index)
+    if done_goals[k] ~= true then return nil end
+    return held_why[k] or "held"
+end
+
 function guide.goal_held(index, goal)
     if type(goal) ~= "table" then return false end
     local step = snap.step
