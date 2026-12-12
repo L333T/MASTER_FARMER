@@ -119,9 +119,28 @@ end
 -- Polestar Party: the MFParty addon's hidden messages (args: prefix, message, channel, "Name-Realm"). The handler only
 -- decodes and records (party/wire.lua is pure); consumers read the record later in the tick.
 handlers.CHAT_MSG_ADDON = function(args)
-    local wire = require("party/wire")
-    wire.on_addon(args)
+    -- Phase 3 (D7): MFParty only while "Use MFParty addon data when present" is on; Polestar's own messages (party/pswire)
+    local okO, opts = pcall(require, "party/opts")
+    if not (okO and type(opts) == "table" and opts.on("mfparty") == false) then
+        local wire = require("party/wire")
+        wire.on_addon(args)
+    end
+    require("party/pswire").on_addon(args)
 end
+-- Phase 3 (D7, D11): party chat status lines and commands (party/pchat), the answers to the leader's quest share in system
+-- chat, and group invites from strangers (party/strangers). Each handler only decodes and queues.
+handlers.CHAT_MSG_PARTY = function(args) require("party/pchat").on_party(args) end
+handlers.CHAT_MSG_PARTY_LEADER = function(args) require("party/pchat").on_party(args) end
+do
+    local prev = handlers.CHAT_MSG_SYSTEM
+    handlers.CHAT_MSG_SYSTEM = function(args)
+        local ok, err = true, nil
+        if prev then ok, err = pcall(prev, args) end
+        require("party/pchat").on_system(args)
+        if not ok then error(err, 0) end
+    end
+end
+handlers.PARTY_INVITE_REQUEST = function(args) require("party/strangers").on_invite(args) end
 -- 1.2.160: loot still tradeable with the group ("will make this item
 -- non-tradeable", core 2.252+), released by the same call.
 handlers.EQUIP_BIND_TRADEABLE_CONFIRM = confirm_equip

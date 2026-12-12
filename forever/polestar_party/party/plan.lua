@@ -41,7 +41,7 @@
 --             -> advance ("alone" | "mode off"). Because this comes first, a 2-member party whose partner is
 --             offline goes on alone; the "offline" wait below can only fire with 3 or more members.
 --   hold      no leader known (3+ members and no MFParty lead flag, follow-up F) -> follower "hold" with the reason
---             "leader unknown - install/enable MFParty": the caller fights back, stops its own walk and runs no guide.
+--             "leader unknown - set Role or Leader name (Party tab)": the caller fights back, stops its own walk and runs no guide.
 --   leader    (me.key == leader.key; KEYS are compared, never the tables) -> advance, unless a wait reason holds:
 --             "dead"    a live follower whose wire record says dead == true. 0.2.45: never released by the budget (the
 --                       user: "remain until the party member is alive"); target_key = that member (party.lua walks to its corpse)
@@ -339,7 +339,7 @@ function plan.decide(ctx, state)
     if #roster.live(ctx.members, ctx.now) < 2 then return solo("alone") end
     if type(ctx.leader) ~= "table" or ctx.leader.key == nil then
         state.waits = {}
-        return decision("follower", "hold", "leader unknown - install/enable MFParty")
+        return decision("follower", "hold", "leader unknown - set Role or Leader name (Party tab)")
     end
     local R = C.ranges()
     if ctx.me.key == ctx.leader.key then

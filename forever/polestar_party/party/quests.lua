@@ -121,7 +121,7 @@ local extra = { expand_at = nil, step = nil, step_at = nil, blocked = nil, said 
 local function zero_stats()
     stats = { queued = 0, accepted = 0, confirmed = 0, expired = 0, ignored_other_quest = 0, ignored_unidentified = 0,
         no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0, party_offers = 0, ignored_done = 0,
-        ignored_escort = 0, ignored_closes_guide = 0 }
+        ignored_escort = 0, ignored_closes_guide = 0, box_off = 0 }
 end
 zero_stats()
 
@@ -243,6 +243,13 @@ function quests.member_has(member, quest_id, now)
         if ok and type(v) == "boolean" then return v end
     end
     return nil
+end
+
+--- Phase 3 (I23): Polestar's "2D" message says the member handed the quest in (party/pswire): never shared or waited for again.
+function quests.member_done(member, quest_id)
+    if type(member) ~= "table" or member.is_self == true then return false end
+    local o = wire_record(member)
+    return o ~= nil and type(o.handed_in) == "table" and o.handed_in[quest_id] ~= nil
 end
 
 function quests.leader_holds(leader, quest_id)
@@ -514,6 +521,8 @@ function quests.refused(quest_id)
 end
 
 local function allowed(quest_id, leader, now, origin)
+    -- Phase 3 (D7): "Follower: accept shared quests" off (party.lua sets quests.accept_off on a follower)
+    if quests.accept_off == true then return false, "box_off" end
     local usable_leader = type(leader) == "table" and leader.is_self ~= true
     local refused = quests.refused(quest_id)
     if refused then return false, refused end
@@ -662,7 +671,7 @@ function quests.share_tick(now, me, leader, members)
             local lacking = false
             for _, m in ipairs(others) do
                 local res = wire.result(me.key, id, m.key, now, C.RESULT_MAX_AGE)
-                if quests.member_has(m, id, now) ~= true and res ~= "done" and res ~= "on" then
+                if quests.member_has(m, id, now) ~= true and res ~= "done" and res ~= "on" and not quests.member_done(m, id) then
                     lacking = true
                     break
                 end

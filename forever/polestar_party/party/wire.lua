@@ -248,16 +248,44 @@ end
 --- The channel is not checked: a consumer only reads the records of members who are in the roster.
 function wire.on_addon(args, now)
     if type(args) ~= "table" or args[1] ~= wire.PREFIX then return false end
-    local sender = args[4]
+    return wire.on_line(args[2], args[4], now, "mfparty")
+end
+
+-- Phase 3 (D7, user 2026-12-12: a source coded into Polestar Party instead of the MFParty addon): party/pchat (the [MF] party
+-- chat lines carry the same lines, "|" written as "~") and party/pswire (Polestar's own messages) feed the same records.
+--- One MFParty-format line from `sender` ("Name-Realm"): decoded and stored like an addon message. source = "mfparty" | "chat".
+function wire.on_line(text, sender, now, source)
     if type(sender) ~= "string" or sender == "" then return false end
-    local kind, fields = wire.decode(args[2])
+    local kind, fields = wire.decode(text)
     if not kind then return false end
     local key = wire.key(sender)
     if key == "" then return false end
     now = type(now) == "number" and now or clock()
     local o = record_for(key, now)
     o.at = now
+    o.source = source or "mfparty"
     apply(o, kind, fields, now)
+    return true
+end
+
+--- The record of `key` (created when missing), for the decoders that write fields directly (party/pswire, party/pchat).
+function wire.record(key, now)
+    if type(key) ~= "string" or key == "" then return nil end
+    key = wire.key(key)
+    if key == "" then return nil end
+    now = type(now) == "number" and now or clock()
+    local o = record_for(key, now)
+    o.at = now
+    return o
+end
+
+--- A share result read from the leader's own system chat (party/pchat): stored as if `key` (the leader) had sent an R line.
+function wire.put_result(key, quest, member, reason, now)
+    if type(quest) ~= "number" or type(member) ~= "string" or not REASONS[reason] then return false end
+    local o = wire.record(key, now)
+    if not o then return false end
+    now = type(now) == "number" and now or clock()
+    apply(o, "R", { tostring(quest), member, reason }, now)
     return true
 end
 

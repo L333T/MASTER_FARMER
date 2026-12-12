@@ -223,6 +223,31 @@ local function self_leads()
     return nil
 end
 
+-- Phase 3 (D7, user 2026-12-12 "Auto, with override"): the Party tab's Role (party/opts). Leader -> me ("forced"). Follower -> never
+-- me: the Leader name's member ("name"), else another member's lead flag ("addon": MFParty or the party chat U line), else the
+-- only other member of a 2-person party ("duo"). Auto -> the rules above, then the Leader name ("name") before "unknown".
+--- The member the Party tab's Leader name names (case ignored, "Name" or "Name-Realm"), or nil.
+function roster.named(members, want)
+    if type(want) ~= "string" or want == "" then return nil end
+    local key = wire.key(want):lower()
+    local bare = (want:match("^([^%-]+)") or want):lower()
+    for _, m in ipairs(type(members) == "table" and members or {}) do
+        if type(m) == "table" then
+            if type(m.key) == "string" and m.key:lower() == key then return m end
+            if type(m.name) == "string" and m.name:lower() == bare and not want:find("-", 1, true) then return m end
+        end
+    end
+    return nil
+end
+
+local function role_opts()
+    local ok, o = pcall(require, "party/opts")
+    if not ok or type(o) ~= "table" then return "auto", "" end
+    local okr, r = pcall(o.role)
+    local okn, n = pcall(o.leader_name)
+    return okr and r or "auto", okn and n or ""
+end
+
 function roster.leader(members)
     if type(members) ~= "table" then return nil, "solo" end
     local me, others = nil, {}
@@ -232,6 +257,23 @@ function roster.leader(members)
         end
     end
     if #others == 0 then return nil, "solo" end
+    local role, want = role_opts()
+    if role == "leader" and me then return me, "forced" end
+    if role == "follower" then
+        local named = roster.named(others, want)
+        if named then return named, "name" end
+        local best, best_at = nil, nil
+        for _, m in ipairs(others) do
+            local rec = m.key ~= nil and wire.get(m.key) or nil
+            if type(rec) == "table" and rec.lead == true then
+                local at = type(rec.u_at) == "number" and rec.u_at or 0
+                if best == nil or at > best_at then best, best_at = m, at end
+            end
+        end
+        if best then return best, "addon" end
+        if #others == 1 then return others[1], "duo" end
+        return nil, "unknown"
+    end
     local mine = self_leads()
     if mine == true and me then return me, "self" end
     -- the newest lead flag among the other members AND my own echoed U line (fix wave: if is_leader() wrongly answers false
@@ -250,6 +292,8 @@ function roster.leader(members)
     if best and best == me then return me, "echo" end
     if best then return best, "addon" end
     if mine == false and #others == 1 then return others[1], "duo" end
+    local named = roster.named(members, want)
+    if named then return named, "name" end
     return nil, "unknown"
 end
 

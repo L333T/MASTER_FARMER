@@ -13,7 +13,7 @@
 --       remain the leader"): no election and no invites. party/roster.leader(members) every tick: me when core.party.is_leader(),
 --       else the member whose MFParty U line carries lead = 1, else the other member of a 2-person party, else unknown -> the
 --       follower HOLDS (plan "hold": the engine fight first, else its own follow walk is stopped; the status panel says
---       "leader unknown - install/enable MFParty").
+--       "leader unknown - set Role or Leader name (Party tab)").
 --       THE GATHER (follow-up F): the party's first leader tick passes ctx.gather to party/plan, so the leader waits (the
 --       ordinary far wait and budget) until every follower is within leader_ranges(L).release (L, 15 yd by default) before it sets off (party/plan).
 --       THE LEASH (follow-up F): settings.party_leash() (the Party tab slider: the leash's outer edge, 10..20 yd, default 15; inner edge 8 yd) is read every tick and every
@@ -1218,13 +1218,34 @@ local function act_follower(player, d, me, lead, members, now)
         set_note("Party: " .. tostring(d.reason))
         return true
     end
+    -- Phase 3 (D7): the leader's party chat command in force (party/pchat): wait / stop hold me here (defending), come follows
+    local ck = party.chat_cmd(now)
+    if ck == "wait" or ck == "stop" then
+        stop_own_follow()
+        if P.F then P.F:reset() end
+        if qe and type(qe.party_fight) == "function" and qe.party_fight(player, "Party: defending") == true then
+            owner.claim("combat", now)
+            return true
+        end
+        owner.release("combat")
+        set_note("Party: the leader said " .. ck)
+        return true
+    end
+    if ck == "come" and d.action ~= "follow" and d.action ~= "catchup" and d.action ~= "corpse" then
+        d = { role = d.role, action = "follow", reason = "the leader said come" }
+    end
+    -- Phase 3 (D7): "Follower: follow the leader" off - this client quests on its own guide (the party's fights still help)
+    if not party.opt("fol_follow") then
+        follower_cleanup()
+        return false
+    end
     leash_kill(lead)
 
     -- the kill target: 0.2.56 the party focus (an enemy attacking any member, the leader's target first), then the leader's
     -- target (its pull), else the "do" kill request
     -- 0.2.64: the LEADER chooses - its current target first, even while a mob hits me (the leader comes to my attacker,
     -- assist.leader_choice), else the party focus
-    local target = follower_target(me, lead, members)
+    local target = party.opt("fol_assist") and follower_target(me, lead, members) or nil    -- Phase 3: Party tab box
     if target == nil then
         -- 0.2.39 (user: "attack the enemy target or targets attacking the party member"): a mob hitting the leader that the
         -- leader has not targeted (no target, a friendly NPC, a quest object)
@@ -1378,6 +1399,11 @@ local function act(player, d, me, lead, members, now)
             owner.release("combat")
         elseif not gathering then
             follower_cleanup()
+        end
+        -- Phase 3 (D7): "Leader: wait for followers" off - no wait (a follower in combat is still helped)
+        if d.action == "wait" and d.reason ~= "follower in combat" and not party.opt("lead_wait") then
+            if buff_tick(player, me, members, now) then return true end
+            return false
         end
         if d.action == "wait" then
             -- the fight first: a fight closing on its target is never stopped by the wait
@@ -1593,6 +1619,7 @@ function party.tick(player)
     local lead, why = roster.leader(members)
     P.members, P.me, P.lead, P.leader_why = members, me, lead, why
     P.R = C.ranges()                                  -- 0.2.49: fixed distances (no leash slider)
+    party.side_tick(player, me, lead, members, now)   -- Phase 3: invites, party chat, Polestar's messages
 
     if state == "SOLO" or state == "INIT" then
         if P.active then stand_down("Party ended - questing solo") end
@@ -1604,6 +1631,7 @@ function party.tick(player)
 
     if lifecycle.take_quest_event() or not P.quest_at or now < P.quest_at or now - P.quest_at >= party.QUEST_TICK_GAP then
         P.quest_at = now
+        quests.accept_off = not party.opt("fol_accept") and not (type(lead) == "table" and lead.key == me.key)   -- Phase 3
         local ok, err = pcall(quests.tick, now, lead)
         if not ok then report("quests.tick", err) end
         -- 0.2.66: a party quest a full quest log kept out is shown for 5 s (party/quests blocked)
@@ -1612,8 +1640,14 @@ function party.tick(player)
             set_note("Party: quest log full - cannot take " .. tostring(bl.title))
         end
         sync_share(me, lead, members, now)
-        local ok2, err2 = pcall(quests.share_tick, now, me, lead, roster.live(members, now))
-        if not ok2 then report("quests.share_tick", err2) end
+        if party.opt("lead_share") then                                 -- Phase 3: "Leader: share step quests"
+            local ok2, err2 = pcall(quests.share_tick, now, me, lead, roster.live(members, now))
+            if not ok2 then report("quests.share_tick", err2)
+            elseif type(err2) == "number" then
+                local pc = mod("party/pchat")
+                if pc then pc.note_push(err2, now) end                  -- the system lines that follow answer this push
+            end
+        end
     end
 
     local ctx = {
@@ -1723,7 +1757,7 @@ function party.urgent(player)
     if is_leading(me, lead) then
         target = leader_target(me, members) or party_focus(me, members, lead)
     else
-        target = follower_target(me, lead, members)
+        target = party.opt("fol_assist") and follower_target(me, lead, members) or nil      -- Phase 3: Party tab box
     end
     if target ~= nil and in_fight then
         -- potions first (healing.tick in combat uses potions only; it runs after urgent in main.lua)
@@ -1830,6 +1864,7 @@ function party.ps_hold()
     local h = party._ps_hold
     if not (s ~= nil and type(s.party_mode) == "function" and s.party_mode() == 1) then h.name = nil return nil end
     if not P.active or type(P.me) ~= "table" or type(P.lead) ~= "table" or P.lead.key ~= P.me.key then h.name = nil return nil end
+    if not party.opt("lead_hold") then h.name = nil return nil end          -- Phase 3: "Leader: follow Polestar's group hold"
     local ps = mod("quest/polestar")
     local want = nil
     if ps and type(ps.hold_for) == "function" then
@@ -1867,9 +1902,49 @@ function party.member_units()
     return out
 end
 
+-- ---- Phase 3 (D7): the Party tab's switches, party chat and Polestar's messages ------------------------------------------------
+--- A Party tab switch (party/opts); on when the module is missing.
+function party.opt(key)
+    local o = mod("party/opts")
+    if not o or type(o.on) ~= "function" then return true end
+    local ok, v = pcall(o.on, key)
+    return not ok or v ~= false
+end
+
+--- The leader's command in force on this follower ("wait" | "stop" | "come" | nil).
+function party.chat_cmd(now)
+    local pc = mod("party/pchat")
+    if not pc or type(pc.cmd_active) ~= "function" then return nil end
+    local ok, v = pcall(pc.cmd_active, now)
+    return ok and v or nil
+end
+
+--- Every party tick, before the SOLO return: strangers' invites (party/strangers), then, in a party, party chat (party/pchat)
+--- and the U5 probe clock of Polestar's messages (party/pswire).
+function party.side_tick(player, me, lead, members, now)
+    local o = mod("party/opts")
+    local st = mod("party/strangers")
+    if st then
+        local ok, err = pcall(st.tick, { now = now, members = members, leader_name = o and o.leader_name() or "" })
+        if not ok then report("strangers.tick", err) end
+    end
+    if type(members) ~= "table" or #members < 2 then return end
+    local pw = mod("party/pswire")
+    if pw then pw.start(now) end
+    local pc = mod("party/pchat")
+    if pc then
+        local leading = type(lead) == "table" and type(me) == "table" and lead.key == me.key
+        local ok, err = pcall(pc.tick, { now = now, player = player, me = me, lead = lead, members = members, leading = leading,
+            dist = function(m) return dist(me, m) end })
+        if not ok then report("pchat.tick", err) end
+    end
+end
+
 function party.status()
+    local pc, pw = mod("party/pchat"), mod("party/pswire")
     return { state = lifecycle.state(), active = P.active == true, decision = P.decision, leader = P.lead, leader_why = P.leader_why, leash = P.R.leash,
-        members = P.members, holdings = P.holdings, dists = P.dists }
+        members = P.members, holdings = P.holdings, dists = P.dists,
+        chat = pc and pc.status() or nil, ps_decoded = pw and pw.status().decoded or nil }      -- Phase 3
 end
 
 function party.reset()
@@ -1879,6 +1954,10 @@ function party.reset()
     lifecycle.reset()
     owner.reset()
     assist.reset()
+    for _, name in ipairs({ "party/pchat", "party/pswire", "party/strangers" }) do     -- Phase 3
+        local m = mod(name)
+        if m and type(m.reset) == "function" then pcall(m.reset) end
+    end
     P = new_runtime()
     reported = {}
 end

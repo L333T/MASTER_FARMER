@@ -14,7 +14,7 @@
 --       opts      { leader = Member|nil (party.status().leader; without it a "leader" decision names the local player),
 --                   dist = { [member.key] = yards } (party.status().dists), state = "ACTIVE"|"SOLO"|...,
 --                   a member farther than ranges().far reads "far" (0.2.49: fixed distances, no leash) }
---       No leader known: the warn row "Leader unknown - install/enable MFParty" (follow-up F: the leader is the game group's
+--       No leader known: the warn row "Leader unknown - set Role or Leader name (Party tab)" (follow-up F: the leader is the game group's
 --       leader, found through core.party.is_leader and the MFParty lead flag; there is no election to wait for).
 --       Fewer than two members -> {} (a solo player has no party to show).
 --       Order: [Party: <state>], Leader row, one row per other member, Quests counts, then the wait reason or the current action.
@@ -195,15 +195,25 @@ function M.rows(members, decision, holdings, now, opts)
     if type(lead) == "table" then
         local text, col = member_text(lead, me, opts)
         if col == "muted" then col = "ok" end               -- a leader of unknown distance is not a warning
-        out[#out + 1] = { text = "Leader: " .. text, color = col }
+        local how = ({ forced = " (Role: Leader)", name = " (Leader name)" })[tostring(opts.leader_why)] or ""
+        out[#out + 1] = { text = "Leader: " .. text .. how, color = col }
     else
-        out[#out + 1] = { text = "Leader unknown - install/enable MFParty", color = "warn" }
+        out[#out + 1] = { text = "Leader unknown - set Role or Leader name (Party tab)", color = "warn" }
     end
     for _, m in ipairs(members) do
         if type(m) == "table" and not (type(lead) == "table" and m.key == lead.key) then
             local text, col = member_text(m, me, opts)
             out[#out + 1] = { text = text, color = col }
         end
+    end
+
+    -- Phase 3: what party chat and Polestar's messages carried (party/pchat, party/pswire)
+    if type(opts.chat) == "table" then
+        local c = opts.chat
+        local line = string.format("Party chat: %d sent, %d read, Polestar %d", tonumber(c.sent) or 0, tonumber(c.read) or 0,
+            (tonumber(c.ps_read) or 0) + (tonumber(opts.ps_decoded) or 0))
+        if type(c.cmd) == "table" and c.cmd.kind then line = line .. " - leader said " .. tostring(c.cmd.kind) end
+        out[#out + 1] = { text = line, color = "muted" }
     end
 
     local do_n, assist_n = count_holdings(holdings)
@@ -357,7 +367,8 @@ function M.draw(win, x, y, w, hooks)
             now = okn and v or nil
         end
         local ok, rs = pcall(M.rows, st.members, st.decision, st.holdings, now,
-            { leader = st.leader, dist = st.dists, state = st.state })
+            { leader = st.leader, dist = st.dists, state = st.state, leader_why = st.leader_why, chat = st.chat,
+              ps_decoded = st.ps_decoded })
         if ok then list = rs else report("rows", rs) end
     end
     if #list == 0 then

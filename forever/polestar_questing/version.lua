@@ -544,12 +544,15 @@
 -- free slots (D6); timed quests (quest/timed.lua): hand-in first, no hearth / teleport while one runs, warnings at 300 / 60 s;
 -- hearth only on >= 180 s trips saving >= 120 s, a teleport must save max(60 s, 20 %) (travelcost.lua);
 -- test_polestar_phase2_0191.lua. Untested in game.
+-- 0.1.92 / Polestar Party 0.2.74 (Phase 3, user 2026-12-12; D11 "Ignore and decline"): auto_reply.lua (shared) gives Polestar
+-- Group Finder's whispers ("Hi! I'm on ... too", "LFG ..., whisper me!") no reply. The rest of Phase 3 is Polestar Party only.
+-- test_polestar_party_phase3_0274.lua. Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.91",
+    version = "0.1.92",
     folder = "Polestar_Questing",
 }

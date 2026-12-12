@@ -340,12 +340,20 @@
 -- free slots (D6); timed quests (quest/timed.lua): hand-in first, no hearth / teleport while one runs, warnings at 300 / 60 s;
 -- hearth only on >= 180 s trips saving >= 120 s, a teleport must save max(60 s, 20 %) (travelcost.lua);
 -- test_polestar_phase2_0191.lua. Untested in game.
+-- 0.2.74 / Polestar Questing 0.1.92 (Phase 3 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user 2026-12-12 "Start Phase 3";
+-- D7: a source coded into Polestar Party instead of the MFParty addon): the Party tab holds Role (Auto / Leader / Follower),
+-- Leader name, twelve switches for the party logic (party/opts.lua) and the leader's command buttons; party/pchat.lua posts
+-- compact [MF] lines in party chat (status while a member is out of range, quest progress, live step, commands come / wait /
+-- go / rest / sync / stop) and reads them into party/wire's records; the leader's quest-share answers come from system chat
+-- (English); party/pswire.lua reads Polestar's own hidden messages and logs the U5 prefix probe; Polestar's party-chat lines
+-- are read; party/strangers.lua declines invites from outside the party (D11); Group Finder whispers get no auto reply.
+-- test_polestar_party_phase3_0274.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.73",
+    version = "0.2.74",
     folder = "Polestar_Party",
 }

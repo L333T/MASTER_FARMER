@@ -122,6 +122,18 @@ local function ignored(name)
     return value
 end
 
+-- Phase 3 (D11, user 2026-12-12 "Ignore and decline"): Polestar Group Finder's whispers to strangers on the same quest
+-- (Polestar/Quests/GroupFinder.lua defaults: inviteMsg "Hi! I'm on {quests} too, I've sent you an invite.", askMsg "Hi! I'm on
+-- {quests} too, could you invite me to your group?", announceMsg "LFG {quests}, whisper me!") get no reply.
+AutoReply.GROUP_FINDER = { "^Hi! I'm on .+ too", "^LFG .+, whisper me!" }
+function AutoReply.group_finder(text)
+    if type(text) ~= "string" then return false end
+    for _, p in ipairs(AutoReply.GROUP_FINDER) do
+        if text:find(p) then return true end
+    end
+    return false
+end
+
 local function word_count(text)
     local count = 0
     for _ in text:gmatch("%S+") do count = count + 1 end
@@ -177,6 +189,7 @@ function AutoReply.on_whisper(args)
         return false
     end
     if ignored(name) then return false end
+    if AutoReply.group_finder(text) then return false end      -- Phase 3 (D11)
 
     local key = sender_key(name)
     local current_time = now()

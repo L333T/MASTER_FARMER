@@ -2106,6 +2106,67 @@ end)
 
 -- Polestar Party tab. The mode switch is drawn as a button (the mode lives in settings.lua, so there is no second saved copy);
 -- the click runs on the next update tick. party/gui_party draws only inside this window's callback.
+-- Phase 3 (D7, user 2026-12-12): the Party tab's controls - who leads, and which party logic runs on this client (party/opts
+-- reads them; core.menu elements are saved by the loader). The leader name is free text, so it lives in this character's
+-- settings file (party/opts), set with the button below the box. The command buttons send the leader's [MF] C lines.
+do
+    local okO, popts = pcall(require, "party/opts")
+    if okO and type(popts) == "table" then
+        menu:combobox(popts.ROLE_ID, 1, popts.ROLES, {
+            label = "Role",
+            tab = "party",
+            tooltip = "Auto: the game group's leader leads (a 2-person party: the other member, else the Leader name below). Leader / Follower force this client's role.",
+        })
+        menu:text_input(popts.LEADER_INPUT_ID, false, {
+            label = "Leader name",
+            tab = "party",
+            tooltip = "The character that leads when the game cannot tell (Auto) or for a Follower. Type it, then click Set Leader Name.",
+        })
+        menu:button("mfpp_party_leader_set", {
+            label = "Set Leader Name",
+            tab = "party",
+            tooltip = "Save the name typed above for this character (empty clears it).",
+            on_click = function()
+                local box = menu:element(popts.LEADER_INPUT_ID)
+                local text = ""
+                if box ~= nil then
+                    local okt, t = pcall(box.get_text, box)
+                    if okt and type(t) == "string" then text = t end
+                end
+                local ok, why = popts.set_leader_name(text)
+                require("actlog").console(ok and ("[Master Farmer - Polestar Party] Leader name: " .. (popts.leader_name() ~= "" and popts.leader_name() or "(none)"))
+                    or ("[Master Farmer - Polestar Party] Leader name not set: " .. tostring(why)))
+            end,
+        })
+        local layout = { "#Role", popts.ROLE_ID, popts.LEADER_INPUT_ID, "mfpp_party_leader_set", "#Party Logic" }
+        for _, b in ipairs(popts.BOXES) do
+            menu:checkbox(b.id, true, { label = b.label, tab = "party", tooltip = b.tip })
+            layout[#layout + 1] = b.id
+        end
+        layout[#layout + 1] = "#Leader Commands (party chat)"
+        for _, c in ipairs({ { "come", "Come", "Every follower walks to the leader now." },
+            { "wait", "Wait", "Every follower stops and defends where it stands (2 minutes, or until Go)." },
+            { "go", "Go", "Ends a Wait or Stop." }, { "rest", "Rest", "Every follower eats and drinks to full." },
+            { "sync", "Sync", "Every client posts its full status and quest log again." },
+            { "stop", "Stop", "Every follower holds where it stands until Go." } }) do
+            local id = "mfpp_party_cmd_" .. c[1]
+            menu:button(id, {
+                label = c[2],
+                tab = "party",
+                tooltip = c[3] .. " Sent in party chat; only a follower whose leader is this client acts on it.",
+                on_click = function()
+                    local okc, pc = pcall(require, "party/pchat")
+                    if okc and type(pc) == "table" then pc.command(c[1]) end
+                end,
+            })
+            layout[#layout + 1] = id
+        end
+        menu:set_layout("party", layout)
+    else
+        require("actlog").console_error("[Master Farmer - Polestar Party] Party tab options failed: " .. tostring(popts))
+    end
+end
+
 local party_hooks = {
     button = function(win, bx, by, bw, bh, label) return menu:draw_launcher(win, bx, by, bw, bh, label) end,
     defer = function(fn) menu:defer(fn) end,
