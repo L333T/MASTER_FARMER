@@ -45,6 +45,8 @@
 --     * the Sylvanas Target Selector is told not to pull while the player is
 --       within TS_NEAR yards of it (ts_override_helper set_pull_allowed,
 --       ON_CHANGE), and allowed again once away.
+--       Polestar 0.1.84 / Party 0.2.65: tsrank.lua owns Polestar's one Target Selector session (pulls always off while the bot
+--       runs - Polestar decides every pull, so near a zone too); this tick keeps it alive and release ends it.
 -- ============================================================================
 
 ---@type izi_api
@@ -73,7 +75,6 @@ local AVOID_BASE   = 600     -- s: at least 10 minutes
 local AVOID_EXTRA  = 300     -- s per death past the third
 local AVOID_MAX    = 3600
 local KILLER_PAD   = 20      -- the killer npc is avoided this far past the radius
-local TS_NEAR      = 40      -- yards past the radius: no Target Selector pulls
 local TICK_GAP     = 1.0
 local FOLDER       = "mfzb"
 local FILE         = FOLDER .. "/death_zones.txt"
@@ -82,10 +83,8 @@ local deaths = {}            -- { t, wall, map, x, y, z, npc, name }
 local zones = {}             -- { map, x, y, z, r, npc, name, deaths, until_t, until_wall, pushed }
 local loaded = false
 local next_tick = 0
--- 2.257.0: a ts_override_helper SESSION, not the permanent set_pull_allowed
--- (stub: "legacy, modifies real settings"). destroy() restores the player's
--- own setting: away from the zones, on Stop and on unload (M.release).
-local ts_session = nil
+-- 2.257.0: a ts_override_helper SESSION, not the permanent set_pull_allowed. 0.1.84: the session is tsrank.lua's (one per
+-- client: a second create_session would replace it).
 
 -- ----------------------------------------------------------------------------
 -- helpers
@@ -351,31 +350,18 @@ end
 -- ----------------------------------------------------------------------------
 -- tick: expiry, navigation zones, Target Selector
 -- ----------------------------------------------------------------------------
---- Near a zone: a session with pulls off (created once, kept alive with
---- tick()). ts_override_helper:create_session / session:set_pull_allowed /
---- session:tick / session:destroy (stub ts_override_helper.lua).
-local function ts_hold()
-    if ts_session then
-        pcall(ts_session.tick, ts_session)
-        return
-    end
-    local ok, ts = pcall(require, "common/utility/ts_override_helper")
-    if not ok or type(ts) ~= "table" or type(ts.create_session) ~= "function" then return end
-    local ok_s, sess = pcall(ts.create_session, ts, "Master Farmer - Polestar Questing death zones")
-    if not ok_s or type(sess) ~= "table" then return end
-    ts_session = sess
-    pcall(sess.set_pull_allowed, sess, false)
-    trail("near a death zone: Target Selector pulls off (session)")
+--- 0.1.84: Polestar's Target Selector session (tsrank.lua): pulls off, Polestar's ranking weights.
+local function ts_mod()
+    local ok, tr = pcall(require, "tsrank")
+    if ok and type(tr) == "table" then return tr end
+    return nil
 end
 
 --- Give the Target Selector back: the session is destroyed and the player's
---- own pull setting applies again. Safe to call any time (Stop, unload).
+--- own settings apply again. Safe to call any time (Stop, unload).
 function M.release()
-    if not ts_session then return end
-    local sess = ts_session
-    ts_session = nil
-    pcall(sess.destroy, sess)
-    trail("Target Selector session ended - your own pull setting applies")
+    local tr = ts_mod()
+    if tr and type(tr.release) == "function" then pcall(tr.release) end
 end
 
 function M.tick()
@@ -383,15 +369,18 @@ function M.tick()
     -- after the last call and are to be set every frame; refreshed only once a
     -- second (TICK_GAP), the "no pulls near a death zone" hold was off half
     -- the time. Re-set every frame while the session exists.
-    if ts_session then pcall(ts_session.set_pull_allowed, ts_session, false) end
+    do                                                  -- 0.1.84: tsrank re-sends the session (pulls off) every 0.15 s
+        local tr = ts_mod()
+        if tr and type(tr.tick) == "function" then
+            local ok, err = pcall(tr.tick)
+            if not ok then trail("tsrank.tick: %s", tostring(err)) end
+        end
+    end
     local t = now()
     if t < next_tick then return end
     next_tick = t + TICK_GAP
     if not loaded then load() end
-    if #zones == 0 then
-        M.release()
-        return
-    end
+    if #zones == 0 then return end                      -- 0.1.84: the session is tsrank's, not released here
     local map = map_id()
     -- 2.306.0 (audit LOGIC-1): a ghost's corpse run ignores death zones -
     -- the body usually lies in one (that is where it died), and the zone kept
@@ -417,14 +406,7 @@ function M.tick()
     end
     zones = keep
     if changed then save() end
-    -- Target Selector: no auto-pulls near an active zone
-    local me = safe(function() return izi.me() end)
-    local near = me and M.zone_at_pos(pos_of(me), TS_NEAR) ~= nil or false
-    if near then
-        ts_hold()
-    else
-        M.release()
-    end
+    -- Target Selector: no auto-pulls - 0.1.84: always, near a zone or not (tsrank.lua)
 end
 
 return M

@@ -425,6 +425,18 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.84 (2026-12-11, user: "Use the following Sylvanas API to create more intelligent targeting logic" - Target Selector Override
+-- Helper):
+--   * tsrank.lua: Polestar's ONE Target Selector session (ts_override_helper:create_session - volatile, the player's saved
+--     settings are never written; ends 500 ms after the bot stops or at once on Stop / unload), re-sent every 0.15 s:
+--     SILENT_AUTO (never changes the HUD target), damage 40 yd, DONT_PULL + pull_allowed false (Polestar decides every pull),
+--     damage weights TARGET 3 (stay on the current kill), TEAM_TARGET_FOLLOWUP 4 (the party's most targeted), LOW_FORECAST 3,
+--     HEALTH_DECREASE 3, LOW_HP 2, INJURED 1, CLOSE 2.
+--   * targeting.ts_pick: among the enemies Polestar already chose (attackers / threats - other players' mobs, sheep and death
+--     zones filtered out) the one izi.get_ts_targets ranks highest; targeting.attacker_to_switch and the engine's fight_back
+--     use it first, their old rule (lowest health / nearest) when it ranks none or another plugin's session is active.
+--   * deathzones.lua: no session of its own any more (one per client); it ticks tsrank's and ends it on Stop / unload.
+--   Readable release. Untested in game.
 -- 0.1.83 (2026-12-11, user: "Ensure players chase fleeing enemy targets, and keep casting until the enemy target is dead. Use
 -- the player class to determine how a specific player should chase ... melee ... within melee range ... a casting class
 -- ... within there casting range, and use instant cast spells on fleeing enemy targets"):
@@ -479,6 +491,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.83",
+    version = "0.1.84",
     folder = "Polestar_Questing",
 }

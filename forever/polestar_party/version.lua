@@ -195,6 +195,18 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.65 (2026-12-11, user: "Use the following Sylvanas API to create more intelligent targeting logic" - Target Selector Override
+-- Helper):
+--   * tsrank.lua: Polestar's ONE Target Selector session (ts_override_helper:create_session - volatile, the player's saved
+--     settings are never written; ends 500 ms after the bot stops or at once on Stop / unload), re-sent every 0.15 s:
+--     SILENT_AUTO (never changes the HUD target), damage 40 yd, DONT_PULL + pull_allowed false (Polestar decides every pull),
+--     damage weights TARGET 3 (stay on the current kill), TEAM_TARGET_FOLLOWUP 4 (the party's most targeted), LOW_FORECAST 3,
+--     HEALTH_DECREASE 3, LOW_HP 2, INJURED 1, CLOSE 2.
+--   * targeting.ts_pick: among the enemies Polestar already chose (attackers / threats - other players' mobs, sheep and death
+--     zones filtered out) the one izi.get_ts_targets ranks highest; targeting.attacker_to_switch and the engine's fight_back
+--     use it first, their old rule (lowest health / nearest) when it ranks none or another plugin's session is active.
+--   * deathzones.lua: no session of its own any more (one per client); it ticks tsrank's and ends it on Stop / unload.
+--   Readable release. Untested in game.
 -- 0.2.64 (2026-12-11, user: "Ensure the party members attack the same target, the Follower should let the Leader choose the
 -- enemy targets. If the Follower is attacked then the Leader should attack the target attacking the follower. Use more intelligent
 -- party targeting logic"):
@@ -261,6 +273,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.64",
+    version = "0.2.65",
     folder = "Polestar_Party",
 }

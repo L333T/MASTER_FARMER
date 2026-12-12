@@ -28,6 +28,7 @@ local PLUGIN_MODULES = {
     "spell_range",
     "geometry",
     "deathzones",
+    "tsrank",                     -- 0.1.84: the Target Selector session (ranking of the enemies Polestar fights)
     "predict",
     "castq",
     "spellcheck",

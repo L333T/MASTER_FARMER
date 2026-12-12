@@ -507,7 +507,8 @@ local function fight_back(player, label)
             and targeting.engaged(state.target.unit)) then
         -- attacker_to_switch reads the combat flag; the attack itself is the
         -- evidence here. Never while the current kill is being fought (2.226.0).
-        attacker = targeting.nearest(player, targeting.threats(player, range))
+        local th = targeting.threats(player, range)       -- 0.1.84: the Target Selector's pick of them first
+        attacker = (type(targeting.ts_pick) == "function" and targeting.ts_pick(th)) or targeting.nearest(player, th)
         if attacker and cur_guid ~= nil
             and safe(function() return attacker:get_guid() end) == cur_guid then
             attacker = nil                   -- already on it: step 2 keeps fighting it
@@ -540,7 +541,8 @@ local function fight_back(player, label)
         targeting.combat_hold(player)        -- resets the hold window
         return false
     end
-    local nearest = targeting.nearest(player, targeting.threats(player, range))
+    local threats = targeting.threats(player, range)    -- 0.1.84: the Target Selector's pick of them first, else nearest
+    local nearest = (type(targeting.ts_pick) == "function" and targeting.ts_pick(threats)) or targeting.nearest(player, threats)
     if nearest then
         targeting.combat_active()
         engage(player, nearest, "Guide: defending")

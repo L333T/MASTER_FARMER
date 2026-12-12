@@ -1536,9 +1536,23 @@ end
 
 --- Re-evaluate the attackers each combat decision, including an engaged
 -- current enemy. Never switch to an unrelated neutral or protected CC unit.
+--- Polestar Questing 0.1.84 / Party 0.2.65 (user 2026-12-11: "Use the following Sylvanas API to create more intelligent
+--- targeting logic"): the unit of `units` (a list Polestar already filtered) the Sylvanas Target Selector ranks highest -
+--- tsrank.lua's session weights: the current target (no ping-pong), the party's most targeted unit, about to die, lowest
+--- health %, nearest. nil when the selector ranks none of them or another plugin's session is active: the caller's own rule.
+function targeting.ts_pick(units)
+    local tr = package.loaded["tsrank"]
+    if type(tr) ~= "table" or type(tr.pick) ~= "function" then return nil end
+    local ok, u = pcall(tr.pick, units)
+    if ok then return u end
+    return nil
+end
+
 function targeting.attacker_to_switch(player, current_guid, range)
     if not player or call(player.is_in_combat, player) ~= true then return nil end
-    local picked = targeting.lowest_health(player, targeting.combat_pack(player, range), current_guid)
+    -- 0.1.84: the Target Selector's ranking of the attackers first, the lowest remaining health without it
+    local pack = targeting.combat_pack(player, range)
+    local picked = targeting.ts_pick(pack) or targeting.lowest_health(player, pack, current_guid)
     if picked and current_guid ~= nil and call(picked.get_guid, picked) == current_guid then return nil end
     return picked
 end
