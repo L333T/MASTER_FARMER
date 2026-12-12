@@ -195,6 +195,14 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.70 (Polestar Questing 0.1.88) (2026-12-12, user: "Check the new logs and fix any issues"; overnight logs 12-11 22:15 - 12-12 06:03 of three Mages):
+--   3 deaths on one guide step within 45 min skip it once alive (stepdeaths.lua; 53 deaths on one Stranglethorn step), never a
+--   level step; with Eat / Drink off the bot stands until health and mana come back (healing.regen_hold; it pulled at HP 53
+--   MP 29 the second it revived - 73 deaths); the Cozy Sleeping Bag aura alone counts as a member resting for 240 s (leader and
+--   follower waited for each other 18 min); a steep plan with no other route is walked when its spans are short ramps (the
+--   Nijel's Point turn-in was skipped); the walk-to-object stall clock restarts after a fight or death; a use refused for a
+--   missing reagent waits while the step's other goals run; walking to a vendor is not "stuck at an NPC".
+--   test_polestar_log_fixes_0188.lua. Untested in game.
 -- 0.2.69 (Polestar Questing 0.1.87) (2026-12-11, user: "Check Logs, polestar_party Follower not pathing to Leader using the fastest methods, Quests not
 --   being accepted by follower from leader correctly, ... Interacting with quest objects on the ground correctly"; Party 0.2.67
 --   logs of two Mages, Badlands 20:46 / 21:32): a quest panel this client did not open (no interact / object / item use for 12 s,
@@ -307,6 +315,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.69",
+    version = "0.2.70",
     folder = "Polestar_Party",
 }

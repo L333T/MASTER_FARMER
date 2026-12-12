@@ -194,6 +194,20 @@ local function item_goal(player, goal, label, wps)
         guide.hold_goal(guide.step_num(), goal.index, "item used, the step still open")
         return false
     end
+    -- 0.1.88 / Party 0.2.70 (log 2026-12-12 05:34: the Divining Scroll used 3 times, "Missing reagent: Intact Elemental Bracer"
+    -- each time): a use the game refused for a missing reagent holds the goal (the step's other goals - collecting the reagent -
+    -- are worked) until those are done or TK.REAGENT_WAIT s passed (TK.reagent_tick); it does not count as a use.
+    TK.reagent = TK.reagent or {}
+    local rw = TK.reagent[uk]
+    if rw and rw.sent and events and type(events.since) == "function" and events.since("reagent_err_at", rw.sent) then
+        TK.reagent[uk] = { until_t = izi.now() + TK.REAGENT_WAIT, index = goal.index, ctx = guide.context_key(),
+            others = TK.open_others(goal.index) }
+        TK.use_n[uk] = math.max(0, (TK.use_n[uk] or 1) - 1)
+        trail("quest", "%s: item %s refused - a reagent is missing; the step's other goals first (%d s at most)", tostring(label),
+            tostring(entry.item_id), TK.REAGENT_WAIT)
+        guide.hold_goal(guide.step_num(), goal.index, "a reagent for its item is missing")
+        return false
+    end
     local cooling = TK.item_cooling(goal, id, label)
     if cooling ~= nil then return cooling end
     local facts = okb and bs.facts(id)
@@ -215,6 +229,8 @@ local function item_goal(player, goal, label, wps)
             return false
         end
         TK.use_n[uk] = (TK.use_n[uk] or 0) + 1
+        TK.reagent = TK.reagent or {}
+        TK.reagent[uk] = { sent = now }
         if guide.use_bag_item(entry, on) then
             if site_key and origin then TK.use_location = {key = site_key, sent = now, pos = origin} end
             trail("act", "use item %s for %s (use %d)", tostring(entry.item_id), tostring(label), TK.use_n[uk])
@@ -233,6 +249,35 @@ end
 -- Pump Controls |q 9720/1" next to "use Ironvine Seeds##24355") is done with the
 -- step's use item: at the objective's waypoint (ITEM_AT) the item is used.
 TK.USE_MAX = 8
+-- 0.1.88: a goal held for a missing reagent comes back once every other goal of its step is done, or after REAGENT_WAIT s
+TK.REAGENT_WAIT = 60
+function TK.open_others(index)
+    local n, gl = 0, guide.goals()
+    for i = 1, #(gl or {}) do
+        local g = gl[i]
+        if g.index ~= index and g.is_complete ~= true
+            and not (type(guide.goal_completed) == "function" and guide.goal_completed(g)) then n = n + 1 end
+    end
+    return n
+end
+function TK.reagent_tick(now)
+    if type(TK.reagent) ~= "table" then return end
+    now = now or izi.now()
+    local ctx = guide.context_key()
+    for uk, rw in pairs(TK.reagent) do
+        if rw.until_t then
+            local release = rw.ctx ~= ctx or now >= rw.until_t
+            if not release and (rw.others or 0) > 0 then release = TK.open_others(rw.index) == 0 end
+            if release then
+                TK.reagent[uk] = nil
+                if rw.ctx == ctx then
+                    guide.release_goal(rw.index)
+                    trail("quest", "goal %s held for a missing reagent is worked again", tostring(rw.index))
+                end
+            end
+        end
+    end
+end
 function TK.step_use(player, goal, label)
     -- only when the last scan found no mob for this objective
     if TK.kill_none ~= (guide.goal_key and guide.goal_key(goal) or (tostring(guide.step_num()) .. "|" .. tostring(goal.index))) then return false end
@@ -291,6 +336,10 @@ local OX = { FAR = 20, CLOSER_STALL = 6.0, SIT_NEAR = 4.0, SIT_WAIT = 5.0, SIT_T
 -- OX.FAR_STALL s (21:31: Storage Chest skipped from 36.8 yd after 0 uses while the trainer module held the character).
 OX.LOOT_WAIT = 3.0
 OX.FAR_STALL = 20.0
+-- 0.1.88 / Party 0.2.70 (log 2026-12-12 02:08: Stolen Shipment "no closer than 4.6 yd in 6 s" right after a 10 s fight, and
+-- "skipped after 0 uses (37.9 yd)" the moment a resurrect rest ended): the stall clock ran while the bot fought, rested or lay
+-- dead. A close-in that was not asked for OX.GAP s (the goal paused) starts its clock - and its give-up - afresh.
+OX.GAP = 3.0
 
 -- 2.296.0: "SIT NEAR THE CAMPFIRE" (The Great Outdoors): an emote objective,
 -- not a click - the bot used the campfire 4 times a minute for 35 minutes.
@@ -326,8 +375,12 @@ end
 --- Walk to within `arrive` of `pos`, unless that has stalled (OX.CLOSER_STALL).
 --- true while walking; false once there or given up.
 function OX.close_in(obj, odist, label, arrive)
-    if g_obj.no_closer or type(odist) ~= "number" then return false end
     local now = izi.now()
+    if g_obj.closer_seen and now - g_obj.closer_seen > OX.GAP then
+        g_obj.closer_t, g_obj.closer_best, g_obj.closer_at, g_obj.no_closer = nil, nil, nil, nil
+    end
+    g_obj.closer_seen = now
+    if g_obj.no_closer or type(odist) ~= "number" then return false end
     -- 1.2.180: farther than OX.FAR yd the walk may go round (the straight distance not
     -- shrinking): there, a character that moves is progress too
     local at = nil

@@ -280,6 +280,10 @@ function handlers.UI_ERROR_MESSAGE(args)
     if id == "ERR_LOOT_NOTSTANDING" or text:find("standing up to loot", 1, true) then
         ui.stand_err_at = ui.UI_ERROR_MESSAGE
     end
+    -- 0.1.88 / Party 0.2.70: "Missing reagent: Intact Elemental Bracer" (8 in the 2026-12-12 05:34 log) - the item goal waits
+    if id == "SPELL_FAILED_REAGENTS" or text:find("missing reagent", 1, true) then
+        ui.reagent_err_at = ui.UI_ERROR_MESSAGE
+    end
     -- 0.1.18: "A more powerful spell is already active" (917 in the 2026-12-06 13:50 log): smart.lua holds that buff
     if id == "SPELL_FAILED_AURA_BOUNCED" or text:find("more powerful spell", 1, true) then
         ui.stronger_at = ui.UI_ERROR_MESSAGE

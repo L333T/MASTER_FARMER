@@ -853,7 +853,9 @@ end
 -- 1.2.46 Short, walkable-by-mesh steep spans: run <= RAMP_RUN yd, climb grade <= RAMP_MAX (the client's ~50 deg limit),
 -- a drop of at most RAMP_DROP yd, at most RAMP_SPANS of them. Anything longer / steeper / more numerous stays a wall.
 N.RAMP_MAX, N.RAMP_RUN, N.RAMP_DROP, N.RAMP_SPANS = 1.19, 6, 3, 3
-function N.tolerable_steep(points)
+-- 0.1.88: when no via route can be planned at all (the plan is the mesh's only way, a switchback road), any number of short ramps
+N.RAMP_SPANS_ONLY = 60
+function N.tolerable_steep(points, max_spans)
     local k, spans = 1, 0
     while k < #points do
         local sub = {}
@@ -871,7 +873,7 @@ function N.tolerable_steep(points)
             return false
         end
         spans = spans + 1
-        if spans > N.RAMP_SPANS then return false end
+        if spans > (max_spans or N.RAMP_SPANS) then return false end
         k = k + e - 1
     end
     return true

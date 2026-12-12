@@ -433,6 +433,7 @@ local function in_combat(m)
 end
 
 -- ---- 0.2.45: resting members and corpses -----------------------------------------------------------------------------------
+party.BAG_REST_MAX = 240                -- 0.2.70: s the bag's Resting aura alone counts as resting
 party.REST_AURA = 1331671                -- the Cozy Sleeping Bag's Resting aura (sleepbag.lua RESTING_AURA_ID)
 local REST_NAMES = { ["Food"] = true, ["Drink"] = true, ["Refreshment"] = true, ["Food & Drink"] = true }
 
@@ -445,13 +446,22 @@ local function member_resting(m)
     -- 0.2.46 (log 2026-12-10 20:21:17-20:22:47): the bag's Resting aura stays on for its whole 180 s after the member got up
     -- (its bag rest was broken), so the other Mage stood "with the resting member" for 90 s while that member was not resting.
     -- The aura alone counts only until the member is seen moving or fighting with it; then it is ignored until it drops.
+    -- 0.2.70 (log 2026-12-11 23:05-23:23): BOTH Mages had lain in the bag, both kept its Resting aura and both stood still - the
+    -- leader "waits: follower resting", the follower stood "with the resting member", 18 minutes, neither moved so neither was
+    -- released. The aura alone now counts for party.BAG_REST_MAX s from when it was first seen on that member (a bag session
+    -- holds 180 s); eating and drinking still count for as long as they last.
     local key = m.key
     local okb, bag = pcall(au.buff_up, m.unit, { party.REST_AURA })
     if not okb then report("auras.buff_up", bag) return nil end
+    P.bag_since = P.bag_since or {}
     if bag ~= true then
-        if key ~= nil then P.bag_left[key] = nil end
+        if key ~= nil then P.bag_left[key], P.bag_since[key] = nil, nil end
     elseif key ~= nil and (ucall(m.unit, "is_moving") == true or ucall(m.unit, "is_in_combat") == true) then
         P.bag_left[key] = true
+    elseif key ~= nil then
+        local t = clock()
+        P.bag_since[key] = P.bag_since[key] or t
+        if t - P.bag_since[key] > party.BAG_REST_MAX then P.bag_left[key] = true end
     end
     local ids = {}
     local cons = mod("data/consumables")

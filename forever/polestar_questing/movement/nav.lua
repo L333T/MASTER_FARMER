@@ -1099,7 +1099,7 @@ local function pre_start(c, id, x, y, z, finished)
             if not SIDE_OFFSETS[first] then
                 R.trail("nav", "plan audit: no way around the steep span at (%.0f, %.0f): %d via routes asked out to %d yd - no plan %d, ended short %d, still steep %d",
                     mx, my, 2 * #SIDE_OFFSETS, SIDE_OFFSETS[#SIDE_OFFSETS], why_n.noplan, why_n.short, why_n.steep)
-                return after(false)
+                return after(false, why_n)
             end
             local last = first == 1 and math.min(SIDE_BATCH, #SIDE_OFFSETS) or first
             ring = last
@@ -1247,8 +1247,18 @@ local function pre_start(c, id, x, y, z, finished)
             if zoned then return request(initial) end
             if i and not st.sides_tried and not st.started then
                 st.sides_tried = true
-                return try_sides(audit, i, e, function(found)
+                return try_sides(audit, i, e, function(found, why)
                     if found == false then
+                        -- 0.1.88 (log 2026-12-11 23:34, Nijel's Point turn-in): every via route had NO plan (none short, none steep)
+                        -- - the mesh has no other way, Axiom's switchback road is the route. Its spans were each a short ramp under the
+                        -- client limit, but more than RAMP_SPANS of them, so the destination was given up and the step skipped. The
+                        -- only route is walked when each span is a short ramp, however many; Axiom's stuck handling covers a real wall.
+                        local only = type(why) == "table" and (why.noplan or 0) > 0 and (why.short or 0) == 0 and (why.steep or 0) == 0
+                        if only and N.tolerable_steep(audit, N.RAMP_SPANS_ONLY) and not st.started then
+                            stats.pre_tolerated = (stats.pre_tolerated or 0) + 1
+                            R.trail("nav", "plan audit: no other route exists round the steep span at point %d (every via route unplannable) - its spans are short ramps under the %.2f client limit, walking the plan as Axiom made it", i, N.RAMP_MAX)
+                            return launch(list)
+                        end
                         -- 1.2.46 A SHORT MESH RAMP IS NOT A WALL. Every side route crossed the same span (log 2026-11-18 09:34: rise 3.2 over
                         -- 2.8 yd, grade 1.14, 10/10 via routes still steep): it is the only way out, the navmesh calls it walkable (the
                         -- client's own limit is ~50 deg = 1.19) and the old ladder then walked only the 29 yd before it and gave the

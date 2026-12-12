@@ -3656,6 +3656,7 @@ tick_inner = function(player)
     -- complete, resting) used to come first, and the first two also released
     -- combat movement every tick - a mob could hit the bot with no answer.
     TK.drop_old_step_target(player)
+    if type(TK.reagent_tick) == "function" then TK.reagent_tick() end     -- 0.1.88: a reagent-held use goal comes back
     -- Loot a finished kill before fight_back's "combat not over" sit and
     -- before the next pull. The 00:52 log queued every corpse, then the
     -- next wolf was engaged and each corpse timed out with 0 attempts.

@@ -480,6 +480,8 @@ local function begin_death()
         if ok_dz and type(dz) == "table" and type(dz.record_death) == "function" then
             pcall(dz.record_death, killer, state.dead.died_pos)
         end
+        -- 0.1.88: deaths per guide step (stepdeaths.lua) - a step that keeps killing the player is skipped
+        pcall(function() require("stepdeaths").note_death(izi.now()) end)
     end
     state.dead.retrieve_at = 0
     state.dead.retrieve_tries = 0
@@ -515,6 +517,7 @@ local function end_death()
         pcall(rest.request_full, "resurrected")
     end
     dtrail("alive again - resting to full health and mana before questing")
+    pcall(function() require("stepdeaths").after_revive() end)      -- 0.1.88
 end
 
 --- audit M4: true while a soulstone / Reincarnation is being tried (hold the release).

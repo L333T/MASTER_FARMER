@@ -33,6 +33,7 @@ local izi = require("common/izi_sdk")
 local state = require("state")
 
 local watchdog = {}
+watchdog.NPC_MOVE = 15        -- 0.1.88: yards walked that restart the NPC clock
 
 local STUCK_AFTER = 300.0     -- 5 minutes
 local GAP_FORGIVE = 10.0      -- seconds not at an NPC before the clock resets
@@ -308,6 +309,16 @@ function watchdog.tick(player)
             since = now
         end
         last_seen = now
+        -- 0.1.88 / Party 0.2.70 (log 2026-12-11 22:41:49 and 4 more): vendor.is_busy() is true for the whole walk to the vendor -
+        -- a 1294 yd trip of 5 minutes was "stuck at an NPC", reset 3 s into the sale and walked away from. Walking is not being
+        -- stuck: every NPC_MOVE yd the player covers starts the clock again.
+        local here = safe(function() return player:get_position() end)
+        if here and type(here.x) == "number" then
+            if not watchdog.npc_anchor or (here.x - watchdog.npc_anchor.x) ^ 2 + (here.y - watchdog.npc_anchor.y) ^ 2 >= watchdog.NPC_MOVE ^ 2 then
+                watchdog.npc_anchor = { x = here.x, y = here.y }
+                since = now
+            end
+        end
         if (now - since) >= STUCK_AFTER then
             since = 0
             recover(player, now)

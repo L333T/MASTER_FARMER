@@ -108,6 +108,54 @@ local function healthstone(player)
     return false
 end
 
+-- 0.1.88 / Party 0.2.70 (log 2026-12-11 02:00:57, Eat / Drink unticked): "alive again - resting to full health and mana",
+-- then the XP grind pulled a Bluegill Raider in the same second at HP 53 MP 29 - and died, 73 deaths in the night. With Eat /
+-- Drink off nothing waited for health or mana at all. The bot now stands (no food or water used) out of combat while health is
+-- under REGEN_START_HP or mana under REGEN_START_MP - or after a resurrect - until both are back to REGEN_DONE, REGEN_MAX_S at most.
+healing.REGEN_START_HP, healing.REGEN_START_MP, healing.REGEN_DONE, healing.REGEN_MAX_S = 50, 35, 80, 120
+local regen = { on = false, t0 = 0 }
+local function htrail(fmt, ...)
+    local ok, el = pcall(require, "errorlog")
+    if ok and type(el) == "table" and type(el.trail) == "function" then pcall(el.trail, "rest", fmt, ...) end
+end
+function healing.regen_hold(player, now)
+    now = now or izi.now()
+    local hp = tonumber(safe(function() return player:get_health_percentage() end))
+    if not hp then regen.on = false return false end
+    if hp > 0 and hp <= 1.5 then hp = hp * 100 end
+    local okp, pw = pcall(require, "power")
+    if not okp then pw = nil end
+    local has_mana = type(pw) == "table" and type(pw.has_mana) == "function" and safe(function() return pw.has_mana(player) end) == true
+    local mp = has_mana and tonumber(safe(function() return pw.mana_pct(player) end)) or 100
+    local ok_t, targeting = pcall(require, "targeting")
+    if ok_t and type(targeting) == "table" and type(targeting.attackers) == "function"
+        and (tonumber(safe(function() return targeting.attackers(player) end)) or 0) > 0 then
+        regen.on = false
+        return false
+    end
+    if safe(function() return core.character.is_swimming() end) == true then regen.on = false return false end
+    local revived = type(resting.full_requested) == "function" and resting.full_requested() == true
+    if not regen.on then
+        if hp >= healing.REGEN_START_HP and mp >= healing.REGEN_START_MP and not revived then return false end
+        if hp >= healing.REGEN_DONE and mp >= healing.REGEN_DONE then return false end
+        regen.on, regen.t0 = true, now
+        htrail("Eat / Drink is off: HP %.0f MP %.0f - standing until both are back to %d (%d s at most)", hp, mp, healing.REGEN_DONE, healing.REGEN_MAX_S)
+        pcall(function() require("movement").nav_stop() end)
+    end
+    if hp >= healing.REGEN_DONE and mp >= healing.REGEN_DONE then
+        regen.on = false
+        htrail("health and mana back (HP %.0f MP %.0f) - questing again", hp, mp)
+        return false
+    end
+    if now - regen.t0 > healing.REGEN_MAX_S then
+        regen.on = false
+        htrail("waited %d s for health and mana (HP %.0f MP %.0f) - questing again", healing.REGEN_MAX_S, hp, mp)
+        return false
+    end
+    pcall(function() require("state").set_note("Rest", string.format("Eat / Drink off - waiting for health and mana  HP %.0f  MP %.0f", hp, mp)) end)
+    return true
+end
+
 function healing.tick(player)
     if not player then
         resting.clear()
@@ -165,7 +213,7 @@ function healing.tick(player)
     -- the loaded rotation decides the rest.
     if gui.is_on("eat_drink") ~= true then
         resting.clear()
-        return false
+        return healing.regen_hold(player)
     end
 
     -- Nobody may be attacking (2.102.0): until every attacker is dead there
