@@ -195,6 +195,14 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.66 (2026-12-11, user: "Implement Sylvanas API quest logic to use along side the Sylvanas Polestar addon API to use with
+--   polestar_party for auto sharing, receiving, and other needed logic"): party/quests.lua reads the live Polestar step's open
+--   goals and along goals (core.addons.polestar.get_current_step / get_along_goals) as quests.step_quests. Receiving: a shared
+--   quest panel or party-quest popup for one of my own step's quests is accepted too. Sharing: the leader pushes its step's
+--   quests first and pushes again every 30 s (3 tries per member set) while a member still lacks one. expand_quest_header(0)
+--   every 30 s so collapsed headers do not hide quests; a popup refused for a full quest log is named in the session log and
+--   the Party note. core.quests.get_reward_experience is not in the selected stub (docs/API_REQUESTS.md).
+--   test_polestar_party_quests_0266.lua. Untested in game.
 -- 0.2.65 (2026-12-11, user: "Use the following Sylvanas API to create more intelligent targeting logic" - Target Selector Override
 -- Helper):
 --   * tsrank.lua: Polestar's ONE Target Selector session (ts_override_helper:create_session - volatile, the player's saved
@@ -273,6 +281,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.65",
+    version = "0.2.66",
     folder = "Polestar_Party",
 }

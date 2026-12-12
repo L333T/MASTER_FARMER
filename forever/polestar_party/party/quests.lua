@@ -72,6 +72,21 @@
 --   true and no fresh "done"/"on" result), once per quest per member set: find the log index (get_quest_log_title), then
 --   select_quest_log_entry(index) + quest_log_push_quest(). At most one push per call and per PUSH_GAP seconds.
 --
+-- 0.2.66 (user 2026-12-11: "Implement Sylvanas API quest logic to use along side the Sylvanas Polestar addon API ... for auto
+-- sharing, receiving, and other needed logic"):
+--   * POLESTAR STEP QUESTS (quests.step_quests): the quest ids of the live Polestar step's open goals and of the along goals
+--     (core.addons.polestar.get_current_step().goals / get_along_goals(), status not "done" / "skipped" / "na", quest_id > 0),
+--     read at most every STEP_READ_GAP s. RECEIVING: an offer for one of MY step's quests is accepted too (each client runs the
+--     same guide). SHARING: the leader pushes its step's quests first, then the step_quest(), then the rest of its log.
+--   * RETRIED PUSHES: a quest is pushed to a member set again every PUSH_RETRY s, at most PUSH_TRIES times, while a member still
+--     lacks it (member_has, the in-range is_unit_on_quest included): a member who was out of range, mounted or in a dialog at the
+--     first push gets it later. Before, one push per member set, forever.
+--   * COLLAPSED HEADERS: core.quests.expand_quest_header(0) every EXPAND_GAP s from tick (the stub: get_quest_log_quest_ids and
+--     the log-index walk only see rows the quest log shows).
+--   * LOG FULL: a party-quest popup refused for a full log is written to the session log once per quest title
+--     (quests.blocked() names the last one for party.lua's note).
+--   core.quests.get_reward_experience is NOT in the selected stub (docs/API_REQUESTS.md) and is not used.
+--
 -- Targets = { quest_id, objectives = { index, ... } (the unfinished ones), by_objective = { [index] = shim record },
 --             npc_ids = {}, object_ids = {}, item_ids = {}, spawns = { { map, x, y, z, npc_id|object_id }, ... } }
 --   The id lists and spawns are the union over every unfinished objective (ids and spawns de-duplicated). Empty lists when the
@@ -84,6 +99,11 @@ local wire = require("party/wire")
 local quests = {}
 
 local PUSH_GAP = 2           -- seconds between two product-side pushes
+local PUSH_RETRY = 30        -- 0.2.66: seconds before the same quest is pushed again to a member set that still lacks it
+local PUSH_TRIES = 3         -- 0.2.66: pushes of one quest per member set
+local EXPAND_GAP = 30        -- 0.2.66: seconds between two expand_quest_header(0) calls
+local STEP_READ_GAP = 1      -- 0.2.66: seconds between two reads of the Polestar step's quests
+quests.PUSH_RETRY, quests.PUSH_TRIES, quests.EXPAND_GAP = PUSH_RETRY, PUSH_TRIES, EXPAND_GAP
 
 local opts = { product_share = false, step_quest = nil }
 local queue = {}             -- { kind = "detail"|"confirm", at, name, title, quest_id }
@@ -91,12 +111,13 @@ local stats = {}
 local reported = {}
 local window_at = nil        -- last time a push or a leader quest change was seen
 local last_sig, last_leader = nil, nil
-local pushed = {}            -- quest id -> member set signature it was pushed for
+local pushed = {}            -- quest id -> { sig = member set signature, n = pushes, at = last push } (0.2.66)
 local last_push_at = nil
+local extra = { expand_at = nil, step = nil, step_at = nil, blocked = nil, said = {} }   -- 0.2.66
 
 local function zero_stats()
     stats = { queued = 0, accepted = 0, confirmed = 0, expired = 0, ignored_other_quest = 0, ignored_unidentified = 0,
-        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0 }
+        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0 }
 end
 zero_stats()
 
@@ -394,11 +415,69 @@ local function step_quest()
     return positive_int(id)
 end
 
+-- ---- 0.2.66: the Polestar step's quests ----------------------------------------------------------------------------------
+local function trail(fmt, ...)
+    local el = package.loaded["errorlog"]
+    if type(el) == "table" and type(el.trail) == "function" then pcall(el.trail, "party", fmt, ...) end
+end
+
+local OPEN_GOAL = { active = true, pending = true }
+local function add_goals(goals, list, seen)
+    for _, g in ipairs(type(goals) == "table" and goals or {}) do
+        local id = type(g) == "table" and OPEN_GOAL[g.status] and positive_int(g.quest_id) or nil
+        if id and not seen[id] then seen[id] = true list[#list + 1] = id end
+    end
+end
+
+--- The quest ids of the live Polestar step's open goals, then of the along goals (core.addons.polestar, live stub core.lua),
+--- in guide order, de-duplicated; {} when Polestar is not loaded. Read at most every STEP_READ_GAP s.
+function quests.step_quests(now)
+    now = type(now) == "number" and now or clock()
+    if extra.step and extra.step_at and now >= extra.step_at and now - extra.step_at < STEP_READ_GAP then return extra.step end
+    local list, seen = {}, {}
+    local ps = type(core) == "table" and type(core.addons) == "table" and core.addons.polestar or nil
+    if type(ps) == "table" and type(ps.is_loaded) == "function" then
+        local okl, loaded = pcall(ps.is_loaded)
+        if not okl then report("polestar.is_loaded", loaded) end
+        if okl and loaded == true then
+            if type(ps.get_current_step) == "function" then
+                local ok, step = pcall(ps.get_current_step)
+                if not ok then report("polestar.get_current_step", step)
+                elseif type(step) == "table" then add_goals(step.goals, list, seen) end
+            end
+            if type(ps.get_along_goals) == "function" then
+                local ok, along = pcall(ps.get_along_goals)
+                if not ok then report("polestar.get_along_goals", along) else add_goals(along, list, seen) end
+            end
+        end
+    end
+    extra.step, extra.step_at = list, now
+    return list
+end
+
+local function in_list(list, id)
+    for _, v in ipairs(list or {}) do if v == id then return true end end
+    return false
+end
+
+--- Collapsed quest-log headers hide quests from the log readers: expand them all, at most every EXPAND_GAP s.
+local function ensure_expanded(now)
+    if extra.expand_at and now >= extra.expand_at and now - extra.expand_at < EXPAND_GAP then return end
+    extra.expand_at = now
+    if qcall("expand_quest_header", 0) then stats.expanded = stats.expanded + 1 end
+end
+
+--- The last quest a full log kept out: { title, at } or nil.
+function quests.blocked()
+    return extra.blocked
+end
+
 --- Is an offer for `quest_id` (nil = not identified) something to accept? true, or false with the stat to count.
 local function allowed(quest_id, leader, now)
     local usable_leader = type(leader) == "table" and leader.is_self ~= true
     if quest_id then
         if quest_id == step_quest() then return true end
+        if in_list(quests.step_quests(now), quest_id) then return true end      -- 0.2.66: my own Polestar step needs it
         if usable_leader and held_by_any(leader, quest_id) then return true end
         return false, "ignored_other_quest"
     end
@@ -424,6 +503,7 @@ end
 
 function quests.tick(now, leader)
     if type(now) ~= "number" then return nil end
+    ensure_expanded(now)                                                        -- 0.2.66
     watch_leader(now, leader)
     local i = 1
     while i <= #queue do
@@ -458,6 +538,13 @@ function quests.tick(now, leader)
                 stats.no_popup = stats.no_popup + 1
             elseif type(conf) == "table" and conf.log_full == true then
                 stats.log_full = stats.log_full + 1
+                -- 0.2.66: said once per quest title; party.lua shows quests.blocked() as its note
+                local title = tostring(conf.title ~= "" and conf.title or e.title or "?")
+                extra.blocked = { title = title, at = now }
+                if not extra.said[title] then
+                    extra.said[title] = true
+                    trail("quest log full - cannot take the party quest %s (free a slot)", title)
+                end
             else
                 local ok, why = allowed(e.quest_id, leader, now)
                 if ok then
@@ -502,20 +589,29 @@ function quests.share_tick(now, me, leader, members)
     table.sort(keys)
     local sig = table.concat(keys, ",")
     -- 0.2.39 (user: "share the quests the leader is currently using"): the quest of the live Polestar step goes first
+    -- 0.2.66: the Polestar step's open goals and the along goals first (quests.step_quests), then step_quest(), then the log
     local order, step = {}, nil
     if type(opts.step_quest) == "function" then
         local oks, q = pcall(opts.step_quest)
         if not oks then report("step_quest", q) else step = positive_int(q) end
     end
     local ids = own_ids() or {}
-    for _, id in ipairs(ids) do if id == step then order[1] = id end end
-    for _, id in ipairs(ids) do if id ~= step then order[#order + 1] = id end end
+    local mine, placed = {}, {}
+    for _, id in ipairs(ids) do mine[id] = true end
+    for _, id in ipairs(quests.step_quests(now)) do
+        if mine[id] and not placed[id] then placed[id] = true order[#order + 1] = id end
+    end
+    if step and mine[step] and not placed[step] then placed[step] = true order[#order + 1] = step end
+    for _, id in ipairs(ids) do if not placed[id] then placed[id] = true order[#order + 1] = id end end
     for _, id in ipairs(order) do
-        if pushed[id] ~= sig and not is_complete(id) then
+        local rec = pushed[id]
+        if rec and rec.sig ~= sig then rec = nil end
+        local due = rec == nil or (rec.n < PUSH_TRIES and now - rec.at >= PUSH_RETRY)
+        if due and not is_complete(id) then
             local lacking = false
             for _, m in ipairs(others) do
-                local mine = wire.result(me.key, id, m.key, now, C.RESULT_MAX_AGE)
-                if quests.member_has(m, id) ~= true and mine ~= "done" and mine ~= "on" then
+                local res = wire.result(me.key, id, m.key, now, C.RESULT_MAX_AGE)
+                if quests.member_has(m, id, now) ~= true and res ~= "done" and res ~= "on" then
                     lacking = true
                     break
                 end
@@ -523,15 +619,16 @@ function quests.share_tick(now, me, leader, members)
             if lacking then
                 local index = log_index(id)
                 if not index then
-                    pushed[id] = sig
+                    pushed[id] = { sig = sig, n = PUSH_TRIES, at = now }
                     stats.share_no_index = stats.share_no_index + 1
                 else
                     local okc = qcall("select_quest_log_entry", index)
                     local okp = okc and qcall("quest_log_push_quest")
-                    pushed[id] = sig
+                    pushed[id] = { sig = sig, n = (rec and rec.n or 0) + 1, at = now }
                     if okp then
                         last_push_at = now
                         stats.pushed = stats.pushed + 1
+                        trail("shared quest %d with the party (try %d of %d)", id, pushed[id].n, PUSH_TRIES)
                         return id
                     end
                 end
@@ -596,6 +693,7 @@ function quests.reset()
     reported = {}
     window_at, last_sig, last_leader, last_push_at = nil, nil, nil, nil
     pushed = {}
+    extra = { expand_at = nil, step = nil, step_at = nil, blocked = nil, said = {} }
     zero_stats()
 end
 

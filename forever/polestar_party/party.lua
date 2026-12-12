@@ -1510,6 +1510,11 @@ function party.tick(player)
         P.quest_at = now
         local ok, err = pcall(quests.tick, now, lead)
         if not ok then report("quests.tick", err) end
+        -- 0.2.66: a party quest a full quest log kept out is shown for 5 s (party/quests blocked)
+        local bl = type(quests.blocked) == "function" and quests.blocked() or nil
+        if type(bl) == "table" and type(bl.at) == "number" and now - bl.at < 5 then
+            set_note("Party: quest log full - cannot take " .. tostring(bl.title))
+        end
         sync_share(me, lead, members, now)
         local ok2, err2 = pcall(quests.share_tick, now, me, lead, roster.live(members, now))
         if not ok2 then report("quests.share_tick", err2) end
