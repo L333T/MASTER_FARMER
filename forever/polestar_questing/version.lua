@@ -425,6 +425,12 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.85 (2026-12-11, user: "Check the following Sylvanas API's if logic can be improved" - Health Prediction, Target Selector,
+--   Buff Manager, Spell Queue docs): targeting.is_polymorphed also reads the debuff rows (get_debuff_data counts only the
+--   player's own debuffs on an attackable unit, so a party partner's Polymorph was missed); potions/Healthstone and COND.heal
+--   (in combat) also act on adapt.health_in's forecast (health minus health_prediction:get_incoming_damage), as defensives
+--   already did. The spell queue stays off (2.312.0 crash fix); target choice already runs through the Target Selector
+--   session (tsrank.lua). test_polestar_health_pred_0185.lua. Untested in game.
 -- 0.1.84 (2026-12-11, user: "Use the following Sylvanas API to create more intelligent targeting logic" - Target Selector Override
 -- Helper):
 --   * tsrank.lua: Polestar's ONE Target Selector session (ts_override_helper:create_session - volatile, the player's saved
@@ -491,6 +497,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.84",
+    version = "0.1.85",
     folder = "Polestar_Questing",
 }

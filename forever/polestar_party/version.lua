@@ -195,6 +195,13 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.67 (Polestar Questing 0.1.85) (2026-12-11, user: "Check the following Sylvanas API's if logic can be improved" - Health Prediction, Target Selector,
+--   Buff Manager, Spell Queue docs): targeting.is_polymorphed also reads the debuff rows (get_debuff_data counts only the
+--   player's own debuffs on an attackable unit, so a party partner's Polymorph was missed); potions/Healthstone and COND.heal
+--   (in combat) also act on adapt.health_in's forecast (health minus health_prediction:get_incoming_damage), as defensives
+--   already did. Party: the leader
+--   protects the follower with the lowest FORECAST health (party/assist victim_health, 2 s ahead). The spell queue stays off (2.312.0 crash fix); target choice already runs through the Target Selector
+--   session (tsrank.lua). test_polestar_health_pred_0185.lua. Untested in game.
 -- 0.2.66 (2026-12-11, user: "Implement Sylvanas API quest logic to use along side the Sylvanas Polestar addon API to use with
 --   polestar_party for auto sharing, receiving, and other needed logic"): party/quests.lua reads the live Polestar step's open
 --   goals and along goals (core.addons.polestar.get_current_step / get_along_goals) as quests.step_quests. Receiving: a shared
@@ -281,6 +288,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.66",
+    version = "0.2.67",
     folder = "Polestar_Party",
 }

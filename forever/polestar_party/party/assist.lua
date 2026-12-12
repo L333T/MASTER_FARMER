@@ -215,6 +215,19 @@ local function health_pct(u)
     return 100
 end
 
+-- 0.2.67 (user 2026-12-11, Health Prediction docs): a follower's health VICTIM_FORECAST_S s ahead - adapt.health_in, its
+-- health minus health_prediction:get_incoming_damage - so the leader defends the follower about to take the most damage, not
+-- only the one lowest now. The lower of now and the forecast; now alone when the forecast cannot be read.
+assist.VICTIM_FORECAST_S = 2.0
+local function victim_health(u)
+    local now_pct = health_pct(u)
+    local ad = package.loaded["adapt"]
+    if type(ad) ~= "table" or type(ad.health_in) ~= "function" then return now_pct end
+    local ok, f = pcall(ad.health_in, u, assist.VICTIM_FORECAST_S)
+    if ok and type(f) == "number" and f == f and f < now_pct then return f end
+    return now_pct
+end
+
 function assist.party_focus(me, members, lead, R)
     local lim = limits(R)
     if type(me) ~= "table" or type(members) ~= "table" then return nil, 0 end
@@ -361,7 +374,7 @@ function assist.leader_choice(me, members, R)
     end
     local best, bk
     for g, f in pairs(found) do
-        local k = { health_pct(f.victim), health_pct(f.u), f.d, tostring(g) }
+        local k = { victim_health(f.victim), health_pct(f.u), f.d, tostring(g) }
         if best == nil or rank_less(k, bk) then best, bk = f.u, k end
     end
     assist.leader_choice_reason = "protect"

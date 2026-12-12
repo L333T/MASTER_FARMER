@@ -1051,12 +1051,25 @@ local hold_since = 0
 -- counted on it); once it is the last one it is fought like any other.
 -- Polymorph ranks + the Turtle / Pig variants (TBC).
 targeting.POLY_AURAS = { 118, 12824, 12825, 12826, 28271, 28272 }
+-- 0.1.85 (user 2026-12-11, buff_manager docs: "On a unit you can attack, only debuffs you cast count" for get_debuff_data):
+-- a Polymorph another player cast (the party's other Mage) is not seen by debuff_up on an enemy, so the debuff ROWS are read
+-- too (auras.debuff_rows: buff_manager get_debuff_cache, else game_object:get_debuffs), which list every caster's debuffs.
+local POLY_SET = {}
+for _, id in ipairs(targeting.POLY_AURAS) do POLY_SET[id] = true end
 function targeting.is_polymorphed(u)
     if not indexable(u) then return false end
     local ok_a, auras = pcall(require, "auras")
     if not ok_a or type(auras) ~= "table" or type(auras.debuff_up) ~= "function" then return false end
     local ok, up = pcall(auras.debuff_up, u, targeting.POLY_AURAS)
-    return ok and up == true
+    if ok and up == true then return true end
+    if type(auras.debuff_rows) ~= "function" then return false end
+    local okr, rows = pcall(auras.debuff_rows, u)
+    if not okr or type(rows) ~= "table" then return false end
+    for i = 1, #rows do
+        local r = rows[i]
+        if type(r) == "table" and POLY_SET[tonumber(r.buff_id) or 0] then return true end
+    end
+    return false
 end
 local function drop_sheep(list)
     if type(list) ~= "table" or #list < 2 then return list end

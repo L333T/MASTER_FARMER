@@ -1575,9 +1575,14 @@ function COND.heal(e)
             threshold = math.max(threshold, c.near(8) >= 2 and 65 or 50)
         end
     end
-    if c.hp() >= threshold then return false end
     if e.def.hot and c.buff(e.name) then return false end
-    return true
+    if c.hp() < threshold then return true end
+    -- 0.1.85 (user 2026-12-11, Health Prediction docs): in combat the forecast DEF.FORECAST_S s ahead
+    -- (adapt.health_in = health minus health_prediction:get_incoming_damage) also meets the threshold, as for defensives
+    if not c.in_combat() then return false end
+    local ad = mod("adapt")
+    local f = ad and type(ad.health_in) == "function" and ad.health_in(P, smart.DEF and smart.DEF.FORECAST_S or 1.5) or nil
+    return type(f) == "number" and f < threshold
 end
 
 -- MANA SHIELD (user 2026-12-05: "Mana Shield is spam casting. It should be cast when the player's health is 30% or lower, then

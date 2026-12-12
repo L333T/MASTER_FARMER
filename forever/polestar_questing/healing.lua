@@ -29,6 +29,7 @@ local gui = require("gui")
 local resting = require("resting")
 
 local healing = {}
+healing.HEAL_FORECAST_S = 1.5      -- 0.1.85: potions also on the health this many s ahead (adapt.health_in)
 
 -- REST PROBE (2.193.0): marks inside u:healing for the PERF / SPIKE lines.
 local function hprobe(tag)
@@ -136,7 +137,15 @@ function healing.tick(player)
             -- before a big hit lands, not after
             -- 2.315.0: IZI's forecast is fed by izi.on_update (no longer
             -- called) - the health now decides
-            if hp <= gui.slider("hp_pot", 35) then
+            -- 0.1.85 (user 2026-12-11, Health Prediction docs): ...or the health
+            -- HEAL_FORECAST_S s from now (adapt.health_in: health minus
+            -- health_prediction:get_incoming_damage, the defensives' forecast),
+            -- so the potion goes in before a big hit lands
+            local hp_cut = gui.slider("hp_pot", 35)
+            local okA, ad = pcall(require, "adapt")
+            local fc = okA and type(ad) == "table" and type(ad.health_in) == "function"
+                and safe(function() return ad.health_in(player, healing.HEAL_FORECAST_S) end) or nil
+            if hp <= hp_cut or (type(fc) == "number" and fc <= hp_cut) then
                 -- 2026-10-25 (items_db food_water.lua): a Healthstone first - its
                 -- cooldown is not the potions', so both can go in one fight
                 healthstone(player)
