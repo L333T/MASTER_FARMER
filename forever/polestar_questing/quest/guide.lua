@@ -1,1 +1,2895 @@
-return(function(...)local u2={"E8-&`lkd","E.rr@rRB","mR/eHWeS2K6B=";"mkc6B3C8B","m/F==";"mookUnR88bDAa1sKFAF==";"EQaB0Gm?7nS","mUHlw5kEvnhT=","miOs6R1Y+","mxWP1xWEx";"mNt0fMz==","mbBnLiz==","mFGVDoDx=";"EXU\'bRG-`:6c)hQY@4B[>J,S8Dlp=EL[>%j","mvie4YNRu","El.NWl8$","medYfl3d2fZV=","mGmT9RF==","mLlLy+QFZ","E_p\\:%pRX=@1)$f*d/R8n5ARWH3@0.N","mIhF=","m+dN+bFI=","Ekg@$[";"mdsZKKKhzAYqg3bZ0kF==";"m/4n8p4fS9sp=";"EPhsT7FA;#";"mb7Avq5z=";"E248T]5G?";"ER^`71ZL1";"mT+3guTOj8xbtd0i1";"mek4fJcsq","Esr#";"mvSU=","E@I9I:&&E^M","mbBLO2q3e","EGJe=_6V^";"ml2NlkMb=";"ElW\"]\\";"mjX6zpF==","mgA+wy6Rbv15CLEB=","E\"BcWk2fm";"mVA/jHFhLl8B3DDU=";"E<@+7t\"g$]\\eiZE2*WZ\"93hq","mKeXYo2OH","mN7qPnbYUF1D=","EeTo5RH8";"EKT`-";"mYwun0F==","mxKzX2d==";"mR/RJoJjHwCeg","E;NY1MWM","Ec4iWh","mmJq4LAEnBCn1JPHB9b/4";"EbNogS=Y2?WfZ4*\"M(91ePZfVu6%`Y!EhA";"EANd_.ou*";"EF#R!i%G<";"mpG==";"mFlPy5NC=","mlWOfWIugPNoZ";"mcG==";"EJ7L0h)^VJS/(0*tT3W\\]N:^\\\'","m7F==";"E%u:PA\"\"`o)&n;M)dB(YK,-","m8jmif7xQzpOkHG==";"EN^\"RMbd","E7d^J6go";"Ec9$HHoor";"mP8A9ctZ/","mScz+FDV/","Eh9_,b","E,L:VOVj","EAtVI.dptIE";"E3M\'+e";"ERME[rr,","mokA0iPc9hTjLBobpmd==","Ei>],jWB","EB,+tpnWR";"mwrsAbz==","E)2&?JQJm","mkmgQ";"EXUt^AQh*^H+gcjlm&.0HBYAC:u8G<UeMsHBO;QTFYp#>]9Z\"N?sfdS7iJ,Le1^:=j*#F^OVO_W)/m$T,dTtWXuoG)Q)R(@^_KP9`IB";"mQyZoUdpWRG==";"mrz==","mc40LQJx1";"Eg)Z;@$#";"moz==";"mGP3dhcsvITs/";"mFYewStU=","EP%0P1\\tXf;";"m61CeIF==";"E1WRQ","EV^kHHZ(a","E.-HsBIM";"mo1b=";"mpEoWYfG=","E5`OfRMP\"1Ql+.C[","EZf","m1KYfvWF=";"Ed:(l\\[,";"m4AmMzY09","EK,Zmt;c","m317RsBml";"mOf0DMnDN";"EB:^i";"EdfC,-)0/23=2pq+Gts","mpIzik0bhHz==","mAvaPsF==";"mAWJzZOx=";"mNhL4ixk1zopoUOI=";"E=\"";"m9BiXrnGfQF==";"ETRKBsulpJ";"EOD\'";"EUcrXmH>2ga";"EL79&0#Qd\'VNMd","E_B@U62u\\<d59","mLsYLfJ5w";"EnDF(3","Ef4a1DIB","Er>_p<8qQ\'jRTKUTA:B\\g7!2<:Z\"8cUH4r";"EDH","miAGZG2VXJtIBpX0EswKo","E<=Li%uYiBk]4","E\'j","E<:2>2T?\"f";"mJLXNshF=","EE8&q8\'dBZNBH","mzygvsG==","mnVtSuKU=","mBqFCAF==","E.:\'=;#qb+b8f";"mrpREbaxy";"mrG==";"E):c4;QZq","EammK)2s,","Et%e+\'","E@^jQ=";"EGZ=?f&na";"E+d+\'","E8DD-","EI#n,]Wg(";"EI\\LeiT0-";"m1ak8gBd=";"mTDDzHzb=","meF==";"m75e/";"m164w","mOYkT";"Efd","mZ216xz==";"E36#45";"mxPz=","E#!*AD","mXJhZ5gUdnos/jG==";"mJ9ydKBaEwAU=","E#]2?(^O;","E!s33*DV1_O/u";"EQ\'hhn";"EA\'MWo;);nDgi]","EgLcWm1$I_P)A";"E[0`_SUuq";"E>_.e","Em$";"E(7","E[1$","m6X37QxKmOWz7","Egrl4Kb7\\Wa";"E_AFh#%.p";"mFJBM2d==","EIUND\\ErG\"l\"`!&","EiCe_o>j","EiArRdF-)";"Eu*#f-oH";"E<\'k!*GNIRGI+U^oK83B*SQV:?-:*\'$*h(`qZg#>HR`(rq\'/Fb`3ct3uuE&Vus\\H/[T]\"-f:QCajlDQj\'";"EFrA$do\"D=n]8";"EU-:#\'VqV\")";"mNijJaG==";"ENC,!Q@(R&";"mFR1Vhz==","ED,lPQBq6","E+Jusu.jI^8";"mpeWCxLyxisSUlMVpFhFhPyJVLO5+4EQpUd==";"m20MMVYdT";"E^:FqZ[,","mdpnJyF==";"m+DvEKqd=";"m5+R4gmHu99z=";"m1G==","E9J28YV;TPVFgYY<";"m5YUYjmeXqcp3","E=-","m5ubmAfYy","mePoTZFI=","mPtaAhSp=";"mpjk5uRN9dOU=";"mGd==";"ESk2eu/sIUpgo";"EVR]l(";"mAtCfbxuJ";"m1GI2IBuFFVt=";"EY$B46ro\"","EeJtae%cJ";"EQ`k(9k<0@";"Eq$,$CR</","m+0O9Rd==","mrF==","mBU8cd92vrm+s","mfHyw2XIvdmzHbV5TVD2pv8xk8XOQ2G==";"En/V\\Z","EbCL";"mwF==","mmz==","ED2@N","mTiE6Tjb=","ES/:\'c\\bO\"1!W!","m4m38C4oF","m0wORWat=","mE7YikYXpwRG=";"mDz==";"Eka]D\"\"cu/.64j(";"mj5LtcSXY9ONiaF==","EuD9ZK&b","mAV+5/fps";"EH&ktuB.@0OBJ";"EIQ*Nc","m3H/E4pr9avYcULs05n04/RYD9vC=";"E:\"","m//t=";"E.\'GPh","Ed/)\'hQc)","mFd==","Euj-n$`Voq+hj`S";"ED,","mtJSzg9U=";"EW,m^";"mUda5od==","mMBdWiKsb","Elm!M<9`\"";"E]8","mr/A30tlQ7G==","mqCdyedig";"Ej0M,J^dF/";"m1jqykz==","mHlclagiV";"maUIgtMYFkF==";"mQCgEwHeH+EIH";"EO#2h0/?HHkbq$gO7gm].GK,#$IDD","EK+N9F$@M<,+eufo7hjYn9\'gkH;W?O";"m3F==";"EiTQTHBq%","m3Cw1hTD=","mPd==";"E<=d<[NTT<aa`?b1,fnbu*AT","m64YTG3FE9kFBHAwR","E\"YmjRAsq2];+j";"m+lovcRV=";"EG?o,0";"EELboN";"E>6UdKKe0";"EtP\',k","mld==";"mf6U=","mKQFPGEQJVvp=";"E:!n:l1m","mXlc7kjTat+U=","m9gAf+z==","mvPXrwc+4hqQxFkd=","EUB^*^A,","mAC4+mRXB1eGw","mDRiGyOp=";"EF&1j5V[j","m++MWXA6K4pPPLRXDrd==";"EX4<nt_D";"E&bs,3cMe";"E+8_DKD,","mO/B1dpmb","EHk";"E-U@=9nC$0pcM`c-==";"maivBs4T=";"E=#-liFqU";"EMOU(<Q?I$O)>\\:","mxTa3ESzurz==";"mTmNzGqtD","mzXqwCdFam0rZIm9PXd==";"E&.jk%`4";"Ee)cLp$HH:\'nKTuAO8fM7/mL_QYN>egAlnJ&m<\'Xp,P";"EFQVU*K.o","mu6B6fPcL23Zg","m//6LYRIE6nU=","m2gtS","EJS/1LY=?isK>)";"mpEcQg9G=";"E=)ZrB:#;=E!\"j","E[48N(\"NTfn.2>";"EQEpOD7t9AQ";"mkmDXx89DEd==";"E/?^0<LuK","mpbx4ogUCBlKfcF==","m8oy1C60RrXii";"mlC4V","mXkD0Sf+l";"mK/nHzp12";"mD6NI3aGqcod=","E;gS4T";"E!QQf","Ese";"mW3bj1DeESOb=";"mkiWulMGm";"E7jKQQ*]Q(G2;n$PT`dsg","E0\\`Zb9/0Jc=Mk3c";"EG*VZTE5";"Ei3rV","mvkrgzSsm","mt1nYyAgX","E_hUJ3@Z[";"mY7SjfcZCx9DG";"mffTkSwBp";"E$+=_iaTo","E3+`5H","mCF==","E%r","Eh-QM\\e/";"EJFX","EO2E";"EUsl\'","mKuyVQKB=";"Ecn","mV4qHvMV=";"mA64LQP8b8/EK","E$#G,A\\1/F`WB";"E$9YFFT\'Z";"mdJfvrENZ";"m4WF82QT=","m1O61mNkAvb+6E3eXOG==";"mcYp=";"E1AlutdClH2\'*f?8","E;\'[M-\\\'lU=7]!\\u\"so30$bjU-F^)*9X,L;1GZP;8jQEW3\\+gg7EFh&mL&%oD<5<LMu\\A8WF)qs8(k\'QIUkW5T=.hbBs0T","mXPA/Qn+l","myvAJ5IX+K6d=","EES@E(.&","EG97G-^8aIDO]UR)","m+xzt6z==";"EJkS0h";"mJFHCh4U=","myqH06iiP";"moDon6j8jgAPh";"Eq\\W.I","EQ,7I7PIb","Em+u8_Mc","mF3A3";"En4_C<T?;";"m6pSqQ+B=";"Eq6$-$";"E31L$;","mqdVV/d==";"mccHpsNd=","E&_7A","E,3T#","EjSQ1fc#V","ER.S5S\\f","m7gjhpd==","mWpcuyz==";"mkqE2cA0d","muG==";"mUmxA0jSF4/V=","E0R7q8YLB";"E0_<Fm","m9+8TkAy9y0kv";"mgSu25aT=","msjx=","E^PVolOd78o\"ua8","E*HlZ)l^";"mF9mFdF==";"mp5buPhG=";"mXQF=";"EOTK+__/Us^@+p0c;,Q";"m3CcQ8UoTQZD=","EtUt0TZd:";"m+n5auoDZ7dXLird=";"EaEMelrH";"mQHCulIeLkrYl0FSYnt3u";"E-&N!F";"mMxIe","mpVjFxd==";"EI=@8mG5";"EE$.)?q7`Rla,";"mUd==";"mBc/WTOes";"mLPNxOAPd8PsFOHB=";"m7qO7nlNqp6T=","mntDajG==";"En^MfSIR2";"mHIf6FA1uKG==","mz+9nyhp=","E++r\\UBq#";"m0cuOtaMZgSpJ0JT=";"Eg\"l","EprQK[_dN","mTljEtlDe";"ET?_3","E<Uf\"0uLb","E8u";"m3G==","mZ9bPGA0ZH5Ea2Oh++dK6qP5oFEjhBa+VRuJY";"EZctG_J=J`RZ$";"ES%;n<S;R";"E.SU=/9A0","mSsjt53B8";"m/8pGtTkF";"E)AaqN";"Eg\':&Q8-.!lWM";"mrLtUAGshOmBnpeb=";"E)OfW$sR\"p+","mvFHICHHK","myG==";"Eucn<!\'qK";"E2l\'PuS<","EF%<=M";"mZ1Czb9z=";"E@.!r)";"E8&/dTE5","mf87MKi6L";"ESsBILXD","EIM","ErKR^?";"EXl##6\"\"","E\'Mu`Am(tXI";"mNLyrobQ5","mq7u5Ymd=","ED9","mq2uzOoK8YWI=","m6CWznjXu","E6-WW@idW";"EVhR_Ckd","E+4sZ";"mH2CAcOz=","E@>+D:eVl.ic:";"Ec0e+_]7";"EjYoVQ\\Qm\"&pj";"m2pie6qHr/6QN";"m5QEMoGT=";"mZYCZLz==";"mjZISkKLPv3p=","Eso","miPD=";"mdxPGGrB=";"mDDbUl9fcHGx=";"mb9XqOiLtQSqJDG==","mapSDUIB1";"mhwA2y0qisVZmWzK8U7V=","mmfU=";"m22HTnkeN","m/tgIlemYy6t=","EXfBpf","Emp0D:Z4+#d,P";"mE7yr","m/xKiL2U/","mZwq6gMd=","myIBBbEQGEdcXHAqxTaozAG==";"E<`o";"Ei_g%C[\"KNYe/";"ESfMg&g87#BVY*5rNd6\"GNoXNrDAnmk0%/>","EhE4<AlJ3[V","EN\\3S5iU?";"md+5nOF==","mjSK07F==";"mhgZuu958OrO5";"mu0WOd3W4pG==","ETO]6>/uMA>j9","mofdR6p5nPAz=";"Ee_2]1eb","m+wx=";"Eu#/[Q-M#2(gK$@AB%_sp9+t>","maS2vhMtH","EYg4#4";"m+NDdRMz=","Eo=TXgND";"mPIClYVQGRXV=";"mdtGVvIGRL9u0vuKQXYJjkSBoh+hD";"mEJVQeFVIWLF=","Ed4\\mG(6.L","EF=^bc3\\qdtt@8t";"Eb$N!lXf9";"m1DbFsPNlH6U=","ml/EoKy/9yass";"Ec2<_15d\\","E&PNtq+!\\";"E>M*u&b-[","mbrpPXET0";"E","EFu\"n";"mFF==","mWGeNad==";"EfCK1D211";"m8Sga";"E[V<#a","mzAS3iajx","E>!76ee$G_Llm+9N;/","EKL^@jM@","mI3QXZoNG";"EG6rlU2(H2K5F&i%#\'\"";"E8/^CS>DiF";"E1j\"J$j$RX";"EionmR3-78sFe";"EN6R=?","EAeCfIZf";"mw61CHz==","E.f$:fCjR","E!tCdi","mKEHbuM3B","moc0ki0p=","m4Xnie5F/","mud==";"mRVBGZ74NgySzJHCe","m9AF=","E9\'sI";"Eb.f\'QEF+","E\';SgV+01H9r9","E98!";"ENC[Q-","mQoG=","m7IMk0u6Q8d==","EYQa)<+;-;$p\'*\\","micDi","mLxJgXD7n3dI=";"mEPncNTR=";"EB;!;_[GR","mKz==";"EWWp)KHQG$_","E*^";"EU@(-m8P/Id-pSS&<os","m7xAELxV=";"EHB`J,2EFp_";"myXAAqd==","matJ7LRr3YiZF","mv8qeC51aY7h3v96Fad==","mCRxDBExBSfJ09F==";"EK(%A<Zci","EkLpq6(Sb[";"ET;-i?S\"";"mnwmzs/T=";"mKz+2Wcz=";"mJXatvz==","EXfh3+Q*\"";"EQlF#\"<<5ro_X!e","mX1/bibMsNzz=";"EB7/kXj>sLiiU+ZIZF[\'gJ1;aU";"E8k\\e4If]ec";"mMjjhNnoo5fhqdQafyBPQxd==";"mDWLaQz==";"E7F(Md=*g;e*Xatup/FAGt\"","m4M6/aKXTacQSBOb1","mpJB=","mzF==","EKOj^P[t","m61G2CquHb2V59ZUFn4DcRmlAV7yGpDTRlrT+jpZ7PQNkOe3gdL+5";"E^OF8CB#g=ifki6","mo8svj8t=","Ee8)WB","ET.XLTP.C";"m/RegkJT=","EJ1BS";"meBBVvPC/Hz==";"megz4cx0j6z==";"EGo";"mceaF0QUoOuIMHG==","Ee,p?","mVfRVWC8r","mxcdA4KDrcwG=","miQYZzz==";"E1r;%?>I7d&%WL";"md1J4";"E+$VlFULjs^3CX+";"E7tC_";"E6r","E2)ZJB*=Y>)";"mlbcMfPd=";"mBQG9oTSg";"mYDkC2gG=","m1C8AZbhDbfwi";"EhP?ZkjH","mly6oTiaEVdb=","Ec:q-\'o--]+n2ltbZ7\\RAPi\"%o^]_?%TI+nU)\\n8:--","E+@?.2dFJgOr#s\'eHqg0";"E$tJ=","Es0,XJ]*;q=";"E[Nk6PZaT","m+wzHUkT=","mZuuAPG==","E$g5VR3HCSK";"mEuZqL8b=","EB<\']b%A","ENh^\"?kJW";"Em!E@5bTX","Eu%%5lsCpf4)>&&e";"Eo@\\E7\'UG";"m9g65BmIDtz==";"E_8*?","Ehdc";"mZof7OGV=","mkurMOckO","md4U5Ivs+","mk6H4pd==";"ET**H9ir","EM-<%p";"m/jdRCyFu","mjZYnpz==";"E$bNp4";"mFEJn","m8XHGQttHU1T=","mn3dXcz==","E#O_k3";"mjwVSYmd=";"msZV=","EHilB#","E@UhV2ec","mzu8NJOkbUYCBQe2w";"mSkNjpgt=";"mJbl1DA4kW0uGLKY5";"mckzdRiegkQD=","msaW8DMzF","mGIsscr0r","E3P4O65n3","Es9\"<D):p&)h$","EJk","EsfgjnU$\'r-","E98L8=Ob";"EFP^$].?/f","EfrcC^$k-","E1U+K4";"EbI\'.J&E)N";"E]6Wnf5/R";"mqDXxZwog";"E;[%-=";"mVyHy4II=";"E\'=:Un";"E/XEF85G_";"EL\'Pau-T?Cc@7+Zm.V\\";"EOSR&nM@","me5QsCed=","E[,";"me7y3ZFb7ENeyx4F=";"mBDUCOWMl0pwxLXu0NfB=","E!]s8g","mby0MG+qitRiu4z==","mFsxi";"E5H","mVd==","EeNrr<k+W!l","mrDBOsZT9","E.!drp^c";"E9<";"ES4R","EHFT#RgM5";"mDxRk","EC@IurP8","mScqhCxwR","mVoC=";"ED8uPB#4","mcPnLkd==";"mzkRyd2n+IG==";"m6ntJzd==";"Et@J%RT7ah";"EUi[e5l6r%)MVR*^";"mps54804RBiLgZmImh2dQosQe0Q6e1LjjogTC03gTQ2c9rEZer/t=","Epuq\\\\-=Hc\'","E\\u5?t`##","msnqPlz==";"E[*[cA!4.j2+4FG)(>.!T)>fU\'OXEUtB[P]a7Qta9hb5p9#L)D";"mAVo560U6";"E=!j?j\"4@..";"E)Dq==E%Q4QHk","E*a2kVZ>J;qr)GkIDr8";"mYBQu5G37+yPzjwoJmz==","EVAZ9>Z,&@;kd";"mPm6dPs0JXmeDcc4H4d==","mpTyCPpD=","mwWvkEJiNwWz=","mHeY23i9Ulpb=";"mjXwbnNfkylG=","muD9uZlV=","EQiC2WH4","mDAlUod==","mA5haRab=","Eo;(n/";"E:[b$Sqo";"mZuOzJZF=";"mDhmsI8U=";"E$E1:bANQ^u/ZLMO2%V";"EXZUA","E>\\[rRuqs+";"E:Ju7j","mcmp=";"mh+jwUqF=";"Ee3S\"","mkPcGs+/U","E@osNbDB\"";"Er@9o+";"E\"FZ/,6*;*";"E\'+mu/SG\\";"mKAsN+JCvLL9wiz==","EI>[","E+%R+4d8","E#B@FDJU?7Q";"E`utQ%mu\"t";"mwbJU4BJV","mdDg3QLx=";"E[3%#7\'QAQj1>lE92lVmoTbLc:";"EdHek$:/P<";"EbO3@F9\"";"m0HkoT7J9tAfxFo7O0Ejn6CprvswOp3gi6YTttpM6A9tq16kxiHsqY+KgyybliFkPt8FNHIW2Gf2YWJvxiTA5vymBy04T5xLMXlpsssIPZKwUCGRwGV+I","E=Imr,iC_";"Ei$QX0";"mFjLVCtgC";"EnksRp*&","E[&\"+2+YfD[BJ";"ErT!J;a4VOCn_A8(:ED4$aq)JY3]ZeAr(bX:;5*V@3J<W=F,\\4lLIm$V<Iq%:Wf.","EPYMYBeR/","mdet5iyR=","E$hX0rFe","EU_=fGBlCOSn#c";"EQ@%K)Pl2\\_#`3","EV:[&o%bP9";"mEF==","E!u`P/:g^//B@6]","EgA=O&kMo5\\\'-lf","mB5ZVHC4Ym51V7N83xO3w3qJNJdp9QCLVpb56hPCC8lLTNDuA/NtXw4IlKQEGV+XI/wUgANlLPxjGxB4NK8JsyMHUtAWoHkU=","mZzYDIHwzFaXO","Eol=n19\"k","EQqPU(pM","me8lqOdsnPiF=";"EWB";"mNWTh6CSzgUGVQd==";"E!)0Ma_Bgo]8f","EN-C:(lYr>","E.sU\'$","mAfwtmFp=";"EZDUEt_5","EIj\\kE-dkq?a9","mB++IUf0o";"mdGQs";"E(,sSWN>\\,F2l:_gAVZ/SM*$GXj\'(#`fd*","mGcsJOGYF","E$1af;/\\^`4jLK271,_TU","mCabZCPG=";"m3EOuH5zGOVV=","E&@";"EcHO&rH]7f@";"mK/iNoF==","mUPAnLsqJ62T=","myCspsqiP";"mq8hkL1p1dz==","mP7+J","E^sra,&@","mCp6ZYFz=","EO7Z^<euD6","mSDjgIFlNFd==","EG+YH$Z4-aT","ETE=Aru+SlS>+6BpM=K8";"EsC>T$,\"";"Em^?J+obq","E#/5f6.%i>@NPQum^/";"mmuC=";"E10uGnIW22%eb","E>n>351(Zo","E6M*n1";"E5/@_N","EYarfDqf#k=","mwY4Fr0GwbSMxtrdZbF==","EP\'8uc;No","mU1Ku","mAuoqRF==","mv/gAyNZRx6t=","mc/93NjwixxV=";"EMMOFZ<FlRn.&","E)O2D:_o";"EOB6","E[5hY\'^c";"E(=Ba","EBTe","mdOR4Gt4o","ESir";"mJXJJ","EPF.CG";"EPHr/pfuf","EKq\\","EO-$uV","m5wA/3z==";"EsD0IO8C1u";"mdyPpTAt=","ELFKYuUE6\'o:f4\\5rGn[[","mdB47TXr/n74z","mhT3H/CfZcF==";"EA4QX>","Ef$/","mAs9Z9G==";"mK7oLPhV=","mlopikzp=";"m7QDlexYZBdB=","E[nY8[^s#=Lge";"mleG71G==";"mSk030/d=";"mXoYCX9fS","E;YbbE","Ejg+t.k@9,","m3cb7dLp=";"mdXuxJ7s5RjFoeF==";"EE]>H@","mfF==","E=-<c)";"mznhdsJEkGz==";"me6Vv+yS35JwX";"EHP_=!";"Er!HSX";"mu2unRYFQ";"mLIavSwDQccd=";"EoJXud9\"/","m9mZAGr+gWbYEuHJk";"mlXsraOLk";"ET8F^Kb\\$","E#,A$#pj","mZND=";"mIRr/pSJb6IV=","Epm8p$Njms$cd\'","m7wV=","E\\dkl``Q@";"Eqk*QuK%h2";"mgv38tz==","E@YM";"EN9\\:77s#I2@^;\"EcH*W&6+(";"E,12\\4^M[NF","m6fvvncx=";"mJkk4","ERQ`4";"mTXw4IG==","Enm27Nr<H","mNT9G9vqh8KF=";"m6z==","mpwI=";"mZBsg4Tcr";"m/Vu0qJQh","E+.mK*D.A","mId==","E-P";"E,@9Q.BJ";"mfd==";"m+IQ9Pz==","Emt9t))Nh?L*jR","mLQcfeF==";"mclUk0S5T","mIla+gWp=";"mXpPpWY1R5K+q","EXg8]JD9","E2\"B2$E#i^=HhnVC";"ELDto)","mmmRPh2NAsMV3xiFjp7B0Zmcp";"E$oh";"E=%`u\'A)f","mrOGpUyUJXlY+CF==";"mJd==","Efm]aj","E<%/HNJ\\Q";"EkPA0Y]8","mQ+AiyKGbmpFK","mJG==";"mKkzRqn9Y","m6A0ybZnd";"EUnjD)2&I&%D64&8k&7b","EIHYndu<g","E[d6iW","E&((I$-DWJ","m6NeSPd+D";"EJhGTb^bcj","mpd==";"mR4IvmcNQQl/oad==";"mLuEuZIUdKhpis3ZeYc80hRNGyk0Y4rEYr/D=","E3lkfY";"m1l07cPR=";"E]_[&/u?q0","EYfhg$`U5","m7Ao/mG==";"E:d-V\'+?5","mH4UCmkU=";"moG==";"Er`tEk6e>";"maozZvcg+jF==","mY5Z2bRvNWWp=","EQF3;\"","ED-kkr","m2KStfG==";"mWKqzrTXF","EBN<SH.N7A","EY(aj","EQ1m[1";"mDK7eUHbMPmqUGmHBlDXmEI/DeNTbgQC=","mykB2apR=","mFB38Yz==";"E%j5G8";"mtHWipHVYsj0rbJshO/z5lsPJWNV=";"E%:+/g";"mx55hA1OL+BqFjsF23d==","E\'0,IZPY","mOUM8Jlt=","m2I8GH1ds9dz=";"E)I(b(#\"_";"mQMi3Qft/CNyXyGkqrUSMzESOPz==";"EP4";"mzq3SlyVfalaYtXV8kA+e10LS8BAkVd2D5KGGcekOc9LL8+B3VLfJw68lk530RH/A+9LQdsVL3SRT0DrGRHX2UCn3";"mywBnsxUD8XG=";"Edc6]E","mLo6dcz==","E:6A.4_BHJ","EI364lW`e6JQj7Ppm\\";"mmh1Ig9YQHlF=";"mgypn";"E<oJ/&_ON(.)_Mj!";"mqxcFrz==";"m8G==","Eaj\\\\YnD3M","mnFPhf6Uo+XIJ";"msfqqPVc2X8vtx0t=","EH9#3b";"mkUabRFQoZNJlIz==";"ERkd-JDq?","E<@,eQ2^","mahrjdcfGrYC=";"EiT:%110)a/hCjUgP[K]\"!+AcT/X<J/\\;F_&R])[]`7","E;(hj^go";"EhitS6@:";"Et#e6seQNk9","mmhpWayW1E2s3Hd==","E(qiFr8I6","m0SyYvB6wHSr22d==";"E<dFNp9#W\":nl38MdNN","Er0g?(F!&","mR6N3","mBVlCmJD=","Es5";"mwwnjqppTh/CYQ/x=","E*2fc","E5tBkD","mYA+5aTeVprKcv7z=";"ErE+d\'Zr9";"mwJuVacT=";"mvcmyI3p=";"Er@MOG7on","mvy/VrrtR";"E2\'Tpk`8";"mMJ7GBG==";"EIj";"mEG3WzRniLuT=";"EuW\\*ZgDM,)";"E=[&e$`9bQB<1&5";"EFJ(6o:V1Q8OUY-7";"EhrmFih\\";"m642MToau1kz=";"med6UjiI=";"mIpPZvz==";"ET!G%C>W)o#:\"","mLqc/QcU=";"mdz9Opk6CWFV=";"m5pW4Ookf2jb/VIdLFeT=";"mYgWiHd==","EG5","mpx1ux0oIPFVX","myNAv67S5NW3tTgz=","E)04/G%S;Zm*;]","mDYnnBz==";"mqhELYkR=","E)))=[";"mmCbw5KD8Md==";"mwAedYFT=";"m32cRJF==","m9ag7Ad==";"mq7p1Kz==";"m3KYN9XV=";"E/$","ER9Mj8cee?";"EW2r,]Im#4","mHe5cLHVR4NIM","mPmm1jF==";"EB+2%LS<","maPjgnG==","m+p6Kek4q";"Et8(@fICg";"mGfuOjHVyXNnd7R8ot8/JYMp=","m+PG8","mOHB36G==";"EU$q[lJu*qcVAJ#","EkeuZW","E`(U\\hZf";"EbhK+cNbDdiso","mDJI=","EssM8D&D&,";"m6EpiYldpn2d=";"EJ8V:F\'T-";"E-%g7<","mMXvLKFCc","E=A@Ys22Ho^","ES9t-","m5HM2Zqvf","Es\'<u`";"mJPgtJVx=","mAqR3I3iQSud=","EUB";"E)_=";"mW5JUSwV=","E>M6k:1(1>W/QEtNQlb";"EAht<AdY";"E,b+7io:%","mkESWnm8E","m9hp4Mgz=","mnd==";"Esp5I/\\Gt.?:s&";"mXciPcWd=";"mAlLXLG==","E\\L3S&gacie","Et`<\"W\"43YZ2=9V","m3Ob3M1V=";"mqhTV7z==","mj6qkg9URcLPxzQRS";"mSntXVgBd","mloNf9jC=","Er59a8c:";"E\"Hgf";"myNEErF==","mqkbdKbUclSA/xlY0wD+6";"mzlCjqz==";"E_5","E)$N=Q[IiQo";"Enl(Y:hse","EeQ,[MUm?H";"mpZZJZeG=";"E`<034Y:","Euc$]f>lKbUt6-N","mcwXS3WC=","E6t;Ca)A";"mZBt2MtFF";"mYsKd","E`2h>V,P","EE`^!\"`7";"E_l#\\EX\\PoXm\\";"EW0I%","E_@\'+";"mnsq0phvdt9w9Ap6c";"E,=ckfL\\";"Eq5g4";"EK5&[L\'j";"mDJcoqVp88aI=";"ET[\'mf";"mb/sjknlblrQwg7V4fLGe5F==";"mi1VldnM7HF==","mq1xNyz==","m+qj9";"mR6jLnd==";"En:\'Yq8^4W,","Ej3?gA5d\"1$OnKRG";"EnP";"Et;BIr";"EOb";"m0G==","EN0\"QD";"EXjU+5qAco\\L*fZLX[=R","mB3MMYbZjgpF=";"mEvgauF==","m4iIVRxnnr9XC4rnf6tT=";"myOKYfy7w";"mzPRJlF==","En8Z9$)e`";"m8oCgqotVtSB=","mvofslAI=";"EeI#";"mNNlYHbFctcI=";"EFu_moT&","m4Cj9kz==","m6RU=";"E7CSU=Q%[5%","EAue@,VS[7kVnPA%;b<f0","mDhLdEbktvMhx6Bp=","EV\"F`7+.`uKfd","EfTW4e3^[","mm2wbHKUk","m30k9y+JI0SsnOr5E04R=","ECfi9OPl=[3";"mYjB=","E\\4Q";"E!tUc_al@P:UkB_";"mBmWy0fI=","mzcWd1g2q","E%#T>5cd";"E\"k4UTO/";"mkNV=","mSL7ksDR=";"ES<";"mV03L";"mPJwAODLwo9I=","ES%<","Ed^/hR";"EL_Z)!Ub\'","EjpF[oX/,)UNQ#Y!Lb65d7i\"","E8UjP5a>!\\,\'.f)!";"mY4R=","EJ8","myFzOLUM094d=","mwRNjEQt=","mRqb=";"mzsiJRa4zCz==","msOA0XAIH/AhipOPcpGY2VWiyKtunsfchxeIGRz==";"E9pW\"X,ida\\L$","E8b>$D8Hh!Dun","mmo5+JTTfjq50VSj/","mN94WqPaJ","E%^^7!i`+";"m2a7LQV2V","msjPua5QYdfmAxcOz87jST29N";"EQo<oO<c1";"mg+fFo0dam/z=";"ESiN3BCGSj)+*t<?)U3";"E5*Q1Q";"m5MUaPF==","Eu,JO1,\"";"E(54,Yr,","mKKULgz==","E>?=C:7-#","m0ucvld==","mSEksQn5nveDOF4W1";"EQ\'1f:&d?!@","mqoF=";"E>p_pW";"E)s]f*";"mDNhp";"mShfyzZT=";"mmyB=","E.^MkQ-O,\'";"E%!q","Ebem";"mKSgeLMXa3I7a";"m/vuEfCEw1Lx2Tdhd","EO[!im1Qh","E-:W_Zs#.+";"E9I2eou8^-#","mvJD=","mMmO4eqBQ","EQEjtP3Y";"mlStUA7MOEq+54iQ9mOCUNcO0s38BEd==";"E$-n8Xu+\\MsU4SBK(n2*2","E$upM8","E&W&u7[$G";"EDH`E8j(M","mWmheQLT=";"mNolOcsJWCT13HdSdu7JEw50P";"mWP9Fqg8HRpz=";"EUtZU^","mf/TJtFX1450ywsoHjaQTYZ3tf/WmbvxeRTmrnfDQq99RzdN7hdiY3zB=","Ebr`M;","mywE90BnT","mcF==","myHQTyGz=";"mPDSyJj9j3BC=","E%R.IX-\')";"E%q8Vm$:";"mF73dAgcgrjkwwTyE","msEx2uQt=";"EIl-uZ0\'sL";"EMgY!7t=2(I","EUGS[/";"m1/EK","EML\\&WfhA";"mscDrY0R=","m57LBbF==","EmbKa0&@";"msd==","mgVWecG==";"m4Ir4Uwd4/uLUgz==";"mf3EShz==","Eac&(Q)QRie=-";"E!Grh9","mBHCYgPun";"EAorRLU1c","mCCOsPXg37LV=","mPGQdlmdDDl7uPG==";"m0dGJP9R=";"muDSnyLy9I4FaTCHgYScY";"E\'dpj","EZ^qF0";"E2C951K<<23612m`9T(lR","E]4)C`:^L)HM]M-;a2B^VD\"@9m[8CQ!^_DeKNm#D<\\37dJ2Aib\"lUkMWjfHgSA&+Q-ROY;/\'a","Ek;+$mCb","m7G==","mbkR=";"Ed%hV6\\u","mRskvEHG=";"ELl)aj.D7.$D*C*1G(%";"Eabm@/e/";"E!g7GF";"mvd==";"E-a\"Bg,P","E3c)ur6E:/s*GeA";"Eg1E;<";"EA.!l0","mEz==";"Ebu4[t<\"";"myBxez7lQy8B=","ES`4nS1/","En.)&GqTo0/fd";"mm87si0Aw27IRvcWr2MLBz2+dB4jVwjGGAbgBuoS+ihGEvFXtLp8yhhLC3TWtM1P55y3Q";"EWsdRSjZs","m42ahICd=","ESu3iuWr+","E\'uW6i";"Eo/hM\'uS";"E\\sFmqkE6?eW#5\"l6-\"";"mSDVL+981MkvUB8DGeq8aTd==","mwg3IwaDTHYHK";"E#m,la`2&Wm]7","myPr8ndI=";"mz0mjkroc4IanssbEdG==";"mRF==";"EI(KdB1?f","m51Jrwm1NIF==","mL4lBUqwV","my44kU+8jMRFm/II=";"mOR6c1d==","mSxZGuUta","mc+sMHBU=";"E;pY3Ukd";"mdr2jszR=";"E:0;@(&@","mW28WzeAuuk5ukDZQINd=","ErH";"mAP8ou7ps";"EV_O","mk4RlMTYmFlAxNnpBwvlq+g0+";"E%is[)jVoD%SsO";"mvuyCHNZc/dB=","mhrtwMhx=","E5C^Pf","EaYnT\":\"","EsR0@","EPk";"EQj:H%^K-","EZ;DFWj##","E];N\"O&iV","Ea:me\'-XH]%L[Jb","m86ggPkR=","mQcIsMMCy","E@b(2hPg^nj";"mw0Md","m9YfeRzm7","E>!DuOc:";"mfz==","E;`BcNgXld","E.5+gK";"E)R^","mxwyey0lzI4xN5ays16z1AFvsHzXKD6JSIRPILeTHAsd/3hB8Jd3wDg3BUbRz2/BFQ6IKtCEG","mlAkmebSJv+A+H0i4UF==";"E-&7L","EfB3uB";"m13XB51R=";"mwG==","mHmt=";"EB3:h1Ip_=N";"mvFB=";"miF==";"mWz==";"mgKwyGF==","m6d==";"m+RngYMW0zov6+ZPW1JdP5oxp";"E`FCTM";"Erd(3YR_d","mnf2jgqZL","m6QcQhus5a+6dP8oFhgt=";"m5Hy01d==";"E,2qBmL0?YL!m","mvaBglF==";"myfeJyz==";"mdOoX";"EWR89<";"ms9ZAenF=";"E<9taZ7:3f[RR,;P\'@7qO*6#]1";"Ej36$/<0o","mrSesgpMw";"m99uDc+GpTQT=","E8/LL@Fe","mBZWM0qXf";"EN4o=?IiO-7YBi-";"E_f#kpt\"","m4fcc6Ap2d10GKbterkUSjXD=";"mRN8dWU25RNGFKsU=";"mPWVxB9t=";"E%YZ","mfG==";"EcQZVC:-","ECnVtu+_pl]NadkJt5DDjq:%","mei7dc6jfg3/saG==","msnoOLRYM";"mPEzckELsNejx95U=","mPYHbasteBpie";"EMSXT:P?[","maWEvrIb=";"mXamOvKudfFC=";"mkd+0+D5y","E\"8;\"D-/J";"EWr%QHJ:`llNo7","mcq+kQKd=","E)pK<\'Q7>";"Eq44";"mU3ODKF==";"mzRX5dyCOF67pwV8FKHb=";"mpz==","ERgAI";"mkHxf","m/Ns8ZbB=";"EMASO$5G,m&j6\'e";"mjG==";"Eq$JbuXD","mb4KI/if6";"E1k:_%.)E(\"_o","mF5nxl+UA";"E@D*SS","ELa3-hsEB9[2^";"mbd==";"mAaSFiN3a";"mcphDrF==";"Ea8+l-@Kf2;b`Gi";"mIJFLljJz","mA9/JN7m+","E_02YgGql\"uP-\\am0ef7OA:D<\"H^E)";"Ea_9\"UN:7Dp_BJRLqdCGk/e2";"mjT6YHD2mo66ryGd=","Ef]cDuPF#:X2#7Y#=S$)mD-A3Zf97a4[^Tp7cBJVV\\dt[6S%QgimgGa!Lc#a\'b]fsUR$EdZH5R4q\'f\\7=Of$$)pmcD$W^bdt","EK]\'?d7f","mIup6efb=";"md1QY8iI=";"Ehrj\\(n*O+h,I<EOkn","E8&P.2_6#RI","E%F7b1S\"","mSZwxG6kn";"mnBsxoNXhGqlU","E%+55","Ep)[tPot+cLdk","mzvqABt/6QsgRNeI=","EJrcB,";"mACY2ZVFz","mxCUu4RvcxRHB/DG=";"E#cDT7EOdjW","m1JbDCKJfWqQ/";"EA2C";"mbU+oGBIHMHJq","mWBhswVV=";"m6soSIzxzMbsGSVN0","E**.4G","EgVnEUh+&d[L\\";"modLnp5R=","E@/.C>!/","ECQs`s\")]Pdm-</","mGSx=";"mbyppKORsf3f3B/z=","m8URpFi4VGlw4","EegB.k6EH","mP7nChd==";"EFfeH","mOIzIv2j9","Ek@\\d";"EeKOM1";"m5eFg0/6su9z=","E![5-A)G[Ck2r*";"EP9Mk]";"mL7CoYd==";"EQG$,";"EeL?N\'hlD","EJG`5r";"mtNOGs1ro";"muVnS4d==";"mkZ626CCx4Td=","E@n";"m0Ew4g6XL";"E%Ps;CEe";"EPuT[","E!m","ErsLWf:<[>Vkd";"my9B/b6LazcC=","EPRDI?`?)D99_Cos","mx9aOEJSyHG==";"EP&B";"EYg9g>-(","mgieB";"mVG==";"m8caq8Bp=","m0vCh5ZF=";"E>eG)VAk2Np&G=";"E\'O,su";"E]_G]^d4";"E,]56kJY","E2fQ@pcl3","m2ncKV2T=","EnN>\"J5^5","mYqnin7Dm";"E@7P+(";"mn/LRc3B=","E6]R[n,Gd","EX99;)";"m7jB=","E)#`%F#\'R6g","E$3tV`j3__E%p%","mz294xKx=","EJ%IB4LK*%@)SS_1P(`","me0x=","mxwZpF0G=","mr2gEFCzi9G==";"EH8","E14&(!-P";"EfTj:T_8T","mftNUaG==","EcujQdgJ[A>gP!tD","mqon7zR0AHqz=","mWrX5CG==";"mrWdFJiB=","ErBW!X+2_","mA/6mS1Fx0xX2rwl4hUfAgz==","m3b2NkAkd","mZPOKFR9gz8b=";"EXe-bmKSfc-","ECc";"ms5VcOpN9lnpKgtYvxYWLAM9b";"m+0cV+d==";"E,!,.0Tl+";"mAin9YIs6iF==","Eq\"SOYUgX";"Eo=ecoH0pk1rR8l:mE]>","mTvX2I+oqpCSC","E8J-]Q8j\"Afs*TE`R!<";"mJF==";"mEl0iy6hR","m0Plg91C=","E>QE-","mFu5DqqC=","EH#jq]LHp78\\f";"Eu1afT>/K";"mtgpq2Ac3";"E3eNgZN2[qc";"mmLTm09b=";"Ee%.U7JZ:]mO_U(iUOc^r_5";"E[9gH2","mAij0T6G=";"E7&#t[`8/BB","m0eNsvrlu1ObvGSHHB7p=";"mvSmiuMEcDmbB6NZcCS2drF==";"E5`\\>[:A*7qK1=!`8tt24Z/?";"E`=U\"238","mSvHjwG==";"mu6fn/+Wge4t=","Ecd","Et\"","mAX1Z8z==";"mjH15hq2+kPREcF==";"mn9b=";"EAjl[2\"YrPb","mGeoJl+d=","mihBUzDiQ7E4c55BoBstBlmG7ZOG5xVZSYprHAmbmi6ZO/4rdz126qeV=","mu4druckP";"mj3WpsXi9kG==";"mO0EVzmv/mJBv","E>(\'B(h\\","E==","mxz==";"EhJlBf\\f","msG==";"mASb=","Eqpn\"\'8-K%OYn","mOmFxlyR=","mr2z=";"EmY7q$E?c","Em@j9XqZ`O=]=,.5jof";"mf6T6XiFOHuOl";"mDTMPqNI=";"m0lZF2F==","E-XX%&jD$";"mXoudRfvr";"E7RRS","EC!.RAC&&h?";"mvpe0isWWaG==","meAWwmoanx0I=";"EBJ";"E<atedfd";"Eks!/BZb.";"msOvw","mhU/tpBLoFbiv9F==";"EQ;IFr))[Ug5+1gCqD";"E*H[l>nZECFj*#";"mBd==","EA#s+XR%u>hidq@a#C)[Js5\"6FJ0YS5hK";"miWnh25D=","Eq<=W3tuC","m0JW0YzdKbmMa";"E]=B(c<A2","E/(cNp@S","mD6zEoF==";"mfxJamvDn";"E)c%Yhr5Ya_","muz==";"EUYC;pRfU","Eb_3Rcpj","mEP7xUKC=";"EA,Q)N","mI4VaYG==","EA0%qkF1K","E9boN!>RN\'A";"m8uZ/nxeT";"mK+wsqXMc","EUXJR3K$T";"E]TdhZcWGU6Hk","EmJ3)fV`M","mP9fjm+b2KORV+G==","mfcZ3ctz=";"E^j!U#pmkaJK&Mh","msbBedzB=";"Ee:8M+","Epb[QB","EItDQ";"mFWd=";"mvz1U","mTHXRBUb=";"mKvCrMUV=","mrLgjdZhsOd==","EE,NJ$gOf6";"m9SjTc++D","EbOh1A[t";"m4ySOQKF=","E\\u";"E9-";"E%nL3rMtQ","myPSQgG==";"mcLdt","Eo,";"ED*#Ac";"E%!^q=&%\\\",sTO$";"E`5kXlp![","E`:KUQjdIn+uS","EG\"Nal%@PEu(8";"EpI*QKgdLZn]nQNRS\\Z";"mSWOx";"Er-)^\"tYjfkg5","mc2m5yCqcOw1iwysOhF==";"EY7a!<nq;ZTKL>&";"E!am``";"EArf^[]YBH[Se#q","E\\HMGj";"mEmgtKM/3lHd8","mQSvi","mWs0M5A2sTyD2","EAs\\_=X!!X8HY","mmhU8X3F=","EKk-=tin,","EjWKt","m9F==";"EV$8@e`Y","mrHpR+7Ab";"E*AEtbCb";"E16^`c","mZF1oYd==","ErZ]>+O;D3C-s:";"mWFJKYkBFFblxdujXFWd=";"mzW8Yv5U=","m4MWUJc53k0R=";"mvTxaOWC=","EITGt_R_;CH","E3+lUXdQkX=";"Enmkr";"EK%Gkp","EuNOT^kn","mdJipbi5f","E#Da/#e&\\";"mCEqCXTi6BOB=","moPqjdMwOMqtF";"EsQG>X";"E][eZ_p(3Q/";"m0Z8ri1b=","mAMx6KexK","mPDy6xd==","msXZRc7ssfgxQsh4CQhdezsMGZVHLTVK131pDRLvX+lVfCwfgWxwm66R=","mmBfz";"mnvyOEd==";"mJ19spcDduz==","mViJyrbXC";"EXL<QqN$c";"EeQ#]^P4","m+kRSpC4+hG==";"mRDNPgXB=","E,%-BNrpk","mqwTO0AD=","mI1lT2cb=";"mWUl868B=";"EV`e@j8q^";"E-amn/R[2/","mHFAHwqObsF==";"mXMlhFF==","E=(B[R";"E[/T7]1/>i:HEZ.h/3M","EZt=u(cnMk","EQ1)RD><fpj/tI[";"EF5","E9LK\\)cAH/";"E-B;(4(Y","ElMrT";"EXRI9";"Ed\\F\"go,";"mjay6dwx=","mm0CG7KSC","Edoh";"m8Q/1fvB=","EAe^qt+T`.s:;R";"muh/40FT=","EJDE)S+6*+^","mfAiit8cVKzYyJkv5";"E)FAL>tu*_Ghpsh>2V[8$7,O";"Ekgr";"E\'^T7N";"mOQtDw4T=";"mZJrINF==","EE+4@3#+C6><nSC";"E,JE(rkd";"E=<";"mhQ/9dCMN";"muTVlhGgr","mLK/VJ0Xd","mAxgU1sDo";"Eb&46?","myY8qKCNC";"mkmbR23qKzz==","Ej\\H$?e\"=","mlgXKuF==";"mvtf3yOF=";"E5f2Y5s-Qo&","ER;oUVkfJ*g-P";"EI0P=\"";"ma6IzrG==";"E9>2Q\'91cYp0t/P]2KB","mJbKoELGKq8t=";"E[\'#_BV6kDQa,","mzqc14NB=";"mukJsnfG=";"EGe","Ei7:<1*dC@","mJiRrvhd=";"EbRY/K74FdE&b";"ES8oR","mGw8KciKb1AIzrJR=";"Ea&ZW(rdT/&g]Zl\'g^QHhC<s","EoT:_";"m8fuM18Se";"Eu#A5uVD6f\"I#VR";"E7Q;d$.No";"m3JITAq9ggCIMj/FD","muW/W0mn2","EC4h5ZAqWK,F0(ioZ\\";"mK4qOHV99";"EWWKFD";"m6KdSx2F=";"Es1\\<a=-";"E*&";"Er9","mw2q7DF==","Emt!_F";"mR4o5TWOE8tznU6wv","mFHRotd==";"mDgvrNBGsqgYJ";"E`i-N_+_G","mUQIEmG==";"mKrgP5jYhsl0TM8hvgoQQJQpuopQydx0Ry4uRoF==","E!bL$f";"m/o6Jt5V=","mgz==","mPTjn2EX5";"mXd==","EkEZ?@QDf";"E-EBNgQG?AK";"E%I,c>@2nVd";"mxc//Q8gP7lnW";"E1ofS\\2&","EPK:YC";"mcd==","mcSVgmz==";"mhUB=";"mS/CWthx=","EA&cBn9d.sX","E\\^Vg#5*i:";"mfplshqt=","EXb_oc\\f";"EdF\\*(E5";"m8cfE4Jiqg1DjLtBD3eQJ7k6fuNSla81mKehKu0SWS9JrHUuwnj9Pp1Nq5n2ZgLrd";"Esp1XU1m";"m+p+/6GD=","Ej_k2N","mlpagEUF=";"E1bB?:P2eOd","mJ5tvxOC=","mbG==";"maG9YerPS","EFe","E\'[B-RO?K(-";"mOKPVqlht","mN+1KZ9qZH2z=";"E3)B#.UbW";"Ede1Jr7JQA!N2_hVl+o","E3TuQL";"mHchyEZ4oPXzdAoho","E6f%c$=n+Q%5D\\Vr\':f2WB1%E>gP2=Y";"ErKI(U";"EE):RMR;X%MCb";"m864zoIdl+QI=";"m3toT5F==";"E&Mff#&ZkJU";"EbIR\'(kn","mJqTfAz==","E:DR]ku<g","E,d<u.nAg/3[8%N","Ekb!WG$VIU`","E`MEPQ5sK>t";"mMd==","EY;.]<P-X<ML$","mt/jcwG==","mxJOd9VI=";"mmW+0pJzMJoF=","E9CWB4`V-QB";"Eu%sqHcXC)8","mnIFL+STO","mw/2V1F==";"m+F==";"muqbiMhDZ","E>QS09!#p","EMRGq.$W:cTP?/e","mygaNfOE6UDCitM8D0UGh","EZq,TL";"E#&Xfr";"EAt382rX5F";"Ed=Pj7Z3)U-";"mFgdADFx=";"EFTR:c2^","Edk","E<s:\'32&";"EUf_g`t4f):Hk","mY1qTxMT=","Ep4\'Ui","E$#","m/G==","mg+IslF==","Ee2#3;A=\"5DRj","mLdLglDmw4R7Y6z==","mjcxWxKQKwz==","E`2ft5S\"","mgt7EKnEY";"m46Lb/s91","mYFjOZbz=","ElQ&ki9q=0A&$C";"mJw4GR8uO6ucI";"m+HC=";"EocBMY","m+q1Rmd==";"E^$p)","m7ypZ4z==";"mON2QYTpG";"mMuuqK5yx6Jx=","E7J)..i]-R";"mUZLLxev3L8PSuLxLjRpEo56c";"m94+h214/";"E6,,5Qo41u(","EY&#ir[Knr4d4","mYBZW7d==";"mtAYJLMls","Ed\'-)hSn9";"E+n","E=\\Zql_M8";"E%8D&t","ESXP";"mbf5mEF==";"E!9J3UH.P";"Ea,bc18c)J";"mDDfa5yd=";"EGbY+";"mX6d=";"Ee5*KhKf";"EE5";"myzIXAwQLzG==";"ElYE3uLf";"ma1Sa";"m4T4VpF==";"m2jihSIgL","mNZO1UHQoZbzW";"EukiTi=<","EH`F?Q+@MGh","mRCYP/9rXXqsXvnhlwlNT";"EjK*";"E7:8Z.","mtOboMkI=","Er;S&Di%=%";"ENQ*5Wr/r*D9\"";"mq5Wko1f9gObz+qCPaBdM";"EYsB3`DsV";"E\\e<a-","mtSnYd0Tw","E>1Z7EI[b";"mt4IfAgPrhCjG";"EoH";"E`4$[Lb`I";"EbDmhM;tVW9`ST,RT%E*KSbQM)<.S","m+5uTyF==";"E\'a";"ENA!jh","mNg46PadM";"ER@]ZsjH","mF7LDvEI=","mI8N3eJ28";"E5M?F(t?EbdsM5<##,T";"m1CG4uF==","mReN2ZFywR9U=","mgMHRDz==","mGS1ZsPRLlib=";"EBk/RV/WhDsC.eT","EHGZj","m56GfSaR=","Ep(=E<p>E";"mcMf2bF==";"E/\\#ZU","mYrGnzsNm","mL9ff9gSgYcUZ/KUcgPx=","m8Sz0jMiPNYb5","ESj@*/Y=WeF3aROP$?UPceTCHIgtK_H\"X\\L(8jYcJ>KQ(cshhs(l\"U%,i\'#-rnD1]l)X2Z3DDA<dFOldU\">)s\"S+;!*q-PRQ25e4&W?P$c%lU%";"mLggVIz==","mswnddEok";"mdh9VDFle+ZV=","mw6Xf0wSnLqWviqV=";"E9GuM!kd";"EnSUC0","mVno9fwOb0CpjlG==","E]\\C@pn\"";"E_o";"mURx=";"EgFu@:+:";"ETWVd8$m=","E^74!;";"m2mK/Q4B=","myiNhMfH98G==","mF+W0NCF=","mNEk4dmSw6BpooG==";"m6X9I6RrdYrV=";"mhtxv5lPevd==";"EHZMWI`8","Eq^c.;_kFE","mg9pZ4F==","myelISwER";"EJrM`8]nWjTc5(,9)\'m","mNEkIjS6/";"E<dTNsla\"/f";"EW2<YA(!\\";"mMqBn/FV=","mqYgynG==";"E3oG=","mOEAnKCTeB+6OrYao6qCZ";"m2qDOBSqXBExYYuhJrIpSL/AiVG==";"E=72\\27u";"mYZvuXG==";"E,\"","mnIFtWWG=","m1BpTmdzUmd==","E:EN*L";"mBZAfi107";"mSRLIZFp=","meJgSoj16","E,=DB-PB^+,","EJh:=)QtJE","E<77.`kDV";"EU\"r2[Fggp4;b4","Ep^VCc","E[*;Sj";"Er=cI:<Tk";"mSqy+","mw6XHiZS7ld==","mCUoR4aR6Aq4uN8Ur17U=","mbz==";"m1R9s4z==";"m20wqLXLm5d==";"En\'*TA3Y";"Ehhrj\'d4";"mEfqQZEGENRT=","E[D3DT5&O5","EqsT`cB@4Q";"ES?H1B";"E:i%lr[t","Ef0Cq:6/J])O/";"m+S0jcpPdEd==";"mUBq2AFUg5zT=","m2VsR9qi2";"EmD`XSQ:C";"E08B@8S(QuF","mY1porqHUhz==","Eiu-]lPk";"my0MnV6z=";"m9LDDGdt=","E)Mn+Tgo";"E\'?PlmT^";"Ep7b9Ua:;!B","ELs\\V`e-Iu-Ij";"E\"@[23f3p";"mNXff2llv";"E\\m?i","ED*prd\"f\'AoB,";"m1SDqjct=";"Et0sbV1%JH\'","mMDH7fd==","mxG==","mBtssRF==","m1F==";"EqD";"mtZYunY9n";"E\\3\"m`";"m6k1e3jFM682H","mGsSRcdG=";"E\"J[><Z+q","mpg+6jKGoYDCb","mNjQADESxPdG=";"E#Wr(&#8","EpC.ggcH96";"mu6oCjXG=","m3B+3loO5","E%WuMGZK0=","mFOgUAhL0f3z=","E\\RSJrVB";"EP+*)WRcbUn";"mqQVT","E]=%?7ND";"m2NiL3F==","mjHNGp7T=";"E_M!B2","EpBUdba6J";"Eo/:,`9[4lo2Uk5","mfXr6y2Lc","E*<0[d%[";"EWYc+","msRXZpjaRaOnLAiuk7nJqIsgm5cch4n8OQd==";"E#\'\\K`";"mMKoHdXZA","mn+R/yju+/kM3dU5wHRytYTRtDGyPIb+TlX2JupIqXc99vrBb0KV4mSG=";"mtK08Y8kLoF==";"mRaexhIrU","mfLlMFwD=";"mtK5cfRp=";"mtRXNIz==","mN8o1LdirM5Uz","EKTlue2iE";"Ep=VBPSi*MH";"E_p:IS#Y<";"mGkU=";"EjM(L9";"E<(>J+A\\>";"myJ0qIU6jdld=","mmbG7bNLd53USsG==";"EVD)1F+Vn<";"mLhZtnwd=";"mVMPr7Y48","mMjQsbId=";"mKSGQfx9y";"E-f!bf","mJaHIn2AVvdkDIqaa0Fj8","m42HA/XjLntlGDvI=","E<uI(bKf","m4xO2zjd=";"mP5OH";"ErUNTR";"m0FuacGkU6MJLPF==";"E\'@Pfq8,8a\\","mZgXcz+F=","EL;^\"","E8p\\&Yn6I";"m2RZWyUUO","E\\7J";"Ei8o\"[O85";"mzL0z0Wio";"mcTpd2G==","E1X@p6ZWI/[*U;Nt/B!*%7k3CM,/$)lLI.","m0PpNpG==","mQJv8W5fGGWcB0az=","E5,";"E;dXLs","mOz==";"m0NY2mR/JGAt=","E,sb4","mqpzMBE0y";"myF/3tLV=","me7XvxeUG4WPLxOMs/XZP2RI=","E-0&=\'";"E9bYu^","E$\'Il#T-$","mOiI=","mkL4SEHt=","mICKO1fp=";"mCyA6Zd==","mbLQL7PI=","EU3RDEi&","EIB","E(c!@=<a\'";"mwWNMUkace0D=","E,/8";"mKsRt";"mwR/YIa64k1j7acB7Ed==";"E_pTmq","m/+O/CGF=";"EMZ-=n(Y";"mVXesj5T=";"mJsQo5/75mz==","E=S_7O";"mfSpY","mohfVKz==";"EDs0A;>B","mb3dQ5Tx1";"EMCimS)@$p8","EL3%UJ`o/","E8<[8["}for Q,F in ipairs({{2471848670%(13216456-(-823374))+-838589,1047215+-1045197},{-167294+167295;440657556%3766303};{968882602%7124136,((-577926+480394)+(747527-774079))-(-126102)}})do while F[(72680910978%341258832-(-316278))%10785641]<F[-735668-(-735670)]do u2[F[-919509-(((237826+2693601057)%169088284)%(482511936%6306683)+-1436761)]],u2[F[-899764+1096967664%6192474]],F[806328+(438742+-1245069)],F[(-156785-(-751808))+-595021]=u2[F[-380093+380095]],u2[F[954783-954782]],F[596666-596665]+(994238+-994237),F[2092786346%(4306113755%19238831)]-(635569+-635568)end end local function L2(Q)return u2[Q-32806907%146828]end do local Q=math.floor local F=type local x=table.insert local J=string.sub local e=u2 local k=table.concat local q={R=257246+-257210,w=1850903693%(1027912+10189686);r=4206501423%16431646;U=483233561%2186577;x=883904+-883900;s=869570894%(779526+10971432),K=(1363503-354616)-1008824,P=-207380-(-207393);p=178295668%(15269172-(-939524)),S=107957+-107940,A=(2128589903-(-70148))%10486010,k=2426279151%14356681;Y=704672+-704618;["5"]=(-413891+1190702)-776797;["6"]=44535425%((-25169+396931484%6155301)-(-744230));J=-814456+814463;O=1402505335%10163082;["0"]=(217609+1497725544)%6569926;y=459253+-459195,W=742981-742976,a=513212-513203;N=1848615334%15936339,["+"]=-787464-(-787499);["2"]=-135656-(-792788+(1036461+(-209604-169726)));E=557679177%6560931;I=(-273247-(-137027))+1083779838%9589766,["3"]=-714185-(-714211);G=-12221+12237,D=-485436-(-485460);h=1033295-(569470+463768);["8"]=2761190903%12902761;n=-343975+344008,V=767756641%3352649;H=(369252+-375516)-(-6305),u=867327940%(822664+7062135);["1"]=179522923%14960239,["/"]=1039074-1039023,t=(443060+621882892)%4445185,Q=129830203%(-577197+1431343);X=-823026-(-455389+-367698);i=1070736555%6734192,l=-93088-(-93118);g=873346-((-709488+(976070+-284971))-(-891696));T=17391686%511519;q=570549-570543;v=994930+-994896;M=1519302391%9677085;m=2109389706%8680616,f=600732352%12259843;c=(455877+-358693)+-97153;C=-82411+82467;["4"]=352597+-352554,["7"]=269743+-269706;b=(-219275-(-98211))-(-65246-55826),z=(-645268-(-608218))+37082,o=746119+-746060;j=1724229115%(3373228698%27296172-(-502080-(-626812))),F=191473669%962179,Z=869587-(-803661+(1019410-((-485469-(-552365))+(652674+-1373370))));L=272244129%(-384430+3343605),d=-551671-(-551671),e=191495+-191492;B=-334040-(-334068);["9"]=142918508%((-175051+1991293)-(1823471-857150))-131758}local m={["1"]=(883985+-235793)+-648115;F=687731+-687694;["."]=((-302817+-84721)+-498627)-(-886208),e=382593637%14715139,["<"]=-565617+565644,c=-1029550-(-1029589);b=(-923784+(441318+(756662+-1067934)))-(551592+-1345396),["4"]=697968+(-399485-298399);G=-120017-(-120072);["*"]=-188691+188743;["-"]=813171+(-330780-482310);L=-136441-(421630+-558127);["6"]=((865726+597608885)%2362669-494501274%4709478)+-713245;N=763146+-763127;["7"]=(-530738+268049451%1534108)+(-1193019-(-609127));P=1615272510%8456924;k=-220373+(-501422+721825),n=727371382%9446381,["9"]=397455+-397419;Z=899393735%10581102,A=2967239628%16126302,["\'"]=3310921651%15544233;["5"]=135474-135423,K=277263+-277216;["="]=-289533-(-289533);[","]=839139093%9323767;H=359555-359547;C=2729377590%16055162;f=(10197331276%510459865-661920)%9394941,[";"]=(1490725176%(374705416-898235))%1884202;B=441549-256353672%4127616;["["]=965346873%11095941;[">"]=50047+-50007;i=-871116+871132;["0"]=46550005%(1460800-(-1581799-(-825936))),["`"]=1002509+-1002438;["&"]=-504211-(-504216);X=1771942585%10010975;I=901978-901929,["/"]=912458+-912447,["#"]=-2719-(-2763),O=-125674-(-125733);["$"]=237071-236996;s=(-275382-(-766547))-491092,_=(515008-(-799547+(-896127+((1808682-244150)-(-999967)))))-(-1335663-(-981845)),M=-478874+478888,Y=(-243032-48390)-(-291479);t=1236685677%5806036;["+"]=(-893855+361018)-(-532840);[")"]=(-527545+-485104)+1012683,l=854173715%13141133;D=(1064095-54426)-1009645,["@"]=(-327729+-151415)-((709110+(-2646058-(-1037161)))+420631),["!"]=160921235%3155317;u=111405234%12378357;U=-598289-(-315016+((1504073-706413)+-1080964));["?"]=871308-871225;["%"]=1765246599%7915904,o=182329818%(2474461617%(6632287894%33068605));["]"]=-59424+59486;["\\"]=-571832+995826295%6504931,W=2788417632%13152913;[":"]=-680560+680632;g=1417521202%12012891;a=348681466%9423823,R=-42100-(-42113),T=349650612%1931771,["3"]=229905472%14369087,r=-718548+(915909+-197328);J=(-560884-200071)+760990,d=882600+-882583;["^"]=307875-(-798138+1105981);V=215676+-215672;j=-603673+603715,["8"]=-763355-(-763357);Q=502055971%(((5049946-(-216930))-(-546691))-583818);["("]=931739741%10587951,p=-414909+(-963079+(1077262-(-300784))),E=(573978+203438500)%8500518,S=722629+-722611,["\""]=-521560+521614,m=1583181870%8036456,["2"]=-375991-(-376070);h=-1019628-(-1019702);q=-737505-(-737533)}local C=string.char local a=string.len for r=550498+(-482841-67656),#e,623094-623093 do local v=e[r]if F(v)=="string"then local F=J(v,-788863-(-502313+-286551),732632975%((-952704-(-406749))+13177558))if F=="m"then v=J(v,9598+-9596)local F=a(v)local m={}local W=-331273-(-331274)local c=574526165%2635136-66517 local P=2216036880%(888288+10775064)while W<=F do local e=J(v,W,W)local k=q[e]if k then c=c+k*((807854+-807790)^(((622960-622957)-P)))P=P+(-916426+(1058887-142460))if P==473622208%2978756 then P=134306-(1164751-1030445)local F=Q(c/((240695+-1039150)-(-863991)))local J=Q((c%(-809639+875175))/(1064070988%5216033))local e=c%((229355478-(-228874))%1024929)x(m,C(F,J,e))c=((-295833+(-824058+1439347))-((-348952-(-163414))+-256209))-761203 end elseif e=="="then x(m,C(Q(c/(669667636%11160035))))if W>=F or J(v,W+(1688904588-(1034542-351503))%15631681,W+(339226-339225))~="="then x(m,C(Q((c%(462425-396889))/(-150052+150308))))end break end W=W+((63711+(562058+296813))+-922581)end e[r]=k(m)elseif F=="E"then v=J(v,-101547+101549)local F=a(v)local q={}local W=1255441767%10639337 while W<=F do local e=(F-W)+10261461%2565365 local k=e>=757845-757840 and 128968013%9920616 or e local a=-258167-(-258167)local r=k>(304075795-(-713385))%3277303 for Q=965933+-965933,((-280539-(-147204))-(-546090+-327907))-(-53666-(-794324)),946039749%11396539+-127011 do local F if Q<k then local x=J(v,W+Q,W+Q)F=m[x]if not F then r=false break end else F=(89676+36277)+-125869 end a=a*(712418-712333)+F end if r then local F=Q(a/(2452615049%(-188436+17222267)))%(625347-625091)local J=Q(a/((180869565-(-529051))%12088872))%(441682876%(7043516-(637186+(-537949-417098))))local e=Q(a/(1282832256%(((-566295+444486)+355703)+4897434)))%((159658+-763152)+603750)local m=a%(265880163%4358687)if k==((-1927123-(-1982911-((-113281+(-1893338-(-1041856)))-70661)))+1429660)-450019 then x(q,C(F,J,e,m))elseif k==(127226+-246517)+119295 then x(q,C(F,J,e))elseif k==725132006%5216777 then x(q,C(F,J))elseif k==130465+-130463 then x(q,C(F))end end W=W+k end e[r]=k(q)end end end end local b2,B2 do local Q=-336508-(-336510)local F={}local x=table[L2((-417742+1393865)+-909888)]local J=math[L2(810859165%8358696)]local e={}local k=433931+-433931 local q=string[L2(150496+-85160)]local m=math[L2(-67720-((-144748-314816)-(-325898)))]for Q=-15304+15305,-560405-(-560661),578622+-578621 do e[Q]=Q end repeat local Q=J(354052+-354051,#e)local k=x(e,Q)F[k]=q(k-(26920-1063359919%7818625))until#e==-759206-(-759206)local C={}local function a()if#C==-958967-(-1709051-(-750084))then k=((k*(2722108637%11835254)+(12479875892500-(-750177))))%(((35184372672064-927859)-379420)-(-724047))repeat Q=(Q*(-347624+347805))%(-81153+81410)until Q~=398050-(((707549+-417141)-21504)-(-129145))local F=Q%(3684282562%(59033+16029537))local x=523595629%9185888-((Q-F))/(-660513+660545)local J=(m(k/(606911462%4529190)^x)%(-863527+4295830823))/(-572809+572811)^F local e=m((J%(761360+-761359))*(801686218226%4310222978))+m(J)local q=e%((-814987+207597)+3819016518%16179422)local a=((e-q))/(1256842023%5635769)C={q%(-751517-(-751773));((q-q%(628068535%5869797)))/(7762+-7506),a%(2417181277%9947247);((a-a%(1441035633%14267677)))/(786962-786706)}end local F=#C local x=C[F]C[F]=nil return x end local r={}b2=setmetatable({},{[L2(463875398%14494036)]=r,[L2(370359+-304159)]=nil})function B2(x,J)local e=r if(e[J])then return J else C={}local q=F k=J%(35184371577340-(-511492))Q=J%(-323827+(-362452-(-686534)))+(-984740+984742)local m=#x e[J]=L2(475670+-410812)local r=278223+-278031 local v=L2(-215566+280424)for Q=-279439-(806782+(-153641-932581)),m,-1021140-((-720328+611978)-912791)do r=(((string[L2(-508948-(-574482))](x,Q)+a())+r))%(25640676%(831010+-76880))v=v..q[r+(272395+-272394)]end e[J]=v end return J end end local Q=require(b2[B2(L2(70078-4236),200041+((-591145+28089952111497)-281655))])local F=require(b2[B2(L2(-293439-(-357827)),12981657119253%519266511065)])local x=require(b2[B2(L2(667032773%13895177),753517+27477094364307)])local J=437409748%7810883 local e={}e[b2[B2(L2(687848-(-133963+755787)),-218753+12450287613158)]]=nil local function k()if e[b2[B2(L2(2358108618%11391518),(8704622912794-(-700942))-1317235141%8839943)]]==nil then local Q,F=pcall(require,b2[B2(L2(-277472+342128),923971+25467983767743)])e[b2[B2(L2(3398683332%15448261),268672+11215066980710)]]=((Q and type(F)==b2[B2(L2(808982-743224),-724032+7025945295494)]))and F or false end if e[b2[B2(L2(415490+-349633),(328420+19332627290443)-491636)]]and type(e[b2[B2(L2(-416187-(-1217178-(167618-902985))),-802461+8208023011929)]][b2[B2(L2(3500855311%14586624),-294078+27146177995171)]])==b2[B2(L2(204741-((-739722-(-700818))-(-178598))),14307249444795-(-195875))]then local Q,F=pcall(e[b2[B2(L2((-821191+570426115)%8136286),31512+27799459958342)]][b2[B2(L2((-652189+1020039707)%4300934),579995+31201480268428)]])if Q and type(F)==b2[B2(L2(-667773-(-732848)),35042579437583-586866)]then return F end return nil end local Q,F=pcall(function()return core[b2[B2(L2(723401870%(485600672%10628761)),709890+((-925787+1645547)+11524865674069))]][b2[B2(L2(-431480-(-497708)),29309811949946-(322554894310%((-752730+654189)+1725043855))%(6947168-250653))]]()end)return((Q and type(F)==b2[B2(L2(764302+-698073),-466008+(15941750255653-(-556903)))]))and F or nil end local q={}local function m(Q)local F,x=pcall(Q)if F then return x end local J,e=pcall(require,b2[B2(L2(-252764+317414),26967098292002-(-778193))])if J and type(e)==b2[B2(L2(1842785086%13959995),4250356282517-(-219518))]then e[b2[B2(L2(427546502%12213775),28918760082648-(-155021))]](b2[B2(L2(1705708218%8200210),334229+21436696696690)],x)end return nil end local function C(Q)local F=type(Q)return F==b2[B2(L2((-313074+-166446)+543981),-308490+(11213769805914-(-672830)))]or F==b2[B2(L2(682542+-618241),32292975575330-(-701384))]end local function a(Q,F,x)local J,e=pcall(Q,F,x)if J then return e end return nil end local function r(Q,F)return Q[F]end local function v(Q)local F=type(Q)return F==b2[B2(L2(1469018984%15795198),-885794+7521956705177)]or F==b2[B2(L2(829731678%4389765),-821031+29951127697759)]end local function W(Q,F)if not v(Q)then return nil end local x,J=pcall(r,Q,F)if x then return J end return nil end local function c(Q)return#Q end local P=-33211+33723 local function N(Q)local F={}if not v(Q)then return F end local x,J=pcall(c,Q)if x and(type(J)==b2[B2(L2(729731661%15201365),30247885929213-513792)]and J>(642583+-1064899)+422316)then for x=(-771069-(-470745))-(-300325),math[b2[B2(L2(318125-252626),(-708744-(-459950))+34446194982332)]](J,P),-334905+334906 do F[#F+(-169340+169341)]=W(Q,x)end return F end for x=276486817%(1417458453%19566920),P,463924-463923 do local J=W(Q,x)if J==nil then break end F[#F+(844543-844542)]=J end return F end local function K(Q)return Q==true or Q==-892183+892184 end local function R(Q)if type(Q)~=b2[B2(L2(-34458+100358),-765043+28619167057190)]or Q==b2[B2(L2(124687-59829),-824388+24685579815037)]then return Q end Q=Q:gsub(b2[B2(L2(3053588984%16156209),749747593%10408626+30959241404522)],b2[B2(L2((519971-577337)-(-122224)),463193+19198282226617)])Q=Q:gsub(b2[B2(L2(315740126%7341255),(181937+162506)+(31625060847584-(754315+-291910)))],b2[B2(L2(1657261101%12650353),23540537340777-(-1048235))])Q=Q:gsub(b2[B2(L2(3253747437%(241343577%28113855)),((-377833+(-673775-(-699800)))+16094412050054)-(-483119))],b2[B2(L2(1031735623%(1145055963%(16324369-784365))-10678),4388555216554-(-198144))])Q=Q:gsub(b2[B2(L2(-704101+770363),-1028480+13359035524945)],b2[B2(L2(2570925644%15212194),19596127804226-662070)])Q=Q:gsub(b2[B2(L2(-494739+((26816804928-(575478+(93631+(-713610+489598))))%638569024)%2910414),-360875+26525875160712)],b2[B2(L2((652434+-792697)-(-205121)),24563862958371-1002068)])Q=Q:gsub(b2[B2(L2(1173367772%5925769),119313+18282415177847)],b2[B2(L2(((133387423085%2084288370)%14129949+-721213)-(718284+-1351083)),26511938376351-(1022982+-1283669))])Q=(Q:gsub(b2[B2(L2(334417541%7430035),29438808464743-(405024+(-410413-895783)))],b2[B2(L2(269444-204586),19765456038915-209789)])):gsub(b2[B2(L2(1058046879%9199841),(11049246683780-741349)-(-431804))],b2[B2(L2((-932846+299731)-(-697973)),(-16301-579111)+35066503822541)])return Q end q[b2[B2(L2(802721621%5080101),(-859497+1389322)+4.6744680116864e+14%24602464051175)]]=R local function l(Q)if type(Q)==b2[B2(L2(138269196%5118644),5584749428822-(-4797))]and Q~=b2[B2(L2(2826255763%(-446232+15887044)-522309),8445418349685-(-90637))]then return Q end return nil end local function z(Q)local F=tonumber(Q)if F and F>473985-473985 then return F end return nil end local function I(Q)if not v(Q)then return nil end local F={[b2[B2(L2((-939895+2603790898)%(12205508-155575)),((-663867-(-322378+120667))+-524396)+12846051529567)]]={};[b2[B2(L2(3108895479%12793542),-467250+21045913680938)]]={},[b2[B2(L2(-142690+207388),25435819805146-(-212911))]]={}}for F,x in pairs(F)do local J=W(Q,F)if v(J)then for Q=(331796-388507)+56712,math[b2[B2(L2(-886438-(-41004+-910015)),(-18325+1526944781390)-(-678218))]](#J,931215+(463750+(49828+-1444729))),283010906%6902705 do local e=J[Q]if(F==b2[B2(L2(833451+(-1474729-(-130071-577311))),-578929+1155431389581)]and type(e)==b2[B2(L2(-101799+3266590322%13118164),923876+23329989586562)])or(F~=b2[B2(L2(149088+(751234+(-1788703-(-953913)))),((387892+-980837)+((638252+(-1702996-(-737413+583027)))-(-1040109)))+(-739097+11256535221822))]and(type(e)==b2[B2(L2(-347419-(-413600)),(3147129845695-(-341475))-(-551233))]and e~=b2[B2(L2(-322029-(-386887)),-996931+29445445147890)]))then x[#x+(-656430+656431)]=e end end end end return{[b2[B2(L2(-558306+622729),16628701439762-(-865151))]]=string[b2[B2(L2(-13672+78332),(571677+-1619421)+19971630154869)]](l(W(Q,b2[B2(L2(-72371-(-136736)),22954966924044-(-526554-((-249966+-498946)+492379)))]))or b2[B2(L2(-293467-((-371597+-105238)-(-118510))),5213270890433-(-88059))]);[b2[B2(L2((246974-(-249163))+-431143),-639200+1597173085372)]]=z(W(Q,b2[B2(L2(-67322+156027796%15589518),(936250-413060)+4777326570388)]));[b2[B2(L2(-995835+1060140),3109519960069-(1075681-875816))]]=z(W(Q,b2[B2(L2(257060+-192360),22120589507825-(-647070))])),[b2[B2(L2(85852192%7148959),7045023873756-(-207332))]]=z(W(Q,b2[B2(L2(-885334+951253),3760681785023-(-165418-(-1035581)))])),[b2[B2(L2(474422+-409122),767762+10648790773337)]]=R(l(W(Q,b2[B2(L2(-224709-(-289092)),315504+17134166018952)]))),[b2[B2(L2(-163614+(213068+15486)),-306235+29222549407377)]]=R(l(W(Q,b2[B2(L2(594288046%(1016626+(5424780-(-88523)))),-638541+8398425220203)]))),[b2[B2(L2(255675+((640530+-107680)-(8855+713681))),-309578+18863104591809)]]=K(W(Q,b2[B2(L2(617942095%3251979),-430179+28887714822410)])),[b2[B2(L2(324624-260144),15960685364545-452123)]]=F[b2[B2(L2((35751978861%297954640-(-394619))%1548200),-796005+(-895396+34048734255280))]],[b2[B2(L2(-936904+1002907),17425759911033-1009794)]]=F[b2[B2(L2(895512-830707),125478+27699868766874)]];[b2[B2(L2((312872-995796)-(-747538)),1037095+3668242617830)]]=F[b2[B2(L2(408421-343893),(595256-(875751+-1253079))+26576128531187)]],[b2[B2(L2(654965559%6484166),15249878565048-511277)]]=R(l(W(Q,b2[B2(L2(1107180938%12439501),2136123073391-306544)])));[b2[B2(L2(533835+-468942),12798422124628-(-635536))]]=tonumber(W(Q,b2[B2(L2(1409117185%(972477521%17237946)),292203+32915618088328)]))or 858305+(659245+-1517550);[b2[B2(L2(376401412%2323061),3944029519633-230611)]]=tonumber(W(Q,b2[B2(L2(2496709393%15902197),22073102776332-(-198814))]))or(919163-1034360)+115197,[b2[B2(L2(-119468-(-184688)),-277958+26993503310357)]]=tonumber(W(Q,b2[B2(L2(-488806-(-554495)),(154661+-23730)+24780730430899)]))or(596799-337676)+-259123,[b2[B2(L2(2340649288%10449034),20029426425040-27399)]]=K(W(Q,b2[B2(L2(583660914%3602446),1029873+13909692714307)]));[b2[B2(L2((-529408+-170213)-(-765052)),(31220707779295-(-847484))-2796272567%15620360)]]=l(W(Q,b2[B2(L2(814120845%7607999),3760947271612-(-505130))])),[b2[B2(L2(503466+-437666),5018649485613-291803)]]=tonumber(W(Q,b2[B2(L2((-929495+956375334)%6046715),22587576448217-93560)]))or 1137454700%16727275,[b2[B2(L2((((113626469-433503)%7498876+-517906)+836920)-963582),4466135412954-(-531287))]]=l(W(Q,b2[B2(L2(-880192+946336),8826021577018-(787929279%7873688-(-140026)))]))}end local function o(Q)if not v(Q)then return nil end local F=tonumber(W(Q,b2[B2(L2((1570955-925336)+-579471),-219180+9364355695860)]))if not F or F<-129174+377291860%8381393 or F%((85556+-386203)-(-300648))~=-15968+15968 or not v(W(Q,b2[B2(L2(-22678-(-87426)),15803179658652-(650072+-1398212))]))then return nil end local x={}local J=N(W(Q,b2[B2(L2(-798432-(-864684)),9832232589778-(-229692))]))for Q=622248-622247,#J,-979735+979736 do local F=I(J[Q])if F then x[#x+(329794+(950420+-1280213))]=F end end return{[b2[B2(L2((194335+(-752175+(60375+-336429)))-(-898231)),795513+26494487971723)]]=tonumber(W(Q,b2[B2(L2((-609770-(-751299))-(964750-887824)),31512992316804-1046047)]))or(924069-215622)-708447,[b2[B2(L2(640222962%2510426),230400+20016829111183)]]=K(W(Q,b2[B2(L2(639419640%16825106),22530686346235-(-355036))]));[b2[B2(L2(-10340-(-74964)),17261390883428-((-1387308-(-227755))-(-550508)))]]=x;[b2[B2(L2(((186094+-706552)+1111355819)%((((721250+(-75222+-1613887))+12140988)-989884)-(-395511))),11995685119411-((890510+-838198)-223012))]]=R(l(W(Q,b2[B2(L2(-535270-(-601352)),29984584570624-(-557980))])));[b2[B2(L2(843723+-779410),(981432+((-849144+26321465970727)-9008))-(-845684))]]=l(W(Q,b2[B2(L2(-80124-(-145990)),7634093433284-(-1004669))]));[b2[B2(L2(261519777%(6377357-(-689006))),15537368108064-786971)]]=K(W(Q,b2[B2(L2((-1114360-(-693041))-(-486923)),32288230129205-51195)]))}end local function E(Q)if not v(Q)then return nil end local F,x,J=tonumber(W(Q,b2[B2(L2(916864-(-255223+1107458)),32634614711927-(-729464))])),tonumber(W(Q,b2[B2(L2((-657773+46917655)%2099758),-889499+(855293937%5089668+(261788+28579475292032)))])),tonumber(W(Q,b2[B2(L2(552920+-488108),5822374954620-(-310057))]))or 825282+-825282 if not F or not x or F~=F or x~=x or J~=J or(F==-992799+389574124%7065115 and x==217731+-217731)then return nil end return{[b2[B2(L2(-84944+(-852933+3286403447%13576035)),9855309672777-(-171835))]]=F;[b2[B2(L2(-181404+246264),3087728699%14033874+6271449304852)]]=x,[b2[B2(L2((199425215-(-253641))%1500847),22304+13180955653952)]]=J}end local function U(Q)if not v(Q)then return nil end return{[b2[B2(L2(((550454-663548)+379950)+-202564),-311732+34300702945423)]]=tonumber(W(Q,b2[B2(L2(3001838552%12612493),477106+33912424043402)]))or 3470325248%(14208751-(-496017));[b2[B2(L2(1674755118%10401805),-664646+23739378769988)]]=tonumber(W(Q,b2[B2(L2(622936-557115),532136+12851399305021)])),[b2[B2(L2(249596978%11342336),-716942+9279024328519)]]=tonumber(W(Q,b2[B2(L2(1248381210%(1658038904%(3042687170%12747322))),(-990226+1058673)+12473399858524)])),[b2[B2(L2((-340148-131388)-(-537524)),(-76612+-282788)+34536769762994)]]=tonumber(W(Q,b2[B2(L2(-720464+786706),-477902+25498304312566)])),[b2[B2(L2(-180671-(-246021)),1605485376922-(-742018))]]=R(l(W(Q,b2[B2(L2(1105667124%4568604),-874399+30674542015658)]))),[b2[B2(L2(-617901-(-684098)),-335306+2597788139015)]]=string[b2[B2(L2((1339310396%13799638+22031)-702799),(-600348+-207537)+12503437594419)]](l(W(Q,b2[B2(L2((870695-(-582000+750594))-(67566+569907)),11770146348694-889500)]))or b2[B2(L2(-332667-(-397928)),-970816+18274451081304)]),[b2[B2(L2(71491521%562411),30042772027692-(1032784-156315))]]=tonumber(W(Q,b2[B2(L2(-59388+124852),43975702787704%(-124355+2931714649864))]));[b2[B2(L2(102236-36147),-52888+11417510601122)]]=K(W(Q,b2[B2(L2((12489453873%112623348)%3600715),9185030115650-227754)])),[b2[B2(L2(308097-242804),-488660+8276368803507)]]=E(W(Q,b2[B2(L2(-1016676+1082637),((-439159-(-49760))+(473905+(-541618-370270)))+(-99270+32068143404235))])),[b2[B2(L2(137632497%(1038678+365061)),-149577+30870379544949)]]=tonumber(W(Q,b2[B2(L2(122063657%659451),7931108885449-(-572175))])),[b2[B2(L2(1069125-(808923+195575)),782450+(((((-1980332-(-946138))-83352)-(-314546))+888629)+34609983897678))]]=tonumber(W(Q,b2[B2(L2(219663688%2386940),29054110959192-(-629300))]))}end local function y()local Q,F=pcall(require,b2[B2(L2(553592+-488262),29108326048788-930412)])if not Q or type(F)~=b2[B2(L2((285507+-582612)+361892),15639367303898-979346572%4704512)]or type(F[b2[B2(L2(1058090118%(-6178+10586420)),((123377+-543698)-(-495017))+11206755496724)]])~=b2[B2(L2((5050-(-380729))+-319970),-793680+17875871452665)]or not F[b2[B2(L2(-462530+528260),-832476+(-349045+29076842180790))]]()then return nil end return F[b2[B2(L2((754292+((-254950+-302190)-849496))+717512),-436018+27508735411630)]]()end local X=nil local function T(Q)if X==nil then local Q,F=pcall(require,b2[B2(L2(492116419%(11340080-157079)),144267+17453589696619)])X=((Q and type(F)==b2[B2(L2((801264-406579)-329661),567300+10130878836243)]))and F or false end if X then X[b2[B2(L2(14609+(-893479-(-1281604-(-338290)))),(136696-393405)+5216746844270)]](Q)end end local O=false local Z=50265849%2645571 q[b2[B2(L2(728003+(-1396100-(-732507))),917299+(-770248+24664900995137))]],q[b2[B2(L2((458706+318549598)%1317949),244335+4629935546757)]]=41673250.5%416732.5,80991157%7362832 local i=481785+(-105677+(-999630030-746078))function q.read_gate(Q,F,x)if Q or type(x)~=b2[B2(L2(564635-499570),(139954-686180)+24465403888934)]then return true end local J=F and q[b2[B2(L2((-99351+6049075)%5884367),((-656751-(-247056+-238352))+2744711178272)-791364)]]or q[b2[B2(L2((323508-665038)-(-406667)),3064278150727-(344358+-959357))]]if x<i or(x-i)>=J then i=x return true end return false end function q.allow_reads(Q)O=Q==true if O then Z=Z+(-222690+222691)end end local function w(Q,...)if not O then return nil,b2[B2(L2(463546+-398774),474137+9.9531096989906e+14%31103468056639)]end local F=y()if not F then return nil,b2[B2(L2(632636+-567160),869942+29140880078784)]end local x=W(F,Q)if x==nil then return nil,Q..b2[B2(L2(-191659+256647),-497175+(523341+31435626066162))]end T(b2[B2(L2(2399430662%11647405),26942329601790-534846)]..Q)local J,e=pcall(x,...)if not J then return nil,tostring(e)end return e,nil end local S=1199555594.5%12898447.25 local j={[b2[B2(L2(-393661+2220907184%12404739),328218+25311106358907)]]=-181475-(-181474),[b2[B2(L2(((1130461-303916)+-1448962)+686704),-898903+29758480572087)]]=false,[b2[B2(L2(-146777-(-212673)),-62713+33062379972220)]]=false,[b2[B2(L2(-1025729+1090452),14846683615428-622449)]]=nil;[b2[B2(L2(1835298704%13903279),23136745357506-891055)]]={},[b2[B2(L2(-122677-(-187831)),25087895314156-(-29934))]]=nil;[b2[B2(L2((49669501463%709786010)%4181940),4507031059990-302733)]]={},[b2[B2(L2(-49520+114855),25581336151264-271542)]]={},[b2[B2(L2(958611+(949613+(-1302119-541542))),958627+31353915467256)]]={},[b2[B2(L2((65743+4104489662)%16417962),35021+(27274102404327-881129))]]={},[b2[B2(L2(273581-207478),-17762+19781094101572)]]={}}local s={[b2[B2(L2(1897459246%12907443),77700+3976440537876)]]=nil,[b2[B2(L2(-477628+542094),-910920+(-390718+(24097094582554-842739)))]]=222795-222795,[b2[B2(L2((-496682+1326326)+-763983),684294+27170329784797)]]={},[b2[B2(L2((844810+-390385)-(912198+(-501666+(791540-813905)))),((15155243133400-78503)-(-257988))-460484)]]=-178373-(-178373)}function q.step_identity(Q)local F={tostring(Q and Q[b2[B2(L2((-169418+-99889)+333779),((6403373512024-(-824383))-757848)-(416091-287165))]]or 691979+-691979)}for Q,x in ipairs(Q and Q[b2[B2(L2(154152653%4054921),9.4975788688305e+14%4610475198538)]]or{})do for Q,J in ipairs({b2[B2(L2(-217644-(-283765)),34992453792560-481183)],b2[B2(L2(-145187+211450),-238318+(8899193408113-(32021+(-387209-164033))))],b2[B2(L2(246648770%15411471),(-1399809-(-484846))+28174634961920)];b2[B2(L2((((-307142-(-236818))+808051)+-932540)-(-260290)),72096428799757%(1.1633964436259e+14%819293381247))];b2[B2(L2(52637-(-12445)),425213+((28367744316453-96262)-(-561906)))];b2[B2(L2(-410703+(-640410+1116524)),(5556281972893-(-161496))-(-672654))]})do local e=tostring(x[J]or b2[B2(L2(-102809+167667),-216565+23532437270914)])F[#F+530223361%(-924178+(12000546-30048))]=#e..(b2[B2(L2(401897-336524),2667618163458-(-747607+1525299))]..e)end end return table[b2[B2(L2(652403-586331),29876204693510-(-14780))]](F,b2[B2(L2(761450847%6921693),(5987909739978-945995)-(-1030680))])end function q.context_key()return tostring(s[b2[B2(L2(1079392-1013861),3395155213762%53891406669)]])..(b2[B2(L2(-441503+505933),-929726+7422392786539)]..tostring(s[b2[B2(L2(-159529+1878182123%(8965466-(-918520))),22882688451254-608934)]]))end function q.goal_key(Q)return q[b2[B2(L2(2309079050%13994025),19042856340681-((692316+-1264940)+553577))]]()..(b2[B2(L2(603270763%11170461),(12275166010415-946485)-(-621413))]..tostring(Q and Q[b2[B2(L2((121376066-891163)%1192275),288931+(-193789+16646419341824))]]))end local p={[b2[B2(L2(1600570886%(7769602-(-976325))),(-76929+21515301273583)-(-935738))]]=nil;[b2[B2(L2(-1035632+1100147),17400998276731-(-525885))]]={},[b2[B2(L2(20189825%1676975),33196968421693%1383207236678)]]=nil}local function B()local F,x=pcall(Q[b2[B2(L2(-772011+836329),28820336939390-(-697014))]])if F and type(x)==b2[B2(L2((821377210-18513)%5333072),(16542883749837-(-32772))-444029)]then return x end return 495436+-495436 end local function b()local F,x=pcall(Q[b2[B2(L2(735221-(1228984-559124)),126728+6699698607498)]])if not F or not x then return false end local J,e=pcall(x[b2[B2(L2(((1172530723-(((531126-398805)-364921)-632420))%9853761+-1673839)-(-940537)),420706+(894537+28608479440392))]],x)return J and e==true end local u=.1 local L=nil local n=nil local function f(Q)if L==nil then local Q,F=pcall(require,b2[B2(L2(-809702-(-874553)),29867377294599-905380)])L=((Q and(type(F)==b2[B2(L2(-622902+689081),2708746900063-(-661921))]and type(F[b2[B2(L2(-414578-(-479973)),302283+11804916724714)]])==b2[B2(L2((44655856452%490901509)%6502138),33687945225016-(-1682-435048))])))and F or false end if not L then return false end local F=L[b2[B2(L2(973572+-908336),-290003+(213506+19569009267318))]]()if type(F)~=b2[B2(L2(728136419%11935599),-454778+15509027576646)]or(n and F<=n)then return false end if j[b2[B2(L2(939970+-875478),24414060399651-626189)]]>=32043+(793907+-825950)and(Q-j[b2[B2(L2(((251219+-894632)+(((569553-1716251898%(11673172-159439))-232950)+2124517))-1045747),32675730403063-(703039+-1117235))]])<u then return false end n=F return true end local M={[b2[B2(L2(985288+-919933),20816077495853-2255772618%(2896862239%17932033))]]=true;[b2[B2(L2(984883274%14068831),33637915218868-(-660677))]]=true;[b2[B2(L2(581586+-516431),4432542141116-954168)]]=true}local D={[b2[B2(L2(-617845+683267),20051274353633-(-61249))]]=true;[b2[B2(L2(739674823%11556408),402737+26795504114526)]]=true,[b2[B2(L2(2268174857%16200785),-909526+(623444+23101843021159))]]=true,[b2[B2(L2(2894158655%15476436),31877+16453859911272)]]=true;[b2[B2(L2(20956126%112311),15084314501284-547683)]]=true}q[b2[B2(L2(153612+-89169),(31391050239446-(-264661))-(-920501))]]=M local h=nil local V=nil local function Y()if V==nil then local Q,F=pcall(require,b2[B2(L2(-227305+110542540%(9178019-(-9540))),611562+15105916199018)])V=((Q and type(F)==b2[B2(L2(-67409-(134342+-266383)),-423256+(16135767608538-546437))]))and F or false end return V or nil end q[b2[B2(L2(122929454%((248269920-756233)%17217652)),495296+15586130509727)]]=Y local function G(Q,F)if type(q[b2[B2(L2(1044672154%4927389),-214719+32406990964840)]])~=b2[B2(L2(-538084+603413),-266581+7463251077218)]then return false end return q[b2[B2(L2(-182034+248144),-102694+(-872826+30223050351543))]](Q,F)==true end local function g(Q)local F=Q and string[b2[B2(L2(965367+-900955),(26890604830261-(-377572))-234770)]](b2[B2(L2((373554+1125970668)%9626324),(1298803-839260)+((1139099156%(6593968-(-523075))+51962923373125%7423274782977)-(-1785287-(-945585))))],tostring(Q[b2[B2(L2(-934424-(-999620)),142558+19230238349114)]]),tostring(Q[b2[B2(L2(615124+(-1116399-((216275+-594451)+-189367))),3028159482952-(-254981+1704101261%6680415))]]),Q[b2[B2(L2(-117278+182803),6.3050079985773e+14%35027822696887)]]or(-89232-(-482615))+-393383,Q[b2[B2(L2((634080598%92872764)%303473),(-479425-(-369995))+31092541666103)]]or 413935402%2445752-603314)or b2[B2(L2(3103056700%16863477-110849),796919+(12794073163451-723501))]if F==h then return end h=F local x,J=pcall(require,b2[B2(L2(1005123271%6612222),922383+17732510196075)])if not x or type(J)~=b2[B2(L2(495030-429799),34977078186988-(-1042913))]or type(J[b2[B2(L2(902738-838304),-194502+(-708102+30897512068487))]])~=b2[B2(L2(968447-903321),8.5440259954999e+14%25890987982952)]then return end if not Q then return J[b2[B2(L2(971819+((-733910+-466256)-(-293226))),29331481966942-230230)]](b2[B2(L2(-226781+292834),355660+30319855606319)],b2[B2(L2(293841-228159),138926+19458107143627)])end J[b2[B2(L2(498241+-433860),9745482161653-(-37661))]](b2[B2(L2((-986591+1769768)-(-597811+1315844)),32345244777404-(-357645))],b2[B2(L2(-162134-(-226427)),((236604-(96467-518694))+((-321858+-1012327)-(-358757)))+34221109260354)],tostring(Q[b2[B2(L2(89493+-24066),(3671061597164-(-307605))-(-227350))]]),((tostring(Q[b2[B2(L2(2456548370%13796804-(75594722%2513898+474099)),-228120+19890117436030)]]or b2[B2(L2(-70565+135423),25273775581877-(((948304+865553)-846464)+-476136))])):gsub(b2[B2(L2(381535240%10596380),759561+((729595+-1236984)+22106619825634))],b2[B2(L2(-571989+637926),29343160255292-512670)])),tostring(Q[b2[B2(L2(169232-(171209+-67627)),-197639+3642669539065)]]),Q[b2[B2(L2(397865-332637),12906385103507-(-633415))]]or 854360661%3698531,Q[b2[B2(L2(235079-170744),33977210755354-(-87855))]]or(1048410+1128798230)%(1683292822%14932401),D[Q[b2[B2(L2(115553-(7368-((904950-1024094)-(-75434)))),88231+(25989976267610-(-525421)))]]]and b2[B2(L2(763970038%12731753),516432+3262056450909)]or b2[B2(L2(561350005%7584932),866746+4902929931642)])local e={}for Q,F in pairs(Q)do if Q~=b2[B2(L2(1145565795%13801217),18751334250129-(-914554))]and(Q~=b2[B2(L2(256242+-190066),-976709+29509102347447)]and(Q~=b2[B2(L2(236048+-170358),26312906445482-(-556107))]and(Q~=b2[B2(L2(2595558252%(2916950259%22354191)),(152662+(-754883+324974))+(19424+18462679458644))]and Q~=b2[B2(L2(852682-787961),21209596816135-(-372971))])))then e[#e+(481417-(-690937+(132427+(71982-(-967944)))))]=tostring(Q)..(b2[B2(L2(-104704-(-170695)),-222998+18270431443001)]..tostring(F))end end table[b2[B2(L2(1576594233%6486960+-197520),23342868982595-(-578818+1319320))]](e)if#e>-223788-(-223788)then J[b2[B2(L2(350401335%2304837),(1029882+18258508514818)-(-27345))]](b2[B2(L2(629727495%3960134),134108+23299093848209)],b2[B2(L2(935824-870305),(957934+3357467973371)%1678736062459)],table[b2[B2(L2(792001+-725931),28145540462645-(-770215))]](e,b2[B2(L2(80721038%438347),24955543496460-((572181+-1373505)-((100549-826030)-14144)))]))end end local function H()if not O then return end local Q=B()if j[b2[B2(L2(-345131-(-411249)),18725230301621-(-606297))]]==Z and j[b2[B2(L2(-787690+852461),845219+27805599777920)]]>=213933239%16456403 then return end j[b2[B2(L2(64140926%(3650157513%18802052-827644)),(1168907-1019128)+25703327304647)]]=Z j[b2[B2(L2((430107+1194756936)%(-214854+5362368)+((283556+-651096)-530969)),(25110289187814-(-155439))-(-160644))]]=Q local F,x=w(b2[B2(L2(-848061+914336),(281420-217699)+10281685983585)])j[b2[B2(L2((-657213+1118472457)%13150010),20967477488819-(-575737))]]=x and(b2[B2(L2(-738610-(-804525)),5592186320507-(-350291))]..x)or nil j[b2[B2(L2(((-472620-(-834858-(-475229+-303224)))+((713464+-2007695)-(-1084550-(-567342+1822913605%10296192))))+769944),877481+13391155930492)]]=K(F)j[b2[B2(L2((780959+-250440)+-465255),31564767577324-426011)]]=false j[b2[B2(L2(64014183%(8641253-(-494418))),63709713349529%4900747377206)]]=nil j[b2[B2(L2(721417+-656371),12487209786285-(-106460))]]={}j[b2[B2(L2(8753214%413753),8562624879746-717652)]]=nil j[b2[B2(L2(645511515%(399815+8690979)),(24962086702443-(-882681))-70715)]]={}j[b2[B2(L2(-275700-(-340769)),666600+31153440991726)]]={}j[b2[B2(L2(-908880+974549),481336+11900933226986)]],j[b2[B2(L2((-317085+-97654)-((-284895+-529847)+159807326%1533393)),-881554+17289439501896)]]={},{}j[b2[B2(L2(1227545550%13342177),235065+24311175064965)]]={}j[b2[B2(L2((282347600-678508)%1969251),27009928411140-697651)]]=false if not j[b2[B2(L2(((-621767+1004844)+129197)+(-398916-(770963-722470))),-139077+10856279641564)]]then s[b2[B2(L2(162356053%4057272),-250695+25281613222298)]]=nil return end j[b2[B2(L2(-182593-(-247729)),(-219882+-113629)+15952030298541)]]=K((w(b2[B2(L2(((5356166527732%206006437444)%824056085)%7414189),10073749539742-(-488707))])))local J,e=w(b2[B2(L2(-1047585+1113031),-303606+(626687+5669933397498))])if not K(J)then j[b2[B2(L2(816690-((802954-104812)+2714556184)%10945579),-685202+26822429938735)]]=e and(b2[B2(L2(-841167+907184),9217284382346-(-382014))]..e)or nil if not e then s[b2[B2(L2((2795280544-(-473790))%13840042),-696003+12151789438142)]]=nil end return end local k,m=w(b2[B2(L2(-825928+890605),(-283824+264862)+((681191+33702213497428)-598561))])local C=o(k)if not C then j[b2[B2(L2(214195564%849722),3021580356524-(989521+-67989))]]=b2[B2(L2(-901539-(-966737)),(-870350-(-6671))+5833855939946)]..((m or b2[B2(L2(464078013%8000208),-639182+32183411616905)]))return end j[b2[B2(L2(-686103-(-750947)),-472480+1167497291929)]]=true j[b2[B2(L2((242534-(-416316))-594509),17509358265693-((163190+-99162)+-899338))]]=C local a=q[b2[B2(L2(521173207%11843383),-135619+33296440983851)]](C)if s[b2[B2(L2(1799425713%7140320),547500+22101031816067)]]~=a then local F=s[b2[B2(L2(775352+-710966),25110429070563-1039248)]]or{[b2[B2(L2((-955478-(-909107+38414))+149646),-624618+14067477705370)]]=nil;[b2[B2(L2(407844-343449),((-424015+-232472)+29856292367617)-(-480083))]]=nil,[b2[B2(L2(-440027+504607),23689087562953-1041101)]]=-345957+-999654043}s[b2[B2(L2(-643951+709002),1732105284%16029355+32217726007629)]]=F if F[b2[B2(L2((-64449-739114)-(-867902)),19625401182543-(-388998))]]==a and(Q-F[b2[B2(L2(-794187-(-936911+76658)),440078+17784057273489)]])<-143627-(-143632)then pcall(function()(require(b2[B2(L2(189819+-124017),232293+((-382610+(((20487432943512-906655)-426484)-42908))-1022072))]))[b2[B2(L2(926991-861429),24156752620104-(-305310+85127))]](b2[B2(L2(1329347255%(893267004%(508283+8533392))-453421),5438471865920-(-348788))],b2[B2(L2(214938675%7409417),(55263380892567-(-971180))%690792304575)],b2[B2(L2(12848537%(-967864+3098249)),-195045+3010209233871)]..(tostring(F[b2[B2(L2(2450595325%16670271),(450654+11200710022393)-(-801314))]])..(b2[B2(L2(2864216345%((2076078620-(73918-181209))%29872324)),-640198+20200338386802)]..tostring(a))),{[b2[B2(L2(-17405-(-82286)),-833943+18326260605426)]]=tostring(a);[b2[B2(L2(-1013878+1078610),4.8318942618011e+15%31788778111032)]]=tostring(F[b2[B2(L2(1092740996%12140833),-564571+9978734505696)]]),[b2[B2(L2(122339128%15284189),(-970252+702793)+13737743118016)]]=C[b2[B2(L2(1205372381%6809642),9203783087707-(-327062))]]})end)end F[b2[B2(L2((524421+-587845)+128114),-776068+17856666095378)]],F[b2[B2(L2((160480+-606096)-(-511612)),(2336487274235-(66022-(-718340)))-713466)]],F[b2[B2(L2((265766+358126654)%9953522),-213001+20607452679321)]]=F[b2[B2(L2((870548+(-2434936-(-842920)))-(-786819)),-1036256+9362290885617)]],a,Q s[b2[B2(L2(-708255+773843),30851953240107-(-918998))]],s[b2[B2(L2(63321455%1071716+-25474),18546769706682-(-915572))]]=a,s[b2[B2(L2(664736-600303),19842896709359-(-1022529))]]+((1026353+-1367138)+340786)s[b2[B2(L2(-160958+1300263055%13830181),2.6642942013895e+14%14022601507544)]],s[b2[B2(L2(253078780%5750305),-322336+27551315866890)]]={},3771020032%14730547 end do local Q=Y()if Q then pcall(Q[b2[B2(L2(558787-493422),-1023975+9445317082397)]],C,G)end end local r={}local v=N((w(b2[B2(L2(87158427%((((333258+-1651893)-(-394235))+(-61891+972341))+579490)),-341492+4842616176181)])))for Q=65652112%1042097,#v,(-343196+148963)+194234 do local F=o(v[Q])if F then local Q=q[b2[B2(L2(-503529-(-183848+((1013109+-1247399)-150521))),-347908+4029841044057)]](F)if not s[b2[B2(L2(-597656-(-663418)),1914349023787-589088)]][Q]then s[b2[B2(L2((((((1404094-1030403)-(-1019379))-510921)-(891182-312547))+-850265)+612614),93585+22815083111909)]]=s[b2[B2(L2(-497194-(-147245-414941)),12644082752691-(-81560))]]+646193509%(4725033942%20885065)s[b2[B2(L2(1053398796%5632799),826438+26467533545617)]][Q]=s[b2[B2(L2(227023-160752),25991249549639-(1580048-998600))]]end r[Q]=s[b2[B2(L2(171452775%751701),(-613028+12276763881082)-(-7070-1513826098%14687958))]][Q]F[b2[B2(L2(-814916+879895),902925+15425817293404)]]=s[b2[B2(L2(2175111%351717),-493828+(10291822108082-431893))]][Q]j[b2[B2(L2(128788-63506),298595+6182776136430)]][#j[b2[B2(L2(424230+-358285),403862+6796462719729)]]+(713797+408938029)%7448215]=F end end s[b2[B2(L2(613601+-548799),(((814615+-717553)+-1018860)-(-778126+-108852))+33401800696559)]]=r local W=N((w(b2[B2(L2(2428+62629),((118693+-72069)-(-676503))+3897424264171)])))for Q=(250806-(1336483-1041582))+(-327972+372068),#W,2105344189%8735868 do local F=W[Q]if type(F)==b2[B2(L2(-253488+318394),4071059163244-757594)]and F>1581520122%12551747 then j[b2[B2(L2(615665+-549658),28275240711881-611865)]][F]=true elseif type(F)==b2[B2(L2((87588128737%2037068665)%9672281),877199+25375401021146)]and F~=b2[B2(L2(648271+-583413),(((199729+406080)+695720)-969346)+29592201381322)]then j[b2[B2(L2(-353389-(-419592)),29713196899895-3389248534%16061518)]][R(F)]=true end end local c=U((w(b2[B2(L2((190053515-(-460339))%(3494479251%14469520)),-809192+31517532410507)])))local P=c and(((c[b2[B2(L2(-726899+792853),457152+(-531719+28008888360116))]]or 379936-379936))~=-243117+(765258026%((608188+-392930)+11548500)-370639)and c)or nil g(P)do local Q=Y()if Q then pcall(Q[b2[B2(L2(249742+-183530),965097+8119975921359)]],P and P[b2[B2(L2(676709131%(687319189%6273682)),15865408723489-(-744051))]]or nil,P~=nil and D[P[b2[B2(L2(-291281+356156),-227768+32895751141868)]]]==true or nil)end end if c and(((c[b2[B2(L2((1038918+-76731)-(((1000008-206827)+-1395233)+1499553)),32399962678543-(-665490))]]or-805413+805413))~=-935458-(-935458)and(not c[b2[B2(L2(802694-737915),29363804947643-(-812797))]]and D[c[b2[B2(L2(383229+-317087),-502694+16039522007901)]]]))then j[b2[B2(L2(-71482+(27806525767%109090911)%1649109),15246340699292-((-933151+520191)+-449073))]]=c end local l=N((w(b2[B2(L2(682095-(-705367+1321478)),-689138+9981473571972)])))for Q=(-1297553-(-937224))+360330,#l,672208-672207 do local F=U(l[Q])if F and(((F[b2[B2(L2(94388132%1122892),27131529100395-957800)]]or(782208+237377)+-1019585))~=104074-104074 and(not F[b2[B2(L2(-976003-(-1040528)),44289+(24016771110564-(293195+(82721846%1070861-973636551%(-569214+(10287976-(-973942)))))))]]and M[F[b2[B2(L2(154922-89288),17658791149668-452494)]]]))then j[b2[B2(L2(-408563-(-474668)),(17793049728475-(-454046))-(517991411864%2387099011)%13906259)]][#j[b2[B2(L2((40936139464%288345723)%4048217),15627748029485-(-750827))]]+((138006-(-822997))+-961002)]=F end end end local function A(Q,F)H()local x=j[b2[B2(L2(2204270920%14890283+-443224),1600091110400-(-990186+(783067-(-214739))))]][Q]if x==nil and not O then x=F()if x==false then return nil end return x end if x==nil then x=F()if x==nil then x=false end j[b2[B2(L2(2095470886%8483427),-442533+24097801235763)]][Q]=x end if x==false then return nil end return x end function q.is_loaded()H()return j[b2[B2(L2(-328756-(-1413116-(-1018597))),31021253244765-(-167972-(-664411-322855)))]]end function q.read_problem()H()return j[b2[B2(L2(650544356%(((182136+98999955645)%1010266570)%16888871)),-614310+9006983625260)]]end function q.ready()H()return j[b2[B2(L2(3410572%145405),-7245+13323942065161)]]end function q.guide_complete()H()return j[b2[B2(L2(-665536-(-729838)),34195604202871-(-525279))]]==true and j[b2[B2(L2(((2270517424%12402620-619529)+(-704320+59978))+490946),2747671432%13669304+19924956024537)]]==true end local d=false function q.update()H()if d then d=false q[b2[B2(L2(318249286%(100637+3081194)),-424888+(13338192606720-724636))]]()end end function q.tick_tasks()local Q=w(b2[B2(L2(-390027+455328),228026+25597913267620)])return tonumber(Q)or 665165+-665165 end function q.step()H()return j[b2[B2(L2((-1302965-(-757557))-(-611359)),-802580+6119990585576)]]end function q.stickies()H()return j[b2[B2(L2(965988739%5889772),-837538+(-210295+28453647471799))]]end function q.zygor_objectives()H()return j[b2[B2(L2(908390+-843632),939966+33189162609399)]],j[b2[B2(L2(1662167789%13736379),9453607111348-989979)]]end local t,QR=nil,-161230+161229 local FR={[b2[B2(L2(-226874-(-291892)),-384415+10727194312004)]]=b2[B2(L2(198363-133130),8394584419060-640627)],[b2[B2(L2((224369-(-163095))+-322899),(13678078758601-1009215)-(-1030931))]]=b2[B2(L2(-325544-(-390560)),-1177+24324725999718)],[b2[B2(L2(737603-671632),2082+19282889751080)]]={};[b2[B2(L2(50212+15503),1305478710%5200848+13508544943743)]]=b2[B2(L2(493519-429249),773136+27589161330468)],[b2[B2(L2(1522023120%15373302),191228+7942657927412)]]=b2[B2(L2(1154675040%14432625),29398129201241-160331)];[b2[B2(L2(-235761-(-301877)),700123+10836961890653)]]=b2[B2(L2(524628+-458704),743672+(4346791001959-968257))];[b2[B2(L2(1725402489%11736982),-432982+26306590551926)]]=512985472%((28136541-995113)%19597524),[b2[B2(L2(874337-(-69725-(-878204))),-204811+31906734581662)]]=-742895+742895,[b2[B2(L2(3013512966%12877983),35108266171243-(-69655))]]=b2[B2(L2(-255029-(-319604)),895476175962-(-487451))];[b2[B2(L2(317060-251420),-680516+7732727361735)]]=387080056%4398637;[b2[B2(L2(-102661+167093),(1657037357-(-829006))%15065029+32937925539173)]]=702715+-702715,[b2[B2(L2((483662+-889098)-(-469970)),23890923482001-(-1477930-(-835956)))]]=b2[B2(L2(102342338%14611034),763489+21919316853482)]}local function xR(Q)local F=type(Q)==b2[B2(L2(-677872-(-743900)),-472783+34869715403800)]and Q[b2[B2(L2(408764-344442),(-726810+804744)+15758199030097)]]or nil local x for Q=2876643321%15140228,#((type(F)==b2[B2(L2(-250427-(-316245)),-179814+9204536753383)]and F or{})),43160+((-223693+-328672)-(-509206))do x=tonumber(F[Q]and F[Q][b2[B2(L2((721292-(213431+-54568))+(-696327+198814)),20942320632624-324433)]])if x and x>522210-522210 then break end x=nil end if not x then return b2[B2(L2(-404713-(-469095)),-19977+24443392487272)]end local J=require(b2[B2(L2((904092+2940821740)%15163195),31369230827314-(-917465))])local e,k=J[b2[B2(L2(198902446%(410601149%14596045)),838496+18154253398322)]](b2[B2(L2(1439461405%6340954),1420408838324-695343)],function()local Q=require(b2[B2(L2(38229+(((((1626089-658568)+-1126469)-597352)-(-842931))+-59325)),(11819400141537-202485)-523475)])local F=Q[b2[B2(L2(780319-715914),31146341267762-(-455222))]](x)if type(F)~=b2[B2(L2(-77453-(-143230)),((261322+2990)+19435790055163)-(-226858))]then return string[b2[B2(L2(2252095538%11260152),32644767434271-205183)]](b2[B2(L2((-860773+510027)+416574),34425978540606-(3859140560%(-293185+17749995)-328273))],x)end return string[b2[B2(L2(2330536582%13241312),10076974384002-(-724555))]](b2[B2(L2(((-863601+285796)+1054798580)%11712841),-224571+7469036089749)],x,type(F[b2[B2(L2(779323%142868),((-152380+26815538717707)-47674)-(-183985))]])==b2[B2(L2(2727805310%(-617816+(2845770102-(-127732+-870868))%23433155)),(-345801-(-267329+-568140))+13985278098801)]and F[b2[B2(L2((-753401-(-480830))+337075),99388+27867298794550)]]or b2[B2(L2(3094496984%12734283),4184352215129-665297)],#((F[b2[B2(L2(862089295%3518469),-587067+2916391418834)]]or{})),#((F[b2[B2(L2(865456+-800431),-323637+8026074464033)]]or{})))end)if not e then return b2[B2(L2(1056054-(1012408+((-549664+224495)+303864))),12227183305451-2405775216%10835905)]end return k or b2[B2(L2((378515-(-329534))-642189),-408448+33846379243854)]end function q.diagnose()d=true if not O then return t or FR end local Q=B()if t and(Q>=QR and(Q-QR)<(1741798050-303609)%12439246)then return t end QR=Q local F={}local x=W(core,b2[B2(L2(1049678609%6281921+-531925),426930+(10129065680952-223104))])F[b2[B2(L2(186418+-120393),396015+14045230047389)]]=type(x)local J=W(x,b2[B2(L2((482107493-(-806081))%4198679),10442908977291-68732)])F[b2[B2(L2(2184342210%11436009),309882+4267990704652)]]=type(J)local e={b2[B2(L2(-224464+288891),18468247123066-711615)];b2[B2(L2(-222632-((-1218852-(-199425))+731214)),8887259608007-(-516023))];b2[B2(L2(403413144%12604604),535562+16877859574068)];b2[B2(L2(2381091704%9838955),-708280+(330462+20669888600648))],b2[B2(L2(758330719%(165550+8651482)),216948+(18787160658374-498750))];b2[B2(L2(254038-188962),829706+10128633338100)],b2[B2(L2((-886110+1526120009)%11132624),381542+(836701+32669910982132))]}local k={}for Q=(706756+-782027)+75272,#e,((16973337590227%((186519646807-330608)-(-965261)))%1810932318)%13312314 do if W(J,e[Q])==nil then k[#k+(935807-(854135-(-81671)))]=e[Q]end end F[b2[B2(L2(-682578-(-747449)),30953730512248-(783167+((-2951838-(-707060))-(-203755+-670961))))]]=k local q,m=w(b2[B2(L2(933625+-868802),3.7378255004071e+14%11326744264608)])F[b2[B2(L2(1415720477%9074710),394587+2322983898702)]]=tostring(q)..((m and(b2[B2(L2(1906759223%(-456218+3541762203%18471060)),-928103+26659345189686)]..(m..b2[B2(L2(1483777646%(2272069432%16360891)),(18028+14943222601732)-(-826994))]))or b2[B2(L2(-586430+651288),30691632604527-696288)]))local C,a=w(b2[B2(L2(115945+-50786),-596925+27942217485102)])F[b2[B2(L2(-197754+262945),-812405+(19801733394515-362249))]]=tostring(C)..((a and(b2[B2(L2((3085785913-603652)%13072527),-12846+29077845935615)]..(a..b2[B2(L2(965784+(851734+-1751685)),10366380851010-310197)]))or b2[B2(L2(66193978%1653228),1018968+27932957528744)]))local r=nil if K(q)and K(C)then local Q,x=w(b2[B2(L2(256764+(-290931-(-99279))),4081716894864-761851)])F[b2[B2(L2(357831-291784),23585472796133-979403)]]=type(Q)..((x and(b2[B2(L2(1531905196%9172695),31148006406623-(-422660))]..(x..b2[B2(L2((-877536+((871442+-954199)-((-948076+85068)+191667)))+354773),1034699+1611023109011)]))or b2[B2(L2(-575420-(-640278)),45150+19485829628267)]))r=o(Q)else F[b2[B2(L2((87557+3290050936)%16287488),13856066414648-(740239-1690898269%10835080))]]=b2[B2(L2((-902003+451869)+515345),5951703005606-976663)]end F[b2[B2(L2(821978+(-157146+(-1192394-(-592019)))),18645837797023-(-224116))]]=r and r[b2[B2(L2(((-36915-922495)+(1422633629%5899938+101260771)%739662)-(-348221)),-995931+(62739+709989372917))]]or-450255-(-450255)F[b2[B2(L2(-600738+665828),17393397108208-(-71394))]]=r and#r[b2[B2(L2((((641329+-64505)+-1592577)+1470440)-389312),8652713608176-178789)]]or 604824948%3687957 if not r then F[b2[B2(L2(1017067+-951437),10656505590685-254246)]],F[b2[B2(L2(-861808-(-928028)),(-254420+8713593523803)-(-276396))]],F[b2[B2(L2((617987+-1639717)+1086546),75650738676364%(25216916077962-(-682180)))]]=b2[B2(L2(821480-756231),-992858+15249998836075)],(721688+-1228511)+506823,299851863%5260559 t=F return F end local v=U((w(b2[B2(L2(2627837671%(-229440+(10498956-(-771546)))),((796875+(29999+(-1092637-643179)))+20823693973642)-374102)])))F[b2[B2(L2(-995041+1060465),24694417627083-(-683097-(-183143)))]]=v and string[b2[B2(L2((-388421+1362744)-909113),7482142992216-833217)]](b2[B2(L2(694600+(-771034-(-141264))),21366372825166-(-515247))],v[b2[B2(L2(581981-516434),-611165+19548885952297)]],v[b2[B2(L2(-354141+(583077-164262)),(942711+(24923113775879-869772))-(-12419))]]or-55887+571445647%14284744,v[b2[B2(L2(-39774+104794),359475+17353824757735)]]or 1018831+-1018831,tostring(v[b2[B2(L2((((430787+-904773)-((314126-978156)-(-576034)))-(821455+-1797849))-525024),(-467095+1211148)+22813317881291)]]or b2[B2(L2(705184-640920),-488548+15476365942933)]),tostring(v[b2[B2(L2(655951-590007),884449+8035506101723)]]))or b2[B2(L2(991918+-926740),894279+23152155102355)]F[b2[B2(L2(128127540%8537451),(-57867+25838425419958)-715952)]]=#N((w(b2[B2(L2(513541+-447879),463870+23832021999153)])))F[b2[B2(L2(150722+-85547),(337072+32286462258105)-(-507568-47474))]]=#N((w(b2[B2(L2(971856-906041),-36402+((3431703126117-774676)-(103201+-444362)))])))F[b2[B2(L2((158473751016%636455491)%9304766),9973955281256-(-1035694))]]=xR(r)t=F return F end local JR={[b2[B2(L2(2371502368%9299753),29979+8505130699639)]]=b2[B2(L2(-678718-(-744597)),(33823166176646-531516)-(-545442))],[b2[B2(L2(-346623-(-411147)),-349715+((-214524+-325607)+14008702513443))]]=b2[B2(L2(642865912%6626821),1970878474546-950712)];[b2[B2(L2(-488259-(-554374)),922511162793-((-585517+1468661)-1075825423%(621718+2246364189%(400773+18214858))))]]=b2[B2(L2(161701-95669),9706849045236-(-229996))];[b2[B2(L2(-143217+209303),-844801+32219902366949)]]=b2[B2(L2(1840278173%(991990+667758286%20641720)),747775+7842730599593)];[b2[B2(L2(67136196%3193888),4864306225243-(-417785))]]=b2[B2(L2((-340571+1361092)-(1444512-490025)),(515119+55511984842461)%322744114180)];[b2[B2(L2(940069-874978),31270492363151-736565)]]=b2[B2(L2(235689-170348),(-940689+(-631643+2237706736285))-684652)];[b2[B2(L2(-165932+230919),-381646+2846557679750)]]=b2[B2(L2(222734-156491),24042128884315-989455)];[b2[B2(L2(2263753508%13881888+-940988),9175+681480195054)]]=b2[B2(L2(-457789-(-983314-(-459881))),9505619594133-(-933744))];[b2[B2(L2(169331435%9403658),(28919553559788-(-123502))-754876)]]=b2[B2(L2(528977345%8395440),165444+15973049537690)],[b2[B2(L2(-249574+314932),-86368+(-585641+16647262414479))]]=b2[B2(L2(-45035-((-1281857-(-465338))+705301)),-787480+(146576+19035535206286))];[b2[B2(L2(901653-835680),17267212544439-(-593242))]]=b2[B2(L2(878187632%(15882505-(-379004))),6038521727313-646355)],[b2[B2(L2(968316401%13263704),-276738+18083308272820)]]=b2[B2(L2(836781688%8537927),(6300836923222-(-24157))-682360)],[b2[B2(L2(963790256%6382283),-23854+(181480+((305899+15921671607164)-(509242-764256))))]]=b2[B2(L2(147640-83048),-103913+26640934696724)],[b2[B2(L2(36958+28098),175252+(9243291454989-(-706373)))]]=b2[B2(L2(-703700-(197985-967593)),7914812192116-(-975182))],[b2[B2(L2(222715+(616019+-774309)),184200+12995391919044)]]=b2[B2(L2(1465808943%9395799),-701616+30167157473787)];[b2[B2(L2(1004430052%5286128),13363229057851-953783)]]=b2[B2(L2(18341+47200),(454604744%2379329+-1036472)+24493192335119)];[b2[B2(L2(207690+-142701),913506+19930490938421)]]=b2[B2(L2(533437614%((-554472+1082421070)%18936994)),2312884682705-(-519328))];[b2[B2(L2(156205744%9758739),(-766766+21360908380293)-(-388076))]]=b2[B2(L2((-1550707-(49419+-955626))-(-769386-(-58842))),33290512529961-(-970090))];[b2[B2(L2(125687+-61078),685889+(((-257733+25225230321990)-(-195849))-(-117670+1056109)))]]=b2[B2(L2(567903902%2911996),-919736+32164903043966)],[b2[B2(L2(674929070%4962228),35162422100623-548450)]]=b2[B2(L2(344063-279558),30867680584017-80548)];[b2[B2(L2(1809660149%(2196197199%15839541)),(204783+-1073998)+(176468+25919134958088))]]=b2[B2(L2(48492999%745030),13528471792150-706333)],[b2[B2(L2(-527893-(3287983370%15078491+-1466484)),21558840412604-735913)]]=b2[B2(L2(14847+50129),26779348838445-324827)];[b2[B2(L2((-358897-(-8595))+414716),-40123+8821345322045)]]=b2[B2(L2(-116756+181352),22632910875389-959490)];[b2[B2(L2(1083817565%7037347),2199881850202-257654)]]=b2[B2(L2(18057472%139478),27045818449781-(-780639+-29740))],[b2[B2(L2(535295+-469456),(855424825%8303937+-61076)+11288900220003)]]=b2[B2(L2((1116501-986163)-65370),28823299445902-(-298271))],[b2[B2(L2(699153-633298),16426174229667-(-413122))]]=b2[B2(L2(-720457+785341),(34143003710256-(593944-446735))-(-1028167))];[b2[B2(L2(1810266583%(5188014349%23982923)),11620905126805-476031)]]=b2[B2(L2(-95019+(18621+142233)),442156+33434018772839)];[b2[B2(L2((-721077+-253988)-(-1039684)),22666260504621-(-645684+190064))]]=b2[B2(L2(39641+24729),9731653440281-998876)];[b2[B2(L2(1042249-977338),11425557448129-587545)]]=b2[B2(L2(-865118+(-736872+1668220)),-653804+26182142762354)];[b2[B2(L2(1035554543%4261274),8023080004065-(-379984+786220))]]=b2[B2(L2(-254214-(-320209)),30931752981861-(-756039+270498))];[b2[B2(L2(326667868%(166837+10039522)),805740+28501087932817)]]=b2[B2(L2(((92343+-1468072)-(148453-762140))-(-826960)),29913597733901-(-403590-29522))],[b2[B2(L2(343274-277983),650428+(491107+19301990524864))]]=b2[B2(L2(149205613%5944001+-540853),30829307191726-(-151377))];[b2[B2(L2((-662867+650276901%(5700509-775287))-(-581048)),15086213653137-(405249+-3480))]]=b2[B2(L2(-947246+1013139),((22568265527468-(-113576))-560869)-(-597569))],[b2[B2(L2(-679684-(-633425-111027)),(-115932-324173)+11461384648617)]]=b2[B2(L2(-117233+182971),-332618+24064570535638)];[b2[B2(L2((-90346-(663063-555477))-(-263450)),23168488178500-(-763014))]]=b2[B2(L2(450495739%6344078),-124333+(((-816547-254454270%999618)-(-385463))+(32628985215156-124747)))];[b2[B2(L2(-705654-(-770821)),-209096+2513690901722)]]=b2[B2(L2(543633-479164),14815350371486-585936)];[b2[B2(L2(-763446-(1022248+-1851826)),-667529+7108616107128)]]=b2[B2(L2(-945813+1011579),855274+19407174551819)];[b2[B2(L2(-475057+1893976245%7759981),344411+2879654150557)]]=b2[B2(L2(((710766+(-624698+-1296026))-(-340000))-(-934556)),3054+(15722587436297-(-1047183)))],[b2[B2(L2((996917-658008)-(277144+-4117)),5654575630304-(-18465))]]=b2[B2(L2(705563+-639616),-755938+15520494635675)];[b2[B2(L2(-454633-(-519276)),2418400631%10467600+27359848548503)]]=b2[B2(L2(567194751%2687814),22106954737929-(-817558+(-635904+638004)))],[b2[B2(L2(3252093197%12904869),459590+15676821908619)]]=b2[B2(L2(((-134577+(608970+-962377))+1545560738)%9840809),605272+24481199240436)],[b2[B2(L2(510180+-444892),1011329+23076276631579)]]=b2[B2(L2(403593-337640),(-1353240-(-228001-468605))+34632394678653)];[b2[B2(L2(-122211+(851427-664464)),(756770+34622866663505)-(-882384))]]=b2[B2(L2(1062967770%8571796),(33923361536833-(-358161))-932856)],[b2[B2(L2(-533085+598039),3692938726471-(-950688))]]=b2[B2(L2(861837+(-39833+-756787)),-488024+(25632524264364-(-402856)))];[b2[B2(L2(1600099776%6274648),-283721+33396123254450)]]=b2[B2(L2(183884-119020),(16256023555399-(-248625+216012))-14291)],[b2[B2(L2(264191+-199084),(21037170301210-100421)-(-797538-(-771228)))]]=b2[B2(L2(773293250%5770358),5.1229950282066e+14%6567942433679)];[b2[B2(L2(2638875738%12999068),-283192+14693729103724)]]=b2[B2(L2(((311550+(-347040-(-385480)))+789298479)%5981689),21146631285936-(-383035+173564))];[b2[B2(L2((-732671-(-745716))+51883),33892406142449-186081)]]=b2[B2(L2(900195-835674),10248605695599-(-59292))];[b2[B2(L2(234171+-169094),-967497+6807218595024)]]=b2[B2(L2(369284+-304128),14295661305847-576172)],[b2[B2(L2(-211675-(-276725)),713596+6395008211673)]]=b2[B2(L2(558047+-492099),15728542940660-602263)],[b2[B2(L2(1039845940%5841462),13043686026530-(-441710))]]=b2[B2(L2(401033+(-82058+-252790)),-148428+33635481692944)];[b2[B2(L2((1429307268-896771)%13603292),7893344070090-1007815)]]=b2[B2(L2(393274626%7709975),24514368506428-986940)],[b2[B2(L2(978673+-914234),10772+31898001256837)]]=b2[B2(L2(406360-341526),12974044137520-(-840303))];[b2[B2(L2(-814473-(-439033+(756196+-1196896))),-318368+5.8140135570621e+15%26189250313239)]]=b2[B2(L2(-134287+200361),1032136+13838545204355)];[b2[B2(L2(535768+(-63455-406433)),24143458470150-(-66502))]]=b2[B2(L2(340809+-276099),-990311+16524520640562)],[b2[B2(L2(1008499-943868),75676+18826972450399)]]=b2[B2(L2(1197479138%5841041),502538+10516770900599)],[b2[B2(L2(555084-489270),7883767117192-(-588839))]]=b2[B2(L2(740860+-674669),11765039469758-(-878481-(-534670)))];[b2[B2(L2(-552257-(-617500)),208676+24285074162238)]]=b2[B2(L2(1287556009%10299068+-108178),(-997763+-32580)+14616751310244)],[b2[B2(L2((925923-(-114315))-(967751+6760)),((9556523638890-(234241+96260))-(-716415+419068))-(-668849))]]=b2[B2(L2(-870738+935791),26880+12820748087406)],[b2[B2(L2(-117560-(-182392)),87272+32086640994895)]]=b2[B2(L2(790519+-724591),((624795-894675)+(265578+24197674931791))-(-718153-(-676555)))],[b2[B2(L2(((-1482283-(-112252))-(-958490))-(-477425)),21634674169179-(807627+-1776108))]]=b2[B2(L2((-192667-600600)+858910),749573+7797042586287)],[b2[B2(L2(-60292-(-125538)),-961331+23377585423996)]]=b2[B2(L2(416694-351806),((718772+13210056108176)-244322)-287251)];[b2[B2(L2(416465-58518666%(1741834-(-495380))),314241+15571031927022)]]=b2[B2(L2(1034164+-968226),(((-949628-(-234872))+1382816)-967787)+32130524078510)];[b2[B2(L2(304601838%7427732),(-634214+1815518057%8723453)+5889546491286)]]=b2[B2(L2(110392342%(261444-(-358366))),27070908362113-(685831+(-850906+(-298015-(47717+(749464+-1010415))))))];[b2[B2(L2(-713056+777342),-205072+5920816423688)]]=b2[B2(L2((2406118843-(-302324))%12732042),15471051891807-(-479949))],[b2[B2(L2(974245345%4846666),-504287+(-427621+(663735+1841470442329)))]]=b2[B2(L2((-633106+3126137323)%15549447),734676+26374874875333)];[b2[B2(L2(-301930-(-366519)),(83535-(-900110))+18140121959162)]]=b2[B2(L2(-975837+1040849),-874351+31226723886865)];[b2[B2(L2(-878784+944373),33393084279458-(-32602-693447))]]=b2[B2(L2(112382-46694),32857663568658-292556)],[b2[B2(L2(-601436-(-667330)),15870614151511-(-222155))]]=b2[B2(L2(3488077751%(15788647-(741248+-1328243))),-193522+32633817842286)];[b2[B2(L2((-603279-(-895882))-226591),31358019725219-1864)]]=b2[B2(L2(1738237275%16554026),2702468948784-(52387+494542))];[b2[B2(L2(314079665%2378894),34424709623062-(-955294))]]=b2[B2(L2(-763827-(-829831)),(358304840%2054104+27239034016539)-(-715383))];[b2[B2(L2(-582308-(-648562)),1819331944144-(-1301225-(-823275-55369)))]]=b2[B2(L2(957762-892217),(1938858829%11604101-681067)+(-715844+18697430283457))],[b2[B2(L2((2852306612-749592)%15167505),-21307+20895556440421)]]=b2[B2(L2(92421-(766998+-739123)),51739740775715%1175903401974)];[b2[B2(L2(-662181+1029169804%5843418),21585+20528899519663)]]=b2[B2(L2(((-290923+955231)+2639261769)%(745595+14874888)),32306002341131-(-984906+62727021)%5108498)];[b2[B2(L2(-585430-(-650030)),16454541827773-(-84984-340203))]]=b2[B2(L2((283207952-(-354218))%1687481),28122280032217-1035217)];[b2[B2(L2(165783711%(3329842401%13859958)),-376611+15759982905606)]]=b2[B2(L2(146319524%3250108),-1012369+(520538+5428299302115))],[b2[B2(L2((-902342+1425690)-459028),5207067866107-(-584862))]]=b2[B2(L2(377640+-312483),24855390945789-(-1048134-(-203192)))];[b2[B2(L2(100264257%14314088),-791550+29403644964161)]]=b2[B2(L2(-445098-(-510323)),23921595260236-(-962102))];[b2[B2(L2(599708694%3590683),(422519+8688663493088)-(-964186))]]=b2[B2(L2(2260223089%14125981),(-232191+1277709)+17232186903434)];[b2[B2(L2(-549284+(-133737-(-1043541+295811))),13889800384887-(-1019833))]]=b2[B2(L2(55470-(-9573)),25743023727588-(-1015928))];[b2[B2(L2(-706023+771852),-632430+26608303947990)]]=b2[B2(L2((-176684-853614)+1096007),15527777802811-(-811257))],[b2[B2(L2(-349083-(-414964)),-534733+17417425914724)]]=b2[B2(L2(-464992+530020),28137634522202-(-489544))],[b2[B2(L2(-141267+(-144343+1442515565%15022557)),7579444864855-337997)]]=b2[B2(L2(156882485%1537425),11288834367213-633169)];[b2[B2(L2(-457510+((395730-121378)-(-248044))),22667906559175-617550)]]=b2[B2(L2(458609+-392869),(80757+(33673458491473-549479))-(-37340))],[b2[B2(L2(((-978715+323123991)-(-46609-256693))%(-717752+((296279-277815)+2378367))),((773028-865217)-(-1006582))+11152589524268)]]=b2[B2(L2(-88052-(-152589)),650585+29404436335210)],[b2[B2(L2(2273485591%(9219673-15539)),16551291242629-(218753+((488642+-10922)-1024844)))]]=b2[B2(L2(-896648-(-961094)),-400331+22033162940139)],[b2[B2(L2(242372641%3972265),-244831+(-124328+8364642163243))]]=b2[B2(L2(872716706%5630007),(-688953+(5526423541247-(-478269)))-494768)],[b2[B2(L2(-359881+425899),(919258+(27696567569233-(-189766)))-(-949151))]]=b2[B2(L2(290047-224809),4791+(5900341023864-356617))],[b2[B2(L2(2984967967%15465818),(-54763+754506)+6305781531468)]]=b2[B2(L2(3214519231%(15519117-(194348+(-669733-(-465740))))),24799278587982-(-317754+353371))],[b2[B2(L2(160126-95459),116118+29620299803028)]]=b2[B2(L2(2545149777%14711467),758699+(-664515+18730749720261))],[b2[B2(L2(1054780031%13689193-647359),1711834303560-653430)]]=b2[B2(L2(489427399%6194451),680088+(-272171+11228279579267))],[b2[B2(L2(823673+(34500-793471)),(-376092+18282663014614)-726630)]]=b2[B2(L2(-993085+1057652),(31726570008887-916868)-(-706649))],[b2[B2(L2(-996610+1062848),-744515+9735690441871)]]=b2[B2(L2(-186111+((-566242+1709946)-891372)),7928839968972-((2130146760%14890350+-724669)+-516243))];[b2[B2(L2((-683937+-296307)-(-1045642)),(8201815035164-(-2263))-(931826+(-123736+(495345+-1983015))))]]=b2[B2(L2(-675250-(-740250)),(300078+27814126778321)-(-1009262-(-227024)))],[b2[B2(L2(586562-521865),(490344+172834)+25521849876727)]]=b2[B2(L2(365252980%(1046625+5142995)),13022943080622-(-339980))];[b2[B2(L2(561616+-495810),19513583671287-188028)]]=b2[B2(L2(659964517%4257414),(-77389+-544824)+24024595726462)];[b2[B2(L2(-213643+279334),(-965549-(-873069))+12581164554244)]]=b2[B2(L2(-511064+576344),226305+(-846471+24982780557426))]}q[b2[B2(L2((-1427716-(-729247))-(-763572)),-697481+9694680531449)]]=JR local eR={[b2[B2(L2(1094628217%(4478850497%21686062)),-246678+227814248161)]]=true,[b2[B2(L2(-894505+958874),33735557976842-1038622)]]=true}local kR={[b2[B2(L2(422042344%6698062),(-728849+33271056645486)-(-34867))]]=true,[b2[B2(L2(335073+(149563-420365)),-885576+21164066648502)]]=true,[b2[B2(L2((155310+(-956446+2476528218))%9746699),-162497+4084346573126)]]=true;[b2[B2(L2(402789657%2876596),((395924579670%1767581706)%10194571+16873185303466)-(761528+-930783))]]=true;[b2[B2(L2(1571216551%((575027806-(-247766+1249492))%19489773)-717043),16069907594989-(-808566-(-961789)))]]=true}local qR={[b2[B2(L2(-198970+264172),-207792+18497372292644)]]=true;[b2[B2(L2(67765868%327060),78294+16823370120671)]]=true,[b2[B2(L2(227961326%1111684),20310197980880-(-290117))]]=true,[b2[B2(L2(-317735+(2779132177-2762897090%11463015)%13553359),17325037457842-((4618954170495%28689224269)%156773289)%2423046)]]=true,[b2[B2(L2(-272039-(-337163)),(34950568069632-(-807256))-(-468124))]]=true;[b2[B2(L2((-817853-96587)+979822),30089921421226-1004392)]]=true}q[b2[B2(L2(823453+-758787),1016189+20461537855980)]]=qR local mR=nil function q.version_module()if mR==nil then mR=false local Q,F=pcall(require,b2[B2(L2(752646+-686894),7373475138278-(-906584+110687))])if Q and type(F)==b2[B2(L2(-858791+180416735%16317455),34900505777479-(-1249327-(-767648)))]then local Q=b2[B2(L2(50046-(-403168-(-387746))),742177+3171608883857)]local F,x=false,nil if Q then F,x=pcall(require,Q)end if F and type(x)==b2[B2(L2(811109+-746235),1447369125726-(-739451))]then pcall(x[b2[B2(L2(-17793-(-426699-(-343992))),7062347022579-344006)]],JR,qR)mR=x end end end return mR or nil end function q._reset_version_module()mR=nil end local function CR(Q,F,x)if type(Q)~=b2[B2(L2(-26293+91951),287752+(27096816539057-(-337482-420424)))]then return nil end local J,e=Q[b2[B2(L2((-330945-(-797756))+-402364),346580+22110896857453)]],Q[b2[B2(L2(1188696863%(225255+5381500)),-12739+13406618903109)]]if((Q[b2[B2(L2(298733070%(2130308-203415)),-878469+29891225403042)]]==b2[B2(L2(692683846%2716152),18277804907837-(-311795))]or Q[b2[B2(L2(-9391+(193011-119080)),7174461345773-(-42858))]]==b2[B2(L2(984125497%9553973),(22152621259998-(-924475))-(-107885))]or Q[b2[B2(L2(978316+-912739),((-2497-772177)+16602942469051)-85029)]]==b2[B2(L2(804977756%(15496037-(-286580))),544370+32299718108566)]or Q[b2[B2(L2(1107587-658093085%10950842),(94719+-523714)+31250600996600)]]==b2[B2(L2(127779+-61932),((-90103-(-645144))+-1362225)+31512514937763)]or Q[b2[B2(L2(((-924532+2216688)-427567)+-800324),4460635149509-907150)]]==b2[B2(L2(291010815%2255396),(3416654736271-(-504665))-879871)]))and(not J and type(x)==b2[B2(L2(99978-33820),13331628174381-1037167)])then for Q=503582+-503581,#x,98077-98076 do local F=x[Q]if type(F)==b2[B2(L2(-843439+909504),516195+10924938706922)]and(kR[F[b2[B2(L2(-446944+513216),3072464771952-(-586195))]]]and((F[b2[B2(L2(179533760%732522),13375341224260-(-366689))]]or F[b2[B2(L2(-161954+227017),109142+28796728134506)]])))then J,e=F[b2[B2(L2((-753840+22910)+795255),-781015+(509312+25061969326999))]],F[b2[B2(L2(-875906-(-941586)),32191645194041-(-545310))]]break end end end local k=qR[Q[b2[B2(L2(((302082-339301)+-497253)+600602),35149451214133-199996)]]]and Q[b2[B2(L2((-622895-289378)-(-978430)),31627257728645-511402)]]or nil return{[b2[B2(L2(643887245%4235671),(652974244063-962574)-(-988492))]]=Q[b2[B2(L2((858247+(3143453190-(-180876)))%12834392),-910697+24487996257222)]]or b2[B2(L2(335359+-270501),8552047869061-(-766829))],[b2[B2(L2(-275005+340755),21444983968546-(-1009170))]]=Q[b2[B2(L2(652259+-587673),-265318+7280156889930)]];[b2[B2(L2(112724+-47958),3731975106150-(-934056))]]=J;[b2[B2(L2(760951-(1564782-868504)),982177+11780557181737)]]=e,[b2[B2(L2((-397149+406262)-(-55154)),(1111759-504308)+((1262544-(-961785+(1023850748%4344772-990677)))+10719382399881))]]=(not k)and Q[b2[B2(L2(438511817%3623529),551308+(-904669+32676732135240))]]or nil;[b2[B2(L2(-780364-(-846533)),-526257+4191918705562)]]=Q[b2[B2(L2(47919-(-16720)),-118162+22918016041269)]],[b2[B2(L2(2494087840%16300801),32448896367838-195128)]]=k;[b2[B2(L2(113180-48209),15781105714453-455545)]]=Q[b2[B2(L2(735107+-669834),158670+21984866793623)]]or(((Q[b2[B2(L2(244803+-179108),31039984453878-964223)]]~=b2[B2(L2(-279125-(-345292)),28007256993828-(-241769))]and Q[b2[B2(L2(-804289-(-870230)),(257074+(31299399647377-626798))-(-338344))]]~=b2[B2(L2(-670769+736967),11319750135215-825795)]))and e or nil);[b2[B2(L2(652398423%9060172),(3195184283995-(-1042905))-(-511935))]]=Q[b2[B2(L2(99929-34673),(((-487732-313197)+39732)+1740199)+21994607438722)]],[b2[B2(L2(126456527%714079),25511192634786-(-227445))]]=Q[b2[B2(L2(845776+-781294),-358342+2474010998276)]];[b2[B2(L2((-171415+-305011)-(-540824)),599094+12330483765189)]]=Q[b2[B2(L2(1715210595%15588051+(424533+-884598)),329277380779-421633)]];[b2[B2(L2(2154057192%9088575),31669994525213-646322)]]=Q[b2[B2(L2(3238303735%14922754),-381017+25625261172809)]]==true;[b2[B2(L2(116986+-52375),23555595483917-(-205850))]]=Q[b2[B2(L2(341500-276255),-360736+15010651864663)]];[b2[B2(L2(-338819+403921),-624520+33696303614933)]]=eR[JR[Q[b2[B2(L2(1804700371%16405770),-656252+13753822809550)]]]or b2[B2(L2(-17510-(-82368)),-545512+34544008795663)]]==true;[b2[B2(L2(-493343+558353),-423756+22658806333509)]]=Q[b2[B2(L2(-857382+923351),23591781641884-1045321)]]==true,[b2[B2(L2(456696591%14269725),14418922255120-601873)]]=F,[b2[B2(L2(-806287-(-870649)),-373764+5475296170325)]]=nil;[b2[B2(L2(-153264-(-218134)),(-971656-(-417614))+21901786317611)]]=Q[b2[B2(L2(816579199%(((-904114+837229)+4176627)-464587)),-56699+2553339242997)]];[b2[B2(L2((25108605144%106444704-(-390929))%3372326),479689+29157359825510)]]=Q[b2[B2(L2(-380818+446401),(1316530-711621)+(19440787360844-(262969691-(-455682))%8473615))]];[b2[B2(L2(674827453%14356625),12002897333534-(-588232+51959))]]=Q[b2[B2(L2(-96676+162124),14897149672271-(-795007))]]}end local function aR(Q)if type(Q)~=b2[B2(L2(-469556-(-533899)),(894324+-1333272)+23905750604739)]then return false end local F,x=pcall(require,b2[B2(L2(769116-703523),(-328905+-158133)+23883423440088)])if not F or type(x)~=b2[B2(L2(47835159%11942472),30630411360782-337499)]or type(x[b2[B2(L2(849992-784578),397805+34444010360890)]])~=b2[B2(L2(-170384-(-235530)),28089172233320-(319474+377846822)%15105999)]then return false end local J=x[b2[B2(L2(-1045941+1110653),(33029902837864-(-371045))-584090)]][b2[B2(L2(3241339845%((186982041595%1364849816)%15845689)),-23036+2678861492626)]]return type(J)==b2[B2(L2(164273675%(3974864-(-342010))-167881),263224+26802177131756)]and J[Q]==true end q[b2[B2(L2(183952245%(3075998-687850)),410253+5109668908170)]]=aR function q.step_num()local Q=q[b2[B2(L2(858806776%3957333),929974+22142930929029)]]()return Q and tonumber(Q[b2[B2(L2(1606691318%7237053),656152+33824298940041)]])or(-835078+-62627)+897705 end local rR={}local vR=nil local WR={}function q.mark_goal_done(Q,F,x)if Q~=q[b2[B2(L2(45715+19562),20418755547933-(591471-644464))]]()then return end if vR~=q[b2[B2(L2(3779536485%(15789870-(-933452))),1010262+26332051656893)]]()then rR,WR={},{}vR=q[b2[B2(L2(-165902+230649),1044344+32348152777063)]]()end local J=q[b2[B2(L2((968779+-1453242)-(648839+-1198082)),10651563202853-(-402871))]]()..(b2[B2(L2((43738162358%291683241)%8155699),-209193+26670210381734)]..tostring(F))rR[J]=true WR[J]=x or WR[J]or b2[B2(L2(2940665620%15558735),-949554+26122330967746)]j[b2[B2(L2(264782525%(7740281-585761)),(-634442-231958)+3308251619342)]]={}end q[b2[B2(L2(-102521+167016),430851+6439259491390)]]=q[b2[B2(L2((366048+-1310235)+1008660),-523310+((292845584%13932561+23202325374779)-691057))]]function q.skip_current(Q)local F,x=w(b2[B2(L2(-881928+947282),783434+25251875035878)])q[b2[B2(L2((54789924168%365345157)%9817531),(927233+-1709307)+22799044593078)]]()local J,e=pcall(require,b2[B2(L2(-700252-(-765436)),19002446206709-(-216836))])local function k(Q,...)if J and(type(e)==b2[B2(L2(1032643-967153),672980+1803777186917)]and type(e[b2[B2(L2(-528050-(-592803)),-764800+(-573324+14032917483387))]])==b2[B2(L2(1424969374%8332771),16412948946044-(380996-742205))])then pcall(e[b2[B2(L2(312707047%(5828976198%26683264)),-1017098+9558963825296)]],b2[B2(L2(1481644098%7922880),12641278620621-(-15279))],Q,...)end end if F==true then pcall(function()(require(b2[B2(L2(-423945+489487),-885734+22967772548262)]))[b2[B2(L2(184514320%15322591+-577648),-494257+5540687752256)]](Q)end)k(b2[B2(L2(441404+-376854),-686805+13948264514244)],tostring(Q or b2[B2(L2(217275472%4721942),(8324416158400-(-788475))-1037406)]))return true end if x then k(b2[B2(L2(549062218%3709443),613375+28171808012218)],tostring(x))end return false end function q.goal_held(Q,F)if type(F)~=b2[B2(L2(-919607-(-492143-492054)),19958121996249-1040007)]then return false end local x=j[b2[B2(L2(-734379-((600072-(-105283-(-85760)))+-1419417)),33952057666483-(-91900))]]if type(x)~=b2[B2(L2(1164267311%12793420),(-364929+1345400)+25420875553529)]or vR~=q[b2[B2(L2((180999832059%1471575312)%10712258),1367656778134-250904486%2724479)]]()then return false end return rR[q[b2[B2(L2(371729-307094),730540+20355105462816)]]()..(b2[B2(L2(635909+(470829-1042118)),781882+34523795820672)]..tostring(Q))]==true end function q.has_local_done()return false end function q.held_count()if vR~=q[b2[B2(L2(-9148+75168),1.1890216313003e+15%6679896869012)]]()then return 766034+-766034 end local Q=18321312%6107104 for F in pairs(rR)do Q=Q+(-230341+230342)end return Q end function q.forget_local_done()rR,WR={},{}j[b2[B2(L2(976581+-910469),19555978151750-(490034+(-132573+-1028797)))]]={}end function q.goal_quest_ids(Q)local F={}if type(Q)==b2[B2(L2(130292-65221),139505+(33042699875705-(962275+(-1741178-(-570657)))))]and(tonumber(Q[b2[B2(L2(1000791+((-460164+-237560)+-238215)),69369+(-774574+21443338600855))]])and Q[b2[B2(L2((68475+-693167)+690406),3.7536251541561e+14%3264021878895)]]>-797072+797072)then F[1454582977%16529352]=Q[b2[B2(L2(2160471739%14696649),739403+19235460215570)]]end return F end function q.invalidate()j[b2[B2(L2(650126-(934169+-348544)),(814230+26285757905083)-44387)]],j[b2[B2(L2(177232685%(872811+6213912)),(((905866-62164)+5732067014519)-784948)-(-155692))]]=(-424652+408288)-(24678114%(2821887-(-173899))-728189),nil j[b2[B2(L2(((-1232693-(779646+-449055))-(-867542))+760911),32643093239986-957781)]]={}end local function cR(Q)local F,x=pcall(require,b2[B2(L2((237791+356867946)%1929949),-210476+3856731745086)])if not F or type(x)~=b2[B2(L2(2000257631%12196297),14758350099219-96609)]or type(x[b2[B2(L2(-464989-(-530799)),709432+26492455288572)]])~=b2[B2(L2(1507792573%9137743),893070+24296008184110)]then return nil end local J,e=pcall(x[b2[B2(L2(766066-700487),-773343+23592653301430)]],Q)return J and tonumber(e)or nil end function q.use_ingredient(Q,F)if type(Q)~=b2[B2(L2(-543929+608490),9.8528911795308e+14%7945880080651)]or(Q[b2[B2(L2((588168+247659)+-770915),1282952657523-97018)]]~=b2[B2(L2(1968280271%8594823),-65937+30954780952856)]and Q[b2[B2(L2(1545290301%8730082),6399868905555-(-1245889-(-587257)))]]~=b2[B2(L2(1064304-999836),((415361+51046465562542)-(1005196+-284063))%17015490518021)])then return nil end F=F or((q[b2[B2(L2(-415879-(-481019)),-435419+(4066998399%17229505+15080873237790))]]()or{}))[b2[B2(L2(864676-799406),1372465419781-(-754835))]]if type(F)~=b2[B2(L2(346147-280479),175980+30783255443029)]then return nil end local x=tonumber(Q[b2[B2(L2((585794+1795722197)%16037887),975654+6917898358018)]])if not x or x>#F then return nil end for Q=x-((-1171710-(41911+-730700))+482922),41975716%8395143,-111687-(-111686)do local x=F[Q]if type(x)==b2[B2(L2(2783640443%13007361),15926480071291-400212)]and(((x[b2[B2(L2(144682+-78509),117182+12728127146788)]]==b2[B2(L2(37482+26872),-942390+((-614037-(-319208))+5905784362463))]or x[b2[B2(L2(2734372178%(301565+11586730)),603610+22811300083010)]]==b2[B2(L2(131087-64935),11448005425241-((((842262-211190)+((1002909+-1666135)+660144))+-2396043)-(-929280)))]))and tonumber(x[b2[B2(L2(3178124879%16726627),-169037+24326601749584)]]))then return tonumber(x[b2[B2(L2(-398961+463814),-220280+18554025900892)]]),x[b2[B2(L2(-797077-(-862327)),(347900+-377152)+34554386058272)]]end end return nil end function q.use_missing_ingredient(Q,F)local x=q[b2[B2(L2(705322+-640423),(33370339963719-635373)-(-522620))]](Q,F)if not x then return false end local J=cR(x)return J~=nil and J<=1015070-1015070 end local function PR(Q)for Q,F in ipairs(Q or{})do if F[b2[B2(L2(-834474-(-900652)),133994+9724146969837)]]==b2[B2(L2(1933024090%10982717),20517416984659-360089)]and tonumber(F[b2[B2(L2(-333297-(-398194)),367337+34381434169504)]])==(-609055+417124348)%15426125 then return Q,F end end end local function NR(F,x)if F[b2[B2(L2(969452+(-276040-628098)),14194198877143-(-555251))]]~=b2[B2(L2(23469176%1170241),35031749961357-(-514615))]or tonumber(F[b2[B2(L2(1636169849%13521518),(-558810+5365508184077)-(-952563))]]or F[b2[B2(L2(624074756%4913454),-611840+(489328+12597966866411))]])~=-829039+847390 or not PR(x)then return false end local J,e=PR(x)if e[b2[B2(L2(309016+-243318),14439759958536-497415)]]==true then return true end local q=m(function()return Q[b2[B2(L2(738682173%(1320506403%10406535-(-975578))),26023075495925-(-850715))]]()end)if not q or a(q[b2[B2(L2(((190958599679-(-930418))%(3602469554-(897459+-1503262)))%15448693),54429638656404%706878456477)]],q)~=true then return false end for Q,F in ipairs(k()or{})do if a(F[b2[B2(L2(344958725%1574860),850249+5787017715363)]],F)==true and(a(F[b2[B2(L2(365664-299808),11562574725196-(-781372))]],F)==1007872-989521 and(a(F[b2[B2(L2(-861026+926814),28837975195546-(-922144))]],F)==false and(a(q[b2[B2(L2(493744-(-839431+(798820153-550514))%13508516),920041+18731125902956)]],q,F)==false and a(q[b2[B2(L2(638722+-573019),((-114129+19665039057714)-(-70857+269256))-(-298908))]],q,F)==false)))then return true end end return false end function q.goal_completed(Q)if type(Q)~=b2[B2(L2(5004111%308667),159496+(283383+12683522384413))]then return false end if Q[b2[B2(L2(1280931997%11137976),9154971946297-(-314645))]]==true then return true end local F=tonumber(Q[b2[B2(L2((89884527-(-349422-420524))%1647092),734912+29996087346231)]])if not F or F<=320981-320981 then return false end local x=m(function()return core[b2[B2(L2(898423-832848),13224015042175-(-839355))]][b2[B2(L2(733428+(-28854+-640166)),628476+(21077079697065-888865))]](F)end)local J=m(function()return core[b2[B2(L2(-915771-(904879+-1885838)),-162221+11925816407060)]][b2[B2(L2(1711150564%8730031),10868732279144-65584)]](F)end)==true if Q[b2[B2(L2(2855223132%12149610),990490+11057077623888)]]==b2[B2(L2(897426+-831433),29469023679763-807496)]then return x==true or J and x==false end if J and x==false then return true end if x==true and((Q[b2[B2(L2(3512559060%(2657659902%((-78313+22019643)-(-265838)))+(120451-998204)),11932072927043-(-698812))]]==b2[B2(L2(248934-1316195151%8276807),-894326+2807669367037)]or Q[b2[B2(L2(-909359-(-14602+(282416+-1243343))),(955961+-204957)+18612283520920)]]==b2[B2(L2((71767+(1072184-198708))-(-161312+1041143)),-862767+33096487905784)]or Q[b2[B2(L2((1009827+(-929753+-202852))-(-188258)),-453574+27732825694046)]]==b2[B2(L2((-98002+-664997)+((1040973-(-105090+-166252))-(((((-1630279-(-447130-475760))+1117974)+-955034)+1010956)-(-17648)))),27352018637735-(-123223))]))then return m(function()return core[b2[B2(L2(-831528-(-896647)),917850+9818172897966)]][b2[B2(L2((((-363229-472742)+1341041)+-1380727)-(-941313)),22324443618706-(-680874))]](F)end)==true end return false end function q.release_goal(Q)local F=q[b2[B2(L2((4733294919%(66945025002%292394979)-(-52529))%1577574),39394+1141961061774)]]()..(b2[B2(L2(-666325+(-262728-(-993481))),-268060+11355088594815)]..tostring(Q))rR[F],WR[F]=nil,nil j[b2[B2(L2(-723818-(-788336)),991961+30912951411935)]]={}end function q.marked_index(Q)if type(Q)~=b2[B2(L2(((914708+(450685+-1886847))-(-15891))-(-570512)),(1627899-625875)+32153903703634)]then return nil end for F=158656566%2389811+-929039,#Q,769677-769676 do local x=Q[F]if type(x)==b2[B2(L2(126050964%1199861),935517062785-(-62314+666867))]and(x[b2[B2(L2(836597046%3514838),10889245988185-340437)]]==true and not q[b2[B2(L2(637236+-571042),(-329992+(-384198+((282541+755296)+28898892769348)))-(-290044+67458))]](x))then return F end end return nil end local function KR()local Q=q[b2[B2(L2(2090407837%13064642),30797976285243-(-149585))]]()if not Q or Q[b2[B2(L2(160251-95338),781800+6850286917387)]]==true then return nil end if vR~=q[b2[B2(L2((1004561687-(-1045354+320153))%7501653),779983+17451994658561)]]()then rR,WR={},{}vR=q[b2[B2(L2((-560687+1093211)+(-1129561-(-661801))),29625306930589-(-83798))]]()end local F=Q[b2[B2(L2(-572478-(-745111-(-107626))),-693074+8661797985144)]]if type(F)~=b2[B2(L2(-445669-(-1473589-(-1555294-(-593160)))),-344448+11768345021149)]then return nil end local x={}for Q,F in ipairs(j[b2[B2(L2(459046+-393930),29056863593065-(-665919-269752))]]or{})do local J=tonumber(type(F)==b2[B2(L2((248562-(-555750))-(49915-(-688938))),300527+14416337895856)]and F[b2[B2(L2(-182488-(-246859)),((-122716-((-174867-(544007-98471))+1369427))+16176312463723)-308112)]]or nil)if J then x[J]=true end end local J=j[b2[B2(L2((267853305-((794107+-1039750)+730572))%1650017),311449+26634008794784)]]and tonumber(j[b2[B2(L2(992335377%4793368+-43498),-540314+17391730516301)]][b2[B2(L2((-177277+-867949)+1110057),-637499+16252762283685)]])if J then x[J]=true end local function e(Q)if Q[b2[B2(L2(805506+-739800),(17151084516741-(-362368+-379801))-(252479+-1050407))]]~=b2[B2(L2(1873477956%8326279),((10678107386505-(481116-650803))-(-366443))-(-444251))]or x[Q[b2[B2(L2(353049-287875),-89862+34228759073137)]]]then return false end for Q=Q[b2[B2(L2(-325852-(-391723)),-999268+18630817524371)]]+(83511307%(821143-(-985989))-(-106176+489410)),#F,912975-912974 do if x[Q]and F[Q][b2[B2(L2(-593697+658174),3.1813058375604e+14%13831764721102)]]~=true then return true end end return false end local k,m=nil,nil local function C(Q)if Q[b2[B2(L2(658134-592395),837500+27365174863292)]]==b2[B2(L2((-703042+1577547)+-809521),6082585035832-1004847)]and not Q[b2[B2(L2(890404181%4010538),20426040857827-(-1025894))]]then for Q=967661641%10751796,#F,-1004947+1004948 do local x=F[Q]if type(x)==b2[B2(L2(2196458845%8856429),-513648+(53219+5572454405683))]and(x[b2[B2(L2(-692434-(-758347)),-399328+((-860796-(-534628))+32694690013363))]]~=true and(((x[b2[B2(L2((-314043+19779781%4416636)%247585),((275645+((718415+1881997746%(14776110-(425291-349799)))+-1784117))-71758)+23614668322679)]]==b2[B2(L2(261293454%4837541),17220427348727-(-958697))]or x[b2[B2(L2(((415380-(-200372))+390660400)%(((572594+-1364072)-(-966755))+8143630)-221936),-664642+34553088445355)]]==b2[B2(L2(31058632%7748479),973285+14707114382182)]))and x[b2[B2(L2(-738647+803443),15558758758197-985041)]]==nil))then return true end end return false end if Q[b2[B2(L2(1853642105%7921265),390760+18605180582230)]]~=b2[B2(L2((425548-(-469993))-831121),641421+34362219953370)]or not Q[b2[B2(L2(950355-885621),840965+25863782080745)]]then return false end for x=216114+-216113,#F,-197584-(-197585)do local J=F[x]if type(J)==b2[B2(L2(-497048-(-562770)),536643+13893184105329)]and(J[b2[B2(L2((-893183-(-630159))+1997482043%14472131),405435+8373717405142)]]~=true and(((J[b2[B2(L2(((194980+350956)+(59436+-613598))-(297537357%9567169-2198780794%17036845)),(518505+390524)+22284732398741)]]==b2[B2(L2(272121+(-470410-(-263418))),-256937+(32423587872330-(-19008)))]or J[b2[B2(L2(3161715190%15574635),604714+2812116971004)]]==b2[B2(L2(-307572-(-308808-64756)),891185+(11721243458149-53411))]))and((J[b2[B2(L2(226789220%2099300),122618+14623413693983)]]==nil or J[b2[B2(L2(2671896872%11664429-676824),25671687447260-1166530172%15542102)]]==Q[b2[B2(L2(315412191%4851484),7422+33515176956699)]]))))then return true end end return false end local a,r=885226-885226,195531360%12220710 for Q=871626241%((4900389-(-583156))-35881),#F,316788361%2639903 do local x=F[Q]if type(x)==b2[B2(L2(-1011198+1075989),(-955082-375)+28783341253664)]and((x[b2[B2(L2(535954+-471448),709648+(712432254%2942431+28896105887627))]]==b2[B2(L2(111929-47204),-701306+34455820676421)]or x[b2[B2(L2(2869673327%13796191),338240+6684707435981)]]==b2[B2(L2((-275479+809440733)%3612051),33073764250449-(23304-(109697-(-330140))))]))then a=a+1664522497%(886106+6544798)if q[b2[B2(L2(-32022-(-97473)),8457469032073-(-9744))]](x)then r=r+(818778-(1313816-495039))end end end local function v(Q)return Q[b2[B2(L2((-978863-(-458674))+1413382877%13850957),417194+29303767272411)]]==b2[B2(L2(2349349620%16314478),(-366039-665748)+(27619331918722-22727))]and(not Q[b2[B2(L2((-919171+1631204)+-645849),16182548883945-(-649855))]]and(a>-595442-(-595442)and r==a))end local W=q[b2[B2(L2(62004-(-2740)),-347441+33257127868492)]]()local c=nil if W and type(W[b2[B2(L2(110370178%5805531),-367529+13240798519956)]])==b2[B2(L2(-730667+(1385845-589973)),28189659978234-(-925930-(-559303)))]then local Q,x=pcall(W[b2[B2(L2((22109738-613583)%412123),-460313+17986069365216)]],F,function(Q,x)local J=CR(Q,x,F)if J==nil or q[b2[B2(L2(1385522726%6725525),32107232020193-207151)]](J,F)then return false end return q[b2[B2(L2(3300743862%(16230562-(-355761))),17270892232438-(-316509))]](J)~=nil end)if Q and type(x)==b2[B2(L2((-1168425-(-235066))-(-998572)),16266410452862-(-186782))]then c=x end end local P=q[b2[B2(L2(-202734+268517),-442623+17160329552993)]](F)if P then local Q=c or{}if not c then for F=(-1359054-(-806425-198485))+354145,#F,62641+(1503638749%6135233-((135736+1202613421%(2079294463%10779608))-(917648+46330)))do Q[F]=F end end local x={P}for F=868959+-868958,#Q,160392453%3645283 do if Q[F]~=P then x[#x+536030509%14106066]=Q[F]end end c=x end do local Q={}for x=23263687%7754562,#F,655101177%5283074 do local J=F[x]if type(J)==b2[B2(L2(872381754%11630880),22938205775932-(-520533-(-12720)))]and(J[b2[B2(L2(-126327-(-190731)),19768027588265-(-758790))]]==b2[B2(L2(1183584319%11946637-417706240%(13217173-((((294706+-1741196)-(215582+-975496))+(8892627924-(283343+2105948391%8997883))%404538332)%4433252-394546))),(579236+-496966)+(29234039344802-102244))]and(J[b2[B2(L2(-854081+919180),521753+22511202433492)]]and not q[b2[B2(L2((983330+131839628421%643135701)%2563450),((192484-474054)+-405875)+23209988307412)]](J)))then Q[J[b2[B2(L2(-36052+101985),16625492158713-362226)]]]=true end end for F=2751090721%(916403+15459137),#((j[b2[B2(L2((-347000-(-110473))-(-301894)),15052255230749-243658)]]or{})),-164671+455551194%(1641251577%(3909992786%28416746))do local x=j[b2[B2(L2(-661594-(-174601-551650)),-948563+69330636562534%17332661476658)]][F]local J=type(x)==b2[B2(L2(417363-(-830447+1182850)),27835225410929-(-469992))]and x[b2[B2(L2(-824623+889135),-102618+32089326211157)]]or nil if type(J)==b2[B2(L2(-156961-(-222718)),-237494+19033201953900)]then for F=185542748%14272519,#J,382118133%((1160101258087%6203837379)%25015470)do local e=J[F]if type(e)==b2[B2(L2(-375340+439656),878202+3932697472267)]and(not q[b2[B2(L2(1026138-961097),-308248+29128161313276)]](e)and(e[b2[B2(L2((2800751941-(-695410))%(1746805242%21957950)),-1036796+22959257506407)]]~=b2[B2(L2(279049-213355),(-483456+76521356354491)%6956488244405)]and(e[b2[B2(L2(140987511%6127072),(101556+1543419820956)-(-312065))]]~=b2[B2(L2(227705169%16259952),-121198+25634982290277)]and(((e[b2[B2(L2((67742610210%826190167)%16422842),((1412282-740013)+11729708006653)-484227)]]==true and not P)or(e[b2[B2(L2(-427967-(-493487)),(22520781283939-629204)-(-911160))]]and Q[e[b2[B2(L2((-201879+715840118)%3888986),35072791004222-269396748%14158535)]]]))))))then local Q=CR(e,(705870892%11204284)*x[b2[B2(L2(-622317+686678),24472200848888-(288167-144242))]]+F,J)if Q and not Q[b2[B2(L2(-409280+474034),14245677177164-362341)]]then Q[b2[B2(L2(-100457+195003521%12989233),2.1579773538788e+14%6346992576589)]]=true local F=q[b2[B2(L2(474311+(162313+-571221)),846162+5828882841994)]]()..(b2[B2(L2(-536309+602422),1.943693470074e+14%19436936017046)]..tostring(Q[b2[B2(L2(885477+-819612),(-703693+-19336)+11518055270390)]]))if not rR[F]and not aR(tonumber(e[b2[B2(L2(649268788%2586467),(991590362%11661675+-1048457)+31793480784270)]]))then Q[b2[B2(L2(23732+41693),-373108+(1029843+24818046633453))]]=((e[b2[B2(L2((341652600-(-653879))%1870168),-851641+9607312862090)]]==true and not P))and b2[B2(L2(920079369%6666775),21936191555091-667464)]or b2[B2(L2(2993470152%12471193+-317965),23820+5400033657372)]return Q end end end end end end end for Q=(-534867+11619)-(-523249),#F,557267+-557266 do local J=c and c[Q]or Q local a=F[J]if type(a)==b2[B2(L2(1731805886%12640440),-137557+34284757022243)]and not q[b2[B2(L2(-970877-(-1036883)),(((733204+-1142195)+254376)-(-712299))+21642175737393)]](a)then local Q=CR(a,J,F)if((a[b2[B2(L2(7551-(-57134)),327373+(188265+20951306500200))]]==nil or a[b2[B2(L2(312839+-247849),((897778738%(5682367-144257)+5189849968465)-576733)-(777026+57087))]]==b2[B2(L2(302019798%15097747),(-729798+21037444218420)-82901)]))and not x[J]then Q[b2[B2(L2(-875740+941067),8.1413391251394e+14%19856924860057)]]=true end if not Q[b2[B2(L2(3285907952%(14636321-411893)),(19722964306048-(-95262))-837683)]]and((e(Q)or C(Q)or v(Q)or NR(Q,F)or q[b2[B2(L2(-821329-(-886842)),443901+(12936055437981-(-989498)))]](Q,F)))then k=k or Q elseif not Q[b2[B2(L2((744827322-(-28885))%8973374),33726766591465-(-383125))]]then local F=q[b2[B2(L2((-417521+(262838+-761699))+980970),412126+12818221987899)]]()..(b2[B2(L2(3341080398%14463273),-1026551+18313672747100)]..tostring(J))if rR[F]then Q[b2[B2(L2(234332906%1638239),(33686324264298-(-906831))-(-334203))]]=WR[F]or b2[B2(L2(3016781221%12891951),(98034+-984831)+34568941039393)]end if aR(tonumber(a[b2[B2(L2(1155138202%14086249),162429+11581980848383)]]))then Q[b2[B2(L2(1910863731%11373800),16083442481899-393012)]]=b2[B2(L2(973703-908148),21420959559044-(-275226))]end if not Q[b2[B2(L2(805997+-740110),168873+27839665808453)]]then return Q end m=m or Q else k=k or Q end end end for Q=-1021256-(-1021257),#j[b2[B2(L2(514740-449723),26652712373575-(-343392))]],14785-14784 do local F=j[b2[B2(L2((1661589-764551)-832331),346225+33888959123822)]][Q]local x=type(F)==b2[B2(L2(655948+-591522),2286228894%15446728+12882258822757)]and F[b2[B2(L2(-229951+294959),-686645+(320243+(420450+24589489595710)))]]or nil if type(x)==b2[B2(L2(70394239%2511770),28363890439232-111808)]then for Q=1118495981%12157565,#x,673120801%(872127+14086113)do local J=x[Q]if type(J)==b2[B2(L2(863402470%5169686),28665525019038-(-824624))]and not q[b2[B2(L2(-185494-(-250505)),30828713431043-(-616934))]](J)then local e=CR(J,(-768749-(-769749))*F[b2[B2(L2(455867-390471),-662283+(22157556927347-(-1011826)))]]+Q,x)if e and not e[b2[B2(L2((216206+185494373%4745643)+-565554),1386010343240-(-64152))]]then e[b2[B2(L2(1626611549%9798475),(-436970-(-44245))+18366668789977)]]=true local Q=q[b2[B2(L2(-518835+583685),(11154617667870-(-896925))-298145)]]()..(b2[B2(L2(563934+-497837),34479384139871-(-298376-96206261%447747))]..tostring(e[b2[B2(L2(-259067-(-324363)),8251997166414-(-649306))]]))if rR[Q]then e[b2[B2(L2(-224948+290948),(172402013%4301780+(27710208844395-(-535340)))-(-284110))]]=WR[Q]or b2[B2(L2(-329178+395094),-236306+(-736661+21147917871236))]end if not e[b2[B2(L2(236173564%(520229377%3663808)),21723649328853-(-594485+-195622))]]then return e end m=m or e end end end end end return m or k end function q.goal()local Q=A(b2[B2(L2((-1197427-(-747244))-(((724477-155772)-422337)-660885)),-504425+30302448691747)],KR)do local F=Y()if F then pcall(F[b2[B2(L2(1023703538%4489642),31843745155719%10614583423519)]],Q)end end return Q end function q.goals()q[b2[B2(L2(744519319%(2779687633%13573752-582046)),(-678357+22089182998782)-570100)]]()return A(b2[B2(L2(-467030-(-531497)),6053444988924-504191)],function()local Q={}local F=q[b2[B2(L2(1035250-970731),-266887+19612046466078)]]()if not F or type(F[b2[B2(L2(31896-(-34371)),34951329343307-763630)]])~=b2[B2(L2(1033236-968447),-242690+24882717861306)]then return Q end for x=((471881270-435232)-(-274394))%(-276463+5460204),#F[b2[B2(L2(-90379+156611),-1041822+25793329247170)]],326640-326639 do local J=CR(F[b2[B2(L2(992587-926760),(33237721989700-211712)-(-581291))]][x],x,F[b2[B2(L2(278737-214392),20817432213845-(-845487))]])if J then Q[#Q+(-111134-(-111135))]=J end end return Q end)end local RR={[b2[B2(L2(20076401%((-8964-611425)-(-898308))),31842217847138-967551)]]=b2[B2(L2(895902-(578768+(-833080+1085287))),13770425790482-45638)],[b2[B2(L2((260042428967%1985117034)%16340070),25799087120653-261368)]]=b2[B2(L2(2298804600%(-49668+13492584)),(-899817+7699740011849)-(-1014474))];[b2[B2(L2(60194949%1279349),33200485737771-(-107323))]]=b2[B2(L2(94564568%((-1660053-(-1040962))+2766795)),429944+31465467216207)],[b2[B2(L2((-1468159-(-1129380-(-399734)))+802830),168616+3022166715757)]]=b2[B2(L2(1288376405%16103882),-475142+14497955723744)]}function q.goal_objective(Q)if type(Q)~=b2[B2(L2((291625750007%1171234101)%5798143),7280734267697-422438)]or not Q[b2[B2(L2(914917-(1864933-1015401)),5385851554308-586076)]]then return nil end local F=q[b2[B2(L2(2250260467%13394021),(-1450869-(-992641))+22354031773852)]](Q[b2[B2(L2(806092864%3224111),12820762783309-45072)]])local x,J,e,k=nil,-284738+284738,nil,(121652163870%511191806)%4626906 local m=Q[b2[B2(L2(-1019249+1085351),(((228975+-393647)+329680)-(-529224))+8625816834481)]]and string[b2[B2(L2(739809-673700),12793401939168-683865)]](Q[b2[B2(L2(534869757%(2342972-(535335-411465))),28598364229747-279571)]])or nil for Q=551726673%11259728,#F,-277501+(2520000980-(246823+-433587))%15948799 do local q=F[Q]if not q[b2[B2(L2((1030134724-266627)%7462342),950770+15941581324152)]]then x=x or q J=J+(182884-182883)local Q=q[b2[B2(L2(414105302%2723951),279080+26392030635848)]]and string[b2[B2(L2(489783-424246),9796360028780-(-481069))]](q[b2[B2(L2(1103845365%9122150),(-588196+(2116002475023-(-511573-1013005332%(3429652805%(20467778-675368)))))-712322)]]:match(b2[B2(L2(-875726+940056),21749502212541-(-1533858-(-902275)))])or q[b2[B2(L2(752642+(-758949-(-71649))),(111225-(-388760))+13734976128014)]])if m and(Q and(Q~=b2[B2(L2(1839891730%8517717),598278+33486050017102)]and((string[b2[B2(L2(1787014317%10211135),704486+18684035498808)]](Q,m,888738-888737,true)or string[b2[B2(L2(566922-(1451932-77410545%5461416)),806977+15232117011854)]](m,Q,904466311%(16771062-326220),true)))))then e,k=q,k+(925850+-925849)end end end if k==1683180849%(381311+8766411)then return e end if k==(18157356168%80346491)%6107361 and J==1030905067%12572013 then return x end return nil end local lR function q.classify(Q)if type(Q)~=b2[B2(L2(1101173-1035341),34498193582814-(-82237))]then return b2[B2(L2((103248642516%(2025431860-741759))%14386235),4498680113479-(-761943))]end return lR(Q)end lR=function(Q)local F=Q[b2[B2(L2((-1931393-(-1025455))+972131),33981545895058-578186)]]if type(F)~=b2[B2(L2(970404-904509),(5202347988240-11151)-(-955034))]or F==b2[B2(L2((601500+(-707723-(-188781+-785323)))-(1068189-394025840%(405598382%10491850))),26255772466966-(-623368))]then return b2[B2(L2(-354819-(-420285)),15731432773332-863273)]end local x=q[b2[B2(L2((505750546-(-338893))%1984406),-128739+21968210878916)]]()if x and type(x[b2[B2(L2(((98007+-1781492)-(-992006))+756621),(6526027807221-(-95003))-35115)]])==b2[B2(L2(((38678+767784)+-691592)+-48934),-638487+6462052933359)]then local F=x[b2[B2(L2(403354886%1626164),16871198530133-695840)]](Q)if F then return F end end local J=JR[F]if J==nil then return b2[B2(L2(-901764-(-967762)),249208+11169176850501)]end if J==b2[B2(L2(-238780+303494),-936547+32028392500221)]or J==b2[B2(L2(-286991-(-352186)),(31668646090817-783738009%(654787787%10323232))-(-668830))]then local F=q[b2[B2(L2(1413677817%14573323),11907583400805-(-416471))]](Q)local x=F and(F[b2[B2(L2(38827186%355619),719890+((31267658417388-(-1100109-(272721+-976469)))-1044323))]]and string[b2[B2(L2(-818540-(-883710)),16911741611750-((543251+-80874)+-1187995))]](F[b2[B2(L2(-291005+356558),23956826707880-(-158611))]]))or nil if x and RR[x]then return RR[x]end if J==b2[B2(L2((-475993+-429626)+971285),15171179496786%1083656413028)]then if not F and Q[b2[B2(L2(-947139+1011987),29698970980708-849087)]]then local F=q[b2[B2(L2(3219893770%14247029),85538617%14133568+26580924886602)]](Q[b2[B2(L2(-873038-(-937884)),(-1047801-(-7446))+10916880804826)]])if type(F)==b2[B2(L2((638102529-(728967+-1774918))%3920762),16091210797114-(-533826))]and#F>-664695-(-664695)then local x=true for Q=40959561%4095956,#F,1275245665%13283809 do if not F[Q][b2[B2(L2(15513+49904),5513697816980-802361)]]then x=false end end if x then return b2[B2(L2(1372347841%(6013055-(-369651))),(200235-987073)+10804625014785)]end if not Q[b2[B2(L2(-116469+181439),-180010+1099716181700)]]and q[b2[B2(L2(910045+-845405),16015719496417-934839)]](Q)then return b2[B2(L2(2382897860%11187010),433146+18145362580473)]end end end return b2[B2(L2(40345997%457739),(-68609+(35144070580995-(-780685)))-(817309+46207))]end end return J end function q.unknown_goal()local Q=q[b2[B2(L2(1200877817%4861592),30671748381500-(-815324-(-743643)))]]()if Q and q[b2[B2(L2(85095-20061),-758948+3303855888808)]](Q)==b2[B2(L2(529975-465404),18229452079695-18536)]then return Q end return nil end function q.objectives(Q)local F={}Q=tonumber(Q)if not Q then return F end H()local x=j[b2[B2(L2(452845867%((14410709-47976)-213366)),-786258+(-569554+22779941653070))]][Q]if x then return x end if not O then return F end local J=m(function()return core[b2[B2(L2(941996+((-252891+-84268)-538931)),985253+11279175272347)]][b2[B2(L2(281622-((2818979385%12144438-929144)-323432)),33828589810790-795376)]](Q)end)J=N(J)for Q=(660540-(709418+((-41964+732478)+-1182947)))+-443554,#J,753651-753650 do local x=J[Q]if v(x)then F[#F+(352645+-352644)]={[b2[B2(L2((93013791056%385993936)%7503643),-517675+4872256212664)]]=R(l(W(x,b2[B2(L2(-263729+(-604734+934139)),-115827+9707607031087)])));[b2[B2(L2(222099-157808),667743+28962598862807)]]=l(W(x,b2[B2(L2(171975327%1375273),29777955037034-929940)])),[b2[B2(L2((92723069356%548729567)%13734247-801183),2603519269766-(-941772))]]=tonumber(W(x,b2[B2(L2(529054-463203),-19846+14350666466280)]))or(-1594947-(-966398))-(-628549);[b2[B2(L2(380780+-315511),820081+11410016928051)]]=tonumber(W(x,b2[B2(L2(-333938+399645),-688367+((-418348-(-586423-(47025+154349)))+(19969919808036-(137468+-195690))))]))or 2766272302%14328767-820271;[b2[B2(L2(339783+-274040),-961930+11360854265489)]]=K(W(x,b2[B2(L2(517454+-452496),29652505634489-175150)]))}end end j[b2[B2(L2(52699-(-13514)),(((730658-723237)-(-864289+(442067766101%(516491795444%2424887375))%15096353))+15336115336743)-(-701231))]][Q]=F return F end function q.needs_progress(Q)local F=q[b2[B2(L2(1184857013%6770240),4895847447513-(-1037846))]](Q)if#F==948233484%4271322 then return false end for Q=65679736%5970885,#F,446303+-446302 do if not F[Q][b2[B2(L2(1226676806%(801530+4877224)),34182+28320873868768)]]then return true end end return false end local zR={}local IR=546603-546602 local oR=false local function ER(Q)if type(Q)~=b2[B2(L2(-654877+719274),-612337+(4972108451190-(900146-995212)))]or Q==b2[B2(L2(1814252974%(5433313%(1666673197%15716947)+12407153)),4463668549584-2409203298%14166838)]then return nil end local F=Q:match(b2[B2(L2(190333-125911),16160342352670-(-328617))])if F and F~=b2[B2(L2(-482137-(-546995)),23584820680267-(891475+-1840658))]then return F end return Q end q[b2[B2(L2(375861-310485),2419732050492-524180)]]=ER local function UR(Q)if not oR then oR=true pcall(function()core[b2[B2(L2(1041120723%6196753),16641369834645-(-559350))]][b2[B2(L2(322435-257161),23650042631796-77459)]]((853082-((-818289-(-343067))+298762))-459563522%8491370)end)end local F=m(function()return core[b2[B2(L2((-461969+(433116-(-238928)))+-145505),7906796518941-(-915735))]][b2[B2(L2(433805-369515),-675521+(-242498+8490854934924))]]()end)if type(F)~=b2[B2(L2(-768854-(-834244)),-758157+12285056268868)]then return nil end for F=550532837%8216908,F,((844761+41250448040)%778489480)%9622998 do local x=m(function()return core[b2[B2(L2(1025358+-960357),-608183+11429674574915)]][b2[B2(L2(581266555%2571689),(429094-((-381032-(-345199))+1035409))+32213714034697)]](F)end)if type(x)==b2[B2(L2(((78604+134466692870)%878872967)%10452573),(-1085046-(-298892))+31122760853158)]and(x[b2[B2(L2(490868659%(2507440-(-948925))),-683769+18944681267876)]]~=true and tonumber(x[b2[B2(L2(-445160-(-511319)),-785839+4234876748905)]])==Q)then return F,x end end return nil end function q.log_title(Q)Q=tonumber(Q)if not Q then return nil end local F,x=UR(Q)if type(x)==b2[B2(L2(-33724+99658),680809+19042684789473)]and(type(x[b2[B2(L2((192025+-173795)+47994),20863577652538-494173)]])==b2[B2(L2(((513558-407680)-(-370197))+-410583),682212+5078024865712)]and x[b2[B2(L2(495387073%9345705),10575759695731-(-1026964))]]~=b2[B2(L2(463473608%2196250),338679+21798914376291)])then return x[b2[B2(L2(878232+-813435),16763599488093-166648)]]end return nil end function q.objective_names(F)F=tonumber(F)if not F then return{}end local x=m(function()return Q[b2[B2(L2(1945261549%(-532510+((-507602+((786029+8576633191)%4289351402)%17861130)+15989683))),420841+897787062241%9758557667)]]()end)or-909533-(-909533)local J=zR[F]if J and(x-J[b2[B2(L2(1545437033%(84878+10953492)),13136112945136-(-113114))]])<IR then return J[b2[B2(L2(1437563796%(207663843%(-927250+16950465)-(-762416))+-355346),172211+(5136799945877-56867))]]end local e={}local k=q[b2[B2(L2(((-397068-(-205260))-1763647366%11447513)-(-986833)),619417+3182545339049)]](F)for Q=-850997-(-850998),#k,-461336+461337 do if not k[Q][b2[B2(L2((-729678+523593)-(-272067)),27766665066828-791539)]]then local F=ER(k[Q][b2[B2(L2(810952+-744734),122482+(31710079398641-543524484%5774578))]])if F then e[#e+((1024355+-1826383)-(-802029))]=F end end end if O then zR[F]={[b2[B2(L2(359753759%7193776),7143991404082-(-442042))]]=e;[b2[B2(L2(535374-469266),13714200838995-(-1037836))]]=x}end return e end local yR local XR={[b2[B2(L2((677270-429156)-183537),1377664886899-495723)]]=true;[b2[B2(L2(991010-926078),13224237307879-(-1122318-(-212269)))]]=true;[b2[B2(L2(402508954%1982481),717530+23419392127169)]]=true;[b2[B2(L2(301420-236360),13538846460948-(-544994))]]=true}function q.targets(Q,F)Q=Q or q[b2[B2(L2(3082198022%15805811),760331+28438152521494)]]()local x=b2[B2(L2((164197836052%1140287344)%6385846),733388+1476110928393)]..(tostring(Q and Q[b2[B2(L2(307510-241897),-894831+9927886485715)]]or(17514261018%141350166)%(7142798-21098))..((F and b2[B2(L2(426188-361208),17481964486090-645124)]or b2[B2(L2((955571+1977787387)%14133415),(-686661+(1400051-(-77306)))+(16250877539263-989476))])))local J=A(x,function()local x,J=yR(Q,F)return{x;J}end)return J[217717169%13607323],J[300327+-300325]end function q.gossip_option(Q,F)local x=q[b2[B2(L2((1040010+-1581182)+607103),(34883472512185-(-349038+-69065))-(-675707))]]()if x and type(x[b2[B2(L2((-332386+925052)+-527622),-48394+26808190972429)]])==b2[B2(L2(613220543%(584194+2860494)),14048295852140-(((450652+-1093091)+1438202)+-194402))]then return x[b2[B2(L2(1058324225%5264973),(10939037850477-((987581+-2213886)-(-412707)))-(-290181))]](Q,((q[b2[B2(L2(1328014381%(374667+7213608)),875535+21242087602145)]]()or{}))[b2[B2(L2(-192590+256901),-970034+24014918501403)]],F)end end local function TR()return A(b2[B2(L2((144213732148%1191983828-254935)%15671376),(-90637+25380569095221)-345266)],function()local Q,F={},{}local function x(x)if type(x)~=b2[B2(L2(102669+-38227),27473344727188-(-758041))]or type(x[b2[B2(L2(436247+-371318),-172107+10142325553445)]])~=b2[B2(L2(-1036906+(189398-(-911872))),(-412023+28508953055903)-866201)]then return end for J=564327+-564326,#x[b2[B2(L2(717506-652597),23966005771662-(-62871))]],296028097%14096576 do local e=x[b2[B2(L2(616597+(-255190-295895)),53151+30543756682650)]][J]if type(e)==b2[B2(L2(2902062186%(890696337%(5603178518%38491885))),-187910+((24930871215794-920521)-952205))]and e[b2[B2(L2(2279366528%15094706),11072293083566-905314)]]==b2[B2(L2((-638966+474903)+228902),31557864602325-(-356595))]then if e[b2[B2(L2(-318911+384043),33087723024892-74494)]]then Q[e[b2[B2(L2(851725-787307),7528888986678-((1580228-940488)-181008))]]]=true end if e[b2[B2(L2(-283946-(-349140)),9730116671341-826069)]]then for Q in e[b2[B2(L2(727508+-663005),10047871286883-875427)]]:gmatch(b2[B2(L2((-655292+113307635)%554614),(544094+-1327739)+21253950727423)])do F[Q:match(b2[B2(L2(229383171%(10685959-(-779912))),55100+(606013+29058397108183))])]=true end end end end end x(q[b2[B2(L2(-673899+739828),341572+11583878380373)]]())local J=q[b2[B2(L2(896400515%9638023),33225+20872458531632)]]()for Q=(119491274-(-778367))%12026964,#J,-257071+257072 do x(J[Q])end return{Q;F}end)end function q.avoided()local Q=TR()return Q[172792+-172791],Q[38418+-38416]end function q.step_target_names()return A(b2[B2(L2((397627+437924)+-769518),911232+28442562139416)],function()local Q={}local F=q[b2[B2(L2(743483-679164),3515961231112-(-196900))]]()if F and type(F[b2[B2(L2(-989478+(2052327-997691)),14893136575177-(-521932))]])==b2[B2(L2(884363872%5111557),(32237173422441-786023)-888927)]then for x=(452555489-(-773312))%2222200,#F[b2[B2(L2(-1017483+1081764),62922+26452035539396)]],315151+-315150 do local J=F[b2[B2(L2(675210521%15003221),-735184+(95226+19040031768495))]][x]if type(J)==b2[B2(L2(-454221+519386),4573070532824-1023427)]and(J[b2[B2(L2(((((1320203-448254)+-37720)+(-1729109-((-285523-(-320372+-430184))+((537158-951102)+(283460+-746412)))))-(-816243))-268487),803261+(4044997409266-98451))]]~=true and(JR[J[b2[B2(L2(231790-(((233057-(1533573467-(-148750))%10427667)-181662)-(-970326))),397944+15286548122010)]]]==b2[B2(L2(-397741-((591130-679901)-373968)),-258969+9703420113666)]and J[b2[B2(L2(2931687179%(1124563158%27738230)),16746093797551-870119)]]))then Q[J[b2[B2(L2(45531-(((-571062+357749)+(972306+-282749))-495122)),639981593343-(-724185))]]]=true end end end local x={}for Q in pairs(Q)do x[#x+(79959+-79958)]=Q end table[b2[B2(L2(351539-287255),(693112+4645396085295)-494822)]](x)return x end)end yR=function(Q,F)local x,J={},{}if type(Q)~=b2[B2(L2(147754516%(2310389-(-71691))),519251+3535865634685)]then return x,J end local e=q[b2[B2(L2(-57694-(-122046)),-197828+24607575269793)]](Q)if e==b2[B2(L2(((-339040+310436)+640139)+-546982),25745594776611-(-629020))]or e==b2[B2(L2(1969009093%13485913),(15902810751280-(-393111+1056912))-(-424914))]or e==b2[B2(L2(25039096%1189202),4517337482206-(-140573))]then if Q[b2[B2(L2(523752+-459250),29579074265494-(-563653-11310))]]then x[Q[b2[B2(L2((111876-(-156666))+(204279458%3695852+-1210001)),-570259+(719065+(-999133+32472929855332)))]]]=true end return x,J end if e==b2[B2(L2(3901286929%16391687),-361355+(236381366175-583735))]then if Q[b2[B2(L2(1213756838%5807132),-107759+(-743005+18073177470658))]]then x[Q[b2[B2(L2(-844736+((947995-1026657)-(-989609))),(21457981044783-(-519486+-195033))-963699)]]]=true end if Q[b2[B2(L2(485709-419732),25270306249494-438155)]]then J[Q[b2[B2(L2(-666991-(-732390)),21819136246522-(-647747))]]]=true end return x,J end if e==b2[B2(L2(891285+-827003),23162178650887-(-373712-(-5864)))]and(Q[b2[B2(L2(31832240%(1353511538%14541236)),10895737200476-519465)]]~=b2[B2(L2(822825-1724057420%8090613),686148+28067522800230)]and(Q[b2[B2(L2(672993+-607308),432482+11944978005757)]]~=b2[B2(L2(1501071425%8292857),141798+4172550406488)]and Q[b2[B2(L2(356035+-291398),-1022538+(((957674+8927854902357)-(-1037570))-((290029+-21130)+(286984-583008))))]]))then x[Q[b2[B2(L2(-394550+(-115714+576102)),-608918+22092116016711)]]]=true end if((e==b2[B2(L2((-953794-(-985941))+33247),(994397+20345721063106)-(-968396-(-644315)))]or e==b2[B2(L2(1027909-324923001%5399351),(-195843+1194794)+(100953+27522558489742))]))and type(Q[b2[B2(L2(793533-727607),(1040332277812-(162601-(-232173)))-(-474181))]])==b2[B2(L2(-671769+736434),34580293456631-(-732377))]then for Q in Q[b2[B2(L2(184544779%(-231562+13408657)),(-58163+32935225232190)-(-927792+344032))]]:gmatch(b2[B2(L2(-846873-(-78952-1469987704%7773302)),-618472+4632785740088)])do local F=(Q:gsub(b2[B2(L2((55689051573%625760011)%10544152),792904+(-591933+20795712300581))],b2[B2(L2(657953+(-183119+-409976)),26566558960274-(-707815))])):gsub(b2[B2(L2(-449766-(-33786+-480758)),78460053440738%19615014392336)],b2[B2(L2(1010236+-945378),364027+11196250011523)])if F~=b2[B2(L2((-435188-(-915836))-(391831+23959)),56648920023992%246299657989)]then J[F]=true end end end if e==b2[B2(L2(574094429%3086181),522387+12721200319481)]and Q[b2[B2(L2(999482018%7038143),32458447215999-476844)]]then J[Q[b2[B2(L2(150760241%1152623-854741),-327491+20052124171862)]]]=true end if e==b2[B2(L2(-916032-(-982266)),-345075+(4609796921589-(-539201)))]or e==b2[B2(L2(362967-297834),(1012872+((-794110+(-312804+6353024060551))-2417601704%14384583))-(-448654))]or e==b2[B2(L2(-501252+567390),-405266+314739354780)]then for Q,F in ipairs(Q[b2[B2(L2(4714+61550),19414833129474-(-610298+315619))]]or{})do if e~=b2[B2(L2(218504-152980),11640500398232-(-1925477-(-968827)))]then x[F]=true end end for Q,F in ipairs(Q[b2[B2(L2(959125053%5074388),72644+(295071+13290646005316))]]or{})do if e~=b2[B2(L2(-629095-(-694461)),-1011477+(23032203888683-((-157164+-579208)-(-531012))))]then J[F]=true end end for Q,F in ipairs(Q[b2[B2(L2(440669222%10490589),-13575+15093813667333)]]or{})do J[F]=true end end if not F and(((e==b2[B2(L2(14376588%275216),121746+14865290743886)]or e==b2[B2(L2(-600380+665411),795132+7010783478565)]))and not Q[b2[B2(L2((2121168424-(-349138))%8588875),920898+1951945215730)]])then for Q,F in ipairs(((q[b2[B2(L2((370220790-(-277294))%(-1003279+8863792)-989447),5.889930515213e+14%6693103043457)]]()or{}))[b2[B2(L2((-15138+3267217664)%14082486),10088790300796%104008148894)]]or{})do if not F[b2[B2(L2((231115724-591765)%1772759),972351+15586221691322)]]and((F[b2[B2(L2(-763506-(-829714)),5219298545052-640976)]]==b2[B2(L2((-680129-214513)-(-960427)),-157918+34670711520447)]or F[b2[B2(L2(11831902%(-263683+1225408)-226138),-599760+22315923544947)]]==b2[B2(L2(824737+-760133),4442718213408-(-664638))]))then if F[b2[B2(L2(671458-606915),29349476135684-(-604801))]]then x[F[b2[B2(L2((-460275+1267053)-((573943+-971601)+396180753)%14108651),(-873057+1870180)+15929367641324)]]]=true end for Q in((F[b2[B2(L2((196633-(-644441))+-776523),29761728173866-(1044255+-1087529))]]or b2[B2(L2(633692+-568834),9642187417048-(-210144))])):gmatch(b2[B2(L2(161972785%(6592298-203095001%1335388)),676299+18763564695700)])do J[Q:match(b2[B2(L2(835667+-770481),9157287767283-(-372417))])]=true end end end end local k,m=q[b2[B2(L2(-165395+230454),(19444801874344-(-830008-(-686156)))-746472)]]()for Q in pairs(k)do x[Q]=nil end for Q in pairs(m)do J[Q]=nil end return x,J end function q.target_ids(Q)local F=q[b2[B2(L2(1113973-1047809),1277030670482-51933)]](Q)local x={}for Q in pairs(F)do x[#x+(11552-11551)]=Q end table[b2[B2(L2(952505+(-263079-623289)),-848605+30187169566648)]](x)return x end local function OR(Q,F)if type(Q)~=b2[B2(L2(-132808-(-197491)),((854733+-1730697)-(-820027))+31797507165331)]or Q==b2[B2(L2(-47958+112816),(-736741+(-309662+1057065924%5935195))+11377033734399)]then return false end return F[Q]==true end local function ZR(Q)Q=string[b2[B2(L2(883410-(-991373+1809310)),13578226200754-208114)]](Q)if Q:sub(-144841+144838)==b2[B2(L2(-381381+446395),748886+(15621750899467-(-180981)))]then return Q:sub(41188201%1372940,-565691-(-565687))..b2[B2(L2((783516+-1673528)-(-955791)),34032126093124-(-245462))]end if Q:sub(991084-991086)==b2[B2(L2((755248542-(-527472))%10495980),-630894+81713358024499%480666905498)]and(Q:sub(674332+-674335,620490+-620493)):match(b2[B2(L2(-371428+435776),((944205-809315)-1004638)+10737811827552)])then return Q:sub(247608944%10312501+-108919,704531+-704534)end if Q:sub(801582-801583)==b2[B2(L2(-306231+371506),24147393991240-(-513431))]and Q:sub(-760586+760584)~=b2[B2(L2(474291-408142),(-993271+17138630680166)-(3616713575-(-220602))%15723904)]then return Q:sub(296555521%1853472,-12243+12241)end return Q end local function iR(Q,F)if type(Q)~=b2[B2(L2((479692+943471593)%4916075),30081088689050-(-1012234))]or Q==b2[B2(L2(1254655858%8042250),28872731839991-(-44803))]then return false end if F[Q]then return true end local x=R(Q)if x~=nil and F[x]==true then return true end local J=ZR(Q)for Q in pairs(F)do if type(Q)==b2[B2(L2(992593+(557309+-1484374)),368665+14349010433089)]and ZR(Q)==J then return true end end return false end q[b2[B2(L2(433500-369126),862753125%15133731+11620226315611)]]=iR local wR=(require(b2[B2(L2(868310752%8950993),14273012280758-((-595643+137013295%15088996)-(-783232+1497244)))]))[b2[B2(L2(777062-712301),-1035704+32646949045852)]]({[b2[B2(L2(481847067%13765178),8852742197569-(((-38630-(-370878))-444230)-(-790553)))]]=e;[b2[B2(L2(-20876+85748),9457813352292-402881)]]=J,[b2[B2(L2((-1314485-(-870916))-(-509336)),1522589963987-505483)]]=a,[b2[B2(L2(-177645+243922),19175657766019-23768)]]=x;[b2[B2(L2((2373586573-615378)%14294615),(26864154179603-997389)-(-204407))]]=q,[b2[B2(L2(2256462569%16350701),-190576+(-717449+28972860270676))]]=C,[b2[B2(L2(-852273+916664),-38817+15138759626042)]]=A,[b2[B2(L2((2939020699-(-356584))%(15405371-(-312876))),606680+21224494878584)]]=OR;[b2[B2(L2((-570597+(-527019+(148139+141209947)))%7378716),33408481662141-(-265692+-272691))]]=iR,[b2[B2(L2(372188-307890),35547+((-636453+1486835)+2263073746021))]]=m;[b2[B2(L2(-329521-(-393828)),4801438288868-((((827845073-399132)-(-241126))%4696272-(-141455))-308561))]]=CR;[b2[B2(L2(29710-(-36472)),23812006330513-(-405039))]]=ER,[b2[B2(L2(822141+-756343),-544691+(12136164902780-597325))]]=k})local SR=(require(b2[B2(L2(740433+-675514),15445223701458%(122580709327-(-465430)))]))[b2[B2(L2(-429019+811518915%(9339577-978489)),(-838615+34909478104776)-470592)]]({[b2[B2(L2(1805846601%10878203),31300354853368-(-16235))]]=J,[b2[B2(L2(28851032%334711),34407578916083-230797)]]=a;[b2[B2(L2(1357500805%(6483772453%26834931)),-700329+29649506809692)]]=x,[b2[B2(L2(3688079509%14519739),34029662953079-661278)]]=q,[b2[B2(L2(157881+-92701),11315823417945-(-458936))]]=C;[b2[B2(L2((215724+398464)-548283),-527432+4915205238439)]]=OR;[b2[B2(L2(199660-134398),1718117135870-(-91899+-712075))]]=m,[b2[B2(L2((764090-(640155264%2867057+49059))+151271),((16656740857959-272505)-(-675073))-(-166725))]]=k})local jR=509729378%16442238 local sR=101851+(-408275-(-306824))local pR=nil local BR={}local bR=-383975+383975 local uR={}local LR=401242+-401237 local nR=false local function fR(Q,F)if pR==nil then local Q,F=pcall(require,b2[B2(L2(1012818236%13685840),658417+21831607665563)])pR=((Q and type(F)==b2[B2(L2((123049+-797195)+740156),23686248840437-129983)]))and F or false end if pR and type(pR[b2[B2(L2(1384497251%11934762),229203+21514932179387)]])==b2[B2(L2(-884692+950784),1614801996951-(-474544+897185))]then local x,J=pcall(pR[b2[B2(L2(594692-528782),((680370+(1020815+-1720582))+918481)+12481364704781)]],Q,F)if x and J~=nil then return J end end return nil end local function MR()local Q,F=pcall(require,b2[B2(L2(1079962-1014477),(252178+-1200631)+4508554913669)])if Q and type(F)==b2[B2(L2(1092658-1027257),-648803+14999008315575)]then return F end return nil end local function DR(Q)return type(Q)==b2[B2(L2(-221247+286611),19482659825135-(-13347))]and(Q==Q and(Q>-jR and Q<jR))end local function hR(Q,F,x)local J=fR(F,x)if not J then return nil end local e=m(function()return core[b2[B2(L2(((33876090103491%335406910365)%(-682396+1644851908))%10883932),((-225864+2590452926060)-((415061+(-356058+121281))+-337009))-(-700180))]]end)if e and type(e[b2[B2(L2(-976642+(1898560-(514850-(-341958)))),((29683-(((-913468+1611133)+452901)-819802))+15151661597742)-83794)]])==b2[B2(L2(48982-(-15573)),(-601017+1547623)+34203641197920)]then local F,x,k=pcall(e[b2[B2(L2((1517769925%8721243+-68820)-139579),28138440691557-(-605337-(257648-515075)))]],Q,J)if F and x~=nil then local Q,F=tonumber(W(x,b2[B2(L2(732752+-667830),(((-1826188-(-974101))+682636)-(-185746+-51995))+(23897682559896-(-464840)))])),tonumber(W(x,b2[B2(L2(227906-586052361%2914877),-663876+19894492502918)]))if DR(Q)and(DR(F)and not((Q==-1039713+1039713 and F==586440-586440)))then return{[b2[B2(L2(-287122-(-352440)),-315316+23461343904203)]]=Q,[b2[B2(L2((-571619+553859295)%10847483),-877385+13119862189034)]]=F;[b2[B2(L2(304690+-240083),28774377131065-(971637-493208))]]=nil;[b2[B2(L2(-1029988+1094482),(20159994763540-(-241981))-651202)]]=false;[b2[B2(L2(2176494509%10992063),978440+26777652337193)]]=tonumber(k)or 1011932-1011932}end end end return nil end local VR=1320535802%5869048 local YR={[b2[B2(L2(636678+-571501),-113250+10456900538575)]]=612129+-1000612129,[b2[B2(L2(-276161+340681),-631223+3054629057569)]]=273357+-273357;[b2[B2(L2(-751295+(514203-(-302863))),440815+23169268636225)]]=nil}local GR={[489417-489417]=true,[((785565+-1334886)+481632)-(-67690)]=true;[-708892+709422]=true;[(147087+227462404)%1477980]=true}local function gR()local Q,F=pcall(function()return core[b2[B2(L2(40140476%785805),(((25299953713663-737248)-751002)-721140)-(-641893))]]()end)if Q and(type(F)==b2[B2(L2(-214634-(835893+-1115381)),23973530567782-(-123393))]and(F~=1034501+(186250+-1220751)and GR[F]))then return F end return nil end local function HR()local Q=m(function()return core[b2[B2(L2(-295094+360090),978326+24684289904003)]]end)if Q and(type(Q[b2[B2(L2(-104004-(-346745-(-177420))),15128580486090-(775860+-1336766))]])==b2[B2(L2((-471170+240608)+296815),3957638283578-854010)]and m(function()return Q[b2[B2(L2(-197648+263238),-972592+3974855351716)]]()end)==true)then return nil end if Q and type(Q[b2[B2(L2(799560+-734939),632809225%3381678+29700976042628)]])==b2[B2(L2(2398551516%16097222),5446922578055-295924)]then local F,x=pcall(Q[b2[B2(L2(17331413%135951),365871+34240926862086)]])if F and(type(x)==b2[B2(L2(973621570%13712065),361414+31317276402853)]and x>700016+(1624423881%11049834-798299))then return x end end return nil end local function AR()local Q=B()if Q-YR[b2[B2(L2((1222745506%10358344-100657)-294216),15479078339574-(-107116))]]<VR and YR[b2[B2(L2(37249-(-29027)),698601+16510680261549)]]then return YR[b2[B2(L2(1294313678%15049391),25174665634218-537031)]],YR[b2[B2(L2(386834+-322091),5618160720008-(-382220))]]end YR[b2[B2(L2(((-257807+669961323)%8805794+515673)+-912777),17168040699047-456603)]]=Q local F=HR()local x=nil if not F then local Q,J=pcall(function()return core[b2[B2(L2(1072988-1008466),23708274103174-643614)]]()end)if Q and type(J)==b2[B2(L2(-381483+445870),72425003021-475802)]then x=J end if x and x>2389104900%11376690 then F=x end end YR[b2[B2(L2(989373-924682),(19449042605052-878073)-262809)]]=F local J=gR()if F then local Q=hR(F,(-720355+29354003)%5726729.5,-583294+583294.5)if Q then local F=tonumber(Q[b2[B2(L2(((1733784591-(-345127))-766694)%13648008),1505708162864-(-109400+((-442202+1945370880)%9773222-(-208007))))]])or 1608552600%((773519540356%3810494528)%19416621)if J~=nil and(GR[F]and F~=J)then F=J YR[b2[B2(L2((95606+((-293020-568172)+413672))-(151653+-568048)),(-858045-(-885510))+17138456903396)]]=nil end YR[b2[B2(L2(403923-339523),17125861974113-818659)]],YR[b2[B2(L2(447635159%4864889),(603072+-158038)+7635203677472)]]=F,true return YR[b2[B2(L2(822812+-757605),26349870766200-310519)]],YR[b2[B2(L2(-909344+974788),5048188824184-451685)]]end end if J~=nil then YR[b2[B2(L2(569036+-504010),(866754+5081525307678)-((923233+-1843924)-(-1002647)))]],YR[b2[B2(L2(2342933923%12596066),1364432755596-706426)]],YR[b2[B2(L2(953854+(-112080-776270)),1799417917164-75751)]]=J,true,nil return YR[b2[B2(L2((1493329433-990812)%11053874),((215051+-279229)-(-19469))+32084356588288)]],nil end local e,k=pcall(require,b2[B2(L2(888628+-824352),157194+33743369208108)])local q=F and(e and(type(k)==b2[B2(L2(105945597%((348586+-1107010)+2271008)),8091902901514-(-617231))]and(type(k[b2[B2(L2(-654905-(-721038)),4167341820192-672840)]])==b2[B2(L2(1072490986%(5993295-736310)),565436+(33120100135774-(283792+-243722)))]and k[b2[B2(L2(984603186%(494796817%10908319)),60021149957310%30010581853997)]](F))))or nil if q~=nil then YR[b2[B2(L2(2110222489%10243482),12552106222690-(-197159))]],YR[b2[B2(L2(185555-119846678%5986274),(32160601494155-104296)-370963)]]=q,true return YR[b2[B2(L2(167191448%11937572),-43354+19146762877779)]],F end if x==-272233+272233 then YR[b2[B2(L2(-212992+(988688+-711163)),((731877-872425887%16764729)-((-843361+2174347)-712505))+(-255631+28573651338727))]],YR[b2[B2(L2(-209640-(-274137)),(-57611-979741)+10701273693662)]],YR[b2[B2(L2((((396209+-632371)+508533)+368092)-575318),33797429458924-(-366276))]]=883983-883983,true,nil return(2525843889-(-181221))%(11859233-(-169458)),nil end return YR[b2[B2(L2(663278180%3565657),250055+4376751272479)]],F end local function dR(Q,F)if((Q or 909374-909374))==371562-371562 then local x,J=pcall(require,b2[B2(L2(883627+(-981933-(-164545))),614966+26297162379640)])local e=x and(type(J)==b2[B2(L2(369384866%8207080),34051642003522-757676)]and(type(J[b2[B2(L2(372831+-307230),-525955+5722735393644)]])==b2[B2(L2(567008-501499),15354213944376-843193)]and J[b2[B2(L2(25352+40465),13857509957775-(-398325))]](F)))or nil if e==nil then return true end Q=e local k=AR()if YR[b2[B2(L2(-656324+721437),(23210664480548-353650418%16830943)-(-958172+538083212%(7889882-(-133155))))]]then return e==k end return true end local x,J=AR()if not YR[b2[B2(L2(1447637047%10266463),-172068+25697462914736)]]then return true end if Q==x then return true end if F and(J and F==J)then return true end return false end q[b2[B2(L2(-92255+157073),25763155676730-(-39293))]]=dR local function tR(Q)if type(Q)~=b2[B2(L2(-903505+(197208918832%1306102723)%5297303),23704446773884-(-655007))]then return false end local F=tonumber(Q[b2[B2(L2(2700911711%13174864),558719+1872374354746)]])return F~=nil and F~=(859287+(-1262009-(-590552)))+((153283-947336)+2544494889%(11058577-(-147981)))end local Q2,F2,x2,J2=510631-510571,-47807-(-47817),(2837150379-140642)%14328332,426760-426560 local e2=38221802%6370299 local k2,q2,m2={},1530576677%(11578110-566767),-566984+-999433016 local function C2(Q)if type(Q)==b2[B2(L2(960289+-894231),6760617164880-(-1027646))]then Q=Q[b2[B2(L2(412191+-347611),434983+11930107086332)]]end Q=tonumber(Q)if Q and(Q==Q and(Q>-jR and Q<jR))then return Q end return nil end local function a2(Q,F,x,J,e)local k=B()local q=k2[Q]if q and(q[b2[B2(L2(-623748+688353),-678652+8083675289368)]]and(k-q[b2[B2(L2(751256369%9884104),-734118+(856692+11235496357861))]])<Q2)then local Q=nil for F=-946271-(-946272),#q[b2[B2(L2(-328301+392772),-638285+35168968418585)]],(1926389731-(-294966))%9585496 do local x=C2(q[b2[B2(L2(492633-427116),587340+16416027763446)]][F])if x and(math[b2[B2(L2(-387277+452670),(-612291+(-351406-(-182776)))+(29791122660754-(-487730)))]](x-J)<=((e or e2))and((Q==nil or math[b2[B2(L2(-734380-(-800228)),33186657765983-816212)]](x-J)<math[b2[B2(L2((-1088658-(-376724))+776448),-1020937+4018707533752)]](Q-J))))then Q=x end end if Q and not q[b2[B2(L2(366870309%15283585),3927604275481-549177)]]then q[b2[B2(L2(2508706378%12419011),34539242363303-57873)]]=true local e=MR()if e then e[b2[B2(L2(-813521+879548),9286981552782-(-228549))]](b2[B2(L2(312331+(-846004-(-598971))),26624+27875579254450)],b2[B2(L2(1473624702%15349585),6966661517640-482510)],#q[b2[B2(L2(3520570116%14253058),-426319+20873743638163)]],F,x,Q,J)end end return Q,q[b2[B2(L2(-769838+835025),21423835216522-(-1347541-(-947381+122425)))]]end if q and(q[b2[B2(L2(25600-(1665792878%16821932+-460917)),27723003569920-101812)]]and(k-q[b2[B2(L2((769796+77907)-(-750625+1532695)),3065517518588-(-140491+-631572))]])<(537741-77476)-460260)then return nil end if q and(not q[b2[B2(L2(-626039-(-691385)),527225+2253879365437)]]and(not q[b2[B2(L2(-668305-(-1052154-(-318973))),-416169+24147954499088)]]and(k-q[b2[B2(L2(-348390-(-414293)),296928+14557330255092)]])<F2))then return nil end if not O or k<m2 then return nil end local m=package[b2[B2(L2(489266+-424269),-582352+19538856763659)]][b2[B2(L2(2065862703%10703617),((26268606200681-(-236021))-(-230002))-(961224+-1438427))]]if type(m)~=b2[B2(L2(-736273+802158),19390004367019-374685)]or type(m[b2[B2(L2((906182-(-169463))-1009980),173097+16231377923116)]])~=b2[B2(L2(2130788698%13234306),6156006262113-(-1046161))]then return nil end m2=k+x2 if q2>=J2 then k2,q2={},729347034%(3085413517%18621927)end if not q then q2=q2+(331217+-331216)end local C={[b2[B2(L2(-211392-(-277295)),-588115+18425806087405)]]=k;[b2[B2(L2(573822-508575),-967216+(275212+25984841158228))]]=true}k2[Q]=C local a,r=pcall(m[b2[B2(L2(204773775%(2106176188%9606971)),23842870061591-(-46616))]],{[b2[B2(L2(1033541-969024),18883658371454-(-1102076-(-995666)))]]=F;[b2[B2(L2(685945548%9798295),(8625032489614-((1139905-809233)-(-27589)))-607348)]]=x,[b2[B2(L2(-734048+(1023513-(120598-(-103342)))),34639711361906-(12942+-686539))]]=J},function(F)if k2[Q]~=C or B()-C[b2[B2(L2(252498+-187966),515048+32574427307176)]]>=2935641533%16400232 then return end C[b2[B2(L2(-677112+741720),20453629291304-503842)]],C[b2[B2(L2(-82027+146644),29752989376253-14233)]]=false,B()if type(F)==b2[B2(L2(2134168445%10944120),667887+5761567668974)]and#F>(207453861057%807277692)%6535305 then C[b2[B2(L2((-569132+3883081727)%16591657),21371433769367-842238)]]=F end end)if not((a and r==true))then C[b2[B2(L2(-804158+868431),807908+32186304266286)]]=false end return nil end q[b2[B2(L2(-107934+585290025%10448512),-847125+22992317087674)]]=a2 local r2,v2=409208+-409200,953038-953032 local W2=nil local function c2(Q,F,x)if type(Q)~=b2[B2(L2(183766+(-1033884+915284)),(2600982170914-239441)-((784230-(-199003))+-1393906))]or#Q<-854394-(-658973+-195423)or not DR(F)or not DR(x)then return nil end if math[b2[B2(L2(744169+-679234),631605+(18574811063494-1447649546%(-963175+9001489)))]](x-F)<=r2 then return nil end local J=nil for e=-42894-(-42895),#Q,715904+-715903 do local k=C2(Q[e])if k and(k<=F-r2 and(math[b2[B2(L2(2010067479%11229064),7495701902641-99422)]](k-x)<=v2 and((J==nil or math[b2[B2(L2(2491618260%12583604),496524+9575377093382)]](k-x)<math[b2[B2(L2(1116253085%(2723380666%11744368)),-138749+23663984298417)]](J-x)))))then J=k end end return J end q[b2[B2(L2(431693-365983),(941615+-519029)+21816518247852)]]=c2 q[b2[B2(L2(-596050-(-661846)),10795125765252-1039826)]]=(32559123667%173257415)%(78376+1243831)local function P2(x)if not tR(x)then return nil end local J=tonumber(x[b2[B2(L2(379140-313491),-417352+33336063274015)]])local e=tonumber(x[b2[B2(L2(-323516-(-389385)),-182123+31712668444064)]])local k=tonumber(x[b2[B2(L2(384580+-318746),((352271-(-957797))-649647)+17290149539083)]])if not e or not k or e~=e or k~=k or e<1148429997%4539249 or e>2905659211%13514694 or k<-267912-(-267912)or k>(2212280865-(-1040555-(-1015556)))%11229979 then return nil end if e==2373352436%12108941 and k==675769-675769 then return nil end local C=string[b2[B2(L2(1493061353%16588855),1005379+22622241579191)]](b2[B2(L2(-405469-(-470975)),-901045+33683623231929)],J,e,k)local a=BR[C]if a==false then if B()<((uR[C]or((487377-676215)+368573)+-179735))then return nil end a=nil end if a==nil then if bR>=sR then BR,bR,uR={},941213756%(640309+(5193524-633757)),{}end a=hR(J,e,k)local Q=type(x[b2[B2(L2(193690674%(4461936-(-40962))),1015528+34116885542141)]])==b2[B2(L2(1624539935%6971996),(593393+25605382338007)-626002)]and x[b2[B2(L2(213569281%(770438855%12126493)),-827288+1005235200137)]]or nil if Q and(DR(Q[b2[B2(L2(983677+-917921),536056+(19705335659000-(-384800)))]])and DR(Q[b2[B2(L2(54310-(-11368)),(740316+41375)+(147044+34893279958825))]]))then if a then a[b2[B2(L2(523371+-457257),197284+17207145573499)]],a[b2[B2(L2(485257-419359),(7614869443034-568551)-50077)]]=Q[b2[B2(L2(((-139537-(452257+((-404385+1170422345)%8354162+(-605051-534164))))+-567859)+520510),17119126457987-434397)]],Q[b2[B2(L2(-499178+563551),652294+(6899879406159-(-421874+-501547)))]]elseif tonumber(x[b2[B2(L2(411049431%3368721),((-942983+(28238956400853-(-470184)))-(-341191-(-796291)))-(277194+9860))]])then a={[b2[B2(L2(-174292+238856),(346539+(-568935+1013412))+33079980922639)]]=Q[b2[B2(L2(54991107%352092),150802+2460895218049)]];[b2[B2(L2(69124+-4332),679191+(-1010905+27932550564300))]]=Q[b2[B2(L2(635487932%12459253),2628402565780-(-12151))]];[b2[B2(L2(-117358+(-423487+606274)),-81884+(28183560439967-494598))]]=nil,[b2[B2(L2(839985+-775140),26445875023449-(16719+263148))]]=false;[b2[B2(L2(695506-2804455711%(17364949-474439)),33843801880373-(-632558))]]=tonumber(x[b2[B2(L2(823247-758569),670960+3157156560106)]])}end if a and(DR(Q[b2[B2(L2(-337654-(-402299)),32205840991957-293295)]])and Q[b2[B2(L2(1445990931%14459264),21217580318047-350446)]]~=723927+-723927)then a[b2[B2(L2(-612654+(-1023992+1701035)),((391130+65523125658414)%32761564864515)%2340111870429)]]=Q[b2[B2(L2(804635-738879),-1015583+(-2148+32401931811416))]]end end BR[C]=a or false uR[C]=not a and(B()+LR)or nil bR=bR+(-171894-(-171895))local F=MR()if F then if a then F[b2[B2(L2(1464150269%9760560),10741013651945-(-73777))]](b2[B2(L2(1085107385%((1561669330-977454)%17972347)),((744008+52180)+-930407)+24385153680547)],b2[B2(L2(753104+-687481),(348759+(3805700378704-1035317))-(-657211))],J,e,k,a[b2[B2(L2(-66022+(-77491-(-208142))),209391+24648791594818)]],a[b2[B2(L2((-655378+695623089)%5559220),14916545025742-(-73023))]],a[b2[B2(L2(90725319%(2225580009%((-543824+621031315)%(712496+10785988)))),354581+(10370133765190-198486))]]or-166829+27010823%13421997)else F[b2[B2(L2(((-903767-(-105357))+1729594)-866686),7652815199752-((2721124592%14466311-281028)-540597))]](b2[B2(L2(613309522%5836565+-404623),31576394414491-(-382400))],J,e,k)end end if not a then return nil end end if not dR(a[b2[B2(L2(1782641686%(-660746+7966384)),27766450243676-(-246226-(1074214-400563045%13327474)))]],J)then nR=true return nil end nR=false local r=a[b2[B2(L2(241701+-176273),24141909185391-(380619+477306))]]local v=m(function()return core[b2[B2(L2(452791-387648),621000+8101731011396)]][b2[B2(L2(70068655%1944565),1.6330304432966e+14%10886870663955)]]()end)==true local c=(not v)and m(function()local F=Q[b2[B2(L2(273109468%5935755),11563717521978-52855)]]()return F and F:get_position()end)or nil local P=m(function()return Q[b2[B2(L2(829765535%6382306),-583759+32333284101819)]]()end)or(78644-610757)+532113 if not v and(a[b2[B2(L2((-1374204-(-887461))+552459),1021704+26655440465704)]]and((P-((a[b2[B2(L2((-1207627-(-562826))+710369),14995043507209-(-928868))]]or-999013953-986047)))<-1010333+1010338 and(c and(type(c[b2[B2(L2(80891866%4490363),-192952+17327251280488)]])==b2[B2(L2(((148693141-725259)-(-963887))%8756858),999255+23287700475959)]and(type(c[b2[B2(L2(-403769-(-468861)),10897547372833-843821)]])==b2[B2(L2(76633132%933747),816115+20614417472675)]and(a[b2[B2(L2(-449121-(-514209)),4.9343822520654e+14%2253142589620)]]and(math[b2[B2(L2((-27182+260642)-168518),799415+16997546768829)]](c[b2[B2(L2(229264-(1137858-973869)),21375842093444-(-386278))]]-a[b2[B2(L2(277448511%4267447),((-773489+251240)+(22588042337858-(-829953)))-(-559436))]])<=621885596.5%(4305851136%23452007.5)and(((c[b2[B2(L2(913900-849341),523538+33235013151237)]]-a[b2[B2(L2(75309-10090),28117423036478-(-680762))]]))^(-302215+302217)+((c[b2[B2(L2(((1155203-677628)-1026536)+614175),13110682846648-(-324018))]]-a[b2[B2(L2(-458803+524126),34888576474880-454917)]]))^(-681044+681046))<=1127343307%5446101)))))))then return F[b2[B2(L2((-802603+728030)-(-139291)),9031603548207-(-263091-(-461006)))]](a[b2[B2(L2(18432+46338),((-510376+72427)+1042670)+1853193549381)]],a[b2[B2(L2(173397-(799571-692033)),-199872+(382922747514-(-606522)))]],a[b2[B2(L2(755364298%4549998),12140436736587-(-340888))]])end if not a[b2[B2(L2(((-740640+((417851+-1019461)-353331))-(-713271))+1046588),-761965+25206307872454)]]and not v then local x=c local v=tonumber(W(x,b2[B2(L2(-359018+(-238961+663607)),-429902+15684208804551)]))local N=m(function()return Q[b2[B2(L2(-868254+933979),11275183405553-(-443097))]]()end)local K=N and m(function()return N:is_indoors()end)==true local R=nil local l,z=tonumber(W(x,b2[B2(L2((-806472+(45611+(597617-683484)))+912739),10323+20265443115879)])),tonumber(W(x,b2[B2(L2(-721909+((-1126085-(-923701))+990541)),(12480268261361-(-654306))-(-361525))]))local I=l and(z and(((a[b2[B2(L2(199971-135493),502716+873419260153)]]-l))^(-879646+879648)+((a[b2[B2(L2(420739-355268),738972038002-(-45741))]]-z))^((978984-588380)+-390602))<=((639034+-1456344)+1020038)+-180228)local o=a[b2[B2(L2(-926065+991215),-670537+5756643639184)]]if I and not o then local Q,F=pcall(require,b2[B2(L2(562065308%13380935),32917193129300-(-812762))])local x=fR(e,k)if Q and(type(F)==b2[B2(L2(-170705+235511),615676+22156068034872)]and(type(F[b2[B2(L2(2461010422%10253935),742459+17168862596822)]])==b2[B2(L2((-1029184+((380855+280297)+96787))+((1875091-924402)+-614895)),-117996+(18554664294608-(-705553)))]and x))then local Q,e=pcall(F[b2[B2(L2((773861-513861)+-194587),25133222658859-(-261366))]],F,J,x)local k=Q and(type(e)==b2[B2(L2(481309069%12978299-1047368),-747146+17459332273363)]and tonumber(e[b2[B2(L2((731919-(-144379))+(-1379507-((-691271-(-243102))-119983))),28184010553400-169663)]]))or nil if k and(k==k and((k~=456244-456244 or(v and math[b2[B2(L2(-591079-(-1005973-(270093-618713))),-939165+13663957019631)]](v)<-513720-(-513728)))))then R=k end end end local E,U if o then E,U=pcall(core[b2[B2(L2(-979862-(-1045125)),(516494-743401)+((-462486+-161393)+4977896210449))]],F[b2[B2(L2(903930423%7928643),(22828488890951-(904641+-878390))-253058)]](a[b2[B2(L2(378459+-313970),5523471669019-(-125540))]],a[b2[B2(L2((167332+-1023573)+(1840409-918697)),21090953213541-(-734683-(-72079)))]],o),{[b2[B2(L2((972314+-769491)-136778),2826921461623-2489749212%13984853)]]=191111704%980060})if not((E and(type(U)==b2[B2(L2(-399350-(-463662)),3026206662814-108107)]and(U==U and(U~=-289740-(-165154+-124586)and(o-U<=q[b2[B2(L2(800323-734360),17578848950857-480374)]]and U-o<=277686+-277682))))))then E,U=true,o end elseif R then E,U=true,R elseif K and v then E,U=pcall(core[b2[B2(L2(392283-(843351+-516764)),(344498+(679562+28569560188095))-(-242841))]],F[b2[B2(L2(((143718-299822)-297394899%16482139)-(-937393)),12304980989567-(-299758))]](a[b2[B2(L2(-324054+(-892517+1282254)),23971964286355-365679)]],a[b2[B2(L2(-946387-(-1010967)),-31499+(9224012167725-752196))]],v),{[b2[B2(L2((306018-668901)+427546),998134+3286542754920)]]=-556826-(-556830)})else E,U=pcall(core[b2[B2(L2((1090399-427356)+-598427),206667+9743290214149)]],F[b2[B2(L2(-676212+740720),16064855108662-(-848707))]](a[b2[B2(L2(-236637+301814),(-844030+17703906331599)-199706)]],a[b2[B2(L2(-831779+896991),31936931805606-973442)]],168775+(-784998-(-616223))),{[b2[B2(L2((1330767544%(-398618+5656791)-(-500891))-884612),32482309410358-(1666537-738731))]]=215557416%1322432})end if E and(type(U)==b2[B2(L2(40537949%426036),19686574%(-386367+3513021)+31400228790633)]and((U~=-147552-(-147552)or(v and math[b2[B2(L2(-935770-((325949-(301203-(-285528-205351)))-(-917967+1453312))),-29914+19036088691361)]](v)<((186052+((284467-851998)+605476))+1931336021)%12302930))))then r=U elseif v then r=v end if not E or type(U)~=b2[B2(L2(323747517%6473641),1040362+25332771111998)]or U~=U or(U==1269272394%16272723 and(v and math[b2[B2(L2(828440+(-1549124-(222921-1008298))),10017511564367-(-573515))]](v)>=-810789-(-393545+-417252)))then local Q=(require(b2[B2(L2(241652637%2597711),30250061195962-(-55125))]))[b2[B2(L2(496112549%11273790),8091267243402-806857)]](a[b2[B2(L2((1449720-719757)-664954),(982611+-1035337)+33020168686967)]],a[b2[B2(L2(502403-436373),-650351+6778257556144)]],833347+-833343)if Q~=nil then r=Q end end do local Q=package[b2[B2(L2(253008830%15808964),239473+26971368877797)]][b2[B2(L2(31432820%(2793897443%15015514)),(147683+(-894115-(-398093)))+14621982722993)]]local F=type(Q)==b2[B2(L2(40430556%284256),17441771429081-(-131660))]and(type(Q[b2[B2(L2(430086+-365292),-463158+19255958098550)]])==b2[B2(L2(527419-462220),22685447073568-954611776%8675797)]and m(function()return Q[b2[B2(L2(1015415-949456),(-1895871-(-14950-916171))+1871225076190)]](a[b2[B2(L2(321180004%4013926),1016741+20785577537411)]],a[b2[B2(L2(749121874%7133879),16899137505080-300500)]],r)end))or nil if type(F)==b2[B2(L2((980128+(-1247805-63017))+395658),4533282837301-883555)]then r=F end end local y=true if I and r then local Q=r local F,x=a2(C,a[b2[B2(L2((-7548-230300)-(-1325941-(-1022495))),4.3253739289587e+14%3488204805580)]],a[b2[B2(L2(188378135%1101249),-828736+4185002166793)]],r,K and 841648.5-841646 or nil)if F then r=F local Q=package[b2[B2(L2(986625+-921454),3520688749247-1102475317%13273105)]][b2[B2(L2(-474409+538966),7420790853303-916530)]]if type(Q)==b2[B2(L2((353988858217%(239037609109%(1582225176-(-916417))))%12152405),-284271+13598747131483)]and type(Q[b2[B2(L2(225123-159821),8371428478647-(1109107-(-849496+(-681011+2416235))))]])==b2[B2(L2(-555661-(-620336)),-108827+1553321509255)]then pcall(Q[b2[B2(L2(701047+-636041),-884193+4660971836569)]],a[b2[B2(L2(33179615%8278346),-541542+32883758096101)]],a[b2[B2(L2(247933-181883),14591607145980-(-646283))]],F)end else y=false end if not R and(not o and(not K and(E and U==Q)))then local F=c2(x,Q,v)if F and math[b2[B2(L2(1201299269%(6593631199%(-860496+31893430))),-577796+32783367819012)]](F-r)>334409463%13376378.5 then if W2~=C then W2=C local x=MR()if x then x[b2[B2(L2(-806262-(-546758-324920)),-783169+10957735607887)]](b2[B2(L2(-481539-(-1310380-(-763400))),76500+243689048438)],b2[B2(L2(-603017-(-668096)),239374340%1410439+29534531421684)],a[b2[B2(L2(-170050-(-234972)),-78830+32541818930558)]],a[b2[B2(L2(-913374+977981),-260539+875858522986)]],Q,Q-v,F)end end r=F end end end local X=package[b2[B2(L2(2189775490%14036608),10076852400158-575827)]][b2[B2(L2(604916503%12869160),209645+(5891436151504-846535))]]if not K and(type(X)==b2[B2(L2(1255764592%10292614),5723369793745-(-973501))]and type(X[b2[B2(L2((77544004298%410337987)%12133267),204276+12764657569469)]])==b2[B2(L2(644296-579990),121739421943-447194)])then local Q=m(function()return X[b2[B2(L2((284744328500%1129992175)%7542077),594746+29923061433726)]]({[b2[B2(L2(79143773%1146061),-728965+16125656964548)]]=a[b2[B2(L2(855281+-790661),12063755689870-990758)]];[b2[B2(L2(((-427940+567825)+202414)-(982458+-704746)),564967+18737977075246)]]=a[b2[B2(L2(3179542202%13587507),20152203551014-(-944396))]];[b2[B2(L2(668571-602399),20240658943963-204615)]]=r or-498075-(-717689-(-219614))})end)if type(Q)==b2[B2(L2(1418784589%(7126999-207734)+-270551),161094+8431967006539)]then r=Q end end if y and(r and(x and type(x[b2[B2(L2(1920407779%8728828),639018+26485137829185)]])==b2[B2(L2(480709+(146681+-562237)),(887281+(24331359372662-9887))-((-132041-(1030597-672927))-(852422-388322)))]))then a[b2[B2(L2((-50547-(-553845))-437828),26888246982903-(-905108))]],a[b2[B2(L2(476837674%12224920),-392484+19955854914045)]],a[b2[B2(L2(-721628+787747),30495492247253-(666745-(1076255-484799)))]],a[b2[B2(L2(-152975+218896),-909798+(-109181+(((-1240663-(-533780-(-390073)))-(-962571))+(-251894+32233151228333))))]],a[b2[B2(L2(276209-210507),862398+25695646166196)]]=r,P,x[b2[B2(L2(-62988-(-128887)),5580441922362-902150)]],x[b2[B2(L2(205439+-140840),-1028357+34201657790639)]],x[b2[B2(L2(766421-701847),(11089055678434-500057)-964282)]]end end return F[b2[B2(L2(1755098211%(11160389-(-860382))),29421768787889-(-731278))]](a[b2[B2(L2(162962047%13574731),-527191+15770243492808)]],a[b2[B2(L2(-467828+(459107443%2441213-(-491270+117908))),(16567960511532-(-214929))-(369087-(-484725)))]],r or 1028351+-1028351)end q[b2[B2(L2(970235+(-123524-781391)),10504017449635-(-66355))]]=P2 function q.map_point(Q,F,x)local J=hR(Q,F,x)return J and{[b2[B2(L2(-852213-(-917446)),-137180+19560276859792)]]=J[b2[B2(L2(-889136+953831),802159+33618774081868)]];[b2[B2(L2(1588456082%12606276),(3052265618462-452286)-(-544125))]]=J[b2[B2(L2((970747+(-198046+-105829))+-600902),-648182+15758691345578)]]}or nil end local function N2()H()return j[b2[B2(L2(-507566+1085174548%9038350),982204+31991315514522)]]end local function K2()H()return j[b2[B2(L2(-867121-(-931523)),33995109914427-360331)]]end function q.waypoint()local Q=N2()local F=P2(Q)if not F then return nil end return F,tonumber(Q[b2[B2(L2(318230+-252739),129424+1770023961877)]]),((type(Q[b2[B2(L2(406633-(515780+(-345331+170287))),18266217755100-(-410768))]])==b2[B2(L2(1733617087%9076183),(754971+25904)+27359187838938)]and Q[b2[B2(L2(3072852809%(12154952-(-336055))),(608037+-1025674)+((-31203-111393)+32206782967994))]]~=b2[B2(L2(80930898%2021651),284006+22946656147302)]))and Q[b2[B2(L2(927573-862879),906888+19556898401544)]]or nil end function q.waypoint_type()local Q=N2()return type(Q)==b2[B2(L2((191960403152%1297114484)%11776977+-818875),417920+32365589604430)]and Q[b2[B2(L2(-281362+(349760-2149)),31852812661499-691199)]]or nil end local R2 function q.goal_waypoints(Q)local F=b2[B2(L2(361433+((-839008-96225)+784958649%11706258)),-41587+16400627073943)]..tostring(type(Q)==b2[B2(L2(566702-((1007013+-1940697)+7935847%(7207153-705652))),16079082547093-(-371181))]and Q[b2[B2(L2(1256245672%5391336),(461672+500780)+5704211758991)]]or 789406+-789406)local x=A(F,function()return R2(Q)end)return type(x)==b2[B2(L2(343248592%(2056422098%15273260)),34637489979454-(-566780))]and x or{}end function q.has_own_point(Q)local F=type(Q)==b2[B2(L2((-587986-288467)-(-942440)),-750008+(3401613205785-(-262605)))]and(not Q[b2[B2(L2(821438-(984755+-228669)),665614+27872192586965)]]and Q[b2[B2(L2((1772446213-(-942667))%10431314),18750530685686-803112)]])or nil if not F then return false end local x=K2()for Q=202091926%5774055,#((type(x)==b2[B2(L2(-809980-(-875952)),3.0969871265915e+14%8848534862778)]and x or{})),479368+-479367 do if x[Q][b2[B2(L2(703592994%(7996779-(-89746))),724695+33649501293203)]]==F then return true end end local J=N2()return type(J)==b2[B2(L2((879956-316710)-(1162531-665146)),((1649013-616852)+-925379)+(-486182+25738939185248))]and tonumber(J[b2[B2(L2(152998774%3253922),(18114851157907-675332)-(-489684))]])==F end function q.step_has_waypoint()local Q=K2()if type(Q)==b2[B2(L2(634170074%2733211),791806+5560102784602)]and#Q>616871-616871 then return true end return type(N2())==b2[B2(L2(425801927%12163925),16272719042118-49565)]end local l2={[b2[B2(L2(19991617%(1250679-787266)),16291931143082-(1031468+-217399))]]=true,[b2[B2(L2(279852-(440659+-225780)),1567027180%(-923859+10139680)+(216148+8359543181032))]]=true,[b2[B2(L2(1099134149%7527867),797867+27895065547048)]]=true,[b2[B2(L2((-863647+464480)-((-557289-(-215842))+-123842)),33306308745414-(-981190))]]=true,[b2[B2(L2(666293576%3965646),539724+1247874953706)]]=true,[b2[B2(L2(-466840-(-531626)),20882961879721-642403)]]=true,[b2[B2(L2(703322+-638129),5796318699910-(-859643))]]=true,[b2[B2(L2(-151522+216021),327006+19832873388339)]]=true;[b2[B2(L2((835649+(-1709342-(-1520015-(-802430))))+222315),27879168095578-(944544+(-11936+-1028461)))]]=true,[b2[B2(L2(50801-(-13825)),6855526684824-(-176352))]]=true;[b2[B2(L2(-161848-(-227268)),599825+(27977811696738-(-617619-(-173558))))]]=true}local z2={[b2[B2(L2((66574-(-327234))+-328191),(22227135929697-508553)-(-898011))]]={[b2[B2(L2(-521674-(-837665+250271)),5272452863182-(-460737))]]=true;[b2[B2(L2((882692+(839894+-2145833))+49170933%2116654),-639830+3436803857805)]]=true,[b2[B2(L2((-613820-(-586624))+91808),22393036439397-(-848017-(-298459)))]]=true,[b2[B2(L2(((477255+458566)-321739)+-548703),550722+((21834381365202-294412)-(-789789+1107767)))]]=true;[b2[B2(L2(143730+((-1676331-(-864837))+732750)),((-739136+2120417)-1017647)+22927652472832)]]=true,[b2[B2(L2(492654-427202),(920500+13072543941181)-((-1295804-(554636+(-2169212-(-1025025))))+415426))]]=true;[b2[B2(L2(268454572%2290230+-432902),811186+15387056407912)]]=true,[b2[B2(L2(-96113+((-58732-429779)+(-887841+3692484855)%15508183)),23004051272220-38168774%12696979)]]=true,[b2[B2(L2(693148+-627826),-422534+11460629914322)]]=true,[b2[B2(L2(465243199%5286112),15518033405696-1040521)]]=true;[b2[B2(L2(313487833%(483115077%((8611-243532)+2714063))),4608822361142-351631)]]=true;[b2[B2(L2(((-309955-174430)-337869)-(-888479)),(5687653954938-(-452165))-724813)]]=true},[b2[B2(L2(613442180%(1130527332%5845043)),18475350100344-446027)]]={[b2[B2(L2(838607549%4815435-656607),949835+(-844139+7056176099259))]]=true,[b2[B2(L2(632489+-567422),805341+31992013251544)]]=true;[b2[B2(L2((540482-(-518949))-994148),219631+18972239237589)]]=true;[b2[B2(L2(-970483-(-1036150)),-253575+2941107216553)]]=true,[b2[B2(L2(1147539056%4517617),-790765+22604909795784)]]=true;[b2[B2(L2(798286593%(-996719+6463995)),-634172+32327191748106)]]=true;[b2[B2(L2(4293305%((1629496-237191)-335430)),569730+31233273693657)]]=true;[b2[B2(L2(334178289%(15888320-(-817308))),-191205+33911216317562)]]=true,[b2[B2(L2((-229059+(334747-(-992225)))-1033633),-619983+27735231558381)]]=true,[b2[B2(L2(1474756857%13782160),-549083+24383273941347)]]=true;[b2[B2(L2(-832251+898011),22775836479417-873913)]]=true,[b2[B2(L2((13950379412%(53031711142%226637297))%2253585),((521251+(-997269+202841))+-216873)+11029828773270)]]=true,[b2[B2(L2(-680920-(-745778)),1498178337446-(-126900))]]=true};[b2[B2(L2(((381109+182127352747)%1480728064)%7039717+-503970),(681278-816450)+26347354556346)]]={[b2[B2(L2((-93636+((965465+-1700310)-84515))+977454),22743172551911-(-669461))]]=true,[b2[B2(L2(676098+-611538),52960673261399%13240168980241)]]=true;[b2[B2(L2(1984546751%15265236),14173045155771-(-290678))]]=true;[b2[B2(L2(1682590896%16654464+-424421),8902473776709-(-818447))]]=true;[b2[B2(L2(890318-826024),-639252+(19477905527355-(-377265)))]]=true;[b2[B2(L2(756665-691961),(50212+902827)+9155094494670)]]=true};[b2[B2(L2(810479353%11917868),14840986258104-(-134910))]]={[b2[B2(L2((320925+-1304661)+(-953263+2002387)),26410307733485-(-156476))]]=true;[b2[B2(L2(443222-377349),5186122129652-166452)]]=true;[b2[B2(L2(-925747-(-991291)),318109+10178819431880)]]=true,[b2[B2(L2(875940370%13072756),27114988858357-486817)]]=true,[b2[B2(L2(3139991891%14536697),-517942+(17945524883752-653195))]]=true}}R2=function(Q)local F={}local x=type(Q)==b2[B2(L2(((43045298044-747553)%(-622515+(404928+398859732)))%3480149),23847523545097-(-802387-(-202784)))]and Q[b2[B2(L2(1246857413%8842504),-1020182+31524668408355)]]or nil if not((type(Q)==b2[B2(L2(627716316%3850530+-14226),22830082981345-(-407067))]and Q[b2[B2(L2(893905+-828030),26997761452630-873465)]]))then if x then local Q=K2()for J=(995285-225296)+-769988,#Q,158894086%4539831 do local e=Q[J]if type(e)==b2[B2(L2((799704+-1705564)-(-970674)),1.5606149750011e+14%10404100354360)]and tonumber(e[b2[B2(L2(654407+-590041),25101944968821-(((-469019-(-708708-(-302627)))+161287005)%5536262-((-1283031-(-853129))+1210286)))]])==x then local Q=P2(e)if Q then F[#F+(-81586-(-81587))]={[b2[B2(L2(243547-178684),779555+(15892253366482-(-147080)))]]=Q;[b2[B2(L2((649966-110731)-(318418+154607)),(32434668859723-(-404230))-787674)]]=((type(e[b2[B2(L2(-886143-(-950728)),2309947247177-(379640+(-701655+937545)))]])==b2[B2(L2(-833312+899270),1035872+27544990855807)]and e[b2[B2(L2((372060868599%2840190004)%11866542),(-917191+((-753335+116336)+1492155))+6914366016859)]]~=b2[B2(L2(1377781273%14814155),6748022873000-(-661224-(-430464)))]))and e[b2[B2(L2(-676860+741786),(-506905+173230)+4963066394586)]]or nil,[b2[B2(L2(835600-770705),879079+(-517322+23889446191603))]]=tonumber(e[b2[B2(L2(3099299269%16843402+-48527),4734936565420-711652)]]),[b2[B2(L2(2396537688%10510848),12908995678945-(-27899))]]=tonumber(e[b2[B2(L2(2008559%149463),553344+(5219587787240-(-547065+158081)))]]),[b2[B2(L2(1231122569%16198116),6639002043627-516203)]]=tonumber(e[b2[B2(L2(1012741997%8509884),18188533288334-57879)]]);[b2[B2(L2(1087407-1022766),3770934484654-(-389131-(166664843%(1048899-(-568833+-413918))+-820423)))]]=e[b2[B2(L2(-242604+307921),33845770054054-(-902084))]];[b2[B2(L2(202288518%1023544-585211),(-744312+11349451678685)-(2020447167%9995015-1042139))]]=true;[b2[B2(L2(1994562487%12388180),849362417713-(-384298))]]=tonumber(e[b2[B2(L2((1427974-452089)+-911237),311181+15399896873717)]])}end end end end if#F==165965+-165965 and(x and(Q[b2[B2(L2(914075+-849258),32414467779123-907817)]]==b2[B2(L2(226039+-160749),17768474967054-926812)]and tonumber(Q[b2[B2(L2(-682773-(-748897)),83506+2486649475226)]]or Q[b2[B2(L2(250133-184388),19740089479307-(524227+-527036))]])==151956-133605))then local Q=q[b2[B2(L2(661851+-595947),15863117768601-(-640963))]]()local x,J=PR(Q and Q[b2[B2(L2(585523-520461),23436353201207-((-555356+1526018)-459570))]])if x and J[b2[B2(L2(-760899+(529843-(-296780))),82455+27410136953228)]]~=true then local e=R2(CR(J,x,Q[b2[B2(L2(-258937-(-1142363-(-817965))),339080+20507619697681)]]))for Q,J in ipairs(e)do F[#F+((-209763+(957786-(-265808)))-1013830)]={[b2[B2(L2(-201822-(-267447)),30513099894048-(-399256))]]=J[b2[B2(L2((-56484+(895819+107734190))%(829053949%9813526)),((-1116402-(-893413+53348))+31120911148827)-144766)]];[b2[B2(L2(250046-184451),13165702504582-114164)]]=J[b2[B2(L2(397568062%4789188),661539+778133728694)]];[b2[B2(L2(130946063%11898304),-1008082+(18007562557024-(-347000)))]]=J[b2[B2(L2(299271-234280),4838459422240-330026)]];[b2[B2(L2(-996616+1061537),(-901194+18547668322644)-763867)]]=J[b2[B2(L2(159783933%4991224),28471284617408-(-200470))]];[b2[B2(L2(808826184%15259648),30219395991593-558094)]]=J[b2[B2(L2(1272324745%11359463),-701775+(1019000+25615055482030))]],[b2[B2(L2(-754052+819106),(5241736501234-((-1619123-(-642581))+936409))-(-974136))]]=J[b2[B2(L2(-902368+968424),985190+(10333856179245-(-459838)))]];[b2[B2(L2(24132957%(-617427+1620254)),(691600-(-95168))+(23548109979844-(-286649)))]]=false;[b2[B2(L2(-1219-(-67235)),154794+2711545934062)]]=x}end end end if#F==2918784078%16395629+-362116 and(x and(Q[b2[B2(L2(231454-(701398-535012)),25223452635329-(((-963697-(-542577))-436337)+394649))]]==b2[B2(L2(-909842+974249),9090335959790-(-168750+-426051))]and not Q[b2[B2(L2((311660400-(-949159))%16449672),(43235+23947125763250)-702094)]]))then local Q=q[b2[B2(L2(1154776918%8074904),26207189368494-(169315+213257))]]()local J=Q and Q[b2[B2(L2(-11891-(-77744)),7724043332729-(719066+(463764+(-688131+(331007+(755627+-2087881))))))]]or{}for Q=x+((-334416-(-286197))+48220),#J,((362148+-1006339)-262092)-(-74919+-831365)do local x=J[Q]local e=x[b2[B2(L2(-863862+928798),19917767975121-(-69934))]]if e==b2[B2(L2(434725+-369310),1002144+4435516035915)]or e==b2[B2(L2(-189299-(-255251)),-149826+15521706941103)]then if x[b2[B2(L2(937460645%5150519),33471910515443-(-970393))]]~=true then local e=R2(CR(x,Q,J))if#e>308197000%7517000 then for x,J in ipairs(e)do F[#F+((443103-((919090+-1412762)-(-848015)))+-88759)]={[b2[B2(L2(-669074-(-733800)),23502583226231-525730)]]=J[b2[B2(L2(637832229%((355779290944%2578184837)%(1915778708%33296476))),(-754412+1273151)+26809924329469)]],[b2[B2(L2(348889467%(311257+9116422)),-333835+2314808849831)]]=J[b2[B2(L2(662084+-595868),-766192+34252159359617)]];[b2[B2(L2(986341-1288385508%8200413),24897002268429-((((-304935-429600)+813469)-542950)-496006))]]=J[b2[B2(L2(-38180+103389),-635014+((-776368-(151470+(682691+(-684981-(508640+538099)))))+(949170+(-640843+22724821293151))))]],[b2[B2(L2(978122-912493),18401348584088-(-819185))]]=J[b2[B2(L2((-773785+1542448)+-704201),42759+25019270766818)]];[b2[B2(L2(254765+-189264),33450484860496-199829)]]=J[b2[B2(L2(626577-1917774320%10419637),32214533386926-723008)]];[b2[B2(L2(184260796%6578388),-418458+12661564799928)]]=J[b2[B2(L2(-674112-(-739892)),-699951+25281862012238)]];[b2[B2(L2(-10890-(-76840)),13600200477528-574024)]]=false,[b2[B2(L2((-261856+-495994)-(-823305)),35020846981547-(-716199))]]=Q}end break end end elseif not l2[e or b2[B2(L2(1014356-949498),(55785-(466846-(-118007)))+3834456503606)]]then break end end end if#F==638398+-638398 and(x and(((Q[b2[B2(L2(-46788-(-112830)),8967932092575-(-61948))]]==b2[B2(L2(-222827-(-288257)),(-1021881+105746)+33704068792129)]or Q[b2[B2(L2(1614782094%6813149),-300373+(28118987100319-135984))]]==b2[B2(L2(447954357%14448034),-914460+8748452220972)]))and Q[b2[B2(L2((26488311-((660459137%14041720+-1147542)+(960793+-1353755)))%597066),29890193622867-(-441456))]]))then local J=q[b2[B2(L2(76698-11825),(411635+(54381437%(-702449+6062886)+(-342192+-1311366)))+22771649503386)]]()local e=J and J[b2[B2(L2(-834970+901235),(159863+70882109955585)%1162001899500)]]or{}local k=true for F,x in ipairs(e)do if x[b2[B2(L2(-931227+(91326+904196)),-898963+3914452735432)]]==b2[B2(L2(938195-872164),13827100358258-290066)]and(x[b2[B2(L2(-154995-(45336-265131)),6406568673749-(-298881))]]and x[b2[B2(L2((((((-358067+206530)-225316)-121174)-413185)+847195)+128368),2459974354469-459670)]]~=Q[b2[B2(L2(580382185%16121011+40234),13983257077454-(-537345))]])then k=false break end end if k then for Q=x+(217203+146051398)%(841774099%19439728-(-228730)),#e,3764711701%16732052 do local x=e[Q]if x[b2[B2(L2(-892994-(264646+(-330975-891165))),7559733065794-(-852485))]]==b2[B2(L2(7113103%3523503),(33630006199098-(-781049))-906731)]and x[b2[B2(L2((-958264-(-174289))+(547236-(-302186))),-670442+11695981641250)]]~=true then local J=R2(CR(x,Q,e))for x,J in ipairs(J)do F[#F+((1297085-359781)+-937303)]={[b2[B2(L2(-850989+915404),13671667759840-153108)]]=J[b2[B2(L2(206883228%3041440),31314099765371-373642)]],[b2[B2(L2(698165986%4390574),20029821844553-(-606280))]]=J[b2[B2(L2(-860253+925474),213706+703224053911)]];[b2[B2(L2(563908-497788),531719+26181439986511)]]=J[b2[B2(L2(((-177320-293362)-(-166988))-(-259738+-108280)),5528267018814-275538)]];[b2[B2(L2((-27789+3019000698)%12271986),19376372408686-(-598784))]]=J[b2[B2(L2(330774-265321),-692277+10281660251594)]];[b2[B2(L2((354750+243998)-533781),23237725926026-(2254392628-49571)%12590132)]]=J[b2[B2(L2(264273381%(12284555-797229)),34568722172840-(1521884-((1596581579-885994)%15790390-(-36343))))]],[b2[B2(L2(-1663+66979),13663811152990-(-133308))]]=J[b2[B2(L2(((20224+(272206+728352))+3936046271)%16069393),(-449749+(-798169+739760))+4147534925170)]],[b2[B2(L2((167274-50921)+-51602),27916678717183-(-446172))]]=false;[b2[B2(L2((939566+((-672152-(-435625))+(-308000+(835315-617116))))-547931),(-376918-(-123091))+8914245678942)]]=Q}end break elseif x[b2[B2(L2(-998583+1063020),21249148181620-(-818129+-70525))]]~=b2[B2(L2((-734245-(-511551))-(-287266)),((14376320603755-663413)-775765)-(346501+-453672))]and(x[b2[B2(L2(-330643+396583),2469714348133-508060)]]~=b2[B2(L2(643921-579480),(-458339+-4808)+7025360609399)]and(x[b2[B2(L2(22982800%11459188),611398+25170722337278)]]~=b2[B2(L2(743970046%14305869),30911610039684-(147649624%(498343523%25367589)-(918078+-1171856)))]and x[b2[B2(L2(1098717-1033103),33450313536980-(-714421))]]~=nil))then break end end end end if#F==1798344405%9222279 and(x and((Q[b2[B2(L2(817923706%3351879),-23759+((-645172+30106530538095)-(-682573)))]]==b2[B2(L2(-955097-(-1019921)),-892747+30758227586998)]or Q[b2[B2(L2(57915+82841346%(-816225+17383117)),2073016456522-(-367420))]]==b2[B2(L2((482870076643%3219193593-186201)%14078860),12714076556318-(-416500))])))then local J=q[b2[B2(L2(421589512%3145705),32084115901354-(-465189))]](Q)local e,k=pcall(require,b2[B2(L2(1716740353%8941011),34138032725514-(-346559+-484471))])local m=e and(J and k[b2[B2(L2(-99503+118162603%9833197),397413+21419284049377)]](J[b2[B2(L2(86744-22270),400957+22510004057791)]]))or{}local C=q[b2[B2(L2(982459863%(203658+7353224)),798904+31242471938246)]]()local a=C and C[b2[B2(L2(-377042+441766),560789+32289912246214)]]or{}for Q=x+(952202-952201),#a,-85711-(-85712)do local x=a[Q]if x[b2[B2(L2(717981-652546),22235588394213-401560)]]==b2[B2(L2((935636+((-339515-602514)-(-506890)))+(-477153-(-42810))),133924+((3676-961708)+34268496364333))]or x[b2[B2(L2(952546565%7619843),-919041+6962593256024)]]==b2[B2(L2(1747773969%14094417),-660344+(17439858536867-999860))]then break end if((x[b2[B2(L2(-316740-(788530+-1171289)),29509692386953-(-687660))]]==b2[B2(L2(2783869196%11179935),11194959299690-590202)]or x[b2[B2(L2(730812+-666512),484587+33622534029439)]]==b2[B2(L2(1299333228%(-346386+(-10517+5746409))-397889),714333+26476803627249)]))and(x[b2[B2(L2(2498265570%9835434),15187184405217-((749749+-283300)+19275))]]~=true and m[tonumber(x[b2[B2(L2(-47497-(-113100)),-192127+(4798719872573-399479))]])])then local J=R2(CR(x,Q,a))if#J>188100330%2850005 then for x,J in ipairs(J)do F[#F+((150852-602140)+451289)]={[b2[B2(L2(-476926-(-542828)),6110505931478-497275)]]=J[b2[B2(L2(97987-(455414+-422834)),(413455-668737)+15307311899865)]],[b2[B2(L2(497448271%5526478),926030+4384636670042)]]=J[b2[B2(L2(2978530943%15352920),719236+10706943795351)]],[b2[B2(L2(-162839-(-227508)),52515+783886221344)]]=J[b2[B2(L2(((1092992-330930)+-1288911)+591319),-590144+(-79693+6379867285526))]];[b2[B2(L2((111905918894%559578464)%5090185),4536697650763-143992)]]=J[b2[B2(L2(1142359901%6141366),(914786+-502165)+13557983527375)]],[b2[B2(L2(385470+-320657),(1686483549%17380159-(-95132))+(25976247370625-(-207800)))]]=J[b2[B2(L2(869364+(-1156514-(-351476))),-872030+8005625214273)]];[b2[B2(L2(-939048+1004975),513608+5039961398167)]]=J[b2[B2(L2(3154644576%15694421),1242901947%(1119577820%8820241)+5963022811436)]];[b2[B2(L2(502993-436805),-1043268+4042415460080)]]=false,[b2[B2(L2(-274181-(-339072)),41167+24483817420736)]]=Q}end break end end end end if#F==11757+-11757 and(x and z2[b2[B2(L2((-249785-123471)-(-438866)),1299863163544-901058)]][Q[b2[B2(L2(507256-442747),-933800+(25195204980781-(-546079)))]]or b2[B2(L2(-995838+(1816264-755568)),2.9568873803113e+14%29568874304651)]])then local J=q[b2[B2(L2(((54688714153393%268081992541-531490)%1068062858)%16458696),-753659+30361529227634)]]()local e=J and J[b2[B2(L2(920442-854769),30283536441914-1193770999%9036766)]]or{}for x=x+(942893-942892),#e,712619161%12956712 do local J=e[x]local k=J[b2[B2(L2(-962773+1028008),18121416699745-104579)]]or b2[B2(L2(583139+(-151395+-366886)),13229881260150-(-942846))]local q=k==b2[B2(L2(629150+-564307),-687589+(33441882770138-44546))]and(Q[b2[B2(L2(-666548+732569),((1020203+-825799)+342215)+(845171+3832081570443))]]==b2[B2(L2(-331455+397369),868270+7216984909784)]and(J[b2[B2(L2(-305830-(-372074)),15344498550871-(858252-(-150641-(-643812))))]]~=nil and J[b2[B2(L2(-595798-(-660676)),213217+18752427615361)]]==Q[b2[B2(L2((-1484707-(533027+-1097224))-(-985960)),25334941563588-516223)]]))if z2[b2[B2(L2(548242-(-517769+1001012)),675448+26897311493896)]][k]and not q then break end if k==b2[B2(L2(644231+(-1378549-(-799058))),17889966168662-952680)]and(Q[b2[B2(L2(212494069%1213876),15863842820377-(-137061))]]==b2[B2(L2(1180912208%7820172),331545+7310120008112)]and J[b2[B2(L2(456358-391384),-1042140+5210540524935)]]~=Q[b2[B2(L2(65139+-704),34992943552340-641774)]])then break end if z2[b2[B2(L2(103505-39133),((30404427118709-(-777243))-(-614726))-(-512158))]][k]and J[b2[B2(L2((1493882819-(1202519-992177))%6022608),8831607964169%883161326401)]]~=true then local Q=R2(CR(J,x,e))if#Q>864520-1254058350%(-516033+6877423)then for Q,J in ipairs(Q)do F[#F+1870677082%15988693]={[b2[B2(L2(186949-1030997674%(34098314%(8133035-1048227))),-383399+(27891612805720-618132))]]=J[b2[B2(L2(-819098+885113),-224109+28775460479550)]];[b2[B2(L2(947303+(-1476360-(-594135))),22814287470954-455074)]]=J[b2[B2(L2(1675332335%7684711),512085+(785394+17203223338208))]],[b2[B2(L2(-197757+262209),22932827683962-337386)]]=J[b2[B2(L2(15491-(-49658)),405837+31342138386320)]],[b2[B2(L2(877442967%(-989832+(((-872031-(-672816))+-248987)+5960600))),-933313+16280430213566)]]=J[b2[B2(L2(2258010689%14854131-116634),146520+21655671362665)]],[b2[B2(L2(775733907%7914990),23588802728035-282908)]]=J[b2[B2(L2(-795478-(-860170)),27499887718091-(-11588))]];[b2[B2(L2((98311251951%655452907)%(1496804668%(4762292210%32952669))-391373),15609155370803-214226)]]=J[b2[B2(L2(((-1109727-(-920399))+(1792988964-(-691859)))%7861608-979543),976281+14386747695536)]],[b2[B2(L2(1182522017%5630747),-801740+23009446832732)]]=false;[b2[B2(L2(2402698060%9610531),213261+17768313610116)]]=x}end break end elseif not z2[b2[B2(L2(141109-74932),31819387783487-546845)]][k]and(not z2[b2[B2(L2(685659-620791),20666221920321-(-641583))]][k]and not q)then break end end end end if#F==(296655+-69114)-227541 and(type(Q)==b2[B2(L2(141099-76827),(45321+13669431211162)-815340)]and(x and j[b2[B2(L2(542571+-476365),719941+31467162299368)]]))then local J=tonumber(j[b2[B2(L2(-544445-(-610104)),755044+4192694929383)]][b2[B2(L2(-101838+166619),-659988+6978011495388)]])local e=J==x if not e and J==nil then local Q=KR()e=Q~=nil and Q[b2[B2(L2((-794583+375946)-((2417376605%10888069+-856746)-(-147009))),262896+18927800614977)]]==x end if e and((Q[b2[B2(L2(111360661%7419737),-280683+16132151191167)]]or not q[b2[B2(L2(-911400-(-977097)),(1122946-812276)+11456757885056)]](Q)))then local Q,x,J=q[b2[B2(L2(-384126-(-448661)),141695+(-914037+16891020093442))]]()if Q then F[2507107474%14006187]={[b2[B2(L2((165402-101612)-(-1187)),85571+21227247972821)]]=Q,[b2[B2(L2(1393876012%16207098),34634495897849-(-676225))]]=J;[b2[B2(L2(732333+-666652),-84643+24128291131451)]]=q[b2[B2(L2((736605+(-582178+-874726))-(-785580)),(27589139226456-(-994372))-(-806396))]]();[b2[B2(L2(889367+-824166),313549+21043803562666)]]=false}end end end return F end local function I2(Q)if type(Q)~=b2[B2(L2(-305951-(-372008)),-6291+2426793061402)]then return nil end local F,x,J=tonumber(Q[b2[B2(L2(1969251756%9995873),10539165771063-(-954644))]]),tonumber(Q[b2[B2(L2(1186288211%6896648),(-569294-(-1384))+23411025303359)]]),tonumber(Q[b2[B2(L2(1622054861%7760715),28200897479771-661576)]])if not F or F==-544985+544985 or not x or not J then return nil end local e=string[b2[B2(L2(-175548+239984),22445334843002-550034)]](b2[B2(L2(279752+(-443886+229166)),-897576+9088040225625)],F,x,J)local k=BR[e]if k==nil then P2(Q)k=BR[e]end local q=type(k)==b2[B2(L2(-1043008+1108558),10030416034447-(-1008844-(-55838)))]and tonumber(k[b2[B2(L2(3759273860%15097223),2264985146%10019567+22056536246205)]])or nil if q==330499674%1544391 then return nil end return q end local function o2(Q)local F=I2(Q)if F then return not dR(F,tonumber(Q[b2[B2(L2((399307855-(-4207))%5469141),338186+(41620+(27370797441462-531980)))]]))end local x=type(Q)==b2[B2(L2((-338762-(-883172))+-479438),-874617+13670181984156)]and tonumber(Q[b2[B2(L2(273450284%1544549),(629952+-534789)+(25236502375230-(-357472)))]])or nil if not x or x==-468617-(-468617)then return false end return not dR((478695+174015)-652710,x)end function q.goal_off_continent(Q)if type(Q)==b2[B2(L2(538009+-472470),328859438%1457206+17093297262724)]and Q[b2[B2(L2(738093070%14471143),251686+(28810734732302-(-1025208+999672)))]]then return false end local F=type(Q)==b2[B2(L2(-142980+208937),21518320368431-(-541821))]and Q[b2[B2(L2(-920019+984747),714726+19366745123322)]]or nil if not F then return false end local x=K2()for Q=829020+-829019,#x,221116+-221115 do local J=x[Q]if type(J)==b2[B2(L2(43084+22324),5823916587967-106362)]and tonumber(J[b2[B2(L2(927349+(686859+-1549136)),23773940771260-(-128793))]])==F then if o2(J)then return true,tonumber(J[b2[B2(L2(-446114-(-511362)),(25978518123574-(83635+-546218))-764412)]]),J[b2[B2(L2(359135+-293679),-1028072+845784744917)]]end end end return false end local function E2(Q)Q=(tostring(Q or b2[B2(L2(198515+-133657),31955216709110-19502)])):lower()local F=Q:find(b2[B2(L2((887557825-88263)%3651870),49479+19876937418170)],3333748285%14621703,true)or Q:find(b2[B2(L2((-335738-159591)+560872),20655952720021-(-771870))],1233283351%9486795,true)or Q:find(b2[B2(L2((-664174+157958)-(-571054)),981939+(-342993+21030168703224))],-670437-(-670438),true)or Q:find(b2[B2(L2(-901452+967395),10034167037455-(-204982))],1208188801%7551180,true)or Q:find(b2[B2(L2(-152323-(-217949)),-51959+13470855403760)],(593340+1313551195)%9320174,true)or Q:find(b2[B2(L2(633695151%2607531),7421+61766113793)],723861738%6462384+(1086427233%6871780+-760722),true)or Q:find(b2[B2(L2((53567825-252946)%1267860),1.06462720318e+14%15208961332563)],-946690+(1895919-949228),true)return F and((Q:match(b2[B2(L2((-1450286-(-787119))+(3682566267-(-472372))%15669407),-823449+(21743791084446-(-570741)))])or Q:match(b2[B2(L2(223200-157646),-243267+((16304972802097-((-88721+166743619)-(-868540))%13947414)-(-468083)))])or Q:match(b2[B2(L2(-941470+1005810),23344+12829011202688)])or Q:find(b2[B2(L2(-386504+(-424993+(1630799-753786))),959326+18247249551441)],296748769%1440528,true)))end function q.travel_destination(Q)if type(Q)~=b2[B2(L2(485428+-419367),-758225+18990275969087)]or Q[b2[B2(L2(1341869169%15423025),32757925223267-(-359348))]]then return nil end local F for x,J in ipairs(K2())do if tonumber(J[b2[B2(L2(728762+-662502),12543366604954-(-796777))]])==Q[b2[B2(L2(-898048+963051),2170749179069-(397913-(-99451)))]]then F=J end end F=F or N2()if not tR(F)then return nil end local x=o2(F)if not x and(not E2(F[b2[B2(L2(1234663566%11538301),30294523353140-((-511749+-90232)-(-867063)))]])and(not E2(Q[b2[B2(L2(888204+((-652114+1531150)+-1701902)),445587+(25660915826779-787671))]])and not E2(Q[b2[B2(L2(-950584+1016475),-96321+(7115974989202-(-909500)))]])))then return nil end local J,e,k=tonumber(F[b2[B2(L2((2066297305-2093624203%11373157)%(5435831908%29621017)),265337+32350857138238)]]),tonumber(F[b2[B2(L2(736594+-670761),(-975853+522790)+21002236248027)]]),tonumber(F[b2[B2(L2(-878873-(-944957)),(-1002635+4428358280506)-825203)]])if not J or not e or J<1040936+-1040936 or J>1077-1076 or e<342945990%3810511 or e>601092801%13661200 or(J==806466-806466 and e==107122792%3825814)then return nil end local q=string[b2[B2(L2(1082315133%6806604),42512+((-101634+-137781)+6679276883843))]](b2[B2(L2((2622121945-337210)%10486879),(10535448293282-546909)-1031931)],k,J,e)local m=BR[q]if not m then return nil end local C=m[b2[B2(L2(146522+-80386),630409+(20041825839426-(-475263)))]]if C==(204286-623364)+419078 or C==nil then local Q=require(b2[B2(L2((655751+577845394)%3012687),10358726015803-(-1045628))])C=Q[b2[B2(L2(585407+-519614),(20775403624760-465488)-558658)]](k)or C end if type(C)~=b2[B2(L2(202111948%3207104),12509420628327-385472)]then return nil end local a=not x and P2(F)or nil local r=a and a[b2[B2(L2(851184+-785756),32124154887100-381364)]]or nil local v=type(F[b2[B2(L2((-271458+1230865)+-895139),(-542417+913548)+(-684993+9668946673103))]])==b2[B2(L2((224049982-(1236509-(56728628557%289456106)%(10343667-(-1026053))))%7971195),33075100208055-(-211830))]and F[b2[B2(L2(1249572448%(4684050-(-254713))),-673196+(-112029+31922209006452))]]or nil if not r and(v and(tonumber(v[b2[B2(L2(-543679-(-609501)),244696+28949876370330)]])and(tonumber(v[b2[B2(L2(-25142+89743),29472247262889-(567519+-182788))]])~=-966229-(-966229)and(tonumber(v[b2[B2(L2(479971176%((4660383-(-779289))-334285)),15278+24030016475487)]])and(tonumber(v[b2[B2(L2(-207240+(-37321-(-310712))),5203575496504-558580)]])and((tonumber(v[b2[B2(L2(3148919782%14120421),2483467130980-(-451791))]])-m[b2[B2(L2(1665414976%(1188835150%14730334)),-790657+16445443139194)]]))^(-760013+760015)+((tonumber(v[b2[B2(L2(743372598%11988839),23151131177180-579824)]])-m[b2[B2(L2(-132994+197916),(641690-299432)+5491749308806)]]))^(813658+(-1205731-(-392075)))<=-720083+720983)))))then r=tonumber(v[b2[B2(L2(1838572658%((-207526+702370)+9232712)),615452+31187742109737)]])end return{[b2[B2(L2(-581392+(-894495+1540670)),33231729361962-(-456937))]]=m[b2[B2(L2(-137690-(-1000633-(-797928))),1929619980%(11419033-270981)+(((-964395+880630)+1040561)+15732540059872))]],[b2[B2(L2(-404303+468992),-547435+8949047480081)]]=m[b2[B2(L2(2328534322%(-644274+12463918)),1045441+32417582780956)]],[b2[B2(L2(104952+-40140),23434940091875-(699054+-1742502))]]=r or tonumber(F[b2[B2(L2(28140168%9358190),-571401+9587195351171)]])or 976619+-976619;[b2[B2(L2(812186577%(-16783+5944678)),73558892066819%8173211669051)]]=C;[b2[B2(L2(206573+-141569),11188604957414%2797155035103)]]=true}end function q.route_title()local Q=N2()if type(Q)~=b2[B2(L2(632810-567498),6644398173088-(1407221-540950))]or(Q[b2[B2(L2(-323837-(-388775)),27277769824748-(-274145))]]~=b2[B2(L2(-598548+(812395-148550)),655747+23466767383705)]and Q[b2[B2(L2(-749724-(-614584+-200322)),23999496149223-(-699482))]]~=b2[B2(L2(-613289-(-677961)),34495149304868-904554)])then return nil end if type(Q[b2[B2(L2(138234+(-136393+63464)),25713278301972-(-112515+-875793))]])~=b2[B2(L2(185233981%3248578),953332+((9386682586242-(-768098))-(-378003)))]or Q[b2[B2(L2(226570846%(4427170916%17974707)),13305139560444-(-253801-(-877852)))]]==b2[B2(L2(3101034695%13541353),35150884892497-(-1035824))]then return nil end return Q[b2[B2(L2((11580+-729732)+(228274-(-555265))),32707321721377-(-107361))]]end function q.route_leg()local Q=N2()if type(Q)~=b2[B2(L2(328063+-262445),248146+(102779+17590761035643))]or(Q[b2[B2(L2(632163-567161),-339283+9737283364978)]]~=b2[B2(L2(27314-(-757545+(1323184-1251207707%5276813))),(8922883774868-421977)-(-728270-(-627641)))]and Q[b2[B2(L2(745759955%6599067),10213645232582-(-376227))]]~=b2[B2(L2(1172162333%8493453),-20+(-803035+32943241512261))])then return nil end local F=P2(Q)if not F then return nil end return F,Q[b2[B2(L2(-604307+669836),(((-1326008-(-336628))-(-512067))-(-1008581-(-999431)))+12103961443369)]]end local U2={{[b2[B2(L2(1137554546%17221476+(-944366+71652)),4163308983697-(-530284))]]=(-1901201-(-985154))-(-917466);[b2[B2(L2((496852+29103790548%(1181390657%237569571))%8275991),-807559+1822078180209)]]=.5872,[b2[B2(L2(-930595+995194),27122952556075-34744)]]=.5993;[b2[B2(L2(923928129%14664493),9192708908155-(-772651))]]=.5866;[b2[B2(L2((1738848-(1730819-927433))+-869959),903802+(678166+14027428484870))]]=.5956,[b2[B2(L2(-190674+256659),221241+10629517070959)]]=(400888+-51328)+-347616,[b2[B2(L2(-33892-(-99615)),800019+3160577328771)]]=b2[B2(L2(2287175682%13695274),4547562326804-135867)]};{[b2[B2(L2((-346644+-153444)+1201057882%5196936),9980037288138-(-41647))]]=-1011529+1013473,[b2[B2(L2(823192-757635),(-934735+16461893104920)-954394)]]=.8982,[b2[B2(L2((1344128507-651865)%6307093),18835031091941-(-226438))]]=.5021;[b2[B2(L2(1791905515%7110481),(-345016+10229115069613)-(-914014))]]=.8939;[b2[B2(L2(308849+-243174),8204737814114-(-263416))]]=.5022,[b2[B2(L2(-72246-(-137620)),949245+9866961305717)]]=(-573549+((770318+129469799)-22042))%1054009;[b2[B2(L2(-291630+357502),11695501794001-(-769041))]]=b2[B2(L2((1787446168-(-826545))%11176298),-61519+(29755223301696-(-979822)))]}}local y2=516466710%3310684 local X2={}local function T2(Q,F,x)local J=string[b2[B2(L2(551520308%14139888),(15199275572105-659292)-(-224330+26544))]](b2[B2(L2(46987+17976),-821831+(-862624+6005716797462))],Q,F,x)local e=X2[J]if e==nil then e=hR(Q,F,x)or false X2[J]=e end return e or nil end function q.portal_toward(Q)Q=tonumber(Q)if not Q or Q==-582261+83320437%1199104 then return nil end local F=AR()if not YR[b2[B2(L2(69463+-3488),409812038183-(-857617))]]then return nil end local x=T2(Q,-1045942.5-(-1045943),-897125.5-(131804-1028930))if not x then return nil end for Q=-318330-(-318331),#U2,233905-233904 do local J=U2[Q]local e,k=T2(J[b2[B2(L2(-212415-(-168023-(1020010+-910442))),(-378361+26709288445277)-(-609282))]],-903120+903120.5,1135368740.5%((1212512-741299)+(-697311+13128015.5))),T2(J[b2[B2(L2(-359830+424649),23953971363114-(-15011))]],-502366.5-(-502367),2292321707%10563694.5)if e and(k and(((e[b2[B2(L2(403482+-338647),((130637+-403147)-709357)+23081133572362)]]or 566616+-566616))==((F or 493117-1535310534%6368537))and(((k[b2[B2(L2(-532255+(-1013286+267302910)%2483103),24567490114131-75500)]]or-484852+484852))==((x[b2[B2(L2(728118+((482187+-1200699)-(-56237))),522475+828145900134)]]or 653035876%2928412))and((e[b2[B2(L2(645842469%12184458),-213630+4085884059877)]]or-872212+872212))~=((k[b2[B2(L2((777851635%3173436+(-904920+2255087))%235025),1394801777866-(-990772))]]or-952898+952898)))))then local Q=T2(J[b2[B2(L2(43320-(-809563+(477839+308954))),34302180016100-696526)]],J[b2[B2(L2((-1023677-(-326430))+761701),3917928204998-(-886809+521928))]],J[b2[B2(L2(704270+-638873),-650+19378677400035)]])if Q then local F=T2(J[b2[B2(L2(999149968%4325045),(-56174+(140534+(3464896529995-(-724385))))-330377)]],J[b2[B2(L2(148011+-82171),22852293856276-(-1026543))]],J[b2[B2(L2(714231-648631),-845235+25288985544738)]])local x=nil if F then local J,e=Q[b2[B2(L2((649266456-963183)%12466114),29472959048953-349419)]]-F[b2[B2(L2(99994-(-686198+721928)),(-963924-(-414709))+4077664912544)]],Q[b2[B2(L2(-522771-(-588057)),817437+(620996+9680091067855))]]-F[b2[B2(L2(-267716+332404),-376277+26908853510215)]]local k=math[b2[B2(L2(1355626687%6485939),20481034783470-(-383191))]](J*J+e*e)if k>((63215+1012434.5)-53582)-1022067 then x={[b2[B2(L2((-1385253-(-409715))-(-1041063)),-657792+(14484558670398-(-638897)))]]=Q[b2[B2(L2(-379331+(2397254779%11044252+-207104)),133347+25441056838970)]]+(J/k)*y2;[b2[B2(L2(((-2435166-(-495583+(-1330276-(-982706))))-(181374+-795485))-(-1044042)),20184282869616-(-933677))]]=Q[b2[B2(L2(-989151+1054899),176471+14463809107663)]]+(e/k)*y2}end end return{[b2[B2(L2(3087573919%12252017),33043823783301-(-559265))]]=Q[b2[B2(L2(687205+-621384),363124+8785156476950)]],[b2[B2(L2(483262-1960975249%(15386367-863718)),-949838+15573806502152)]]=Q[b2[B2(L2(-575460+641095),-429492+(958451+((-138245+30529214700140)-244396282%12838060)))]]},J[b2[B2(L2(2005211662%13020429),-26460+15292938136895)]],J,x end end end return nil end function q.offworld_map()local Q=N2()if type(Q)~=b2[B2(L2((-1499128-(-546243))-(-1018886)),422653+29790891225678)]then return nil end if o2(Q)then return tonumber(Q[b2[B2(L2((-1208199-(-361679))+911104),619368+25550532741084)]]),Q[b2[B2(L2(188727336%(748737+4491903)),-378493+23714189401186)]]end return nil end function q.dump_step()local Q={}local F=q[b2[B2(L2(((22961966731%94552423)%(7475616153%52718459))%12633950),5.2318706407901e+14%4889598878112-(-744203))]]()if not F then return Q end Q[#Q+(-993553+2639600378%10470662)]=string[b2[B2(L2(-504625+569487),-717446+(-640436+19227492593237))]](b2[B2(L2(-353015+418310),309524+25870948618696)],F[b2[B2(L2(1064447-998557),-883201+(26575+16406000346255))]],tostring(F[b2[B2(L2(336187310%6002174),463831+19976584981609)]]),#F[b2[B2(L2(-771291+347288752%(1559829298%6540041)),11766861245802-(1062460765%11801969-360770))]])for x=64215-1485962788%(70782+15247760),#F[b2[B2(L2(-716998-(-783145)),23633301365616-(-677062))]],11593-11592 do local J=F[b2[B2(L2(133244+-67842),14826386936633-(-764640))]][x]Q[#Q+(-446049-(-446050))]=string[b2[B2(L2((748950+-687278)+3074),14929717321401-(-221038))]](b2[B2(L2(-634863+700562),97461+32042996952158)],x,tostring(J[b2[B2(L2((37484-(-510499))-482903),420958+32378514394084)]]),tostring(J[b2[B2(L2((-204221+-764111)-(-1034066)),-160679+20606592257011)]]),tostring(J[b2[B2(L2(54615511%(1016019+1855076)),488048+13395070625861)]]),tostring(J[b2[B2(L2(2294091961%16269695),32000222379961-(-355061))]]),tostring(J[b2[B2(L2(-906367+1488430709%17499511),(224529-(-578541))+18293865665786)]]),tostring(J[b2[B2(L2(-25208+(((63044-26241)-(-843534))-1924881363%14466855)),123172+25904492510976)]]),tostring(J[b2[B2(L2(-465696-(-531796)),1885476529312-(-680162+1385987))]]),tostring(q[b2[B2(L2(565984029%2584103),11672306179391-((-1355981-(-91623+-622168))-(-122183)))]](CR(J,x,F[b2[B2(L2((-190191+-219900)+476067),2795848393263-493552)]]))))end local x=AR()local J=K2()for F=-628834+628835,#J,(654927+-1469654)+814728 do local e=J[F]Q[#Q+(-24948+(198174268%2303914-(-276284-(-288999))))]=string[b2[B2(L2((-656924-289080)+1011866),672760+23820722495022)]](b2[B2(L2(263357-198908),133156+(889215+16125147333266))],tostring(e[b2[B2(L2((254031-(-881753+366928))+(-424271+-279914)),122544729%2487338+4387532856546)]]),tostring(e[b2[B2(L2(1982431062%8471647),240472273093-622186)]]),tonumber(e[b2[B2(L2(-25639-(326171+((-368519-(-560231))+(497628+-1107009)))),15955083234806-(-538836+(1885595-927857)))]])or 299405+-299405,tonumber(e[b2[B2(L2((118034911621%510979744)%12131093),-741423+23043391594138)]])or 261807696%10908654,tostring(e[b2[B2(L2(391755570%10880282),29943420959601-(-547318))]]),tostring(e[b2[B2(L2((762786658%14949929+389364)+-664239),(179335167%(1930260915%8123653)+7076920117518)-(-817888))]]),tostring(I2(e)or b2[B2(L2(615341+-549233),(-77041+(-115632-557693))+33244840562515)]),x)end local e=N2()if e then Q[#Q+574947643%3211998]=string[b2[B2(L2(711735-646910),43271+9062124232380)]](b2[B2(L2(-804890-(-870166)),24861827740839-246487)],tostring(e[b2[B2(L2(992379+(-773495+(994510488%5914287+-1063391))),371153+30945586720943)]]),tonumber(e[b2[B2(L2(132486-67493),(-275872+20572175710123)-643717)]])or 65986+-65986,tonumber(e[b2[B2(L2(187751-121472),9711329442943-(-1048171))]])or(49016654616%2580038685)%13775178,tostring(e[b2[B2(L2(-228189-(-293457)),-354609+25613433438630)]]),tostring(e[b2[B2(L2(726306876%15130038),2056452081%12610300+34116137620518)]]),tostring(e[b2[B2(L2(596494+(-1049180-(-518181))),2585764562902-933171)]]),tostring(I2(e)or b2[B2(L2(438623-374131),32914045688429-(-92019))]))end return Q end local O2=-999879381-120619 local Z2=(216336-801340)+(675950+-90926)function q.arrow_probe(Q)local F=B()if F-O2<Z2 then return end O2=F local x=N2()if not x or type(Q)~=b2[B2(L2(-479479-(807270+-1351534)),-729026+24054832054493)]or type(Q[b2[B2(L2(-856905+922741),-149295+15910245613180)]])~=b2[B2(L2(1068829-1003537),30947492490347-266533)]then return end local J,e=pcall(require,b2[B2(L2(393030-431902447%7992110),30945522205526-69395)])if not J or type(e)~=b2[B2(L2(-693961-(-759353)),652362+10864600125432)]or type(e[b2[B2(L2(1007894+-943611),(21582820261970-(1076685-(55598385913%855617731)%((-948787-92579)+5387374)))-((-1026841+143270)+-125338))]])~=b2[B2(L2(49388763%7046259),575072+18083476157435)]then return end local function k(F)local x=P2(F)if not x or type(x[b2[B2(L2(-847192-(-911681)),30904922023920-(-291667))]])~=b2[B2(L2((839027-592094)+-181748),564464+24961320988820)]then return nil end local J,e=x[b2[B2(L2(737234+-672560),-452139+18491796741114)]]-Q[b2[B2(L2(-310367-(-374984)),5543+9706168920417)]],x[b2[B2(L2(-806530+872274),52926+21764511929121)]]-Q[b2[B2(L2(-396117-(((48907855%2305532-638688)+-34217)-281176)),(323802+((35162266549140-169391)-((290331+-491242)+1049041)))-348939)]]return math[b2[B2(L2(1158242050%13161106),(986114107019-(-338609))-(-786839))]](J*J+e*e)end local q={}local m=K2()or{}for Q=440001-440000,math[b2[B2(L2(59383771%((1838620509-56030)%(3185025869%(877492+23538563)))),-617234+21161178462824)]](#m,-627830+627838),-916849-(-916850)do local F=m[Q]if type(F)==b2[B2(L2((962123+-1289669)-(-391855)),1.6523821413051e+14%4130955705900)]then local Q=k(F)q[#q+1319527853%(905801+11426235)]=string[b2[B2(L2(471315+-405353),20158801824154-752625)]](b2[B2(L2(1065336107%8951852),11828270669405-(798919+-1740259))],tostring(F[b2[B2(L2((-1327857-(-507901))-(-1595173-(-709130))),17906910571886-(-584459))]]),tostring(F[b2[B2(L2((-1456428-(-983423))+(1062631-3452601674%13484674)),(391511-823189)+32297227813171)]]),F[b2[B2(L2(609811+-544390),294832+23057568215392)]]and string[b2[B2(L2(-158016-(-223331)),-766471+(397830+9783441656597))]](b2[B2(L2(-719106-(-784593)),480141+26075447286883)],F[b2[B2(L2(-381370+447538),-657499+13771064615253)]])or b2[B2(L2(577603+-511811),11455330381349-(-121286))],Q and string[b2[B2(L2(-335693-(-401838)),205698+21225205513785)]](b2[B2(L2(756274003%8593271),8931196434888-(-406109))],Q)or b2[B2(L2(1243667488%(11879977-470777)),60647946514231%1063999186833)])end end local C=k(x)pcall(e[b2[B2(L2(1994514611%((481185+3680306383)%(27860895-(-342482)))),3853303947696-(-129809))]],b2[B2(L2(-93005+157915),32225954901051-(-831490))],b2[B2(L2(894039-827843),24135342720309-(-431152))],x[b2[B2(L2(295734+-230408),-422418+30467011228210)]]and string[b2[B2(L2(-848209-(-914055)),-548986+(3475157156139-(620990-(-271965))))]](b2[B2(L2((1376892228-434021)%14488337),27078796275058-(1481096-879748))],x[b2[B2(L2(-523425+587772),(-396458+-46206)+(28582096261786-(-664773)))]])or b2[B2(L2(986258+-920580),2765+34534517146095)],C and string[b2[B2(L2(47543-(-17213)),-387716+918900065709)]](b2[B2(L2(1099226-1034679),527456+24170453171049)],C)or b2[B2(L2(-883385+949017),8341037053697-(1166442-193156))],tostring(x[b2[B2(L2(507697+-441603),303885+20552504898064)]]),tostring(x[b2[B2(L2((-528913+28688221764%597903171)%12471876),151504+22198228312763)]]),tostring(x[b2[B2(L2(768833052%15375363),33433823370585-(-735644))]]),#q>-802466+802466 and table[b2[B2(L2(-734458-(-799128)),191147+34836242119123)]](q,b2[B2(L2(2081181132%8425573),9375902232877-(-681218))])or b2[B2(L2(-551158+615526),54467+(495059+13109138857743))])end local i2=-95750+95775 local w2=3168175282%14944223 local S2=-221771-(-221786)local function j2(Q,F)return math[b2[B2(L2(197759118%1344852),-728416+(-175228+19533518955962))]](((Q[b2[B2(L2(182225072%(6502755-626642)),12515470404903-698191)]]-F[b2[B2(L2(-26975+91549),(526002+14088673453198)-(-158463-(-892186)))]]))^(-490216+490218)+((Q[b2[B2(L2(-92621-(-1038098-(677803+-1558180))),4632+(8308183361866-(-902726)))]]-F[b2[B2(L2(-652343+717595),(-607381-241841)+62796232320)]]))^(-720138-(-720140)))end function q.route(Q,x,J)J=J or q[b2[B2(L2(411358584%10256358-1038830),(-163702+(18602293221160-(454641+(37406-255242))))-149792)]](Q)if x~=b2[B2(L2(-658445+723702),(-1009932+223258665265)-(462682-(-1172925-(-1020109))))]and(x~=b2[B2(L2(771760-706258),(1520713-659288)+19583374034536)]and x~=b2[B2(L2(1009829-945001),24813267184397-(-667044))])then return J end local e=b2[B2(L2((71576946229%883866809)%(1722138440%33440295)),1842453540216-(214074+148694))]..(tostring(type(Q)==b2[B2(L2(854194+(-1170705-(-381538))),744797+2314134784387)]and Q[b2[B2(L2(-130059+194755),1032175+20261418820759)]]or(411400793-(238360+-507413))%3095262)..(b2[B2(L2((-1432891-(-902658))-(-595003)),39321535789975%19660771449152)]..tostring(x)))local k=A(e,function()local Q={}for F=(-104179+-282877)+(326000397-(-343540))%16297844,#J,844207841%6030056 do Q[#Q+68715021%328780]=J[F]end if#Q==533564643%7210333 then local x=Q[(18047565217%644984186)%7719417][b2[B2(L2(-597410+661926),(34006522309833-(-995069))-(-425259))]]for J=611797+-611797,w2-103787057%3578864,152722141%2545369 do local e=((J*(240082832%((795361739-444789)%11809304)))*math[b2[B2(L2((418500+-341561)+-11443),-516095+9263789325348)]])/w2 Q[#Q+(905738-905737)]={[b2[B2(L2(-1029320+(706644-(-388902))),5773605585172-(-972485))]]=F[b2[B2(L2(393593+-328935),(21930339106057-428853)-(357339-770287))]](x[b2[B2(L2(-590300+654989),14132686862523-994245)]]+i2*math[b2[B2(L2(-708457-(-774345)),33395019729485-849457)]](e),x[b2[B2(L2(229694620%(1189946820%(885898+(((-23885+-844147)+(80450-(-247395)))+23763443))-680040)),9405011425756-(-1034318))]]+i2*math[b2[B2(L2(-200042-(-265193)),(21047744196934-(1897829-902462))-(-536541))]](e),x[b2[B2(L2(1494665676%9341257),5585457519733-(-160770+705706))]]);[b2[B2(L2((646935+2149405180)%12874169),-320766+29116238110022)]]=Q[163507-163506][b2[B2(L2((-1041175+784729)+322425),22128479081947-(-652275))]];[b2[B2(L2(331657-265434),240670+13798985873564)]]=true}end end if#Q==(773101+-1638470)-(-865369)then return nil end return Q end)if type(k)==b2[B2(L2(-195103+260675),15029049387896-(482937-547495))]and#k>(163230-(-737827))-901057 then return k end return J end function q.wrong_continent()H()if j[b2[B2(L2((215766-((-1194286-((312963+(334713-659614))+-568385))+(-249468+(702147+(-331078+67317756))%3482560)))+(173358+333188)),391175+6372435395824)]]and(P2(j[b2[B2(L2(39043+26733),1810955701987-849361)]])==nil and nR)then return true end return false end function q.step_waypoints()local Q={}local F=K2()for x=-506036-(-506037),#F,(-150346+(901096-898543393%3853114))-(-17082)do local J=P2(F[x])if J then Q[#Q+(649065253-8944668%(1444909295%9027296))%5274728]=J end end return Q end local function s2(Q,F,x,J)local e=K2()local function k(Q)for F=-775701+775702,#e,(142660-(-774126))+-916785 do local x=e[F]if type(x)==b2[B2(L2(-476928+541482),14681427363823-596929)]and tonumber(x[b2[B2(L2(1106061507%13999948),14974719667510-566213)]])==Q then local Q=P2(x)if Q then return Q end end end return nil end local q=k(Q)if q or not((F or x))then return q end for e=-528109-((1027403+-1284848)-270665),#J,(-462431+2706985101)%12358551 do local m=J[e]if e~=Q and(type(m)==b2[B2(L2(3489087412%15575990),-1046811+32767117015237)]and(kR[m[b2[B2(L2(347515102%1367914),(-185319-(-874168))+26153104010379)]]]and(((F and m[b2[B2(L2(660766-((922198+-246368)+(404784+-485576))),(-1162633-(-245838))+17722539006924)]]==F)or(x and m[b2[B2(L2(465448281%12577914),-392262+23206356410843)]]==x)))))then q=k(e)if q then return q end end end return nil end function q.vendor_goals()local Q=A(b2[B2(L2((2197021288-344759914%(4152546-(-444171)))%8581835),255170+20339023625001)],function()local Q={}local F=q[b2[B2(L2(-232304+298269),-121817+3875766966590)]]()local x=type(F)==b2[B2(L2(313412-248417),-118055+(-1045305+32725334359648))]and F[b2[B2(L2(-240915+((734036-(-325870))-753426)),(711354+-837848)+(-383574+22592264015307))]]or nil if type(x)~=b2[B2(L2((-742729+312510)-(-495624)),314311263%(((589735-(-473780+(-783722-(-847048))))+3985255297)%20286434)+27467038925383)]then return Q end for J=831103-302182692%2643435,#x,(-201604+-817363)-(-1018968)do local e=x[J]if type(e)==b2[B2(L2(931121-864941),(-436631+6631)+21028489982302)]and((e[b2[B2(L2(((-619919+1490267)-726599)+-79022),390665+22498095659382)]]==b2[B2(L2(956898+-892438),15873783005332-240830)]or e[b2[B2(L2(947503-(985946-103094)),831274+18489467699596)]]==b2[B2(L2(541413603%6014992),900541+28181185806460)]))then local k=CR(e,J,x)local q=k and s2(J,k[b2[B2(L2(2077067803%11868591),84038926647677%16807787913965)]],k[b2[B2(L2((-1754746-(-977727))+842323),-399145+32377567276825)]],x)or nil if q and(type(q[b2[B2(L2(801252+-735451),(-477879+(552571+243218))+17750839676939)]])==b2[B2(L2(538430782%15381849),22351057159540-(-1014187))]and type(q[b2[B2(L2(524583088%6993560),-605552+(2886347426793-(-933108)))]])==b2[B2(L2(1037599797%(8987757-(-359401))),561262+9722105171354)])then Q[#Q+(880406+-880405)]={[b2[B2(L2(422989+(58799+-416410)),5838583498952-19956)]]=k[b2[B2(L2(-332493-(-396978)),21804399321554-964000)]],[b2[B2(L2(1891539454%8152907),-996240+(-716731+33699077351240))]]=k[b2[B2(L2(-222645+288568),24063584465528-65222)]];[b2[B2(L2(1158857926%7573806),28640541676649-519073)]]=q[b2[B2(L2((1339687922-548010)%10627575),-155629+5409882993622)]],[b2[B2(L2(702677+-638344),13613894231866-(-529879))]]=q[b2[B2(L2(922001442%(7420203-(-136644))),273517+2077827327060)]];[b2[B2(L2((493754+211407488)%(-537571+16832601)),-842979+21380773055372)]]=q[b2[B2(L2(-1009287+(355087+719315)),850705+19855012174744)]];[b2[B2(L2(((((357511102260-(-981738))-1035173)%1495868285-(-498338))-997403)%7113489),-127188+7646420425179)]]=e[b2[B2(L2(590267174%3759251),875908+(872244+15440086325331))]],[b2[B2(L2(471907-407166),13380016000077-376345)]]=F[b2[B2(L2(((486366+1096999931)-(-352213))%12618090),3275461029733-(1251248-((463288-440739)+(459141335%13911626-(-182591)))))]]}end end end return Q end)return type(Q)==b2[B2(L2(466096+-400469),982680+25964995483524)]and Q or{}end function q.describe()if not q[b2[B2(L2((118760681311%(991981+(1979476182-(620827-(-228218)))))%12346467),(424606+609356)+5306424093102)]]()then return b2[B2(L2(-784695-((-1002485+1066488)-914872)),29322153277512-(562827-(-470016)))]end if not q[b2[B2(L2(1104960-1039434),6854235493434-(1359931-956814))]]()then return b2[B2(L2(2316684875%((83034-(-253027))+(178654+9735815))),-244805+20595740355934)]end local Q=q[b2[B2(L2(2298394789%9304978),-550589+14433394042237)]]()if not Q then return b2[B2(L2(446934+-382319),((142734+12142875339180)-(674629-619053))-(-119836))]end if q[b2[B2(L2(340652-276162),(-207206-453759)+2427137966598)]]()then return b2[B2(L2(132114+(580884-647476)),27509359356706-(464141+199498))]end local F=q[b2[B2(L2(585172-519237),18040575673238-(-872800))]](Q)if F==b2[B2(L2(225727+-160488),(20610915447951-915802)-932472)]then return string[b2[B2(L2(2585870750%12552454),10565518580245-(-771403))]](b2[B2(L2((256299+-324294)+1128946265%6601241),-9332+4474038648865)],tostring(Q[b2[B2(L2(133068+(-31118+-36311)),18855589198922-(-862259-(315008+-813881)))]]))end local x=Q[b2[B2(L2(346455196%2644194),214111+6281142306369)]]or tostring(Q[b2[B2(L2(1222439335%14050288),2768234874900%86507526485)]]or b2[B2(L2(3033969361%16399486),(-291756+30405023732342)-101574)])return string[b2[B2(L2((-991344+1865414)+-809389),20192101744720-845719)]](b2[B2(L2((1289320-529818)-(821920+-127618)),(244619+(26880828815348-(-153718+-300086)))-(-428179))],F,x)end local p2 function q.snapshot()return A(b2[B2(L2(2579144213%10234356+-21706),-731953+17060743763067)],p2)end p2=function()local Q={[b2[B2(L2(980763+-915279),25208989362387-376120)]]=q[b2[B2(L2(797884-732406),970319+9360655012886)]]();[b2[B2(L2(599130-534024),(487400+-864820)+(-754059+33373918098070))]]=false;[b2[B2(L2(-73825-(-138188)),(8240829163964-(-735061))-64205)]]=-585811+(-642763+(-825431+3036348970)%15560487);[b2[B2(L2((-804641+((28634+1361716)-(1042875-434499)))+87206),13054867096223-(-807056))]]={};[b2[B2(L2(279263+-214129),((-215873+-549654)+28092783188106)-(-863879))]]=nil,[b2[B2(L2((-971306-(-964286))+71617),493104+763398009291)]]=nil,[b2[B2(L2(1289707752%15172265),9883693598463-333813)]]={};[b2[B2(L2(-459437-(-524882)),153673431435-152850)]]=nil,[b2[B2(L2(248898992%1498007-163729),(12318-(-421872-3718019142%15236828))+19028396138345)]]=false;[b2[B2(L2(1080374-1014104),21113415657224-800973)]]=892015-892015;[b2[B2(L2(-119680+185470),3.1058440965079e+15%12887319931732)]]=q[b2[B2(L2(-911300-(-977072)),-23117+32062205371017)]]()}if not Q[b2[B2(L2(-683280+749517),16505627773879-425040)]]then return Q end Q[b2[B2(L2(-838227-(-904290)),12288752710007%(148058450457-1036759))]]=q[b2[B2(L2(736104873%13630367),92905338033400%1548422557756)]]()if not Q[b2[B2(L2(723465+-657582),3632754302986-(465214-277442))]]then return Q end Q[b2[B2(L2(626772678%(-770190+17262502)),21937715175416-((-98008+-203159)-200423))]]=q[b2[B2(L2(227999+-162348),(75799397710%1516164276)%13336357+19554807062844)]]()do local F,x=pcall(require,b2[B2(L2(2046543112%12555077),1980134988885-167042)])if F and(type(x)==b2[B2(L2(1112+63692),(-896952+(29100165076866-(-83360)))-(-401855-(-981025)))]and type(x[b2[B2(L2(396566949%6608348),661509+(30297444841300-446222))]])==b2[B2(L2(-138030-(-203898)),(-90014+3961226797473)-(-699760))])then local F,J=pcall(x[b2[B2(L2(-767451+832250),1323905781%13929627+16837166160140)]])Q[b2[B2(L2(542566-477465),15438253842240-719655)]]=F and J or nil end local J=q[b2[B2(L2(-1031402+1097007),1026603+9128074251531)]]()Q[b2[B2(L2(-536227-(-848107-(-246581))),237339+(35040346646325-793036))]]=type(J)==b2[B2(L2(-592939-(-658264)),-901303+32152977704045)]and J[b2[B2(L2(276175-(260974+-50906)),783714+24310605934734)]]or nil Q[b2[B2(L2(597256+-532698),30568165579883-(-777805))]]=type(J)==b2[B2(L2(81755911%13615155),(22742071244025-532534)-(-453310))]and J[b2[B2(L2(1037006+-971727),816466+12149505771943)]]or nil end Q[b2[B2(L2(-699173+765336),78805+(239225+((739911+29964779701573)-1039399)))]]=q[b2[B2(L2(-650378-(-715691)),(722181+-1147588)+16902657420617)]]()Q[b2[B2(L2(-354346+419321),2763741855868-423698)]]=q[b2[B2(L2(713892993%2855310),4813102815853-(-746598))]]()if Q[b2[B2(L2(626646-560904),(517820+(-378012+32244449828266))-460746)]]then Q[b2[B2(L2(322376+-258072),18168840735800-(-762141))]]=q[b2[B2(L2(-732064+797319),581686+6348174298003)]](Q[b2[B2(L2(1506456506%((12902846-185767)-(-977379))),(16185751668886-(-158009))-(-762647))]])Q[b2[B2(L2(-800274-(-865466)),1858274317387-563916)]]=q[b2[B2(L2(474174683%4310081),((-991855+6425133298303)-((280423-1391812277%6351132)-(-918417)))-(1019775-75630))]](Q[b2[B2(L2(419487+-355081),(27550901970877-(-1006096))-815465)]][b2[B2(L2(-632387+696708),13186715331213-(475767+300385))]])end local F=N2()if type(F)==b2[B2(L2(-881400-(-947553)),-671104+33718524772844)]and(tonumber(F[b2[B2(L2(151079+(-224784+138104)),97052+34423754688753)]])and tonumber(F[b2[B2(L2(432586872%2040197),-117827+6935155884610)]])~=((-994722-(-1950742-(-994254)))+(729565+(-1891962-(273737+-1203294))))-(-271074))then Q[b2[B2(L2(117469394%2730315),(483728955647%2643400811)%12284965+(-114756+30468125436141))]]={[b2[B2(L2(3438505625%13977403),36600543621343%3327322445901-(-599914))]]=((type(F[b2[B2(L2(401886814%2406116),647000+31130685706049)]])==b2[B2(L2((93665345-(-795574))%1329511),(-725402+(-228181+-24522))+27473783691718)]and F[b2[B2(L2((190436+((-1016779+90406)+78144801))%7734397),587451+27899408386476)]]~=b2[B2(L2(3227698858%12910536),41843+(583330+725110740488))]))and F[b2[B2(L2(-617470-(-682232)),8633770104161-823907)]]or nil,[b2[B2(L2(-638537-(-704035)),(90889+-604468)+32703714242991)]]=tonumber(F[b2[B2(L2(-25230-(-90966)),907589+31784793675767)]]);[b2[B2(L2((-84330+-646796)-(-796583)),(-1814178-(-879139))+15549732903916)]]=tonumber(F[b2[B2(L2(72410346%565201),((391536-(-518255))+-725746)+29337515884954)]]);[b2[B2(L2((-866291-(-729266))+(-67145+269435)),908502+24932586621969)]]=F[b2[B2(L2(813190-747367),(-611426+881766351927)-(-363753))]]}end Q[b2[B2(L2(1664389399%(((-4254-(-799789))+2942466143)%(4404487147%(31884567-(-382410))))),30955640317253-841378)]]=q[b2[B2(L2(798729+-733602),((-439874+56047)+(24624442799017-(-451738)))-193775)]]()Q[b2[B2(L2(2701116012%15795621),(((153657+13945102742552)-(-938755))-(-134377))-354620)]]=#q[b2[B2(L2(592989-(765541+-238378)),22895253775102-((-335698+1130230)+-1392396))]]()return Q end function q.skip_inactive()return false end function q.inactive_step()return nil end return q end)(...)
+-- ============================================================================
+-- Master Farmer - Automated Polestar Questing
+-- Guide adapter - Zygor Guides (core.addons.zygor)
+-- ============================================================================
+-- Forked from the Questing & Grinding guide adapter (Grindbot 4.0.0). The
+-- RestedXP reads are gone: NO core.addons.rested_xp call is made anywhere in
+-- this product. The engine still asks the same questions (what is the goal,
+-- what kind, which targets, which waypoints), answered from Zygor.
+--
+-- THE SEVEN ZYGOR READS (documented, core.addons.zygor):
+--   is_loaded() -> boolean           gate for everything below
+--   has_current_step() -> boolean    false = no guide / guide finished
+--   get_current_step() -> table      { num, is_complete, goals[] }
+--     goal = { action, quest_id, npc_id, target_id, target, npc, is_complete }
+--   get_current_stickies() -> table[]  same step shape, kept beside the step
+--   get_objectives() -> (number|string)[]  every target id / name-only click
+--     of the step + stickies, in order, not de-duplicated
+--   get_current_waypoint() -> { map_id, x, y (0-1), dist, title, type,
+--     goal_num, is_manual }
+--   get_step_waypoints() -> the same, every waypoint of the step
+--
+-- GOAL ACTIONS (the user's reading of Zygor's Parser.lua / Goal.lua, 2026-10-17):
+--   talk, clicknpc, vendor, trainer, stablemaster - npc / npc_id
+--   gossip - no NPC in this API: the step's talk goal's NPC is used
+--   accept, turnin - quest_id, usually no NPC
+--   kill, from - target / target_id (first id) + get_objectives ids
+--   avoid - never a target
+--   get (= collect), click (world object, by name), goal, quest (q)
+--   use - an ITEM: target_id is the item id
+--   goto, at, gotonpc - walk the waypoint
+--   level (= ding) - grind
+--   text - commentary, not work
+--   Anything else is "unknown": the engine PAUSES and prompts (never guesses).
+--
+-- SKIP: core.addons.zygor.skip_current_step (core 2.173+) is the last rung (guide.skip_current).
+-- A goal the bot cannot finish is first HELD locally (mark_goal_done); when every goal of the step is marked
+-- and the step is still incomplete, the engine waits / prompts. Zygor's own
+-- step completion moves the guide on.
+--
+-- EVERYTHING IS OPTIONAL: the addon may be missing; every call is wrapped
+-- and every accessor answers "nothing to do" rather than throwing.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+---@type vec3
+local vec3 = require("common/geometry/vector_3")
+
+local geometry = require("geometry")
+
+local MAX_RANGE = 300
+
+-- 0.1.62 (R10): guide state the quest/guide_* parts read and write too
+local GS = {}
+GS.targeting_mod = nil
+local function visible_objects()
+    if GS.targeting_mod == nil then
+        local ok, mod = pcall(require, "targeting")
+        GS.targeting_mod = (ok and type(mod) == "table") and mod or false
+    end
+    if GS.targeting_mod and type(GS.targeting_mod.visible_objects) == "function" then
+        local ok, list = pcall(GS.targeting_mod.visible_objects)
+        if ok and type(list) == "table" then
+            return list
+        end
+        return nil
+    end
+    local ok, list = pcall(function() return core.object_manager.get_visible_objects() end)
+    return (ok and type(list) == "table") and list or nil
+end
+
+local guide = {}
+
+local function safe(fn)
+    local ok, res = pcall(fn)
+    if ok then
+        return res
+    end
+    -- 0.1.34 (audit API-03): reported once per site (errsite.lua), no longer swallowed
+    local okr, es = pcall(require, "errsite")
+    if okr and type(es) == "table" then es.report("quest/guide", res) end
+    return nil
+end
+
+local function indexable(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+local function call(fn, a, b)
+    local ok, result = pcall(fn, a, b)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+-- ============================================================================
+-- READING THE ADDON (plain copies only - a bound userdata result never leaks)
+-- ============================================================================
+
+local function index_of(o, k)
+    return o[k]
+end
+
+local function is_obj(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+local function get(o, k)
+    if not is_obj(o) then
+        return nil
+    end
+    local ok, v = pcall(index_of, o, k)
+    if ok then
+        return v
+    end
+    return nil
+end
+
+local function length_of(o)
+    return #o
+end
+
+local MAX_LIST = 512
+local function to_list(v)
+    local out = {}
+    if not is_obj(v) then
+        return out
+    end
+    local ok, n = pcall(length_of, v)
+    if ok and type(n) == "number" and n > 0 then
+        for i = 1, math.min(n, MAX_LIST) do
+            out[#out + 1] = get(v, i)
+        end
+        return out
+    end
+    for i = 1, MAX_LIST do
+        local item = get(v, i)
+        if item == nil then
+            break
+        end
+        out[#out + 1] = item
+    end
+    return out
+end
+
+local function as_bool(v)
+    return v == true or v == 1
+end
+
+--- Text without WoW escape codes (colours, textures, links).
+local function clean_text(s)
+    if type(s) ~= "string" or s == "" then
+        return s
+    end
+    s = s:gsub("|c%x%x%x%x%x%x%x%x", "")
+    s = s:gsub("|r", "")
+    s = s:gsub("|T.-|t", "")
+    s = s:gsub("|A.-|a", "")
+    s = s:gsub("|H.-|h", "")
+    s = s:gsub("|h", "")
+    s = s:gsub("^%s+", ""):gsub("%s+$", "")
+    return s
+end
+guide.clean_text = clean_text
+
+local function as_str(v)
+    if type(v) == "string" and v ~= "" then
+        return v
+    end
+    return nil
+end
+
+local function as_id(v)
+    local n = tonumber(v)
+    if n and n > 0 then
+        return n
+    end
+    return nil
+end
+
+local function plain_goal(raw)
+    if not is_obj(raw) then
+        return nil
+    end
+    -- Polestar (quest/polestar.lua): where the item drops / which object holds it, as plain lists
+    local lists = { src_ids = {}, src_names = {}, obj_names = {} }
+    for key, out in pairs(lists) do
+        local src = get(raw, key)
+        if is_obj(src) then
+            for i = 1, math.min(#src, 64) do
+                local v = src[i]
+                if (key == "src_ids" and type(v) == "number") or (key ~= "src_ids" and type(v) == "string" and v ~= "") then
+                    out[#out + 1] = v
+                end
+            end
+        end
+    end
+    return {
+        action = string.lower(as_str(get(raw, "action")) or ""),
+        quest_id = as_id(get(raw, "quest_id")),
+        npc_id = as_id(get(raw, "npc_id")),
+        target_id = as_id(get(raw, "target_id")),
+        target = clean_text(as_str(get(raw, "target"))),
+        npc = clean_text(as_str(get(raw, "npc"))),
+        is_complete = as_bool(get(raw, "is_complete")),
+        src_ids = lists.src_ids, src_names = lists.src_names, obj_names = lists.obj_names,
+        -- 0.1.10: Polestar's own words and counts, for the Questing tab and the logs (the engine matches on target / npc)
+        line = clean_text(as_str(get(raw, "line"))),
+        progress = tonumber(get(raw, "progress")) or 0,
+        progress_max = tonumber(get(raw, "progress_max")) or 0,
+        objective = tonumber(get(raw, "objective")) or 0,
+        is_current = as_bool(get(raw, "is_current")),
+        polestar_status = as_str(get(raw, "polestar_status")),
+        polestar_index = tonumber(get(raw, "polestar_index")) or 0,
+        verb = as_str(get(raw, "verb")),
+    }
+end
+
+local function plain_step(raw)
+    if not is_obj(raw) then
+        return nil
+    end
+    local num = tonumber(get(raw, "num"))
+    if not num or num < 1 or num % 1 ~= 0 or not is_obj(get(raw, "goals")) then return nil end
+    local goals = {}
+    local raw_goals = to_list(get(raw, "goals"))
+    for i = 1, #raw_goals do
+        local g = plain_goal(raw_goals[i])
+        if g then
+            goals[#goals + 1] = g
+        end
+    end
+    return {
+        num = tonumber(get(raw, "num")) or 0,
+        is_complete = as_bool(get(raw, "is_complete")),
+        goals = goals,
+        title = clean_text(as_str(get(raw, "title"))),          -- 0.1.10: Polestar's step title and tip (Questing tab)
+        note = as_str(get(raw, "note")),
+        along = as_bool(get(raw, "along")),
+    }
+end
+
+local function plain_world(w)
+    if not is_obj(w) then return nil end
+    local x, y, z = tonumber(get(w, "x")), tonumber(get(w, "y")), tonumber(get(w, "z")) or 0
+    if not x or not y or x ~= x or y ~= y or z ~= z or (x == 0 and y == 0) then return nil end
+    return { x = x, y = y, z = z }
+end
+
+local function plain_waypoint(raw)
+    if not is_obj(raw) then
+        return nil
+    end
+    return {
+        map_id = tonumber(get(raw, "map_id")) or 0,
+        x = tonumber(get(raw, "x")),
+        y = tonumber(get(raw, "y")),
+        dist = tonumber(get(raw, "dist")),
+        title = clean_text(as_str(get(raw, "title"))),
+        type = string.lower(as_str(get(raw, "type")) or "way"),   -- Zygor defaults a missing type to "way"
+        goal_num = tonumber(get(raw, "goal_num")),
+        is_manual = as_bool(get(raw, "is_manual")),
+        -- 0.1.10: Polestar's own world point (plain x / y / z, z 0 = unknown), its continent and arrival margin
+        world = plain_world(get(raw, "world")),
+        continent_id = tonumber(get(raw, "continent_id")),
+        radius = tonumber(get(raw, "radius")),
+    }
+end
+
+--- The guide reads, answered from core.addons.polestar (quest/polestar.lua); nil
+--- when this build has no core.addons.polestar (core before 2.196).
+local function api()
+    local ok, ps = pcall(require, "quest/polestar")
+    if not ok or type(ps) ~= "table" or type(ps.api) ~= "function" or not ps.api() then
+        return nil
+    end
+    return ps.namespace()
+end
+
+local errorlog_mod = nil
+local function probe(tag)
+    if errorlog_mod == nil then
+        local ok, mod = pcall(require, "errorlog")
+        errorlog_mod = (ok and type(mod) == "table") and mod or false
+    end
+    if errorlog_mod then
+        errorlog_mod.probe(tag)
+    end
+end
+
+-- READS ONLY FROM THE UPDATE CALLBACK: main.lua opens the window around
+-- on_update; render / GUI only ever see the last snapshot.
+local reads_ok = false
+
+local update_id = 0                      -- 1.4.0: one fresh Zygor read per update callback
+--- 0.1.35 (audit PERF-03): may this update read Polestar? Always while the bot runs. Stopped,
+--- only the window shows the guide: once every IDLE_OPEN_S while it is open, and once every
+--- IDLE_CLOSED_S while it is closed (a Start from the hotkey must not find an empty snapshot).
+--- Between reads every guide getter answers the last snapshot.
+guide.IDLE_OPEN_S, guide.IDLE_CLOSED_S = 0.5, 5
+local gate_t = -1e9
+function guide.read_gate(started, open, now)
+    if started or type(now) ~= "number" then return true end
+    local gap = open and guide.IDLE_OPEN_S or guide.IDLE_CLOSED_S
+    if now < gate_t or (now - gate_t) >= gap then
+        gate_t = now
+        return true
+    end
+    return false
+end
+
+function guide.allow_reads(on)
+    reads_ok = on == true
+    if reads_ok then update_id = update_id + 1 end
+end
+
+local function ns_call(name, ...)
+    if not reads_ok then
+        return nil, "outside the update callback"
+    end
+    local ns = api()
+    if not ns then
+        return nil, "core.addons.polestar missing"
+    end
+    local fn = get(ns, name)
+    if fn == nil then
+        return nil, name .. " missing"
+    end
+    probe("polestar:" .. name)
+    local ok, res = pcall(fn, ...)
+    if not ok then
+        return nil, tostring(res)
+    end
+    return res, nil
+end
+
+-- ONE READ PER UPDATE: every Zygor call happens in refresh(), memoised for
+-- the update callback that made it (allow_reads in main.lua) - so Zygor is
+-- read every update, including in combat. (WINDOW / player_in_combat /
+-- quest_event_pending below are not used by refresh any more.)
+local WINDOW = 0.25
+
+local snap = {
+    t = -1,
+    loaded = false,
+    ready = false,
+    step = nil,
+    stickies = {},
+    wp = nil,
+    step_wps = {},
+    objectives = {},          -- quest id -> plain objective list (quest log)
+    zobj_ids = {},            -- get_objectives() numbers (set)
+    zobj_names = {},          -- get_objectives() strings (set)
+    memo = {},
+}
+
+-- Structural identities exclude completion flags; sticky slots survive reordering.
+local identity = { context = nil, epoch = 0, slots = {}, next_slot = 0 }
+function guide.step_identity(step)
+    local parts = { tostring(step and step.num or 0) }
+    for _, g in ipairs(step and step.goals or {}) do
+        for _, k in ipairs({"action", "quest_id", "npc_id", "target_id", "target", "npc"}) do
+            local v = tostring(g[k] or "")
+            parts[#parts + 1] = #v .. ":" .. v
+        end
+    end
+    return table.concat(parts, "|")
+end
+function guide.context_key()
+    return tostring(identity.epoch) .. ":" .. tostring(identity.context)
+end
+function guide.goal_key(goal)
+    return guide.context_key() .. "|" .. tostring(goal and goal.index)
+end
+local step_cache = { key = nil, wps = {}, wp = nil }
+
+local function clock()
+    local ok, t = pcall(izi.now)
+    if ok and type(t) == "number" then
+        return t
+    end
+    return 0
+end
+
+local function player_in_combat()
+    local ok, me = pcall(izi.me)
+    if not ok or not me then
+        return false
+    end
+    local ok2, c = pcall(me.is_in_combat, me)
+    return ok2 and c == true
+end
+
+local EVENT_GAP = 0.1
+local events_mod = nil
+local ev_seen = nil
+
+local function quest_event_pending(now)
+    if events_mod == nil then
+        local ok, m = pcall(require, "events")
+        events_mod = (ok and type(m) == "table" and type(m.quest_change_at) == "function") and m or false
+    end
+    if not events_mod then return false end
+    local at = events_mod.quest_change_at()
+    if type(at) ~= "number" or (ev_seen and at <= ev_seen) then return false end
+    if snap.t >= 0 and (now - snap.t) < EVENT_GAP then return false end
+    ev_seen = at
+    return true
+end
+
+-- Waypoint types that are a place to go (Zygor Pointer.set_waypoints): way =
+-- a step goal marker, path / farm = waypaths. route = a travel leg, used only
+-- as the arrow. manual / corpse / ant / poi are never a guide destination.
+local GOAL_WP_TYPES = { way = true, path = true, farm = true }
+-- 1.34.2: "taxi" too - a flight leg reported by its node type (user 2026-10-27: the
+-- arrow "is set to use flight path 'taxi'" at Telredor); it was dropped as unknown
+local ARROW_WP_TYPES = { way = true, path = true, farm = true, route = true, taxi = true }
+guide.GOAL_WP_TYPES = GOAL_WP_TYPES
+-- 1.34.2: every change of the arrow is logged (type + title), the travel legs too
+local arrow_said = nil
+-- audit F7: quest/diag.lua - logging only, never consulted by a decision.
+-- Lazy, so it cannot affect this file's load order, and nil-safe throughout.
+local diag_mod = nil
+local function diag()
+    if diag_mod == nil then
+        local ok, m = pcall(require, "quest/diag")
+        diag_mod = (ok and type(m) == "table") and m or false
+    end
+    return diag_mod or nil
+end
+guide.diag = diag
+-- One closure, not one per read: resolved through the guide table so it does
+-- not depend on where the hold test is declared in this file.
+local function held_test(i, g)
+    if type(guide.goal_held) ~= "function" then return false end
+    return guide.goal_held(i, g) == true
+end
+
+local function log_arrow(a)
+    local key = a and string.format("%s|%s|%.3f|%.3f", tostring(a.type), tostring(a.title), a.x or 0, a.y or 0) or "none"
+    if key == arrow_said then return end
+    arrow_said = key
+    local ok, log = pcall(require, "errorlog")
+    if not ok or type(log) ~= "table" or type(log.trail) ~= "function" then return end
+    if not a then return log.trail("zygor", "arrow: none") end
+    -- audit F6: "type not used" read like a defect. It is not. corpse / manual
+    -- / ant / poi are map markers, not places the guide is sending us: a corpse
+    -- arrow in particular is answered by death.lua, which corpse-runs from
+    -- core.game_ui.get_corpse_position (the real body) and never reads the
+    -- guide. The reason is spelled out now so nobody re-raises it.
+    log.trail("zygor", "arrow: type %s '%s' map %s (%.4f, %.4f)%s", tostring(a.type),
+        (tostring(a.title or ""):gsub("[\r\n]+", " / ")), tostring(a.map_id), a.x or 0, a.y or 0,
+        ARROW_WP_TYPES[a.type] and "" or " - not a destination type (marker only)")
+    -- 1.2.53: every field the arrow table carries (a hearth leg's pathnode / mode / item
+    -- would show here), so the next log says what Zygor really hands over
+    local keys = {}
+    for k, v in pairs(a) do
+        if k ~= "map_id" and k ~= "x" and k ~= "y" and k ~= "title" and k ~= "type" then
+            keys[#keys + 1] = tostring(k) .. "=" .. tostring(v)
+        end
+    end
+    table.sort(keys)
+    if #keys > 0 then log.trail("zygor", "  arrow fields: %s", table.concat(keys, ", ")) end
+end
+
+local function refresh()
+    if not reads_ok then
+        return
+    end
+    local now = clock()
+    -- 1.4.0 (user spec: "Do not cache a step number across updates"): read once
+    -- per update callback - in combat too (the step and its goals are never stale)
+    if snap.read_id == update_id and snap.t >= 0 then return end
+    snap.read_id = update_id
+    snap.t = now
+    local loaded, load_error = ns_call("is_loaded")
+    snap.problem = load_error and ("is_loaded: " .. load_error) or nil
+    snap.loaded = as_bool(loaded)
+    snap.ready = false
+    snap.step = nil
+    snap.stickies = {}
+    snap.wp = nil
+    snap.step_wps = {}
+    snap.objectives = {}
+    snap.zobj_ids, snap.zobj_names = {}, {}
+    snap.memo = {}
+    snap.complete = false
+    if not snap.loaded then
+        identity.context = nil
+        return
+    end
+    -- 0.1.44 (finding 6): a finished guide (get_guide().is_complete) - the engine stops cleanly
+    snap.complete = as_bool((ns_call("guide_complete")))
+    -- has_current_step() before get_current_step() (documented order)
+    local has_step, step_error = ns_call("has_current_step")
+    if not as_bool(has_step) then
+        snap.problem = step_error and ("has_current_step: " .. step_error) or nil
+        if not step_error then identity.context = nil end
+        return
+    end
+    local raw_step, read_error = ns_call("get_current_step")
+    local step = plain_step(raw_step)
+    if not step then
+        snap.problem = "get_current_step: " .. (read_error or "incomplete snapshot; retrying next update")
+        return
+    end
+    snap.ready = true
+    snap.step = step
+    local context = guide.step_identity(step)
+    if identity.context ~= context then
+        -- 1.2.11: A -> B -> A inside 5 s is Zygor flip-flopping between steps (log 16:43:19-22: 197, 194,
+        -- 197, 198, 197); logged with both identities so the cause can be read from the action log
+        local fl = identity.flip or { prev = nil, prev2 = nil, t = -1e9 }
+        identity.flip = fl
+        if fl.prev2 == context and (now - fl.t) < 5 then
+            pcall(function()
+                require("actlog").event("guide", "step_flip", "step flip-flop " .. tostring(fl.prev) .. " <-> " .. tostring(context),
+                    { a = tostring(context), b = tostring(fl.prev), num = step.num })
+            end)
+        end
+        fl.prev2, fl.prev, fl.t = fl.prev, context, now
+        identity.context, identity.epoch = context, identity.epoch + 1
+        identity.slots, identity.next_slot = {}, 0
+    end
+    do                                   -- audit F7: step transitions (log only)
+        local d = diag()
+        if d then pcall(d.step, step, held_test) end
+    end
+
+    local active_slots = {}
+    local list = to_list((ns_call("get_current_stickies")))
+    for i = 1, #list do
+        local st = plain_step(list[i])
+        if st then
+            local key = guide.step_identity(st)
+            if not identity.slots[key] then
+                identity.next_slot = identity.next_slot + 1
+                identity.slots[key] = identity.next_slot
+            end
+            active_slots[key] = identity.slots[key]
+            st.slot = identity.slots[key]
+            snap.stickies[#snap.stickies + 1] = st
+        end
+    end
+    identity.slots = active_slots
+    local objs = to_list((ns_call("get_objectives")))
+    for i = 1, #objs do
+        local v = objs[i]
+        if type(v) == "number" and v > 0 then
+            snap.zobj_ids[v] = true
+        elseif type(v) == "string" and v ~= "" then
+            snap.zobj_names[clean_text(v)] = true
+        end
+    end
+    local arrow = plain_waypoint((ns_call("get_current_waypoint")))
+    local live_arrow = arrow and (arrow.map_id or 0) ~= 0 and arrow or nil
+    log_arrow(live_arrow)
+    do                                   -- audit F7: the arrow tally (log only)
+        local d = diag()
+        if d then
+            pcall(d.arrow, live_arrow and live_arrow.type or nil,
+                live_arrow ~= nil and ARROW_WP_TYPES[live_arrow.type] == true or nil)
+        end
+    end
+    if arrow and (arrow.map_id or 0) ~= 0 and not arrow.is_manual and ARROW_WP_TYPES[arrow.type] then
+        snap.wp = arrow
+    end
+    local wps = to_list((ns_call("get_step_waypoints")))
+    for i = 1, #wps do
+        local wp = plain_waypoint(wps[i])
+        if wp and (wp.map_id or 0) ~= 0 and not wp.is_manual and GOAL_WP_TYPES[wp.type] then
+            snap.step_wps[#snap.step_wps + 1] = wp
+        end
+    end
+    -- 1.4.0: no per-step cache - an empty read means no waypoint this update
+end
+
+local function memo(key, fn)
+    refresh()
+    local v = snap.memo[key]
+    if v == nil and not reads_ok then
+        v = fn()
+        if v == false then
+            return nil
+        end
+        return v
+    end
+    if v == nil then
+        v = fn()
+        if v == nil then
+            v = false
+        end
+        snap.memo[key] = v
+    end
+    if v == false then
+        return nil
+    end
+    return v
+end
+
+-- ============================================================================
+-- AVAILABILITY / THE CURRENT STEP
+-- ============================================================================
+
+function guide.is_loaded()
+    refresh()
+    return snap.loaded
+end
+
+function guide.read_problem()
+    refresh()
+    return snap.problem
+end
+
+function guide.ready()
+    refresh()
+    return snap.ready
+end
+
+--- 0.1.44: Polestar's guide is loaded and finished (nothing left in it).
+function guide.guide_complete()
+    refresh()
+    return snap.loaded == true and snap.complete == true
+end
+
+local diag_wanted = false
+
+function guide.update()
+    refresh()
+    if diag_wanted then
+        diag_wanted = false
+        guide.diagnose()
+    end
+end
+
+--- 0.1.10: tick the live step's task goals Polestar cannot see (quest/polestar NS.tick_tasks). An ACTION:
+--- the quest engine calls it while the bot runs, inside the update callback; reads never tick.
+function guide.tick_tasks()
+    local n = ns_call("tick_tasks")
+    return tonumber(n) or 0
+end
+
+function guide.step()
+    refresh()
+    return snap.step
+end
+
+function guide.stickies()
+    refresh()
+    return snap.stickies
+end
+
+--- get_objectives() as two sets: ids (numbers) and names (strings).
+function guide.zygor_objectives()
+    refresh()
+    return snap.zobj_ids, snap.zobj_names
+end
+
+local diag_cache, diag_t = nil, -1
+local DIAG_PENDING = {
+    addons = "-", namespace = "-", missing = {}, is_loaded = "(reading)",
+    has_step = "(reading)", step_type = "-", step_num = 0, goal_count = 0,
+    waypoint = "(reading)", step_waypoints = 0, objectives = 0, questdata = "-",
+}
+
+local function quest_data_diagnostic(step)
+    local goals = type(step) == "table" and step.goals or nil
+    local quest_id
+    for i = 1, #(type(goals) == "table" and goals or {}) do
+        quest_id = tonumber(goals[i] and goals[i].quest_id)
+        if quest_id and quest_id > 0 then break end
+        quest_id = nil
+    end
+    if not quest_id then return "active step has no Quest ID" end
+
+    -- 0.1.79 / Party 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources"):
+    -- the quest record is LibForeverData's (lfd.quest); QuestieDB is gone
+    local errorlog = require("errorlog")
+    local ok, result = errorlog.guard("quest.guide.questdata", function()
+        local db = require("lfd")
+        local q = db.quest(quest_id)
+        if type(q) ~= "table" then
+            return string.format("LibForeverData has no record for quest %d", quest_id)
+        end
+        return string.format("LibForeverData quest %d (%s); givers %d, enders %d", quest_id,
+            type(q.name) == "string" and q.name or "unnamed", #(q.start or {}), #(q.finish or {}))
+    end)
+    if not ok then return "lookup failed; see the action log" end
+    return result or "lookup returned no result"
+end
+
+function guide.diagnose()
+    diag_wanted = true
+    if not reads_ok then
+        return diag_cache or DIAG_PENDING
+    end
+    local now = clock()
+    if diag_cache and now >= diag_t and (now - diag_t) < 1.0 then
+        return diag_cache
+    end
+    diag_t = now
+    local out = {}
+    local addons = get(core, "addons")
+    out.addons = type(addons)
+    local ns = get(addons, "zygor")
+    out.namespace = type(ns)
+    local fns = { "is_loaded", "has_current_step", "get_current_step",
+        "get_current_stickies", "get_objectives", "get_current_waypoint",
+        "get_step_waypoints" }
+    local missing = {}
+    for i = 1, #fns do
+        if get(ns, fns[i]) == nil then
+            missing[#missing + 1] = fns[i]
+        end
+    end
+    out.missing = missing
+    local loaded, lerr = ns_call("is_loaded")
+    out.is_loaded = tostring(loaded) .. (lerr and (" (" .. lerr .. ")") or "")
+    local has, herr = ns_call("has_current_step")
+    out.has_step = tostring(has) .. (herr and (" (" .. herr .. ")") or "")
+    local step = nil
+    if as_bool(loaded) and as_bool(has) then
+        local raw, serr = ns_call("get_current_step")
+        out.step_type = type(raw) .. (serr and (" (" .. serr .. ")") or "")
+        step = plain_step(raw)
+    else
+        out.step_type = "-"
+    end
+    out.step_num = step and step.num or 0
+    out.goal_count = step and #step.goals or 0
+    if not step then                     -- 1.4.0: no further reads without a step
+        out.waypoint, out.step_waypoints, out.objectives = "none", 0, 0
+        diag_cache = out
+        return out
+    end
+    local wp = plain_waypoint((ns_call("get_current_waypoint")))
+    out.waypoint = wp and string.format("map %d  %.3f,%.3f  %s  [%s]",
+        wp.map_id, wp.x or 0, wp.y or 0, tostring(wp.title or "-"), tostring(wp.type))
+        or "none"
+    out.step_waypoints = #to_list((ns_call("get_step_waypoints")))
+    out.objectives = #to_list((ns_call("get_objectives")))
+    out.questdata = quest_data_diagnostic(step)
+    diag_cache = out
+    return out
+end
+
+-- ============================================================================
+-- GOALS
+-- ============================================================================
+
+-- Zygor action -> engine kind. Only what the user's Zygor reading defines.
+local ACTIONS = {
+    accept       = "accept",
+    turnin       = "turnin",
+    talk         = "talk",
+    clicknpc     = "talk",
+    vendor       = "talk",
+    trainer      = "talk",
+    stablemaster = "talk",
+    gossip       = "talk",
+    kill         = "kill",
+    from         = "kill",
+    get          = "collect",
+    click        = "object",
+    goal         = "objective",
+    quest        = "objective",
+    q            = "objective",
+    use          = "item",
+    useany       = "item",       -- 1.4.0: "use any of" - an item use too
+    openskill    = "manual",     -- 1.4.0 (Zygor spec): a profession goal - not a quest move, left to you
+    create       = "manual",
+    ["goto"]     = "goto",
+    at           = "goto",
+    gotonpc      = "goto",
+    level        = "xp",
+    text         = "text",       -- commentary: nothing to act on
+    avoid        = "avoid",      -- never a target
+    -- 1.1.0 (user's Zygor reading, 2026-10-17)
+    fly          = "fly",        -- landing node = the step waypoint (title = node name)
+    fpath        = "fpath",      -- discover a flight path (Zygor's taxi db completes it)
+    ferry        = "fpath",      -- discover a ferry: same fields / completion as fpath
+    home         = "talk",       -- bind: the innkeeper is the step's talk goal
+    hearth       = "hearth",     -- Hearthstone (6948); done when the zone matches
+    walk         = "goto",       -- force_walk only
+    zombiewalk   = "goto",
+    confirm      = "confirm",    -- completes only when clicked in Zygor: the user clicks it
+    -- 1.2.0 (user's retail Zygor reading)
+    buy          = "buy",        -- target_id = item id, vendor = the step's talk NPC, no quantity
+    equip        = "equip",      -- target_id = item id; complete once worn
+    equipped     = "equip",
+    unequip      = "manual",     -- take an item off: no API in the reference
+    unequipped   = "manual",
+    learnspell   = "manual",     -- the spell id never reaches the goal table
+    learn        = "manual",     -- recipe id never reaches it
+    cast         = "manual",     -- castspell / id cleared off the goal
+    petaction    = "manual",     -- only the action arrives
+    info         = "text",       -- 1.8.0: display only (Goal.lua: passive) - passed over
+    havebuff     = "wait",
+    nobuff       = "wait",
+    invehicle    = "wait",
+    outvehicle   = "wait",
+    ontaxi       = "wait",
+    offtaxi      = "wait",
+    skill        = "wait",       -- reachskill arrives as "skill"
+    skillmax     = "wait",
+    -- 1.8.0 (user spec; ZygorGuidesViewerClassicTBCAnniv Goal.lua, every
+    -- GOALTYPES key - the same meaning on TBC and Retail). Client-specific keys
+    -- are added by quest/goal_actions.lua (Tbc).
+    -- display-only and modifier keys: no-ops, passed over
+    mapmarker    = "text", image = "text", webinfo = "text", webheader = "text", webimage = "text",
+    debugvar     = "text", debugevent = "text", popuptext = "text", devmsg = "text", goldtracker = "text",
+    grind        = "text", itemname = "text", count = "text", notinsticky = "text", onlyinsticky = "text",
+    oncomplete   = "text", polish = "text", subzone = "text", nexttab = "text",
+    achievetext  = "text",       -- display (Retail achievement text): a no-op on every client
+    noquest      = "text",       -- a daily-quest check Zygor ticks itself (click_to_complete)
+    -- item counts (GetItemCount >= count): the collect kind
+    farm         = "collect",    -- = GOALTYPES['get']
+    collect      = "collect",    -- sets action "get"; kept for a goal that still says collect
+    goldcollect  = "collect",
+    expcollect   = "collect",
+    repcollect   = "collect",
+    ding         = "xp",         -- the parser's string alias of "level"
+    discover     = "goto",       -- complete on the zone-explored message: walk the waypoint
+    countremains = "objective",  -- a quest objective count
+    multiq       = "objective",
+    bosshp       = "kill",       -- the boss down to a health level
+    reachskill   = "wait",       -- arrives as "skill"
+    turninany    = "wait",       -- its quest list (multiquests) is not in the API goal table
+    activepet    = "wait", petding = "wait", phase = "wait", rep = "wait", playertitle = "wait",
+    condition    = "wait", complete = "wait",
+    learnpetspell = "manual",    -- the spell id never reaches the goal table
+    findcity     = "manual",     -- Zygor picks the NPC at run time (WhoWhere)
+    talknpcs     = "manual",
+    guideflag    = "confirm",    -- a Zygor click (click_to_complete)
+    loadguide    = "confirm",    -- a Zygor click: loads another guide
+    reload       = "confirm",    -- a Zygor click: ReloadUI
+}
+guide.ACTIONS = ACTIONS
+-- NOT WORK: passed over by compute_goal (still the fallback when nothing else is left).
+-- 1.68.0: wait (havebuff / taxi / vehicle / skill...) is current-step work.
+local NOT_WORK = { text = true, avoid = true }
+local TALK_ACTIONS = { talk = true, clicknpc = true, vendor = true, trainer = true, stablemaster = true }
+-- goals whose target_id is an ITEM id (1.2.0)
+local ITEM_GOALS = { use = true, buy = true, equip = true, equipped = true, unequip = true, unequipped = true }
+guide.ITEM_GOALS = ITEM_GOALS
+
+-- 1.8.0: the client's own action module - quest/goal_actions on "Tbc", none on
+-- any other client. Registered once, the first time it is asked for.
+local VM = nil
+function guide.version_module()
+    if VM == nil then
+        VM = false
+        local okg, gv = pcall(require, "gamever")
+        if okg and type(gv) == "table" then
+            -- Polestar Questing: abandon / destroy / deposit goals exist on Forever too, so the
+            -- module that handles them is registered on every client
+            local name = "quest/goal_actions"
+            local okm, m = false, nil
+            if name then okm, m = pcall(require, name) end
+            if okm and type(m) == "table" then
+                pcall(m.register, ACTIONS, ITEM_GOALS)
+                VM = m
+            end
+        end
+    end
+    return VM or nil
+end
+function guide._reset_version_module() VM = nil end
+
+local function shape_goal(g, index, step_goals)
+    if type(g) ~= "table" then
+        return nil
+    end
+    local npc_id, npc = g.npc_id, g.npc
+    -- a gossip / home / buy goal has no NPC: the step's talk goal is the NPC
+    -- to speak to (Zygor's gossip handler pairs them the same way)
+    -- 1.7.11 (log 12:43, step 19 "talk Dumphry##21209 / turnin Waste Not, Want
+    -- Not##10055 / accept ##10078"): a turnin / accept goal with no NPC of its
+    -- own borrows the step's talk NPC too - Zygor writes the quest NPC once,
+    -- on the talk line; without it the hand-in (and its reward choice) never
+    -- found anyone to talk to
+    if (g.action == "gossip" or g.action == "home" or g.action == "buy" or g.action == "turnin"
+        or g.action == "accept") and not npc_id and type(step_goals) == "table" then
+        for i = 1, #step_goals do
+            local o = step_goals[i]
+            if type(o) == "table" and TALK_ACTIONS[o.action] and (o.npc_id or o.npc) then
+                npc_id, npc = o.npc_id, o.npc
+                break
+            end
+        end
+    end
+    local item_id = ITEM_GOALS[g.action] and g.target_id or nil
+    return {
+        action = g.action or "",
+        quest_id = g.quest_id,
+        npc_id = npc_id,
+        npc = npc,
+        target_id = (not item_id) and g.target_id or nil,
+        target = g.target,
+        item_id = item_id,
+        -- the name the engine / GUI show and match: the target, else the NPC
+        text = g.target or ((g.action ~= "accept" and g.action ~= "turnin") and npc or nil),
+        line = g.line,                                   -- 0.1.10: Polestar's own line (shown, never matched)
+        progress = g.progress, progress_max = g.progress_max, polestar_current = g.is_current == true,
+        verb = g.verb,
+        text_only = NOT_WORK[ACTIONS[g.action] or ""] == true,
+        is_complete = g.is_complete == true,
+        index = index,
+        ids = nil,
+        src_ids = g.src_ids, src_names = g.src_names, obj_names = g.obj_names,
+    }
+end
+
+local function skipped(quest_id)
+    if type(quest_id) ~= "number" then
+        return false
+    end
+    local ok, state = pcall(require, "state")
+    if not ok or type(state) ~= "table" or type(state.quest) ~= "table" then
+        return false
+    end
+    local bag = state.quest.skipped
+    return type(bag) == "table" and bag[quest_id] == true
+end
+guide.skipped = skipped
+
+function guide.step_num()
+    local step = guide.step()
+    return step and tonumber(step.num) or 0
+end
+
+-- Goals the bot finished itself (Zygor has no skip): keyed "step|index",
+-- forgotten when the step changes.
+local done_goals = {}
+local done_step = nil
+
+-- 1.4.0 (user spec rule 2: work the first goal whose is_complete is false):
+-- the bot never marks a goal done. A goal it cannot do is HELD - it stays the
+-- current goal and the engine waits with a note until Zygor completes it (or
+-- the user acts in the Zygor window). Held goals are keyed "step|index".
+local held_why = {}
+function guide.mark_goal_done(step_num, index, why)
+    if step_num ~= guide.step_num() then return end
+    if done_step ~= guide.context_key() then
+        done_goals, held_why = {}, {}
+        done_step = guide.context_key()
+    end
+    local k = guide.context_key() .. "|" .. tostring(index)
+    done_goals[k] = true
+    held_why[k] = why or held_why[k] or "the bot cannot do this goal - finish it, or skip it in the Polestar window"
+    snap.memo = {}
+end
+guide.hold_goal = guide.mark_goal_done
+
+--- core.addons.zygor.skip_current_step() (declared on the live stub, core 2.173+; Zygor's own
+--- next-step call): true when Zygor moved past the current step. False when Zygor is not
+--- loaded, has no step, follows a party sync leader, or the core has no such function.
+--- The engine calls it as the last rung (a trainer that taught nothing, an unresponsive giver,
+--- no progress after the recoveries twice); the bot never marks a goal done itself.
+function guide.skip_current(why)
+    local r, err = ns_call("skip_current_step")
+    guide.invalidate()
+    local okl, elogmod = pcall(require, "errorlog")
+    local function say(fmt, ...)
+        if okl and type(elogmod) == "table" and type(elogmod.trail) == "function" then pcall(elogmod.trail, "skip", fmt, ...) end
+    end
+    if r == true then
+        pcall(function() require("quest/diag").skip_requested(why) end)
+        say("Polestar step skipped: %s", tostring(why or "-"))
+        return true
+    end
+    if err then say("skip_current_step unavailable: %s", tostring(err)) end
+    return false
+end
+
+--- audit F7 (2026-10-28): is this goal one the bot is HOLDING (mark_goal_done
+--- / hold_goal)? Zygor never marks it complete, so quest/diag would otherwise
+--- count every held goal as an open one and read a step that waits on the user
+--- as a step that moved on its own. Index-and-goal, so diag needs nothing of
+--- this file's internals.
+function guide.goal_held(index, goal)
+    if type(goal) ~= "table" then return false end
+    local step = snap.step
+    if type(step) ~= "table" or done_step ~= guide.context_key() then return false end
+    return done_goals[guide.context_key() .. "|" .. tostring(index)] == true
+end
+
+function guide.has_local_done()
+    return false                         -- 1.4.0: the bot holds goals, it never completes them
+end
+
+--- 1.2.197: how many goals of the current step are held (skipped or marked done here).
+function guide.held_count()
+    if done_step ~= guide.context_key() then return 0 end
+    local n = 0
+    for _ in pairs(done_goals) do n = n + 1 end
+    return n
+end
+
+function guide.forget_local_done()
+    done_goals, held_why = {}, {}            -- 1.4.3: Start lets held goals be tried again
+    snap.memo = {}
+end
+
+--- Every quest id a goal names (Zygor: one, quest_id).
+function guide.goal_quest_ids(goal)
+    local out = {}
+    if type(goal) == "table" and tonumber(goal.quest_id) and goal.quest_id > 0 then
+        out[1] = goal.quest_id
+    end
+    return out
+end
+
+function guide.invalidate()
+    snap.t, snap.read_id = -1, nil
+    snap.memo = {}
+end
+
+-- 1.8.6 (log 2026-10-19 20:34, step 89 "kill Deranged Helboars / get Tainted
+-- Helboar Meat 23270 / use / get Purified Helboar Meat |q 9361"): the use goal
+-- (Purification Mixture 23268 - the API gives no item id) went out with no
+-- meat in the bags. A use goal that follows a `get` goal of the same step
+-- uses that item: the INGREDIENT. Not in the bags: the use goal is passed over
+-- (the kills that drop it are worked) and is not moved ahead in the ActionBar
+-- order.
+local function bag_count(id)
+    local ok, bags = pcall(require, "bags")
+    if not ok or type(bags) ~= "table" or type(bags.count) ~= "function" then return nil end
+    local okc, n = pcall(bags.count, id)
+    return okc and tonumber(n) or nil
+end
+--- The ingredient of a use goal: the nearest earlier get / collect goal of the
+--- step with an item id - id, name - or nil.
+function guide.use_ingredient(goal, goals)
+    if type(goal) ~= "table" or (goal.action ~= "use" and goal.action ~= "useany") then return nil end
+    goals = goals or (guide.step() or {}).goals
+    if type(goals) ~= "table" then return nil end
+    local idx = tonumber(goal.index)
+    if not idx or idx > #goals then return nil end
+    for j = idx - 1, 1, -1 do
+        local o = goals[j]
+        if type(o) == "table" and (o.action == "get" or o.action == "collect") and tonumber(o.target_id) then
+            return tonumber(o.target_id), o.target
+        end
+    end
+    return nil
+end
+--- True when the use goal has an ingredient and it is not in the bags.
+function guide.use_missing_ingredient(goal, goals)
+    local id = guide.use_ingredient(goal, goals)
+    if not id then return false end
+    local n = bag_count(id)
+    return n ~= nil and n <= 0
+end
+
+-- Installed Nagrand/Sha'tar guide: Lump is subdued, then interrogated.
+-- Its bare kill/talk lines share the quest objective's live waypoint.
+local function lump_objective(goals)
+    for i,g in ipairs(goals or {}) do
+        if g.action == "q" and tonumber(g.quest_id) == 9918 then return i,g end
+    end
+end
+local function lump_surrendered(goal, goals)
+    if goal.action ~= "kill" or tonumber(goal.target_id or goal.npc_id) ~= 18351
+        or not lump_objective(goals) then return false end
+    local _,q = lump_objective(goals)
+    if q.is_complete == true then return true end
+    local player = safe(function() return izi.me() end)
+    if not player or call(player.is_valid,player) ~= true then return false end
+    for _,unit in ipairs(visible_objects() or {}) do
+        if call(unit.is_valid,unit) == true and call(unit.get_npc_id,unit) == 18351
+            and call(unit.is_dead_or_ghost,unit) == false
+            and call(player.can_attack,player,unit) == false
+            and call(player.is_enemy_with,player,unit) == false then return true end
+    end
+    return false
+end
+
+-- Positive completion evidence only. A ready turn-in still needs its dialog;
+-- accepted repeatable quests still need their new objectives.
+function guide.goal_completed(goal)
+    if type(goal) ~= "table" then return false end
+    if goal.is_complete == true then return true end
+    local qid = tonumber(goal.quest_id)
+    if not qid or qid <= 0 then return false end
+    local on = safe(function() return core.quests.is_on_quest(qid) end)
+    local done = safe(function() return core.quests.is_quest_flagged_completed(qid) end) == true
+    if goal.action == "accept" then return on == true or done and on == false end
+    if done and on == false then return true end
+    -- 1.2.187: never a "complete" line. It carries its own condition (step 253,
+    -- log 2026-11-30: complete subzone("Deeprun Tram") |q 1338, a delivery quest the
+    -- log already calls complete) - only Zygor knows when it is met.
+    if on == true and (goal.action == "kill" or goal.action == "get" or goal.action == "collect") then
+        return safe(function() return core.quests.is_quest_complete(qid) end) == true
+    end
+    return false
+end
+
+function guide.release_goal(index)
+    local k = guide.context_key() .. "|" .. tostring(index)
+    done_goals[k], held_why[k] = nil, nil
+    snap.memo = {}
+end
+
+--- 0.1.42: the index of the step's goal Polestar marks as current (is_current) that is still open here, else nil.
+function guide.marked_index(goals)
+    if type(goals) ~= "table" then return nil end
+    for j = 1, #goals do
+        local g = goals[j]
+        if type(g) == "table" and g.is_current == true and not guide.goal_completed(g) then return j end
+    end
+    return nil
+end
+
+local function compute_goal()
+    local step = guide.step()
+    if not step or step.is_complete == true then
+        return nil
+    end
+    if done_step ~= guide.context_key() then
+        done_goals, held_why = {}, {}
+        done_step = guide.context_key()
+    end
+    local goals = step.goals
+    if type(goals) ~= "table" then
+        return nil
+    end
+    -- 1.4.1 (log 23:20, step 11 goal 2: action '' with no waypoint of its own): a
+    -- goal with no action and no step waypoint carries nothing to do - it is
+    -- passed over like text (still the fallback when nothing else is left)
+    local has_wp = {}
+    for _, wp in ipairs(snap.step_wps or {}) do
+        local gn = tonumber(type(wp) == "table" and wp.goal_num or nil)
+        if gn then has_wp[gn] = true end
+    end
+    local arrow_goal = snap.wp and tonumber(snap.wp.goal_num)
+    if arrow_goal then has_wp[arrow_goal] = true end
+    -- Conditional goto lines remain incomplete in the Core snapshot even when
+    -- Zygor hides their marker. Defer only with live evidence of later work;
+    -- never complete the goal, borrow another goal's coordinates, or skip on
+    -- an empty snapshot. A returning marker makes the goto active again.
+    local function inactive_goto(sg)
+        if sg.action ~= "goto" or has_wp[sg.index] then return false end
+        for j = sg.index + 1, #goals do
+            if has_wp[j] and goals[j].is_complete ~= true then return true end
+        end
+        return false
+    end
+    -- 1.6.0 (Zygor's own Goal.lua: talk / clicknpc / click / use / useany / gossip /
+    -- text goals are PASSIVE - Zygor never sets them complete; the step completes
+    -- through its q / accept / turnin goals): a goal the bot has done or cannot do
+    -- is PASSED OVER while a later goal of the step still has work; it is the
+    -- held fallback ("WAITING for Zygor") only when nothing else is left.
+    local fallback, held_fb = nil, nil
+    -- 1.7.11: a talk goal whose NPC is the NPC of an open turnin / accept goal
+    -- of the same step is that quest dialog - the talk itself is passive
+    -- (Zygor never ticks it) and only got the window opened and stalled; the
+    -- turnin / accept goal does the work, the talk is passed over
+    local function quest_partner(sg)
+        -- 1.17.0: a click on an OBJECT that gives / takes the step's quest
+        -- ("click Scourge Cauldron" / turnin Target: Dalson's Tears##5219): the
+        -- click has no quest of its own and the turnin / accept goal with no
+        -- NPC uses that object (engine find_giver) - the click is passed over
+        if sg.action == "click" and not sg.quest_id then
+            for j = 1, #goals do
+                local o = goals[j]
+                if type(o) == "table" and o.is_complete ~= true and (o.action == "turnin" or o.action == "accept")
+                    and o.npc_id == nil then
+                    return true
+                end
+            end
+            return false
+        end
+        if sg.action ~= "talk" or not sg.npc_id then return false end
+        for j = 1, #goals do
+            local o = goals[j]
+            if type(o) == "table" and o.is_complete ~= true and (o.action == "turnin" or o.action == "accept")
+                and (o.npc_id == nil or o.npc_id == sg.npc_id) then
+                return true
+            end
+        end
+        return false
+    end
+    -- 1.7.17 (log 15:04, step 29 "kill Subjugator Shi'aziv, Wrathguard, ... /
+    -- collect 4 Demonic Rune Stone |n / click Portal Kaalez / Disrupt Portal Grimh
+    -- |q 10144/1"): a bare kill (no quest of its own) is passive - Zygor never
+    -- ticks it - and the bot killed on for ever. Once every collect ('get')
+    -- goal of the step is complete (Zygor counts the items), the kill is done:
+    -- passed over to the click / q goals that use the items.
+    local gets, gets_done = 0, 0
+    for j = 1, #goals do
+        local o = goals[j]
+        if type(o) == "table" and (o.action == "get" or o.action == "collect") then
+            gets = gets + 1
+            if guide.goal_completed(o) then gets_done = gets_done + 1 end
+        end
+    end
+    local function kill_collected(sg)
+        return sg.action == "kill" and not sg.quest_id and gets > 0 and gets_done == gets
+    end
+    -- 1.8.0: the client module's goal order (TBC: Zygor's ActionBar order -
+    -- usable actions before NPC actions, quest/goal_actions.lua goal_order)
+    local vm = guide.version_module()
+    local order = nil
+    if vm and type(vm.goal_order) == "function" then
+        local okord, o = pcall(vm.goal_order, goals, function(g0, i0)
+            local sg0 = shape_goal(g0, i0, goals)
+            if sg0 == nil or guide.use_missing_ingredient(sg0, goals) then return false end   -- 1.8.6
+            return guide.find_bag_item(sg0) ~= nil
+        end)
+        if okord and type(o) == "table" then order = o end
+    end
+    -- Polestar Questing 0.1.42 (user 2026-12-08, "Correct the guide's is_current goal selection"): the goal Polestar's window
+    -- marks and its arrow leads to (polestar_goal_info.is_current) is worked first; the rest keep their order. It still
+    -- passes the same checks below - a passed-over or held marked goal falls back to the next open goal as before. No
+    -- marked goal (a mirrored step that is not the window's, a goal already done here) changes nothing.
+    local marked = guide.marked_index(goals)
+    if marked then
+        local base = order or {}
+        if not order then for j = 1, #goals do base[j] = j end end
+        local first = { marked }
+        for j = 1, #base do if base[j] ~= marked then first[#first + 1] = base[j] end end
+        order = first
+    end
+    -- 0.1.58 (user 2026-12-09 "Not clicking crystals on ground"; log 03:01-04:32: the Draenethyst Crystal collect of
+    -- quest 1389 was an ALONG goal - Polestar's arrow led to it - while the live step's "Accept Noboru the Cudgel" (an
+    -- item-started quest with no giver at its waypoint) was tried first for 10 minutes, then skipped; three more skips
+    -- later the live step was "turn in Draenethyst Crystals" with no crystal picked): an open sticky goal is worked
+    -- BEFORE the step's own goals when Polestar's arrow leads to it (its is_current, no live goal marked), or when the
+    -- live step turns in its quest (the turn-in cannot be done until it is). A held sticky changes nothing here.
+    do
+        local turnins = {}
+        for j = 1, #goals do
+            local o = goals[j]
+            if type(o) == "table" and o.action == "turnin" and o.quest_id and not guide.goal_completed(o) then
+                turnins[o.quest_id] = true
+            end
+        end
+        for s = 1, #(snap.stickies or {}) do
+            local st = snap.stickies[s]
+            local sgl = type(st) == "table" and st.goals or nil
+            if type(sgl) == "table" then
+                for i = 1, #sgl do
+                    local g = sgl[i]
+                    if type(g) == "table" and not guide.goal_completed(g) and g.action ~= "turnin" and g.action ~= "accept"
+                        and ((g.is_current == true and not marked) or (g.quest_id and turnins[g.quest_id])) then
+                        local sg = shape_goal(g, 1000 * st.slot + i, sgl)
+                        if sg and not sg.text_only then
+                            sg.sticky = true
+                            local k = guide.context_key() .. "|" .. tostring(sg.index)
+                            if not done_goals[k] and not skipped(tonumber(g.quest_id)) then
+                                sg.sticky_first = (g.is_current == true and not marked) and "arrow" or "turnin"
+                                return sg
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+    for n = 1, #goals do
+        local i = order and order[n] or n
+        local g = goals[i]
+        if type(g) == "table" and not guide.goal_completed(g) then
+            local sg = shape_goal(g, i, goals)
+            if (g.action == nil or g.action == "") and not has_wp[i] then sg.text_only = true end
+            if not sg.text_only and (inactive_goto(sg) or quest_partner(sg) or kill_collected(sg) or lump_surrendered(sg, goals)
+                or guide.use_missing_ingredient(sg, goals)) then                    -- 1.8.6
+                fallback = fallback or sg                  -- 1.7.11: passed over
+            elseif not sg.text_only then
+                local k = guide.context_key() .. "|" .. tostring(i)
+                if done_goals[k] then sg.held = held_why[k] or "held" end
+                if skipped(tonumber(g.quest_id)) then
+                    sg.held = "quest skipped in the bot - skip it in the Polestar window"
+                end
+                if not sg.held then return sg end
+                held_fb = held_fb or sg
+            else
+                fallback = fallback or sg
+            end
+        end
+    end
+    -- 1.4.0 (rule 9): the stickies are real work - their first incomplete goal,
+    -- after the step's own goals (index 1000 * sticky + goal: Zygor's goal_num
+    -- only counts the step's goals)
+    for s = 1, #snap.stickies do
+        local st = snap.stickies[s]
+        local sgl = type(st) == "table" and st.goals or nil
+        if type(sgl) == "table" then
+            for i = 1, #sgl do
+                local g = sgl[i]
+                if type(g) == "table" and not guide.goal_completed(g) then
+                    local sg = shape_goal(g, 1000 * st.slot + i, sgl)
+                    if sg and not sg.text_only then
+                        sg.sticky = true
+                        local k = guide.context_key() .. "|" .. tostring(sg.index)
+                        if done_goals[k] then sg.held = held_why[k] or "held" end
+                        if not sg.held then return sg end
+                        held_fb = held_fb or sg
+                    end
+                end
+            end
+        end
+    end
+    return held_fb or fallback
+end
+
+function guide.goal()
+    local g = memo("goal", compute_goal)
+    do                                   -- audit F7: goal transitions (log only)
+        local d = diag()
+        if d then pcall(d.goal, g) end
+    end
+    return g
+end
+
+function guide.goals()
+    guide.version_module()            -- audit V5: the client's keys registered before shape_goal reads ACTIONS
+    return memo("goals", function()
+        local out = {}
+        local step = guide.step()
+        if not step or type(step.goals) ~= "table" then
+            return out
+        end
+        for i = 1, #step.goals do
+            local g = shape_goal(step.goals[i], i, step.goals)
+            if g then
+                out[#out + 1] = g
+            end
+        end
+        return out
+    end)
+end
+
+-- ============================================================================
+-- WHAT THE ENGINE SHOULD DO
+-- ============================================================================
+
+-- Quest objective type (core.quests.get_quest_objectives) -> kind, for a
+-- goal / quest / get line whose verb does not say how.
+local OBJECTIVE_KIND = {
+    monster = "kill",
+    item    = "collect",
+    object  = "object",
+    event   = "wait", -- scripted objective: Zygor remains the completion authority
+}
+
+--- The unfinished quest-log objective a goal refers to, or nil (matched on
+--- the goal's target name, else the sole unfinished one).
+function guide.goal_objective(goal)
+    if type(goal) ~= "table" or not goal.quest_id then
+        return nil
+    end
+    local list = guide.objectives(goal.quest_id)
+    local first, count, matched, matches = nil, 0, nil, 0
+    local want = goal.text and string.lower(goal.text) or nil
+    for i = 1, #list do
+        local o = list[i]
+        if not o.finished then
+            first = first or o
+            count = count + 1
+            local head = o.text and string.lower(o.text:match("^(.-):%s*%d+%s*/%s*%d+%s*$") or o.text)
+            if want and head and head ~= "" and (string.find(head, want, 1, true) or string.find(want, head, 1, true)) then
+                matched, matches = o, matches + 1
+            end
+        end
+    end
+    if matches == 1 then return matched end
+    if matches == 0 and count == 1 then return first end
+    return nil
+end
+
+local classify_raw
+
+function guide.classify(goal)
+    if type(goal) ~= "table" then
+        return "goto"
+    end
+    return classify_raw(goal)            -- 1.4.0: classified every tick (no cache on the goal)
+end
+
+classify_raw = function(goal)
+    local a = goal.action
+    if type(a) ~= "string" or a == "" then
+        return "goto"                      -- a coordinates-only line is "goto" in Zygor
+    end
+    local vm = guide.version_module()
+    if vm and type(vm.classify) == "function" then
+        local special = vm.classify(goal)
+        if special then return special end
+    end
+    local kind = ACTIONS[a]
+    if kind == nil then
+        return "unknown"                   -- never guessed: the engine pauses and prompts
+    end
+    if kind == "objective" or kind == "collect" then
+        local o = guide.goal_objective(goal)
+        local t = o and o.type and string.lower(o.type) or nil
+        if t and OBJECTIVE_KIND[t] then
+            return OBJECTIVE_KIND[t]
+        end
+        if kind == "objective" then
+            -- 1.2.38: the quest is in the log with every objective finished: nothing is
+            -- unknown, Zygor just has not ticked the line yet - wait for it, do not pause
+            if not o and goal.quest_id then
+                local objs = guide.objectives(goal.quest_id)
+                if type(objs) == "table" and #objs > 0 then
+                    local all = true
+                    for i = 1, #objs do
+                        if not objs[i].finished then all = false end
+                    end
+                    if all then return "wait" end
+                    -- 1.2.181: "q 287/2" (explore): the API gives no objective number, so
+                    -- with two open it cannot be told. With a point of its own the bot walks
+                    -- there and Zygor ticks it
+                    if not goal.target and guide.has_own_point(goal) then return "wait" end
+                end
+            end
+            return "unknown"
+        end
+    end
+    return kind
+end
+
+--- The raw goal for the "unknown action" prompt (GUI / log).
+function guide.unknown_goal()
+    local g = guide.goal()
+    if g and guide.classify(g) == "unknown" then
+        return g
+    end
+    return nil
+end
+
+-- ============================================================================
+-- OBJECTIVE PROGRESS - from the quest log (Zygor gives no per-quest progress)
+-- ============================================================================
+
+--- { text, type, num_required, num_fulfilled, finished } for one quest, from
+--- core.quests.get_quest_objectives(quest_id) (documented fields: text, type,
+--- finished, fulfilled, required).
+function guide.objectives(quest_id)
+    local out = {}
+    quest_id = tonumber(quest_id)
+    if not quest_id then
+        return out
+    end
+    refresh()
+    local hit = snap.objectives[quest_id]
+    if hit then
+        return hit
+    end
+    if not reads_ok then
+        return out
+    end
+    local list = safe(function() return core.quests.get_quest_objectives(quest_id) end)
+    list = to_list(list)
+    for i = 1, #list do
+        local o = list[i]
+        if is_obj(o) then
+            out[#out + 1] = {
+                text = clean_text(as_str(get(o, "text"))),
+                type = as_str(get(o, "type")),
+                num_required = tonumber(get(o, "required")) or 0,
+                num_fulfilled = tonumber(get(o, "fulfilled")) or 0,
+                finished = as_bool(get(o, "finished")),
+            }
+        end
+    end
+    snap.objectives[quest_id] = out
+    return out
+end
+
+function guide.needs_progress(quest_id)
+    local objectives = guide.objectives(quest_id)
+    if #objectives == 0 then
+        return false
+    end
+    for i = 1, #objectives do
+        if not objectives[i].finished then
+            return true
+        end
+    end
+    return false
+end
+
+local log_cache = {}
+local LOG_TTL = 1.0
+local headers_expanded = false
+
+local function strip_progress(text)
+    if type(text) ~= "string" or text == "" then
+        return nil
+    end
+    local head = text:match("^(.-):%s*%d+%s*/%s*%d+%s*$")
+    if head and head ~= "" then
+        return head
+    end
+    return text
+end
+guide.strip_progress = strip_progress
+
+local function log_index_of(quest_id)
+    if not headers_expanded then
+        headers_expanded = true
+        pcall(function() core.quests.expand_quest_header(0) end)
+    end
+    local n = safe(function() return core.quests.get_num_quest_log_entries() end)
+    if type(n) ~= "number" then
+        return nil
+    end
+    for i = 1, n do
+        local info = safe(function() return core.quests.get_quest_log_title(i) end)
+        if type(info) == "table" and info.is_header ~= true
+            and tonumber(info.quest_id) == quest_id then
+            return i, info
+        end
+    end
+    return nil
+end
+
+function guide.log_title(quest_id)
+    quest_id = tonumber(quest_id)
+    if not quest_id then
+        return nil
+    end
+    local _, info = log_index_of(quest_id)
+    if type(info) == "table" and type(info.title) == "string" and info.title ~= "" then
+        return info.title
+    end
+    return nil
+end
+
+--- Names of the unfinished objectives of a quest, as the client words them.
+function guide.objective_names(quest_id)
+    quest_id = tonumber(quest_id)
+    if not quest_id then
+        return {}
+    end
+    local now = safe(function() return izi.now() end) or 0
+    local hit = log_cache[quest_id]
+    if hit and (now - hit.t) < LOG_TTL then
+        return hit.names
+    end
+    local names = {}
+    local list = guide.objectives(quest_id)
+    for i = 1, #list do
+        if not list[i].finished then
+            local name = strip_progress(list[i].text)
+            if name then
+                names[#names + 1] = name
+            end
+        end
+    end
+    if reads_ok then
+        log_cache[quest_id] = { names = names, t = now }
+    end
+    return names
+end
+
+-- ============================================================================
+-- TARGETS
+-- ============================================================================
+-- For the goal being worked its own npc_id / target_id / name come first;
+-- get_objectives() (step + stickies) is the wider wanted set for fight /
+-- collect goals - minus every id / name an avoid goal names.
+local compute_targets
+local TARGET_KINDS = { kill = true, collect = true, object = true, item = true }
+
+function guide.targets(goal, primary)
+    goal = goal or guide.goal()
+    local key = "targets:" .. tostring(goal and goal.index or 0) .. (primary and ":own" or "")
+    local pair = memo(key, function()
+        local i, n = compute_targets(goal, primary)
+        return { i, n }
+    end)
+    return pair[1], pair[2]
+end
+
+function guide.gossip_option(unit, rows)
+    local vm = guide.version_module()
+    if vm and type(vm.gossip_option)=="function" then
+        return vm.gossip_option(unit, (guide.step() or {}).goals, rows)
+    end
+end
+
+
+--- The avoid lines of the step: ids and names never to fight.
+local function avoided()
+    return memo("avoid", function()
+        local ids, names = {}, {}
+        local function scan(step)
+            if type(step) ~= "table" or type(step.goals) ~= "table" then return end
+            for i = 1, #step.goals do
+                local g = step.goals[i]
+                if type(g) == "table" and g.action == "avoid" then
+                    if g.target_id then ids[g.target_id] = true end
+                    if g.target then
+                        for n in g.target:gmatch("[^,]+") do
+                            names[n:match("^%s*(.-)%s*$")] = true
+                        end
+                    end
+                end
+            end
+        end
+        scan(guide.step())
+        local st = guide.stickies()
+        for i = 1, #st do scan(st[i]) end
+        return { ids, names }
+    end)
+end
+function guide.avoided()
+    local a = avoided()
+    return a[1], a[2]
+end
+
+--- The names of the step's other unfinished kill goals (the kill fallback / log).
+function guide.step_target_names()
+    return memo("step_targets", function()
+        local set = {}
+        local step = guide.step()
+        if step and type(step.goals) == "table" then
+            for i = 1, #step.goals do
+                local g = step.goals[i]
+                if type(g) == "table" and g.is_complete ~= true and ACTIONS[g.action] == "kill" and g.target then
+                    set[g.target] = true
+                end
+            end
+        end
+        local out = {}
+        for n in pairs(set) do out[#out + 1] = n end
+        table.sort(out)
+        return out
+    end)
+end
+
+compute_targets = function(goal, primary)
+    local ids, names = {}, {}
+    if type(goal) ~= "table" then
+        return ids, names
+    end
+    local kind = guide.classify(goal)
+    -- 1.4.0 (Zygor spec): an NPC by get_npc_id only - never by the displayed name
+    if kind == "talk" or kind == "accept" or kind == "turnin" then
+        if goal.npc_id then ids[goal.npc_id] = true end
+        return ids, names
+    end
+    if kind == "item" then
+        if goal.item_id then ids[goal.item_id] = true end
+        if goal.target then names[goal.target] = true end
+        return ids, names
+    end
+    -- the goal's own target first: a kill / get by its id, an object by its exact
+    -- name (no quest-log objective text as names)
+    if kind == "kill" and goal.action ~= "get" and goal.action ~= "collect" and goal.target_id then ids[goal.target_id] = true end
+    -- 1.5.1 (log 23:58, step 17: one target_id, nine mob names "Voidborn Reserve,
+    -- Voidfront Conjurer, ..."): a kill goal's own target list names every mob it
+    -- takes - each name in it is a target too (exact get_name() match)
+    if (kind == "kill" or kind == "collect") and type(goal.target) == "string" then
+        for part in goal.target:gmatch("[^,]+") do
+            local n = part:gsub("^%s+", ""):gsub("%s+$", "")
+            if n ~= "" then names[n] = true end
+        end
+    end
+    if kind == "object" and goal.target then names[goal.target] = true end
+    -- Polestar: the mobs an item drops from and the objects that hold it / the object to click
+    if kind == "kill" or kind == "collect" or kind == "object" then
+        for _, v in ipairs(goal.src_ids or {}) do if kind ~= "object" then ids[v] = true end end
+        for _, n in ipairs(goal.src_names or {}) do if kind ~= "object" then names[n] = true end end
+        for _, n in ipairs(goal.obj_names or {}) do names[n] = true end
+    end
+    -- The flattened bridge list has no action/owner; never promote it to targets.
+    -- Explicit kill/from siblings are the only wider combat sources.
+    if not primary and (kind == "kill" or kind == "collect") and not goal.sticky then
+        for _, g in ipairs((guide.step() or {}).goals or {}) do
+            if not g.is_complete and (g.action == "kill" or g.action == "from") then
+                if g.target_id then ids[g.target_id] = true end
+                for n in (g.target or ""):gmatch("[^,]+") do
+                    names[n:match("^%s*(.-)%s*$")] = true
+                end
+            end
+        end
+    end
+    local aid, aname = guide.avoided()
+    for id in pairs(aid) do ids[id] = nil end
+    for n in pairs(aname) do names[n] = nil end
+    return ids, names
+end
+
+function guide.target_ids(goal)
+    local ids = guide.targets(goal)
+    local out = {}
+    for id in pairs(ids) do
+        out[#out + 1] = id
+    end
+    table.sort(out)
+    return out
+end
+
+--- Does a unit or object name match the target names?
+---
+--- Exact first, then the name occurring inside a candidate - the candidates
+--- are objective lines and guide sentences, which carry more than the name.
+local function name_wanted(name, names)
+    if type(name) ~= "string" or name == "" then
+        return false
+    end
+    -- 1.4.0 (Zygor spec): exact get_name() matches only
+    return names[name] == true
+end
+
+-- Object names against objective names, both ways round (2.79.0): an
+-- objective names the ITEM, the object holding it is often longer or plural
+-- ("Crate of ...", "... Candles"). A significant word of 4+ letters in common
+-- also counts.
+local function singular(n)
+    n = string.lower(n)
+    if n:sub(-3) == "ies" then return n:sub(1, -4) .. "y" end
+    if n:sub(-2) == "es" and n:sub(-3, -3):match("[sxz]") then return n:sub(1, -3) end
+    if n:sub(-1) == "s" and n:sub(-2) ~= "ss" then return n:sub(1, -2) end
+    return n
+end
+local function object_wanted(name, names)
+    -- 1.4.0 (Zygor spec): the object whose get_name() IS the string objective
+    if type(name) ~= "string" or name == "" then return false end
+    if names[name] then return true end
+    local c = clean_text(name)
+    if c ~= nil and names[c] == true then return true end
+    -- 1.6.0 (audit: Zygor labels the objects in the plural - "Healing Salves",
+    -- "Lightspire Spears" - the game names one "Healing Salve"): the same name
+    -- up to case and a plural ending
+    local one = singular(name)
+    for n in pairs(names) do
+        if type(n) == "string" and singular(n) == one then return true end
+    end
+    return false
+end
+
+guide.object_wanted = object_wanted          -- 1.2.73: esp.lua matches world objects the same way
+
+-- 0.1.62 (R10): quest/guide_world - finding things in the world and drop sources from the item name
+local P_guide_world = require("quest/guide_world").install({
+    GS = GS, MAX_RANGE = MAX_RANGE, call = call, geometry = geometry, guide = guide, indexable = indexable,
+    memo = memo, name_wanted = name_wanted, object_wanted = object_wanted, safe = safe, shape_goal = shape_goal, strip_progress = strip_progress,
+    visible_objects = visible_objects,
+})
+
+-- 0.1.62 (R10): quest/guide_learn - learning NPC ids, their persistence, and finding things in the bags
+local P_guide_learn = require("quest/guide_learn").install({
+    MAX_RANGE = MAX_RANGE, call = call, geometry = geometry, guide = guide, indexable = indexable, name_wanted = name_wanted,
+    safe = safe, visible_objects = visible_objects,
+})
+-- ============================================================================
+-- WAYPOINTS
+-- ============================================================================
+-- Zygor waypoints are map coordinates: x, y in 0-1 on map_id.
+-- core.game_ui.get_world_pos_from_map_pos(map_id, vec2) -> vec2, continent
+-- converts them without touching terrain (no ray). The second return is the
+-- continent (instance map id, 0 when unknown): a point on another continent
+-- than the player's is refused - Zygor has no wrong_continent field.
+-- The height is measured in to_world: within 150 yd of the player it IS
+-- coords_helper:map_to_world (1.7.13, pcall'd; it casts from the player's own
+-- floor - the old Grindbot crash came from casts far from the player), else
+-- core.get_height_for_position; then the mesh floor (get_all_heights).
+local WORLD_LIMIT = 20000
+local CONV_MAX = 400
+
+local vec2_mod = nil
+local conv = {}
+local conv_n = 0
+local conv_retry = {}
+local CONV_RETRY = 5.0
+local wrong_continent_seen = false
+
+local function vec2_new(x, y)
+    if vec2_mod == nil then
+        local ok, mod = pcall(require, "common/geometry/vector_2")
+        vec2_mod = (ok and type(mod) == "table") and mod or false
+    end
+    if vec2_mod and type(vec2_mod.new) == "function" then
+        local ok, v = pcall(vec2_mod.new, x, y)
+        if ok and v ~= nil then
+            return v
+        end
+    end
+    return nil
+end
+
+local function elog()
+    local ok, mod = pcall(require, "errorlog")
+    if ok and type(mod) == "table" then
+        return mod
+    end
+    return nil
+end
+
+local function finite(n)
+    return type(n) == "number" and n == n and n > -WORLD_LIMIT and n < WORLD_LIMIT
+end
+
+local function convert(map_id, x, y)
+    local mp = vec2_new(x, y)
+    if not mp then
+        return nil
+    end
+    local gui = safe(function() return core.game_ui end)
+    if gui and type(gui.get_world_pos_from_map_pos) == "function" then
+        local ok, w, cont = pcall(gui.get_world_pos_from_map_pos, map_id, mp)
+        if ok and w ~= nil then
+            local wx, wy = tonumber(get(w, "x")), tonumber(get(w, "y"))
+            if finite(wx) and finite(wy) and not (wx == 0 and wy == 0) then
+                return { x = wx, y = wy, z = nil, final = false, continent = tonumber(cont) or 0 }
+            end
+        end
+    end
+    return nil
+end
+
+-- 1.4.1 (log 23:20, Isle of Quel'Danas: every waypoint "on another continent"):
+-- the conversion said continent 2858 for map 2432 while core.get_map_id()
+-- answered 2432 (the zone's UI map) and core.get_instance_id() 2537 - three
+-- numbering schemes. The player's continent is now asked the SAME way as the
+-- waypoint's: get_world_pos_from_map_pos on the player's own UI map
+-- (core.game_ui.get_current_map_id). get_map_id / get_instance_id only when
+-- the conversion cannot answer. Cached CONT_TTL s.
+local CONT_TTL = 2.0
+local my_cont = { t = -1e9, id = 0, ui = nil }
+-- 1.7.7 (log 2026-10-18 12:00: through the Dark Portal, in Hellfire Peninsula,
+-- the bot still read "player 0" and walked back to the Blasted Lands portal):
+-- core.get_instance_id() is the continent's map id on the open world (nav log
+-- "instance_id 530 ... Outland"). When it names one of these continents and
+-- the UI-map conversion disagrees (a stale or missing UI map after a loading
+-- screen), it wins. A dungeon / another client's numbering (Quel'Danas 2537,
+-- 1.4.1) is not in the list and leaves the conversion alone.
+local WORLD_CONTINENTS = { [0] = true, [1] = true, [530] = true, [571] = true }
+local function instance_continent()
+    local ok, id = pcall(function() return core.get_instance_id() end)
+    if ok and type(id) == "number" and id ~= 0 and WORLD_CONTINENTS[id] then return id end   -- 0 may mean "unknown"
+    return nil
+end
+local function player_ui_map()
+    local gui = safe(function() return core.game_ui end)
+    -- 1.7.26 (game_ui doc): with the world map open get_current_map_id is the
+    -- zone being browsed, not the player's - nil, the last good continent stands
+    if gui and type(gui.is_map_open) == "function" and safe(function() return gui.is_map_open() end) == true then
+        return nil
+    end
+    if gui and type(gui.get_current_map_id) == "function" then
+        local ok, id = pcall(gui.get_current_map_id)
+        if ok and type(id) == "number" and id > 0 then return id end
+    end
+    return nil
+end
+local function my_continent()
+    -- 1.6.0 (audit: after a UI reload the UI map read nil, the fallback stored
+    -- core.get_map_id()'s ZONE map 2432 / 2565 as "the continent" and every
+    -- waypoint (continent 2858) was refused for minutes): the continent is only
+    -- ever a CONVERTED value - the UI map, else core.get_map_id(), is converted;
+    -- when that fails the last good continent stands (0 = unknown, not refused)
+    local now = clock()
+    if now - my_cont.t < CONT_TTL and my_cont.known then return my_cont.id, my_cont.ui end
+    my_cont.t = now
+    local ui = player_ui_map()
+    local raw_map = nil
+    if not ui then
+        local ok, id = pcall(function() return core.get_map_id() end)
+        if ok and type(id) == "number" then raw_map = id end
+        if raw_map and raw_map > 0 then ui = raw_map end
+    end
+    my_cont.ui = ui
+    local inst = instance_continent()                     -- 1.7.7
+    if ui then
+        local e = convert(ui, 0.5, 0.5)
+        if e then                            -- a converted map: its continent is known (0 = Eastern Kingdoms)
+            local c = tonumber(e.continent) or 0
+            if inst ~= nil and WORLD_CONTINENTS[c] and c ~= inst then
+                c = inst                     -- 1.7.7: a stale UI map after a portal
+                my_cont.ui = nil
+            end
+            my_cont.id, my_cont.known = c, true
+            return my_cont.id, my_cont.ui
+        end
+    end
+    if inst ~= nil then                      -- 1.7.7: no usable UI map: the instance's continent
+        my_cont.id, my_cont.known, my_cont.ui = inst, true, nil
+        return my_cont.id, nil
+    end
+    -- 0.1.70 (log 2026-12-10 16:44-17:32, a mage in the Wetlands after the Auberdine ship): every waypoint logged
+    -- "(player 1)" and step 42 was PAUSED "on another continent (map 1437)" for 9 minutes. The open-world map id of the
+    -- Eastern Kingdoms is 0, which both fallbacks above read as "unknown", so Kalimdor (1) from before the ship stood.
+    -- The UI map's own continent (gamever table) and an open-world map id 0 now answer before the stale value.
+    local okg, gv = pcall(require, "gamever")
+    local by_ui = ui and okg and type(gv) == "table" and type(gv.continent_of_uimap) == "function"
+        and gv.continent_of_uimap(ui) or nil
+    if by_ui ~= nil then
+        my_cont.id, my_cont.known = by_ui, true
+        return my_cont.id, ui
+    end
+    if raw_map == 0 then
+        my_cont.id, my_cont.known, my_cont.ui = 0, true, nil
+        return 0, nil
+    end
+    return my_cont.id, ui                    -- the last converted continent (or unknown)
+end
+
+--- 1.4.1: is a converted waypoint (map map_id, continent cont) where the player is?
+local function same_continent(cont, map_id)
+    -- 1.31.2 (log 2026-10-25 23:43, step 64 "talk Elsharin", Stormwind City 36,81 from
+    -- Zangarmarsh): the conversion answers 0 for the Eastern Kingdoms - the same 0 as
+    -- "unknown" - so every EK waypoint was taken as local: a move_to 8425 yd to
+    -- (-9006, 885) on the Outland mesh, HTTP 422 "not on navmesh" for minutes. 0 / nil:
+    -- the UI map's own continent (gamever.continent_of_uimap: 1453 -> 0) decides.
+    if (cont or 0) == 0 then
+        local okg, gv = pcall(require, "gamever")
+        local by_map = okg and type(gv) == "table" and type(gv.continent_of_uimap) == "function"
+            and gv.continent_of_uimap(map_id) or nil
+        if by_map == nil then return true end         -- unknown: not refused
+        cont = by_map
+        local here0 = my_continent()
+        if my_cont.known then return by_map == here0 end
+        return true
+    end
+    local here, ui = my_continent()
+    if not my_cont.known then return true end               -- 1.6.0: ours unknown: not refused
+    if cont == here then return true end
+    if map_id and ui and map_id == ui then return true end   -- the player's own map
+    return false
+end
+guide.same_continent = same_continent
+
+local function usable(wp)
+    if type(wp) ~= "table" then
+        return false
+    end
+    local map_id = tonumber(wp.map_id)
+    return map_id ~= nil and map_id ~= 0
+end
+
+-- 1.7.14 MESH FLOOR PICK (user): every mesh floor under a point. 1.10.0:
+-- AXIOM get_all_heights, asked through movement/nav N.all_heights (the
+-- adapter movement/axiom.lua; cb(list of heights)). A waypoint within 150 yd asks once (on the update tick,
+-- FLOOR_GAP s apart, cached FLOOR_TTL s, a miss again after FLOOR_BAD_TTL) and
+-- takes the mesh floor CLOSEST to the height already picked (the Coords
+-- Helper's floor of the player) - a stair landing, a bridge or a cave under it
+-- is told apart from the one the player is on. No answer yet: that height stands.
+local FLOOR_TTL, FLOOR_BAD_TTL, FLOOR_GAP, FLOOR_MAX = 60, 10, 1.0, 200   -- 1.19.1: GAP 0.5 -> 1.0 (AXIOM <= 1 request/s)
+-- 1.7.31 (log 2026-10-18 20:38:54: the waypoint (315, 1442) flipped from z 1 to
+-- z -1190 - the only mesh floor answered there, picked as the "closest"): a
+-- floor more than FLOOR_DZ yd from the measured height is not this spot's.
+-- 1.67.0: was 60 (a cave under a hill counted as the same spot). Matches
+-- movement/nav N.FLOOR_LAYER (8). movement/nav's no-path height search tries
+-- the others.
+local FLOOR_DZ = 8
+local floors, floors_n, floor_next = {}, 0, -1e9
+local function floor_value(v)
+    if type(v) == "table" then v = v.z end
+    v = tonumber(v)
+    if v and v == v and v > -WORLD_LIMIT and v < WORLD_LIMIT then return v end
+    return nil
+end
+local function floor_pick(key, x, y, z, max_delta)
+    local t = clock()
+    local e = floors[key]
+    if e and e.values and (t - e.t) < FLOOR_TTL then
+        local best = nil
+        for i = 1, #e.values do
+            local v = floor_value(e.values[i])
+            if v and math.abs(v - z) <= (max_delta or FLOOR_DZ) and (best == nil or math.abs(v - z) < math.abs(best - z)) then best = v end
+        end
+        if best and not e.logged then
+            e.logged = true
+            local log = elog()
+            if log then
+                log.trail("waypoint", "mesh floors %d under (%.1f, %.1f): %.1f picked (closest to %.1f)",
+                    #e.values, x, y, best, z)
+            end
+        end
+        return best, e.values                         -- 1.9.2: the cached floors too (cave_floor)
+    end
+    if e and e.pending and (t - e.t) < 5 then return nil end
+    if e and not e.pending and not e.values and (t - e.t) < FLOOR_BAD_TTL then return nil end
+    if not reads_ok or t < floor_next then return nil end
+    local nav = package.loaded["movement/nav"]
+    if type(nav) ~= "table" or type(nav.all_heights) ~= "function" then return nil end
+    floor_next = t + FLOOR_GAP
+    if floors_n >= FLOOR_MAX then floors, floors_n = {}, 0 end
+    if not e then floors_n = floors_n + 1 end
+    local rec = { t = t, pending = true }
+    floors[key] = rec
+    local okc, sent = pcall(nav.all_heights, { x = x, y = y, z = z }, function(vals)
+        if floors[key] ~= rec or clock() - rec.t >= 5 then return end
+        rec.pending, rec.t = false, clock()
+        if type(vals) == "table" and #vals > 0 then rec.values = vals end
+    end)
+    if not (okc and sent == true) then rec.pending = false end
+    return nil
+end
+guide._test_floor_pick = floor_pick
+
+-- 1.9.2 (Forever 1.0.22) THE CAVE FLOOR. Outdoors the probe_up 1000 surface
+-- sample is the first solid from above - over a cave, its roof - and the mesh
+-- floor nearest it is the hill. From floor_pick's CACHED mesh floors
+-- (get_all_heights - not asked more often): when one lies at least CAVE_BELOW
+-- yd under the surface sample and within CAVE_NEAR yd of the player's own z,
+-- the player stands at the mouth - that floor is the waypoint's z (several:
+-- the one nearest the player). The player within CAVE_BELOW yd of the surface
+-- (on the hill, a bridge), a single floor, or a lower floor far from the
+-- player (not a mouth): the floor picked as before. Not indoors, not swimming.
+local CAVE_BELOW, CAVE_NEAR = 8, 6
+local cave_logged = nil
+local function cave_floor(values, z_surface, mz)
+    if type(values) ~= "table" or #values < 2 or not finite(z_surface) or not finite(mz) then return nil end
+    if math.abs(mz - z_surface) <= CAVE_BELOW then return nil end
+    local best = nil
+    for i = 1, #values do
+        local v = floor_value(values[i])
+        if v and v <= z_surface - CAVE_BELOW and math.abs(v - mz) <= CAVE_NEAR
+            and (best == nil or math.abs(v - mz) < math.abs(best - mz)) then
+            best = v
+        end
+    end
+    return best
+end
+guide._cave_floor = cave_floor
+
+guide.GZ_DROP = 15            -- 0.1.43: yd a measured floor may lie under Polestar's own height
+local function to_world(wp)
+    if not usable(wp) then
+        return nil
+    end
+    local map_id = tonumber(wp.map_id)
+    local x = tonumber(wp.x)
+    local y = tonumber(wp.y)
+    if not x or not y or x ~= x or y ~= y or x < 0 or x > 1 or y < 0 or y > 1 then
+        return nil
+    end
+    if x == 0 and y == 0 then
+        return nil
+    end
+    local key = string.format("%d|%.4f|%.4f", map_id, x, y)
+    local e = conv[key]
+    if e == false then
+        if clock() < (conv_retry[key] or 0) then return nil end
+        e = nil
+    end
+    if e == nil then
+        if conv_n >= CONV_MAX then
+            conv, conv_n, conv_retry = {}, 0, {}
+        end
+        e = convert(map_id, x, y)
+        -- 0.1.10: Polestar already placed the point in the world - its x / y win over the map conversion
+        -- (the conversion still names the continent; Polestar's continent_id when it cannot)
+        local pw = type(wp.world) == "table" and wp.world or nil
+        if pw and finite(pw.x) and finite(pw.y) then
+            if e then
+                e.x, e.y = pw.x, pw.y
+            elseif tonumber(wp.continent_id) then
+                e = { x = pw.x, y = pw.y, z = nil, final = false, continent = tonumber(wp.continent_id) }
+            end
+            -- 0.1.43 (user 2026-12-08, "Correct the to_world z height issue"): Polestar's own height there
+            -- (polestar_goal_info.position.z, 0 = unknown) is kept for the height measure below
+            if e and finite(pw.z) and pw.z ~= 0 then e.gz = pw.z end
+        end
+        conv[key] = e or false
+        conv_retry[key] = not e and (clock() + CONV_RETRY) or nil
+        conv_n = conv_n + 1
+        local log = elog()
+        if log then
+            if e then
+                log.trail("waypoint", "map %d (%.4f, %.4f) -> world (%.1f, %.1f) continent %d",
+                    map_id, x, y, e.x, e.y, e.continent or 0)
+            else
+                log.warn("waypoint map %d (%.4f, %.4f) could not be converted", map_id, x, y)
+            end
+        end
+        if not e then
+            return nil
+        end
+    end
+    if not same_continent(e.continent, map_id) then
+        wrong_continent_seen = true
+        return nil
+    end
+    wrong_continent_seen = false             -- 0.1.70: a point on this continent clears the status line's old verdict
+    -- 1.4.0 (user spec): Z is measured - core.get_height_for_position from 1000 yd
+    -- up on open ground; indoors the probe starts just above the player (a high
+    -- ray hits the ceiling). A miss (0) keeps the player's own height.
+    local z = e.z
+    local swim = safe(function() return core.character.is_swimming() end) == true     -- 1.7.2: R9.2
+    -- audit P2: a measured height is kept on the point for 5 s while the
+    -- player stays within 20 yd of where it was measured (e.final is never
+    -- set - not waited on) - no height query, coords_helper or reach_z per tick
+    local me0 = (not swim) and safe(function() local me = izi.me() return me and me:get_position() end) or nil
+    local t_now = safe(function() return izi.now() end) or 0
+    if not swim and e.mz and (t_now - (e.mz_t or -1e9)) < 5 and me0 and type(me0.x) == "number"
+        and type(me0.z) == "number" and e.mz_pz and math.abs(me0.z - e.mz_pz) <= 2.5
+        and ((me0.x - e.mz_px) ^ 2 + (me0.y - e.mz_py) ^ 2) <= 20 * 20 then
+        return vec3.new(e.x, e.y, e.mz)
+    end
+    if not e.final and not swim then
+        local me = me0
+        local mz = tonumber(get(me, "z"))
+        local p = safe(function() return izi.me() end)
+        local indoors = p and safe(function() return p:is_indoors() end) == true
+        -- 1.7.13 (user: "apply the height change"): the Coords Helper first -
+        -- coords:map_to_world(ui_map, vec2) casts from the PLAYER's own floor
+        -- (extra_height nil = 4 yd above the player), so a point near the player
+        -- gets this floor's height, not a roof / an arch / a canopy above it. Only
+        -- within COORDS_RANGE yd: farther away (another hill) a ray from the
+        -- player's height can start under the ground there. A miss (0 away from
+        -- 0, R9.1) or no helper: the 1.4.0 probes below.
+        local cz = nil
+        local px, py = tonumber(get(me, "x")), tonumber(get(me, "y"))
+        local near = px and py and ((e.x - px) ^ 2 + (e.y - py) ^ 2) <= 150 * 150
+        -- 0.1.43: with Polestar's own height (e.gz) the floor is measured just under THAT height: never the ray from
+        -- 1000 yd up (a roof, a canopy, the hill over a cave) nor the one from the player's floor (another level of a
+        -- town or a tower). A miss, or a floor more than GZ_DROP yd below it, keeps Polestar's height.
+        local gz = e.gz
+        if near and not gz then
+            local okc, ch = pcall(require, "common/utility/coords_helper")
+            local mp = vec2_new(x, y)
+            if okc and type(ch) == "table" and type(ch.map_to_world) == "function" and mp then
+                local okw, w = pcall(ch.map_to_world, ch, map_id, mp)
+                local wz = okw and type(w) == "table" and tonumber(w.z) or nil
+                if wz and wz == wz and (wz ~= 0 or (mz and math.abs(mz) < 8)) then cz = wz end
+            end
+        end
+        local ok_h, h
+        if gz then
+            ok_h, h = pcall(core.get_height_for_position, vec3.new(e.x, e.y, gz), { probe_up = 4 })
+            if not (ok_h and type(h) == "number" and h == h and h ~= 0 and gz - h <= guide.GZ_DROP and h - gz <= 4) then
+                ok_h, h = true, gz
+            end
+        elseif cz then
+            ok_h, h = true, cz
+        elseif indoors and mz then
+            ok_h, h = pcall(core.get_height_for_position, vec3.new(e.x, e.y, mz), { probe_up = 4 })
+        else
+            ok_h, h = pcall(core.get_height_for_position, vec3.new(e.x, e.y, 0), { probe_up = 1000 })
+        end
+        -- 1.7.2 (R9.1): a miss returns 0, which is also a real height - 0 counts
+        -- only when the player stands near 0 too
+        if ok_h and type(h) == "number" and (h ~= 0 or (mz and math.abs(mz) < 8)) then z = h elseif mz then z = mz end
+        if not ok_h or type(h) ~= "number" or h ~= h or (h == 0 and mz and math.abs(mz) >= 8) then
+            local sampled = require("movement/terrain").height(e.x, e.y, 4)
+            if sampled ~= nil then z = sampled end
+        end
+        -- 1.22.0: a Zygor point under Telredor's mushroom cap is the town on top
+        -- (movement/elevator EL.cap_z): looked for at the town's height, so the
+        -- floor pick below takes the cap's floor, not the marsh under it
+        do
+            local EL = package.loaded["movement/elevator"]
+            local capz = type(EL) == "table" and type(EL.cap_z) == "function" and safe(function() return EL.cap_z(e.x, e.y, z) end) or nil
+            if type(capz) == "number" then z = capz end
+        end
+        -- 1.7.14: the mesh floor closest to that height (near the player only)
+        local settled = true
+        if near and z then
+            local z_surface = z
+            local fz, vals = floor_pick(key, e.x, e.y, z, indoors and 2.5 or nil)
+            if fz then
+                z = fz
+                -- 1.67.0: nav reuses this height (no second get_all_heights).
+                local nv = package.loaded["movement/nav"]
+                if type(nv) == "table" and type(nv.remember_floor) == "function" then
+                    pcall(nv.remember_floor, e.x, e.y, fz)
+                end
+            else
+                settled = false
+            end   -- floors still being asked: not cached yet
+            -- 1.9.2: outdoors, the probe_up 1000 sample at a cave mouth - the cave
+            -- floor, not the roof (map_to_world, cast from the player's floor, stays)
+            if not cz and not gz and not indoors and ok_h and h == z_surface then
+                local cfz = cave_floor(vals, z_surface, mz)
+                if cfz and math.abs(cfz - z) > 0.5 then
+                    if cave_logged ~= key then
+                        cave_logged = key
+                        local log = elog()
+                        if log then
+                            log.trail("waypoint", "(%.0f, %.0f): surface z %.1f is a roof %.0f yd above the player - "
+                                .. "the cave floor z %.1f", e.x, e.y, z_surface, z_surface - mz, cfz)
+                        end
+                    end
+                    z = cfz
+                end
+            end
+        end
+        -- 1.7.31: a height movement/nav found a path at, after no path at this one
+        local nav = package.loaded["movement/nav"]
+        if not indoors and type(nav) == "table" and type(nav.reach_z) == "function" then
+            local zf = safe(function() return nav.reach_z({ x = e.x, y = e.y, z = z or 0 }) end)
+            if type(zf) == "number" then z = zf end
+        end
+        if settled and z and me and type(me.x) == "number" then    -- audit P2: kept for 5 s
+            e.mz, e.mz_t, e.mz_px, e.mz_py, e.mz_pz = z, t_now, me.x, me.y, me.z
+        end
+    end
+    return vec3.new(e.x, e.y, z or 0)
+end
+guide.to_world = to_world
+
+--- 1.2.189: a map coordinate as world x / y on any continent (no height), for travel_to.
+function guide.map_point(map_id, x, y)
+    local e = convert(map_id, x, y)
+    return e and { x = e.x, y = e.y } or nil
+end
+
+local function raw_waypoint()
+    refresh()
+    return snap.wp
+end
+
+local function raw_step_waypoints()
+    refresh()
+    return snap.step_wps
+end
+
+--- Where Zygor's arrow points now, in world coordinates: pos, dist, title.
+function guide.waypoint()
+    local wp = raw_waypoint()
+    local pos = to_world(wp)
+    if not pos then
+        return nil
+    end
+    return pos, tonumber(wp.dist), (type(wp.title) == "string" and wp.title ~= "") and wp.title or nil
+end
+
+--- The arrow's waypoint type (way / path / farm / route), or nil.
+function guide.waypoint_type()
+    local wp = raw_waypoint()
+    return type(wp) == "table" and wp.type or nil
+end
+
+local compute_goal_waypoints
+
+--- The waypoints of one goal as { pos, title, map_id, mx, my }: the step
+--- waypoints whose goal_num is this goal's index (type way / path / farm);
+--- the current arrow only when the goal has none.
+function guide.goal_waypoints(goal)
+    local key = "wps:" .. tostring(type(goal) == "table" and goal.index or 0)
+    local wps = memo(key, function() return compute_goal_waypoints(goal) end)
+    -- audit P3: no second compute in the same call when there are none
+    return type(wps) == "table" and wps or {}
+end
+
+--- 1.2.181: does the step (or the arrow) have a point naming this goal? Raw lists only:
+--- goal_waypoints() classifies goals itself.
+function guide.has_own_point(goal)
+    local index = type(goal) == "table" and not goal.sticky and goal.index or nil
+    if not index then return false end
+    local list = raw_step_waypoints()
+    for i = 1, #(type(list) == "table" and list or {}) do
+        if list[i].goal_num == index then return true end
+    end
+    local arrow = raw_waypoint()
+    return type(arrow) == "table" and tonumber(arrow.goal_num) == index
+end
+
+--- 1.7.20: does the step (or Zygor's arrow) have ANY waypoint, usable here or
+--- not (another continent)? A use goal is only used on the spot when it has none.
+function guide.step_has_waypoint()
+    local list = raw_step_waypoints()
+    if type(list) == "table" and #list > 0 then return true end
+    return type(raw_waypoint()) == "table"
+end
+
+-- Goals a bare kill line may be scanned THROUGH on its way to the collection block that owns the camp
+-- (action log 2026-11-15, step 137: kill Frostmane Seers / click Shimmerweed Baskets / goto / goto /
+-- get Shimmerweed - the click line stopped the scan, the kill had no waypoint and the bot stood at the
+-- previous NPC for 2 minutes). Anything that starts other work (accept, turnin, talk, use ...) still stops it.
+local BORROW_PASS = { [""] = true, kill = true, text = true, click = true, clicknpc = true, goto = true, at = true,
+    mapmarker = true, avoid = true, info = true, confirm = true }
+
+-- 1.2.38: forward borrow tables (see compute_goal_waypoints); one local, the file is near the 60-local limit
+local FWD = {
+    origin = { talk = true, gossip = true, accept = true, turnin = true, click = true, clicknpc = true,
+        vendor = true, trainer = true, stablemaster = true, home = true, buy = true, bank = true },
+    source = { q = true, collect = true, get = true, accept = true, turnin = true, fpath = true, ferry = true,
+        home = true, buy = true, bank = true, ["goto"] = true, at = true, [""] = true },
+    new_npc = { talk = true, gossip = true, clicknpc = true, vendor = true, trainer = true, stablemaster = true },
+    pass = { text = true, info = true, mapmarker = true, avoid = true, confirm = true },
+}
+
+compute_goal_waypoints = function(goal)
+    local out = {}
+    local index = type(goal) == "table" and goal.index or nil
+    -- Stickies are not in get_step_waypoints; the live arrow below is used
+    -- when this sticky is the work Zygor currently has the bot doing.
+    if not (type(goal) == "table" and goal.sticky) then
+    if index then
+        local list = raw_step_waypoints()
+        for i = 1, #list do
+            local wp = list[i]
+            if type(wp) == "table" and tonumber(wp.goal_num) == index then
+                local pos = to_world(wp)
+                if pos then
+                    out[#out + 1] = {
+                        pos = pos,
+                        title = (type(wp.title) == "string" and wp.title ~= "") and wp.title or nil,
+                        map_id = tonumber(wp.map_id), mx = tonumber(wp.x), my = tonumber(wp.y),
+                        wtype = wp.type, own = true,
+                        radius = tonumber(wp.radius),   -- 0.1.34 (audit NAV-07): Polestar's arrival margin
+                    }
+                end
+            end
+        end
+    end
+    if #out == 0 and index and goal.action == "kill"
+        and tonumber(goal.target_id or goal.npc_id) == 18351 then
+        local step = guide.step()
+        local qi,q = lump_objective(step and step.goals)
+        if qi and q.is_complete ~= true then
+            local shared = compute_goal_waypoints(shape_goal(q,qi,step.goals))
+            for _,wp in ipairs(shared) do
+                out[#out+1]={pos=wp.pos,title=wp.title,map_id=wp.map_id,mx=wp.mx,my=wp.my,
+                    wtype=wp.wtype,own=false,source_goal=qi}
+            end
+        end
+    end
+    -- Zygor writes a drop-source kill line before the collect lines that own
+    -- its camp coordinates (e.g. Zangarmarsh step 124). Only a bare kill may
+    -- share the following collection block; never borrow another task's point.
+    if #out == 0 and index and goal.action == "kill" and not goal.quest_id then
+        local step = guide.step()
+        local goals = step and step.goals or {}
+        for j = index + 1, #goals do
+            local g = goals[j]
+            local action = g.action
+            if action == "get" or action == "collect" then
+                if g.is_complete ~= true then
+                    local shared = compute_goal_waypoints(shape_goal(g, j, goals))
+                    if #shared > 0 then
+                        for _, wp in ipairs(shared) do
+                            out[#out + 1] = {pos=wp.pos, title=wp.title, map_id=wp.map_id,
+                                mx=wp.mx, my=wp.my, wtype=wp.wtype, own=false, source_goal=j}
+                        end
+                        break
+                    end
+                end
+            elseif not BORROW_PASS[action or ""] then
+                break
+            end
+        end
+    end
+    -- A talk/gossip block can keep its location on the following quest response
+    -- (Elder Kuruti). Require one named NPC and stop at any unrelated action.
+    if #out == 0 and index and (goal.action == "talk" or goal.action == "gossip") and goal.npc_id then
+        local step = guide.step()
+        local goals = step and step.goals or {}
+        local one_npc = true
+        for _, g in ipairs(goals) do
+            if g.action == "talk" and g.npc_id and g.npc_id ~= goal.npc_id then one_npc = false break end
+        end
+        if one_npc then
+            for j = index + 1, #goals do
+                local g = goals[j]
+                if g.action == "q" and g.is_complete ~= true then
+                    local shared = compute_goal_waypoints(shape_goal(g, j, goals))
+                    for _, wp in ipairs(shared) do
+                        out[#out + 1] = {pos=wp.pos,title=wp.title,map_id=wp.map_id,
+                            mx=wp.mx,my=wp.my,wtype=wp.wtype,own=false,source_goal=j}
+                    end
+                    break
+                elseif g.action ~= "gossip" and g.action ~= "text" and g.action ~= "" and g.action ~= nil then
+                    break
+                end
+            end
+        end
+    end
+    -- A verified use item may share its own quest objective's live location.
+    -- Zygor often puts |goto on the following |q line, not on the use line.
+    if #out == 0 and index and (goal.action == "use" or goal.action == "useany") then
+        local entry = guide.find_bag_item(goal)
+        local ok, qi = pcall(require, "questitems")
+        local quests = ok and entry and qi.quests_of(entry.item_id) or {}
+        local step = guide.step()
+        local goals = step and step.goals or {}
+        for j = index + 1, #goals do
+            local g = goals[j]
+            if g.action == "use" or g.action == "useany" then break end
+            if (g.action == "q" or g.action == "havebuff") and g.is_complete ~= true and quests[tonumber(g.quest_id)] then
+                local shared = compute_goal_waypoints(shape_goal(g, j, goals))
+                if #shared > 0 then
+                    for _, wp in ipairs(shared) do
+                        out[#out + 1] = {pos=wp.pos,title=wp.title,map_id=wp.map_id,
+                            mx=wp.mx,my=wp.my,wtype=wp.wtype,own=false,source_goal=j}
+                    end
+                    break
+                end
+            end
+        end
+    end
+    -- 1.2.38 FORWARD BORROW. Zygor puts the step's |goto on ONE line; the other goals on the
+    -- same NPC / object get no waypoint (log audit 2026-11-18, 312 sessions: every click goal,
+    -- every talk goal, 17 of 143 turn-ins and 21 of 186 accepts read "0 waypoints" - 994 "no usable
+    -- waypoint for Waterlogged Axe" ticks, 120 s waits at "talk Ariena Stormfeather" before an fpath
+    -- line and at "talk Innkeeper Allison" before a home line). An NPC / object goal with no point of
+    -- its own takes the first later point of the same step; a different NPC starting ends the scan.
+    if #out == 0 and index and FWD.origin[goal.action or ""] then
+        local step = guide.step()
+        local goals = step and step.goals or {}
+        for j = index + 1, #goals do
+            local g = goals[j]
+            local a = g.action or ""
+            local same_talk = a == "talk" and goal.action == "talk" and g.npc_id ~= nil and g.npc_id == goal.npc_id
+            if FWD.new_npc[a] and not same_talk then break end
+            if a == "click" and goal.action == "click" and g.target ~= goal.target then break end
+            if FWD.source[a] and g.is_complete ~= true then
+                local shared = compute_goal_waypoints(shape_goal(g, j, goals))
+                if #shared > 0 then
+                    for _, wp in ipairs(shared) do
+                        out[#out + 1] = {pos=wp.pos,title=wp.title,map_id=wp.map_id,
+                            mx=wp.mx,my=wp.my,wtype=wp.wtype,own=false,source_goal=j}
+                    end
+                    break
+                end
+            elseif not FWD.pass[a] and not FWD.source[a] and not same_talk then
+                break
+            end
+        end
+    end
+    end
+    -- 1.68.0: Zygor's live arrow is the current-step destination when this
+    -- goal has no point of its own. The arrow is used when it names this
+    -- goal, or when it names none and this is the work compute_goal() is
+    -- performing. An arrow that names another goal stays refused (stale
+    -- travel / another continent).
+    if #out == 0 and type(goal) == "table" and index and snap.wp then
+        local gn = tonumber(snap.wp.goal_num)
+        local mine = gn == index
+        if not mine and gn == nil then
+            local cur = compute_goal()
+            mine = cur ~= nil and cur.index == index
+        end
+        if mine and (goal.sticky or not guide.goal_off_continent(goal)) then
+            local pos, _, title = guide.waypoint()
+            if pos then
+                out[1] = { pos = pos, title = title, wtype = guide.waypoint_type(), own = false }
+            end
+        end
+    end
+    return out
+end
+
+--- 1.3.1: the continent of a converted map point, or nil when unknown.
+local function continent_of(wp)
+    if type(wp) ~= "table" then return nil end
+    local map_id, x, y = tonumber(wp.map_id), tonumber(wp.x), tonumber(wp.y)
+    if not map_id or map_id == 0 or not x or not y then return nil end
+    local key = string.format("%d|%.4f|%.4f", map_id, x, y)
+    local e = conv[key]
+    if e == nil then
+        to_world(wp)
+        e = conv[key]
+    end
+    local c = type(e) == "table" and tonumber(e.continent) or nil
+    if c == 0 then return nil end          -- 0 = unknown (documented)
+    return c
+end
+
+--- 1.2.48 IS THIS WAYPOINT ON ANOTHER CONTINENT? continent_of() answers nil for the Eastern Kingdoms (the conversion's 0 is
+--- also "unknown"), so a Loch Modan waypoint seen from Darkshore was never "off the continent": offworld_map() was nil, the boat
+--- was never asked for and the bot stood in Darkshore for 90 minutes after a hearth (log 2026-11-18 09:44-11:20). A nil / 0
+--- continent is judged by the waypoint's own UI map (same_continent -> gamever.continent_of_uimap).
+local function wp_off_continent(wp)
+    local c = continent_of(wp)
+    if c then return not same_continent(c, tonumber(wp.map_id)) end
+    local mid = type(wp) == "table" and tonumber(wp.map_id) or nil
+    if not mid or mid == 0 then return false end
+    return not same_continent(0, mid)
+end
+
+--- 1.3.1: is this goal's own step waypoint on another continent than the
+--- player? Returns true, map_id, title.
+function guide.goal_off_continent(goal)
+    if type(goal) == "table" and goal.sticky then return false end
+    local index = type(goal) == "table" and goal.index or nil
+    if not index then return false end
+    local list = raw_step_waypoints()
+    for i = 1, #list do
+        local wp = list[i]
+        if type(wp) == "table" and tonumber(wp.goal_num) == index then
+            if wp_off_continent(wp) then return true, tonumber(wp.map_id), wp.title end
+        end
+    end
+    return false
+end
+
+local function transport_instruction(text)
+    text = tostring(text or ""):lower()
+    local vehicle = text:find("boat", 1, true) or text:find("ship", 1, true)
+        or text:find("zeppelin", 1, true) or text:find("skycutter", 1, true)
+        or text:find("tram", 1, true) or text:find("elevator", 1, true) or text:find("lift", 1, true)
+    return vehicle and (text:match("%f[%a]take%f[%A]") or text:match("%f[%a]ride%f[%A]")
+        or text:match("%f[%a]board%f[%A]") or text:find("get on", 1, true))
+end
+
+-- Use the destination for this goal, rather than the boarding arrow.
+function guide.travel_destination(goal)
+    if type(goal) ~= "table" or goal.sticky then return nil end
+    local wp
+    for _, candidate in ipairs(raw_step_waypoints()) do
+        if tonumber(candidate.goal_num) == goal.index then wp = candidate end
+    end
+    wp = wp or raw_waypoint()
+    if not usable(wp) then return nil end
+    local cross = wp_off_continent(wp)
+    if not cross and not transport_instruction(wp.title) and not transport_instruction(goal.text)
+        and not transport_instruction(goal.title) then return nil end
+    local x, y, ui_map = tonumber(wp.x), tonumber(wp.y), tonumber(wp.map_id)
+    if not x or not y or x < 0 or x > 1 or y < 0 or y > 1 or (x == 0 and y == 0) then return nil end
+    local conversion_key = string.format("%d|%.4f|%.4f", ui_map, x, y)
+    local e = conv[conversion_key]
+    if not e then return nil end
+    local map = e.continent
+    if map == 0 or map == nil then
+        local gv = require("gamever")
+        map = gv.continent_of_uimap(ui_map) or map
+    end
+    if type(map) ~= "number" then return nil end
+    local pos = not cross and to_world(wp) or nil
+    -- 2026-12-06: a goal on another continent has no client height; the guide's own world point (Polestar's position,
+    -- z 0 when it has none) gives it when it lies at this spot. Still 0: movement/axiom asks AXIOM for the floor.
+    local z = pos and pos.z or nil
+    local w = type(wp.world) == "table" and wp.world or nil
+    if not z and w and tonumber(w.z) and tonumber(w.z) ~= 0 and tonumber(w.x) and tonumber(w.y)
+        and (tonumber(w.x) - e.x) ^ 2 + (tonumber(w.y) - e.y) ^ 2 <= 30 * 30 then z = tonumber(w.z) end
+    -- 0.1.62 (R4): `trip` - movement.nav_to sends it as AXIOM's travel_to (movement/nav N.trip_to)
+    return { x = e.x, y = e.y, z = z or tonumber(wp.z) or 0, map_id = map, trip = true }
+end
+
+--- 1.2.52: the title of Zygor's arrow when it is a travel leg (route / taxi), even when
+--- its point is on no continent the bot can place (a hearth leg); nil otherwise.
+function guide.route_title()
+    local wp = raw_waypoint()
+    if type(wp) ~= "table" or (wp.type ~= "route" and wp.type ~= "taxi") then return nil end
+    if type(wp.title) ~= "string" or wp.title == "" then return nil end
+    return wp.title
+end
+
+--- 1.3.1: is Zygor's arrow a travel leg (route) on this continent? pos, title.
+function guide.route_leg()
+    local wp = raw_waypoint()
+    if type(wp) ~= "table" or (wp.type ~= "route" and wp.type ~= "taxi") then return nil end
+    local pos = to_world(wp)
+    if not pos then return nil end
+    return pos, wp.title
+end
+
+-- 1.7.6 WALK-IN PORTALS BETWEEN CONTINENTS. Zygor's own travel data
+-- (ZygorGuidesViewerClassicTBCAnniv\Libs-TBC\LibRover-1.0\data_transit.lua,
+-- {mode:PORTAL} nodes) - "Blasted Lands/0 58.72,59.93 -to- Hellfire
+-- Peninsula/0 89.39,50.22" and back "Hellfire Peninsula/0 89.82,50.21 -to-
+-- Blasted Lands/0 58.66,59.56". UI maps 1419 = Blasted Lands, 1944 =
+-- Hellfire Peninsula (both as the client reports them in the session logs).
+-- Boats / zeppelins (a ride, a wait) are not walk-ins and are not here.
+-- 1.7.7 (user: "move the step in waypoint closer to the portal"): ax / ay is
+-- where Zygor puts a player ARRIVING on this side (the other node's "-to-"
+-- point, in front of the portal); the step-in point is STEP_IN yd beyond the
+-- entry along arrival -> entry, inside the portal.
+local PORTALS = {
+    { from = 1419, x = 0.5872, y = 0.5993, ax = 0.5866, ay = 0.5956, to = 1944,
+      title = "the Dark Portal (to Hellfire Peninsula)" },
+    { from = 1944, x = 0.8982, y = 0.5021, ax = 0.8939, ay = 0.5022, to = 1419,
+      title = "the Dark Portal (to the Blasted Lands)" },
+}
+local STEP_IN = 6.0
+local portal_conv = {}                       -- "map|x|y" -> converted point or false
+local function conv_cached(map_id, x, y)
+    local k = string.format("%d|%.4f|%.4f", map_id, x, y)
+    local e = portal_conv[k]
+    if e == nil then
+        e = convert(map_id, x, y) or false
+        portal_conv[k] = e
+    end
+    return e or nil
+end
+
+--- 1.7.6: the walk-in portal from the player's continent to the continent of
+--- UI map `dest_map`: world point { x, y } (no height - the caller's) and a
+--- title, or nil.
+function guide.portal_toward(dest_map)
+    dest_map = tonumber(dest_map)
+    if not dest_map or dest_map == 0 then return nil end
+    local here = my_continent()
+    if not my_cont.known then return nil end
+    local d = conv_cached(dest_map, 0.5, 0.5)
+    if not d then return nil end
+    for i = 1, #PORTALS do
+        local p = PORTALS[i]
+        local a, b = conv_cached(p.from, 0.5, 0.5), conv_cached(p.to, 0.5, 0.5)
+        if a and b and (a.continent or 0) == (here or 0) and (b.continent or 0) == (d.continent or 0)
+            and (a.continent or 0) ~= (b.continent or 0) then
+            local e = conv_cached(p.from, p.x, p.y)
+            if e then
+                -- 1.7.7: the step-in point, STEP_IN yd past the entry, into the portal
+                local r = conv_cached(p.from, p.ax, p.ay)
+                local step = nil
+                if r then
+                    local dx, dy = e.x - r.x, e.y - r.y
+                    local l = math.sqrt(dx * dx + dy * dy)
+                    if l > 0.5 then step = { x = e.x + dx / l * STEP_IN, y = e.y + dy / l * STEP_IN } end
+                end
+                return { x = e.x, y = e.y }, p.title, p, step
+            end
+        end
+    end
+    return nil
+end
+
+--- 1.7.6: the UI map of Zygor's arrow when it points to another continent, or nil.
+function guide.offworld_map()
+    local wp = raw_waypoint()
+    if type(wp) ~= "table" then return nil end
+    if wp_off_continent(wp) then return tonumber(wp.map_id), wp.title end
+    return nil
+end
+
+--- 1.3.1: one line per goal and waypoint of the current step, for the log on
+--- every step change (so a stall can be read from the session log).
+function guide.dump_step()
+    local out = {}
+    local step = guide.step()
+    if not step then return out end
+    out[#out + 1] = string.format("step %d (complete %s), %d goal(s)", step.num, tostring(step.is_complete), #step.goals)
+    for i = 1, #step.goals do
+        local g = step.goals[i]
+        out[#out + 1] = string.format("  goal %d: action '%s' quest %s npc %s (%s) target %s (%s) complete %s -> %s",
+            i, tostring(g.action), tostring(g.quest_id), tostring(g.npc_id), tostring(g.npc), tostring(g.target_id),
+            tostring(g.target), tostring(g.is_complete), tostring(guide.classify(shape_goal(g, i, step.goals))))
+    end
+    local here = my_continent()
+    local list = raw_step_waypoints()
+    for i = 1, #list do
+        local wp = list[i]
+        out[#out + 1] = string.format("  waypoint goal_num %s: map %s (%.4f, %.4f) type %s '%s' continent %s (player %d)",
+            tostring(wp.goal_num), tostring(wp.map_id), tonumber(wp.x) or 0, tonumber(wp.y) or 0, tostring(wp.type),
+            tostring(wp.title), tostring(continent_of(wp) or "?"), here)
+    end
+    local a = raw_waypoint()
+    if a then
+        out[#out + 1] = string.format("  arrow: map %s (%.4f, %.4f) type %s '%s' goal_num %s continent %s",
+            tostring(a.map_id), tonumber(a.x) or 0, tonumber(a.y) or 0, tostring(a.type), tostring(a.title),
+            tostring(a.goal_num), tostring(continent_of(a) or "?"))
+    end
+    return out
+end
+
+--- 1.2.55 ARROW PROBE. What the arrow's numbers really are: `dist` (Zygor: yards from the player to the
+--- waypoint, said by the user 2026-11-19; the 1.2.53 log read 0 at every arrow change), `goal_num` (the step goal
+--- the arrow belongs to) and `is_manual`. Every PROBE_GAP s a line pairs them with what the bot measures itself:
+---   arrow dist <Zygor> vs <own flat yards to the arrow point> | goal_num <n> | manual <b> | step waypoints: g<goal>:<type>:<dist>/<own>
+--- so a later change can trust (or drop) dist. Logging only; nothing decides on it yet. `pos` = the player's position.
+local probe_t = -1e9
+local PROBE_GAP = 20
+function guide.arrow_probe(pos)
+    local now = clock()
+    if now - probe_t < PROBE_GAP then return end
+    probe_t = now
+    local a = raw_waypoint()
+    if not a or type(pos) ~= "table" or type(pos.x) ~= "number" then return end
+    local ok, log = pcall(require, "errorlog")
+    if not ok or type(log) ~= "table" or type(log.trail) ~= "function" then return end
+    local function own(wp)
+        local w = to_world(wp)
+        if not w or type(w.x) ~= "number" then return nil end
+        local dx, dy = w.x - pos.x, w.y - pos.y
+        return math.sqrt(dx * dx + dy * dy)
+    end
+    local parts = {}
+    local list = raw_step_waypoints() or {}
+    for i = 1, math.min(#list, 8) do
+        local wp = list[i]
+        if type(wp) == "table" then
+            local o = own(wp)
+            parts[#parts + 1] = string.format("g%s:%s:%s/%s", tostring(wp.goal_num), tostring(wp.type),
+                wp.dist and string.format("%.0f", wp.dist) or "-", o and string.format("%.0f", o) or "-")
+        end
+    end
+    local o = own(a)
+    pcall(log.trail, "zygor", "arrow probe: dist %s vs own %s | goal_num %s | manual %s | type %s | step waypoints: %s",
+        a.dist and string.format("%.0f", a.dist) or "-", o and string.format("%.0f", o) or "-",
+        tostring(a.goal_num), tostring(a.is_manual), tostring(a.type),
+        #parts > 0 and table.concat(parts, " ") or "none")
+end
+
+-- THE ROUTE a kill / collect / xp goal is walked along: the goal's points,
+-- else every step point, plus the arrow; a single point becomes a patrol ring.
+local ROUTE_RADIUS = 25
+local ROUTE_RING = 6
+local ROUTE_SAME = 15
+
+local function flat_apart(a, b)
+    return math.sqrt((a.x - b.x) ^ 2 + (a.y - b.y) ^ 2)
+end
+
+function guide.route(goal, kind, wps)
+    wps = wps or guide.goal_waypoints(goal)
+    if kind ~= "kill" and kind ~= "collect" and kind ~= "xp" then
+        return wps
+    end
+    local key = "route:" .. tostring(type(goal) == "table" and goal.index or 0) .. ":" .. tostring(kind)
+    local r = memo(key, function()
+        local out = {}
+        for i = 1, #wps do out[#out + 1] = wps[i] end
+        if #out == 1 then
+            local c = out[1].pos
+            for k = 0, ROUTE_RING - 1 do
+                local a = k * 2 * math.pi / ROUTE_RING
+                out[#out + 1] = {
+                    pos = vec3.new(c.x + ROUTE_RADIUS * math.cos(a), c.y + ROUTE_RADIUS * math.sin(a), c.z),
+                    title = out[1].title, patrol = true,
+                }
+            end
+        end
+        if #out == 0 then return nil end
+        return out
+    end)
+    if type(r) == "table" and #r > 0 then
+        return r
+    end
+    return wps
+end
+
+--- Was a waypoint of this step on another continent? (status line)
+function guide.wrong_continent()
+    refresh()
+    if snap.wp and to_world(snap.wp) == nil and wrong_continent_seen then
+        return true
+    end
+    return false
+end
+
+function guide.step_waypoints()
+    local out = {}
+    local list = raw_step_waypoints()
+    for i = 1, #list do
+        local pos = to_world(list[i])
+        if pos then
+            out[#out + 1] = pos
+        end
+    end
+    return out
+end
+
+-- 1.9.2 ZYGOR VENDOR SPOTS (merchants.lua): the vendor and buy goals of the
+-- current step and its stickies as { npc_id, name, x, y, z, action, step }.
+-- npc_id / name: the goal's NPC (a buy goal borrows the step's talk NPC, as
+-- shape_goal pairs them). The point: the step waypoint whose goal_num is the
+-- goal's index, else the waypoint of the step's talk / vendor goal of the same
+-- NPC, converted by to_world (get_world_pos_from_map_pos; refused on another
+-- continent). Sticky goals have no step waypoint of their own and are left
+-- out. A goal with a point but neither id nor name is a spot (merchants.lua).
+local function vendor_goal_point(index, npc_id, npc, goals)
+    local list = raw_step_waypoints()
+    local function point_of(gi)
+        for i = 1, #list do
+            local wp = list[i]
+            if type(wp) == "table" and tonumber(wp.goal_num) == gi then
+                local pos = to_world(wp)
+                if pos then return pos end
+            end
+        end
+        return nil
+    end
+    local pos = point_of(index)
+    if pos or not (npc_id or npc) then return pos end
+    for j = 1, #goals do
+        local o = goals[j]
+        if j ~= index and type(o) == "table" and TALK_ACTIONS[o.action]
+            and ((npc_id and o.npc_id == npc_id) or (npc and o.npc == npc)) then
+            pos = point_of(j)
+            if pos then return pos end
+        end
+    end
+    return nil
+end
+function guide.vendor_goals()
+    local v = memo("vendor_goals", function()
+        local out = {}
+        local step = guide.step()
+        local goals = type(step) == "table" and step.goals or nil
+        if type(goals) ~= "table" then return out end
+        for i = 1, #goals do
+            local g = goals[i]
+            if type(g) == "table" and (g.action == "vendor" or g.action == "buy") then
+                local sg = shape_goal(g, i, goals)
+                local pos = sg and vendor_goal_point(i, sg.npc_id, sg.npc, goals) or nil
+                if pos and type(pos.x) == "number" and type(pos.y) == "number" then
+                    out[#out + 1] = { npc_id = sg.npc_id, name = sg.npc, x = pos.x, y = pos.y, z = pos.z,
+                        action = g.action, step = step.num }
+                end
+            end
+        end
+        return out
+    end)
+    return type(v) == "table" and v or {}
+end
+
+-- ============================================================================
+-- STATUS
+-- ============================================================================
+
+function guide.describe()
+    if not guide.is_loaded() then
+        return "Polestar is not loaded"
+    end
+    if not guide.ready() then
+        return "Polestar has no active step (no guide loaded, or the guide is finished)"
+    end
+    local goal = guide.goal()
+    if not goal then
+        return "Polestar step complete"
+    end
+    if guide.wrong_continent() then
+        return "Polestar waypoint is on another continent"
+    end
+    local kind = guide.classify(goal)
+    if kind == "unknown" then
+        return string.format("Polestar action '%s' is not handled yet - paused", tostring(goal.action))
+    end
+    local what = goal.text or tostring(goal.quest_id or "?")
+    return string.format("%s %s", kind, what)
+end
+
+local compute_snapshot
+
+function guide.snapshot()
+    return memo("snapshot", compute_snapshot)
+end
+
+compute_snapshot = function()
+    local out = {
+        loaded = guide.is_loaded(),
+        ready = false,
+        step = 0,
+        goals = {},
+        goal = nil,
+        kind = nil,
+        objectives = {},
+        waypoint = nil,
+        wrong_continent = false,
+        stickies = 0,
+        describe = guide.describe(),
+    }
+    if not out.loaded then
+        return out
+    end
+    out.ready = guide.ready()
+    if not out.ready then
+        return out
+    end
+    out.step = guide.step_num()
+    -- 0.1.10: Polestar's own guide line ("<title>: step N of M ..., window shows step K"), step title and tip
+    do
+        local okp, ps = pcall(require, "quest/polestar")
+        if okp and type(ps) == "table" and type(ps.describe) == "function" then
+            local okd, line = pcall(ps.describe)
+            out.guide_line = okd and line or nil
+        end
+        local st = guide.step()
+        out.step_title = type(st) == "table" and st.title or nil
+        out.step_note = type(st) == "table" and st.note or nil
+    end
+    out.goals = guide.goals()
+    out.goal = guide.goal()
+    if out.goal then
+        out.kind = guide.classify(out.goal)
+        out.objectives = guide.objectives(out.goal.quest_id)
+    end
+    local wp = raw_waypoint()
+    if type(wp) == "table" and tonumber(wp.map_id) and tonumber(wp.map_id) ~= 0 then
+        out.waypoint = {
+            title = (type(wp.title) == "string" and wp.title ~= "") and wp.title or nil,
+            dist = tonumber(wp.dist),
+            map_id = tonumber(wp.map_id),
+            type = wp.type,
+        }
+    end
+    out.wrong_continent = guide.wrong_continent()
+    out.stickies = #guide.stickies()
+    return out
+end
+
+-- ============================================================================
+-- SKIPPING - guide.skip_current (above) is Zygor's own skip_current_step. The inactive-step
+-- escape of the RestedXP engine has no Zygor counterpart and answers false.
+-- ============================================================================
+function guide.skip_inactive() return false end
+function guide.inactive_step() return nil end
+
+return guide

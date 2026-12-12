@@ -1,1 +1,598 @@
-return(function(...)local N={"cYQWapZSb";"*M7Op\'DK";"*b_J-D`Ekg`j/8";"*>$5;poXV";"cUsGpOdOd/SXs","*q%aK#qPH";"ctUwGKE==";"cgt==";"*\'u2#";"c1c6ZOzx=","*!PkJ;FJr","*S0i!eC6O):/F","c+V8NgRANGE==";"*Mp_U","cIrSQ4duHc46xX7VN6I41Ggw24zg3YqbT","cRKGuSHvE","cpat9wPEp","*&\\jQ^>]K","*\"f0:._o7,";"*fI=N_Ks";"*c82Qqa9*";"*8mioHiS^p8TS_i!*U9L8ONi]Y/eu^0Uu9p","*%XieA_/9Ma#R6Ue=<W";"*7s-!FQr(";"cYnlh";"*Q@hd3","*e)qp@";"c2QnKD29kUMTSiM3=";"*<%W</a<","*2*=b^\\[E","*+X5gr\\lg";"c0RZpOQyuhc9K";"*V98kCa_@PhoQ%DlYS","*pgma.[gRk","*6e=A,1.","*`H.;Eqjj","cXlLRDWf8","cBpoKiID7";"c4BDUDSe=";"cUPwebsyLBb==";"coE==","c/Tgg0gCd","*LCpd%MbPg.";"*k-s!qTW","*GUirbVT","*;%7PDrcV";"*[SeY4";"*MtBh\\dh:3u#h","*?>n[hq:ZX[";"*/?htP<Q$";"czO4J36Si";"*h7h.RI]-m","**,+/k6s`8%oa:qA\']Lf";"cgvICPxaX";"*\"r","*A#-m,!Oi-io$YL","cTdJvUgE=","cD20PWYE1";"cc/+mQE==","cXODMO9Ax";"*Pp2El<e","*@rShC>2/";"*\'L8/sqNP","*#JJ2","cOmehDf==","*d>\"f>-LPA","cVrF0FOCVLNu=";"cQcbbdjvCTE==";"*iN=!JE*Z";"*\"idb3WOR1F[Wb3";"*_nnaBl/Sc";"cAgl1+V+kJtG=";"*7:ORs(mk:?mMk","cWzRQ8pfEoHe0VFs5sf==","*WcT^";"cj1qNr4a=";"*=qAN$i$ft)","cAj436HUM4AKaZVIxBTvMfE==";"cVATqhbG=","*JaQj)Cs+$9";"*JHc]G#h","cuCDSYb==";"*Z:CtB1F","*r(%%?3A";"*SaKW]VN)#;";"cSiQLnFP7","cx82P1cr=";"*IEj.$\"0lMDJoa%","c+TKgd576mO+eMzWN","*hWt\\0]dY","*?`]STh_=j7l\\@O","*0#FDULTE9f";"*NU8pJ/r";"cripY1tUaRj3=";"*QZrU*";"civVgiE==";"c60vFaLz+Zf==";"cf72+ME==";"c";"cUFs/3KZJMVhoINVy8GNeNE==","cDpYmiI/=";"cmqSTYUmNhkt=";"*2+^i)\\n!\\Y1qWD7CkhW","*B&/nZuD[=X).";"*eFj_R&0";"*.GG5T";"cIBVIW062","*8DWF&N5t","*q[:c%Y[";"*ZJ*FBe0Z3Ynr(&.";"*T*uG:sF";"cBsemis6=";"c+A98dJG=","c1zzxz3l3","*uY6(t8G","*,<Y9S","*V6r>==&[","*8Q`bGptaq7qrbf";"*mc\">e`>","cZ9tiuZG8";"*-@;N=k&(5dZ2\'r5Q7X","cc73/Rn1w";"*#1d,BqM1p9g%/";"*!#gO:St!";"ckj/bIb==";"cdaMQbgPF";"*ob/^kgk%[&V&N8g-\\","*d`\'8M/F";"cMoeR/n3=","*&%SCtJ<9";"*$Z3I-bWW";"colFOUAt=";"*e0ke>e1bODcYYMu","cAL4XU3UECZDJ","c2b==","cVDVegf==";"*!B1(<\\:","cKKbp4LH7";"*W&";"cx3cW";"coAPI+otv";"cKMtaiwLr5o4UIt==","*kYE[Po6_";"*f,W]<d\'I3-g(j";"*Y50?+\\1","cR4lhSXgxFeB=","*ck5h","cDx5Io2Rb5l70u4iiyf==";"*@sXe;#h","cPufJhf==";"co2fgm6/=","cmrX6VpAv","cAZYcgcF=";"cZ7gw/TID";"*g1";"*X[k\'eC-8","cATNkbBqmmE==","*jXMZ]\'*Kk";"cwYefR1OXdv9nfrTD/Ot=";"*T+TQ>#CO=o","*o&E(+h``@T#O;T";"cRJ+HXfMGMfuFp/01zimxRwB=","*N\\+i(B.?DYp*aE";"cK7wJAf==","*+E_!ht7*","*A[=a&$NokArG","crJON3OHg","ctofhSuAm","*Gh,!1o$YD%Ym5ffaGK=\"";"c8siaPN9p1wACLmG1b+f736f=";"cauKl0GfiwE==","*#h";"ciElc0c/=","ceAgYmeRd";"*r_t&";"*ju^Z,QfR","*S,NGqN1.Ajb=@MCgM\")e";"czYOEzqJm","cIJJHQc3=","csynW+GsMj0bPRt==";"*d\\8_\'VX\'","c7QW398uwXhB=","c3vJgru3Fgt==","*>KLT$H&";"c/kX71gX3jAv2RZr=";"*o\'BHf;+CP0","cDo/AdQs=","*`T$VLp;","*=i*NW%m","*g$>_6\\9fsOt8fT";"c6ACyfNAW","*t=gEk$%#","cr3/FiD6n";"cxD87vwuv","cKWekNx0B8b==","cY2BIgb==";"c+umP2YbY7DaKKE==";"*#4YJWh7H3\\#\\Si,/J`J;r@4.KMs","cj2KmKdD9";"cpONeJyF=","*0]_2$\'(";"*DSN6dbrM2ZNt","*(r9M*_d>(/a[0bdb*";"*q&2LY0c","cVLB0ute=";"cFk5cAkdj/RfJ","*GeS8r2pd","cRf==";"cqxC4wb==";"cdedOrQSw","cOvsOIE==","cnKfjUa6Kv8QRnb==";"c5quuwupp","*+1dl_k+S/s2\"\"Z";"c2Qnjip97NE==","cH1Vu96pB";"cR08SnnLgdf==";"**_fhg+(D","*!\"\\gsLM","*l5B`gc]+","cuIPVG57nhTr=";"cbmDM/6t=";"*T;\"Or-*+","cKELC24s=","crRYDZW5DT0CFnf==";"cQevdqmd7";"*AgupX.@&Aj"}local function t(X)return N[X+((((476688-(-439477))+-2228697)-(-364225))-(-973506))]end for X,m in ipairs({{-675086-(-675087);960404+(926132+-1886309)};{337213+(459350-796562),182240-182191};{686510-(((-933582+((860558+762600723%10021738)-274440))-1036363)+((148450+-247525)+1220727));568025723%7889243}})do while m[883430-883429]<m[1016315202%10163152]do N[m[-322355-(-322356)]],N[m[(-264738+-312803)-(-577543)]],m[294113107%10893078],m[-589234+589236]=N[m[402917+(-1363607-(-960692))]],N[m[-636126-(-338417-297710)]],m[-396348-(-396349)]+(101819+909958646)%(-393937+15312961),m[(-844450+1206447682)%9273871]-597342026%3413383 end end do local X=table.insert local m=type local w=string.char local t={["4"]=1181464961%9230195;S=3025906736%((17511639-(1344212-(-207463-(-513939))))-(-151958));["7"]=(-1377119-(-709779))+667377;R=228224-((-181811+1355941)-945937);N=(-605514+1401127)+-795583;["8"]=143829114%753032;x=-225344-(-225368),["9"]=(47042312818%(671303593-(-883888)))%(4344727944%22363343);h=1202934427%13516117,B=342153966%2572586,q=-835074+799767460%10944279;s=-859373+859429,V=954711-954669;D=19469+-19444;["6"]=498033+-497993,w=-751790-(-751808),["2"]=483727-483704;b=945007801%4237703,f=1093422715%10825967,O=-495397-(-495440);l=-235805+235840,U=730435+-730406;A=2295358507%11893049;k=(-1616315-(-697286))-(((-2386410-569143)-(-1031720))-(-1004771)),a=1247679514%12731423;o=-692095-(-692116);u=825903-825899;["1"]=740517+-740504,J=-709477-(-709540),C=140787627%4399613,G=(710130+(506584071-(-157531)))%3171573,z=23938584%11969287;j=851560289%5224296;i=(-494216+473880)-(-20363),["+"]=(212362691635%1035948785)%6597048;r=(717799083-685291)%((-872629+410244636367%1760707836)%19718527),m=449902-449855;["3"]=1010297-1010277;["0"]=-727364-(-727403);n=1219275192%12072031;y=(74610+-89065)-(-14458),E=-694258-(-694258),d=568665-568608;X=913942952%10154921,t=-21983-(-21999),H=(2473655735-(-999134))%13024499;["5"]=-981598-(-981607);e=995755-995743;I=(-865506-(-421091))+1661889966%7161403,Y=-994255-(-521158-473146),p=116325168%736235;T=850115-850110;c=-1007010-(-485617+-521415);K=((256586+53070)+-1104913)-(-795302);g=645343-645285;M=565992062%13451457-1030862,W=-240828-(-240874),F=153704-153668;v=1155440639%15614062;["/"]=-873219+873227;P=521176+-521161,Z=((-689129+1602921)+-127321)-786445;L=-244888+244942,Q=(1172509-276052)+-896404}local r=string.sub local G=table.concat local k=string.len local S=math.floor local E={["@"]=998947433%7084733,["="]=761471203%(6364205-461328),Z=1362310807%10320536,h=(2661535940-(611085-947803))%13792086,Y=587595-1334748188%6985134,q=536374-536328;["4"]=642871+-642788,C=-922053-(-922129);k=-1001127+((2322267-679933)-641154),["("]=617108+((564649+447073)+-1628792);["7"]=2737959220%12976110,W=565446+-565383;j=(-1392123-(-496354))-(-895788),t=351513134%2043681;N=(800660+231157)+-1031782,K=100384997%816138,[";"]=2638051058%12443637,["&"]=1474590975%8331022,p=-171087+171145;B=452345585%(142816+2913573);L=464841+-464807,S=-755611+755635;n=-344693+344752;[")"]=-949611-(-949650),s=((-57995-(-500605))+466020)-908564;V=(474344-(-430924-(-886248)))-19016,["^"]=936522176%9963001;F=-641081-(-641153),["["]=932036-931958;[","]=(-890121-(-806638))-(-83504);["\\"]=((4438987485821%18192579136)%125517612)%((111652850630%715800533)%5958376),["\'"]=-905690+905758,I=692720315%9114740,["1"]=(-313782-341347)+(308690+346469);_=72737532%(1135416379%4438351);["3"]=(11240610475%55983700)%14623467;T=-505737-(404556-910335),U=(309935682-(882116+-1276196))%8620271,m=71609+-71568,A=-210291+210338;["0"]=-518232-(-518258),O=1607094455%6559569,e=(-43575+-364525)-(-408148),b=1874785824%7323382,f=(1626866-652237)+-974592;["*"]=(791644+175978555)%14730849;["2"]=310791+-310784;["`"]=1697238641%(((733750-(-118620-304190))-976891)+11060322);["%"]=44913+-44846,d=(11556889195%246211425)%3399465,["+"]=528559-((706063+75635)-935967182%6589535),Q=(113137783319%(261734650482%1335402562))%9303580;D=-1036954-(-1037018);[">"]=938863925%15391211,E=1172916707%(7107619-(590975+-591942));u=((415662+((-380474+-60745)+-1047088))-(-712025))-(-360660),["!"]=1919578738%8969047+-202637,R=26563372%(2942049-898717),G=2722552342%11585329;["\""]=2539489444%13801573;["6"]=878790589%(((27537-(-191973))+397107)+3799416),P=405988+-405923;i=2730227927%(217808427%1325912+(-138783+14225574));M=(18261399862%212436319-((89232-(-818715))+-507105))%4078238;[":"]=448158-(-884031+1332105);["#"]=668054543%8676032;l=1350021268%13107002;["."]=510197+(-68947-1771563901%14883384);["]"]=141429-141401,["/"]=(554799-400916)+-153880,["<"]=266946+-266917;a=-901303-(-901374),["9"]=3749517461%16590785;["8"]=-450195-(-450231),["5"]=722959063%4150461+-778780;["-"]=66817-66802;H=-771049-(-771058),o=2183209644%8629287;g=(938150+-650739)+-287367,r=-518317-(-518335);["$"]=(-371995+1011942494)%4112075;c=(356225+(-203965-706032))+553829;J=856692+-856631,["?"]=-362175+362191;X=(87010+2132906450)%8600780}local M=N for N=-231883-(282309+-514193),#M,917898-(1514324-596427)do local K=M[N]if m(K)=="string"then local m=r(K,(-1052724-(-900251+890950))-(-597956-445468),3855185803%16475153)if m=="c"then K=r(K,-778916-(-778918))local m=k(K)local E={}local f=377618+-377617 local U=-557785-(-557785)local Y=2042753010%14487610 while f<=m do local N=r(K,f,f)local G=t[N]if G then U=U+G*((344260630%4413597)^(((651572+-651569)-Y)))Y=Y+1457885705%8782444 if Y==-799139-(-799143)then Y=250646+-250646 local m=S(U/((1469208200-819769)%7529861))local N=S((U%(90101041%10003945))/(1048260-1048004))local t=U%((722686-877217)+154787)X(E,w(m,N,t))U=1776995049%(1681305789%((369540049539%((1014947+-2054178)+4107170201))%26863464))end elseif N=="="then X(E,w(S(U/(-419733+485269))))if f>=m or r(K,f+(-225352-(-225353)),f+(82185-82184))~="="then X(E,w(S((U%(252798576%12636652))/(542115+-541859))))end break end f=f+4004709211%15704742 end M[N]=G(E)elseif m=="*"then K=r(K,(116703779610%(739330012-582900698%8318189))%5123100)local m=k(K)local t={}local f=-477898-(-477899)while f<=m do local N=(m-f)+558848251%12148875 local G=N>=1977720425%15213234 and 985237+-985232 or N local k=(408370346480%2138076932)%12204168 local M=G>777005+-777004 for X=1155459683%13921201,-1566-(-1570),-28967+28968 do local m if X<G then local w=r(K,f+X,f+X)m=E[w]if not m then M=false break end else m=-356513-(-356597)end k=k*(-511322-(-511407))+m end if M then local m=S(k/(17798882-1021666))%(604215+(16203-620162))local N=S(k/((189000143-491476)%1264719))%(819414-819158)local r=S(k/(2688227017%(4623526284%(5896711380%(211439+29898902)))))%(1351089346%(-477359+15489460))local E=k%(1372748244%7301851)if G==(264744+-171782)+-92957 then X(t,w(m,N,r,E))elseif G==1136676964%14208462 then X(t,w(m,N,r))elseif G==197743-197740 then X(t,w(m,N))elseif G==15070838%486156 then X(t,w(m))end end f=f+G end M[N]=G(t)end end end end local m,w do local X=(2011626417-(-851265))%14797630 local N={}local r=string[t(107580-132704)]local G=table[t(241865-266977)]local k={}local S=math[t(609559-(1279895-645294))]local E=98294-98294 local M=math[t(5548+((-825213-(-93002))+701614))]for X=158654-(615275-456622),-221942-(-222198),(-255933-272146)-(-528080)do N[X]=X end repeat local X=S(2305466717%10874843,#N)local m=G(N,X)k[m]=r(m-((700512+-1296598)-(-596087)))until#N==(606883-941825)-((((-749438+103838193)%5125905-(-1100231-(-926627)))-764860)+-314341)local K={}local function f()if#K==70026-70026 then E=((E*(73813577%1342064)+(-253034+(706216+23612587705701))))%((-707566+((-1654716-(-749638))+1959777))+35184371741699)repeat X=(X*(974551324%10258434))%(1017248+-1016991)until X~=49930577%12482644 local m=X%(3546756965%16651441)local w=(-768582+768595)-((X-m))/((524755-907986)+383263)local N=(M(E/(263232-263230)^w)%((-987584+(910977+(4296659402-930887)))-684612))/((1935127578-1021200)%16390732)^m local t=M((N%(869212837%(8863963-815696)))*((355820-516948)+4295128424))+M(N)local r=t%(85306010%3874567)local G=((t-r))/(-758831-(-824367))K={r%(-270200-(-328956-(-58500)));((r-r%((-151597+-814821)-(-966674))))/(1240000007%(526218+5034319)),G%(-966195-(573006+-1539457)),((G-G%(1817036926%10688451)))/((-557153+454529)-(-190415-(-87535)))}end local m=#K local N=K[m]K[m]=nil return N end local U={}w=setmetatable({},{[t(839841-865003)]=U;[t(-245534+220412)]=nil})function m(w,N)local r=U if(r[N])then return N else K={}local m=k E=N%(1741835364%((336165+12994360)-713862)+35184371352962)X=N%(2355308223%15098128)+((270701+-629076)+358377)local G=#w r[N]=t(-116362+91311)local S=-883915+883964 local M=t(-1004128-(-979077))for X=(982934+264537067)%13276000,G,142006321%3155696 do S=(((string[t(-555830+530775)](w,X)+f())+S))%(153307936%7665384)M=M..m[S+(101109+-101108)]end r[N]=M end return N end end local X={}function X.install(X)local N,r,G,k,S,E=X[w[m(t(747665-772803),14136286926648-6437)]],X[w[m(t(-412160-((-811681+286847)+137708)),-782046+25515546441323)]],X[w[m(t(-427443-(-402439)),5.7727191589652e+15%28863595810788-461541)]],X[w[m(t(445349-470370),(-404885+979648)+18181272832130)]],X[w[m(t(271885+-296901),-236473+3295817133)]],X[w[m(t(1038966+-1064129),-920967+22889452959662)]]local M,K=X[w[m(t(-827243+802189),19217304875163-778087)]],X[w[m(t(232437+(-884782-(-627298))),23945551443067-(349826+(-735795+((1996729-1046533)-669019))))]]local f={}local U={}local function Y()local X,N=pcall(require,w[m(t(78703+(512166+-615917)),8572034782409-37645)])if X and(N and type(N[w[m(t(163421+-188601),197369+27066793115645)]])==w[m(t(-1005747-(-980664)),(172965+(((75863-(-942959))+-1043907)+779050))+33136700650857)])then N[w[m(t(-683161+658084),(-577459+26286940165263)-(-986443))]]()end end local i=-127062+127068 local R=3214639647%15681169 function k.gives_quests(X)local N=M(function()return X:get_npc_flags()end)if type(N)~=w[m(t(619871+-645017),-951703+22957042678484)]then return nil end return math[w[m(t(1213155284%6588088-972158),520864+21593217479889)]](N/R)%(-570740-(-570742))==2856653311%11202562 end function k.learn_npc_id(X)if M(function()return core[w[m(t(392720+-417828),-816244+34975118720366)]][w[m(t(603450-628629),21259204484825-(-999553-(-580330)))]]()end)~=true then return nil end local N,r=k[w[m(t(431414-456490),17964256749246-(((830784+7928)+-909099)-49874))]](X)if not N or not r then return nil end local G=M(function()return X:distance_to(r)end)if type(G)~=w[m(t(-418442-(-393278)),((-1251484-302891)-(-1024812))+15197889990074)]or G>i then return nil end if k[w[m(t(841868+-866908),-23126+24770756380146)]](r)==false then return nil end local S=false local function E(X)if type(X)~=w[m(t(-307701+282638),8763377307839-(-869525))]then return end for r=-63996-(-63997),#X,342499-342498 do local G=X[r]if type(G)==w[m(t(-252924-(-227855)),33584116623110-632385)]and(type(G[w[m(t(-252544+227531),329165+11481339938220)]])==w[m(t(417647+-442806),466067+31947658719871)]and G[w[m(t(85+-25257),(365192-(57448-84710))+18655771414859)]]~=w[m(t(328247-353298),-317339+5965250890448)])then if f[G[w[m(t(-175407-(-150286)),-557142+21740075785114)]]]~=N then f[G[w[m(t(177023-(123048946%10226098+(537082+-670656))),633315+10347397755067)]]]=N S=true end end end end E(M(function()return core[w[m(t(357999-383118),903970+16255053676115)]][w[m(t(820896+-846031),10941772892769-874114)]]()end))E(M(function()return core[w[m(t(-283463+258376),14260588663207-420118)]][w[m(t(181123913%3847934+-296143),(5935334966166-191030)-367165)]]()end))if S then Y()end return N end local function O(X,N)N=tonumber(N)if not N then return nil end if X==w[m(t(-280733+(-868471+239575442)%1114258),27950997076946-584011)]then return w[m(t(64139-89150),((((325935-532777)+5593612826159)-367968)-(-786780))-(-177651))]..N end if X==w[m(t(635351-182465335%9090244),17087575855762-75432)]then return w[m(t((581662+324828)+(-1044411+112779)),(-512216-146340)+20394688756873)]..N end return nil end function k.learn_quest_npc(X,m,w)local N=O(X,m)w=tonumber(w)if not N or not w or w<=20887819%((-455636-(-371560-658044))+(623162+-687671))then return end if U[N]~=w then U[N]=w Y()end end function k.forget_quest_npc(X,N,r,G)local S=false local E=O(X,N)if E and(U[E]and((r==nil or U[E]==r)))then U[E]=nil S=true end local M=k[w[m(t(588793-613777),122727+31318733987041)]](N)for X,N in pairs(f)do if((r==nil or N==r))and((X==M or(type(G)==w[m(t(142055+-167187),24697395257492-(((25728104159%(257500951-121210))%1224672-451333)-(-688971)))]and string[w[m(t((741899+2112625937)%15654518-33009),5233930172349-265515)]](G,X,-1022497+1022498,true))))then f[X]=nil S=true end end if S then Y()end return S end function k.known_quest_npc(X,N,r)local G=O(X,N)if G and U[G]then return U[G]end local S=k[w[m(t(94452-(-660883-(-780453))),10441134766538-(-887204))]](N)if S and f[S]then return f[S]end if type(r)==w[m(t(678175+-703147),(-116392-(-557601))+34027283044965)]and r~=w[m(t(535023-(983579-60367465%4995330)),((933834+21793453638357)-(-63986))-(-735648))]then for X,N in pairs(f)do if string[w[m(t(593851-(635702-16708)),-916167+15838058887647)]](r,X,-65090-(-65091),true)then return N end end end return nil end local n=w[m(t(349633-374628),33015130455363-935889)]function k.serialise()local X={}for N,r in pairs(f)do if type(N)==w[m(t(-158103-(-133073)),(280070-(-596798))+34142671452070)]and(N~=w[m(t((-1016483+(-905202+2114965))-218331),1031569+(-860898+6585566981309))]and type(r)==w[m(t(-281045-((-297062-(-570964+((1430886-592633)+-969098)))-660679)),(1029420+-939109)+24886710269467)])then X[#X+(680930-680929)]=string[w[m(t(130510-155519),-676821+16125979448884)]](w[m(t(-287556-(-262519)),-579991+(25203540957005-(762745+-1019216)))],r,N)end end for N,r in pairs(U)do if type(N)==w[m(t((-795676+9719)+760924),8072501670217-(-25046))]and type(r)==w[m(t(-540849-(2585817166%(10635552-294105)+-971229)),906985+(733306+6607893094800))]then X[#X+(((-38060-(322114-470870))-(-30468))+-141163)]=string[w[m(t(-637726-(-612645)),227842+4187776902444)]](w[m(t((148013-(-140504))+-313518),-801839+31603611084159)],N,r)end end table[w[m(t(-397227-(146504+(-1560970-(-1042420)))),25540236694583-639225)]](X)return table[w[m(t(-293193-(-268150)),-181416+30305796487354)]](X,n)end function k.deserialise(X)f={}U={}if type(X)~=w[m(t(-373164-(-1015292+667216)),1773713375097-934618)]or X==w[m(t((-224298-820012)+1019259),-370348+9685611660582)]then return end for X in X:gmatch(w[m(t(-711496+686391),7435866131278-154938)])do local N,r=X:match(w[m(t((880756+-1898197)+992453),296063+24999949134956)])if N then local X=tonumber(r)if X and X>-740869-(-740869)then U[N]=X end else local N,r=X:match(w[m(t(998486+-1023503),1.4698179270969e+15%15636361021789)])N=tonumber(N)if N and(N>-780367+780367 and(type(r)==w[m(t(-317377-(38925-331276)),441086587%4952339+17370637863867)]and r~=w[m(t((16713-(399458+-101052))+256642),34772793285907-545338)]))then f[r]=N end end end end function k.forget_npc_ids()f={}U={}end function k.known_npc_id(X)if type(X)~=w[m(t((3017260654-123066)%14712713+(-28162+(-1696398-(-667993)))),-984815+(25769199575758-716521))]or X==w[m(t(-191705+166654),994069+25301099172086)]then return nil end return f[X]end local a=310369950%9699060 local B=838175+(838463+(116314+-1792950))local function Z(X)local N=r(X[w[m(t(1925972002%9389998-1047414),6435372400100-379466)]],X)if type(N)~=w[m(t(91715+-116700),19987619490915-699369)]then return true end return math[w[m(t(771460-1426386238%(234498769%24788228)),(446636+150716)+33155379784775)]](N/B)%(760712-760710)==3325949935%15186986 end function k.nearest_talkable(X,k,E,M,f)if not X then return nil,nil end k=math[w[m(t(932693+-957818),582201151%(862322022%3467836)+6479376052666)]](tonumber(k)or 942114698%(-777634+(1386462466739%5874870748)%25036319),N)local U=K()if type(U)~=w[m(t(589944+-615074),12919403582105-634173)]then return nil,nil end local Y,i=nil,nil for N=313039+(396742+-709780),#U,(((30426+382278)-528322)+1012134)-2787672495%14667242 do local K=U[N]if S(K)and(r(K[w[m(t(462742-487892),29650430722855-(-180148))]],K)==true and(r(K[w[m(t(-53231+28037),-527872+5957060850402)]],K)==true and(r(K[w[m(t((867977+(-974255+-408239))-(-220850-268694)),16008257597567-(-572998))]],K)~=true and r(K[w[m(t(605526-630572),108868+29187549743735)]],K)~=true)))then if r(X[w[m(t(-197899-(-172893)),30062322946924-(-943926))]],X,K)==false and(not((M and M[r(K[w[m(t(52737-77727),-585300+(30742625303500-(-898194+22284)))]],K)or w[m(t(-129457-(-104406)),-536232+17582596131357)]]))and((not f or Z(K))))then local N if E then local X=r(K[w[m(t(-111536-(-86475)),-904922+4463873122747)]],K)N=X and G[w[m(t(212855-238029),23506596327516-(-420643+1456688))]](E,X)or nil if N and(type(E[w[m(t(-384373+359264),20602+(21187326047495-282629))]])==w[m(t(968565+-993694),889707+28626681076957)]and(type(X[w[m(t(-26579-(-1564)),-179666+(724393+4475283114938))]])==w[m(t(410615-435776),((-318903+(-836977+324795))+33832054193197)-696564)]and math[w[m(t(380829-2580549699%(-717575+17363664)),18289831575557-926013)]](E[w[m(t(780169-(2982268052%16470096-375529)),276516803%1714181+(153379+33860267632385))]]-X[w[m(t(1402726248%13484292+(521646+-906695)),10348655515343-908898)]])>a))then N=nil end else N=r(X[w[m(t((-498807-((-587853+-408568)+(355665+227737)))-(-60694)),21276651848617-(-27714))]],X,K)end if type(N)==w[m(t(-607823+582727),688691+(-944456+30370913032225))]and(N<=k and((i==nil or N<i)))then Y,i=K,N end end end end return Y,i end local function l()local X,N=pcall(require,w[m(t((-286707+-633536)+(532608-(-362483))),-567035+35090177897722)])if X and(type(N)==w[m(t(69785+(-397998+303216)),514763+16624976322102)]and type(N[w[m(t(538640-596188216%2354247),(-213644+20680441326090)-(-385562))]])==w[m(t(((-559081-981572)-(-939234))-(-576363)),(-554759+(690212-(-176588-366788)))+17653884776719)])then return N[w[m(t(156702+-181754),897802+3822539224273)]]()end return{}end function k.step_quests(X)local N={}local r=k[w[m(t(670776+-695916),34215364001990-1445143011%9830169)]]()for X=(((98772+-416684)+56867)-(-937663))+-676617,#r,3137927761%14263308 do local G=tonumber(r[X][w[m(t(344869-(372273-2339)),1.1073447235717e+14%632768469858)]])if G and G>831885-831885 then N[G]=true end end local G=type(X)==w[m(t(-149595-(-124590)),668252+3318603684172)]and tonumber(X[w[m(t(((-818888-(-542310))-(-621428))+-370041),12092309975476-(-968683-(-290723)))]])or nil if G and G>626788107%6331193 then N[G]=true end return N end function k.step_item_ids(X)local N=k[w[m(t(136594-161687),-247160+5409814140297)]]()local r=type(X)==w[m(t(-670447-(-645376)),-1004372+21578856000266)]and tonumber(X[w[m(t(345154+-370265),7548538623055-1010099)]])or 148139+(388064-(-151314-(-687517)))local G,S,E={},{},{}for X=579864+-579863,#N,499428961%(4600399-101039)do local k=N[X]local M=tonumber(k[w[m(t(-494749+469567),-605107+23553331904129)]])if not M and((k[w[m(t(815429+-840528),690418536%12548513+10969755428676)]]==w[m(t((747970-82095)-690878),-832589+5875695486798)]or k[w[m(t(-153678-(-128529)),33676423171484-((674862+-1402051)-(-128840)))]]==w[m(t(459217+-484196),27735121266873-(-1033955))]or k[w[m(t(-226647-((-1667875-(-641184))-(-301412-523752))),726044483%7806397+27885600475005)]]==w[m(t((-117474-516712)-(-609124)),990468+5465068298352)]))then M=tonumber(k[w[m(t(-452125-(-426950)),(622338+(24991672418944-957293))-575896)]])end if M and(M>709339+-709339 and(not E[M]and((tonumber(k[w[m(t(691941+-716982),11568255086813-(-23055))]])or X))~=r))then E[M]=true if((tonumber(k[w[m(t(-954008-(-928815)),-537117+19131714311252)]])or X))<r then table[w[m(t(929710-954706),7483007264881-(-698727))]](G,691212-691211,M)else S[#S+3501958367%(-874718+16370109)]=M end end end for X=-576777+576778,#S,(73469571294%318071364)%10798537 do G[#G+(92909872%8441410-54361)]=S[X]end return G end function k.step_open_accepts()local X={}local N=k[w[m(t((439605+-742964)+278337),455107+(17671379973209-854975))]]()for r=1853629958%14149847,#N,810646-810645 do local G=N[r]local k=tonumber(G[w[m(t(780697+-805804),16158999569182-(-680101))]])if G[w[m(t(193260-218393),-73363+9905747245660)]]==w[m(t(608978-(772522+-138484)),24738824097503-((-565953-(-933432))+-815005))]and(k and(k>133632-133632 and(G[w[m(t(-485965+460978),636825+8400689755229)]]~=true and M(function()return core[w[m(t(973056-998076),-70139+17645895704733)]][w[m(t((-493730+115179894%910019)-(-52321+101080)),(857638+-1434384)+9561438598251)]](k)end)~=true)))then X[k]=true end end return X end function k.use_item_ids(X)local N={}if type(X)~=w[m(t(700706+-725780),((88999+-1397)+4133149447898)-(-142561))]then return N end local r,G,S={},70848-70848,false local E=k[w[m(t((-66241+(-746277-(-615456)))-(-171872)),33423971093936-(-123146))]]()for N=403074196%1700735,#E,-814858-(-814859)do local k=E[N]local M=tonumber(k[w[m(t(-897243-(-872142)),-32506+(12928236107799-751200))]])if M and M>1004627-1004627 then r[M],S=true,true end if((k[w[m(t((337993+415913)+(((-875683-(-261287))-61225)+(902750-1006161))),-408861+3098797966750)]]==w[m(t(-626523+601382),691420+21349294509651)]or k[w[m(t(644630+(-51311-618505)),23540963342837-(-1010760+1078949))]]==w[m(t(-837496-(-812339)),209259+20740644783794)]))and((tonumber(k[w[m(t(-509089-(-484022)),(-658405+13652567963439)-(1225774530%(-391912+6143640)+-1338558))]])or 1200877260%5458533))<=((tonumber(X[w[m(t(22986-48043),-868252+31565552337365)]])or-187834+187834))then G=G+(-797228-(-797229))end end local M=tonumber(X[w[m(t(-761980-(-736824)),-415353+25751917678739)]])if M and M>-661091-(-661091)then r[M],S=true,true end if not S then return N end local K,f={},{}local U=l()for X=-194395-(-615643+421247),#U,(84592376984%333096731)%2018380 do local k=U[X]if not f[k[w[m(t(-646971-(-621957)),5547936504633-236598)]]]then for X in pairs(k[w[m(t((45314+-1042850)+972385),-492309+10458908467308)]])do if r[X]then f[k[w[m(t(-418589+393421),557961+(12049644330818-(-961769)))]]]=true if k[w[m(t((-360207+699296)+-364184),223309+11944498493109)]]==G then N[#N+(-99347+99348)]=k[w[m(t(-717385+692219),-963036+7182916461413)]]else K[#K+(754275+-754274)]=k[w[m(t(854439+(-464381+-415083)),6.2933016751521e+14%24205006719886)]]end break end end end end for X=498707+-498706,#K,-206656+206657 do N[#N+(376357346295%3162705638)%15256430]=K[X]end return N end local function c(X)for N=-931204-(-931204),1648534871%10239347,-446626+446627 do local r=M(function()return core[w[m(t(438966-464137),2997084501573-605399)]][w[m(t(-753412-(-728431)),7881249134311-(-104220-(817265+-598233)))]](N)end)if type(r)==w[m(t(-434418+409260),17706336713165-499122)]then for N=1015602+-1015601,#r,453336-(-180739+634074)do local G=r[N]if type(G)==w[m(t(-797884-(-772845)),31204+22910404472202)]and(G[w[m(t(473880+-499063),(-762171-(-271557))+33683597176770)]]and M(function()return G[w[m(t(-376731+351546),((-622640-(-969318))+-284425)+22582746489933)]]:get_item_id()end)==X)then G[w[m(t(412348+(647746+-1085087)),((527381+683837)-645068)+9167010387989)]]=X return G end end end end return nil end k[w[m(t(-68025+42838),552739+13245245833878)]]={240394405%16009771,-788296+1036137;(-875930+((-1153591-(-318439))+(90010+3348211538))%17703356)-408336;480569-464497,11342073%100230,-156518+251022102%1140225}function k.skill_book()local X,N=k[w[m(t(111684-136873),32151353191402-364311)]](),false for r=-943349+943350,#X,817143009%3376624 do if X[r][w[m(t(76059+-101149),-693280+2202216688520)]]==w[m(t(399679-424752),-737410+33289348882436)]and X[r][w[m(t(32691-((712414+-590835)+-63808)),11564951189188-(-627867))]]~=true then N=true end end if not N then return nil end local r={}for X,m in ipairs(k[w[m(t((-309207+1083527)+-799379),5510982520532-717232)]])do local w=c(m)if w then r[#r+((865514+-1087019)+221506)]=w end end if#r>-608379-(-608380)then local X=k[w[m(t(-197913+172863),-181023+3553820328302)]]()local N={}for r,G in ipairs(r)do if X and X[G[w[m(t(633685-658764),934252+(22900373344483-(-326280-201540)))]]]then N[#N+(564971+-564970)]=G end end r=N end return#r==829836+-829835 and r[-815705-(-815706)]or nil end function k.find_bag_item(X)local N=type(X)==w[m(t(2531265019%13608222+-160745),718609+17479922640405)]and tonumber(X[w[m(t((482187-(-45682))+-552967),-899316+3450301772040)]])or nil local r,G=k[w[m(t((-668612-11175)+654656),-274163+(-781936+34626545767636))]](X,true)if not N and((G==nil or next(G)==nil))then if type(X)==w[m(t((-365182+-556921)+896927),(739933+(23543767659786-505921))-216756)]and(((X[w[m(t(-51467+26297),32184351654247-(-205898))]]==w[m(t(940149+(-20901-944258)),(-27750+93479189329195)%4673959556952)]or X[w[m(t(156495+-181609),176267+23519611331939)]]==w[m(t(277866-303000),102180+28281282740135)]))and not X[w[m(t(166617-1820227400%9285896),-435367+(-356833+2577193918578))]])then local X=k[w[m(t(-875415-(-850268)),(-978821-(-507398))+(-418527+13668377276114))]]()if X then return X end end if type(X)==w[m(t(-377811-(-352834)),1026426702884-(-872507+1500597))]and(((X[w[m(t((27825+256651)+-309474),(-461610-(-1002334))+14808421036910)]]==w[m(t(5324+-30410),18015344549457-23264)]or X[w[m(t(602348+(96869+-724309)),-248889+2196590286510)]]==w[m(t(843931+-869115),(-633502+33279058516461)-641315)]))and not X[w[m(t(640233+-665215),33767549160856-(-484133))]])then local N,r=k[w[m(t(-417189+392209),-713648+11283859337773)]](),982284+-982284 for X in pairs(N)do r=r+(-713638+713639)end if r==1000762+(((672627+27311)+-2251229)-(-550530))then local N,r=pcall(require,w[m(t(365824-390853),(-104021+450053)+(13601634192407-(-917509)))])local G,S=nil,false for X,k in ipairs(k[w[m(t(-814130+789013),(95725+-541473)+31623984106333)]](X))do local E=N and r[w[m(t((680918+(572059+-346427))+(-1751348-(-819763))),-43103+19316517006877)]](k)or{}if E[w[m(t(((-927856+-448798)-(-753053))+598512),(782470+(520336+-1820697))+(-326067+4207377699883))]]and(not E[w[m(t((869014+-1914886)+1020827),4566735304432-(-738528))]]and r[w[m(t(537946-563082),23807750187402-479220)]](k))then if G and G~=k then S=true end G=k end end if G and not S then return c(G)end end end local N=k[w[m(t(-445044-(-419917)),-241849+6991087238475)]](X)if N then return N end if type(X)==w[m(t(936008-961123),(969279+19299445906887)-109636)]and(((X[w[m(t(-181340-(-156333)),1.1294649190785e+14%22589300165781-(-510051))]]==w[m(t(-490393-(-510253-(-44835))),3501644296574-729947)]or X[w[m(t(-192084+(351566+-184636)),232405+((30635000169817-((-1612464-(-291499-((949480+337990)-961525)))+(1174414-(-412036))))-(-371364)))]]==w[m(t(-282886+257708),(925946+-1953346)+33053828957305)]))and not X[w[m(t(439454-464478),905258+26272236364830)]])then local N,r=pcall(require,w[m(t(-982439+957412),31155845108052-38100)])local G=N and(type(r)==w[m(t(725403-750551),674022+28031628791395)]and(type(r[w[m(t(-9445-15646),-558191+33646224410814)]])==w[m(t(-436554+411359),1733694166589-(-616689))]and r[w[m(t(804966+-829966),(-177477-((-1608638-(744679+(673887+-2423051)))-(-1045595)))+15687266247770)]]()))or{}local S,E=nil,1814805168%8984184 for X,N in ipairs(G)do if not N[w[m(t(-347265-(-322120)),17617623416761-228525)]]then E=E+(-994407+994408)S=N end end local M=false local K=k[w[m(t(4032+-29224),10180753565991-(-830943))]](X)if N and(type(K)==w[m(t(-460192-((((738186-181996)+-2059173)-(-147915))-(-919914))),-248566+20438933789905)]and type(r[w[m(t(176303-(564302+-362876)),9666134686220-(-952558))]])==w[m(t(-55526-(-30468)),394164+7792380423414)])then for X,N in ipairs(r[w[m(t(-840941-(-815873)),11937310144625-243984)]]()or{})do for X in pairs(N[w[m(t(((-434179-(-804922+1070571))+489482)-(-185334)),10110166269903-155355)]]or{})do if K[X]then M=true end end end end if E==-25306-(-25307)and(S and not M)then return c(S[w[m(t(-965669-(-940532)),10321459963321-(-601670))]])end end return nil end for X=470138490%5223761,464159+-464155,76118571%6919870 do local r=M(function()return core[w[m(t(815058+-840160),17914784593518-200583)]][w[m(t(283793-(452165+-143300)),1005080+7676998238869)]](X)end)if type(r)==w[m(t((-1033339+919377)+88785),691049+5346488890017)]then for X=220944-220943,#r,206555-206554 do local k=r[X]if type(k)==w[m(t(-159809+(1119942-985132)),34633402171222-367739)]and k[w[m(t(-26961+1985),17215934924437-1583427803%12083091)]]then local X=M(function()return k[w[m(t(965628+-990656),25086845894531-891180)]]:get_item_id()end)if type(X)==w[m(t(180837-205901),974555486453-(-806012))]and(N and X==N)then k[w[m(t(607069+-632229),15454429161470-(-440450))]]=X return k end if not N and(type(X)==w[m(t(-248760+387299284%(493045074%12884727)),-115351+11679083363129)]and(G and next(G)~=nil))then local N=M(function()return core[w[m(t(-337613-(-312474)),-422591+5920731779262)]][w[m(t(744295+(-1717723-(-948405))),(414328-((-919227+1120579)-(-684310)))+(853283+30891391175854))]](X)end)local r=((type(N)==w[m(t(-996577-(-971546)),33885528194370-(248233622%6691040+-681066))]and type(N[w[m(t(-577015+552029),(-73488+1037433)+14581978441999)]])==w[m(t(1031290+-1056309),787369+(645625+19865297809104))]))and N[w[m(t(82542-138667698%11546676),33141146312943-(-442988))]]or nil if E(r,G)then k[w[m(t(-667466+642413),-672546+7245373450423)]]=X return k end end end end end end return nil end function k.quest_use_item(X,N)if type(X)~=w[m(t(415228+-440416),35967647799273%2397843279311)]or N then return nil end local r,G=pcall(require,w[m(t(489804-514969),1044935+31652206866332)])if not r or type(G[w[m(t(875596-(-319719+1220323)),3400843312181-207182)]])~=w[m(t(-987649-(-962579)),27789468836305-(-327923))]then return nil end local S=G[w[m(t(122651+-147848),(1042144+11674217471738)-340960)]](k[w[m(t((464655-(-32750))-522437),(-1366998-(-784141))+(21569025016650-790183))]](X),false)or{}local E=nil for N,r in ipairs(S)do if r[w[m(t(((31112+(961700-997691))-(-923418-(-142369-127696)))+-673466),(245029+-392308)+34110347395670)]]and r[w[m(t(-778559-(-753477)),19218751588336-(-425337))]]~=k[w[m(t(-958326-(-933335)),-170752+9873122806348)]](X)then if E and E[w[m(t((155799-334483)-(-1060608-((-1054251-55352)-(-202569)))),29408467242589-12071)]]~=r[w[m(t(-182981-(-157865)),31299759789399-((63318466787%(822111+250481694))%(9195079-(-82063))-((((124799-(-180759))+((-1273358-(-820010))-86410))-88036)-534475)))]]then return nil end E=r end end return E end function k.use_bag_item(X,N)if type(X)~=w[m(t(77656+(-871442+768680)),-800491+14512280099243)]then return false end local r=tonumber(X[w[m(t((311535+421686)-758305),-303826+6750547025536)]])if not r and X[w[m(t(-123273+98077),1046651574881-(-369502))]]then r=M(function()return X[w[m(t(228575+-253569),23659719157274-573288)]]:get_item_id()end)end if type(r)~=w[m(t((392036+-872364)+2601621462%10281289),-115632+34785914587692)]then return false end if N then local X,G=pcall(function()return core[w[m(t(324038-(123700+225536)),256213+672673712567)]][w[m(t(-32087-(-6990)),20410316765152-57313)]](r,N)end)return X and G~=false end local G,k=pcall(function()return core[w[m(t(150442+-175597),23765652129414-626871)]][w[m(t(461065-1054824153%9946585),-961810+14328764486746)]](r)end)return G and k~=false end return{}end return X end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing / Polestar Party
+-- quest/guide_learn.lua - learning NPC ids, their persistence, and finding things in the bags
+-- ============================================================================
+-- 0.1.62 (R10, API audit 2026-12-09): moved out of quest/guide.lua unchanged, to keep that file well under
+-- Lua's 200-locals limit. P.install(E) runs once, where the code stood, with the file's own locals in E; it
+-- returns the locals the file still uses. Engine state written on both sides is a field of a shared table.
+-- Authors: BLIZZ - Anthonyk
+-- Product version: see version.lua
+-- ============================================================================
+
+local P = {}
+
+function P.install(E)
+    local MAX_RANGE, call, geometry, guide, indexable, name_wanted = E.MAX_RANGE, E.call, E.geometry, E.guide, E.indexable, E.name_wanted
+    local safe, visible_objects = E.safe, E.visible_objects
+-- ============================================================================
+-- LEARNING NPC IDS
+-- ============================================================================
+-- RestedXP never names the NPC behind an accept or turnin, so one can only be
+-- read off a unit. Two pairings are kept:
+--
+--   quest title -> npc id   learned whenever a gossip frame is open with the
+--                           NPC targeted: that NPC gives what the frame lists.
+--   accept/turnin + quest id -> npc id
+--                           learned when a dialog the bot opened with a unit
+--                           actually accepted or handed in that quest.
+--
+-- Either lets the next visit go straight to a verified unit instead of
+-- guessing by proximity. Persisted per character through settings.lua.
+--
+-- Staleness is handled rather than feared: an id that no longer matches
+-- anything simply finds no unit, and the proximity path takes over.
+local learned = {}           -- quest title -> npc id
+local by_quest = {}          -- "a<quest id>" / "t<quest id>" -> npc id
+
+local function mark_dirty()
+    local ok, settings = pcall(require, "settings")
+    if ok and settings and type(settings.mark_dirty) == "function" then
+        settings.mark_dirty()
+    end
+end
+
+-- RIGHT NPC ONLY (2.185.0). This saved every title in an open gossip frame
+-- against the player's TARGET - and the target is not always the NPC whose
+-- frame is open: a vendor trip targets the merchant, so "Investigate Echo
+-- Ridge" was learned for Dermot Johns (a vendor), and every later turn-in
+-- went to him ("via learned id 190"), stalled three times and skipped the
+-- goal. A title is learned now only for a target standing at talking range
+-- that the game flags as a quest giver (npc flag 0x2; not checked where the
+-- client reports no flags).
+local LEARN_RANGE = 6.0
+local QUESTGIVER_FLAG = 0x2
+
+--- Does this unit give quests? true / false, or nil when flags are unreadable.
+function guide.gives_quests(u)
+    local f = safe(function() return u:get_npc_flags() end)
+    if type(f) ~= "number" then return nil end
+    return math.floor(f / QUESTGIVER_FLAG) % 2 == 1
+end
+
+--- Record the targeted npc as the giver of whatever the gossip frame lists.
+function guide.learn_npc_id(player)
+    if safe(function() return core.quests.is_gossip_frame_shown() end) ~= true then
+        return nil
+    end
+    local id, target = guide.target_npc_id(player)
+    if not id or not target then
+        return nil
+    end
+    local d = safe(function() return player:distance_to(target) end)
+    if type(d) ~= "number" or d > LEARN_RANGE then
+        return nil
+    end
+    if guide.gives_quests(target) == false then
+        return nil
+    end
+
+    local changed = false
+    local function record(list)
+        if type(list) ~= "table" then
+            return
+        end
+        for i = 1, #list do
+            local q = list[i]
+            if type(q) == "table" and type(q.title) == "string" and q.title ~= "" then
+                if learned[q.title] ~= id then
+                    learned[q.title] = id
+                    changed = true
+                end
+            end
+        end
+    end
+    record(safe(function() return core.quests.get_gossip_active_quests() end))
+    record(safe(function() return core.quests.get_gossip_available_quests() end))
+
+    -- Only ask for a write when something actually changed: this runs on
+    -- every tick that has a gossip frame open.
+    if changed then
+        mark_dirty()
+    end
+    return id
+end
+
+local function quest_key(kind, quest_id)
+    quest_id = tonumber(quest_id)
+    if not quest_id then
+        return nil
+    end
+    if kind == "accept" then
+        return "a" .. quest_id
+    end
+    if kind == "turnin" then
+        return "t" .. quest_id
+    end
+    return nil
+end
+
+--- Remember which NPC took an accept or a turnin for a quest.
+function guide.learn_quest_npc(kind, quest_id, npc_id)
+    local key = quest_key(kind, quest_id)
+    npc_id = tonumber(npc_id)
+    if not key or not npc_id or npc_id <= 0 then
+        return
+    end
+    if by_quest[key] ~= npc_id then
+        by_quest[key] = npc_id
+        mark_dirty()
+    end
+end
+
+--- Forget a learned NPC for a quest (2.185.0): it refused the quest, stalled
+--- the goal, or is not a quest giver. Clears the quest-keyed pairing and any
+--- title pairing that points at that NPC for this quest.
+function guide.forget_quest_npc(kind, quest_id, npc_id, text)
+    local changed = false
+    local key = quest_key(kind, quest_id)
+    if key and by_quest[key] and (npc_id == nil or by_quest[key] == npc_id) then
+        by_quest[key] = nil
+        changed = true
+    end
+    local title = guide.log_title(quest_id)
+    for t, id in pairs(learned) do
+        if (npc_id == nil or id == npc_id)
+            and (t == title or (type(text) == "string" and string.find(text, t, 1, true))) then
+            learned[t] = nil
+            changed = true
+        end
+    end
+    if changed then mark_dirty() end
+    return changed
+end
+
+--- The NPC learned for an accept or turnin of a quest, or nil.
+---
+--- The quest-keyed pairing is tried first. A title learned from a gossip
+--- frame is the fallback, matched against the quest's log title and the
+--- goal's text.
+function guide.known_quest_npc(kind, quest_id, text)
+    local key = quest_key(kind, quest_id)
+    if key and by_quest[key] then
+        return by_quest[key]
+    end
+    local title = guide.log_title(quest_id)
+    if title and learned[title] then
+        return learned[title]
+    end
+    if type(text) == "string" and text ~= "" then
+        for t, id in pairs(learned) do
+            if string.find(text, t, 1, true) then
+                return id
+            end
+        end
+    end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- PERSISTENCE
+-- ----------------------------------------------------------------------------
+-- settings.lua stores one line per provider as key=value and escapes the
+-- value, so anything may be put in it. The inner format is one entry per line:
+--
+--     <npc id>=<quest title>       from a gossip frame
+--     a<quest id>=<npc id>         the NPC that took an accept
+--     t<quest id>=<npc id>         the NPC that took a turnin
+--
+-- A title line leads with its numeric id, so the first "=" is always the
+-- separator and a title containing one cannot break the parse. The quest
+-- lines lead with a letter, which an older build's parser skips.
+local ENTRY_SEP = "\n"
+
+--- Everything learned, for settings.lua to write out.
+function guide.serialise()
+    local lines = {}
+    for title, id in pairs(learned) do
+        if type(title) == "string" and title ~= "" and type(id) == "number" then
+            lines[#lines + 1] = string.format("%d=%s", id, title)
+        end
+    end
+    for key, id in pairs(by_quest) do
+        if type(key) == "string" and type(id) == "number" then
+            lines[#lines + 1] = string.format("%s=%d", key, id)
+        end
+    end
+    -- Sorted so the file does not churn between sessions that learned the
+    -- same things in a different order.
+    table.sort(lines)
+    return table.concat(lines, ENTRY_SEP)
+end
+
+--- Load what a previous session learned.
+function guide.deserialise(text)
+    learned = {}
+    by_quest = {}
+    if type(text) ~= "string" or text == "" then
+        return
+    end
+    for line in text:gmatch("[^\n]+") do
+        local qkey, qnpc = line:match("^([at]%d+)=(%d+)$")
+        if qkey then
+            local n = tonumber(qnpc)
+            if n and n > 0 then
+                by_quest[qkey] = n
+            end
+        else
+            local id, title = line:match("^(%d+)=(.+)$")
+            id = tonumber(id)
+            if id and id > 0 and type(title) == "string" and title ~= "" then
+                learned[title] = id
+            end
+        end
+    end
+end
+
+--- Forget everything. Used by the tests and on a settings reset.
+function guide.forget_npc_ids()
+    learned = {}
+    by_quest = {}
+end
+
+--- The npc id learned for a quest title, or nil.
+function guide.known_npc_id(title)
+    if type(title) ~= "string" or title == "" then
+        return nil
+    end
+    return learned[title]
+end
+
+local CENTER_DZ = 30
+
+--- The nearest NPC that can be spoken to.
+---
+--- Once the bot is standing where the guide sent it, the nearest unit it
+--- cannot attack is a quest giver, a vendor or a guard rather than a mob.
+--- Deliberately short ranged: it is a guess, and a guess is only reasonable
+--- once standing where the guide pointed.
+-- QUEST GIVERS ONLY (2.165.0). An accept / turn-in that the first NPC
+-- refused went on to "the nearest friendly unit at the waypoint" - in the
+-- 12:40 log Marryk Nurribit, Wren Darkspring and a player's Imp Minion. With
+-- `quest_only` a unit must carry the quest-giver npc flag (0x2); a client
+-- that reports no flags at all (nil) is not filtered.
+local NPC_QUESTGIVER = 0x2
+
+local function gives_quests(u)
+    local f = call(u.get_npc_flags, u)
+    if type(f) ~= "number" then return true end
+    return math.floor(f / NPC_QUESTGIVER) % 2 == 1
+end
+
+function guide.nearest_talkable(player, range, center, exclude, quest_only)
+    if not player then
+        return nil, nil
+    end
+    range = math.min(tonumber(range) or 8, MAX_RANGE)
+
+    local list = visible_objects()
+    if type(list) ~= "table" then
+        return nil, nil
+    end
+
+    local best, best_d = nil, nil
+    for i = 1, #list do
+        local u = list[i]
+        if indexable(u) and call(u.is_valid, u) == true
+            and call(u.is_unit, u) == true
+            and call(u.is_dead_or_ghost, u) ~= true
+            and call(u.is_player, u) ~= true then
+            if call(player.can_attack, player, u) == false
+                and not (exclude and exclude[call(u.get_guid, u) or ""])
+                and (not quest_only or gives_quests(u)) then
+                local d
+                if center then
+                    -- Flat (2.134.0): a waypoint's height is the terrain
+                    -- under it, which indoors is the ground outside, not the
+                    -- floor the NPC stands on. CENTER_DZ keeps a unit on a
+                    -- floor far above or below out.
+                    local pos = call(u.get_position, u)
+                    d = pos and geometry.distance_flat(center, pos) or nil
+                    if d and type(center.z) == "number" and type(pos.z) == "number"
+                        and math.abs(center.z - pos.z) > CENTER_DZ then
+                        d = nil
+                    end
+                else
+                    d = call(player.distance_to, player, u)
+                end
+                if type(d) == "number" and d <= range and (best_d == nil or d < best_d) then
+                    best, best_d = u, d
+                end
+            end
+        end
+    end
+    return best, best_d
+end
+
+-- ============================================================================
+-- FINDING THINGS IN THE BAGS
+-- ============================================================================
+
+--- The bag entry for an item this goal wants, or nil.
+---
+--- Returns the entry as core.inventory.get_items_in_bag gives it - the object
+--- and its slot - because core.input.use_item wants the object, not an id.
+-- 1.29.2 (user: "interact with items in bags at Zygor set locations"): Zygor's
+-- API sends a use goal with no item id and no target (log 20:45, step 43 "use
+-- Ironvine Seeds##24355 / Disable the Umbrafen Lake Pump Controls |q 9720/1").
+-- data/zygor_use_items.lua (tools/import_zygor_use_items.py) holds every use
+-- line of the TBC guides with its step's quest ids: the step's quests name it.
+-- 1.29.3: the rows live in questitems.lua (QI.rows)
+local function use_table()
+    local ok, qi = pcall(require, "questitems")
+    if ok and type(qi) == "table" and type(qi.rows) == "function" then return qi.rows() end
+    return {}
+end
+
+--- 1.29.3: the quest ids of the current step's goals (plus `goal`'s own) - a set.
+function guide.step_quests(goal)
+    local quests = {}
+    local gl = guide.goals()
+    for i = 1, #gl do
+        local q = tonumber(gl[i].quest_id)
+        if q and q > 0 then quests[q] = true end
+    end
+    local gq = type(goal) == "table" and tonumber(goal.quest_id) or nil
+    if gq and gq > 0 then quests[gq] = true end
+    return quests
+end
+
+--- 1.35.0: the item ids the current step names - its get / collect goals' targets
+--- and its item goals' ids - the goals before `goal` first, nearest first.
+function guide.step_item_ids(goal)
+    local gl = guide.goals()
+    local at = type(goal) == "table" and tonumber(goal.index) or 0
+    local before, after, seen = {}, {}, {}
+    for i = 1, #gl do
+        local g = gl[i]
+        local id = tonumber(g.item_id)
+        if not id and (g.action == "get" or g.action == "collect" or g.action == "goldcollect") then
+            id = tonumber(g.target_id)
+        end
+        if id and id > 0 and not seen[id] and (tonumber(g.index) or i) ~= at then
+            seen[id] = true
+            if (tonumber(g.index) or i) < at then table.insert(before, 1, id) else after[#after + 1] = id end
+        end
+    end
+    for i = 1, #after do before[#before + 1] = after[i] end
+    return before
+end
+
+--- 1.35.0: the quests the current step accepts that are not in the log yet - a set.
+function guide.step_open_accepts()
+    local out = {}
+    local gl = guide.goals()
+    for i = 1, #gl do
+        local g = gl[i]
+        local q = tonumber(g.quest_id)
+        if g.action == "accept" and q and q > 0 and g.is_complete ~= true
+            and safe(function() return core.quests.is_on_quest(q) end) ~= true then
+            out[q] = true
+        end
+    end
+    return out
+end
+
+--- The item ids Zygor's guide uses on this goal's step (the step's quest ids),
+--- the one in this use goal's place first. {} when none.
+function guide.use_item_ids(goal)
+    local out = {}
+    if type(goal) ~= "table" then return out end
+    local quests, n_use, any = {}, 0, false
+    local gl = guide.goals()
+    for i = 1, #gl do
+        local g = gl[i]
+        local q = tonumber(g.quest_id)
+        if q and q > 0 then quests[q], any = true, true end
+        if (g.action == "use" or g.action == "useany") and (tonumber(g.index) or 0) <= (tonumber(goal.index) or 0) then
+            n_use = n_use + 1
+        end
+    end
+    local gq = tonumber(goal.quest_id)
+    if gq and gq > 0 then quests[gq], any = true, true end
+    if not any then return out end
+    local rest, seen = {}, {}
+    local rows = use_table()
+    for i = 1, #rows do
+        local r = rows[i]
+        if not seen[r.item] then
+            for q in pairs(r.quests) do
+                if quests[q] then
+                    seen[r.item] = true
+                    if r.n == n_use then out[#out + 1] = r.item else rest[#rest + 1] = r.item end
+                    break
+                end
+            end
+        end
+    end
+    for i = 1, #rest do out[#out + 1] = rest[i] end
+    return out
+end
+
+local function bag_entry_of(item_id)
+    for bag = 0, 4 do
+        local items = safe(function() return core.inventory.get_items_in_bag(bag) end)
+        if type(items) == "table" then
+            for i = 1, #items do
+                local entry = items[i]
+                if type(entry) == "table" and entry.object
+                    and safe(function() return entry.object:get_item_id() end) == item_id then
+                    entry.item_id = item_id
+                    return entry
+                end
+            end
+        end
+    end
+    return nil
+end
+
+-- 1.2.159 PROFESSION BOOKS. "use Mining for Dummies##247840 / Learn Mining |skillmax"
+-- reaches the product as a use goal with no item id or name (log 2026-11-29 18:24:
+-- paused 30 s and skipped, the book in the bags). These are every item the installed
+-- Zygor Guides Forever uses in a step that also raises a skill. One is taken only
+-- when such a step is open and exactly one of them is carried; with several,
+-- Zygor's objective ids (get_objectives) must name one.
+guide.SKILL_BOOKS = {
+    247840, 247841, 247846,     -- Mining for Dummies, Wild Harvest, Pelt Collecting for Beginners
+    16072, 16083, 16084,        -- Expert Cookbook, Expert Fishing, Expert First Aid
+}
+function guide.skill_book()
+    local goals, learning = guide.goals(), false
+    for i = 1, #goals do
+        if goals[i].action == "skillmax" and goals[i].is_complete ~= true then learning = true end
+    end
+    if not learning then return nil end
+    local carried = {}
+    for _, id in ipairs(guide.SKILL_BOOKS) do
+        local entry = bag_entry_of(id)
+        if entry then carried[#carried + 1] = entry end
+    end
+    if #carried > 1 then
+        local ids = guide.zygor_objectives()
+        local named = {}
+        for _, entry in ipairs(carried) do
+            if ids and ids[entry.item_id] then named[#named + 1] = entry end
+        end
+        carried = named
+    end
+    return #carried == 1 and carried[1] or nil
+end
+
+function guide.find_bag_item(goal)
+    -- ZYGOR: a use goal's target_id is the ITEM id (shape_goal: item_id).
+    -- Bags are matched by that id first (get_item_id on a bag item), the
+    -- target name second (core.quests.get_item_info(id).name).
+    local want_id = type(goal) == "table" and tonumber(goal.item_id) or nil
+    local _, names = guide.targets(goal, true)
+    if not want_id and (names == nil or next(names) == nil) then
+        if type(goal) == "table" and (goal.action == "use" or goal.action == "useany") and not goal.sticky then
+            local book = guide.skill_book()
+            if book then return book end
+        end
+        -- A single quest starter in this step, with one open accept, is supported.
+        -- General usable items without an association are never inferred from bags.
+        if type(goal) == "table" and (goal.action == "use" or goal.action == "useany") and not goal.sticky then
+            local accepts, naccept = guide.step_open_accepts(), 0
+            for _ in pairs(accepts) do naccept = naccept + 1 end
+            if naccept == 1 then
+                local ok, bs = pcall(require, "quest/bagstart")
+                local candidate, ambiguous = nil, false
+                for _, id in ipairs(guide.step_item_ids(goal)) do
+                    local f = ok and bs.facts(id) or {}
+                    if f.quest and not f.spell and bs.has(id) then
+                        if candidate and candidate ~= id then ambiguous = true end
+                        candidate = id
+                    end
+                end
+                if candidate and not ambiguous then return bag_entry_of(candidate) end
+            end
+        end
+        -- Only an explicit, unique quest association may supply a missing item.
+        local qu = guide.quest_use_item(goal)
+        if qu then return qu end
+        -- 1.2.27 (log 03:35-08:40, step 12 "use" with no item id, 5 h paused with
+        -- "Well Water Sample Kit" in the bags): a use goal with no item id and
+        -- exactly ONE usable quest item in the bags uses that item. Two or more
+        -- stay ambiguous and are never guessed.
+        if type(goal) == "table" and (goal.action == "use" or goal.action == "useany") and not goal.sticky then
+            local okq, qi = pcall(require, "questitems")
+            local list = okq and type(qi) == "table" and type(qi.list) == "function" and qi.list() or {}
+            local only, n = nil, 0
+            for _, e in ipairs(list) do
+                if not e.buff_only then n = n + 1 only = e end
+            end
+            -- never when the bundled data already names an item for this step's
+            -- quests (that item is missing: using another one would be wrong)
+            local known = false
+            local sq = guide.step_quests(goal)
+            if okq and type(sq) == "table" and type(qi.rows) == "function" then
+                for _, row in ipairs(qi.rows() or {}) do
+                    for q in pairs(row.quests or {}) do
+                        if sq[q] then known = true end
+                    end
+                end
+            end
+            if n == 1 and only and not known then return bag_entry_of(only.item_id) end
+        end
+        return nil
+    end
+    for bag = 0, 4 do
+        local items = safe(function() return core.inventory.get_items_in_bag(bag) end)
+        if type(items) == "table" then
+            for i = 1, #items do
+                local entry = items[i]
+                if type(entry) == "table" and entry.object then
+                    local iid = safe(function() return entry.object:get_item_id() end)
+                    if type(iid) == "number" and want_id and iid == want_id then
+                        entry.item_id = iid
+                        return entry
+                    end
+                    if not want_id and type(iid) == "number" and names and next(names) ~= nil then
+                        local info = safe(function() return core.quests.get_item_info(iid) end)
+                        local iname = (type(info) == "table" and type(info.name) == "string")
+                            and info.name or nil
+                        if name_wanted(iname, names) then
+                            entry.item_id = iid
+                            return entry
+                        end
+                    end
+                end
+            end
+        end
+    end
+    return nil
+end
+
+--- Missing item IDs require a unique verified quest association. No bag cycling.
+function guide.quest_use_item(goal, only)
+    if type(goal) ~= "table" or only then return nil end
+    local ok, qi = pcall(require, "questitems")
+    if not ok or type(qi.for_quests) ~= "function" then return nil end
+    local list = qi.for_quests(guide.step_quests(goal), false) or {}
+    local chosen = nil
+    for _, e in ipairs(list) do
+        if e.item_id and e.item_id ~= guide.use_ingredient(goal) then
+            if chosen and chosen.item_id ~= e.item_id then return nil end
+            chosen = e
+        end
+    end
+    return chosen
+end
+
+--- Use a bag item by id - the documented calls only:
+---   core.input.use_item(item_id)                  no target
+---   core.input.use_item_target(item_id, target)   on a unit / object
+--- Returns true when a use was issued.
+function guide.use_bag_item(entry, target)
+    if type(entry) ~= "table" then
+        return false
+    end
+    local iid = tonumber(entry.item_id)
+    if not iid and entry.object then
+        iid = safe(function() return entry.object:get_item_id() end)
+    end
+    if type(iid) ~= "number" then
+        return false
+    end
+    if target then
+        local ok, res = pcall(function() return core.input.use_item_target(iid, target) end)
+        return ok and res ~= false
+    end
+    local ok, res = pcall(function() return core.input.use_item(iid) end)
+    return ok and res ~= false
+end
+
+    return {
+    }
+end
+
+return P

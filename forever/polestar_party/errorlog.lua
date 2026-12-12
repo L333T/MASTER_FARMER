@@ -1,1 +1,129 @@
-return(function(...)local C={"x@#%!d=>";"xfm@(MFt","xlZ\\dGgAN","xci","xk([nd","wDkHhyWLP";"xOetWpEm";"x_u%@jr8E4.LX[.","wEE8asXE=";"wuO==";"x:6(a*X4IR;","wDkbPvayV","xrLG?o*(jicTd!W","wpYI2GsR3ZUCBKglXml2PRvA=";"wnpqz/NkN";"x!8n.l";"wPzVQ";"xYg_p_";"xG]","xG5UI";"x4uo7aW0";"xI!Vp","x","wJreMY3I/CO==","x+Br<iVqL";"wWm8S";"x51[45";"wqWz0OQh9","xTL7^\"","xLZHWUc6aXo*W";"wvaF8Tv6o9d==","xT3oKU","wnjxDKO==","x9f_U\"";"w68Hp";"xrLG[efJo\'","xj_;+aOQ","wl35cTc==","xJ0?A5a0OU","xkNh,gqV";"xU\'mQ35NL9","wBE0F4O==","wjXZghJ/=","x1V$Lsc_>";"w+L05MSBOAtbguc7=";"xWa<:D0Eh","xZA=1"}for E,A in ipairs({{(337464-581702)+244239,-696643-(-696690)};{23485825%1304768,-1034372-(-1034406)};{97622+-97587;3184056967%13157260}})do while A[1997241655%(3528017733%21725444)+-727479]<A[(-638276+1024110)-385832]do C[A[(-306151-(-347773))+-41621]],C[A[(-285550+(-45627+1259702))+-928523]],A[-244666-(501255-745922)],A[60642+(365424-426064)]=C[A[373940042%(-39385+4387525)]],C[A[-275920+275921]],A[((303434+(-37821-857528))+1249102)+-657186]+(-447101-(-447102)),A[-102436+(306605654-710685)%8264663]-(-62463+62464)end end local function i(E)return C[E+(322518-((-406485-(-301496))-(-412658)))]end do local E={J=855482-(1236946-381521);Y=726567+-726545,u=(55100077180%302836786)%(13819433-(-511510));d=-396067+396083;z=(487773-93709)+-394055,Z=1034761-1034753;o=((-802306-(-1005126))-838500)-(-635739),["7"]=2685551258%15704978;["4"]=-35872+(528523+-492598),c=1151351575%5995011+-309431;M=384195288%3730051,K=230448625%1486765,l=(916616-696872)-(-733156+((795253-529017)-(549874+-1236504))),Q=-507955-(-507997),L=(-529755-(-849190+784259))+464885,C=340147034%4305658;W=(((-117382+((807600-187748)+318344))-845281)-1460419078%6161187)-(-242232),O=(-374102+-545696)-(-919798),["5"]=421658111%6293404;y=-497257-(-497282);T=881374+-881370,e=-976780+976838;["2"]=63434985%5286246,r=-793819-(-793868),B=647097-(-377426+1024516),w=399401+-399375,["3"]=-90887-(-90918);V=194730-194693,v=-542774+542801;b=-302675-(277030+-579726),P=-986537+986582;t=215957+-215916;a=-938304+(-24488-(-962847));m=752627884%6169081;H=1010056+-1010051,j=-625590+625634,["0"]=-33991+34002;I=534560+-534541,["1"]=2933708536%16389433,A=2250884453%13809107,s=259962-259899;N=(-530914+-154888)-(-685850);f=420283+-420268;U=1033709-1033708,S=275711253%10211527,p=(-245738+817504809)%6281117+-713814;G=(-757667-(-286870))+((-864057+901549)-(-433308)),["9"]=-932465+932527,["/"]=-399511-(-399551),q=134778331%(2375065-(-216825));n=1008312178%11589795,E=1177380685%(9560633-141588),R=209838+(-378479+168659);["+"]=-150259-(-150276);D=689659+-689631;x=1919334039%7739250,F=681242+-681219;["8"]=(-763363-(-244877))+518496;i=(622211-192877)-429278,h=353700601%1600455;k=563401564%8040963-534116;X=487362614%2722696,["6"]=529389677%4375121;g=29980150%228856}local A=string.sub local g=type local Z=table.insert local d=math.floor local r=table.concat local U=string.len local p=C local w={["("]=880041777%(955178186%(3920541-(-461224)));Q=3615352107%15190555,["1"]=-671460+(1333674-662201),D=934247412%5369238;Y=-977996-(-978031);n=2337271799%14791281-(249385280-(-829308))%3246302;["^"]=517859+-517853;k=24997537%193779,["&"]=(-239668+903144586)%6226930,R=136505+-136456;f=753194+-753162,l=-1017482+1017520;B=330996277%((-978122+(-762117-(-843496)))+16658468);["]"]=743534702%7149372;["9"]=184924063%(15732977-322642),Z=535887-535878,[">"]=938320+-938281;N=(578829+-1322653)+743840,G=296451-296411,["\'"]=768552516%10112532;["\\"]=262711+-262663;U=1266751014%13920340;E=456124-(-877334+1333385),["?"]=-813043-(-813099),K=-125516+(871733+-746192),O=8320+-8245,T=12050559%1506316;["4"]=181564458%4539110;["\""]=-607037+607048,[":"]=913120+(-618445+-294614);I=-994494+994539;H=66810803%377462,o=-1008737-(-1008797);["="]=392121-392098,["-"]=2507167369%14748043,["3"]=50900377%7271471;["0"]=-124375+124438;q=(-95786-801701)+897558,["<"]=1249360164%11568149,V=-757032-(-757089);S=-793488+793552,b=-12700-(-12704);P=416457-416416;["8"]=111916+-111911;g=612153+-612071;u=216002567%1572507+-569089;["#"]=-345051-(-345093),["5"]=-406387+406415,A=-780748-(-780758),["6"]=-234175+234190;X=236708096%1360391;["!"]=5356-((139098-1010009)+876198);i=-191310+191334;e=-53885+53950,s=189111+-189032;["/"]=(204940868436%(813286+961378735))%9374117,M=899593-899586;[")"]=(290771-(-161239-(-563469)))-(-111485),J=(395614+-844675)-(-449083),h=720596+-720594;L=-42019+42074;["$"]=73895+-73829,[","]=275895-275818,["2"]=(45065436575%1001738730)%6259066;p=1235882561%7871863;["%"]=964507+-964487,["["]=148823032%998812,d=720322825%3413852,t=-989189+989243;["."]=238017443%4250310;c=951566+-951565,a=-23080-(210512-233604);[";"]=-10558-(1409872698%7342422+-138253),["+"]=-826869-(-826950);["*"]=57385-((-424456-(-542058-(-759592)))-(-699338)),["`"]=713011-712964,["@"]=677709-677701;r=((212367+362297603)-(-1144536-(-226356)))%8259730;C=39963-39960;j=-472086-(-472119);_=-236304-(-236380),["7"]=550590+(-490991-59581),F=(-526782+-363312)-(-890130);m=-837549-(-1269746-(-432119));W=-592370-(-592421)}local J=string.char for o=-464856-(-464857),#p,(907559+-1458415)-(-550857)do local W=p[o]if g(W)=="string"then local g=A(W,(112711213659%578083111)%5072884,-251479+251480)if g=="w"then W=A(W,1240739502%(12140147-(-267248)))local g=U(W)local w={}local V=1044634592%11479501 local v=790090+-790090 local u=508076824%7471718 while V<=g do local r=A(W,V,V)local U=E[r]if U then v=v+U*((1714487116%11743062)^(((34829857-(-229566))%3505942-u)))u=u+(241321-241320)if u==163603323%(1382408-599617)then u=947155+-947155 local E=d(v/(143698+-78162))local A=d((v%(1052334-986798))/(-37860-(-38116)))local g=v%(145209-144953)Z(w,J(E,A,g))v=160958160%1625840 end elseif r=="="then Z(w,J(d(v/(892331+-826795))))if V>=g or A(W,V+(467859595-749895)%5369077,V+1090419279%(-907598+7033549))~="="then Z(w,J(d((v%(1026979396%(11924775-(1131084-616463))))/(37618126%1253929))))end break end V=V+(-956428-(-604305-352124))end p[o]=r(w)elseif g=="x"then W=A(W,932226+(-1175151-(-242927)))local E=U(W)local g={}local V=-4006-(-4007)while V<=E do local r=(E-V)+(752783+-752782)local U=r>=(-898218-(-75073))-(-823150)and 914262+-914257 or r local p=1078214262%4856821 local o=U>-660294-(-1632414-(-972119))for E=-185827+(790032+-604205),1952494054%(763935471%14440747),4039428803%15903263 do local g if E<U then local Z=A(W,V+E,V+E)g=w[Z]if not g then o=false break end else g=(-824082+1428007)+-603841 end p=p*(-224533-(-933274-(-511058+(398294+-595892))))+g end if o then local E=d(p/((((-784938+-21148)+1719563)+(-197571+(-388004+16741143)))-291829))%((3649789607-(-296537))%14258148)local A=d(p/(293523+-227987))%(568644+-568388)local r=d(p/(-903176-(-903432)))%(957462-(379705-(-577501)))local w=p%(-1012882+(1858346-845208))if U==(355846+-1348496)+992655 then Z(g,J(E,A,r,w))elseif U==825193659%(5962903-192318)then Z(g,J(E,A,r))elseif U==(-34747-(774832+-1017388))-207806 then Z(g,J(E,A))elseif U==812839-812837 then Z(g,J(E))end end V=V+U end p[o]=r(g)end end end end local u,v do local E={}local A=1367713349%5537301 local g=math[i(-971089+(1067532-((4408-812020)-(-918864))))]local Z=544918+-544918 local d=math[i(311944+(878958+-1205715))]local r=table[i(-862036-(-847233))]local U={}local p=string[i(1041959+-1056789)]for A=-948638-(-948639),609548+(50739+-660031),-187583+187584 do E[A]=A end repeat local A=g(683349493%13945908,#E)local Z=r(E,A)U[Z]=p(Z-(-821384+821385))until#E==-669989+669989 local w={}local function J()if#w==4976188%(((3369528297-687259)-104426)%16426793)then Z=((Z*(902228614%(8747298-469973))+((-219544+((-936793+16375614939308)-(-638105)))-(-946711))))%(682932+35184371405900)repeat A=(A*(1450644219%9801650))%(911746-911489)until A~=(-834349-(-583062+75789))-(-327077)local E=A%(1129334324%(9368450-476054))local g=(-649605-(-649618))-((A-E))/(652692432%3263462)local r=(d(Z/(-929642+929644)^g)%(154702209212%4297367462-(-619254)))/(351577172%6893670)^E local U=d((r%(1538650681%12822089))*(305453740036%4302268182))+d(r)local p=U%(990105+-924569)local J=((U-p))/(880895286%3523319)w={p%(-734276+734532),((p-p%(-809311+2226990167%12367670)))/(698598+-698342);J%(-787562+787818),((J-J%(-49443+49699)))/(3247310168%15537368)}end local E=#w local g=w[E]w[E]=nil return g end local o={}u=setmetatable({},{[i(-224175-(-209349))]=o,[i(-463150+448348)]=nil})function v(E,g)local d=o if(d[g])then return g else w={}local r=U Z=g%(654513+((35184372336676-458231)-444126))A=g%((941125015%5056816+-203858)-(466952-113826))+(619602-(1259934253-(-822927))%7412574)local p=#E d[g]=i(12464+-27303)local o=-634606-(-634651)local W=i(-531893-(-517054))for A=(823766+(-1451765-(-611324)))-(-16676),p,(77970648%(-286663+1837568)+259516285)%1428251 do o=(((string[i(((-1171665-(-1029994))-298398)+425236)](E,A)+J())+o))%(-1039148-(-1039404))W=W..r[o+14398766%2879753]end d[g]=W end return g end end local E=require(u[v(i(-728408-((394191+188459)+((771697+-1685433)-382504))),306312+18877589922582)])local A={}local g={}local Z,d,r=false,{},-898685+(477533-(306325+-727477))local U,p,w=nil,-292013+292013,229757+-229757 local J=nil local o=62448-62446 local W=nil local function V(E,...)local A,g=pcall(string[u[v(i(-562712-(-547865)),(424994+1970000490313)-112335)]],E,...)return A and g or tostring(E)end function A.start(A,g)E[u[v(i(1029991-1044813),-844128+7142442704573)]]({[u[v(i(206881+-221702),(-18945+-115318)+8868456837688)]]=type(g)==u[v(i(1028380-1043214),1863667482610-(1028569-775210))]and g or u[v(i((345373-(-84006))-1280405427%7314064),1524687301291-(399789+-474639))];[u[v(i((-188338-(-484090))-310590),4052663389095-(-283174))]]=A})end function A.set_context(A)E[u[v(i(-558913+544106),24080373399040-(-588978+-32816))]](A)end function A.set_env(A)E[u[v(i(901862-(886237+30448)),(-12396+886967)+2195279556377)]](A)end function A.set_beat_extra(E)J=E end function A.set_mem_extra(A)W=A E[u[v(i(-1008116-(-993284)),-624995+17990928342982)]](A and function()local E,g=pcall(A)return E and{[u[v(i(-121130+(-502429-(-608714))),18937777384220-(-301768))]]=g}or nil end or nil)end function A.error(A,g,Z)E[u[v(i((356244+-789242)-(-418157)),27249978417920-(-903651-(-578142)))]](A,g,Z)end function A.warn(A,...)E[u[v(i((1661704-844746)+-831778),2145631524%9088992+(((982636+32474482347343)-990750)-287863))]](u[v(i(181341+-196156),502655+23721978370302)],V(A,...))end function A.info(A,...)E[u[v(i(-924883-(-910077)),24373144561459-24326)]](u[v(i(-130359-(-115517)),-151622+26014019856930)],u[v(i(((-304769+-1042388)-(-589744))-(-742578)),284549+10194501307403)],V(A,...))end function A.trail(A,Z,...)local d=V(Z,...)A=tostring(A)if g[A]==d then return end g[A]=d local r=d:match(u[v(i(-138256-(-123439)),(633935+-864298)+15180232712959)])r=((r and#r<=-889631+889649))and r:lower()or u[v(i(802677+-817496),900159+23944840775355)]E[u[v(i(516225+-531033),16542913909657-211999)]](A,r,d)end function A.guard(A,g,...)return E[u[v(i(-897981+883156),-822102+32364650921832)]](A,g,...)end function A.arm(E) end function A.arm_light(E,A) end function A.frame() end function A.spike_begin(E) end function A.spike_end() end function A.probe(A)A=tostring(A)if A==u[v(i(669461-684266),-332763+17626599511740)]then return end E[u[v(i(295317+(83520+-393651)),-304780+23748158298059)]](A)if Z and r<(-311332+-671306)+982686 then r=r+(-923798+923799)d[r]=(A:gsub(u[v(i(-679772-((-963511-38375)-(-336950))),(-390860-11137)+(-200596+10393229380677))],u[v(i(438365+-453204),(-875208+1300102)+5387720971069)]))end end function A.tick_begin()Z=true r=905310+-905310 end function A.tick_end()if not Z then return end Z=false if not E[u[v(i(-599478+584647),25403664869646-((489722-390781)+268444))]]()then return end local A=u[v(i((522486-973308)-(-435983)),(794815+((1581147504130-109537)-670634))-440602)]if type(J)==u[v(i(-361696+346892),33080539204028-430310)]then local E,g=pcall(J)if E and type(g)==u[v(i(467702-482518),74972+(701334+2156123559953))]then A=g end end local g=table[u[v(i(-962283+947471),-851473+359284233671)]](d,u[v(i(-218702-(((-317148-(-979381))+(-1981762-(-190043)))-((-1472589-3526)-(-550520)))),37285+22382845842612)],2922702976%12989791,r)..(u[v(i(-706153+691326),684000+16328634381469)]..A)local W=406930-406930 pcall(function()W=core[u[v(i(133492+-148302),-204747+(32073659460664-(-228077+-689264)))]]()end)if g==U and(W-p)<o then w=w+(-519011-(-519012))return end local V=w U,p,w=g,W,607902-607902 E[u[v(i((((-421861-(482432+-80373))+626213)-634209)+817079),-629978+25633281005644)]](u[v(i(-372272-(66561-424005)),-963518+8329768222556)],V>2447955200%12239776 and(g..(u[v(i((156461872342%1819500486-(-26226))%((10566368-118018)-(-551811))+-345694),917818+18091905540967)]..((V+(-919827+3872441876%15610976))..u[v(i(-129977-(-830536-(-715402))),31036733673250-509064)])))or g)end function A.tick(A)E[u[v(i((292049+549704)-856577),-651598+11402050935526)]](A)end function A.path()return E[u[v(i(513-15359),5384712915807-(-434475-(-269397)))]]()end function A.stop(A)E[u[v(i(350144+(419641-(-142510-(-927139)))),4914775052228-(-905838))]](A)end function A.mark(A)E[u[v(i(442252+-457081),715872+11163571841322)]](A)end return A end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- errorlog: the call surface every module already uses, now writing the
+-- JSON-Lines action log (actlog.lua) instead of a text file
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- Replaced in 1.75.0 (user: "replace all of the logging options with a new
+-- logging method that records actions in a format that can be fed into Claude").
+-- The old text log, its three recorders (full, light, crash capture), the heartbeat
+-- and the memory/CPU lines are gone; the ~120 call sites keep working because
+-- they still call errorlog.trail / info / warn / error / guard / probe ... and
+-- those now record structured events:
+--
+--   errorlog.trail(tag, fmt, ...)  -> event cat=<tag> ev=trail   (only when the
+--                                     text changed since the last one of that tag)
+--   errorlog.info / warn           -> cat=log ev=info / warn
+--   errorlog.error / guard         -> cat=error ev=lua_error with traceback, the
+--                                     context snapshot and the last stages
+--   errorlog.probe(tag)            -> the stage ring buffer (every error carries
+--                                     the last ones)
+--   errorlog.arm / arm_light       -> nothing (the ring buffer replaces the recorders)
+--   errorlog.tick_begin / end      -> one "beat" detail entry per bot tick
+--
+-- 0.1.48 (one "Debug Logging" switch): probe tags still fill the stage ring; tick_end puts the tick's stage
+-- trail (with status / hp / target) into actlog's DETAIL ring instead of a verbose "beat" event, so it is
+-- written only with an incident. Identical beats in a row are counted, not repeated.
+--
+-- NOTHING HERE MAY THROW: it runs inside the error path.
+-- ============================================================================
+
+local actlog = require("actlog")
+
+local errorlog = {}
+
+local last_trail = {}
+local beat_on, beat_tags, beat_n = false, {}, 0
+local beat_last_body, beat_last_t, beat_same = nil, 0, 0
+local beat_extra = nil
+local BEAT_SAME = 2.0
+local mem_extra = nil
+
+local function fmt(f, ...)
+    local ok, text = pcall(string.format, f, ...)
+    return ok and text or tostring(f)
+end
+
+--- 0.1.68 (B5): `name` = version.lua's product name (Party's debug logs said "Polestar Questing" in their header).
+function errorlog.start(version, name)
+    actlog.start({ product = type(name) == "string" and name or "Polestar Questing", version = version })
+end
+
+function errorlog.set_context(fn) actlog.set_context(fn) end
+function errorlog.set_env(fn) actlog.set_env(fn) end
+function errorlog.set_beat_extra(fn) beat_extra = fn end
+function errorlog.set_mem_extra(fn) mem_extra = fn actlog.set_extra(fn and function()
+    local ok, s = pcall(fn)
+    return ok and { mem = s } or nil
+end or nil) end
+
+function errorlog.error(where, err, tb) actlog.error(where, err, tb) end
+function errorlog.warn(f, ...) actlog.warn("log", fmt(f, ...)) end
+function errorlog.info(f, ...) actlog.event("log", "info", fmt(f, ...)) end
+
+--- A breadcrumb. Written only when it differs from the previous one with the same tag.
+function errorlog.trail(tag, f, ...)
+    local text = fmt(f, ...)
+    tag = tostring(tag)
+    if last_trail[tag] == text then return end
+    last_trail[tag] = text
+    -- ev = the first word of the text ("queued", "looting", "engage", "move_to", "arrived" ...), so a log can be
+    -- filtered by what happened; "trail" when the text does not start with a word
+    local ev = text:match("^(%a[%w_]*)")
+    ev = (ev and #ev <= 18) and ev:lower() or "trail"
+    actlog.event(tag, ev, text)
+end
+
+function errorlog.guard(where, fn, ...) return actlog.guard(where, fn, ...) end
+
+-- Recorders: replaced by the stage ring buffer every error event carries.
+function errorlog.arm(why) end
+function errorlog.arm_light(seconds, why) end
+function errorlog.frame() end
+function errorlog.spike_begin(group) end
+function errorlog.spike_end() end
+
+function errorlog.probe(tag)
+    tag = tostring(tag)
+    if tag == "-" then return end
+    actlog.stage(tag)
+    if beat_on and beat_n < 48 then
+        beat_n = beat_n + 1
+        beat_tags[beat_n] = (tag:gsub("^u:", ""))
+    end
+end
+
+function errorlog.tick_begin()
+    beat_on = true
+    beat_n = 0
+end
+
+function errorlog.tick_end()
+    if not beat_on then return end
+    beat_on = false
+    if not actlog.enabled() then return end
+    local extra = ""
+    if type(beat_extra) == "function" then
+        local ok, s = pcall(beat_extra)
+        if ok and type(s) == "string" then extra = s end
+    end
+    local body = table.concat(beat_tags, ">", 1, beat_n) .. " | " .. extra
+    local now = 0
+    pcall(function() now = core.time() end)
+    if body == beat_last_body and (now - beat_last_t) < BEAT_SAME then
+        beat_same = beat_same + 1
+        return
+    end
+    local same = beat_same
+    beat_last_body, beat_last_t, beat_same = body, now, 0
+    actlog.detail("beat", same > 0 and (body .. " (x" .. (same + 1) .. ")") or body)
+end
+
+function errorlog.tick(now) actlog.tick(now) end
+function errorlog.path() return actlog.path() end
+function errorlog.stop(why) actlog.stop(why) end
+function errorlog.mark(note) actlog.mark(note) end
+
+return errorlog

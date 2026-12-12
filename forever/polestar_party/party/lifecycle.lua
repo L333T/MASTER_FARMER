@@ -1,1 +1,129 @@
-return(function(...)local E={"k:=-dE2<C";"0u013YOmpop15svO=","0q7Wrry4F6N1lr0+k","kr`+ke5K(I[_+7q4Yd\\?.k=8_","0NFmrizZ=","k\"\\\'Fgs[X";"k\'6hT1";"0xp/9","kQX0*tM?a&SSU?`n1P:U0J!\\/8";"kD=(CT=`Y1TI9%5O4RrJH\"Nf\'s","0Qgr4+NrTKD2u7x==","k1c1>s3FN";"0l7Ryau2=","kCN%%1rJ";"k);K,jm?n(";"kh?cL=","0YH8loL/4CC==";"k2nJGqc8)7]e=-Q!P@(sDM1r/q";"0b0LEOiD=","0rL4qqNvlHl==","ku.\\J,`^>","ka;l$&)mo";"kr2h`cmH";"k[c\"NT_)<idiU%&";"0da8ENdeS7w9biw2=";"kAumN\"";"0gNWWqrrH";"0KV5lvubF","0+dr3WoHdqWcdh4KX";"0fbw+wzYv6IzCvC==";"k,me:\'Q9d>#?i)q";"0B3JohxBUbJn7Ol==";"0gF9cNw8E","kL,1L\"@.T.o";"k";"0gFMEizNt","0tlCSi9f=";"0x4vWU1qT","k+%,F:+R","kSMcImVJh";"0amXJY0HG6CmjY1bJ";"0b/3Kw86=","kPb)$O4%-2D";"068hDkdVNhr/eOMwSLR6c30r59S/v";"kGI+Q0","0ahWbcXU=","k@=f^*4aLXnKp3pL";"07b1FBDIc1JMbkEinGZs9kfVKoR6=","kMfi)>a;M2bHOtdp","0K+Anax==";"k3=t\'UUe","0AgPlnAubl4FvLRZXJqElRBMar/nb";"k]UmU@&N";"0ORPi2ZIpDbZ=";"k_q5!Z";"0YOjsMJxWJFP=";"k6-N><)rm";"k\'t,rN/#";"05wkYKN2P","0AhSSgx==","0KAHYgaNTZsz5RCC=","08njY7AI=";"kur2r#jr?","kcXm1:%([","kdBleNX!7-B]:Xb";"0LLT8ty10";"kjF\'!L0,*","k$1-VTu0ne$43<Z";"kgL+GYPN[C&/0oZq";"0Vz2h6ll=","0A/tVND==";"kT(T9#&N","kk(mVfrq";"k6.*QXR?`"}for G,Y in ipairs({{-260665+260666;((571387+-846410)+1134119)+((-1135233-(-451746))+-175535)};{-631517+631518,377866691%12189247};{(2303218248%18949981)%163024,(839969116-(-814230))%7713608}})do while Y[543057+-543056]<Y[-446045-(-423482-(-958593+(1890251-909093)))]do E[Y[(-281365+3040658)%1074985-609322]],E[Y[533494852%6276410]],Y[111064724%15866389],Y[475876-475874]=E[Y[(317814-16787)+-301025]],E[Y[956261-956260]],Y[458293051%(937128+9247162)]+(571231-571230),Y[254565938%(246692-(-931854))]-((-752086-140238)-(-892325))end end local function O(G)return E[G-124008006%3024231]end do local G={k=730450+-730390;U=(429228+(-286403+-887060))-(-744247);m=570172372%3541443;X=-181753-(58118+-239878),["+"]=55322-55309,S=200745-200712;R=43499745%414283,g=-653943-(-653971);j=-766548-(-766562),s=106821054%((-819634+2343103)-(112297-257906)),p=-979202+979211;["8"]=155561-155500;["1"]=-663605+663646,["4"]=(-84072-(-570430))-486339;K=891980+(-861543-30394);["5"]=937265376%((1133122-945529)+1235161185%9772430),H=208376+-208318,B=942319-942301;n=(-889295+664580757)%3421090;O=1241384413%12797777;["9"]=-880871-(-880876),t=290038+-290001;u=-306782-((-1812075-(-142846-864042))+498404),i=-585495+(((43977+99973)-(-463870))-22298),A=-232393+(666126-433709);F=541464080%2275059,q=-132484-(-717361-(262386-(((3484870899-(-500420))%((2201720781-(-584976))%19503092)-714545)-(560725+-885081)))),W=920948-920889;l=341450965%7940719,r=62729+-62682,D=251105496%1575065-1961987937%(4415682768%20748938),N=-194632+194657;a=-707994-(-708047),f=38889801%7777953;V=((-306248-185819)-(283755-16998))-(-758876),h=3325928636%16625228-882982,x=681758258%14820831;G=(547829+615433413)%3294017;["2"]=(((295909+(375484+131111251080))%(49393959699%796941788)-(((1384966-837393)+((-700059+927793)+-971596))+270928577)%16860433)-(-31554))%7356348-653078,I=543351+-543347,T=-955618-(-955629);["6"]=261285776%10886905,C=-579207-((((60359-(-301042))-399856)-207917)-332835),b=-622941-(-622975);["/"]=(34305822256%201882343)%((-765965+1335804)-(-681536));y=-971109+971159,["7"]=787439+-787410,P=964595+-964555,J=(-335216-(-1033483))+(-1048535+350303),d=2571177797%12302286,["0"]=398647999%3657321;w=-820661-(-820667),Z=-234903-(-234911);z=(-193848-701031)-(-894934),["3"]=948325+-948268,L=-572730+572733,v=602157+((-1284248-353953)-(-1036095)),e=289755+-289738;o=(-1043832-(-885200))-(-158658);Q=-782831-(-1059153-(-276291));E=(663372-873563)+494680702%10091234,M=806051-(-55951-(-861981)),Y=(-11691-(-671550-(-742035)))+82198,c=-192597+192643}local Y=type local R=E local V=string.sub local F={["2"]=1294233644%15049228;g=173520-173470;["7"]=1015772+(-878060+-137649),["1"]=248550453%(-519386+4121566),p=-691997-(-70622+-621434);["^"]=-250808-(-250821),i=-513300+513338;["%"]=97136449%2258987;[","]=-266115-(-266159);D=((12897377724780%85982576507)%3439472014)%(13947091-(-389716));W=177920630%(4213650686%16624170),["$"]=(((-70778-362142)-311727)-(-535339-(-778235)))-(-987620),Q=190112+-190106,["="]=116345677%2154549,["<"]=(17420+((22364+-685026)+400001))-(13962+((-1075965-((798600+(-1795848-1563208732%8635882))-(-1027722)))-(-200757-(1322898-790525))));["\'"]=1710355459%(990141+8305269);L=-383363+383368,j=(167929935074%1584257190)%13410549-485277;K=(104839260832%881082130)%16760951,n=(406432-(-533881))+(520240752%3188916+(-1199178-188519)),["-"]=15851-15780,["/"]=581298-581224;["*"]=-99354-(396667-496025),[">"]=846639526%(4880457146%25353233);h=((-1586009-(-540787))+559163)+486066;["("]=(1720503766-598642)%(9360118-(-194910));P=(-795284+3416868146)%14174576,["`"]=-501726-(-501751),["0"]=-109950-(-110012),u=1008512+-1008446;[";"]=292193753%1184481+-811372,J=(2782845444%11691532+187679)-448438,o=120083641%1154650,H=481852+-481813,[":"]=186271+(-44146-(-381541-(-523629)));G=-95999-(-96019);["\\"]=782483787%7747364,["+"]=32142177%289569,_=-386123-(-386184),["\""]=430765366%(11878521-849033)+-615256,a=377375+-377311,["9"]=(-441812+394274)+47610,["?"]=(318872+855494277)%5063983;["]"]=-37176-(-37255);Y=295102+-295044,S=659347833%6339883;N=(329209+-144617)-184535,f=-636300+636342,["6"]=-544412-(-544438),d=(-184550+-412717)-(-85959+(355606-(982148+-115205)));q=660662+-660648;["!"]=2147002294%10175366,Z=(406215+-446096)+39896,k=-1037716-(-1037797),s=389642+-389569,["8"]=998853+-998804;V=(48643915057%1158254622)%11440352;X=603851488%7275319;C=575303-575291,[")"]=-49097+49127,t=464836-464826,B=-752583+752635,["5"]=-681525+(-702955+1384482),l=591090+-591037;E=(141189430-(-1043120))%(1440460-837780);e=-594684+594738,m=-64582+(920224-855610),["#"]=642247+-642172,b=(702341-(774084-(-131475)))-(-203301);O=-1013608-((691492-113892)+-1591284);R=-615587+615614,["&"]=(345102355099%(1725248278-(-279726)))%(7362753-(-257965));T=-187058-(-187067);A=(-542028-(881321-383964))-(-1039406),r=-911464+(-130429-(-1041960)),M=(92353-(-717041+(540669+-72887)))+-341565,I=541069316%8869988;["["]=96103+(((282375+388012)+-1092797)+326358),["4"]=-348873+348907;c=245789997%1280156;F=-408980-(-664199+255195),["@"]=104484-104441;U=172778+(584395-757173),["3"]=-375049-(-375066);["."]=-101260-(-101340)}local r=string.len local H=string.char local O=table.insert local C=table.concat local x=math.floor for E=-584585+584586,#R,-237497+237498 do local e=R[E]if Y(e)=="string"then local Y=V(e,(624984+((-2444585-(-724232))-(-908670)))-(-186700),46387750%194091)if Y=="0"then e=V(e,785900+-785898)local Y=r(e)local F={}local a=472191341%(-287502+16569962)local m=664102+-664102 local U=2109144338%16470055-977298 while a<=Y do local R=V(e,a,a)local r=G[R]if r then m=m+r*(((386427-(-465017+2495781854)%10396452)-702907239%11909987)^(((-663536+663539)-U)))U=U+(584928614-(-977951))%8616273 if U==((140743+((((467697+-1143373)+-270297)-(-178554))+110687))-76843)-(-592836)then U=1550885876%9342686 local G=x(m/(12838282%125223))local Y=x((m%(207115016%5176237))/(831187+-830931))local R=m%(19808051%(1297380-731443))O(F,H(G,Y,R))m=-816155+816155 end elseif R=="="then O(F,H(x(m/(288828+-223292))))if a>=Y or V(e,a+(61619-61618),a+(385121-385120))~="="then O(F,H(x((m%(((563338+(-112734-620426785%(968930361%17248846)))+-945995)+1025817))/(304847580%8022298))))end break end a=a+(621440+-621439)end R[E]=C(F)elseif Y=="k"then e=V(e,127846-(998246+-870402))local G=r(e)local Y={}local a=(-295043+-708760)+1003804 while a<=G do local R=(G-a)+(-986930-((-2714-(1090906-386520))+-279831))local r=R>=752468+(-1092354-(-339891))and 507942549%3790616 or R local E=1874016774%10075359 local C=r>279311485%(1744835-427328)for G=99095+-99095,2088681066%9120878,383877469%((2831956-(-475460))-(-200725-(-227137)))do local Y if G<r then local R=V(e,a+G,a+G)Y=F[R]if not Y then C=false break end else Y=1157539236%7516488 end E=E*(246660-246575)+Y end if C then local G=x(E/(16788699-11483))%(441044064%5803208)local R=x(E/((((-126651-(-382117))-990741)+1407859)-607048))%(40984+-40728)local V=x(E/(-18662+3037912294%13562024))%(-231763+232019)local F=E%(325788+-325532)if r==163490+-163485 then O(Y,H(G,R,V,F))elseif r==1874638025%16589717 then O(Y,H(G,R,V))elseif r==1938178299%9500874 then O(Y,H(G,R))elseif r==906136974%(983813+7564649)then O(Y,H(G))end end a=a+r end R[E]=C(Y)end end end end local r,H do local G=string[O(516571-502016)]local Y=table[O(-927578-(-942183))]local R=103674384%3839792 local V={}local F=math[O(-817943+832545)]local E=2217685885%10924561 local C=math[O((791939833-((-1044217+596252)+117807))%3981183)]local x={}for G=134719+-134718,-964083-(-964339),1600552355%13564003 do V[G]=G end repeat local R=F(742647-742646,#V)local r=Y(V,R)x[r]=G(r-(987937+-987936))until#V==111568584%15854283-588603 local e={}local function a()if#e==-888818+888818 then R=((R*((90164+704562)+-794577)+2.0817405213334e+14%34695676308405))%(289780+(35184370774112-((552359+-1277813)+(31183-(296483-(-34186))))))repeat E=(E*(-292674+292866))%(-368202-(-368459))until E~=-252102-(-252103)local G=E%(429564+-429532)local Y=(-670957-(-670970))-((E-G))/(1684257362%8020273)local V=(C(R/((-898994-(-752949))+146047)^Y)%(-785997+4295753293))/(1106122906%((-898335+74120)+5284388))^G local F=C((V%((124407212119%3888004393)%15832963))*(-196603+4295163899))+C(V)local r=F%(166659908%2687006)local H=((F-r))/(389319-323783)e={r%(-312872-(-313128));((r-r%(73002639%525197)))/((-604133-(-598788))+5601);H%(939227-938971);((H-H%(-591047-(-591303))))/(789990+-789734)}end local G=#e local Y=e[G]e[G]=nil return Y end local m={}H=setmetatable({},{[O(583461-568877)]=m,[O(831186+-816592)]=nil})function r(G,Y)local V=m if(V[Y])then return Y else e={}local F=x R=Y%(35184371833913-(-254919))E=Y%(442796-442541)+(2311750192%14631285-109823384%2287838)local r=#G V[Y]=O(745687257%7532047)local H=(19285951384%2411269717)%13447281 local C=O(1177736541%9896823)for Y=619464-619463,r,(458213+-1264286)+806074 do H=(((string[O(((160520-1031577)-(-626400))-(-259223))](G,Y)+a())+H))%(541115+-540859)C=C..F[H+(945320+(((-717098-(-160056))+1261913)+-1650190))]end V[Y]=C end return Y end end local G={}G[H[r(O(-634957-(-835023+185514)),33555201139086%932089339538)]]={H[r(O((121027664731%984080464)%6508950),-802933+24639741452918)];H[r(O(-549242+563840),24355624827521-1025911)];H[r(O(-835315+849916),-693414+10959909145799)];H[r(O(613576749%14964931),13293343262078-712086)];H[r(O(-390419+404958),-166770+28503841039741)];H[r(O(675397-(-88947-(-749773))),30052868772775-422973)],H[r(O(713569+-699025),-349969+(1064899420%7600667+25991373332143))],H[r(O(-579563+594127),587943+(-793812+8408140616545))];H[r(O(-362675+377218),2356728930681-(59650-(-881217)))]}local Y local function R()return{[H[r(O(117234167%7814639),22020193782337-(-20752))]]=H[r(O(455465+-440880),-598940+33153590835055)];[H[r(O(-219355-(-233924)),(696297-(-78597))+27494305303669)]]=false;[H[r(O(-589767+604374),18220601703371-(-816677+556644))]]=false,[H[r(O((-757021+71611)+(1728788-1028828)),7742051863874-(-934778))]]=false,[H[r(O(((-791595+93631656437)%((19894464583848%108122162878)%1010396002))%7501207),-583250+14717849085808)]]=false}end Y=R()local function V()local G=package[H[r(O(-115947-(203659+-334165)),24323167123216-(669160078%3326238+-255008))]][H[r(O(486585+-472047),((-810251+344961)-(-208564))+18748935416412)]]if type(G)~=H[r(O(-544460+559008),(313614-899589695%4632463)+14290433176303)]then local Y,R=pcall(require,H[r(O(1929599297%(14948213-(519652-79595))),20170839546658-(-824038+(264273-42832)))])G=Y and R or nil end return type(G)==H[r(O(1521061506%16181350),18746472842931-758755)]and(type(G[H[r(O(-712171+726770),20678532997548-255572)]])==H[r(O(-165025+955938320%13851576),-722412+22776145727720)]and G[H[r(O(745229+-730649),(27017731563507-(87369+-903418))-(-275062))]]()==-862905+862906)end local F={}for G,Y in ipairs(G[H[r(O(-367607-(-382197)),785344+7396791945812)]])do F[Y]=true end function G.handle(G,R)if not F[G]or not V()then return false end R=type(R)==H[r(O(471118403%5176965),529116+629668439776)]and R or{}if G==H[r(O(416075032%(85167+13783516)),-630920+(-535065+13951152885524))]or G==H[r(O(901632+-887045),33386401761235-112536)]then local V=require(H[r(O(135851-121315),22374084659027-(-676917))])local F=V[H[r(O(95636675%919443),(20246884771928-(-234311))-36782)]](G,R)if F then Y[H[r(O(-320573+335136),15716337737809-519083)]]=true end return F==true elseif G==H[r(O(518236+(-463723+(-739158+699224))),-802074+28831715587869)]then Y[H[r(O(-130032+144590),-478770+15646922107669)]]=true elseif G==H[r(O(-924195-(-938742)),11419597654576-(-607486))]then Y[H[r(O(60613650%459084),-608536+(95753+11785427882646))]]=false Y[H[r(O(1429470145%(17497659-876083)),27525493926834-1001858)]]=true elseif G==H[r(O(893078%(387906970%8600633)),(127512+585737)+31440575143166)]then Y[H[r(O(-383996-(-398572)),27597579722396-241089)]]=true elseif G==H[r(O(392276109%4407433),24325729408592-683700)]then Y[H[r(O(((207473+-983070)+1309221104%(6342228256%26139148))+-630152),(21575170735531-(-81655))-(375637-(-41002)))]]=false end return true end function G.tick(G)if Y[H[r(O((-384901-284260)+683757),-793240+20467433791506)]]then Y[H[r(O(669443910%3432971),813993+11340783392119)]]=H[r(O((-307358+441779547)%10767259),-678965+30502448790697)]end return Y[H[r(O(-170123+184664),997604+(19888261600177-484831))]]end function G.observe(G,R)if Y[H[r(O(-136742+151303),10473917638924-639390)]]then Y[H[r(O((-1539302-(-624449))+929390),720159+1928820770782)]]=H[r(O(-488132+502713),(-637053-(-2147))+25611696319430)]return Y[H[r(O(47832-33224),23029383247458-856251)]]end local V=325238+-325238 for G,Y in ipairs(type(G)==H[r(O((-1438255-(-444268))-(639939+-1648479)),10371034949476-(645786+-124724))]and G or{})do if type(Y)==H[r(O(1219564298%(7830649-527956)),(7616447224685-(-350790))-405441)]and(Y[H[r(O(928678+-914101),((-264919+-696975)+1577752)+((1169088-138656)+23412877206899))]]and not Y[H[r(O(-626676+641265),29246803240469-(-367875))]])then V=V+((-1009319+621968)+387352)end end local F=Y[H[r(O(3318730108%14366734),12146857067395-211083)]]Y[H[r(O(-1037039+1051630),((723468+-413086)+4808981972436)-134282)]]=false if V==1001726-1001726 then Y[H[r(O(3781730488%(16266948-704331)),((-505618+985863)-(-295230))+12044216139531)]]=H[r(O(-700557+715097),(30310058055241-508267)-((2794737552%14256899+-272082)-462559))]elseif F or Y[H[r(O(4847981%4833436),266849+(10825310716441-457959409%(-1027897+8295086)))]]then Y[H[r(O(3153658017%14016193),3579315369810-(-842603+((-38338+-131457)-(-414545))))]]=H[r(O((-262470+-89875)-(-366931)),713614700%4630955+(999917+20718203085907))]else Y[H[r(O(1301343890%11619012),-738139+(619335+673856894301))]]=H[r(O(615394+-600819),(2313865441938-646830)-(510972+(-96309-(-297216))))]end return Y[H[r(O(571425-556842),32096807146183-(-1015873))]]end function G.state()return Y[H[r(O(475084+-460516),30706626895683-795358)]]end function G.paused()return Y[H[r(O(409937425%4182886),1.5051657788976e+14%8853916366786)]]==true end function G.take_quest_event()local G=Y[H[r(O(-557050-(-571610)),998879+31987719149090)]]Y[H[r(O(-282606-(877880+-1175042)),21656678390887-716608)]]=false return G==true end function G.reset()Y=R()end return G end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- lifecycle: the party's own state and the group events (required as "party/lifecycle")
+-- ============================================================================
+-- Event handlers only QUEUE (events.lua forwards the events below, one dispatch-table entry each, no second callback). The
+-- update tick (party.lua) reads the result through lifecycle.tick and lifecycle.observe.
+--
+-- Follow-up F (2026-12-05, user: "Simplify the Party logic. The party invite and leader will be set before the Polestar Group
+-- plugin is ran, and will remain the leader."): the group is formed in the game before Start, so the invite flow (accepting /
+-- declining PARTY_INVITE_REQUEST, sending invites, the party_invites list, the DISCOVER state) and the FORM pause (the member
+-- set had to be unchanged for ROSTER_STABLE seconds before the leader election was trusted) are gone.
+--
+--   lifecycle.EVENTS                 the event names events.lua forwards here
+--   lifecycle.handle(event, args)    -> boolean   queues; true when the event was taken. Never calls the game. With the party
+--                                       mode Off (settings.party_mode() ~= 1) nothing is taken: the product is exactly solo.
+--       GROUP_ROSTER_UPDATE, GROUP_JOINED, GROUP_LEFT   the roster changed (party.lua re-reads it, and the leader, every tick)
+--       PLAYER_LEAVING_WORLD          a loading screen begins: PAUSED, the roster is not read (an empty read would end the party)
+--       PLAYER_ENTERING_WORLD         the loading screen is over: the roster is read again (RECOVER for that tick)
+--       PLAYER_DEAD / PLAYER_ALIVE    RECOVER while dead
+--       QUEST_DETAIL, QUEST_ACCEPT_CONFIRM   forwarded to party/quests.on_event (which only queues)
+--   lifecycle.tick(now)              -> state     PAUSED during a loading screen
+--   lifecycle.observe(members, now)  -> state     the roster as party/roster read it this tick (self first)
+--   lifecycle.state()                -> "INIT"|"SOLO"|"ACTIVE"|"RECOVER"|"PAUSED"
+--   lifecycle.paused()               -> boolean
+--   lifecycle.take_quest_event()     -> boolean   a quest offer was queued since the last call (party.lua then ticks quests at once)
+--   lifecycle.reset()
+--
+-- States:
+--   INIT      nothing seen yet
+--   SOLO      no other member
+--   ACTIVE    other members: party/plan runs
+--   RECOVER   the tick right after a loading screen, and while the player is dead: party/plan runs (it knows "recover")
+--   PAUSED    between PLAYER_LEAVING_WORLD and PLAYER_ENTERING_WORLD
+-- An empty party read is held by party/roster for EMPTY_READ_GRACE seconds, so one empty frame never leaves ACTIVE, and the last
+-- member leaving gives SOLO within that grace.
+-- ============================================================================
+
+local lifecycle = {}
+
+lifecycle.EVENTS = { "GROUP_ROSTER_UPDATE", "GROUP_JOINED", "GROUP_LEFT", "PLAYER_LEAVING_WORLD", "PLAYER_ENTERING_WORLD",
+    "PLAYER_DEAD", "PLAYER_ALIVE", "QUEST_DETAIL", "QUEST_ACCEPT_CONFIRM" }
+
+local S
+
+local function new_state()
+    return { state = "INIT", paused = false, reread = false, dead = false, quest_event = false }
+end
+S = new_state()
+
+local function mode_on()
+    local s = package.loaded["settings"]
+    if type(s) ~= "table" then
+        local ok, mod = pcall(require, "settings")
+        s = ok and mod or nil
+    end
+    return type(s) == "table" and type(s.party_mode) == "function" and s.party_mode() == 1
+end
+
+-- ---- events (queue only) ----------------------------------------------------------------------------------------------------
+local HANDLED = {}
+for _, n in ipairs(lifecycle.EVENTS) do HANDLED[n] = true end
+
+function lifecycle.handle(event, args)
+    if not HANDLED[event] or not mode_on() then return false end
+    args = type(args) == "table" and args or {}
+    if event == "QUEST_DETAIL" or event == "QUEST_ACCEPT_CONFIRM" then
+        local quests = require("party/quests")
+        local queued = quests.on_event(event, args)
+        if queued then S.quest_event = true end
+        return queued == true
+    elseif event == "PLAYER_LEAVING_WORLD" then
+        S.paused = true
+    elseif event == "PLAYER_ENTERING_WORLD" then
+        S.paused = false
+        S.reread = true
+    elseif event == "PLAYER_DEAD" then
+        S.dead = true
+    elseif event == "PLAYER_ALIVE" then
+        S.dead = false
+    end
+    return true                        -- GROUP_*: party.lua reads the roster every tick anyway
+end
+
+-- ---- tick / observe ---------------------------------------------------------------------------------------------------------
+function lifecycle.tick(now)
+    if S.paused then S.state = "PAUSED" end
+    return S.state
+end
+
+function lifecycle.observe(members, now)
+    if S.paused then
+        S.state = "PAUSED"
+        return S.state
+    end
+    local others = 0
+    for _, m in ipairs(type(members) == "table" and members or {}) do
+        if type(m) == "table" and m.key and not m.is_self then others = others + 1 end
+    end
+    local reread = S.reread
+    S.reread = false
+    if others == 0 then
+        S.state = "SOLO"
+    elseif reread or S.dead then
+        S.state = "RECOVER"
+    else
+        S.state = "ACTIVE"
+    end
+    return S.state
+end
+
+function lifecycle.state()
+    return S.state
+end
+
+function lifecycle.paused()
+    return S.paused == true
+end
+
+function lifecycle.take_quest_event()
+    local q = S.quest_event
+    S.quest_event = false
+    return q == true
+end
+
+function lifecycle.reset()
+    S = new_state()
+end
+
+return lifecycle

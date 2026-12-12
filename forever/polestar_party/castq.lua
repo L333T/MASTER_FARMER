@@ -1,1 +1,227 @@
-return(function(...)local f={"pnFjPgHGvow7=";":*t\"EMi-($lp`_!_LC$",":9IUi-0P",":Gfr76C1";":k./[htD3";"p7lLLJ1==","p+3UAebboK/==","p/61s7yEwwkD3";":O@f\'b3En_5qJ!q";"p/Cpy8msHjFR=",":\"T%J-","pKLZj56ng","pbt==";":+$j2X2YY*ak&@4?TG$r2Y>LSC?=P-8L:","pb5W+Aw4sHJm=",":q!iGJ.0:%f",":je04On\'C";"pq2BNPdv/sAo4C3pd","p9vMvrQJbuoHjIm3=";"pBX/pqTdNLd6gTFZYoqIDYWnWXcshGhJ=";":@F@e9D7XUn)nN.1ND59YeMco*B[K0^1/G";":or?E:";":loWdL7@;:b@K/(","ppmJeCzxbm6x5WO==","ph9nMOqWFyZ/=";":JU/B]K?u";":Os]4";":H&50XPbPa\\nTi,i","pypBhONC+r2XZHbkesBn2HNqjoW959B1=";":`\\",":P&=q7FasAJ",":t($f#8B&Z9DDC^M#u0\'/5kLSS","pj+CC","poOnhPrH=";"pT1DK9P67qO7C/WxP1yckNt==";"pdIZz3xru",":rpF3AtU.N])I=i,`-s3>Ikn","pEluOjqyandt=";":uTr-E+O","puBcuJUa82nRh+qwSOm7=","p8ubT76O=";":#5k/g@)i";"pwQTEkCs=",":4-<2Lp1NM5p6:k20:*o";"pEZtRPOu9jtk/2O==","pJQyfwoub","pNrXivNKGhZM=",":8rsU!di^mHoK+3";":@+A8";":\\$l_P56S8c";":Ms@qVo,Lg";"pUAuAEpdhBm3=";":CmOCsLHX";":s,%s2BL(@G",":*X!@I_lX^4fKm!epXdWH_[0VQl\"O:cZcK*,O4r=@PqO5:Y)(XInokqK<?\\!ENK^Y6dmlHEc_O$=GDKC+eX2L/,&5HK-c$]dPU>.=PXi7O9W#IalP\\k7&J(S1kUD4uT[d:E[r2t_3cWci!R`jV-B1@C9T","ptPbStjOeboCB";":@3TEC","pGxtBufJC";"p5IuGkQj8zO==";"pRV/XTei0B11c";"pmKJ4lqszyEJ=";"pqkGlVea+X5CA","pU98nQZsBFDw9yU4DwwSTbUke","pHb94pXm=";"pVjAli3qqu6M=","pRchxGz1=";"p2CwP4+7AIUH=",":`bt\"K\'o*f20.B=";":",":G+8M1K9<3c_8";"pPhss712rcjR="}for a,e in ipairs({{349483586%15163982-711999,-226003+226074},{-376776+(242544+134233);644341+-644271};{231242-231171,-75942-(-76013)}})do while e[-1030531-(-1030532)]<e[598399+-598397]do f[e[-80858+80859]],f[e[66445%5111]],e[-366989+366990],e[-531608+531610]=f[e[4874120%1624706]],f[e[218807419%1585561]],e[1036780+-1036779]+1154077351%((2702917081-(-103272))%17277734),e[-478461+(510726+(140280+-172543))]-24594121%(-127234+947038)end end local function n(a)return f[a+2173548273%15093637]end do local a=table.concat local e=table.insert local h={["5"]=-312148+312213,u=(-1404195-(-795895))-(-608371),["$"]=(759487711-((91378+956515)-729052))%5541378,S=1057718556%(-320549+4799870)+-598759;["#"]=2059602633%9949771;F=17874-17835,["("]=450089-450006,q=916235828%(-860903+10405026);["?"]=-905625-(-905643),["\'"]=(80231867187%471998270)%1856638;L=506551511%(2017150965%20892067),N=132922+-132897;["`"]=-673222-(-673302),["/"]=1043426+-1043417;Y=3257321919%15364726,["3"]=545543+(((-48465-(61389+-859844))-847523)+-447959);I=1036364004%(1811169359%18383402);a=629493-368111330%2722088;M=3540805779%16623501;r=855520-855465,[":"]=(791100+1308370377)%5154179,g=2899256578%(((5627503929-256425)-846803)%24295189);["%"]=508731259%5036943;G=848444+-848397,["7"]=1813729111%(11966314-35585)-(823579+-565355),["]"]=(224410+479811)-704199,V=-1028896-(-129999-898955);["4"]=524852-524782,B=371150+-371142,h=-715180+715207;["8"]=(47959-400026)-(769262+-1121359),o=-397308-(-397339),J=-231150+231204,["-"]=2804695592%(7334796964%30750748),_=-582558-(-582575),b=-497222+497248;[";"]=92866+-92824;["."]=449986-(-526884+976806);["@"]=694514+(425928+-1120404),X=2756982073%13853011-232839;Z=3027+(924433+(-1046748+119301));["&"]=834426+-834412;A=1107605973%4794831,n=-423665-(-423732),s=3436554492%13691452;["*"]=-698513-(-698557),T=552270952%13806772,["+"]=-27782-(150315123%4848108-51626);f=(-745534+1216166)+-470556,i=998453-(((282044+819021)-(1155173-915484))-(-137043));["="]=(234066-(330274+425596))+521853,m=-569726+569750;j=-255602+255677,p=499691+-499643;c=353929063%(2862298-316046),["2"]=767896677%6143173;["6"]=((-366896-(-341570))+942090)+-916736,t=-207305-(-437832-(-230508)),["["]=-80648+80725;l=(46124187165%378127666)%9506143,W=-489033+489054,E=778549970%3151816+-51412;Q=840318-840250,k=54960+-54945;["!"]=3303882510%16686275,["1"]=32127422%4015918;U=(-592572+(-395549+240731))-(-747446),d=-676235+676272;[")"]=203772109%7547115,["<"]=(290514-(148290-(-398413)))-(-684789-(((-864972+1370505)-(-4212))+-938283)),[">"]=-638800+638881;["^"]=1047690470%8249531;R=64471+-64421,["0"]=356256457%3711004;P=(1022353+-1088712)-((-665475+1038284)-439191);e=-902077+902082;D=78864+-78790,C=-847052-(-696333-150765),["9"]=((-357646+956568)+131695)-730614,[","]=1725943666%12880176,O=955686-955623;K=(-790564+524643801)%2728402,["\\"]=9317+(528484-537772);["\""]=-574909+2984200956%11746559;H=((-32567-(383321-210344))+-348080)-(-553625)}local d=string.len local T={r=209626945%1445703,Z=363327-363312,["6"]=(1044987+-1153749)+108801;W=408585-408522;h=879048+-879004;z=234233001%11153951;e=(204672584-467694)%9724041;p=-500624+500675,L=(401464+-706355)+304924;S=913971-913912;V=887977317%9866414;j=489930407%12892905,E=-445331-(-445378);i=606315-((13671085967%213638128)%897796+602233),u=-52002+553122871%5883732;Y=887031389%5759944,x=(304145+(372109-833845))-(-157633),["2"]=(1734712261-(-655535))%(1839663310%(133909+11919065)),H=-391099-((-22222+-209049)-159880),["/"]=593235-593187,n=-449645-(-449666);D=2016202770%12445696;c=2816532026%14981553,a=86753-86734;q=2585364408%12081142,T=-555888+555937,m=47072416%11768103;R=((-286670+(769732+10019473705018%80155863316))%408982730)%5570486;["0"]=(-467763-(-940955-(-173119)))-300051,["7"]=300287+(-154109+-146154);O=((216632+(139551-44097))+339852)+-651938;X=500969481%2609216;["5"]=-947690+947713,["+"]=((1432970960%9184149-181850)-(-262833))+-324656;F=585222-585172;P=(2032178387-(-632823))%14947141;g=(-643075-98649)-(-1511036-(-769254));I=2754300%((-512844+1503897)+((((145773-(449946+-916830))-1236583497%5326861)-(662777401-(-788583))%10192681)-(709099+-957454)));M=-358713+358749,f=-372736+372782,k=689839227%(2721441597%15348311);["1"]=-96556+96588;y=67694588%6154053;C=(-799349-(-913443))-114039,w=78355843%(539670+3813431),["8"]=-60034+(259309+-199238);B=765106+(-1077774-(-312679));["9"]=-145877+145933;["4"]=484494047%4614229,K=-477606+477609;U=1909394830%(521237+14395910);l=408998-408944,["3"]=-1009541-(-1009553);b=-507708-(-507753);v=-134808+134815;o=2480910050%12593452,d=2346341394%(-760343+11724555);Q=-838256-(-838294),s=922854-922846,A=12114+-12083;t=-306562+306578,N=-101507+101508,J=786217+((1457999-442293)+(-1011598+-790297));G=547577321%2535080}local X=math.floor local Q=f local Y=string.char local C=type local H=string.sub for O=814882-814881,#Q,-44608-(-697052-(-652443))do local V=Q[O]if C(V)=="string"then local C=H(V,-422294+422295,-874829+2290853570%16356991)if C=="p"then V=H(V,1970848514%10769664)local h=d(V)local C={}local J=392215-392214 local s=-587653+(551627+36026)local L=181620-181620 while J<=h do local a=H(V,J,J)local d=T[a]if d then s=s+d*((-796050+796114)^((94207963%13458280-L)))L=L+(-241820+241821)if L==642497+-642493 then L=623444+-623444 local a=X(s/(297956-232420))local h=X((s%(22613-(-42923)))/((879735049-586292111%8482994)%4936906))local d=s%(-76572-(-76828))e(C,Y(a,h,d))s=-632366+(((154959-(-221396))-187100)+443111)end elseif a=="="then e(C,Y(X(s/(212326+-146790))))if J>=h or H(V,J+1303749896%6063953,J+(-38953-(-38954)))~="="then e(C,Y(X((s%((200053651438%833572168)%4741930))/((313674+-389578)-(-76160)))))end break end J=J+156142585%8674588 end Q[O]=a(C)elseif C==":"then V=H(V,520088-520086)local T=d(V)local C={}local J=(54523090343%342996127)%2842261 while J<=T do local a=(T-J)+((-695379-192125)+887505)local d=a>=3709537417%14777142+-474770 and 244924-749467822%3922633 or a local Q=21784-21784 local O=d>709734043%13143223 for a=747829+-747829,(186463-709118)-(-522659),598466-(892860+-294395)do local e if a<d then local d=H(V,J+a,J+a)e=h[d]if not e then O=false break end else e=(-1492625-(-1026663))-(-466046)end Q=Q*(-356-(-441))+e end if O then local a=X(Q/(5341295650%20962671))%(-262334-(-262590))local h=X(Q/(82031+(-111919-(-95424))))%(-653215+653471)local T=X(Q/(668482-668226))%(986944+-986688)local H=Q%(-1038307+1038563)if d==-801985-(-1282824-(-480834))then e(C,Y(a,h,T,H))elseif d==746146-746142 then e(C,Y(a,h,T))elseif d==969509-969506 then e(C,Y(a,h))elseif d==-316277+316279 then e(C,Y(a))end end J=J+d end Q[O]=a(C)end end end end local y,G do local a=433220+-433220 local e=table[n(968512-1033016)]local h=math[n((104900-(-27787))+-197187)]local d=string[n(-96889-(-32349))]local T=math[n((287542+(-1031262+416608))-(-262609))]local X={}local Q={}local Y=(635895389-(-890213))%3183928 for a=829403-829402,160511754%760718,(35543198811%165377915)%4231250 do Q[a]=a end repeat local a=h(812456609%8638251-461014,#Q)local T=e(Q,a)X[T]=d(T-(217779541%14466853+-776745))until#Q==513741020%(-835213+8390228)local C={}local function H()if#C==1004657+-1004657 then a=((a*(185898985%9294949)+(32594242029414-(-765109))))%(35184372629502-540670)repeat Y=(Y*(43491-43467))%(-851083-(-851340))until Y~=86595-(403286678%6705711+(-59268+-798156))local e=Y%(-203425+203457)local h=1028810285%(-784379+11282443)-((Y-e))/((-493409+2364370177)%12311858)local d=(T(a/(984227+-984225)^h)%(-227219+4295194515))/(-398006-(-398008))^e local X=T((d%(-86298+(-773999+(792671-(-67627)))))*(-1028712+4295996008))+T(d)local Q=X%(1273685135%7361963)local H=((X-Q))/(673892-608356)C={Q%(1799530306%15923199-208563);((Q-Q%(-824540+(918934+(-925606+831468)))))/(-438816-(-439072)),H%(-672384-(-26004-646636)),((H-H%(359081-(-422516+781341))))/(((-527577+(1254461-(434176+-542585)))+-1298029)+462992)}end local e=#C local h=C[e]C[e]=nil return h end local O={}y=setmetatable({},{[n(918350-(-362884+1345721))]=O;[n((-760550+2966909524%17341000)+-902472)]=nil})function G(e,h)local d=O if(d[h])then return h else C={}local T=X a=h%(35184371201614-(691564+-1578782))Y=h%(3267047295%13612696)+1206575546%((93268-920985)+16703711)local Q=#e d[h]=n(667854+-732331)local O=1656194340%(-109017+16346216)local V=n(-297774+233297)for a=-850451-(-850452),Q,984051-2211887402%(1755242247%12935221)do O=(((string[n(-685888-(-621364))](e,a)+H())+O))%(472803-(548119-75572))V=V..T[O+((-458312+1530138398%6142547)+-185882)]end d[h]=V end return h end end local a={}a[y[G(n(345876-410350),-622010+(20959201479740-12995))]]=954311-954310 a[y[G(n(954509+(367386+-1386423)),(612+30894587278182)-923894)]]=.35 local e=431409394.5%3817782.25 local h=nil local d={}local T=191318775%2550917 local X=nil local Q=-751680-(-751681)local Y=695594942%7322052 local C={}local H=-1040445+1040445 a[y[G(n(342047+-406546),7989787582460-(-945399))]]=false local function O(a)local e,h=pcall(a)if e then return h end return nil end local function V()local a,e=pcall(require,y[G(n((35233717-(-58150))%1639244+(677268+-1609555)),(-699562-(-1015429))+2556857990744)])local h=a and(type(e)==y[G(n(-1093797-(-1029292)),(-159039+11328493915278)-(-165449))]and O(e[y[G(n(262927-327424),188644+15155616879068)]]))or nil if h then return h end local d=O(function()return core[y[G(n(-779600+715114),29805412520321-(-701389))]]()end)return d and d/(159196712%2487433)or 383439+-383439 end local function J()if h==nil then local a,e=pcall(require,y[G(n((-994920+-95117)-(-1025512)),801759+(-951178+18357120976256))])h=((a and(type(e)==y[G(n(152663+-217143),396103+5559206001804)]and type(e[y[G(n(-722990-((-367023-(-813497))+-1104955)),(-727129+1264275)+17729622254337)]])==y[G(n(761237+-825758),23519003586306-544151)])))and e or false end return h or nil end function a.available()return not a[y[G(n(233231+-297761),11023083266937-(-829715))]]and J()~=nil end local function s(a,e)local h=O(function()return a:get_queue_snapshot()end)if type(h)~=y[G(n((-922622+1901090)+-1042950),-1018359+1612278008777)]then return nil end for a=(440408096447%2637186204)%(631460227%17129328),#h,236723901%((212819724655%1069530041)%5014093)do if type(h[a])==y[G(n(727451-791994),-475735+6586935098349)]and h[a][y[G(n(506406+(-846599-(-275714))),8990774547513-(-369875))]]==e then return true end end return false end function a.check_stuck(e)local h=J()if not h or a[y[G(n(794075-858556),23762+33538394326232)]]then return nil end local d=V()for T,X in pairs(C)do local O=s(h,T)if O==false then C[T]=nil H=680226+-680226 elseif d-X>=Q then C[T]=nil if O==true then a[y[G(n((-97309-(-1006367))+-973570),-163784+30684160228970)]](T)H=H+(201460+-201459)if H>=Y then a[y[G(n((766623208%6032021-(-186952))-808024),391129+24280981483962)]]=true if e then pcall(e,string[y[G(n(-273529+208995),5703694805235-1039516)]](y[G(n((-998998-(-121976))-(-812531)),9027486219623-(-764863))],H,T))end end return T end end end return nil end function a.off_gcd(a,e)if e and type(e[y[G(n(738429+-802913),400234+25066369869600)]])==y[G(n(-638318+573822),-181587+12805737831902)]then local a=O(function()return e:skips_gcd()end)if type(a)==y[G(n((-555896-(-895676))+-404275),(977510+-1475851)+17474879360371)]then return a end end local h=O(function()return core[y[G(n(-576003-(-511481)),77976+(27568293499495-275326588%(-283757+(27603+1800386))))]][y[G(n((-31523-150533)-((-792433+-265632)-((-1821608-(-1036911))+(699288+-855126)))),1769949010591-(-413671))]](a)end)if type(h)==y[G(n(901636+-966143),204632+32552849959232)]and(tonumber(h[y[G(n((299283-1539439522%(994818+5967219))+465525),(-821275+11455498667299)-(-598169))]])and(h[y[G(n(-784837+720359),6.6787792384164e+14%8454150983000)]]>46593987%834864+-676467 and h[y[G(n(980861-1045381),(271798+(-92888-192686))+33464281800379)]]==-424874-(59126-484000)))then return true end return false end function a.cast_left(a)if not a then return-778875+778875 end local e=O(function()return core[y[G(n(-83439+18949),(49435139080-(539304-(-375278)))-861479)]]()end)local h=O(function()return a:get_active_spell_cast_end_time()end)if type(e)~=y[G(n(-747965-(-683477)),29679132431838-(-821165))]or type(h)~=y[G(n(637342-701835),-203788+9277719260551)]or h<=61239-61239 then return-887163+887163 end local d=((h-e))/(127312-126312)if d<-387536+387536 then return 97730052%3490359 end return d end function a.channeling(a)local e=O(function()return core[y[G(n(-981271+(-642510+1559305)),11435556021580-(-158691))]]()end)local h=O(function()return a:get_active_channel_cast_end_time()end)return type(e)==y[G(n(-906173-(-841644)),31684931329320-942077)]and(type(h)==y[G(n(50554+-115064),240872+29896015356662)]and h>e)end function a.may_queue(e)if not e then return false end if a[y[G(n(263697-328198),23587806610220-(-1042924))]](e)then return false end local h=O(function()return e:is_casting()end)if h~=true then if O(function()return e:is_channeling_or_casting()end)==true then return false end return true end local d=a[y[G(n(-1002491-(-937953)),-410729+(-636429+((229561+1857601974401)-574831)))]](e)return d>-208072-(-208072)and d<=a[y[G(n(381006+-445524),996306+19415479599892)]]end local function L(a)return a and O(function()return a:get_guid()end)or y[G(n(-99846+35357),1617623349%6390226+27409519236319)]end function a.cast(h,Q,Y,H,s,f)local u=J()if not u then return false,y[G(n(-800084-(-735569)),(-528181+(-699630-(-558212)))+5465165648803)]end if type(h)~=y[G(n(-768098+703557),(1026383+25582222159243)-(-808594-188351))]or h<=1092539340%6744070 then return false,y[G(n((966209+924096718)%15159045+-425724),16356387%572615+22554640060786)]end local m=V()local q=tostring(h)..(y[G(n((2763583316%16546625-(-280549))-642023),-454286+12829616191496)]..tostring(H and y[G(n(114212-178731),33067056767575-394455)]or L(Y)))if d[q]and m-d[q]<e then return false,y[G(n(744262+-808785),(8231677672611-516504)-333511)]end local o=a[y[G(n(391925-456464),12132926000788-(-237968))]](h,Q)if o and(X and(type(u[y[G(n(-416550-(-352039)),659444457004-454713)]])==y[G(n(522425+-586933),-491205+11232843971424)]and O(function()return u:is_in_fast_queue(X)end)==true))then return false,y[G(n(701288-(391322+(14768853733%568503809)%5913660)),4066513638430-(-853073))]end local S if H then if o then S=pcall(u[y[G(n(((-640649-(-852375))+-252032)+((521443+((-205266-799124)+-113942))+(477772+94891))),30327180016125-(-468822))]],u,h,H,a[y[G(n(-280260+215775),-799654+14669237891491)]],s,f==true)else S=pcall(u[y[G(n(59830+-124344),33338556903959-(511544+(334702+-1326343)))]],u,h,H,a[y[G(n(268183+-332677),626589+22989776811082)]],s,f==true)end elseif o then S=pcall(u[y[G(n(((480364-189051)-(-664043))-88131337%3959612),1035167+32514249479588)]],u,h,Y,a[y[G(n(-681450-(-616914)),5454136279896-(-685111-(-741727)))]],s,f==true)else S=pcall(u[y[G(n((-146067+180213)-1212224047%9620043),28416425088626-(-809366))]],u,h,Y,a[y[G(n(917444-981919),22081319692847-193449)]],s,f==true)end if not S then return false,y[G(n(-1076087-(-109792+-901768)),80899+33278726350562)]end T=T+666831019%13075118 if T>356460617%15498279 then d,T={},801458+-801458 end d[q]=m if o then X=h else C[h]=C[h]or m end return true,o and y[G(n(769771+-834306),-646332+18906616863353)]or y[G(n(372213-436726),((7152463971771-1045259)-612630)-931821)]end function a.cancelled(a)C[a]=nil if X==a then X=nil end local e=tostring(a)..y[G(n(324245-388761),26039905559245-(-725826))]for a in pairs(d)do if a:sub((-1011384+239294)+772091,#e)==e then d[a]=nil end end end function a.purge(a,e)local h=J()if not h or type(h[y[G(n(-298470-(-233964)),926384+628870799942)]])~=y[G(n(398120-(62874319672%(100308109645%428695576))%((344904729068%4790344136)%(-616185+29053235))),620072+31077318602341)]then return 496350046%8136886 end return O(function()return h:purge_by_spell(a,e)end)or-833758-(-833758)end return a end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- castq.lua - rotation casts through the Sylvanas spell queue
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- WHY (2.249.0)
+--   smart.lua sent every rotation spell through izi's cast_safe and returned
+--   while the player was casting, so the next spell was only chosen once the
+--   cast bar had finished: a dead gap after every cast.
+--
+-- WHAT (common/modules/spell_queue, as documented)
+--   * PRIORITY 1 for every rotation spell - the rotation's own order decides
+--     what is cast; higher priorities stay free for interrupt / dispel
+--     plugins and the player's own keys.
+--   * GCD spells: queue_spell_target / queue_spell_position.
+--   * OFF-GCD spells (izi's spell_gcd data: skips_gcd, else a base GCD of 0
+--     that the client reports): the _fast variants, ONE AT A TIME - the next
+--     off-GCD spell waits until is_in_fast_queue says the previous one left.
+--   * QUEUE AHEAD: smart.lua may pick and queue the next GCD spell in the last
+--     QUEUE_WINDOW seconds of a cast (never during a channel), so it goes out
+--     the moment the cast ends.
+--   * No spam: the same spell at the same target is queued at most every
+--     REQUEUE_GAP seconds while it is still waiting in the queue.
+--   * Every cast is checked first (spellcheck.lua / spell_helper
+--     is_spell_castable) by the caller.
+--   Without the module the caller falls back to izi's cast_safe.
+-- ============================================================================
+
+local M = {}
+
+M.PRIORITY = 1
+M.QUEUE_WINDOW = 0.35        -- s before a cast ends: the next GCD spell may be queued
+local REQUEUE_GAP = 0.25
+
+local sq = nil               -- spell_queue, false when unavailable
+local last = {}              -- "id|guid" -> time queued
+local last_n = 0
+local last_fast_id = nil
+-- STUCK QUEUE (2.251.0): queued spells that never leave the queue. After
+-- STUCK_LIMIT of them the queue is switched off for the session (izi casts).
+-- 2.254.0: 1.0 s / 2 spells. The 03:38 Rogue log: Sinister Strike re-queued
+-- every 0.3 s for 2 s without going out; each re-queue reset its time here,
+-- so the queue never looked stuck. The FIRST queue time is kept now.
+local STUCK_S = 1.0
+local STUCK_LIMIT = 2
+local pending = {}           -- id -> time queued (GCD spells)
+local stuck = 0
+M.disabled = false
+
+local function safe(fn)
+    local ok, v = pcall(fn)
+    if ok then return v end
+    return nil
+end
+
+local function now()
+    local ok, izi = pcall(require, "common/izi_sdk")
+    local t = ok and type(izi) == "table" and safe(izi.now) or nil
+    if t then return t end
+    local ms = safe(function() return core.game_time() end)
+    return ms and ms / 1000 or 0
+end
+
+local function queue_mod()
+    if sq == nil then
+        local ok, m = pcall(require, "common/modules/spell_queue")
+        sq = (ok and type(m) == "table" and type(m.queue_spell_target) == "function") and m or false
+    end
+    return sq or nil
+end
+
+--- Is the spell queue available?
+function M.available()
+    return not M.disabled and queue_mod() ~= nil
+end
+
+local function in_queue(Q, id)
+    local snap = safe(function() return Q:get_queue_snapshot() end)
+    if type(snap) ~= "table" then return nil end
+    for i = 1, #snap do
+        if type(snap[i]) == "table" and snap[i].spell_id == id then return true end
+    end
+    return false
+end
+
+--- Call every tick: a queued spell still waiting after STUCK_S never went
+--- out. It is purged; STUCK_LIMIT of them switch the queue off (`on_stuck`
+--- is told why, once). Returns the id of a spell purged this tick (the
+--- caller casts it directly), or nil.
+function M.check_stuck(on_stuck)
+    local Q = queue_mod()
+    if not Q or M.disabled then return nil end
+    local t = now()
+    for id, qt in pairs(pending) do
+        local waiting = in_queue(Q, id)
+        if waiting == false then
+            pending[id] = nil           -- went out
+            stuck = 0
+        elseif t - qt >= STUCK_S then
+            pending[id] = nil
+            if waiting == true then
+                M.purge(id)
+                stuck = stuck + 1
+                if stuck >= STUCK_LIMIT then
+                    M.disabled = true
+                    if on_stuck then
+                        pcall(on_stuck, string.format("%d queued spells never left the spell queue (last: %d) - "
+                            .. "spell queue casting is off for this session, casting through izi", stuck, id))
+                    end
+                end
+                return id
+            end
+        end
+    end
+    return nil
+end
+
+--- Does spell `id` (izi spell `sp` when known) skip the global cooldown?
+function M.off_gcd(id, sp)
+    if sp and type(sp.skips_gcd) == "function" then
+        local v = safe(function() return sp:skips_gcd() end)
+        if type(v) == "boolean" then return v end
+    end
+    local base = safe(function() return core.spell_book.get_spell_base_cooldown(id) end)
+    -- A 0 also means "the client does not say": only a known cooldown with a
+    -- 0 GCD counts as off-GCD.
+    if type(base) == "table" and tonumber(base.cooldown_ms) and base.cooldown_ms > 0 and base.gcd_ms == 0 then
+        return true
+    end
+    return false
+end
+
+--- Seconds left on the player's current cast (not a channel), or 0.
+function M.cast_left(player)
+    if not player then return 0 end
+    local t = safe(function() return core.game_time() end)
+    local fin = safe(function() return player:get_active_spell_cast_end_time() end)
+    if type(t) ~= "number" or type(fin) ~= "number" or fin <= 0 then return 0 end
+    local left = (fin - t) / 1000
+    if left < 0 then return 0 end
+    return left
+end
+
+--- Is the player channeling?
+function M.channeling(player)
+    local t = safe(function() return core.game_time() end)
+    local fin = safe(function() return player:get_active_channel_cast_end_time() end)
+    return type(t) == "number" and type(fin) == "number" and fin > t
+end
+
+--- May the rotation pick its next spell now? Not casting, or in the last
+--- QUEUE_WINDOW of a cast (queue ahead). Never during a channel.
+function M.may_queue(player)
+    if not player then return false end
+    if M.channeling(player) then return false end
+    local casting = safe(function() return player:is_casting() end)
+    if casting ~= true then
+        if safe(function() return player:is_channeling_or_casting() end) == true then return false end
+        return true
+    end
+    local left = M.cast_left(player)
+    return left > 0 and left <= M.QUEUE_WINDOW
+end
+
+local function guid_of(u)
+    return u and safe(function() return u:get_guid() end) or "self"
+end
+
+--- Queue spell `id` (izi spell `sp` optional) at `target` (or at `pos` for a
+--- ground spell). Returns true when queued, false + reason otherwise.
+function M.cast(id, sp, target, pos, message, allow_movement)
+    local Q = queue_mod()
+    if not Q then return false, "no_queue" end
+    if type(id) ~= "number" or id <= 0 then return false, "no_id" end
+    local t = now()
+    local key = tostring(id) .. "|" .. tostring(pos and "pos" or guid_of(target))
+    if last[key] and t - last[key] < REQUEUE_GAP then
+        return false, "requeue_gap"
+    end
+    local fast = M.off_gcd(id, sp)
+    if fast and last_fast_id and type(Q.is_in_fast_queue) == "function"
+        and safe(function() return Q:is_in_fast_queue(last_fast_id) end) == true then
+        return false, "fast_queue_busy"
+    end
+    local ok
+    if pos then
+        if fast then
+            ok = pcall(Q.queue_spell_position_fast, Q, id, pos, M.PRIORITY, message, allow_movement == true)
+        else
+            ok = pcall(Q.queue_spell_position, Q, id, pos, M.PRIORITY, message, allow_movement == true)
+        end
+    elseif fast then
+        ok = pcall(Q.queue_spell_target_fast, Q, id, target, M.PRIORITY, message, allow_movement == true)
+    else
+        ok = pcall(Q.queue_spell_target, Q, id, target, M.PRIORITY, message, allow_movement == true)
+    end
+    if not ok then return false, "queue_error" end
+    last_n = last_n + 1
+    if last_n > 200 then last, last_n = {}, 0 end
+    last[key] = t
+    if fast then last_fast_id = id else pending[id] = pending[id] or t end
+    return true, fast and "fast" or "gcd"
+end
+
+--- 2.271.0 (callbacks.lua, izi.on_spell_cancel): our cast of `id` was
+--- cancelled or interrupted - forget it here so it can be queued again at
+--- once (no REQUEUE_GAP, no stuck count, the fast queue free).
+function M.cancelled(id)
+    pending[id] = nil
+    if last_fast_id == id then last_fast_id = nil end
+    local prefix = tostring(id) .. "|"
+    for k in pairs(last) do
+        if k:sub(1, #prefix) == prefix then last[k] = nil end
+    end
+end
+
+--- Drop every queued entry of `id` (a cast the rotation no longer wants).
+function M.purge(id, target)
+    local Q = queue_mod()
+    if not Q or type(Q.purge_by_spell) ~= "function" then return 0 end
+    return safe(function() return Q:purge_by_spell(id, target) end) or 0
+end
+
+return M

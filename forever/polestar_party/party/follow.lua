@@ -1,1 +1,325 @@
-return(function(...)local S={"AZ#","AlM";"A(PRX5VuW+U*g","AcEiWUsUT";"Iz+wFa78Lb61i0ow6Bgr5","I0bbRvXJ=";"I3K4=","AH4";"IzH==","IcH==","I6CUVbGy=";"ImM5zGkY=";"In0XX7AZ6o464OF9p";"Ai.mG";"I755=","A3`";"I0E8yZXOR","I1toLtkXv/B==";"IDxW0hNM=";"IlOinLooTtQCYRCWL","A^baaeAV+","Ip5YopF2n4H==","AmDE=XI-rSJ","Ac\'.I\\rQi","Io5wjx0==","Aa3iB45=B5]";"AfB3lr,e?ADB$","IUI==","A!i_@";"IJPTbjB==","Ao2n\"";"I/aB=","IJpEEV0==";"AR#+8kk9sfo","IUylPgQ2TJsS6";"A.\'r78","A=#0O3rid(JD#";"A\\aS?Oi\'";"IWCO+EejIppWG";"ImUhYvH==";"IQI==";"If2f+4WGjsH==","Ae-.^5KQJm","A/ZjIA3q^]s6=6@c)]","AF!u^m/4";"IWGh43H==";"Ikhg+dT07PH==";"ARm","AUn/]\\gRg","If4Mj+0/DhtpUeBB0WxKlwI==";"A@`Ee(";"I13/ATzH=","IXaDlGBlt/Fzhz75=";"AZ\"mX+?n","A?KNpR2u/Ke>N";"IOI==","Am<","Ar#A_GJX*[<\\28oq\"GH";"A`rg`^","AAn";"Af@D6jB9J_\\c2b?5","Ijz/b+0==","AL4CpkZi4_MV;P4+M5E";"A8eaZ.@8t","IKplbMXQQ","Iv0==","A%Ij.IHr[:6";"AB\\OCYo(N,u5q","Id0Y1qRrgLgoUQQPEls//JGvO","Acbn$RArP1/5S","Iv4wUhI==","Aa\'Qp]HAZLe)#\'";"AA1S4.-V5";"AH(24uo\'Zg","A5b?>]$k_.>tfl?)\'qjVcCFWkH<s*qZ","IN5e+jI==","I9I==","AG%(cik8YXJCh","A=pb^U5dG";"IGNDdIH==";"IoP17KKHH";"A^[`&5&N/cKXG","IDH==";"A:M";"ISNdaqLGv";"IL2mIvI==","IU2qCfXBr","A8;";"A6,","Ic47w2sGj","A$QWEZJ?u";"Aij";"Au&(H8c\"","I70==","IG9D+oiEz0izN/nxJcvp=";"IRqIHmSH=","AOO6=I";"IQirW";"IO5xcFhOTd0==";"IgMWqhxNd";"IsI==";"IiH==","A@oHW+","AB?";"IBUJyCE+uYviN","A6[jUXQXW";"I4jLzUK7/1RQz";"IImKivZG+zoKn","IpB==","ApOuVIo5Llb7eGH?#/+";"A2aM-";"IB5qgWoIy","I9498J7jQ8d1dnbAVbI==";"I4xfw8iDc";"IA0==","A$UO3[>p","A;]@oAUHu(rjB69IA;T#L";"A&aJU?&h:)*p>.9=E=q";"AJ]LhJ_\"\\";"A$Y$A*J^S\\lnQp2%+D7";"IgjobLUqSnGl/4T12zAH=";"AXuNceQ:0\"8@DT-2R*s\'4p8","AC-F";"A=ZVc[)rp";"AA7D4hu[=]","ICjfPFEvFTncZj7xUMu0=";"IUIt8IMbSduHmSiaAC7BpFB==";"Ao^I>";"ImI==";"A6R1c`CDFQ`sJ";"ItOcK93xO";"I96vv4I==","Ig0==","I7eEu3gz0WH==";"I7z+rGIopQI==";"Agdl37W942","IIjL75TUpInM=";"IP8iUIv3/RHHVAyf7Rv4=";"A0WKsr`d=9H";"IJkQdRzR=","A1g";"A\\\\(7G4SL","A<(fQG[Xt,ca0gP";"IY0==";"AVm!<h#Qdg","IQdLi";"IzI==";"AoZ";"IQXjOxTxmB0==","IuI==";"A=^?u][_[lJ","IcExP";"IMWeqE+ge";"Aa-U\"mZsOS:uW,j`bB]";"AcP","IOn2ZWTDGF4Pv","Aa(9B#","I1H==";"I7B==","AYg_:1","A9u","IVdZgtwfajI==","A;H","IHv7J4vWgoYv4s4Uf45R=";"ATca\'iZ,0rDQ?@M\'A;6+\"5oSni";"I1Dp9vH==","AP?","IsMax16GXnQJ0pZHWb2I=";"An*b2N*UZ^";"I4pJF90==";"IBAc3xyI20cs1rIAF","A13etVAn","Ahl6t;";"IZ3Dt1x2agH==","I3/k/75PtpaWpWyL6ghef";"A*^ZX1i_39b8N","Ae^r8sJJ5","IRWjDerdYs2hv";"ITtei+gOFh5Fo","Au<*4e";"ITpBWLB==";"IxtTdUB5=","IZWPwPO8Bnzy9PC5=","Ir0==";"IsSIh8K5pqZw0+KePBn4h";"A$?*T6?c1H$!X&8Vhr&","Iorv+hpo0SHvCaKf+f5I=";"Iygwx6s4=","ASqJOGtk8fTij";"A-E`C0``Y$@uu";"A)8P8j@g<";"AuU#)@8cs","A9oYh>F?hS","A5#","IDXwaN0==";"AoCQMYm)/";"Ikkl8vIH=","ItB==","A&p","IyAPQ30==";"Ixf1Tm69=","IqH==";"IaI==","A[<G","I4xrc1o8a","AA/m(sgB`4","ART2:5","A>;","AXG\')%J<Zn6";"Ixwp+iDIx";"Ic8QxTH==","ICpDU6F5=";"A?=/9W^iIbk*_pn";"Ivxd3RyJ=";"IDYAA";"IFqXV9qWQ9cp=";"A>iSYV","AXr.#J):V","IU0==","AgEi>=Fs.2&p4","A%p3DuiA,\"T","Ii0TPGB==";"A";"ITGSW4QnmaI==","IdH==","Ir1qnyB==","AHgJ`<<8";"An-/u1eCt@a6QZ*\"GA";"IlI==";"A30";"I9H=="}for z,J in ipairs({{(-267711+-667830)+(726063+209479);9716387%40316},{1543773001%10024500,826156567%5859265},{-221070-(-221273),61615753%287923}})do while J[(974445-967954)+-6490]<J[-597911-(-597913)]do S[J[-141693-(-141694)]],S[J[(-1459282-(-794937))-(((533735-634462)+-530148)+-33472)]],J[(208321+-832010)-(-902109-(-278419))],J[3120877494%13394324]=S[J[-607808+607810]],S[J[-1559-(-1560)]],J[(30032089363%1201945269)%6971122-312166]+(448620-448619),J[1784899902%13420300]-119395792%(954496+12311703)end end local function r(z)return S[z+496521008%7092657]end do local z={i=1290146110%12405251;["+"]=1455150913%7312316,p=(910033+856746060)%3389945;y=-490645+490697,r=359556+-359535,g=702392703%(8550242-476763),u=(640400-95303)-545047;B=1014993-1014977,T=-1034132+1034143,E=(-839675+91169)-(-748532);G=(208843+8498)-((830597-(-23814))+-637110);C=2826143343%16527154;j=-181173-(-181180);F=179905+((-738027+519433)+38704),w=721412-(455763-(-265603));H=838525-838525,t=48559744%1184383;m=-1024065+((1324963-387055)+86176),P=-1041699+((-128415-(-892873))+277276),v=3051200353%13621430,A=104074+-104031;l=-657417+657464,D=210798601%(-634165+(2712685-907417));K=33509-33496;["5"]=103271942%7376563,d=-851645+(1501831-650128);S=216841+-216790,x=(-621747-(-63099))-(-558686),e=-487665-(-487728),L=-93597+93607,["4"]=134505490%7912086,X=-527185+527199;J=574920-574900,k=127108663%9079188;R=670327716%(1293630227%19095656-(-1013445));Q=530943-530942,h=547210+-547168,["7"]=(488810163-581769)%(4238654457%(21411928-(-504018))),a=292831+-292794,M=521921+-521865;O=1205025423%(-893515+(8380574-(-938487)))-172327;s=40533062%(-403659+2536976);["6"]=(-216133+1015095)-798908;q=86006633%14334429;z=(2914217660-987798)%(6537109873%30913213);f=254325993%9083071;["2"]=-325350-(-325367);N=(-545806+372230410)%3149869,Y=-1008137+1008141;I=-847611-(-847643),["1"]=-916832-(-916859);c=-323732-(692955+(-98556+-918176));W=-286381+286403,["3"]=-592809-(-592862),Z=136075+-136052,["/"]=559750-559747,n=325379834%8134495,V=957036-957024;["0"]=-324396+324444;o=99551576%(3828167-(355946+-856106)),b=-339176+(1159950-820730),["8"]=680929+-680904,["9"]=728640-728616,U=266118-266061}local J=type local K={r=460101-460057;p=-543021-(-543078),o=291646+(614867-906461);Z=1592496520%8516024,E=472572-472502,["8"]=-539052-(-539069);Q=-564352-(-564408),G=((603219297%(-15707+6102972)-1058027862%6292731)+-427065)+(1635690-939573),U=-756874-(-756877);Y=(573386205-1024419)%(9635244-(-65802));[")"]=(-848914+246555164)%3839159;["("]=-1036042+1036097;["1"]=557426+-557359,F=158905-158847,["<"]=355341-355311;f=670648940%13412978;C=1576264196%9327007,M=796332+(((-769665+-191435)+570069592%2709577)-893634);["#"]=3721043870%15700607,S=-697439-(248897+-946402),["9"]=102297-102279,W=(314302385-1502564966%(9207347-(-357685)))%3407037;["+"]=(8103437069%208038054)%2828443,["2"]=349118+-349075;O=310353+-310276,A=114697233%546177;["="]=757327+-757323;["$"]=-319905-(-319914);[":"]=(1133772-945560)-188147,["&"]=829684-829604,i=-707482+707558,k=-84219-(-84242);d=-154675-(-154758),q=1288047215%8418609,N=39910+-39826;j=(-809654-(-209319))-(-600349),H=-417004-(529677-946702),X=-436353+436387;["-"]=(47028413602%(-724713+237112492))%1424416,g=3955843819%15823375;["0"]=-627584+627637;["`"]=1297306610%10296084,["^"]=(580713-945369)-(-364718);[">"]=(944688+-344810)-599807,[","]=-681086+681110;c=2777632491%12076663,J=(95214338507%1107234087)%((-625675-105500)+5255624),["6"]=-595917-(-595945),["4"]=(308966+(-870716-(-695682)))-(-262953-(-396840));R=-690629-(-690644),n=1940687913%7670703,["\""]=90135-90057,K=(49176863-((284245043%8821237-1008039)-(-90955)))%210168;["?"]=1083526920%6227166;["!"]=798497161%12284571;s=(1531728-607090)-924613;["."]=-826223+826296,["3"]=29886+-29805;["%"]=285198+-285134,V=-7950+(862146-854146);I=203323953%6353872,["/"]=(633300588-903826)%5910250;["]"]=(-868233+1285010)-(2102999229-(-494753))%8762822;m=25101008%5020200,B=68899-(-88983-(-157876)),_=213260-213181,["\\"]=-268460-(-268479);["["]=222867187%6753550;["\'"]=263039-262998,P=-663479-(-663530),e=806007-805946,u=34583527%421750,["7"]=-519098+519108,a=(51828358801%575877266)%(5153737148%(5629323135%39749918))+-469521,D=2846473038%11762285;["@"]=-619588+619588;t=-373547+(-11854-(473136-858570));T=121528889%855837,["*"]=655639+-655617;L=-295520+295549;h=(55030+((-377232+1003080)+-1526484))-(-845648),["5"]=744411+((-135553+-671201)+62402);[";"]=-221096-(-221098),l=626425-626378;b=(143332415-54594)%3494579}local V=string.char local P=table.concat local R=math.floor local I=S local L=table.insert local l=string.len local a=string.sub for C=517483+-517482,#I,2599661811%14052226 do local e=I[C]if J(e)=="string"then local J=a(e,154829-154828,-274976-(-886565-(-611588)))if J=="I"then e=a(e,-84671-(-84673))local J=l(e)local K={}local p=711182-711181 local F=-719104-(-719104)local S=38411+-38411 while p<=J do local P=a(e,p,p)local I=z[P]if I then F=F+I*((832846-(154743+678039))^((912869700%14965077-S)))S=S+(-973360-(((-478836-1010245)-496266)-(-1011986)))if S==973474+-973470 then S=(88453+434138033)%1729986 local z=R(F/((-348270-681665)+(-206070+1301541)))local J=R((F%(-54564+120100))/(-427344-(-427600)))local P=F%((((-398142-(910731+-1936570))+-650952)+(-322858-((-743868+219297)-(-641624+-57301))))+520723)L(K,V(z,J,P))F=48779169%((662885+16231929)-635091)end elseif P=="="then L(K,V(R(F/(67603776%(198678997%(-443396+12794878))))))if p>=J or a(e,p+1985767059%8205649,p+(136632573829%535872954)%(204939+2895320))~="="then L(K,V(R((F%(-381103-(-446639)))/(1688229607%(485690231%17046110)))))end break end p=p+(628467+-628466)end I[C]=P(K)elseif J=="A"then e=a(e,2187245252%(14124483-(-457152)))local z=l(e)local J={}local p=447238177%1879152 while p<=z do local P=(z-p)+631296718%4541703 local I=P>=-684494+684499 and-405842-(-405847)or P local l=(1281922012-(-1252009-(-961166)))%5068035 local C=I>192134638%4087971 for z=1728626518%12436162,78887064%(850970-287491),-535359-(-535360)do local J if z<I then local V=a(e,p+z,p+z)J=K[V]if not J then C=false break end else J=-941494+941578 end l=l*(-1029304-(-1029389))+J end if C then local z=R(l/(3094782356%(21410644-1026504)))%(112121-111865)local K=R(l/(2135187421%(2010410477%((13413845-956178)-1017453))))%((480232+353666724)%3727860)local P=R(l/(169399640%7699972))%(897657+-897401)local a=l%((55605611379%3089407217)%13243298)if I==-976619+976624 then L(J,V(z,K,P,a))elseif I==-9388-(-9392)then L(J,V(z,K,P))elseif I==1371701923%8573137 then L(J,V(z,K))elseif I==(19725313146%170181229)%9086577 then L(J,V(z))end end p=p+I end I[C]=P(J)end end end end local p,F do local z=string[r(-217388-(-182473))]local J=279387761%1900597 local K=662197+-662197 local V=math[r(399893+-434886)]local P=table[r(247549+-282391)]local R={}local I={}local L=math[r(964487+-999420)]for z=-442774-(-442775),(-160507+-365522)-(-526285),(336997+(-643890+2728577636%14509602))+-465566 do R[z]=z end repeat local J=L(34177-34176,#R)local K=P(R,J)I[K]=z(K-383935373%3096253)until#R==1132928890%4820974 local l={}local function a()if#l==194295-194295 then K=((K*(-61548-((-1000511-(-123168+-377573))+438097))+(-752595+18322589442952)))%(-194504+35184372283336)repeat J=(J*(1942487714%(7576763-(-905715))))%(535331+(-952225+417151))until J~=14748840%67967 local z=J%(779626-779594)local P=(-495534-(-495547))-((J-z))/(1400133140%(12325627-942431))local R=(V(K/(587850-587848)^P)%(1018383125924%4296983723))/(3630250230%15001034)^z local I=V((R%((-858936+251431)+(-146086+(779272379%13649823-478876))))*(400259880144%4303966444))+V(R)local L=I%((-1863865-(-941987))+(1092327225%5775664+260685))local a=((I-L))/(2178489921%9269891)l={L%(356001-355745);((L-L%(1029125+-1028869)))/(198751881%8641375);a%(175316614%12522597),((a-a%(56568976%290096)))/(-193772-(-194028))}end local z=#l local P=l[z]l[z]=nil return P end local C={}F=setmetatable({},{[r(180695+((1050629-311728)+-954469))]=C;[r(1023353+-1058257)]=nil})function p(z,V)local P=C if(P[V])then return V else l={}local R=I K=V%(-748866+(361183+35184372476515))J=V%(324010609%4438498)+(558517750-(-662212))%13979499 local L=#z P[V]=r(757423+-792247)local C=724436+-724366 local e=r(-20139+(-631539-(-616854)))for J=-219772-(-219773),L,772685-772684 do C=(((string[r(-73278-(-38388))](z,J)+a())+C))%(232740-232484)e=e..R[C+1079644006%(1715085995%9225254-416642)]end P[V]=e end return V end end local z=require(F[p(r(1151930665%(6234314-((-1474271-(-929397))+1187423))-61947),(969758+(-915168-(-650412)))+15221751485370)])local J={}J[F[p(r(51126204%((-132448+714703003)%16612017)+-142374),29686187139325-(-1034825))]]=J local K={}local function V(z,J)if K[z]then return end K[z]=true local V=F[p(r(-230411-(-195439)),23549227889582-(818868+-944616))]..(z..(F[p(r((402409+578862)+(-1307371-(382649-673906))),-568018+29868560122514)]..tostring(J)))local P=package[F[p(r(-982430+947593),-637734+24166402332428)]][F[p(r(641588-676378),(-350756-(-115824))+28860644867167)]]if type(P)==F[p(r(362194+-397196),(1043866+-25887)+(-309772+21383555609089))]and type(P[F[p(r(-161634+126727),7799644906867-(-141617))]])==F[p(r(-1016522-(319352+(-832709-468327))),(16974820564004-439946)-(-159368))]then local K=pcall(P[F[p(r(-740311-(-705360)),25991197452097-326456)]],F[p(r(934990-969813),-220578+21637204251011)]..z,tostring(J))if K then return end end if type(core)==F[p(r(-577007-(-542187)),18225579171902-(-788254))]then pcall(function()if type(core[F[p(r((1057656-(-557483-(-682875)))-967132),21136949690747-417394)]])==F[p(r(-620322+(429558+155868)),20573787693063-(1241415-906558))]then core[F[p(r(-772279+737388),13907857623951-462563)]](V)end end)end end local function P(z)return type(z)==F[p(r(-434052+110671766%1361391),-831075+9875430821764)]and(z==z and(z~=math[F[p(r(-1052290-(-1017465)),1036734+(14986920444267-(-863792)))]]and z~=-math[F[p(r(501270-536091),(14778646831064-293363)-(-876489))]]))end local function R(z)local J=type(z)return J==F[p(r(-995931-(-961121)),(921247+-494186)+28772242659550)]or J==F[p(r(-25850-9060),(1292067596%8969354-437391)+(34972329840351-(-795094)))]end local function I(z,J)if not R(z)then return nil end local K,P=pcall(function()return z[J]end)if not K then V(F[p(r(122433+-157298),(19005355425944-908158)-16451)]..J,P)return nil end if type(P)~=F[p(r(799436-834416),35109697459152-(-1001971))]then return nil end local I,L=pcall(P,z)if I then return L end V(F[p(r(851517-886352),30258992580547-(-641666+(-484922+892492)))]..J,L)return nil end local function L(z)if I(z,F[p(r(-308035+273204),27222121625225-976102)])~=true then return nil end local J=I(z,F[p(r(1117269893%7979116-228456),177349+(((267865+((253735+-1280375)+-842660))-(-748303))+5025837902944))])if not R(J)then return nil end local K,L,l,a=pcall(function()return J[F[p(r(969868+-1004831),(1832858161476-944063)-(-939109))]],J[F[p(r(657095-691901),354466+10246301928917)]],J[F[p(r((357566-505825)+113362),9767394726742-349094)]]end)if not K then V(F[p(r(-373062-((838439+-1033671)-143004)),14050986498144-(35196345137%((115413008162-(655045+-1021169))%855037410))%4549406)],L)return nil end if not((P(L)and(P(l)and P(a))))then return nil end return L,l,a end function J.new(z)z=type(z)==F[p(r(607958-(738824+-95857)),17297527887305-(-592073))]and z or{}local K=setmetatable({},J)K[F[p(r(1603+-36486),-757707+31236666560345)]]=type(z[F[p(r(322873+-357800),-231410+(498372+(569587+((((-416443+-969582)-(-442206))-((273729713%2186052+((-1073239-(-608500))-((327841+-604491)-(-12950))))-394296))+(-756659+7332860268800)))))]])==F[p(r(-26490-8418),-854944+26092692724603)]and z[F[p(r(837504-872364),-232216+5349213055624)]]or nil K[F[p(r(844610-879536),915239+26608614100967)]]=type(z[F[p(r(615738-650599),-721534+1572309297304)]])==F[p(r(-13691-21322),18545084837194-(-588102))]and z[F[p(r(44800+-79721),1020238456467-(-524798))]]or nil K[F[p(r(-729780+694939),156165+(-814161+(-567462+28752053852157)))]]=false K[F[p(r(288490+-323482),1840077624872-(-507966-482579017%2211550))]]=nil K[F[p(r(-818280-(-783382)),14799124274303-((-682017+-339145)+958640))]]=nil K[F[p(r(144553-179507),-737118+31537008167508)]]=nil K[F[p(r(-456372+(-142584-(771623+-1335685))),23191804931710-623762)]]=nil K[F[p(r(48185-83195),-86053+34181347912194)]]=nil return K end function J.reset(z)z[F[p(r(593153-628031),818993+17012433092444)]],z[F[p(r(-532409+(337581-(-159971))),-147350+16935821646508)]],z[F[p(r(343943115%(-127198+(-45866+11603429))+-1067078),-972829+1797404468497)]],z[F[p(r(-494751-(19334+-479210)),-482146+11349682839194)]]=false,nil,nil,nil z[F[p(r(200121-235056),16791464684625-(-342629))]],z[F[p(r(126502-161329),(30770205419121-(-398008))-(-250011))]]=nil,nil end local l,a=.3,-729187+729227 function J.leader_moving(R,J,K,V,P)local I=R[F[p(r(-170460+(977679+-842166)),19321558011523-245030)]]if not I or I[F[p(r((-382898-(-649438))+-301476),(10602777362798-228584)-233178)]]~=J or P<I[F[p(r(416664-((138295-(-324032))+-10682)),-798946+32272079740620)]]then R[F[p(r(113676-148632),7439698020673-(893948+-1566900))]],R[F[p(r((-222769+225409)+(691920+-729477)),(74654-805008)+18526247796449)]]={[F[p(r(787311+-822143),25717346333194-(834129+((180416-553274)+-1446221)))]]=J;[F[p(r(671584+(-872270+165695)),554854+(-1031691+31092869147824))]]=K;[F[p(r(-339885-(-305085)),-384978+27058454350756)]]=V;[F[p(r(-591409-((771332-749629)+-578174)),17054437856448-49587)]]=P},nil return false end if P-I[F[p(r(828519+-863474),(-22577+(1923638-854395))+1916572987740)]]>=l then local L,l=K-I[F[p(r(226376-261229),-5911+7886549899956)]],V-I[F[p(r(237513-272362),33576351905040-62404)]]local C=math[F[p(r(357457-392468),17636198295777-(-950689))]](L*L+l*l)if C<=a and C/((P-I[F[p(r(-18859-16025),-435927+10786441477379)]]))>=z[F[p(r((956919+-1379423)+387570),15812566438817-(-337487))]]then R[F[p(r(-737101-(-648667+-53494)),-293260+(-1011045+29135962082131))]]=P end if C>a then R[F[p(r((-485429+-84807)+535365),992393+31472909786245)]]=nil end R[F[p(r(-848210-(-813305)),31429490527096-(-566656))]]={[F[p(r(((-204388-(704104-(-29262)))-(-73317))+(((-891051-72532)+1327523699)%5569845-107518)),988747+33031690905215)]]=J,[F[p(r(-4482+(776954-(376540+430846))),-169456+4679652600019)]]=K,[F[p(r(((473715955%2842134-909702)+(961280+-2795322))-(-787170)),11140538524900-(-915807))]]=V;[F[p(r((541920+821019672%5863147)+-755958),673290+4340003263463)]]=P}end return R[F[p(r(-1032130-(-997151)),(7567049281655-947662)-(68304+-383169))]]~=nil and P-R[F[p(r(-21840+-13129),7623382022133-(-470545))]]<=z[F[p(r(-1046594+1011760),(176871+11629609549455)-(253821-(993982-129268)))]]end function J.finished(J,z)J[F[p(r(-914064-(-879116)),-236312+(2778687635%16536413+27061651718190))]]=false J[F[p(r(975072+-1009941),26915719425964-751658)]]=nil end function J.world_xy(R,z,J,K)local I=R[F[p(r((-523736+562819)-73880),22216014294267-912336)]]if I and(I[F[p(r(-158052-(-123182)),7984946805614-(-157449))]]==z and(I[F[p(r(639888+-674903),393638583%(-96150+(788181-(819815+-1822236)))+(901751+900684488775))]]==J and I[F[p(r(-885187+850378),-15918+6427754308885)]]==K))then return I[F[p(r(-836276+801390),1154320007476-(-432681))]],I[F[p(r(-626743+54557511%6745707),(11131633249374-1889895847%14425001)-143801)]],I[F[p(r(1044164+(-1329420-(-250317))),1333033265813-107240)]]end if not R[F[p(r(-608222-(-573343)),(7445298285174-1030270)-201826)]]then return nil end local L,l,a,C=pcall(R[F[p(r(890845-(((-807048+14733908731216)%74791423245)%(-414514+860071236))%15044987),15394580662798-957711)]],z,J,K)if not L then V(F[p(r(852049-886958),(673539+(-469639-207296))+(13744950880861-(-923182)))],l)return nil end if not((P(l)and P(a)))then return nil end if not P(C)then C=nil end R[F[p(r(-358468+323537),-831497+33253988509039)]]={[F[p(r(550320-(88951079430%468175077)%((401144481866%1985917295)%19248188-(-143056))),(-39123+143940)+28345492344437)]]=z,[F[p(r(427824+-462748),19488291140837-(-693117))]]=J;[F[p(r((-1244133-(-376887))-(-221175-(-682594+1293864))),4586760910220-(-135550))]]=K,[F[p(r(930089-(1406947-441900)),-32227+(-1021473+27859252641316))]]=l,[F[p(r((-142799+292966)-185154),2745933427%15338706+25619284506854)]]=a,[F[p(r(-861068-(-826255)),254227+6767203481684)]]=C}return l,a,C end local function C(z,J)return P(z)and(P(J)and(z>26206327%3743761 and(z<=(16107577656%328977935)%2011464-836927 and(J>(351359+281408)+-632767 and J<=710897+(-1135971-(-425075))))))end function J.locate(J,z)if type(z)~=F[p(r(-1911-(-865725-(-898619))),-170980+(-675500+6984945230835))]then return nil end local K,V,R=L(z[F[p(r(-698817-(-663816)),28053003189596-222924)]])if K then return{[F[p(r((1392251-776914)+-650145),(-197363-2714)+6956149054848)]]=K,[F[p(r(917751-952710),(1004488+2240068887203)-(-935954+(1389052-497757)))]]=V;[F[p(r(-889901-(-854937)),(8221543692405-(-105993))-(-931647))]]=R,[F[p(r(-35229-(-231)),-493767+16187827009383)]]=F[p(r(199083-234097),-725597+21252077569052)],[F[p(r(43013-(1049698-971702)),10654125299568-(-831156))]]=z[F[p(r(1725802832%15683390-664788),24556122964458-(380885-(-230009)))]]}end if P(z[F[p(r(892557-927485),16123044318664-(-9018))]])and(z[F[p(r(-2000+(532934-565916)),(((-299675+268261)-111810)-(-72222))+1017870683557)]]>(349339847%2321295-854539)+((-256868-421644)-(487229-(472643-(-402040))))and C(z[F[p(r(127238-162045),524146+17564202133329)]],z[F[p(r((-201224+-192197)+358475),-1038+((1003638+4641282719671)-836586))]]))then local K,V,P=J:world_xy(z[F[p(r((1066563-941240)+-160239),19971050922420-(-656179))]],z[F[p(r(962113+-996929),33750124881405-(-419721))]],z[F[p(r(611875261%11319503+-656916),8831672848845-(-547778))]])if K then return{[F[p(r((-646058+-267699)+878939),-981732+23371132581440)]]=K,[F[p(r((68793-(-65514))-169151),26109781211110-131628)]]=V,[F[p(r(239373-274316),27071267847897-240096)]]=nil;[F[p(r(420751-(1229983-774272)),32679472444097-552932)]]=F[p(r(-736041-(-701122)),(729900-206232)+32920086501667)],[F[p(r(791601+-826459),8678004231518-(56213+97530))]]=P,[F[p(r((-193802+378374)+(-490765+271398)),-191286+(-243244+1737999966773))]]=z[F[p(r(-852965-(-818042)),(5151473215148-913118)-944272)]]}end end return nil end function J.on_my_continent(R,z,J,K)if P(z[F[p(r((208858-295805)+52155),-382347+28036557105590)]])and z[F[p(r(820243+-855098),25216706468902-(-605157))]]==J[F[p(r(1856049063%13947889+-1014792),1001985+34093168412942)]]then return true end if R[F[p(r(-521927+487034),358511+30796081859452)]]then local z,P=pcall(R[F[p(r(856557+-891541),278247+28737392120588)]],J[F[p(r(107342067%2683449+-38958),16498399332443-(-955222))]],K[F[p(r((-313075+266490)-(-11620)),885564+14932967609896)]])if not z then V(F[p(r(-539652-(-504715)),23149613303934-180560)],P)return nil end if P==true or P==false then return P end end return nil end local function e(z,J,K)local V={[F[p(r(930165-965161),-826212+6072048084801)]]=J,[F[p(r(559632+-594617),12465921755809%6232963002435)]]=K==true,[F[p(r(674292+((294783+-1184522)+180570)),8330040227766-569321)]]=z}if J then V[F[p(r(-932913-(-898073)),8.823658320985e+14%4874949363870)]]={[F[p(r(1526911939%(1303668777%20448341)+(354650-395458)),23302278569718-(1045420-366548))]]=true}end return V end function J.release(J,z)if J[F[p(r(969746+-1004746),15395232692607%1026349165852)]]then J[F[p(r(609698-644702),23140367443546-480172)]]=false J[F[p(r((-1605804-(-753415))-(-817447)),15056+1853460838514)]]=nil return e(z,nil,true)end return e(z,nil,false)end function J.step(l,J,K,V,R,I)if type(J)~=F[p(r((140339-(-765457))-940600),20141328366459-800507)]then return e(F[p(r(-1015478-(-980484)),-525789+18241700185813)])end if not P(R)then R=1369948650%9132991 end if J[F[p(r(35261+-70060),950460+25989207513302)]]~=F[p(r(-808570+773596),438861+1010882813965)]or J[F[p(r(-194091+159103),-564847+(-619177+(852554+27848803660007)))]]==F[p(r(-898519+863690),(23230735925872-(-521378))-338593)]or J[F[p(r(-972991-(-405532-532578)),296285+(334912+13518035180495))]]==F[p(r(-1073358-(-1038408)),((-306257+-641945)+30573216894071)-(476610+539661909%16859744))]then return l:release(F[p(r(159004-193823),818003+10478545780290)])end if type(K)~=F[p(r((866086-(962187-39550))-(-21718)),(-1095831-(-1655327-(-612919)))+2394916982667)]or type(V)~=F[p(r(-814996-(28018+-808164)),(395784+(29277598873928-(-623091-(-756690))))-859210)]or K[F[p(r(853574-888590),-9460+29666957527693)]]==V[F[p(r(-529306-(-494405)),116652+32834676305161)]]then return e(F[p(r(69548-104556),76530+31284558332571)])end local a=l:locate(V)if not a then if P(V[F[p(r(508499+-543444),30309145889243-(767835+-376603))]])or P(V[F[p(r(-253905-(-219025)),-758185+28161770029540)]])then return e(F[p(r(-125156+90274),32155558988721-47368)])end return e(F[p(r(565176+-600165),528425+28543149332133)])end local C=a[F[p(r(-179590+144649),26759587781194-149178)]]==F[p(r(666093+-700895),4406803281272-959949)]if C then if not((P(V[F[p(r(410077+((-1746953-(-1034861))-(-267093))),4268831207905-(-630229+203977))]])and R-V[F[p(r((-1087101-(-953950))+98266),(205439+22270589802734)-(-902448))]]<=z[F[p(r((736682+-1804934)-(-1033322)),352034+28073989555843)]]))then return e(F[p(r(140062-175040),20525598201966-(-993220))])end local J=l:on_my_continent(K,V,a)if J==false then return e(F[p(r(-105132+70270),(18768811173903-490609)-442434)])end if J==nil then return e(F[p(r(-886993-(-852068)),39043874861655%(17772638617930%269282622466))])end end local S,i,j=L(K[F[p(r(-14574-20397),(663140+19405595489372)-(-681387))]])if not S then return e(F[p(r(-300064-(-265144)),-385069+27952742736431)])end local o=z[F[p(r((-342746-(-822548))+(-1028108+513344)),-569793+(6101738831647-100755))]]()local Q,y=S-a[F[p(r(-214507+179575),345622+20579267353132)]],i-a[F[p(r(431059-102895712%10242975),(72044+-161788)+(28427535204550-(-736461)))]]local c=math[F[p(r(12253+-47220),16251471024037-4538)]](Q*Q+y*y)local O=l:leader_moving(V[F[p(r(-365816-(-475363-(-144442))),3.810652047539e+14%3048521715139)]],a[F[p(r(544313+-579276),31287802328525-(-90332-593569))]],a[F[p(r(-72948-(-11646+-26463)),49757631601515%888529135977)]],R)if O then if l[F[p(r(2382888787%14179492-768929),19914983282694-426412)]]then if c<=o[F[p(r(492850+(-1359808-(-832128))),-951468+28705744634920)]]then return l:release(F[p(r(108351+-143198),103740+11232183038166)])end elseif c<=z[F[p(r(835788-870584),17504+21832564940069)]]then return l:release(F[p(r(-262032-((-777041-57811)+((772399-1594412839%(10929642-(-603857-188831)))-(-11397)))),3.9244626690409e+14%23085075044180)])end return l:issue(a[F[p(r(-351869+(1165312-848287)),-1020543+8774644443483)]],a[F[p(r(668918-684485662%9909883),-399039+(-820169+(-370597+3320743908037)))]],C and j or a[F[p(r(729942+-764787),31918585370510-1727686619%14636917)]],R,C,l[F[p(r(-665927+631025),15383440202592-594884)]]and z[F[p(r(-473648-(-438662)),(-917599+(1180622-(-104964)))+25240527564394)]]or nil)end if l[F[p(r(((-1946+628534)+286338)+(-1261483-(-313584))),28672675225045-12857)]]then if c<=o[F[p(r(389381-424342),26360763404912-(-436375))]]+o[F[p(r(132227-167101),27354517434321-(-935233))]]then return l:release(F[p(r(528637-563428),24647719912897-(((1400979-((-772268+1073667)+691394))+-861903)-((13168053709-758384)%((842047+(-1200044-(-637405+179548)))+((633393675394-(-147691))%2639158423-(-750653))))%(-550581+12585648)))])end elseif c<=o[F[p(r(856718-891713),-8840+15227252496723)]]then return l:release(F[p(r(763387-798331),((1718309670%(12782724-937159)+-1138965)+38233)+16783867477283)])end if c<=-214054-(211698+-425752)then return l:release(F[p(r(553622+-588629),1.9192018094222e+15%23693849693706-612764)])end local Y,k=a[F[p(r(-823613-(-130317-658378)),-256843+21010329206966)]]+(Q/c)*o[F[p(r(948483-983350),26178807548966-744530)]],a[F[p(r(-846900+((-205173+325625685%2228423)+(1757520-1016196))),25337257037787-(-455551))]]+(y/c)*o[F[p(r(-674044-(-639068)),298646+17366966110454)]]return l:issue(Y,k,C and j or a[F[p(r(-368619-(-686200+(430197+(265996+-343720)))),-372392+26800703185798)]],R,C)end function J.issue(L,J,K,V,P,R,I)local l,a=L[F[p(r(-780815-(-745838)),30816794981760-396726)]],L[F[p(r(-864636+829782),28700297493816-((-2366566-(-452884+(99189+-210067)))-(-228211+((-718219-871754996%6971597)-(-494567)))))]]if a and(P>=a and P-a<z[F[p(r((-194312-(-379076))+-219640),(824313+-889405)+10006673813504)]])then return e(F[p(r((213085+-935814)+687817),(14343672183370-835319)-(-114939))])end if l then local V,P=J-l[F[p(r(-286969+252016),35000154181008-984970)]],K-l[F[p(r(171229-206077),10634465984791-(-132989))]]if math[F[p(r(-489691-(-454804)),255440+13844866451538)]](V*V+P*P)<((I or z[F[p(r(-697590-(-662661)),815219885224-(-949800))]]))then return e(F[p(r(512712-547724),-455435+13268654570815)])end end L[F[p(r(-1021499+986588),27274806111165-1642036153%((321492752-545119)%22049854))]]=true L[F[p(r((-519257-(-283900))-(3080756430%12889295+-415493)),17298975100076-(-84866))]]={[F[p(r(-143673+108667),(-316340+25328134691482)-955201)]]=J,[F[p(r((201575033-(-306276-405482231%4009080))%4800820+-846990),12868140593390-(-360563))]]=K}L[F[p(r(-842635-(-628095+-179535)),286277+9585017111460)]]=P return e(R and F[p(r((1145289787%7147969-(342517+(-171865+(42143+(581223+-182755)))))+(-1267678-(-229383))),7626716059318-70989)]or F[p(r(-279765-(-244953)),-955878+23323157666420)],{[F[p(r((976131+-549530)-461500),(20425897865721-(-571847))-(-464383))]]=J,[F[p(r((-151862-(-505244))+-388196),(7577163696651-531481)-(877602+3973))]]=K,[F[p(r((611393+(-687764+-450334))+491806),17600165970440-(1653489-626593))]]=V})end function J.approach(l,J,K,V,R,I)if not P(V)then V=458294049%4927893 end if type(J)~=F[p(r(-100212-(-65353)),257021+6970257231401)]or type(K)~=F[p(r(-1006357+971511),-417366+27328956564488)]or not P(K[F[p(r(-432202+((596465-(-1017181+419022))-(-87592+884903))),-466186+31433345860915)]])or not P(K[F[p(r(1025653+(-2049837-(-989284))),13983666729481-(-3492))]])then return e(F[p(r(838006+-872799),16912930511442-(-322626))])end R=P(R)and R or z[F[p(r(1030031+((349881-889003)+-525912)),(24638317081573-957231)-(-899654))]]I=P(I)and I or math[F[p(r(808235-843022),32263469539890-1026257)]](z[F[p(r(-280686-(-245822)),23368204262491-1017406)]],R)local a,C,S=L(J[F[p(r(486074-520926),16437537569285-(-422684))]])if not a then return e(F[p(r(801973+-836970),(603865+33962967631276)-(-277086))])end local i,j=a-K[F[p(r(-1055064-(-1020236)),((-899113+-345195)-(-206077))+12549801501268)]],C-K[F[p(r(((18362-(-437453))+(748083+-1018720))+-219966),1.0334018569353e+15%(810189+7543078508030))]]local o=math[F[p(r(((-673778-(-346720))-(-739821))+-447599),969955+19852370310081)]](i*i+j*j)if o<=R then return l:release(F[p(r(783489+-818355),793884+13113133352522)])end local Q,y=K[F[p(r(19464-54463),-899184+2110895327639)]]+(i/o)*I,K[F[p(r((671308+(-209534+(-805490+-198226)))+506952),26132016864372-53317)]]+(j/o)*I local c=not P(K[F[p(r(368484+-403299),25847909693711-(-664609))]])return l:issue(Q,y,c and S or K[F[p(r(-405417+370511),87451191709249%734884087051)]],V,c)end return J end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- follow: the leash and the follow request of a follower (required as "party/follow")
+-- ============================================================================
+-- It decides WHERE a follower walks and WHEN a new request is due. It sends nothing: Task 12 gives `move` to the AXIOM adapter
+-- (movement.approach_to(point, false, "party")). The module calls no core function. Its only outside inputs are the members it is
+-- handed (a Member's `unit` is read with is_valid() / get_position(), pcall-guarded), the injected world_from_map and the `now`
+-- argument (seconds on the product clock; there is no other clock).
+--
+--   follow.new(opts) -> F
+--     opts.world_from_map(map_id, map_x, map_y) -> world_x, world_y, continent|nil
+--         Task 12 binds core.game_ui.get_world_pos_from_map_pos(map_id, vec2(map_x, map_y)), which returns `vec2 world_xy`
+--         (no z) and `continent_id` (0 = unknown; core.lua.txt:1641). The binding unpacks the vec2 into two numbers.
+--     opts.same_continent(map_id, continent) -> boolean|nil     optional
+--         true/false: is that map (and the continent world_from_map reported for it) on MY continent; nil = cannot tell.
+--   F:step(decision, me, leader, now, leash) -> { move = {x,y,z}|nil, stop = boolean, opts = { avoid_mobs = true }|nil, note = string }
+--     leash  the leash's outer edge L (10..20 yd, settings.party_leash; nil = 15): every distance is C.ranges(L) (0.2.39: the
+--            follower keeps between ranges.inner = 8 yd and L, at ranges.goal behind the leader)
+--     move   (0.2.46: behind a WALKING leader, the leader's own position - THE PURSUIT below) the goal point, ranges(L).goal yd from the leader at the leader's height (the follower's own height for a map-only
+--            leader): BEHIND a walking leader on its line of travel (follow-up C: the follower walks the leader's way and arrives
+--            facing its direction of travel), else on the line leader -> follower. It is given only when a request is due; Task 12
+--            passes it to client:move_to(move, done, r.opts).
+--     opts   present exactly when move is: the AXIOM option table of the "Follow a unit" recipe (avoid_mobs keeps off other mobs).
+--     stop   true ONCE when a request this module issued is still pending and the follower no longer has to walk (it is within
+--            ranges(L).stop of the goal and ranges(L).rest of the leader, or the decision left "follow", or this client became
+--            the leader). Task 12 turns it into
+--            stopping a walk THIS product started; it never stops a walk it did not start.
+--   THE PURSUIT (0.2.46): behind a WALKING leader the move aims at the leader itself; a follower starts beyond ranges.goal +
+--   C.TRAIL_START and its walk is stopped within ranges.goal of the leader (it trails without stop-and-go).
+--   THE LEASH HYSTERESIS (0.2.39 band): a follower that is not walking starts beyond L or nearer than ranges.inner (8 yd: it steps
+--   back out) of a standing leader; a walk of ours goes
+--   on (re-aimed under the cadence / shift rules) until the follower is within ranges(L).stop of the goal AND between ranges.inner
+--   and ranges(L).rest (halfway between the goal and L) from the leader. Stopping short of L means the leader's next step does not start a walk at once
+--   (the follow-up C stop-and-go on one ring).
+--   THE DIRECTION OF TRAVEL: the leader's position is sampled on every step; a move of at least TRAVEL_MIN yd (and at most
+--   TRAVEL_MAX: a jump is no direction) within HEADING_KEEP s gives its direction. A follower AHEAD of the leader (the leader walks
+--   towards it) keeps the goal on its own side, never walking through the leader to its back. Nothing here turns the player.
+--     note   why there is no move (diagnostics, one fixed word): "issued" "no_decision" "not_following" "no_leader" "leader_unknown"
+--            "no_self_position" "near" "cadence" "unchanged" "other_continent" "continent_unknown" "issued_approx_z" "map_position_unknown"
+--            "map_position_stale" "leader_starting" (0.2.46).
+--   F:approach(me, place, now, within, goal) -> the same result shape as step (0.2.45): walk to `goal` yd from a place (a member,
+--                      a corpse) until within `within` yd of it, at ANY distance (corpse / rest gathers, a fighting member)
+--   F:finished(ok)     the walk of the last request is over (done() fired with any outcome) or the caller never dispatched it
+--                      (AXIOM unavailable): nothing is pending and the goal is forgotten, so the next step may ask again even if
+--                      the leader did not move. The cadence clock is kept, so retries stay MOVE_CADENCE apart. `ok` is not used.
+--   F:reset()          forget the pending request, the last goal and the cadence clock (product start, unload, party change).
+--   F:locate(member)   -> { x, y, z|nil, source = "unit"|"map", continent|nil, map_id } or nil.
+--                         "unit": the member's game object is in range, so x,y,z are exact.
+--                         "map":  out of object range: x,y from world_from_map, NO z (the map has no height). Only for a plausible
+--                                 map position (0 < x <= 1, 0 < y <= 1).
+--
+-- Which decisions move: action "follow" of a follower. Every other action (advance, wait, assist, do, turnin, recover) and the
+-- roles "leader" and "solo" never move.
+--
+-- The recipe is the AXIOM "Follow a unit" page: move_to at most every MOVE_CADENCE s, a goal that shifted less than MOVE_MIN_SHIFT
+-- yd from the last ISSUED one is not asked again (AXIOM ignores it anyway), a re-aimed move_to does not stop the walk, so no
+-- stop is requested while the goal is still being followed.
+--
+-- AXIOM place format (getting-started---axiom-docs.txt:86): "Places are the game's world coordinates in yards: a table
+-- { x = ..., y = ..., z = ... } or a vec3." Every move_to example carries z, "arrived" is measured "height included"
+-- (walk-commands---axiom-docs.txt:65), and nowhere is z optional. A z-less place is therefore NOT sent.
+--
+-- A leader out of object range is known only by its map position (no z). Ruling: when it is fresh (member.seen_at within
+-- FOLLOW_MAP_FRESH s), plausible (0 < map_x <= 1, 0 < map_y <= 1; (0,0) is "no data") and on my continent, the same cadence /
+-- shift / pending rules apply and the move uses the FOLLOWER'S OWN z (note "issued_approx_z"). Once the leader is in object range
+-- the normal branch re-aims at the exact z by itself.
+-- 0.2.49 (user 2026-12-11: "recode any Follower logic remove any minimum distance settings"): THE BAND, THE PURSUIT and THE
+-- DIRECTION OF TRAVEL above are replaced by one rule with fixed distances (party/constants ranges(), no leash slider):
+--   a follower that is not walking starts a walk when it is farther than ranges().leash (15 yd) from the leader; the walk aims
+--   ranges().goal (4 yd) short of the leader on the follower's side (re-aimed under the cadence / shift rules - a re-aimed
+--   move_to does not stop the walk, so a walking leader is trailed without stop-and-go) and is stopped once the follower is within
+--   goal + stop (6.5 yd) of the leader. There is no inner edge: a follower near the leader is never sent back out.
+--   Behind a WALKING leader (sampled at most every 0.3 s, >= C.LEADER_MOVING yd/s, kept C.MOTION_KEEP s) it starts beyond
+--   C.FOLLOW_TRAIL (8 yd) and aims at the leader itself, stopped only within ranges().goal: at one run speed a follower that
+--   waited for 15 yd would trail at 15 + its start lag and hold the leader's 15 yd wait (tests/test_polestar_party_pursuit_0246).
+--   The leash argument of step() is ignored (kept so callers need not change).
+-- ============================================================================
+
+local C = require("party/constants")
+
+local follow = {}
+follow.__index = follow
+
+local reported = {}
+
+--- Report an error once per place (AGENTS.md section 4: not every frame).
+local function report(where, err)
+    if reported[where] then return end
+    reported[where] = true
+    local msg = "[Polestar Party] follow " .. where .. ": " .. tostring(err)
+    local errorlog = package.loaded["errorlog"]
+    if type(errorlog) == "table" and type(errorlog.error) == "function" then
+        local ok = pcall(errorlog.error, "follow." .. where, tostring(err))
+        if ok then return end
+    end
+    if type(core) == "table" then
+        pcall(function() if type(core.log_error) == "function" then core.log_error(msg) end end)
+    end
+end
+
+local function finite(n)
+    return type(n) == "number" and n == n and n ~= math.huge and n ~= -math.huge
+end
+
+--- Game objects and positions come from the client as userdata, tests use tables: both can be indexed.
+local function indexable(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+--- A call on a unit, guarded: the value or nil.
+local function unit_call(unit, method)
+    if not indexable(unit) then return nil end
+    local okf, fn = pcall(function() return unit[method] end)
+    if not okf then report("unit." .. method, fn) return nil end
+    if type(fn) ~= "function" then return nil end
+    local ok, value = pcall(fn, unit)
+    if ok then return value end
+    report("unit." .. method, value)
+    return nil
+end
+
+--- x, y, z of a valid game object, or nil.
+local function unit_position(unit)
+    if unit_call(unit, "is_valid") ~= true then return nil end
+    local p = unit_call(unit, "get_position")
+    if not indexable(p) then return nil end
+    local okp, x, y, z = pcall(function() return p.x, p.y, p.z end)
+    if not okp then report("position", x) return nil end
+    if not (finite(x) and finite(y) and finite(z)) then return nil end
+    return x, y, z
+end
+
+function follow.new(opts)
+    opts = type(opts) == "table" and opts or {}
+    local self = setmetatable({}, follow)
+    self.world_from_map = type(opts.world_from_map) == "function" and opts.world_from_map or nil
+    self.same_continent = type(opts.same_continent) == "function" and opts.same_continent or nil
+    self.pending = false         -- a request issued by this module has not been reported finished or stopped
+    self.last_goal = nil         -- { x, y } of the last ISSUED request
+    self.last_at = nil           -- `now` of the last ISSUED request
+    self.cache = nil             -- the last world_from_map answer, for the same map position
+    self.sample = nil            -- 0.2.49: { key, x, y, t } the leader's last position sample (its motion)
+    self.moving_at = nil         -- 0.2.49: `now` the leader was last seen walking
+    return self
+end
+
+function follow:reset()
+    self.pending, self.last_goal, self.last_at, self.cache = false, nil, nil, nil
+    self.sample, self.moving_at = nil, nil
+end
+
+--- 0.2.49: is the leader walking? Its position is sampled at most every MOTION_SAMPLE s; a leader that covered LEADER_MOVING
+--- yd/s or more (and no more than MOTION_JUMP yd: a teleport / flight is no walk) is walking for MOTION_KEEP s after that.
+local MOTION_SAMPLE, MOTION_JUMP = 0.3, 40
+function follow:leader_moving(key, x, y, now)
+    local s = self.sample
+    if not s or s.key ~= key or now < s.t then
+        self.sample, self.moving_at = { key = key, x = x, y = y, t = now }, nil
+        return false
+    end
+    if now - s.t >= MOTION_SAMPLE then
+        local dx, dy = x - s.x, y - s.y
+        local moved = math.sqrt(dx * dx + dy * dy)
+        if moved <= MOTION_JUMP and moved / (now - s.t) >= C.LEADER_MOVING then self.moving_at = now end
+        if moved > MOTION_JUMP then self.moving_at = nil end
+        self.sample = { key = key, x = x, y = y, t = now }
+    end
+    return self.moving_at ~= nil and now - self.moving_at <= C.MOTION_KEEP
+end
+
+--- The walk of the last request is over (any outcome, or the caller never dispatched it). Nothing is pending any more and the
+--- goal is forgotten, so the next step may ask again even when the leader did not move. `last_at` is kept on purpose: the cadence
+--- still spaces the retries of a walk that failed, ended short of the goal or was skipped.
+function follow:finished(ok)
+    self.pending = false
+    self.last_goal = nil
+end
+
+--- World x, y (and the continent) of a map position through the injected function; nil when it answers nothing usable.
+function follow:world_xy(map_id, mx, my)
+    local c = self.cache
+    if c and c.map_id == map_id and c.mx == mx and c.my == my then return c.x, c.y, c.continent end
+    if not self.world_from_map then return nil end
+    local ok, x, y, continent = pcall(self.world_from_map, map_id, mx, my)
+    if not ok then report("world_from_map", x) return nil end
+    if not (finite(x) and finite(y)) then return nil end
+    if not finite(continent) then continent = nil end
+    self.cache = { map_id = map_id, mx = mx, my = my, x = x, y = y, continent = continent }
+    return x, y, continent
+end
+
+--- A usable map position: both 0 < v <= 1. (0,0) is "no data" in the roster, not a place.
+local function plausible_map(mx, my)
+    return finite(mx) and finite(my) and mx > 0 and mx <= 1 and my > 0 and my <= 1
+end
+
+function follow:locate(member)
+    if type(member) ~= "table" then return nil end
+    local x, y, z = unit_position(member.unit)
+    if x then return { x = x, y = y, z = z, source = "unit", map_id = member.map_id } end
+    if finite(member.map_id) and member.map_id > 0 and plausible_map(member.x, member.y) then
+        local wx, wy, continent = self:world_xy(member.map_id, member.x, member.y)
+        if wx then return { x = wx, y = wy, z = nil, source = "map", continent = continent, map_id = member.map_id } end
+    end
+    return nil
+end
+
+--- true / false / nil (unknown): is a map-only leader on my continent?
+function follow:on_my_continent(me, leader, loc)
+    if finite(me.map_id) and me.map_id == leader.map_id then return true end
+    if self.same_continent then
+        local ok, answer = pcall(self.same_continent, leader.map_id, loc.continent)
+        if not ok then report("same_continent", answer) return nil end
+        if answer == true or answer == false then return answer end
+    end
+    return nil
+end
+
+local function result(note, move, stop)
+    local r = { move = move, stop = stop == true, note = note }
+    if move then r.opts = { avoid_mobs = true } end
+    return r
+end
+
+--- A follower that has to stop what it started: the stop is emitted once.
+function follow:release(note)
+    if self.pending then
+        self.pending = false
+        self.last_goal = nil                                                 -- last_at stays: a flapping decision keeps the cadence
+        return result(note, nil, true)
+    end
+    return result(note, nil, false)
+end
+
+function follow:step(decision, me, leader, now, leash)
+    if type(decision) ~= "table" then return result("no_decision") end
+    if not finite(now) then now = 0 end
+    if decision.action ~= "follow" or decision.role == "leader" or decision.role == "solo" then
+        return self:release("not_following")
+    end
+    if type(me) ~= "table" or type(leader) ~= "table" or me.key == leader.key then return result("no_leader") end
+
+    local loc = self:locate(leader)
+    if not loc then
+        if finite(leader.x) or finite(leader.y) then return result("map_position_unknown") end
+        return result("leader_unknown")
+    end
+    local approx = loc.source == "map"
+    if approx then
+        -- Out of object range: the map position has no height, so the move uses the follower's own z (see the header).
+        if not (finite(leader.seen_at) and now - leader.seen_at <= C.FOLLOW_MAP_FRESH) then return result("map_position_stale") end
+        local same = self:on_my_continent(me, leader, loc)
+        if same == false then return result("other_continent") end
+        if same == nil then return result("continent_unknown") end
+    end
+
+    local mx, my, mz = unit_position(me.unit)
+    if not mx then return result("no_self_position") end
+
+    local R = C.ranges()
+    local dx, dy = mx - loc.x, my - loc.y
+    local d = math.sqrt(dx * dx + dy * dy)
+    -- 0.2.49: a STANDING leader: start beyond R.leash (15), aim R.goal (4) short of it, stop within R.goal + R.stop (6.5).
+    -- A WALKING leader (both run at one speed, so a follower that waits for 15 yd trails at 15 + its start lag for the whole walk
+    -- and keeps the leader's 15 yd wait flapping): start beyond FOLLOW_TRAIL (8) and aim AT the leader (AXIOM's arrival never
+    -- ends the walk early); it is stopped only within R.goal of it, and by the standing rule once the leader stands.
+    local moving = self:leader_moving(leader.key, loc.x, loc.y, now)
+    if moving then
+        if self.pending then
+            if d <= R.goal then return self:release("near") end
+        elseif d <= C.FOLLOW_TRAIL then
+            return self:release("near")
+        end
+        -- 0.2.51 (log 2026-12-11: 1,273 walk requests in 27 min, one every 0.5 s behind a walking leader): a running walk is
+        -- re-aimed only once the leader has moved C.MOVING_SHIFT yd (AXIOM keeps walking to the last goal meanwhile)
+        return self:issue(loc.x, loc.y, approx and mz or loc.z, now, approx, self.pending and C.MOVING_SHIFT or nil)
+    end
+    if self.pending then
+        if d <= R.goal + R.stop then return self:release("near") end
+    elseif d <= R.leash then
+        return self:release("near")
+    end
+    if d <= 0 then return self:release("near") end
+    local gx, gy = loc.x + dx / d * R.goal, loc.y + dy / d * R.goal  -- R.goal short of the leader, on my side
+    return self:issue(gx, gy, approx and mz or loc.z, now, approx)
+end
+
+--- The cadence / shift rules of the "Follow a unit" recipe, then the request (shared by step and approach).
+function follow:issue(gx, gy, gz, now, approx, min_shift)
+    local last, at = self.last_goal, self.last_at
+    if at and now >= at and now - at < C.MOVE_CADENCE then return result("cadence") end
+    if last then
+        local sx, sy = gx - last.x, gy - last.y
+        if math.sqrt(sx * sx + sy * sy) < (min_shift or C.MOVE_MIN_SHIFT) then return result("unchanged") end
+    end
+    self.pending = true
+    self.last_goal = { x = gx, y = gy }
+    self.last_at = now
+    return result(approx and "issued_approx_z" or "issued", { x = gx, y = gy, z = gz })
+end
+
+--- 0.2.45 (user 2026-12-10: "allow a party member to path to another party member even if the party member is further away
+--- than the setting"; corpse and rest gathers): walk to `goal` yd from a place - a member's locate() answer or a corpse
+--- { x, y, z|nil } - and stand within `within` yd of it. NO distance cap. A walk starts beyond `within`; a walk of ours goes on
+--- until the follower is within `within` (then the stop is emitted once). A place with no height uses my own z ("issued_approx_z").
+--- The same cadence / shift / pending rules as step(); it never turns the player.
+function follow:approach(me, place, now, within, goal)
+    if not finite(now) then now = 0 end
+    if type(me) ~= "table" or type(place) ~= "table" or not finite(place.x) or not finite(place.y) then
+        return result("no_place")
+    end
+    within = finite(within) and within or C.GATHER_WITHIN
+    goal = finite(goal) and goal or math.min(C.GATHER_GOAL, within)
+    local mx, my, mz = unit_position(me.unit)
+    if not mx then return result("no_self_position") end
+    local dx, dy = mx - place.x, my - place.y
+    local d = math.sqrt(dx * dx + dy * dy)
+    if d <= within then return self:release("near") end
+    local gx, gy = place.x + dx / d * goal, place.y + dy / d * goal       -- on my side of the place
+    local approx = not finite(place.z)
+    return self:issue(gx, gy, approx and mz or place.z, now, approx)
+end
+
+return follow

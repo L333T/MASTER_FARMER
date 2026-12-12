@@ -1,1 +1,145 @@
-return(function(...)local c={"D23";"D)-?ogC;:=*sUX?U^ab";"D^u*0bBK";"EJL22BV==","EPqsXqCL=";"DfF_O^","DBGs<VD/PC)k.3oaI^WkB4G2DL!_k/O\"<R\\Ae\"Zd","E+9vwqChx";"D/r@.uc#]A``K","E++==";"D3qc0aH7[","Esn+xHjtP";"DZ`T!RBibG9]ul[","DJ#LoBop","D)CPs2.W\"9>h1","Dn4fq;tl.","D]]a1I";"En12pr+qcX6C5dbiWJ+==","Derm3DoUe.jHe","D9)N[\\s^9_;";"EiGZ9LiX=";"EorRhievx","DBZ*$";"E2UWyirqxS+==","ENoEIEiY5EiKUmp67/K+=","DIGa7:";"DTd?a9";"D:Ku6gBbM";"ECsMtpV==";"EyciaBV==","EZbEa","D<iB^>","D4b#hX";"ECs/Hxq5O";"ETJvgXtD=";"EE9XMfpB9";"De/$XDScEnEOCQM:_&_";"DG&p+","Ea7eqQHYw";"D)A4!a","DLCdp:","EeAoe8WL=";"DiN93)SMQg`crg:LCj","ERC80qililhySKb0k77+=","EYk7ieIL=","D*6b3nb$,";"Dm,Cpai<V,[BkUF&Kcfe";"DW@ji7ns";"EFiY7kVf=";"Dbt_4)&%@";"EhAZnK+==";"D3cI>na[";"D%1","EITbU","D";"EXlXnkZNQ";"ECHZ=","Eccbqzlbk";"D\'H","EdZo=","D]`?#H","En/iwbZ==";"EHj77oV==","DDh1j","E8MhwclqY34GO"}for d,n in ipairs({{2096613505%9706544;74658+-74593},{398546+-398545,496401+-496355},{-541477-(-541524),220064+(864885+(463118+-1548002))}})do while n[908644-908643]<n[(684515+242211)+-926724]do c[n[-839020+839021]],c[n[((-967854+769958)+413732)+(-107915-1305507495%8367946)]],n[534029560%((519170+4566189)-(-99394))],n[606954-606952]=c[n[(162871815850%2961369966)%(1375243752%((-1154231-(-395614-84284))+24122560))]],c[n[902592+-902591]],n[729380722%(8250105-54816)]+(-193880-(-193881)),n[-587191+587193]-1686274723%(2888877495%23804636)end end local function P(d)return c[d+(715321+-686600)]end do local d=c local n=string.len local R=table.insert local Y=type local r=table.concat local z=string.sub local K=math.floor local M={j=284191-2181262962%9523925,["/"]=1733705863%(1598217468%17658676);n=-34814+34836,S=592745+-592715;V=226962-226930;l=-835522+(34488+3169111579)%(((1776006894-360832)-723940)%18745691),["7"]=539269-539236;a=401058-(297641+103406),t=295030404%2610888,U=2560322903%(3379686532%(163534+16514107)),Y=(472787537774%2569554293)%(11620584-(-227111)),E=273229508%(-775020+(17633530-786189)),A=2322774610%15082952;g=(776780+-95226)-(-787225+1468764),["4"]=139287+-139241,Q=(391503+1225889438)%(-584231+(7536252-598234));W=590935933%3887736;D=117067620%(((-117962+-1518527)-(-945027))+13698970),v=25548-25523;w=230438365%12128334;G=1005106+-1005054;p=1944064756%9868349;J=606434-606387,N=((519510-(-400929))+1262619239)%9025283,y=110947+-110906,["6"]=492557-492523;h=-695368+(498450972-751051)%5461588;C=-849659-(-849701);R=1047791+-1047770;q=1035008+-1034991,z=220702+-220640;H=539558+-539534;d=1039908+-1039882,L=549924115%6469695,x=(-302812+-633442)+936291,B=613998-613989,o=1750681540%10806676,Z=-102937-(-102953),u=40827674%(2375643535%10797616);["0"]=(108470468917%((24845613519-(-929598))%460238561))%(-31984+7530552);P=90534-90533,["2"]=1283398229%(2806291706%(24189953-(-362326+(1336087110-(-33280)))%17335812));I=2861131427%12123438;K=-761330+761334,k=806028391%5676256;M=566249-566213,["9"]=(83594149245%720676617)%14923714;F=606276624%3331190;["5"]=1669864590%13045817;T=424847281%2441651,["1"]=1653985858%15174182;m=504048+-504038;r=-431042-(-431080);["8"]=806435-806378,e=1229109013%7981227;X=((-49796+-977604)+1282674)+-255218;O=140597778%688740+-94812;b=127425+-127417,i=-184051-(-184078);s=590854-590791;f=-152866-(-152878);c=(137342-(((490989-(-979131))-543121)-598250))-(-191450);["+"]=5475662%2737831,["3"]=379252837%6772372}local B={["("]=-531636+(-671031+1202715),["<"]=-551508-(-136774-414738);f=-406037-(-757834-(-351734));n=(534985+3014050857)%13518322;e=96977703%1114686;["6"]=((-916+320037)-275336)-43772,[">"]=723580-723510;p=1456404773%13003614,["$"]=(897635+-610748)+(-38857-248015);["-"]=129592+-129509;["4"]=-322438+(460133+-137631);K=-929170+929193,[";"]=-200990-(-201071);["^"]=165424+-165383;["]"]=251466-251435;C=124857632%1920886,["!"]=873342600%3700604;s=861129240%8442443;["\\"]=38082481%3173535;m=(457736+-119604)-(-278582-(-616656)),Y=(2898155218%11545673-(537194+-949307))-603365;r=-93056+93068,L=2032201268%8757805-390499;["9"]=1041467-1041466;q=-84722+84794;["1"]=-198555+(1080919-((-950354+2674862)-(-918782+1761010))),["&"]=(-2086830-(-1044054))+1042821,P=(3276376973-(-1471947-(-788309)))%16467641,N=-907741+907763;I=-587865-(-587894);a=1047658+-1047639,["2"]=1629174966%10715181+-467454;o=848605237%10879554;R=246277-246217,g=2268606964%(397185378%25366963),["."]=-232079+1444239289%8298892,Q=284047-283974;[","]=888569024%9160505;["+"]=-531643+531708;["3"]=3511507766%14692501;["["]=-456394-(-456445);["8"]=232352357%9294091,l=-361682+361751,["%"]=-550710-(-550772),c=(30175023675%121733203)%1485035;["0"]=474708927%3651607;t=1667874877%8597293,B=-114300-(-114337),["\'"]=94281-94231,H=-3687+3698;["`"]=-245589-(-245644),U=137448793%7234144,Z=503912+-503882;h=-187424-(-187468),["5"]=1914437541%16362714;[":"]=-287154+287222;V=219463618%1239907;E=1336249214%14215417,j=2070381580%10198924,X=(-59192+162118)-102860,["#"]=513681-513675;["@"]=(485320+57781)-543023;W=184952042%(164944874%(8317692184%35162856)),A=112636-((-791478+1638929)-2998303071%(-68462+13632119));["\""]=926747-926709;J=724164-(605604+118550),d=1011093-1011019;["*"]=(409730862494%3151862850)%(971508+4653229734%(248413+19658625)),G=788658+-788634,O=(331221-(-418613))+-749806,M=636588+-636511;[")"]=1002032+((-118805+-879488)-3713);S=-918762+918808,T=608208-608168,_=(-527840+759408)+-231488;u=-400938-(((((-672452-(-381099))-(-182648))+-842777)+538221)-(-12270)),D=723600513%5131918;i=-21388+21422;b=(-972395-(-284601))-(312988-1000815),F=((767123+-59715)+-1422395)+715036;["="]=306683+-306616,["7"]=(558347892%6485979+310962367)%((592880334902%2419972569)%(1204048996%13723265));k=269862+(630674-1389175953%6805272);["/"]=61228+(-565666-((((408832-(-111812))+-2089021)-(-704091+-119201))+240600));["?"]=2885163030%(12900994-675727)}local e=string.char for x=-464828+464829,#d,68439-68438 do local b=d[x]if Y(b)=="string"then local Y=z(b,-155926-(-155927),2088051126%16704409)if Y=="E"then b=z(b,158077-158075)local Y=n(b)local B={}local k=804165077%15464713 local v=994540+-994540 local c=827719-827719 while k<=Y do local d=z(b,k,k)local n=M[d]if n then v=v+n*((529990408%(985503991%6107075))^(((504606+-504603)-c)))c=c+(-965822-(-965823))if c==408475+((-926627+597631)+-79475)then c=588413+-588413 local d=K(v/(-621077-(-527215+-159398)))local n=K((v%(1253278732%7881844))/(1233831592%9564584))local Y=v%((-914843-(-330833))+584266)R(B,e(d,n,Y))v=((2840615207-180200)-(872204+((83825+-460718)-375587)))%16046979 end elseif d=="="then R(B,e(K(v/(155044-(-102255+191763)))))if k>=Y or z(b,k+(-467953+(934202632-(-992581)))%4268161,k+189103195%3501911)~="="then R(B,e(K((v%(-211920-(-277456)))/(1267333518%13054816+-1016110))))end break end k=k+(-563942-(-563943))end d[x]=r(B)elseif Y=="D"then b=z(b,-553889+553891)local Y=n(b)local M={}local k=-668215-(-668216)while k<=Y do local d=(Y-k)+((((-1545675-(-920416))-(-687081+(47707+451124)))-(-552690))-(865414-749734))local n=d>=304838-304833 and-514042+514047 or d local r=1048476160%9117184 local x=n>1180318433%7110352 for d=213796-213796,1111170724%12626940,-855886-(-855887)do local R if d<n then local n=z(b,k+d,k+d)R=B[n]if not R then x=false break end else R=-60329-(-74815+14402)end r=r*(-269218+269303)+R end if x then local d=K(r/(288692704%20916576))%((-1262655-(-1230665-(-719637)))-(-751883))local Y=K(r/(236505712%1407382))%(-559833+(975898-415809))local z=K(r/((1025362+(860663+(-3098359-(-482979))))-(-246770-482841)))%(364027203%2657131)local B=r%(1040882+((892840+-42560)+-1890906))if n==207798053%4329126 then R(M,e(d,Y,z,B))elseif n==-426078-(-426082)then R(M,e(d,Y,z))elseif n==128703265%1812722 then R(M,e(d,Y))elseif n==-110597-(-110599)then R(M,e(d))end end k=k+n end d[x]=r(M)end end end end local v,k do local d=table[P(291848-320566)]local n=3320513731%15024949 local R=string[P(-189604+160927)]local Y=math[P(738728-767387)]local r=(357153+-1292250)-(-935097)local z=math[P(-280419+251727)]local K={}local M={}for d=(-98886-387367)+486254,195959-(358029+-162326),918315465%(767188+(-67697+1697252321)%12549312)do M[d]=d end repeat local n=Y(-844878+844879,#M)local r=d(M,n)K[r]=R(r-(889619+-889618))until#M==501650-501650 local B={}local function e()if#B==244514+-244514 then r=((r*((945447+(157994+-1348493))-(-245161))+(1014342+((750994+(32700665457944-(-480487)))-(-48304)))))%((-660413+538014)+35184372211231)repeat n=(n*(-192959+193085))%(611153-610896)until n~=(635097237-728916)%7929604 local d=n%(2639542091%14912667)local R=(-223317-(-223330))-((n-d))/(522142+(-152868+(-1243465-(-874223))))local Y=(z(r/(-233805+((-590593-(-266332))+558068))^R)%(-236867+4295204163))/(914691878%5681316)^d local K=z((Y%(-284924+4112559669%16716564))*(4294370538-(-596758)))+z(Y)local M=K%(-762046+827582)local e=((K-M))/((309577+628199)-872240)B={M%(473807+-473551),((M-M%(2538567595%10989469)))/(813692-(89173-(-724263)));e%(70369+(-505456-(-435343)));((e-e%(60754-60498)))/(3434907144%(5868128106%30331693-426469))}end local d=#B local R=B[d]B[d]=nil return R end local x={}v=setmetatable({},{[P(469598-498314)]=x,[P(-577237-(-548575))]=nil})function k(d,R)local Y=x if(Y[R])then return R else B={}local z=K r=R%(-637222+(35184373623282-897228))n=R%(367944+-367689)+7275833%(-983650+8259481)local M=#d Y[R]=P(-72932+44247)local x=1211648248%4846592 local b=P(106174-134859)for n=31235883%439942,M,72025337%4777672+(442594+-802850)do x=(((string[P(-439162-(1450385374%14798914-502285))](d,n)+e())+x))%(-122501-(-122757))b=b..z[x+3189235561%15710520]end Y[R]=b end return R end end local d={}local n=.2 local R=-779858+779866 local Y=-20860+20890 local r=398181+-398121 local z=nil local K={}local M=-844043+844043 local function B(d)local n,R=pcall(d)if n then return R end return nil end local function e()if z==nil then local d,n=pcall(require,v[k(P(566269+-594937),26633532863586-(229424+-916918))])z=((d and(type(n)==v[k(P(-787564-(-1392117-(-633223))),-639330+13344131531687)]and type(n[v[k(P(-938527+(56473+((-139940+627766)-(-373474+1701649124%(254237664%22319209))))),-779199+34037456634659)]])==v[k(P((957826+-601988)-384558),17521637946581-(-842908))])))and n or false end return z or nil end local function x()local d,n=pcall(require,v[k(P(663494+(707242+-1399432)),(21533666173703-(-976762))-(-905887))])return d and(type(n)==v[k(P(-11944-16754),(1003325+11348657968707)-(-953054))]and B(n[v[k(P(425810-454519),-876572+18888278114061)]]))or-923732-(-923732)end function d.shape(d)if type(d)~=v[k(P(520259-548978),20823798904281-(962519+-700803))]then return v[k(P((996835+-252245)+-773254),-683934+4305207048312)]end if d[v[k(P(-946334+917652),35007117426673-500500)]]then return v[k(P(-842921-(-814258)),27620761262068-(-338119+226917))]end if d[v[k(P(525883+((-434949+(((-1978239-(-975446))-((974679+(821234+-2096616))+(-733677-(-186739))))-(991934-829726)))-(-197715))),911303+29074491180067)]]then return v[k(P(-49106+20398),(32034832272316-(-128651))-(437429-(-473915)))]end if d[v[k(P(813955-842649),238656+33216724795348)]]==v[k(P(224642-253320),24775732487773-(-476535))]or d[v[k(P(947848-976558),9437502031428-(-907556))]]then return v[k(P(-708355-(-679684)),3806556879945-(-722278))]end return v[k(P(433205664%2605580-708096),31182137788746-(-607816))]end local function b(d)if type(d)~=v[k(P(65620-94308),20573186880378-(-235370))]then return nil end return#d end function d.hits(z,c,X,i,Q)local j=e()if not j or type(z)~=v[k(P(-628723-(-600028)),((707885+-305514)+56937)+12767556578765)]or not c then return nil end local H=z[v[k(P(-897584+868908),1028333+19972888757257)]]or{}local s=d[v[k(P(299894-328585),-43955+24699458239897)]](H)if s~=v[k(P(-585676+557018),10773839419839-(-692486))]and not X then return nil end local o=tostring(z[v[k(P(637925+-666642),(-99648+994327)+31835022015240)]]or z[v[k(P(-914899+886216),15683614301558-281015)]])..(v[k(P(458555-487242),615019+13369946567086)]..tostring(X and B(function()return X:get_guid()end)or v[k(P(356668-385337),18364967707945-2665)]))local D=x()local O=K[o]if O and D-O[v[k(P((1433323-(-68893+643820))-(112753474131%555447411)%16241472),30346186393018-(-498189))]]<n then return O[v[k(P(-128063-(899580-998929)),(-538181-(-494274+(770541+-400161)))+13479424112984)]],O[v[k(P((904229+-581772)+-351143),946995844101-(-641166))]]end local q=tonumber(z[v[k(P(-400451+(63227-(-308544))),34121510754678-29338)]])or 645053220%2654540 local p=tonumber(H[v[k(P(8397-37078),27368485764568-501736)]])or R local V=tonumber(Q)or Y if V<=81989820%1906740 then V=(s==v[k(P(-104495+75788),-444572+17089449056297)])and p or Y end local S=tonumber(i)or 1028347+-1028347 local a=B(function()return c:get_position()end)if not a then return nil end local h=j[v[k(P(-524699-(-496006)),6587822120897-(-895974))]]or{}local J=j[v[k(P(829995+(239636+((1430399157-(-90082))%9859456+-1966447))),20570592481825-(-1016594))]]or{}local G,I=nil,nil if s==v[k(P(-521484+492794),558991+6055127469544)]then local d=B(function()return j:new_spell_data(q,V,p,S,-82173+82173,h[v[k(P(453991+-482647),580583+19060615010898)]],J[v[k(P(-565601+536934),31542513852714-(-308809))]],a)end)local n=d and B(function()return j:get_cast_position(X,d)end)if type(n)==v[k(P(159044+-187716),170260+6468366214719)]and type(n[v[k(P(610769+(-668154+1230061996%13369927)),-129784+34941865885027)]])==v[k(P(178742+-207426),29036667153041-(-625669))]then G,I=n[v[k(P(-279126-(-250411)),-833626+34682700384994)]],n[v[k(P(277591+-306248),28218510448681-(-370398))]]end elseif s==v[k(P(-907672+(1519789-640817)),-969723+(14610578340789-(-920329)))]then local d=B(function()return j:new_spell_data(q,p,p,S,-50895+50895,h[v[k(P(-47749+(368296+(-689891+340669))),29526605600529-676124)]],J[v[k(P(338305-367011),24944632555662-((-393277+1203536)-131697))]],a)end)G=d and b(B(function()return j:get_circle_list(a,d)end))elseif s==v[k(P(-660653-(-631964)),14487209980668-(-774605))]then local d=B(function()return X:get_position()end)local n=d and B(function()return j:new_spell_data(q,p,p,S,((2077059749-(-1030581-(-411924)))-(-378289))%10656701,h[v[k(P((-1777661-(-716709))-(-1032292)),39180151392077%6530026130422)]],J[v[k(P(-1028480-(-999781)),280109+33703196963160)]],a)end)if n then n[v[k(P(-372366-((-65381+-305774)+2196101822%13071871)),29045321217341-875736)]]=tonumber(H[v[k(P(-565164+536503),659561+11958907150242)]])or r G=b(B(function()return j:get_cone_list(d,n)end))end else local d=B(function()return X:get_position()end)local n=d and B(function()return j:new_spell_data(q,V,p,S,463277+-463277,h[v[k(P(-538674+510008),-442705+(13772766569956-(-371151)))]],J[v[k(P(-600068+571367),-691909+27784112350634)]],a)end)G=n and b(B(function()return j:get_circle_list(d,n)end))end if type(G)~=v[k(P(-958696-(-929992)),-579795+(518789+31542535953539))]then G=nil end M=M+(628811-628810)if M>-758543-(-758843)then K,M={},618399656%4987094 end K[o]={[v[k(P(38185+-66859),324217+34352348709132)]]=D,[v[k(P(851458+-880171),(469981+-804310)+7315485896421)]]=G,[v[k(P(387866-3241525215%17148723),910398+1023131099012)]]=I}return G,I end function d.reset()K,M={},137039672%12458152 end return d end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- predict.lua - Sylvanas spell_prediction for the class rotations
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- WHY (2.248.0)
+--   The AoE role counted enemies within a fixed radius of the player or the
+--   target, and the first ticked AoE spell in list order won. Blizzard went to
+--   the target's feet, not to where the pack was.
+--
+-- WHAT
+--   For every catalog AoE spell (data/class_spells.lua role "aoe" - never
+--   guessed for other spells), the hits are PREDICTED by
+--   common/modules/spell_prediction with the spell's own shape, range and cast
+--   time:
+--     ground  (Blizzard, Flamestrike, Rain of Fire, Hurricane...)
+--             CIRCLE, MOST_HITS, cast position from get_cast_position;
+--     self    (Arcane Explosion, Whirlwind, Consecration, Holy Nova...)
+--             CIRCLE around the player at hit time;
+--     cone    (Cone of Cold, Dragon's Breath - catalog `cone = true`)
+--             CONE from the player toward the target, `angle` degrees;
+--     target  (Chain Lightning, Cleave, Swipe, Seed of Corruption...)
+--             CIRCLE around the target.
+--   smart.lua uses the count for the AoE condition, orders the AoE spells by
+--   predicted hits (most first), and casts ground spells at the predicted
+--   most-hits position. One prediction per spell per CACHE_S (the module's
+--   own advice: not every frame). Without the module everything falls back
+--   to the old radius count (nil answers).
+-- ============================================================================
+
+local M = {}
+
+local CACHE_S = 0.2
+local DEFAULT_RADIUS = 8
+local DEFAULT_RANGE = 30
+local DEFAULT_ANGLE = 60
+
+local sp_mod = nil           -- spell_prediction, false when unavailable
+local cache = {}             -- key -> { t, hits, pos }
+local cache_n = 0
+
+local function safe(fn)
+    local ok, v = pcall(fn)
+    if ok then return v end
+    return nil
+end
+
+local function lib()
+    if sp_mod == nil then
+        local ok, m = pcall(require, "common/modules/spell_prediction")
+        sp_mod = (ok and type(m) == "table" and type(m.new_spell_data) == "function") and m or false
+    end
+    return sp_mod or nil
+end
+
+local function now()
+    local ok, izi = pcall(require, "common/izi_sdk")
+    return ok and type(izi) == "table" and safe(izi.now) or 0
+end
+
+--- The shape of a catalog entry: "ground", "self", "cone" or "target".
+function M.shape(def)
+    if type(def) ~= "table" then return "target" end
+    if def.ground then return "ground" end
+    if def.cone then return "cone" end
+    if def.center == "self" or def.self then return "self" end
+    return "target"
+end
+
+local function count(list)
+    if type(list) ~= "table" then return nil end
+    return #list
+end
+
+--- Predicted enemies hit by catalog entry `e` (id, def) cast by `me` at
+--- `target`, and for a ground spell the cast position. nil when the module or
+--- the inputs are missing (the caller falls back to its own count).
+--- `cast_time` (s) and `max_range` (yd) come from the spell when known.
+function M.hits(e, me, target, cast_time, max_range)
+    local S = lib()
+    if not S or type(e) ~= "table" or not me then return nil end
+    local def = e.def or {}
+    local shape = M.shape(def)
+    if shape ~= "self" and not target then return nil end
+    local key = tostring(e.key or e.id) .. "|" .. tostring(target and safe(function() return target:get_guid() end) or "self")
+    local t = now()
+    local c = cache[key]
+    if c and t - c.t < CACHE_S then return c.hits, c.pos end
+
+    local id = tonumber(e.id) or 0
+    local radius = tonumber(def.r) or DEFAULT_RADIUS
+    local range = tonumber(max_range) or DEFAULT_RANGE
+    if range <= 0 then range = (shape == "self") and radius or DEFAULT_RANGE end
+    local ct = tonumber(cast_time) or 0
+    local mypos = safe(function() return me:get_position() end)
+    if not mypos then return nil end
+    local types = S.prediction_type or {}
+    local geos = S.geometry_type or {}
+
+    local hits, pos = nil, nil
+    if shape == "ground" then
+        local data = safe(function()
+            return S:new_spell_data(id, range, radius, ct, 0.0, types.MOST_HITS, geos.CIRCLE, mypos)
+        end)
+        local res = data and safe(function() return S:get_cast_position(target, data) end)
+        if type(res) == "table" and type(res.amount_of_hits) == "number" then
+            hits, pos = res.amount_of_hits, res.cast_position
+        end
+    elseif shape == "self" then
+        local data = safe(function()
+            return S:new_spell_data(id, radius, radius, ct, 0.0, types.MOST_HITS, geos.CIRCLE, mypos)
+        end)
+        hits = data and count(safe(function() return S:get_circle_list(mypos, data) end))
+    elseif shape == "cone" then
+        local tpos = safe(function() return target:get_position() end)
+        local data = tpos and safe(function()
+            return S:new_spell_data(id, radius, radius, ct, 0.0, types.MOST_HITS, geos.CONE, mypos)
+        end)
+        if data then
+            data.angle = tonumber(def.angle) or DEFAULT_ANGLE
+            hits = count(safe(function() return S:get_cone_list(tpos, data) end))
+        end
+    else
+        local tpos = safe(function() return target:get_position() end)
+        local data = tpos and safe(function()
+            return S:new_spell_data(id, range, radius, ct, 0.0, types.MOST_HITS, geos.CIRCLE, mypos)
+        end)
+        hits = data and count(safe(function() return S:get_circle_list(tpos, data) end))
+    end
+    if type(hits) ~= "number" then hits = nil end
+    cache_n = cache_n + 1
+    if cache_n > 300 then cache, cache_n = {}, 0 end
+    cache[key] = { t = t, hits = hits, pos = pos }
+    return hits, pos
+end
+
+--- Forget cached predictions (a new fight).
+function M.reset()
+    cache, cache_n = {}, 0
+end
+
+return M

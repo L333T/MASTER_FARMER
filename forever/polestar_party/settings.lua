@@ -1,1 +1,508 @@
-return(function(...)local x={",shYIkqS=";"}9!Hk;;\\q9",",hVoZ";",ykvT6iR2louE+o6Qx98uPUDGag7/M14gVkGfcUaDDwpZ17ClzYP0ZWpno+f24oY87me97zD/XaXLMwp1267TPO1o27gR/Cr5nVBip7j5UfVAwIt=";",IrGZ/9==",",RkjI4lqMy9==",",bh==",",7eiEGP3y","}tYC8^l%d-","}50G(t5;_>";"}9+gf!";"},SU";"}.&7B@AYUkV#2TL";"}[ps/7-\'`hT1r8]_qfm/O&r<)$)uYeP=*]ij1U\"IG)\'V)X\\D3mK2!(+G.9@sC]%M8fXXOVs#[\'\"^4IMl;ga5M,#>ATEX(V>7IL?$r]J";"}]57,i";"}CuL3)I6bh",",BCdx9njn",",7jX4dbfjAXOycTu33Akns1+I1sHbAtqw50qeHlGGB5JCnLEy7oOtEdoYdm8VJr6kp2qJxSeY4zhmcHs=","}U@f]*Bn!3<\\H\\A","}\\=";",JQkc";",lr55E9==";"}.a^AUHA6$\'","}r>.h;&L","}s?3J]?4";"}K>]\\","}\\lHL_4ed";"}+R<adn7[UA";"}\\6$7",",bmRqf3roXps=",",1DjC+TSBCAEJ+QbH";",Ey3+ZRCA";"}f!$",",5qU0I8vpcvxQ",",awpt4t==","}\'h\\%WfTd",",5qHTWnXJ78tc7GakkKM=";",wOEQJNLKi1/zi9==";"}R3",",yL88PT13Ls==";"}0WG_N][Z+-";"}<]->rT<]",",Jb9h3pVV",",w/8R";"},R\"a=";",eQZ3bt==";",YiZp","}.>P=LT(S";"}3W\\=","}F\'-R<0B2","}3#7A^o(U";",St==";",2QRFrh==",",ywCB",",EPt9IAqc6W7F0HsV";",ss9aWkz=","}_Z5j";",pwhN";",cIXPZygAph==";",URKw";"}I[6FdTteDt";"}rqf54$PW@-qM[eoSC1B+OFZ",",jJ28Kgjoc4VawrzuJ1fLyt==";",ft==",",8DwO";"}9$2aGaiPl?3kt=?kA/q>m^.";",D9==";"}ae[`8)V:\"]W3+8)Tu[Bup7QW`:6PKVOS(D[;=Wfu8_:TZ?IYq_n]";"}k7m,[",",vs==","}Y]CeCn=&";",el4yflEcrI25jKRp6X/A/Lyr","}tG`YP\'i";",92tG";"}c(NB","}5!W2",",dfnA";",PSdv",",PZ2o8Rjc",",tQAwesVk";",R3sC5NLECciZLW7dnhg9cNyms1v/F5mwDag7+l8SDnlJ0D7AgsH1Ft+pOgddp7gV+6a8/R+2Tw+wAJaEbTIXG2ji6h==";",xWqtnt==","}V&l$",",8ixxHcQvxGXiHV4whJ7JHdKU//d97TDaKEPpNdmXhUeAsoSmM/p6syfIUjWQ4UYK/eE81GW2x3+WX4ae1Mj/DlF3XVLoudJZFkN=";",cQP43N1WDUKadbhiQzA15LZ7","}Ngt#";",hXGv","}/Z%H";",9AjdDq9=",",3dmB5SnI";"}$mZd0<d8",",jt==";",EWa9";",nHXggZyEKwMaZPTsnettHUmqhAdXEKVyLOfS325d+TSgnuJbq2HnXhbI5tazJNWASt==";",dbSw7xJA";"}-A)*95N";"}hG",",uUP6dpV=",",+SYX",",jHyn","}Ei","}cmdQbhoq",",MGo6";",yBfn","}ks5Q5",",BHEFNp+P","}^0=?@U_),",",6cfq",",huPGnQnl";"}7$@Kr-)6W",",D1s1UYcEjwt=",",UWqMU4OxrAe=";",79==";",1nQVQDP37vFZ/Jxhlm9=";",ldAbCt==";"}HM(8";",bXrx";"}X;[93M.L@";",S11x";"}fn3H5=>9";"}so^#lgT";",bOvH","}YFN\'","}\\W";",ASyK3oYT";"}[C47",",FTKQ9KPiZLZSldmlrH1wzvf9is==",",",",KJc8LsQQ9LFwPRycI2tj","}@f",",xmQM0/V=","}sY,3";"}V,3\\";",etTw";"}k:t?g",",xB0ORaWOVd7Ca7/t";"}9Pk\'E4Q<";"}(=7pnGYj@KF`.OE<f\']";"}el";"}4H","}Gc(7";",7AxpM9=="}for B,p in ipairs({{2226397192%15790051;437755675%1816413},{42455503%2358639;284062914%3787504},{-700248-(-700363),-390468-(-390610)}})do while p[(1157937313-240312)%11576970]<p[2262332561%12362473]do x[p[678939084%15789281]],x[p[3636184567%14721395]],p[667929+-667928],p[1145340110%(968052018%13364826)]=x[p[-39052+(568249+-529195)]],x[p[298335+-298334]],p[3262500333%13370903]+(283650200%(-680838+12490816)+-210727),p[699087-699085]-660957193%9179961 end end local function K(B)return x[B-((32999-45569)+28284)]end do local B=string.sub local p=table.concat local P={["8"]=1049527703%5523830;U=416356403%13011136,s=1824069508%10605055;["+"]=-194991+((-609726+((26534726-358834)%(1864566-1021947)+212891))+537168),J=153111-153102;u=(386880-(-604515))+-991337,["3"]=-238938-(-795081+556122);Y=-792905+792910;m=747860-(-673938+1421785);K=(-483771+-160988)-((94163+-910851)+171919),r=744728+-744674,D=(-38734+768845199)%6864343,i=16545599%(3116073-(-1020318));y=102058+(-1023159-(-702632+-218507)),v=-224069+224076;["1"]=168506803%1266968,G=3320276762%14691490,q=656210443%5167011,a=921277-921227,W=-281586+281601;["7"]=-614382-(-614393),V=-817206-(-817226);Q=51210+-51192;P=435858+(387438-823255),B=(101585101-(-907850))%840106;p=-507916+507946;l=-1040691-(-1916618-(-1102820-(-226917)));F=(3647335508-1006241)%15005470,["/"]=((1685726-(-143739))-864817)+-964604;x=(324570-144470)-180071;H=-948549+948605,O=(-909792-(-188188))+721606;f=1326475037%7170135;d=52715+-52676,["5"]=565487-((317333-412403)+660524);E=271172-271144,c=1220475994%13704807-748148;j=-572963+572989;["6"]=-11863+11869,k=(262851805724%2368161559)%11103935;L=40905+-40904;h=1085307132%5996172;S=1297565036%11585402,["2"]=-189061+189104,["9"]=412777107%16511083;w=-483217+483280,R=273814-273759;X=-799708+799769,N=96322+-96262,["4"]=609111609%2570091;t=(639975-697387)+57428,o=1006168-1006132,n=(-843844+60038094628%1177309663)%5424850;T=-375851+375898,Z=1994768475%10389419,M=-53703-(-53707),e=-622496+622504,["0"]=(299006708-(-587267))%11522844,A=895256+-895219,C=2899247005%11369596;b=47610694%1400313;z=569191-569151;g=-955023-(-955040),I=1063604441%5687724}local v=x local T={["&"]=(124203487%1086723+264504678)%11034237;X=-15469+15530,["<"]=2236559247%9128813,b=-23239-(-23309),W=(-24855+24199856)%(101962255%6768704);V=715547212%5817457;["["]=-481185-(-481256);["."]=-496419+496449;["`"]=-320101-(-320109),["\\"]=-39936+39999,M=818259-818236;["6"]=(660109591439%2908041147)%14461461;e=518750+-518747,_=125936-125857,["\'"]=-278141+278177;f=772116+-772081;c=899453-899373,o=265492659%(13544784-270153);["9"]=((994072-273249)+-1499754)+778936,["7"]=988327532%15940766,[":"]=(482416+(67931395-(-741913)))%6286882;D=-666795-(-666838);I=123664+-123587,["="]=-675030+675056,["!"]=650873+-650798,["?"]=-365758-(((-960713-(-573759))-(-842180))+-820990);["0"]=420369696%(3488254-(-845454));["@"]=185342-185282,[";"]=81762884%1238831,["$"]=4093630%2046774,m=991197448%7683701;u=-493972-(-494055),C=366056506%4816532,N=467300-((-1016055+312023079)-(-708477))%6916627;P=3749717698%15430937;["/"]=244656785%3058209,G=3155183835%15096573,["#"]=1632622207%10268064;R=365057+((-626095-(957629-661066))-(-557614)),q=-599696+599744,j=-590646-(-590705);L=523234+-523183,["2"]=(253600299551%((107113810643-957588)%1947720177))%12664769,n=355541+-355500;Z=352757379%6413769;d=-124953+124955,g=1476466882%7235667+((738863-256225)+-873394);l=-42374+42392,["\""]=-467569-(-467645),["%"]=267496805%3613925+-66283;h=-228248-(-228312),["+"]=874756+-874756,U=14459647%556139;["8"]=196266+-196193,S=-292446+(1146145-853653);K=936976818%8365864,["3"]=-367427+367469,["]"]=-289325+(((-1246653-37008)-((956524+(173905+(-816850-600369)))+-724012))-(-562195)),s=2361919165%13893642,J=211891+-211870,F=-107215-(-107267);a=2261919249%9385557;i=-181669+181723;t=797349+-797317,["1"]=-242987+243002,["-"]=2345686204%14216280;k=254561-254537;["4"]=717120-717111,Q=(1436649-1024916)-411667;T=175268-175199,["("]=1024663-1024606,["*"]=2140658300%(-343550+10585934),E=610445-610400;Y=-29535+29569,A=-733412+733449,B=-510683-(-510739),p=688992-688964,[">"]=-204211-(-204227);O=469680-469633;r=-544241+544308;[")"]=61056+-61046,H=-332898+332925,["^"]=-131460+(754702-(-486295+1109508)),[","]=299256440%4400829,["5"]=(-315093-662206)+977348}local L=string.char local E=table.insert local k=string.len local f=type local V=math.floor for A=-630209+630210,#v,413586226%3534925 do local I=v[A]if f(I)=="string"then local f=B(I,2003683637%16158739,(-582310-264399)-(-846710))if f==","then I=B(I,33450946%((16417034-(-85004))-(-223434)))local T=k(I)local f={}local F=179840882%16349171 local r=(-447063+873332)-1363098244%13229825 local W=591268+-591268 while F<=T do local p=B(I,F,F)local v=P[p]if v then r=r+v*((1341791970%7372483)^(((-944512-(-944515))-W)))W=W+(159130485299%2150486994)%13322576 if W==-418713-(-418717)then W=1642189406%(-875129+12358971)local B=V(r/(-693399-(-758935)))local p=V((r%(-1010134+1075670))/(-751888-(-752144)))local P=r%(((-7332-(-666976))+-1275851)+616463)E(f,L(B,p,P))r=2009997120%12562482 end elseif p=="="then E(f,L(V(r/(1299504717%(228065+(10317319-(-552643)))-970022))))if F>=T or B(I,F+998907729%9604882,F+1156595361%(5057052200%(21226040-(-765927-(-679879)))))~="="then E(f,L(V((r%(-105885+171421))/(121176080%11015984))))end break end F=F+(-107894-(-107895))end v[A]=p(f)elseif f=="}"then I=B(I,-113534-(-966309+852773))local P=k(I)local f={}local F=(518688838-462613)%(-392496+6712328)while F<=P do local p=(P-F)+(-426781+426782)local v=p>=790640-790635 and-46328-(-46333)or p local k=2071771086%13453059 local A=v>18808885%522469 for p=62852-(219081+-156229),469706692%8698272,294126296%1897589 do local P if p<v then local v=B(I,F+p,F+p)P=T[v]if not P then A=false break end else P=402803+(170406-573125)end k=k*(123087-123002)+P end if A then local B=V(k/((-1169418-(-573069))+17373565))%(2907116128%14250568)local p=V(k/(503959780%2354646))%(-203455-(-203711))local P=V(k/((1743874835-1003449)%9576215))%(655029-(1646921-992148))local T=k%(-322822+323078)if v==1025188520%8762295 then E(f,L(B,p,P,T))elseif v==686407324%3813374 then E(f,L(B,p,P))elseif v==279625+-279622 then E(f,L(B,p))elseif v==2518182082%10153960 then E(f,L(B))end end F=F+v end v[A]=p(f)end end end end local o,l do local B=math[K(-691381-(205152-912255))]local p=111129+-111129 local P=table[K((-1031198-(-806506))-(-529042-(-288632)))]local v={}local T=string[K(2061962702%8310903-842908)]local L=math[K((3169781283-971864)%16418620)]local E={}local k=664491+((-297823-518257)+151591)for B=2530305529%13042812,755884-755628,(161571155-(-303022))%5058568 do v[B]=B end repeat local p=B(339326-339325,#v)local L=P(v,p)E[L]=T(L-12519327%12519326)until#v==(-919206+812026)+107180 local f={}local function V()if#f==-859408+(871420+-12012)then p=((p*(-566096+566157)+(20160377641872-625939)))%(35184371560705-(-528127))repeat k=(k*(-523535-(-523626)))%(-791649-(-791906))until k~=-1017828+1017829 local B=k%(-244093-(-376790+(653280-520615)))local P=(34033308421%246621045)%7461371-((k-B))/(((-425880-77445)-(-397073))+106284)local v=(L(p/(123821+-123819)^P)%((721628021616-(-191900))%4295408660))/(49763-49761)^B local T=L((v%(876161+-876160))*(478468667736%4310670004))+L(v)local E=T%((956490413-267235)%(2732413940%11241681+13801780))local V=((T-E))/(214629642%12621418)f={E%((303416+-686709)+383549);((E-E%(104810926%1164563)))/(998000833%4916259),V%(987995-987739);((V-V%((614295+(-4486-397240))+-212313)))/(1878552476%(36320468%22608408))}end local B=#f local P=f[B]f[B]=nil return P end local A={}l=setmetatable({},{[K(611027+-595282)]=A;[K(424536+-408695)]=nil})function o(B,P)local v=A if(v[P])then return P else f={}local T=E p=P%((-483052+(911663+-459602))+35184372119823)k=P%(1853921541%14713661)+(322637-((-336113+667892)-9144))local L=#B v[P]=K((-283264-202184)+501262)local A=472110763%3576595 local I=K(-9133+24947)for p=1005925-1005924,L,210552-210551 do A=(((string[K(207379-191578)](B,p)+V())+A))%((185284+-962815)-(-777787))I=I..T[A+(71348+-71347)]end v[P]=I end return P end end local B=require(l[o(K((190244105-(-391033))%13615667),699949+35166746389013)])local p={}local P=l[o(K(-302395-(-318116)),3277248976347-(-673550))]local v=-380066-(-380070)local T=535479841%10928160 local L=nil local E=-307192-(-307192)local k=false local f=-999259057-(-713723+1454666)local V=false local A=false local I={}local F={}local function r(B)local p,P=pcall(B)if p then return P end return nil end local function W(B)B=tostring(B or l[o(K(703178-687364),23186288420074-(-108137))])B=B:gsub(l[o(K(736918+-721165),(-334711-640856)+3212336842154)],l[o(K(606938-591219),14749239608190-(-167939))])B=B:gsub(l[o(K(-838259+(929141+(-115342-(-40198)))),673108+(843092+4119526574152))],l[o(K(528997-(1341840-828683)),(923754+16676334929570)-(-454336))])B=B:gsub(l[o(K((-884846+1298005)+(606710+-1004070)),16701850158464-(-907664))],l[o(K(1296260038%13502544),6900591351637-793569)])return B end local function g(B)local p={}local P=625988-625987 local v=#B while P<=v do local T=B:sub(P,P)if T==l[o(K(-492532+508358),25627544674768-(283467-(-647755)))]and P<v then local v=B:sub(P+(6594536803%178565612)%(3775919570%20241082),P+((-966815+1548633)-581817))if v==l[o(K(64284369%334732),19530422670718-418988)]then p[#p+(912414-912413)]=l[o(K(1084628512%11538433),824016+33325303722955)]P=P+452588843%3037509 elseif v==l[o(K(-819020-(-834807)),(((2273135209%12086338+-1912099)-(485783+-624037))-(-565408))+19209204969959)]then p[#p+(((2235247370%(13761063-(-207447))-363003)+3980397759)%(110872855-216310))%4293658]=l[o(K(613920098%(4249519089%19179859)),1462518315%(323115+8928314)+((-33556+-241904)+24586246781321))]P=P+(323744454952%2632127377)%11122521 else p[#p+841512428%7071533]=v P=P+471425987%2192679 end else p[#p+((470287-(-372957))+-843243)]=T P=P+273774007%1689963 end end return table[l[o(K(-695855-(-711678)),12779406663686-515327)]](p)end local function n(B)if not B then return nil end local p=r(function()return B:get_guid()end)if type(p)==l[o(K(714767+-699002),638366+31829499709619)]and p~=l[o(K(126905374%10574130),559430+(33758042019816-(712104-(-330515))))]then return p end return nil end local function O(B)local p=(tostring(B)):gsub(l[o(K((-394786-(151213+130935))-(-692790)),12904019361646-(-962026))],l[o(K(307191410%10592263),26592428097270-(729817-3203831233%14827913))])return P..(l[o(K(-711891-(-727641)),922859+294602973275)]..(p..l[o(K(-535939+551760),150948+((-703017+1241099)+22141338758052))]))end function p.register(B,p,P)if type(B)~=l[o(K(833643-817807),25087389309954-604742)]or B==l[o(K(286895+-271081),-230846+3833653749741)]then return end if type(p)~=l[o(K((217965847465%1614600691)%9694814),620048+4398714937033)]or type(P)~=l[o(K(-655376+(1023988+-352815)),2.8616830937054e+14%((17885519550232-525250)-(-539888)))]then return end if not I[B]then F[#F+(873860+-873859)]=B end I[B]={[l[o(K(587116+-571322),31503077564692-198629)]]=p,[l[o(K(222591225%943116),922402+20920119337494)]]=P}end function p.mark_dirty()k=true end local function m(B)local p={l[o(K(375345-986309928%4074175),149318+4646775345300)];l[o(K(240722786%11462236),621820+5985768377289)]..tostring(T),l[o(K(656586283%4974019),-222402+4074037022618)]..W(B)}for B=459452-459451,#F,2723275853%11253206 do local P=F[B]local v=I[P]if v then local B=r(v[l[o(K(43792-28020),32815430651366-(-116473-(-116120)))]])if type(B)==l[o(K(419710058%3203773),22212822306978-443851)]and B~=l[o(K(-919557-(-935371)),(-892418+1802374)+41102851703529%5871837522964)]then p[#p+(630730+-630729)]=P..(l[o(K(255276-(-883337+1122778)),(-1819223-(-982385))+28260951441304)]..W(B))end end end return table[l[o(K((36029-783781847%((69679127%(496925786%15512850)-524989)+10896406))+(779529+((978515-1026695)+4087))),22744772966762-(-450143-(-201279)))]](p,l[o(K(616387+-600631),(1045773+78555861402)-734591)])..l[o(K(377377911%10198978),27279923253389-95329)]end local function X(B)local p={}if type(B)~=l[o(K(2002816523%14835561),13543400724583-609109)]then return p end for B in B:gmatch(l[o(K(805249+-789396),753137+21614106023308)])do if B:sub((-472728-170630)+643359,172118311%945705)~=l[o(K(1318999458%5152280),(-107313-98519)+33667424721473)]then local P,v=B:match(l[o(K(855809-5056520%(1374072452%10092740-((-981605+(1037134+1070091322)%4553828)+619234))),21556922235799-(-238917))])if P then p[P]=g(v)end end end return p end local function c()if V then return end V=true pcall(function()core[l[o(K(569254+(-497258+-56248)),11211657244313-77214512%(703895+8946228))]](P)end)end function p.load(B)local P=n(B)if not P then return false end if L==P then return false end L=P E=E+(-516884-(-516885))p[l[o(K(978109-962389),27328497277348-208014)]]()do local B,p=pcall(require,l[o(K(-369952+1138237862%12234969),-457867+26072779512466)])if B and(type(p)==l[o(K(-484791+500533),7868933205153-(-170966))]and type(p[l[o(K(135295-119466),19191474783759-(-741090))]])==l[o(K(46384147%3091228),30287085162729-(-750607))])then p[l[o(K(653800+-637983),-670844+8250239341667)]]()end end c()local v=O(P)local T=r(function()return core[l[o(K(-720512+736270),856774+1716246234057)]](v)end)if type(T)~=l[o(K(-275821-(253705-545381)),716830+30648410330198)]or T<=586442+-586442 then(require(l[o(K(1001180767%16412541),-637264+(8351427205860-(((-841820+117054)+-141062)-(-58351))))]))[l[o(K(1321605718%8311886),11596517894418-(-460553))]](l[o(K(-398950+414720),(29745461647094-(-357639+-514010))-(-73704))])return false end local f=r(function()return core[l[o(K((-1007690+1080714334)%7150271),12580934575479-(-532736))]](v)end)if type(f)~=l[o(K(19362+-3633),17386170495440-294875)]or f==l[o(K(-30774-(-46588)),-260666+17126660274537)]then return false end local V=X(f)if V[l[o(K(-595447-(-611179)),1045699+26657172571585)]]~=P then(require(l[o(K(3343079222%14792316),(906385+(-1627724-(-174005)))+(722883+3112959836643))]))[l[o(K(387304-371563),-94670+(887241+16935150692724))]](string[l[o(K(744951095%15202762),12837106457383-1013258)]](l[o(K(384616536%((578292+3915789554)%18545538)),1143599679175-(-873219))],v,tostring(V[l[o(K(266938481%7414518),933657+2241593346133)]])))return false end local A=68937-68937 for B=-849600+849601,#F,691035+-691034 do local p=F[B]local P=V[p]if P~=nil and I[p]then local B=pcall(I[p][l[o(K(-507030+522835),-356917+8190887019229)]],P)if B then A=A+((-237451-217817)-(-455269))else(require(l[o(K((264814-975565)+726488),9395436576995-(-40698))]))[l[o(K(72487902%905901),723919+53604242775)]](l[o(K(-111884+127730),25608352424308-(-214657))]..p)end end end;(require(l[o(K(1484805732%13876541),1488626274962-205815)]))[l[o(K(-146371+162097),-1014178+27462654870180)]](string[l[o(K(563435050%4367591),(792893915-143549)%(446204782%13393696)+13671178161230)]](l[o(K(31062-3650636740%14900496),-155896+30162926076660)],A))k=false return A>(871352563-(-14615))%((265980+6179756)-(-638550))end local function Q(p)c()local P=O(p)local v=m(p)local T,L=pcall(core[l[o(K((57324108399%1061584414)%15589981),9108165825092-(-138288))]],P)local E=T and L==true if E then E=pcall(core[l[o(K(-529798-(-920664+375051)),14099328646615-369581)]],P,v)end if E then local B=r(function()return core[l[o(K(((1781611387%14481574-(577679+210205))+1014164334)%5225456),-435286+9148938400557)]](P)end)if type(B)==l[o(K(-277423+293159),405846+((722836-667445)+35086732113862))]and B~=#v then E=false end end f=B[l[o(K(932812259%(3239178-(-696672))),27811494793714-361627)]]()if E then k=false A=false return true end if not A then A=true;(require(l[o(K(1460011074%15698874),20272840228833-(1165804028%13396380-591493))]))[l[o(K(158041-142324),(((316803-1155)+-2363163)-(-1019480))+13207514307318)]](l[o(K(-501037-(-516817)),-197429+21655619966925)]..P)end return false end function p.save(B)local p=n(B)if not p then return false end if L~=nil and L~=p then return false end return Q(p)end function p.flush()if k and L~=nil then return Q(L)end return true end function p.tick(P)if not P then return end local T=n(P)if T and(L~=nil and L~=T)then p[l[o(K(37013696%6166319),191542+22124948189703)]]()p[l[o(K(-880581+896388),40087454577170%187324574241)]]()end if L==nil then p[l[o(K(500328-484485),-376570+19835119367404)]](P)return end if not k then return end local E=B[l[o(K(138115853%3452503),971700+21889331061175)]]()if(E-f)<v then return end p[l[o(K(773599-(255356+(-354407+104474207)%((((720718+-1029923)+75934860943%(927431475%5119897+489181784))-(-872189))%12243025))),26353866877334-340496)]](P)end local i={[l[o(K((100001+-986491)-(-902221)),33988568074850-237229)]]=-888236-(-147797+-740439)}function p.party_mode()return i[l[o(K(1158601041%7672750),(-785788+(23642757163429-(-579427)))-(-106149))]]end function p.set_party_mode(B)B=tonumber(B)if B~=-118792+118792 and B~=-587106+587107 then return false end if B~=i[l[o(K(-176088+191827),8026107896626-(-370458))]]then i[l[o(K(-756284+772112),700227+(960604+20751114061195))]]=B k=true end return true end p[l[o(K(-433155-(-448871)),32264522742188-(-993258))]](l[o(K((924126+-1639730)+731328),17246761906297-773825)],function()return tostring(i[l[o(K((1045803+1898271918)%8403991),34091975987281-205135)]])end,function(B)local p=tonumber(B)if p==-942985-(-942985)or p==605086+(-498735-106350)then i[l[o(K(-533865+549633),21379669624821-(-819119))]]=p end end)p[l[o(K(-26924-(-42762)),14435401744925-(-1014464))]]=-599764+600064 local y=((367893174904-970587)-(-568760))%2151442879 local w={[l[o(K(869952-854190),(642355+29313488304124)-(-282951))]]={},[l[o(K(-24704+40434),25436716586921-155318)]]={};[l[o(K(2448715178%10332065),-703488+((460980+17282900337107)-(-984247)))]]=250172-250172}local function a(B)if type(B)==l[o(K((72402135714%1113979111)%6794214),27333687692041-484946)]then if not B:match(l[o(K(96727972%(863302+538323)),81517957027065%(13586329454511-1034357))])then return nil end B=tonumber(B)end if type(B)~=l[o(K(863365+-847584),(921670+15186898667692)-(-330759))]or B~=B or B<132643-132642 or B>y or math[l[o(K((678760+153487152)%778536),29099279164046-154966)]](B)~=B then return nil end return B end local function d(B)w[l[o(K(-640682-(-656501)),33517352266284-(-449057))]],w[l[o(K(498812481%(305515690%4321324)),-650530+5576647826477)]]={},{}for B in(tostring(B or l[o(K(-902806+918620),20193621180428-621733)])):gmatch(l[o(K((650943518-(-807970))%(-302274+7386357)),-791350+18676540352707)])do local P=a(B)if P and(not w[l[o(K((-854130+(979491+(-1551963-(-945952))))+496413),559725+24622460898496)]][P]and#w[l[o(K(781600042%(500949+5162705)),9249169122438-(-110626+(23173-89866154%4692761)))]]<p[l[o(K(-184025+(-270869+(512818-42128))),(7166017363165-(-712298))-(104571-(-320462)))]])then w[l[o(K(-782509+1870394112%8777445),(783743+34848505923224)-(-872953))]][#w[l[o(K(((493695+-940846)-259447)+2145364467%9406325),-203511+(7409482139116-662141))]]+(-307380+307381)]=P w[l[o(K(36776-21015),26972030994723-(-813224))]][P]=true end end w[l[o(K(2354219690%(((-474227-(-41726))+11341869)-50089294%8185546)),905386+2695076499575)]]=w[l[o(K(2330790386%16648390),25190253684095-409211)]]+(-1030275+(16284434-588292))%7332933 end function p.dns_list()local B={}for p=(342225-555308)-(-213084),#w[l[o(K(1015212-(1555783-273542499%(648115-(-781132)))),450361+16445545626274)]],865904+(-614830+-251073)do B[p]=w[l[o(K(-745867-(-761687)),43640068519-(-920546))]][p]end return B end function p.dns_has(B)return w[l[o(K(154181+-138396),(-1023562+738413)+3095873796431)]][B]==true end function p.dns_rev()return w[l[o(K(2577509186%13637531),481497+(-1021082+26787582693714))]]end function p.dns_add(B)local P=a(B)if not P then return false,l[o(K(873662+-857908),7244334364870-(-33067))]..(y..l[o(K((-337647-(-816875+436685))-26727),-471757+(8641963990341-(((-929785-(-152807))-(-194616))+-21559)))])end if w[l[o(K(353564488%(3312389-(502493+499120))),24030474240015%3003811011175)]][P]then return false,l[o(K(158910725%3611248),2106914961112-964580)]end if#w[l[o(K(884486+-868684),(7231256941423-543653)-910404)]]>=p[l[o(K(-70221-(-86058)),862960+19410861329683)]]then return false,l[o(K(1124150454%5885522),76374+15273334067100)]..(p[l[o(K((-1866597-(-994821))-(-887580)),6320253417371-(-290811))]]..l[o(K(112533+-96699),-981366+6.9512469029727e+14%4484675468527)])end w[l[o(K(-570613-(-586377)),54257+(789573+4032130031335))]][#w[l[o(K(-481305-(-1510030-(-1012981))),(-268824+-104830)+(-116251+25731764381722))]]+(-149707+149708)]=P w[l[o(K(874588+-858842),320861+28398848053495)]][P]=true w[l[o(K(7160145%7144366),24766795765353-(-455647+493377))]]=w[l[o(K(1263345747%7260517),9.3914145611404e+14%4719303812606)]]+(222870-222869)k=true return true end function p.dns_remove(B)local p=a(B)if not p or not w[l[o(K(-320001+335855),308074+30511678725947)]][p]then return false end w[l[o(K(1029420+-1013677),-496183+21611146532227)]][p]=nil for B=#w[l[o(K((1037668+3429635760)%(15173103-512173)),33372942511859-107713681%9772722)]],1992739201%(15722430-154155),744792+-744793 do if w[l[o(K(856173-840370),336195+31445256538755)]][B]==p then table[l[o(K(((59651413490658%340865243667)%(298828360338%1450653533))%(20862238%7604341)),16487014152117-475608)]](w[l[o(K(584106-568332),(180435+(-838397+23965488628063))-554649906%5384565)]],B)end end w[l[o(K(399282079%3246068),28574388631297-(-163587))]]=w[l[o(K(623837492%(4211824-928552)),(487989+15446064612511)-(((284631484%1855130+-1126964)-(-290447))-(-655106)))]]+(144338-144337)k=true return true end function p.dns_ready()return L~=nil end function p.dns_clear()d(l[o(K(((-714722+693196710)%7519683-(-919683-((384804-918569)+-58728)))+-982528),-807612+16487186586778)])end p[l[o(K(-93434+109232),-651125+(24203450726125-(329336-438553)))]](l[o(K(425022+(-478870-(-69699))),20136608747233-(-604018))],function()return table[l[o(K(-282272+298048),29334117635074-(-259315))]](w[l[o(K(2294512759%8962879),(10045755008138-(-343969))-(587154+-1592199))]],l[o(K(1061114562%11053112),31976479788128-(-939263))])end,d)function p.is_loaded()return L~=nil end function p.load_id()return E end function p.reset()L=nil k=false A=false end function p.path_for(B)local p=n(B)if not p then return nil end return O(p)end return p end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- Per-character settings, saved to scripts_data/
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Party
+-- ============================================================================
+-- WHAT THIS IS FOR, AND WHAT IT IS NOT FOR
+--   core.menu elements already persist. Every checkbox, slider and combobox in
+--   this plugin is created as core.menu.checkbox(default, id) and the loader
+--   stores it against that id, so those come back on their own and are NOT
+--   written here - duplicating them would mean two copies that disagree.
+--
+--   What does not survive is the state held in plain Lua tables, because it is
+--   discovered at runtime and has no element behind it:
+--
+--     the chosen grind route   a route list that only exists after the
+--                              catalog loads
+--     the buff toggles         a spell list that only exists after the
+--                              spellbook scan
+--
+--   Those are what this file keeps.
+--
+-- KEYED ON THE CHARACTER, NOT THE ACCOUNT
+--   One file per GUID, and the GUID is also written inside it. The filename
+--   alone would be enough in the normal case, but a file that gets copied or
+--   renamed would then be applied to the wrong character, and a bot that
+--   silently loads another character's route is worse than one that loads
+--   nothing. The inside copy is checked before anything is applied.
+--
+-- THE FORMAT IS LINES, NOT LUA
+--   `key=value`, one per line, with newlines and backslashes escaped in the
+--   value. Reading a settings file must never be able to execute anything:
+--   this file is on disk where other programs can edit it, and load()ing it
+--   would turn "restore my settings" into "run whatever is in that file".
+--   A line the parser does not understand is skipped, not fatal.
+--
+-- WRITING IS DEBOUNCED
+--   Settings change on a click; a write is a disk hit. Changes mark the state
+--   dirty and the tick flushes at most once every SAVE_GAP seconds, plus once
+--   more when the bot stops.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local settings = {}
+
+local FOLDER = "mfpp"
+local SAVE_GAP = 4.0
+local FORMAT = 1
+
+local loaded_for = nil       -- guid whose file has been applied
+local load_seq = 0           -- counts the loads (one per character, one per reset + load); see settings.load_id
+local dirty = false
+local last_save = -1e9
+local folder_ready = false
+local warned = false         -- one warning per failing stretch
+
+-- key -> { get = fun():string|nil, set = fun(value:string) }
+local providers = {}
+local order = {}
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- ESCAPING
+-- ----------------------------------------------------------------------------
+-- A value may contain anything a spell name may contain. Newlines would break
+-- the line format and backslashes would break the unescaping, so both are
+-- encoded; nothing else needs to be.
+local function escape(v)
+    v = tostring(v or "")
+    v = v:gsub("\\", "\\\\")
+    v = v:gsub("\n", "\\n")
+    v = v:gsub("\r", "")
+    return v
+end
+
+local function unescape(v)
+    local out = {}
+    local i = 1
+    local n = #v
+    while i <= n do
+        local c = v:sub(i, i)
+        if c == "\\" and i < n then
+            local nxt = v:sub(i + 1, i + 1)
+            if nxt == "n" then
+                out[#out + 1] = "\n"
+                i = i + 2
+            elseif nxt == "\\" then
+                out[#out + 1] = "\\"
+                i = i + 2
+            else
+                out[#out + 1] = nxt
+                i = i + 2
+            end
+        else
+            out[#out + 1] = c
+            i = i + 1
+        end
+    end
+    return table.concat(out)
+end
+
+-- ----------------------------------------------------------------------------
+-- IDENTITY
+-- ----------------------------------------------------------------------------
+--- The character's GUID, or nil while the player object is not ready.
+local function guid_of(player)
+    if not player then
+        return nil
+    end
+    local g = safe(function() return player:get_guid() end)
+    if type(g) == "string" and g ~= "" then
+        return g
+    end
+    return nil
+end
+
+--- A GUID is "Player-970-0002FD41". Anything outside that shape is not put
+--- into a path: a filename is the one place a surprising string becomes a
+--- request to write somewhere unintended.
+local function file_for(guid)
+    local safe_name = tostring(guid):gsub("[^%w%-_]", "_")
+    return FOLDER .. "/" .. safe_name .. ".txt"
+end
+
+-- ----------------------------------------------------------------------------
+-- REGISTRATION
+-- ----------------------------------------------------------------------------
+--- Register one persisted value.
+---
+--- `get` returns a string to store, or nil to store nothing for this key.
+--- `set` receives the stored string on load. Both are wrapped, so a provider
+--- that throws costs its own key and not the whole file.
+function settings.register(key, get, set)
+    if type(key) ~= "string" or key == "" then
+        return
+    end
+    if type(get) ~= "function" or type(set) ~= "function" then
+        return
+    end
+    if not providers[key] then
+        order[#order + 1] = key
+    end
+    providers[key] = { get = get, set = set }
+end
+
+--- Something changed; write it out on the next flush.
+function settings.mark_dirty()
+    dirty = true
+end
+
+-- ----------------------------------------------------------------------------
+-- SERIALISE
+-- ----------------------------------------------------------------------------
+local function serialise(guid)
+    local lines = {
+        "# Master Farmer - Polestar Party settings. Rewritten automatically.",
+        "format=" .. tostring(FORMAT),
+        "guid=" .. escape(guid),
+    }
+    for i = 1, #order do
+        local key = order[i]
+        local p = providers[key]
+        if p then
+            local value = safe(p.get)
+            if type(value) == "string" and value ~= "" then
+                lines[#lines + 1] = key .. "=" .. escape(value)
+            end
+        end
+    end
+    return table.concat(lines, "\n") .. "\n"
+end
+
+local function parse(text)
+    local out = {}
+    if type(text) ~= "string" then
+        return out
+    end
+    for line in text:gmatch("[^\n]+") do
+        if line:sub(1, 1) ~= "#" then
+            local k, v = line:match("^([%w_]+)=(.*)$")
+            if k then
+                out[k] = unescape(v)
+            end
+        end
+    end
+    return out
+end
+
+-- ----------------------------------------------------------------------------
+-- LOAD / SAVE
+-- ----------------------------------------------------------------------------
+local function ensure_folder()
+    if folder_ready then
+        return
+    end
+    folder_ready = true
+    pcall(function() core.create_data_folder(FOLDER) end)
+end
+
+--- Read this character's file and apply it. Returns true when something was
+--- applied, false when there was nothing to apply.
+function settings.load(player)
+    local guid = guid_of(player)
+    if not guid then
+        return false
+    end
+    if loaded_for == guid then
+        return false
+    end
+    loaded_for = guid          -- one attempt per character, success or not
+    load_seq = load_seq + 1
+    settings.dns_clear()       -- this character's Do Not Sell list only (an empty list is not written)
+    do   -- 2026-12-10: this character's Defensive Spell Cast % values only (castpct.lua)
+        local okc, cp = pcall(require, "castpct")
+        if okc and type(cp) == "table" and type(cp.clear) == "function" then cp.clear() end
+    end
+
+    ensure_folder()
+    local path = file_for(guid)
+
+    local size = safe(function() return core.get_data_file_size(path) end)
+    if type(size) ~= "number" or size <= 0 then
+        require("actlog").console("[Master Farmer - Polestar Party] No saved settings for this character yet.")
+        return false
+    end
+
+    local text = safe(function() return core.read_data_file(path) end)
+    if type(text) ~= "string" or text == "" then
+        return false
+    end
+
+    local data = parse(text)
+
+    -- The GUID inside the file has to match. A copied or renamed file would
+    -- otherwise apply another character's route and buffs to this one.
+    if data.guid ~= guid then
+        require("actlog").console_warn(string.format(
+            "[Master Farmer - Polestar Party] %s belongs to %s, not this character. Ignoring it.",
+            path, tostring(data.guid)))
+        return false
+    end
+
+    local applied = 0
+    for i = 1, #order do
+        local key = order[i]
+        local value = data[key]
+        if value ~= nil and providers[key] then
+            local ok = pcall(providers[key].set, value)
+            if ok then
+                applied = applied + 1
+            else
+                require("actlog").console_warn("[Master Farmer - Polestar Party] settings: could not apply " .. key)
+            end
+        end
+    end
+
+    require("actlog").console(string.format("[Master Farmer - Polestar Party] Restored %d setting group(s) for this character.", applied))
+    dirty = false
+    return applied > 0
+end
+
+--- Write one character's file now (by GUID). 0.1.32 (audit API-01): create_data_file returns a boolean (core.lua.txt:732,
+--- "True when the file was created or emptied") - a false answer is a failed save, and the file must be EXACTLY the body's
+--- size afterwards (a larger file means the old contents were not emptied).
+local function save_guid(guid)
+    ensure_folder()
+    local path = file_for(guid)
+    local body = serialise(guid)
+
+    -- create_data_file creates the file, or empties it when it exists;
+    -- write_data_file appends and never creates (audit F4) - so this pair
+    -- replaces the file's contents every time.
+    local created_ok, created = pcall(core.create_data_file, path)
+    local ok = created_ok and created == true
+    if ok then
+        ok = pcall(core.write_data_file, path, body)
+    end
+    -- 1.2.197: write_data_file answers nothing, so the file's size is the proof
+    if ok then
+        local size = safe(function() return core.get_data_file_size(path) end)
+        if type(size) == "number" and size ~= #body then ok = false end
+    end
+    last_save = izi.now()               -- a failure retries after SAVE_GAP, not every tick
+    if ok then
+        dirty = false
+        warned = false
+        return true
+    end
+    if not warned then
+        warned = true
+        require("actlog").console_warn("[Master Farmer - Polestar Party] could not write " .. path)
+    end
+    return false
+end
+
+--- Write this character's file now.
+function settings.save(player)
+    local guid = guid_of(player)
+    if not guid then
+        return false
+    end
+    -- 0.1.32 (audit ST-01): the values in memory belong to loaded_for; never write them under another character's GUID.
+    if loaded_for ~= nil and loaded_for ~= guid then
+        return false
+    end
+    return save_guid(guid)
+end
+
+--- Flush unsaved changes for the character whose file is loaded (stop, unload, character swap).
+function settings.flush()
+    if dirty and loaded_for ~= nil then
+        return save_guid(loaded_for)
+    end
+    return true
+end
+
+--- Load once, then flush when something changed. Cheap enough for every tick.
+function settings.tick(player)
+    if not player then
+        return
+    end
+    -- 0.1.32 (audit ST-01): a character swap without a reload. Flush the old character's changes under ITS GUID, then
+    -- read the new character's file, so the new character never runs with (or saves) the old one's route, buffs, list
+    -- and follow distance.
+    local guid = guid_of(player)
+    if guid and loaded_for ~= nil and loaded_for ~= guid then
+        settings.flush()
+        settings.reset()
+    end
+    if loaded_for == nil then
+        settings.load(player)
+        return
+    end
+    if not dirty then
+        return
+    end
+    local now = izi.now()
+    if (now - last_save) < SAVE_GAP then
+        return
+    end
+    settings.save(player)
+end
+
+-- ----------------------------------------------------------------------------
+-- POLESTAR PARTY (party.lua, party/gui_party.lua)
+-- ----------------------------------------------------------------------------
+--   party_mode     0 Off (default: the product is exactly Polestar Questing's solo
+--                  run), 1 On (party questing).
+--   0.2.49: party_leash_max (the leash slider, 10..20 yd) is removed - every
+--                  follow / wait distance is fixed in party/constants. An old
+--                  party_leash_max= (or party_leash=) line in a file is skipped like
+--                  any unknown key.
+-- Follow-up F: the invite list (party_invites) is gone - the group and its leader
+-- are formed in the game before Start. An old "party_invites=" line in a file is
+-- skipped like any unknown key.
+-- The getters read a Lua table only: no core call (party mode Off is exactly solo).
+local party = { mode = 0 }
+
+--- 0 Off or 1 On.
+function settings.party_mode()
+    return party.mode
+end
+
+--- Set the party mode; true when `v` is 0 or 1, false (nothing changed) otherwise.
+function settings.set_party_mode(v)
+    v = tonumber(v)
+    if v ~= 0 and v ~= 1 then return false end
+    if v ~= party.mode then
+        party.mode = v
+        dirty = true
+    end
+    return true
+end
+
+settings.register("party_mode", function() return tostring(party.mode) end,
+    function(v) local n = tonumber(v) if n == 0 or n == 1 then party.mode = n end end)
+
+-- ----------------------------------------------------------------------------
+-- DO NOT SELL LIST (Vendor tab, dns.lua; vendor.is_protected reads it)
+-- ----------------------------------------------------------------------------
+--   dns_list   item ids, a comma list in the order they were added. Whole numbers
+--              1..2147483647, no duplicates, at most DNS_MAX. Kept in this file:
+--              a core.menu text_input saves a whole number only, never a list.
+-- A file edited by hand is cleaned on load (bad pieces dropped, duplicates
+-- dropped, the first DNS_MAX kept). Every character starts from an empty list
+-- when its file is read, so a swap never carries the last character's list.
+settings.DNS_MAX = 300
+local DNS_ID_MAX = 2147483647
+local dns = { ids = {}, set = {}, rev = 0 }
+
+--- A valid item id from a number or a string of digits, or nil.
+local function dns_id(v)
+    if type(v) == "string" then
+        if not v:match("^%s*%d+%s*$") then return nil end
+        v = tonumber(v)
+    end
+    if type(v) ~= "number" or v ~= v or v < 1 or v > DNS_ID_MAX or math.floor(v) ~= v then return nil end
+    return v
+end
+
+local function dns_fill(text)
+    dns.ids, dns.set = {}, {}
+    for piece in tostring(text or ""):gmatch("[^,]+") do
+        local id = dns_id(piece)
+        if id and not dns.set[id] and #dns.ids < settings.DNS_MAX then
+            dns.ids[#dns.ids + 1] = id
+            dns.set[id] = true
+        end
+    end
+    dns.rev = dns.rev + 1
+end
+
+--- The list: a new array of ids, in the order they were added.
+function settings.dns_list()
+    local out = {}
+    for i = 1, #dns.ids do out[i] = dns.ids[i] end
+    return out
+end
+
+--- Is item_id on the list? (one table read: cheap for every sell test)
+function settings.dns_has(item_id)
+    return dns.set[item_id] == true
+end
+
+--- Changes every time the list changes (the Vendor tab rebuilds its rows on a change only).
+function settings.dns_rev()
+    return dns.rev
+end
+
+--- Add an id. true, or false and the reason.
+function settings.dns_add(v)
+    local id = dns_id(v)
+    if not id then return false, "not an item id (a whole number from 1 to " .. DNS_ID_MAX .. ")" end
+    if dns.set[id] then return false, "already on the list" end
+    if #dns.ids >= settings.DNS_MAX then return false, "the list is full (" .. settings.DNS_MAX .. " items)" end
+    dns.ids[#dns.ids + 1] = id
+    dns.set[id] = true
+    dns.rev = dns.rev + 1
+    dirty = true
+    return true
+end
+
+--- Remove an id. true when it was on the list.
+function settings.dns_remove(v)
+    local id = dns_id(v)
+    if not id or not dns.set[id] then return false end
+    dns.set[id] = nil
+    for i = #dns.ids, 1, -1 do
+        if dns.ids[i] == id then table.remove(dns.ids, i) end
+    end
+    dns.rev = dns.rev + 1
+    dirty = true
+    return true
+end
+
+--- True once this character's file was read (or found missing): the Vendor tab adds nothing before it, since the load
+--- replaces the list.
+function settings.dns_ready()
+    return loaded_for ~= nil
+end
+
+--- Empty the list without marking the file dirty (settings.load, before a character's file is applied).
+function settings.dns_clear()
+    dns_fill("")
+end
+
+settings.register("dns_list", function() return table.concat(dns.ids, ",") end, dns_fill)
+
+--- True once this character's file was read (or found missing). The Party tab waits for it: a control used before the load
+--- would be overwritten by the file.
+function settings.is_loaded()
+    return loaded_for ~= nil
+end
+
+--- Which load the current values come from: it changes every time a character's file is read (a swap, or a reset and reload).
+--- A control that copied a value into a native box compares it with this, so it refills whichever tab was drawn at the swap.
+function settings.load_id()
+    return load_seq
+end
+
+--- Forget which character was loaded, so a character swap re-reads.
+function settings.reset()
+    loaded_for = nil
+    dirty = false
+    warned = false
+end
+
+--- The file this character would use, for a status line.
+function settings.path_for(player)
+    local guid = guid_of(player)
+    if not guid then
+        return nil
+    end
+    return file_for(guid)
+end
+
+return settings

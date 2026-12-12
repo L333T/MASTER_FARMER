@@ -1,1 +1,299 @@
-return(function(...)local R={")4Ya5VQC";")jL<s_",")F9gL-t7","f5sUdzg==";"fGST5NByXltwwK8aQwAyGtRi=";"fLjgVlw==";"f2pdLK05kwuiUEQY3",")GXW;]:7Af0,bOuIp?[e","fHuHIdT==";")irJO6*!7";"fRyX/qg==",")h8";"fVg==";"f69v=";")ici<A&mqd";"fcgKoHesYaMsiDDO=";")4rc4(","fRWD0ljMG+mkude==";")Vsi,&`\\g[?hadI2bd";"fpFHqy0G=";"fzZLwRj4Tr+VVZg==";")DTLKh*VO+&I#*IFf_CDuKZ",")pO]k3","fdR5=",")#A4Fi<)ZSE3$4JS";"fGW/i9fCAT/lX",")o(Sna";"fAhjHMUO=";"fFyInmT==",")pWq\"W";"fTEbgPkT=","flEKW9g==","fJT1V7b5=";")sn";")Q7hkHZ8!U;";"ffiu+9IXc","fA1elAH//";"f0ohtmAOyKD6T1eudZT==",")Yn[R?",")b#";"fAiQb2e==","fY2NWSnEGEC9LJdBz";"ftQbd9HYi","fuMnwCDHYrmVjIZOzJl4D","ftFZD/KJAvT==","fcyK1rPa=","fdkt1WT==",")/._.1%W*C,a;\"E>SCo#";"fT4Sme960ohj1";"fFHEjGYR7Mg==","f+4srf7jv","fbVT7LCw=";")]@kC=qNn",")t\")aZ<#";")U^;\\(H6ra+";")sl*.";"fCLZcEe==","f70oGdVG=";"fOQrG";")^\\t71",")+sNI<*sO\'b3Z^fL/td";")I6WZ\\iY";"fIxlaJp+1Ri5=","ffdYb";")>lfMQ8=","fPjq86xxHImlXluh7XhT=";")`idV53T:WRG73`K/ES/","fYrV2vT==","fB6RIb8i=",")H:ns\\,m4h:G$@6dpLij";")o?d]*","fffbpvATbI7N3rR9ppooa","fPL/cAtSn+v57I7HFsee6";").124a8-";")3q3M!";"f4T==";"ftx+gs8uSObUA";")_D3NGS-b4tr\\:d";"fD9S=";")^^CKsZ>m>)$Ga","fcbOGNoDxy2IVSL3vxBbG",")SJ&V6","f0dmHuIz5SNTvt08xARGjmpyQ1Tx7XxxS61u0ub2duGOXtfOiGYT0PWMI1jjZ1aA3","fZnTXow==";")+D;j",")hN)*A]m^S9Y3%UtJS\\S^:8",")\\=A5021/5",")fU(oVq6Tj[`so";")f\'M";")&#OS8l+rs&";"fSFxG5T==","foYkY9O8CZTamGPEhSlx=",")\'IJ@T",")LP+t","fBVtjT4/JUABLCY/WW3FOnCUO";"fxHMAre==";"faqQHMw==";")gP7*M";"fByourPc0",")p`bP)3d";"fYg==";"f559Y8X9KKy2u";")sUu`^K-U:2HqD4^<maJG+fWIXapIen5.XgFGL90)DsK!If.]9h$\"-ToV]r4";"fjKij46v=";"fkZnbVw==";")P&(lea;6s";"f2e==",")$u-I.<XNmo-dF:nA*n<";")dZQTUhd)+XWPR";"fmawVoWn=","fug==",")k-";"f0FN3bO1iYdRr1CGcP6tn","fgTsEHtjlhw==";")<%7";"fYHyWP0dVjuGXHnT/0eKmOKn=","f5BWkng==";")",")S4(E7M:?\\","fecVO",")IB";"f6N2WSae=";")(ATF%+T",");a7%*sF)\'^ENsRQ6ejs","f5E9Nfe+Xard5","fpg==";"f3kKA53ucxJVT1Y6WwT==";"fSWLdTEw=","fOTMGOYXktT==";"f3fp3IO9eOsE9CWSuL5HM";")/r9HROOH#OEGg\"VEi`";")b)p?S4%LT";"fE6n=",")aY","f4gjBgQZA9w==";")Os1u!",")9)BLL0^7ccIa>YS7.L\\Aq(";")\"QPm","fO30Scw==";")*bq#Ie79pXkfu.p","fqgdvxTO7/HlOgMCnvIeH","flG6M2T==";"fkX5=";"f2M6iaT==";"fJQqWUxO=","fis3bk1sLuTNFPVaiY/+w",")t7","f7WBeZg==","fONAABg==","fY3hTp3/Z0mi=";")\":6u)n5.[0l8uF>eF*";"fL74UAW8ei06H","ftizFNNDs","fMHMwDw==";"f9gx8YxT7uog=";")BA?[>H3:gJ!>lE]&C-EPqTQb",")E+ZtY";"fHm69O5nb6I1r3tzZKT==";")&CD]jOt]\"s2?FN;Cb(J\\mm%/(",")Z8Ng^36r";")Ao.;Q","fD4NRew==","fL52o8FwwYQR8WpoKuk7=";"fxT==";"fww==";")3G!nU";")+L$=ZPl;6[",")]a*9?e`-!","ftfV=",")++6\"8kTYF4+:b&!Ud\\a\"";")\',+*%CG/og13VTRm51NQSP`W90o`7$(\"Ejs%iCb:.p&/5t.","):$gKd2<#?IA)NL","frYiI3zG9";")no5$&",")gA3`TmSEQ@6J2L1a<aDo6uPB!ppV1pmu2&u6>e+p/WFXlXroN0dGl2g!t-cHBJ#J(D4E/Al1k[<",")VdO:Jpal(:";")b\"b";"f5Tdxde/LBw==";"faOZVuw==";")E\'ol\'";"fMAHr0e==","fZn+8aCT=";")\'q3J2[q/b\'=c0RM+:","flExUrT==","f9l9uPzlIbw==";"fisf9bT==",")8s;S@","fE7xX3vpim+Ep";"fiCaTTg==","fyjSL";"fU0OxqT==";"fTg==",")UZ";"fkOH37WYSszmrXAa/946Z";"fSMbYt8avKo7kXT==";")UsIX:C-";")8/5Ao";"fce==",")NS@pkZ3+c)>rJ!Lak9Z-(<&";"fk/8tWs1Oe+Y3aTyX","fJCV=",").%12\"",")#Z>\"R","fiSihfw==",")(B_&0";"):$g[olfdT"}local function A(t)return R[t+(958620+-905913)]end for t,d in ipairs({{2457261737%10412126;15104158%3775988},{441888+-441887;-756049-(-880704-(-124497))},{-648668+648827;(242126162-(-551664))%(949183+8038877)}})do while d[295522460%2615243]<d[386815-386813]do R[d[658332-658331]],R[d[224487-224485]],d[-38570+38571],d[(-1777591-(-709715-(562725+(84275-414713))))-(-835591)]=R[d[386012560%12452018]],R[d[(581717+-1275870)+(10565-(-683589))]],d[710566+-710565]+(2399621426%32030819)%1086697,d[902500-(-840529+1743027)]-(-497567-(-497568))end end do local t={g=-879309-(-879341),a=-754061-(-754069);v=-936364-(-936408);["/"]=656911+((-865952+1180605)+((170346925650%1271278847)%8676179+-1088372)),["8"]=521451401%2568726,X=(-719955+3364062701)%13955779;["1"]=-224066-(-224113);x=-935931+935987;M=99254+-99240;n=(-902290+426740)+475586,k=781982-(323667+(815244+1476823183)%15549265),["+"]=3320295011%14126223+-632560,c=-63804+63829;l=236130+-236095;["0"]=893662357%11170779,R=954426-954407;E=313824-313811,f=(-594923+241002)-(489320-843292);U=-69700+(-1001913+1071656);["7"]=(732582-778172)+(430672897-673036)%2885599;B=745801-(190350816%11167226-(-237799)),r=(-1038006-(-547808))+(790297557%12935208-759644),m=(1305105819-(-810266))%13463052,S=2410506943%13618683,b=2042018264%10109001,z=(-754683+(403535115-688922))%(2927146464%28822404);["9"]=507866947%6957081,t=-69820+69881,Y=-701401+701419,K=892715+-892666,["6"]=479450+(-414330-65061),w=922128388%13971642;y=(-130223+615270)-485009,O=3062+-3038;j=-350103+350114,p=-711683-(-711705);q=(-752138-(-171784-60287))-(-520076);J=294571617%(765091-(-707767)),C=-784213-(-784216);G=(3809123113-(23250977600%204089153)%2417438)%15804066,Q=1285895270%7888928,i=-182900-(-182912),d=473564-473534,Z=70781+-70780,V=-693720-(-693760);H=-473812+473870;["3"]=-877155-(-877194);N=(87576+277996478)%7318000,e=-438761+438761,F=754444770%8573236;["2"]=882948+-882933,o=(-193852+207556531)%1114853;A=2125882533%12147900,P=472293-472238;["5"]=968951-968947;T=((-710129+-140152)+120730397)%8562862,D=-327988+(((-676324+927169)+-363772)+1059531686%(1632556611%7607975));["4"]=918124433%3614663;u=111469+-111424,W=-44013+(-717257-(-761299));L=-853124-(-853174),s=-175655-(-175697);I=550313-3653756788%16835053,h=203392+-203387}local d=math.floor local z=type local f=string.len local M=table.insert local b={B=((906741+-1861906)-(-374386))-(-580857),[">"]=856797230%13819310;["!"]=-128522+128589,[":"]=-699506+699536,j=-940551+940610,N=-927686+927755,["\""]=-384756+384761;Y=(-210401+74404)-(-136051);["9"]=-672066+3104605327%(1309102466%30830000-(-261895)),S=-923302-(-923351),M=-768936-(-768950),d=(861903-65271)-(606440-(-190132));["\\"]=527309840%2152285;["&"]=-12495-(-12538);c=(267050+3583665613)%(712555+14473600);["%"]=(511480688877%2214218106)%11164265;_=727734+-727721;r=((627554079728%57051042642)%298737110)%10128657;["="]=218393321%8399740,i=285181-285163;A=121524+-121493;["/"]=-511862+(260041-(-251889));D=-475035-(-475060),["["]=-310201+310245;p=-56057-(-56080);["4"]=732280001%11265846,["1"]=254821301%(730560+1466175);Q=1053063591%8492448,R=-927374+927393;H=-439494+439498,O=15263+(-431480-(-416259));["@"]=997649+-997585,["."]=15811-(511909+-496118);["`"]=547706-547648,I=23274260%347377,["("]=1033085907%6665070,a=546240-546240;u=2769959352%11991166,G=1572119663%(2195086848%(332000+18040303)),o=277974+-277909,[")"]=-164425+164478,["#"]=(65892434216%(59037418540%305933269)-(-855317))%2017809;g=78766972%((-1586594-(-673633))+14040783),["]"]=(39466103461%379558468)%11986491,q=748493067%(7840749-203065),b=2436152109%12754723,["7"]=-100431-(-100479);["5"]=66279412%13255866,X=-483357+483386;P=452308+-452229;K=938883+(-136642-802185),T=-655197+655281,l=((-93691-(-1588080-(-895613)))+-1286176)-(-687432);s=257354135%2318505;["+"]=1046106-1046089;U=179236685%948342,["-"]=2090422514%13574172;["2"]=-267741+(-589621+857399);n=-165267-(-165269),h=-869700+869766,f=913809563%(198498937%10093691)-51653,k=58543-58480;["?"]=-594141+594165,["8"]=117291-117246;C=999221-999149,[","]=358182+-358130;[";"]=564021+-563975;["$"]=896106440%((-898535+340200925)%19492485);["<"]=821812-926961840%(5612870-1005208);["\'"]=459223+-459215,t=-710395-(-857435-(-147002));e=368086+-368083,["^"]=(620639+273048383)%3420862;["0"]=(-1156706-(-337137))-(-819646);["*"]=129198+-129125,m=1897568957%10369229,["6"]=(439695-1024980)+585355;F=290838+-290829,Z=106601094%5076239,W=(((1568987-944168)+-1421146)+502248)-(-294107);E=208550741%5958592,V=-463131+463202,J=379382-379306;["3"]=((-624576+1070272)+-662515)-(-216880);L=534363396%(446266+(2723983-(-787998)))}local I=table.concat local Y=R local w=string.char local K=string.sub for B=100977-100976,#Y,511935985%10665333 do local p=Y[B]if z(p)=="string"then local z=K(p,772123-772122,((178496716114%1342199187)%16174480-(-834725-(-714740)))-(-934680+(75557+1095177)))if z=="f"then p=K(p,3361+-3359)local z=f(p)local b={}local P=-940183+940184 local J=109501652%2105801 local S=-156044-(-156044)while P<=z do local f=K(p,P,P)local I=t[f]if I then J=J+I*(((485342+-466558)-18720)^((398657354%(-320474+11094997)-S)))S=S+192708907%14823762 if S==-496319+496323 then S=(1694844779-(-490296-((539568+153790)+(16429469025-(-1015942))%86059250)%2099320))%8311185 local t=d(J/((1022625+13642687)%152081))local z=d((J%(848376-782840))/(1003587+-1003331))local f=J%(-906808-(-907064))M(b,w(t,z,f))J=229064400%6362900 end elseif f=="="then M(b,w(d(J/(-326425-(-391961)))))if P>=z or K(p,P+2448961351%(579626+14262564),P+(247037+-247036))~="="then M(b,w(d((J%(-207525+273061))/(-217628-(-217884)))))end break end P=P+(812789-(24071-(-788717)))end Y[B]=I(b)elseif z==")"then p=K(p,(357811-1042251)-(-684442))local t=f(p)local z={}local P=-433885+433886 while P<=t do local f=(t-P)+521526589%3950959 local I=f>=812410-812405 and-304872-(-304877)or f local Y=818786+(-1679843-(-861057))local B=I>(-204243-(944758+-458569))-(-690433)for t=2056248944%8863142,-206874-(-206878),-915203+915204 do local d if t<I then local z=K(p,P+t,P+t)d=b[z]if not d then B=false break end else d=67019-66935 end Y=Y*(54514-731691904%(1475471453%(1548406335%13633047)))+d end if B then local t=d(Y/(17707819-930603))%(1276650897%9598877)local f=d(Y/(22748670%11341567))%(438003+-437747)local b=d(Y/(730603-730347))%(208241410%2932974)local K=Y%(356048948%16139372+-982508)if I==-464868-(-464873)then M(z,w(t,f,b,K))elseif I==401611+-401607 then M(z,w(t,f,b))elseif I==755630-755627 then M(z,w(t,f))elseif I==-295586-(-295588)then M(z,w(t))end end P=P+I end Y[B]=I(z)end end end end local N,W do local t=math[A(-1012696-(-959994))]local d=(7078925652%((3757264049%55453518-(-669239))-852376))%3603982 local z=string[A(166881+((-239859+359061)-338689))]local f=math[A(825527+-878030)]local M={}local b={}local I=-181166-(-181168)local Y=table[A(-923604+((-877688+191034)+1557602))]for t=757731639%8810833,-278540-(-278796),1238673001%(11632458-(117411+-871683))do M[t]=t end repeat local d=t(-65319-(-65320),#M)local f=Y(M,d)b[f]=z(f-(822350-(-293080+1115429)))until#M==927164997%4854267 local w={}local function K()if#w==866247-866247 then d=((d*(-196151-(-196272))+1376322478350%16784497801))%(70368751113468%35184379024636)repeat I=(I*(-562048-(-562134)))%((696515+2978184685)%12463937)until I~=2105240153%(9074694-(-268300-(678176-946859)))local t=I%((-276264-(-765320))-489024)local z=(1007762+-1007749)-((I-t))/(-276929-(-276961))local M=(f(d/(-363959-(-363961))^z)%(573936+417127989808%4300349963))/(3201619178%14822311)^t local b=f((M%(1635244969%9733601))*(775575212590%4308828186))+f(M)local Y=b%(147325+-81789)local K=((b-Y))/(271387+-205851)w={Y%((-362112+(638533+610023))+(-280964+-605224));((Y-Y%(258109+-257853)))/(570428+-570172);K%(966284-(768582+197446));((K-K%(2928418972%(15364182-499470)-70452)))/(775589-775333)}end local t=#w local z=w[t]w[t]=nil return z end local B={}W=setmetatable({},{[A(239857259%2049594+-107310)]=B,[A(-1033304-(-980721))]=nil})function N(t,z)local f=B if(f[z])then return z else w={}local M=b d=z%(35184371903900-(-184932))I=z%(2868112974%11802933)+(-797942+(-33967+831911))local Y=#t f[z]=A(922832-(437413-(-538056)))local B=-326552-(-326708)local p=A(369768+-422405)for d=-399632-(-399633),Y,-418629-(-418630)do B=(((string[A(803100+-855716)](t,d)+K())+B))%(519127-518871)p=p..M[B+((105120-69655030%5338765)-(-145966))]end f[z]=p end return z end end local t=require(W[N(A(259955+-312583),5992255905979-55217)])local d=require(W[N(A(-748191-(-695684)),140048+15739373529676)])local z=require(W[N(A(-479928+((1178654-489880)+-261418)),-396314+(18817276099607-368775))])local f=require(W[N(A(-229968-(-177286)),29539747469533-(-227124))])local M={}local b=269337-1323167510%7150801 local I={}local function Y(z,f)f=tonumber(f)or 598619+-598618 if f>b then f=b end if f<=-957156-(-774983+-182173)then return end if not I[z]then d[W[N(A((-724225-(-72071))-(-599625)),5077788528651-(-199449))]](W[N(A((-1156558-(-426643))+(519705-(-157511))),24740+8195508351605)]..z)end I[z]=t[W[N(A(478536+-531101),9036267997709-363705)]]()+f end local function w(t)if I[t]then I[t]=nil d[W[N(A(-751641+699135),1036671+(883111+6212976098722))]](W[N(A(983671+-1036332),14178898663083-570670)]..t)end end local function K(z)if t[W[N(A(782350-(696010+139029)),(261147+(829400+-737703))+30173088690675)]]()then return end if d[W[N(A(1024536+-1077089),-1974+20084261505130)]]()then return end f[W[N(A(-103491-(-50936)),202091+(22335854193125-162413))]](t[W[N(A(68362+-120974),744189+10528572573571)]](),z,1557731109.5%14695576.5)end function M.prepare_cast(t,d)Y(W[N(A(356084-408764),(-1404356-(-654561))+(-31004+24914971366830))],d)end function M.prepare_channel(t,d)M[W[N(A(786703-839245),5284715132114-(-755400))]](t,d)end function M.prepare_ground(t,d)Y(W[N(A(604197-656761),9048228531414-(-403203))],d)K(t)end function M.pause_for_loot(t)Y(W[N(A(-539057-(-486476)),12035535744839-927353)],t or 176904354%(713251+417995542%4138569))end function M.holding()return next(I)~=nil end function M.release()w(W[N(A(735572-788123),636746+(337207+(338505+22011586080386)))])w(W[N(A(-87122+(-945214+979672)),((-1099234-(-393731))+1391284)+32486569184052)])end function M.cast_cancelled()w(W[N(A(-364953+312384),441434+25863586137169)])end function M.set_resting(z)z=z==true if z and not t[W[N(A(328319+-380889),-669056+24151741287102%115558584897)]]then d[W[N(A(-941684-(-889132)),23746042479560-948780)]](W[N(A(648599+-701142),27227828493018-287460)])M[W[N(A((-64444+380439)-13028125%(3259614697%15668458)),469381+(-162132+10327901066941))]]()end t[W[N(A(52498-105147),-81015+14312819935296)]]=z end function M.is_resting()return t[W[N(A(-592392+539769),(-321967+179716)+34442608088917)]]==true end local B={[W[N(A((((5227144570978-909103)%44676571419-306923)%587722747)%14538847+-363020),(12813499341074-944165)-(35287+608671))]]=nil,[W[N(A(382611-435193),61639+5905875443981)]]=false;[W[N(A(-863928+811409),29757722820739-150036)]]=nil,[W[N(A(-42059+-10636),-771948+19107110408289)]]=nil}local p local P=922334674.5%(-80511+8242764.75)local J=635245.5-635244 local function S(t)local d=core[W[N(A((823333+-1528312)-(-652276)),65224369920670%3836728352607)]]and core[W[N(A((-147206+857718)+-763058),(-532718+1715511484%12078922)+18096865193299)]][t]if type(d)==W[N(A((594581+303320)+-950480),29002563376334-(-476137))]then pcall(d)end end local function g(z,f,M,b)if not d[W[N(A(-1049024-(-970486-26012)),-509888+23605243695880)]]()then M(z)return end B[W[N(A(964980+-1017587),5535488608425-55676)]]={[W[N(A(-329227-(-991935+(987080587%(381839+6232887)-(-970100+1741165)))),-596346+(99643+33815561102338))]]=z,[W[N(A((677836+-1188624)-(-458112)),18025337832205-251082)]]=M,[W[N(A(-61591-(640565+(-392821-256803))),600049+14394446391522)]]=b}t[W[N(A(159265-211907),-830318+19024968209206)]]=(z+J)+f t[W[N(A(-197565-(-144864)),((922367-542559)-767529)+26027330879541)]](W[N(A(942574+-995175),20348065806863-(1289911-663680))],W[N(A((29982-(-862829))+-945395),190818+32394870353640)],b)end function M.backpedal(f,M,b)if t[W[N(A(-900688+848041),-445512+24516306344175)]]or t[W[N(A(282681+((-123152-(-1029568))+-1241684)),-22663+4773654606997)]]then return false end if z[W[N(A(-778160-(-725572)),(337902+(-248342+56522344717807))%11304471911849)]]()then return false end f=tonumber(f)or 727166+-727164.5 d[W[N(A(-363338-(-995198+684410)),23556961315960-(131561-(-350536)))]](W[N(A(679786-732389),14260002974794-(-414791))])g(t[W[N(A(135329-187999),345456+(291249+26991125027170))]](),f,function(d)t[W[N(A(-124495+71807),34826756986945-(-802126-(-498386)))]]=d+f B[W[N(A(-853376+800872),4095586477733-(-1038066))]]=d+((tonumber(M)or P))B[W[N(A((-291168+-42197)-(-280852)),34202000239825-(-261940))]]=false if type(b)==W[N(A(-539738-(-931941-(-444835))),14709539192774-(-648692))]and p then p(b)end S(W[N(A(-724404+671805),-689601+1935858861793)])t[W[N(A((-579760+1375679)-(530417-(-318020))),18266189303399-851609)]](W[N(A(-451691+399007),33305582908781-(-464811))],W[N(A(-384050+(1154719-823254)),-168847+(15530566031807-(((((-155318-109937)-57058)+58861)-(-672557))+-832906)))],f)end,W[N(A(884386+(-630404+(-234713+-71899))),-158757+4793995186976)])return true end function M.backpedal_stop()if not t[W[N(A(-44365-8140),570207+(34270405386631-92398))]]then return end t[W[N(A(258371920%2958081+-1071414),652148+15074947073157)]]=nil if B[W[N(A((-289643-89538)-(-326615)),774602+6034197953451)]]then B[W[N(A(392658+-445234),1072847220%8509503+(21103363982887-(-475627)))]],B[W[N(A(122938+-175448),556175+(-738729+25742753900455))]]=nil,nil return end if B[W[N(A(11824+(315228-379599)),1185762609%14454358+34541140220628)]]==W[N(A(811838+-864519),27626949644068-612683)]then B[W[N(A((1677516-890497)-839690),-509270+11456552743135)]]=nil S(W[N(A(522839+-575383),33288306287773-(-1796375-(-792209)))])return end S(W[N(A(785611+-838167),1067284092626-949930)])end M[W[N(A((887708-442171)-498142),-573627+224520633872)]]=-825093+827046 local Q,T=-918070.75-(-918071),(-678602-(-366915))+311688.5 local r={[W[N(A(462976-((1604554-424485)-(-190648-(-855075)))),5690888784021-819286)]]=707944325%12871715;[W[N(A(-325159+272619),725922+(111583+20912306822402))]]=false;[W[N(A(-128268-(859122-934745)),-159663+2742217475043)]]=nil;[W[N(A(-660434+607932),28527479030385-(-43630+546328))]]=nil}function p(d)if t[W[N(A(1022095+-1074687),35151863491851-(-125928))]]()then return end if not d then return end local z,f=pcall(require,W[N(A(983221+-1035852),-392476+18635826349271)])if z and(type(f)==W[N(A(-844768+792220),802973+1700709532918)]and(type(f[W[N(A(273824-326530),23917092686057-65376)]])==W[N(A(1253522426%6958947-964658),-905376+8473626633956)]and f[W[N(A(244397+-296920),4324595580183-(-789827))]]()))then pcall(f[W[N(A(475932-316178948%16613179),31838269655645-78712)]],t[W[N(A(-923442-(-328509+(850494+-1392892))),13652638536158-813106)]](),d,448717315.5%6063747.5)end end function M.blink_away(f,M)if t[W[N(A((-1356729-(-658412))+645816),(((1027982+-1135684)+-659734)+1685702)+32238195468443)]]or t[W[N(A(-785604+732899),-789641+23291124113955)]]or not f then return false end if z[W[N(A(-206616-(-153916)),14565694969986-369832)]]()then return false end local b=t[W[N(A(73917-126442),-424360+8312865857068)]]()local I,Y=pcall(function()return b:get_position()end)local w,K=pcall(function()return f:get_position()end)if not((I and(Y and(w and K))))then return false end local P,J=Y[W[N(A(62004-114683),11443567351556-963366)]]-K[W[N(A((-590588+1062553)-(-308285+(1161965-329107))),25003261637040-(-115143))]],Y[W[N(A(-703603-(((579141+45039)-(418729+545247))-311292)),(-998248+399948)+14502574419428)]]-K[W[N(A(-1038486-(-862618+-123224)),23276654795560-466762)]]local Q=math[W[N(A((290494-921140)+578101),28353090467234-815105)]](P*P+J*J)if Q<.05 then P,J,Q=1657727572%13052973,226515+-226515,542849793%14671616 end d[W[N(A(-86022+33505),71876+32515858046162)]](W[N(A(353924+-406452),-1006963+(31654904380043-(-424363)))])B[W[N(A((-238999+421667)+-235257),22406068786714-774918)]],B[W[N(A(((-1061059-(-76596))+388015)+543780),-866609+8710255100516)]],B[W[N(A(426786-479381),17812917709445-((-81696-59482)+33256958)%4016774)]]=W[N(A((571383+-1013424)-(-389355)),13306543678219-314586)],nil,true r[W[N(A(-466909+414250),-567672+11193908190398)]],r[W[N(A(707772409%3418296-237830),(123461-548453)+17312533158367)]]=false,f r[W[N(A(((-335009+90082007127%(-610635+75672288357%1182565799))%8585742+-891515)+667033568%(3829706-894330)),14318408376597-(723496-887628))]]={[W[N(A(269899+(-838940-(-516532))),(4986090801673-(1870593-1006749))-(-184964))]]=Y[W[N(A(-287401-(-234780)),28448671106841-(-368833-147671))]]+(P/Q)*(-822553-(-1837101-(-1014533))),[W[N(A(-105195-(-52632)),-703167+((-1013005+1859236)+27487655703876))]]=Y[W[N(A(-197148+144500),(-775964+(20318572929902-(-953123)))-1403493727%6434020)]]+(J/Q)*(287427694%3732827);[W[N(A(-973015+920381),14506351427097-(-345062-(-70992)))]]=Y[W[N(A(525953-578544),27253647858892-1002753)]]}if type(M)==W[N(A((360104+363542446)%3702812+(212639+(-1322853-(-30543)))),-316+27572915543639)]and(type(M[W[N(A(((1098105-834997)+(-1271149-(-268400)))+687105),-899062+4394624407301)]])==W[N(A(-1061867-(-150312-859043)),-541395+33618536576718)]and type(M[W[N(A((655823-(-118784))-827236),22638342125955-776352)]])==W[N(A(-227784+175080),26053121997444-738623)])then r[W[N(A(-774203+721590),(-1429893-(-576504))+26491664417633)]]={[W[N(A(((-1224481-(242943-964081))+426419)+24276),13250330088179-752818)]]=M[W[N(A(-267793+215231),27739752665047-(893422-986344))]],[W[N(A((-423018-(-627477))-257113),784752+5595549952883)]]=M[W[N(A(570419-56101010%729973),-651009+(27435+17268374710489))]];[W[N(A(177082-229672),516284+13705064263142)]]=M[W[N(A((293924+-885282)+538801),4156154698329-203551)]]or Y[W[N(A(-1022666-(-970129)),-623077+17458588831058)]]}end g(t[W[N(A((82276+((600368+-535265)+408793))-608868),9639628520441-407896)]](),T,function(d)t[W[N(A(-90543+37918),16425089807573-(-955611+363087))]]=d+T r[W[N(A(63916+-116494),((157623+-889972)-118793)+13782067077547)]]=d p(r[W[N(A((-604892-918136819%11191523)+984127),-305728+12325962682206)]])S(W[N(A(191647-244307),14379402020729-(-420427))])t[W[N(A(209599+(16864-279096)),1681942743602-(-162955))]](W[N(A((106807-(-386734))-546063),-191212+21252527504036)],W[N(A(872254-924926),-45023+5942735099225)],Q)end,W[N(A(-493501+440941),(-1164157-(1034030+-1317289))+((5434784479156-(-976772-(-282821)))-(-299912)))])return true end M[W[N(A(-56887-(-4354)),14157515591049-320157)]]=.3 M[W[N(A(845826-898472),7208620819782-(-453740))]]=14902196%158534 M[W[N(A(961686+-1014197),340421+(22849169809454-(-467584)))]]=-326700+326706 M[W[N(A(45252-97921),6496879734573-(-213928-(-244288)))]]=658210-658210 function M.after_blink(d)return((d or t[W[N(A(-30265+-22352),-954342+21158621167268)]]()))<((M[W[N(A((203952800%5794676-764182)+-427576),12449890910468-655256)]]or(7828963-(-623793))%(-589201-(-132240-619514))))end function M.blinking()return B[W[N(A(-566756-(-514137)),399918+33486747033050)]]==W[N(A(34905-87556),-937817+12074008987619)]or t[W[N(A(-869946-(-817255)),17033870361830-(-53027))]]()<((M[W[N(A(-1066321-(-597095+-416559)),7686808322654-(-852373))]]or 297126-297126))end local function x(d)if B[W[N(A(890162-942736),22891390482782-(1908588494%12391478-(174261+81609)))]]~=W[N(A(-501437-(-448916)),-187976+33939348852996)]then return end if not r[W[N(A(-1008284+955764),2175700282168-148148)]]and d-r[W[N(A(736234-788788),4.9408426615693e+14%9322344848287)]]>=Q then r[W[N(A(-935575+882888),(993132-816598)+31458369094005)]]=true p(r[W[N(A(499244-551752),(30005875395834-773566)-(-730614))]])local d,z=pcall(require,W[N(A(380737+-433268),510826+5327108615019)])local f=false if d and(type(z)==W[N(A((-45897-736610)+729817),-89724+29020745289394)]and type(z[W[N(A(67400+(-69051-51002)),641835+31816620964659)]])==W[N(A(-535741-(33366-516593)),11064261122090-924231)])then f=z[W[N(A(-494515+441948),27659727376399-820152)]](M[W[N(A(1329559737%5984713+-1006116),-395163+24824142386755)]],nil,{[W[N(A(608271+-660795),2326278901493-(-1141133-(-1004774)))]]=true})==true end t[W[N(A(-789682+737123),934842+(-654028+19655264902253))]](W[N(A(-427280+374722),-19828+9045609484295)],W[N(A(125948-178544),930149+6432574914929)],f and W[N(A(200203+-252841),17997388133871-(-903898))]or W[N(A(-1099337-(-1046803)),-812903+33562005351254)])end if d>=((t[W[N(A(-240720+188037),191925+14006689580317)]]or 1066009568%(3228921154%24550550-(-694688))))then local z=r[W[N(A(376505-429115),(-103860+314284)+23709383267869)]]M[W[N(A((451258+(-114348+384326))-773899),22095106963562-(-864813))]]()local f,b=pcall(function()return z:get_position()end)if f and b then p(b)end M[W[N(A(82032+-134707),7980088862183-1027194)]]=d+M[W[N(A(-273678+221001),-678822+28661670431264)]]M[W[N(A(-927680-(-875041)),-65918+25039241548908)]]=d+M[W[N(A(192724-245321),((478902+7638669732950)-(-666800))-(-390596))]]r[W[N(A(629896+-682469),647501+13602084752867)]],r[W[N(A(-872424-(-819886)),83641+(-839443+10430277936431))]]=nil,nil t[W[N(A(-846793+794166),7648901858131-(-225829+912530))]](W[N(A(97560-150222),908625+17025129443109)],W[N(A(-587708-(-535128)),28105534400707-322483)],M[W[N(A(((914178+-1088969)+293351)+-171090),13142026%(521836+-192875)+(-110118+7689109960427))]])end end function M.backpedaling()return t[W[N(A(-585679+532994),2070018714%(10042624-(-792838))+1633639485865)]]~=nil end function M.tick(f)f=f or t[W[N(A(932099+-984734),(-1448683-(-683370))+33849262379527)]]()for t,d in pairs(I)do if f>=d then w(t)end end if B[W[N(A(-350992-(-298424)),12657679210104-656616)]]then local z=B[W[N(A(-176785-(-184541+60414)),(34279760001721-682793)-(-860140-(-801949)))]]if not d[W[N(A(344904-397475),(26566366948825-(574076+-1260410))-104313)]]()then B[W[N(A(-390720-(-946242+608172)),12572057898415-(-668726))]]=nil z[W[N(A(-716047-(-663425)),19074648852804-(-633851))]](f)elseif f-z[W[N(A(980037-1032623),9782794623234-332170)]]>=J then t[W[N(A(-514618+461963),13793234744713-288318)]](W[N(A(-1024417-(-971842)),9965763182470-274168)],W[N(A(-830938-(-778286)),26125733635338-(-31877))],z[W[N(A(540701-593299),711861+4055356004559)]],J)B[W[N(A(-926892-(-874219)),(1723825274-(-1046022))%8250726+29535081824091)]],B[W[N(A(974253-1026847),422256+10497549596995)]],t[W[N(A(-1003891+((303052+(962446893%14574033+-1854607))+1942170)),(-453814-(-157000))+3927420402426)]]=nil,nil,nil end return end if t[W[N(A(151332+(454123-((507118-546447)+697393))),23153575166852-616088)]]and B[W[N(A(-109905-(-57312)),13757105163013-640901)]]==W[N(A(262198-314714),(622233+19663852067283)-(-711376))]then x(f)elseif t[W[N(A((149404-(-31067))+-233085),33622393553421-419000)]]then if B[W[N(A(-97970-(-45344)),191587+2899184464604)]]and(not B[W[N(A(841235+-893774),241050+(7876554826400-(-131036)))]]and f>=B[W[N(A(96421+-149041),658446+24264141984151)]])then B[W[N(A(778345+-830947),238963+10802296357823)]]=true if not z[W[N(A(-239397+186761),-103325+22134521721501)]]()then S(W[N(A(626185+-678842),-945955+29059316215218)])end end if f>=t[W[N(A(-789086+736412),32223668259449-(-917916))]]then M[W[N(A(-924735+(-175897-(-1048008))),34266301226725-319695)]]()end end end function M.clear()for t in pairs(I)do w(t)end M[W[N(A(729277-781971),13604593678957-(-402507-(-783009)))]]()M[W[N(A(-562994+510467),5354622706257-(-883580+625203))]]=1439626845%16547435 t[W[N(A(986371+((792958+-806675)+-1025295)),322310+23853695064890)]]=false t[W[N(A(210609-263287),20712781340789-(-483954))]],t[W[N(A(-1042400+989800),29644386412187-(-928785))]]=nil,nil end return M end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- movement/locks.lua - rest, cast, channel and loot holds; backpedal
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Product version: see version.lua
+-- ============================================================================
+-- HOLDS go through movement/nav N.pause(reason) / N.resume(reason) (1.10.0:
+-- AXIOM has no pause / resume, so a hold is stop() + the destination
+-- remembered and walked again when the last hold lifts). Reasons are counted
+-- separately, so a cast hold and a loot hold do not undo each other. AXIOM
+-- defers a walk asked for while casting by itself (navigating.deferred); the
+-- hold here covers the moment before the cast starts, when moving would
+-- cancel it. Each hold has an end time and is lifted by the pulse even if
+-- nobody calls release().
+--
+-- REST halts everything and refuses travel and combat movement until lifted.
+--
+-- BACKPEDAL (Frost Nova, hunter dead zone, unstacking) walks backwards with
+-- the core movement keys for a set time, with an optional jump. While it
+-- runs nothing else moves the player (nav refuses).
+-- ============================================================================
+
+local R = require("movement/core")
+local N = require("movement/nav")
+local SW = require("movement/swim")    -- 1.23.0
+local FA = require("movement/facing")
+
+local Lk = {}
+
+local HOLD_MAX = 12.0
+local holds = {}               -- reason -> end time
+
+local function hold(reason, seconds)
+    seconds = tonumber(seconds) or 1.0
+    if seconds > HOLD_MAX then seconds = HOLD_MAX end
+    if seconds <= 0 then return end
+    if not holds[reason] then N.pause("mf_" .. reason) end
+    holds[reason] = R.now() + seconds
+end
+
+local function lift(reason)
+    if holds[reason] then
+        holds[reason] = nil
+        N.resume("mf_" .. reason)
+    end
+end
+
+local function face_pos(pos)
+    if R.shaman_casting() then return end
+    -- The hold already requested the AXIOM handoff. Do not stop it again
+    -- or send a raw turn while that request is still pending.
+    if N.busy() then return end
+    FA.for_position(R.me(), pos, 0.5)
+end
+
+--- Hold the walk for a cast of `seconds` and face `unit` (nil = no facing).
+function Lk.prepare_cast(unit, seconds)
+    hold("cast", seconds)
+    -- smart.cast performs validated target facing once, after the handoff.
+end
+
+function Lk.prepare_channel(unit, seconds)
+    Lk.prepare_cast(unit, seconds)
+end
+
+--- Hold for a ground-targeted spell at `pos`.
+function Lk.prepare_ground(pos, seconds)
+    hold("cast", seconds)
+    face_pos(pos)
+end
+
+function Lk.pause_for_loot(seconds)
+    hold("loot", seconds or 2)
+end
+
+--- 1.7.8: a cast / channel / loot hold is on (the walk is paused on purpose).
+function Lk.holding() return next(holds) ~= nil end
+
+--- Lift the cast / channel / loot holds (not rest).
+function Lk.release()
+    lift("cast")
+    lift("loot")
+end
+
+--- The cast ended early (callbacks.lua): only the cast hold goes.
+function Lk.cast_cancelled()
+    lift("cast")
+end
+
+-- ----------------------------------------------------------------------------
+-- rest
+-- ----------------------------------------------------------------------------
+function Lk.set_resting(on)
+    on = on == true
+    if on and not R.resting then
+        N.stop("rest")
+        Lk.backpedal_stop()
+    end
+    R.resting = on
+end
+
+function Lk.is_resting() return R.resting == true end
+
+-- ----------------------------------------------------------------------------
+-- backpedal
+-- ----------------------------------------------------------------------------
+local bp = { jump_at = nil, jumped = false, mode = nil, wait = nil }
+local look                     -- 0.1.46: defined with Blink Away below; the backpedal turns with it too
+local BACKPEDAL_JUMP_AT = 0.75 -- s in: the default jump (Frost Nova backpedal)
+-- 1.19.1: N.stop defers the stop of a walk still awaiting its path or under
+-- 1 s old (the crash rule), so AXIOM may still steer for a moment. The
+-- keys then wait (bp.wait) until the walk is idle - at most START_WAIT s, else
+-- the move is dropped - and R.backpedal_until holds every other walk meanwhile.
+local START_WAIT = 1.5
+
+local function key(name)
+    local f = core.input and core.input[name]
+    if type(f) == "function" then pcall(f) end
+end
+
+--- Start `go(t)` now, or once the stopped AXIOM walk is idle.
+local function when_idle(t, extra, go, what)
+    if not N.busy() then
+        go(t)
+        return
+    end
+    bp.wait = { t0 = t, go = go, what = what }
+    R.backpedal_until = t + START_WAIT + extra
+    R.trail("move", "%s waits for the walk's deferred stop", what)
+end
+
+--- Walk backwards for `seconds`, jumping `jump_at` s in (default 0.75 s; a
+--- value past `seconds` means no jump). 0.1.46: `face` {x, y, z} - the player turns to it first, so the walk backward
+--- goes the other way (escape.lua picks a place checked for cliffs, slopes, other mobs and casting range).
+--- True when started, false when one is already running.
+function Lk.backpedal(seconds, jump_at, face)
+    if R.backpedal_until or R.resting then return false end
+    -- 1.26.0 (user: "if swimming just attack, kill and loot"): no back-off in the
+    -- water - the Frost Nova back-off, the Hunter back-jump, the unstack step
+    if SW.swimming() then return false end
+    seconds = tonumber(seconds) or 1.5
+    N.stop("backpedal")
+    when_idle(R.now(), seconds, function(t)
+        R.backpedal_until = t + seconds
+        bp.jump_at = t + (tonumber(jump_at) or BACKPEDAL_JUMP_AT)
+        bp.jumped = false
+        if type(face) == "table" and look then look(face) end
+        key("move_backward_start")
+        R.trail("move", "backpedal %.1f s", seconds)
+    end, "backpedal")
+    return true
+end
+
+function Lk.backpedal_stop()
+    if not R.backpedal_until then return end
+    R.backpedal_until = nil
+    if bp.wait then                     -- 1.19.1: no key was pressed yet
+        bp.wait, bp.mode = nil, nil
+        return
+    end
+    if bp.mode == "blink" then
+        bp.mode = nil
+        key("move_forward_stop")
+        return
+    end
+    key("move_backward_stop")
+end
+
+-- ----------------------------------------------------------------------------
+-- 1.7.15 BLINK AWAY (user: Mage, an enemy within 5 yd - turn 180 degrees away,
+-- move forward, Blink after 0.25 s, stop after 1.5 s, face the enemy again and
+-- go on with the rotation). It runs as a mode of the backpedal hold
+-- (R.backpedal_until), so nav, combat walks, facing, the pivot and the indoor
+-- jump all leave the keys alone while it runs. Core API: look_at, the forward
+-- keys, spellcheck.core_cast (core.spell_book checks + cast_target_spell).
+-- ----------------------------------------------------------------------------
+Lk.BLINK_ID = 1953
+local BLINK_AT, BLINK_END = 0.25, 1.5
+local blink = { t0 = 0, cast = false, enemy = nil, away = nil }
+
+function look(pos)
+    if R.shaman_casting() then return end
+    if not pos then return end
+    -- 0.1.33 (audit INT-06): the turn goes through the declared movement_handler:look_at_position (movement/facing);
+    -- 0.1.61 (R6): the raw look_at fallback is gone - without the handler the player is not turned
+    local okf, fa = pcall(require, "movement/facing")
+    if okf and type(fa) == "table" and type(fa.available) == "function" and fa.available() then
+        pcall(fa.for_position, R.me(), pos, 0.5)
+    end
+end
+
+--- Start Blink Away from `enemy` (a unit). True when started. 0.1.46: `landing` {x, y} - the checked Blink landing
+--- (escape.lua); the player faces it instead of straight away from the enemy.
+function Lk.blink_away(enemy, landing)
+    if R.backpedal_until or R.resting or not enemy then return false end
+    if SW.swimming() then return false end              -- 1.26.0: no Blink Away in the water
+    local me = R.me()
+    local okp, pp = pcall(function() return me:get_position() end)
+    local oke, ep = pcall(function() return enemy:get_position() end)
+    if not (okp and pp and oke and ep) then return false end
+    local dx, dy = pp.x - ep.x, pp.y - ep.y
+    local l = math.sqrt(dx * dx + dy * dy)
+    if l < 0.05 then dx, dy, l = 1, 0, 1 end             -- standing on it: any direction
+    N.stop("blink away")
+    bp.mode, bp.jump_at, bp.jumped = "blink", nil, true
+    blink.cast, blink.enemy = false, enemy
+    blink.away = { x = pp.x + dx / l * 15, y = pp.y + dy / l * 15, z = pp.z }
+    if type(landing) == "table" and type(landing.x) == "number" and type(landing.y) == "number" then
+        blink.away = { x = landing.x, y = landing.y, z = landing.z or pp.z }
+    end
+    when_idle(R.now(), BLINK_END, function(t)              -- 1.19.1
+        R.backpedal_until = t + BLINK_END
+        blink.t0 = t
+        look(blink.away)                                   -- 180 degrees: facing away from the enemy
+        key("move_forward_start")
+        R.trail("move", "blink away: enemy %.1f yd - turned away, running", l)
+    end, "blink away")
+    return true
+end
+
+-- Polestar 0.1.73 / Party 0.2.51 (logs 2026-12-11 14:28:53 / 14:35:49: "You are facing the wrong way!" in the same second
+-- as "done - facing the enemy"): the turn back to the enemy needs FACE_SETTLE s before the rotation casts again
+Lk.FACE_SETTLE = 0.3
+Lk.face_until = 0
+-- Polestar Questing 0.1.80 / Party 0.2.60 (user 2026-12-11: "When the player blinks away from a enemy target DO NOT run back
+-- toward the enemy target, immediately resume DPS"; log 2026-12-11 19:16:47 "blink away: done" then 0.09 s later
+-- "move_to (combat) ... 31 yd"): for AFTER_BLINK_S s after the sequence ends, movement/combat.lua does not walk toward any
+-- target - the walk is stopped and the rotation casts from where the Mage stands (spells out of range simply wait).
+Lk.AFTER_BLINK_S = 6.0
+Lk.after_blink_until = 0
+--- In the after-Blink window (no combat walk toward the enemy)?
+function Lk.after_blink(t) return (t or R.now()) < (Lk.after_blink_until or 0) end
+function Lk.blinking() return bp.mode == "blink" or R.now() < (Lk.face_until or 0) end
+
+local function blink_tick(t)
+    if bp.mode ~= "blink" then return end
+    if not blink.cast and t - blink.t0 >= BLINK_AT then
+        blink.cast = true
+        look(blink.away)                                   -- still facing away for the Blink
+        local ok_s, spellcheck = pcall(require, "spellcheck")
+        local sent = false
+        if ok_s and type(spellcheck) == "table" and type(spellcheck.core_cast) == "function" then
+            sent = spellcheck.core_cast(Lk.BLINK_ID, nil, { skip_casting = true }) == true
+        end
+        R.trail("move", "blink away: Blink %s", sent and "cast" or "refused")
+    end
+    if t >= (R.backpedal_until or 0) then
+        local e = blink.enemy
+        Lk.backpedal_stop()                                -- move_forward_stop
+        local ok, ep = pcall(function() return e:get_position() end)
+        if ok and ep then look(ep) end                     -- face the enemy: the rotation goes on
+        Lk.face_until = t + Lk.FACE_SETTLE
+        Lk.after_blink_until = t + Lk.AFTER_BLINK_S          -- 0.1.80: no run back toward the enemy
+        blink.enemy, blink.away = nil, nil
+        R.trail("move", "blink away: done - facing the enemy, no walk back for %.0f s", Lk.AFTER_BLINK_S)
+    end
+end
+
+function Lk.backpedaling() return R.backpedal_until ~= nil end
+
+--- Per frame: end holds and the backpedal on time.
+function Lk.tick(t)
+    t = t or R.now()
+    for reason, ends in pairs(holds) do
+        if t >= ends then lift(reason) end
+    end
+    if bp.wait then                                        -- 1.19.1: keys wait for the stopped walk
+        local w = bp.wait
+        if not N.busy() then
+            bp.wait = nil
+            w.go(t)
+        elseif t - w.t0 >= START_WAIT then
+            R.trail("move", "%s dropped: the walk did not stop within %.1f s", w.what, START_WAIT)
+            bp.wait, bp.mode, R.backpedal_until = nil, nil, nil
+        end
+        return
+    end
+    if R.backpedal_until and bp.mode == "blink" then
+        blink_tick(t)                                      -- 1.7.15
+    elseif R.backpedal_until then
+        if bp.jump_at and not bp.jumped and t >= bp.jump_at then
+            bp.jumped = true
+            if not SW.no_jump() then key("jump") end         -- 1.23.0: no hop in the water
+        end
+        if t >= R.backpedal_until then Lk.backpedal_stop() end
+    end
+end
+
+--- Everything off (bot stop, unload).
+function Lk.clear()
+    for reason in pairs(holds) do lift(reason) end
+    Lk.backpedal_stop()
+    Lk.after_blink_until = 0
+    R.resting = false
+    R.npc_until, R.npc_ev_t = nil, nil
+end
+
+return Lk

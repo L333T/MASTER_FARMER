@@ -1,1 +1,295 @@
-return(function(...)local I={"s","s1l==","snC3/AXVM","uES\'N>ZHVC";"uR&=q2R1,;","sfPRCx2==";"s6BcNs8xR","sbbWtCrgilj==";"sV2EnVbVhFl==";"uok0Ylcb&7";"uVNs4","s2ii+pXfxE+IWO0KGx7by083FkZB8kMpV","sh2==","u##`1P.,dda0Zh","s22==","uL+3Z1T*0Nk","u!(","stElNcexrZwSHKsoPhl==","sQY1ozx5zJZ==","uVtHQ0q3$","uXO43lJF";"u`uj5h3_98","sKePe6HLlO5BjoGiKEU25ZMKxG8M=";"sd2==","s4X6kOIQR","up2+i","uWfJ","s50l3stJyUj==","u=N";"sDdIsnycK";"stMlzpbqYXSZBOk19n6Qakvh1","sVbUCAu4N","u6#<t5KfoLE";"uAgTZ4nP4ogfYff8^\\Ifj)#b18:&67G","sbsxr","ur[`M)_aPm";"se27oiVIvfWeK","uZ7LO+KF\'";"uP3";"s/Z==","uXI@fP","s7jLaHg/6";"sOOF6P54PAmFDTai2lHmm";"u\'K9Z8";"s3xLWU6Z=";"uNi\"lN(Rk";"s32==";"sUl==";"sFj==";"u5u.pjTN","sddgaB6CX","u%4";"u]O";"sGgOpsBzRLZ==","sl0igK9K+";"u9@","uHG@0";"shp9ApgS=","se2/01Mad13bth2nq","u.NBM/Zh","s9ec/lY38OZ==";"sGgONxGz0bDhAsD9=","u>1","u3KkVD<8h,","unshjD5+";"s52==","sc2==";"u\"F","uKi65";"stGr8";"svEN643Z=","uo@C4R]<A6";"sal==","ssj==","sari+VxG87nE=","s0l==";"u9!*uX%@s";"u<u8RTG?","u!6$0d+>#3","snZ==","stx3qJIzs7bf=","u:u";"s8xJsFpS=";"u)h","s7siXSP//","sFolux6/Li2==";"sQBOkRWRzIj==","sJ2==";"u*$o_Q","srl==","stLDKFJ+=";"umJ1qT";"sE0pEf0g4","sJrkF7ic8eu7/3zbACUrBU3wQndIOKZ==";"u3i$mk\"F","ukjGq`-Nn","s75h/EqdJ"}local function W(F)return I[F+(777219+(-575029-161540))]end for F,E in ipairs({{-117366+1789384383%12089642,((503084+(-923180-(-30835)))-390781)+780139};{1306021619%16117467+(-909239+402448);430298-430290};{393124-393115;1971629428%(-708473+11723162)}})do while E[(63276-888183)+824908]<E[-265778-(-265780)]do I[E[1028466+(-1523614-(-495149))]],I[E[66724+-66722]],E[-379118-(-379119)],E[(827270-21134)-806134]=I[E[92325+-92323]],I[E[807696429%5016748]],E[-788954+(226612+((-811596-(-736406))-(-637533)))]+(-646748-(-646749)),E[-810476+810478]-(-922905-(-922906))end end do local F=string.sub local E=string.char local D=string.len local j={T=254341+-254279;["5"]=(454524947470%2056709192)%(15823630-(-183598));a=3033386281%13602629,X=-807086-(-807128),v=11733130%11733108;p=279415985%(600447+4878297),Z=90261+(-323878+233617);["9"]=((873133+52630)+-504104)+-421639,["7"]=890085793%5933905;E=(-340166-(-3431))-(-336795);["8"]=798067+-798012,u=82321820%1327771;B=499887+(-216862-282987);J=283866446%5256785;["+"]=(691313+(-554731+520534))-657080;k=6165-6130,L=1039470-1039440;Y=445299337%3323129,["6"]=687917-687889,m=(-815227-(-997193))+-181935,c=829396-829375,o=-42998-(1014942+-1058003),M=709958+-709954;b=827218+-827189;I=(78570932417%305744965)%2832277;j=(19994288728%1111522748)%16642454,W=-293722-(-1085216-(-791437)),Q=(2767158200-754815)%(-999343+16990114);z=753611696%3538083,s=(481738+62055089)%6253680,["2"]=-70537-(-542947-(-472394));R=333209-333172;n=924594+-924540,["3"]=-908167+908211,i=418122-418113,y=-351535-(-351536);V=582566+-582559;x=-435779-(-435804),f=-627528-(-627552);g=-369447-(-369500);P=1124409399%11835888,t=470763951%8116619;U=975998+(-311944-664046),d=-286438-(-286478);["0"]=-788893+788926,S=984805932%(((316737+2071620827)-(-18056))%15899470);h=((1218590-411796)+-1403976)+597187;H=784923436%4289199;l=938749298%5157963,G=-789901-(-789924),F=1023655399%((954851+-1500181)+6566832);D=403500784%3701842;["/"]=1030623-1030612;K=429333564%8942594-89002,A=-668614-(-668648),w=(3007985394%14253201+240712371)%2741731;["4"]=107082911%11898096,q=194554515%12159657;r=-25243-(-25253);O=883904-(791654-(-92189));e=2438944798%((4416752122-519274)%((280629822251%4067129389)%38094508));C=538141-538089,N=-1047603+2202515127%9211161;["1"]=-914123+914181}local M=table.insert local R={S=((6555911748570%113033069603)%2093104162)%14330552,W=(-5630+674101882)%2664412,K=76675203%(2538425-2858550291%(-411756+11621199));["&"]=-178831-(823402-(1042670+(109540+-149904)));["?"]=3213304657%13501280,["3"]=-307010-(-46242-(-257233+518048));C=330621744%2543244;[","]=1425034804%7579972,["("]=-950392+558412360%10323369;G=1102316508%15975601;["<"]=280117+-280088,["="]=(-1687669-(-809475))+878222,["\'"]=1318751782%10635095,["."]=-707742-(-707774),["/"]=-930337-(-930344),o=606927+-606926;B=(106035136532%1325577780)%7468704,U=298245+-298225;L=459057543%4490894-986292;D=538905-538830;["#"]=-362240+362240,["4"]=945422411%8673600,Q=122330-122307,V=1280427237%12677497,["@"]=1008209-1008149;["7"]=(115279-(1504845-985099))+404531,["\\"]=381780+-381730,I=(371891+521883)-893694,q=1868786901%8898985,["0"]=72044685%3274758,k=((407359912-(-965916))-109593)%5039706;["2"]=2569009667%12351008;Y=(151189807331%627399206)%12791621,["$"]=-1025952-(-1025962);m=(865075444243%3502340501)%15485314;["`"]=1448060121%9342323,["8"]=872611546%10907644;["-"]=(-1826974-(-910690))+916329,J=1875145980%7652678+-239848,Z=641491+(-913589-(-272134)),d=-22728+22765,b=114096092%8149715;["^"]=(423889-(1518830-(-137988+((-385347+1100931)+(-123465+(-901280+48633777024)%1279920596)%5618038))))+(-638764-(1045385+(383898+-2189805))),M=1041076+(-1540690-(-499648));e=1138448%(((-809238+(13993281048383%63605833591)%691462486)-596290)%3280166),p=56192031%(1365756322%(26420591-(-138584))),["6"]=((3988374124679%22281496630)%114822036)%1551762;[";"]=969496-969452,["\""]=2211890451%12567559;s=2122053476%(((15811039-(60115-(843029-899495)))-200505)-(-704928)),H=2660273346%12851562;g=678152+-678097;N=-294765-(-294843),X=(1385661624%9685353+-1534117)-(-878003),["["]=468534-(-281050-(1744877787%10635677+-1376282));T=3173543614%12445269;E=322110124%3189209;["%"]=-942926-(-369395+(296616+-870206)),["*"]=-544721-(-544726);O=2039433221%8984287;["+"]=-594162+594243;[">"]=(285572-745518)+((659199+-1457578)+1258401);["]"]=1037676-1037646,_=772458-772379,["9"]=(395852877367%2570487916)%10568832;R=2165067498%16654365;l=-836502-(-1800234-(-963726));j=757694340%(4758629387%19780945-(-277629)),n=484929140%2474128,i=48510842%247504,u=159369-159303;[":"]=1384154189%10486016;["5"]=336053752%5695826;F=-862307+862376;a=2611602267%(89188+(-717212+13064225)),A=170858144%5891658;P=-915388+915462;["1"]=(873645+-11270)+-862334;h=2199462516%11825067;t=247521+-247468,f=-454722+454747,["!"]=738236+-738232,c=-137929+137999;[")"]=677010034%5991239;r=(-189894-((((-1942921-(-956137))+-174336)-(-972316))+(258+727464)))-(-728883)}local y=table.concat local o=math.floor local n=type local W=I for I=1239980701%8857005,#W,1000523+-1000522 do local h=W[I]if n(h)=="string"then local n=F(h,239530-239529,-165275-(-165276))if n=="s"then h=F(h,631868+-631866)local R=D(h)local n={}local J=-871446-(-871447)local G=189730+-189730 local N=((828734+-1042819)+761533)-547448 while J<=R do local D=F(h,J,J)local y=j[D]if y then G=G+y*((319446-319382)^((((((542808+-122042)+-65966)-124980)-229817)-N)))N=N+186838877%13345634 if N==907028+-907024 then N=200898+-200898 local F=o(G/((794655+((-486934+730035)+-1222859))-(-250639)))local D=o((G%(-141680-(-207216)))/(898809+(-593846+-304707)))local j=G%(673197+-672941)M(n,E(F,D,j))G=254332+-254332 end elseif D=="="then M(n,E(o(G/(2314159556%10763228))))if J>=R or F(h,J+723101923%5396283,J+(587657+(876391+((-2574483-(-445516-(-249725)))-(-914645)))))~="="then M(n,E(o((G%(375367-309831))/(-885801-(-886057)))))end break end J=J+(-255712-(-255713))end W[I]=y(n)elseif n=="u"then h=F(h,1057180088%5906034)local j=D(h)local n={}local J=470230+-470229 while J<=j do local D=(j-J)+1260832607%(180139+6785787)local y=D>=((29785622849-(-915414))%117746909)%6350955 and 596229+-596224 or D local I=-938612+(-265845+1204457)local W=y>1210034401%15125430 for E=-146071-((831359-290299)-687131),161715284%2277680,(1745582230-(-775529+1768250))%(((440030+-250856)-485531)+((-543952-(-447195))+(6702652-(-840419))))do local D if E<y then local j=F(h,J+E,J+E)D=R[j]if not D then W=false break end else D=581959+-581875 end I=I*(514159185%2938052)+D end if W then local F=o(I/((-1019530+8471064170)%(4355209490%35135486)))%(56955+-56699)local D=o(I/((14797+410897)-307007018%((-102095+(-796424-(207032+-1086094)))+10241019)))%(270910-139953918%831448)local j=o(I/(325074856%2196450))%(79478+((-46519-(-533277))+-565980))local R=I%(882531-882275)if y==-936707+936712 then M(n,E(F,D,j,R))elseif y==-911947+911951 then M(n,E(F,D,j))elseif y==-741557+741560 then M(n,E(F,D))elseif y==((48979632909%(612150254-(-138967)))%14116908-839153)-918251 then M(n,E(F))end end J=J+y end W[I]=y(n)end end end end local o,n do local F=string[W((1752821-777097)+-1016325)]local E=math[W((-231592-(-87847))-(-103163))]local D=164446+-164446 local j={}local M=-221599+221601 local R=table[W(-66570+25935)]local y={}local I=math[W(1011081+(-1483138-(872087+(1007921+-2311461))))]for F=593523361%2473014,(-340443+2586302495)%(12734818-13532651%2165961),-969873-(-969874)do y[F]=F end repeat local E=I(598557+-598556,#y)local D=R(y,E)j[D]=F(D-((-318850-525269)-(-844120)))until#y==533434-581181143%7349971 local h={}local function J()if#h==-437943-(-437943)then D=((D*(-714376+(1082811-368274))+(627452+15671703239553)))%(35184371840962-(-247870))repeat M=(M*(((130578+-985963)+136266)-(-808291+89144)))%(797430+(111631-908804))until M~=304567+-304566 local F=M%(521525432%(5934568218%24985359))local j=(((-832094-(-128705))+1547140)+-843738)-((M-F))/(177794392%(2787331618%17810525))local R=(E(D/((-959220+(-53168-(-429189)))-(-583201))^j)%(4295276982-309686))/(480007901%7619173)^F local y=E((R%(-585787-(-585788)))*(4295338247-370951))+E(R)local o=y%(223602+-158066)local n=((y-o))/(1363323802%12281606)h={o%(531678-586064566%(1909024-(338943+-829645))),((o-o%(231028-230772)))/(400562828%4353941),n%(896798+-896542),((n-n%(37796+-37540)))/(438177-437921)}end local F=#h local j=h[F]h[F]=nil return j end local G={}n=setmetatable({},{[W(-675490-(-634902))]=G;[W(-912174+871594)]=nil})function o(F,E)local R=G if(R[E])then return E else h={}local y=j D=E%(1026557+(199325+35184370862950))M=E%(43122+-42867)+49245977%1823925 local o=#F R[E]=W(-792298-(-751657))local n=321577+-321544 local I=W(794181+-834822)for E=(2000810163%10361933+-1679817)-(-722724),o,714262001%2857048 do n=(((string[W((431933+(6411-960860))+481880)](F,E)+J())+n))%(-1010288-(-1010544))I=I..y[n+(782787-782786)]end R[E]=I end return E end end local F=require(n[o(W(-836766+((-56881+-684480)+1537519)),635647+30729672295789)])local E=math[n[o(W(-417033+376441),-701359+(-191130+(26550807416296-757939)))]]or math[n[o(W(-141066+100419),1034119+8309227879466)]]local D={}local function j(F)local E,D=pcall(F)if E then return D end return nil end function D.guid(F)if not F then return nil end return j(function()return F:get_guid()end)end function D.object_id(F)if not F then return nil end local E=j(function()return F:npc_id()end)if type(E)~=n[o(W((-789538+-66867)-(-815814)),8556481933489-(-382494))]then E=j(function()return F:get_npc_id()end)end if type(E)~=n[o(W(-484487+443887),-695277+25765092155978)]or E==-1041306-(-1041306)then return nil end return E end function D.position(F)if not F then return nil end local E=j(function()return F:get_position()end)if type(E)~=n[o(W(830788-871365),1045990+26109849167946)]then return nil end return E end function D.interact(F)if not F then return false end local E,D=pcall(function()return F:is_unit()end)if not E or type(D)~=n[o(W(694673-735296),184335+6614526992264)]then return false end if not D then local E,D=pcall(function()return core[n[o(W(162493-203077),-175882+(22939026997941-(436599+-342574)))]][n[o(W(574655+-615283),22464255011542-(-285841))]](F)end)return E and D==true end local j,M=pcall(function()return core[n[o(W(-457329+416708),168136477137-(233308+264260))]][n[o(W(6295+(-185948-(-348339+209305))),(857252+(-1684334-(-852437+822884)))+(464031+34409419864589))]](F)end)return j and M==true end function D.to_vec3(E,D,j)if type(E)==n[o(W(-507451+(663815-196986)),7038804475948-730218)]then return F[n[o(W(-667405-(-1215396-(-588598))),4358225722344-345017)]](E,tonumber(D)or(180358015193%(-124123+850874696))%(900500+6823539),tonumber(j)or 910976+-910976)end if type(E)~=n[o(W((-925267-(-113574))-(721440+-1492489)),8861354900495-633473)]then return nil end local M,R,y=E[n[o(W(932014+-972572),(-743724+33675475297034)-(-986530))]],E[n[o(W(359326+-399919),(603049+-463926)+7968722818560)]],E[n[o(W(65145+-105748),-919446+17417064746552)]]if type(M)~=n[o(W(-28754-((-625462+(((-720336-2826)-213788)+1655248))+-80948)),1021577+26862335796394)]then M,R,y=E[528343505%10160452],E[(-458410+-321716)+780128],E[301769824%1681600-763421]end if type(M)~=n[o(W(-82053+41496),279474+29606740533397)]or type(R)~=n[o(W(-819516+778899),13966699999817-445572)]or type(y)~=n[o(W(871660+-912270),-241156+3128645616505)]then return nil end return F[n[o(W(124970-165601),32094967889388-694511)]](M,R,y)end function D.distance(F,E)local M,R=D[n[o(W(2209+-42841),-551151+15442554033624)]](F),D[n[o(W((-39651+(1467805-447879))+-1020913),(306476-(-346461))+22365080979237)]](E)if not M or not R then return nil end return j(function()return M:dist_to(R)end)end function D.distance_squared(F,E)local M,R=D[n[o(W(((-842160-(-463751+-490046))+(260684-924799))-(-511858)),18644959775387-671012)]](F),D[n[o(W(-936640+896059),21623993819680-713202)]](E)if not M or not R then return nil end return j(function()return M:squared_dist_to(R)end)end function D.distance_flat(F,E)local M,R=D[n[o(W(315146+-355752),174964+(-284181+14066257153073))]](F),D[n[o(W(734751-775306),180148+27814534888533)]](E)if not M or not R then return nil end return j(function()return M:dist_to_ignore_z(R)end)end function D.object_distance(F,E)return D[n[o(W(-531085-(-490459)),12587139533953-202897)]](D[n[o(W((817513+-625317)+-232757),770090+23110210269013)]](F),D[n[o(W(-352743-(-312176)),32198877269953-630466)]](E))end function D.between(F,E,M)local R,y=D[n[o(W(-233041+192408),-558115+25482295469271)]](F),D[n[o(W(-276416-(-235853)),21334+17596829866389)]](E)if not R or not y or type(M)~=n[o(W(-904856+(496624-(-367667))),(-307267+34264543248685)-118505)]then return nil end return j(function()return R:get_extended(y,M)end)end function D.offset(F,E,M)local R=D[n[o(W(733827-1146373553%8678781),20820296966200-993663)]](F)local y=D[n[o(W(37605+-78242),-527504+14702657457107)]](E)if not R or not y or type(M)~=n[o(W(-342457-(-301845)),-27639+1413302050648)]then return nil end return j(function()return R+(y:normalize()*M)end)end function D.direction(F,E)local M,R=D[n[o(W(-8110+-32446),2380404483403-(730374-708404))]](F),D[n[o(W(-683665-(-643095)),(374070+-1001646)+3325878758230)]](E)if not M or not R then return nil end return j(function()return((R-M)):normalize()end)end function D.heading(F,j)local M,R=D[n[o(W(934110+-974688),20087009889088-(-625501))]](F),D[n[o(W(-109850+69236),8771378486674-156729)]](j)if not M or not R then return nil end return E(R[n[o(W(-179858-(-139292)),738043+21179591624479)]]-M[n[o(W(-582685-(-542099)),25801014901252-284531)]],R[n[o(W(-548051-(-507411)),797723+28732921909880)]]-M[n[o(W(-906292-(-865718)),2484968567562-(-261463))]])%((math[n[o(W(321518+-362133),2505035135305-(-26554))]]*(237636-237634)))end local M=-643569-(454327+-1097899)local R=require(n[o(W(-330864-(913567+-1203801)),-355434+(-705174+12318330764303))])local function y(F,E,...)local D=F and F[E]if type(D)~=n[o(W(-369910-(-329301)),-700266+18078068661627)]then return nil end local j,M=pcall(D,F,...)if j then return M end return nil end function D.future_position(F,E)if not F then return nil end local D=y(F,n[o(W(-260162-(-219579)),-826966+32615453020647)])if type(D)~=n[o(W(-937603+897032),17189518870104-(-609861))]or type(D[n[o(W((2075662-1037213)+-1079011),6958094797688-(-190654))]])~=n[o(W(-660983+620340),10364039583803-(-98113))]then return nil end E=tonumber(E)or 263943108%1113684 if E<=2914952209%13189829 then return D end if E>M then E=M end if y(F,n[o(W(((344568-(-375724))-((((159428+180154312)%16343597-236106)-(-1011958))-283732))-(-265396)),-261351+15621847553643)])==false then return D end local j=y(F,n[o(W(-618315-(-577670)),24177493449692-191615)])if type(j)~=n[o(W(1019597+-1060161),5304376546054-730740)]or type(j[n[o(W(935590-976144),888549+32135767085045)]])~=n[o(W(903841+-944428),22705744289862-(-394655))]or(math[n[o(W(((-900795+960802)+-164508)-(-63885)),(-5996+30121209488902)-772024)]](j[n[o(W(-631639+(994840+-403796)),670135296%(8716213-(-992443))+17982319592109)]])<1e-06 and(math[n[o(W(347719-(108631-(265598+-545259))),12557220245713-(-424316))]](j[n[o(W(1073421518%(((-1398324-(-580417))+15520848)-401937)+-886807),(1738259211%6951265-889461)+33550247089266)]]or-944678+944678)<1e-06 and math[n[o(W(-872383-(123931-955742)),23126761980730-(284670+(80915+-1378593)))]](j[n[o(W(-86709+46107),920604+27049523900492)]]or-151002+352490605%(1536788904%16867085))<1e-06))then j=y(F,n[o(W((1097536-((421844-500324)+711971))+-504669),129962+14745674810678)])end local I=tonumber(y(F,n[o(W(-262925+222314),((((-1252161-(-1047126))-831484)-(-488875))-187407)+(1107052547942-150391))]))if type(j)~=n[o(W(242718-283366),(-429273+-248471)+983154888248)]or type(j[n[o(W(428918-469536),22511689292788-(606339-187902))]])~=n[o(W((744270-(-397570+368531))+-813905),17966945191528-695579)]or not I or I<=38540436%583946 then return D end local h,J,G=j[n[o(W(-895926+855351),20986682140985-287062)]],j[n[o(W(93203-133828),-399483+9200969514306)]]or-546555+546555,j[n[o(W(511642+-552208),73190+28967269956497)]]or 412885-412885 local N=math[n[o(W(642891-683489),8538876817526-(-857734))]]((h*h+J*J)+G*G)if N<1e-06 then return D end local e=(I*E)/N local l,s=pcall(R[n[o(W(681859+((-735046+862251)+(-1007015+157366))),12992413838060-(-1012785))]],D[n[o(W(-305031-(-264462)),5415904941828-((-2155323-(-874122))-(-535786)))]]+h*e,D[n[o(W(302581+-343171),(20448035659493-(-357831))-(-680006))]]+J*e,((D[n[o(W(439211+(-685529-(-205742))),26314762971547-1036187)]]or 54805+-54805))+G*e)if l and(type(s)==n[o(W(337366-377925),34304678853477-457801)]and type(s[n[o(W(485237+(285147+-810978)),5437870121551-((-431915-(-557347))-(872144+-1257041)))]])==n[o(W(-539785+499146),2244391418184-954031)])then return s end return D end function D.future_distance(F,E,j)local M=D[n[o(W(-129340+3200833995%15767218),24782377702053-496587)]](F,E)if not M or type(j)~=n[o(W(861780+-902377),28005863579063-(-591691+345914))]or type(j[n[o(W(204390+-245017),10123711902070-(-856225))]])~=n[o(W(158168-198814),129059647362-807679)]then return nil end local R,y,I=M[n[o(W(-232885-(-192256)),506849+25742067216360)]]-j[n[o(W(-640035-(361068-960535)),-395918+10256402157078)]],M[n[o(W((941323+(-227110+(-568212-524999)))-(-338349)),(939554+17277452046631)-37242)]]-j[n[o(W(120211+-160790),-1011046+(8629791364171-335287))]],((M[n[o(W(-391856-(-351243)),-67814+(11546982985402-(-563862-(-164082))))]]or 579019+-579019))-((j[n[o(W(599658+-640218),(721352-1047199)+16738692595537)]]or 2188401644%(348421+8694561)))return math[n[o(W(-276858-(-236305)),3390713750932-(-1082398-(733064+-1371981)))]]((R*R+y*y)+I*I)end return D end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- geometry.lua - object and position helpers, on the vec3 API
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- The handful of helpers every bot ends up writing - what is this object, how
+-- far away is it, where is the point between here and there - done with the
+-- vec3 methods the SDK already provides instead of trigonometry.
+--
+-- WHY NOT movement/geom.lua
+--   That file is the hot steering path and is deliberately allocation-free:
+--   it writes results into pooled points and its header says so. vec3 methods
+--   allocate. These two want different things and stay separate.
+--
+-- EVERY METHOD USED HERE IS IN THE REFLECTED API
+--   dist_to, dist_to_ignore_z, squared_dist_to, squared_dist_to_ignore_z,
+--   length, length_squared, normalize, get_extended, get_angle, clone,
+--   is_zero, is_nan, and the +, -, *, / operators.
+--
+-- normalize RETURNS a new unit vector
+--   It does not modify the receiver, so it is safe to call on a vector the
+--   caller still holds. get_unit_vector does the same thing; normalize is
+--   used here because that is the documented name for the operation.
+-- ============================================================================
+
+---@type vec3
+local vec3 = require("common/geometry/vector_3")
+
+-- math.atan2 was removed in Lua 5.3, where math.atan takes the second argument
+-- instead. Resolved once here so the module does not care which it is running
+-- on.
+local atan2 = math.atan2 or math.atan
+
+local geometry = {}
+
+local function safe(fn)
+    local ok, res = pcall(fn)
+    if ok then
+        return res
+    end
+    return nil
+end
+
+-- ============================================================================
+-- OBJECT IDENTITY
+-- ============================================================================
+
+--- The object's GUID, or nil.
+function geometry.guid(obj)
+    if not obj then
+        return nil
+    end
+    return safe(function() return obj:get_guid() end)
+end
+
+--- The object's creature id, or nil.
+---
+--- Replaces parsing it out of the GUID with a pattern. The client exposes it
+--- directly, so the string match, the capture and the tonumber all go away -
+--- and with them the assumption that the GUID's shape never changes.
+---
+--- npc_id and get_npc_id both exist; both are tried. An id of 0 means the
+--- object is not a creature - a player, a pet, a world object - and is
+--- returned as nil rather than passed on as if it were an id.
+function geometry.object_id(obj)
+    if not obj then
+        return nil
+    end
+    local id = safe(function() return obj:npc_id() end)
+    if type(id) ~= "number" then
+        id = safe(function() return obj:get_npc_id() end)
+    end
+    if type(id) ~= "number" or id == 0 then
+        return nil
+    end
+    return id
+end
+
+--- The object's world position as a vec3, or nil.
+function geometry.position(obj)
+    if not obj then
+        return nil
+    end
+    local p = safe(function() return obj:get_position() end)
+    if type(p) ~= "table" then
+        return nil
+    end
+    return p
+end
+
+--- Interact with an object or NPC. Returns true when the call was issued.
+--- 0.1.17: a world object (not a unit: a chest, a quest object, a mailbox) is used with core.input.use_object - the
+--- stub: interact_with_object "does not cover everything use_object does", and on a world object it crashed the game
+--- (movement.interact 1.18.0). A unit is talked to with interact_with_object. Unknown kind: nothing is sent.
+function geometry.interact(obj)
+    if not obj then
+        return false
+    end
+    local okk, is_unit = pcall(function() return obj:is_unit() end)
+    if not okk or type(is_unit) ~= "boolean" then return false end
+    if not is_unit then
+        local oku, used = pcall(function() return core.input.use_object(obj) end)
+        return oku and used == true
+    end
+    local ok, sent = pcall(function() return core.input.interact_with_object(obj) end)
+    return ok and sent == true
+end
+
+-- ============================================================================
+-- POSITIONS
+-- ============================================================================
+
+--- Turn loose coordinates into a vec3.
+---
+--- Accepts a vec3, an { x, y, z } table, or a { [1], [2], [3] } array, which
+--- are all shapes this project passes around.
+function geometry.to_vec3(p, y, z)
+    if type(p) == "number" then
+        return vec3.new(p, tonumber(y) or 0, tonumber(z) or 0)
+    end
+    if type(p) ~= "table" then
+        return nil
+    end
+    local px, py, pz = p.x, p.y, p.z
+    if type(px) ~= "number" then
+        px, py, pz = p[1], p[2], p[3]
+    end
+    if type(px) ~= "number" or type(py) ~= "number" or type(pz) ~= "number" then
+        return nil
+    end
+    return vec3.new(px, py, pz)
+end
+
+--- Distance between two positions.
+---
+--- dist_to replaces sqrt(dx^2 + dy^2 + dz^2) outright.
+function geometry.distance(a, b)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb then
+        return nil
+    end
+    return safe(function() return va:dist_to(vb) end)
+end
+
+--- Squared distance, for comparisons.
+---
+--- Worth reaching for whenever the number is only being compared against
+--- another distance or a threshold: it skips a square root per call, and a
+--- scan over every visible object does a lot of them. Compare against the
+--- threshold squared.
+function geometry.distance_squared(a, b)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb then
+        return nil
+    end
+    return safe(function() return va:squared_dist_to(vb) end)
+end
+
+--- Horizontal distance, ignoring height.
+---
+--- The one to use when a floor above or below should not count as far away -
+--- a vendor upstairs is not fifty yards from the door.
+function geometry.distance_flat(a, b)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb then
+        return nil
+    end
+    return safe(function() return va:dist_to_ignore_z(vb) end)
+end
+
+--- Distance between two objects.
+function geometry.object_distance(o1, o2)
+    return geometry.distance(geometry.position(o1), geometry.position(o2))
+end
+
+-- ============================================================================
+-- DERIVED POSITIONS
+-- ============================================================================
+
+--- The point `dist` yards from `a` along the line toward `b`.
+---
+--- get_extended is exactly this, so the angle work the original did - two
+--- atan calls, a modulo, then sin and cos to rebuild the point - is not
+--- needed. It also avoids that version's bug: it computed AngleXYZ but then
+--- applied sin(AngleXYZ) * dist to Z directly, which is not the height of a
+--- point along the line.
+function geometry.between(a, b, dist)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb or type(dist) ~= "number" then
+        return nil
+    end
+    return safe(function() return va:get_extended(vb, dist) end)
+end
+
+--- `origin` moved `dist` yards along `direction`.
+---
+--- direction is any vector; it is turned into a unit vector first, so its
+--- length does not scale the result.
+function geometry.offset(origin, direction, dist)
+    local o = geometry.to_vec3(origin)
+    local d = geometry.to_vec3(direction)
+    if not o or not d or type(dist) ~= "number" then
+        return nil
+    end
+    return safe(function()
+        return o + (d:normalize() * dist)
+    end)
+end
+
+--- The direction from `a` to `b` as a unit vector.
+function geometry.direction(a, b)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb then
+        return nil
+    end
+    return safe(function() return (vb - va):normalize() end)
+end
+
+--- The heading from `a` to `b`, in radians, 0 to 2pi.
+---
+--- Plain atan2 is kept here deliberately. vec3:get_angle(target, origin)
+--- exists, but its exact convention - radians or degrees, which plane, which
+--- zero - is not recorded in the reflected reference and the SDK source is
+--- not on disk. A heading that is silently in the wrong unit points the
+--- character the wrong way, so the arithmetic that is known to be right stays
+--- until the convention can be confirmed.
+function geometry.heading(a, b)
+    local va, vb = geometry.to_vec3(a), geometry.to_vec3(b)
+    if not va or not vb then
+        return nil
+    end
+    return atan2(vb.y - va.y, vb.x - va.x) % (math.pi * 2)
+end
+
+-- ============================================================================
+-- FUTURE POSITION (2.245.0) - the documented Sylvanas method:
+--   future = position + normalize(direction) * movement_speed * t
+-- A unit that is not moving stays put. Guarded; answers the current
+-- position when anything is missing.
+-- ============================================================================
+local FUTURE_MAX_T = 3.0
+local FUTURE_VEC3 = require("common/geometry/vector_3")
+
+local function fcall(obj, name, ...)
+    local fn = obj and obj[name]
+    if type(fn) ~= "function" then return nil end
+    local ok, v = pcall(fn, obj, ...)
+    if ok then return v end
+    return nil
+end
+
+--- Where `unit` will be in `t` seconds (vec3), or nil when it has no position.
+function geometry.future_position(unit, t)
+    if not unit then return nil end
+    local pos = fcall(unit, "get_position")
+    if type(pos) ~= "table" or type(pos.x) ~= "number" then return nil end
+    t = tonumber(t) or 0
+    if t <= 0 then return pos end
+    if t > FUTURE_MAX_T then t = FUTURE_MAX_T end
+    if fcall(unit, "is_moving") == false then return pos end
+    -- 2.268.0: the direction it MOVES (get_movement_direction), not the one
+    -- it faces - a unit backing up or strafing moves away from its facing.
+    -- Facing only when the movement direction cannot be read.
+    local dir = fcall(unit, "get_movement_direction")
+    if type(dir) ~= "table" or type(dir.x) ~= "number"
+        or (math.abs(dir.x) < 1e-6 and math.abs(dir.y or 0) < 1e-6 and math.abs(dir.z or 0) < 1e-6) then
+        dir = fcall(unit, "get_direction")
+    end
+    local speed = tonumber(fcall(unit, "get_movement_speed"))
+    if type(dir) ~= "table" or type(dir.x) ~= "number" or not speed or speed <= 0 then
+        return pos
+    end
+    -- normalize: a length of 1
+    local dx, dy, dz = dir.x, dir.y or 0, dir.z or 0
+    local len = math.sqrt(dx * dx + dy * dy + dz * dz)
+    if len < 1e-6 then return pos end
+    -- displacement = speed * time along the direction
+    local d = speed * t / len
+    local ok, f = pcall(FUTURE_VEC3.new, pos.x + dx * d, pos.y + dy * d, (pos.z or 0) + dz * d)
+    if ok and type(f) == "table" and type(f.x) == "number" then return f end
+    return pos
+end
+
+--- Distance from `from` (a vec3) to where `unit` will be in `t` seconds.
+function geometry.future_distance(unit, t, from)
+    local f = geometry.future_position(unit, t)
+    if not f or type(from) ~= "table" or type(from.x) ~= "number" then return nil end
+    local dx, dy, dz = f.x - from.x, f.y - from.y, (f.z or 0) - (from.z or 0)
+    return math.sqrt(dx * dx + dy * dy + dz * dz)
+end
+
+return geometry

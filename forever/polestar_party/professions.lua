@@ -1,1 +1,104 @@
-return(function(...)local M={"jgTkKC7CJ";"<O4kh^/@g:bp$)5tN(\'n8T.[YnGQEm]dl#AK7kL::qKK2I]BVMdK=>gUi/]LG]]U!EFNhq`AYj!B*`GY";"jN/6nFKNG/i==";"j3FJkEPt3Cqhv","jOt/goDUv","<F8,XP;<","jvjgc7awfYi==","<!sNP*(.K*";"<g;kuGt\\";"<4M2_oM6","<$(.q6_+`Wu!P";"<;p=7Y:0q=1+=cr\\1*8t";"jUmqOYfW=";"<`XNf]OY_","<)+amrXp";"<>Q;U\"OG","<tS(Etm>","<uIHc&";"<","<\\aSFi%9","<o\\W%+)I?laR7Rk%D+";"jHNaHwfO=","jIUr3aoPWMAKc2Cji";"ji9e0J1vQtOOX7/bbfXD4nubEldN3KSvUAPRv";"jqn3vdprUK+lBfJ==","<ZR>F((n<79j$-&";"jKLDzAHoOT7==","jW9vRUT==","je4wgUeMSQm6Gom2=";"<aWStAe9";"<.8^S!m+c<3(9/D","juLzghhk5pWnGdbNyKLjUqByeLJ==","<5MW\"","jk3mr3h7=";"jQ3ZaWJ==","jYozy/gxWkHU2zHtWhwxf","je4wKotMvCJ==","jeS0hnJ2=";"jf99MOK2=";"<\\\".`.O50)WHM^;>f=0VR+k9e","<:`Bo$u_uIS>:J+","jIFjQ87rgNDtMn1Ds31uf";"jfN5YuJW=";"<.[Q,0lV";"<\"ttXM:<W","<u)G8D";"<VEdjj(,#U*u70b";"<HA?5n8plDV!MpYg%[`\"";"<e3p6bfZs";"j3YmFEBnxkC4q97==";"<(cA\"TX/$(Akm[","<RqoI\";1","<[-L>=O`?R*MKrK$)Jk";"jntU11NWEUvQ1yT==","<FSd7#fm","<XV8QRMZT\'RLMO&\"c1Si)%6!?"}local function Y(f)return M[f-149621795%8310158]end for f,L in ipairs({{-1002055+1002056,21584+-21528},{1369101195%(((2454307234-332173)-187708)%(-125638+14153634)),2755406315%14426211};{250527-250512,51658061%210849}})do while L[851988+-851987]<L[-108102+(244667+-136563)]do M[L[-888804-(-888805)]],M[L[(-532554-(-126863))-(-405693)]],L[-565106-(-565107)],L[1021475557%4556884-733539]=M[L[(269384-(-285820))-555202]],M[L[781573-781572]],L[-698957+698958]+282237297%2662616,L[2426970926%12841116]-((-603533+-269828)-(-873362))end end do local f={o=-985416-(-985419),["5"]=156827278%10455148;["6"]=-537167-(-537239),h=767929-767852;[";"]=1155442611%13593442;U=197545759%1975457;c=1452735761%13087709,_=71429978%689546+-406740,K=769687-769664;A=15683591%(8749310-907518);["$"]=912376211%(-474077+5459739),E=1610072276%10733815;u=512061-(-671122+1183152);["3"]=3323664528%14083324,S=951351-951343,H=-466808+1785663909%17001877;L=-608257-(-608299);X=2077423742%16616034-419468;i=-475719+475770;[":"]=2606242122%(-4299+16499502);["9"]=985243542%10262953;[">"]=-1000137-(-1000182);["1"]=(348485-(-699141))+-1047587,["%"]=-388084-(-388111);F=-291358+291378;C=1155972169%(6813726-(-468151-128201));["\'"]=1008846-1008797;B=457481085%2015335,["8"]=655758-655733;["["]=156719-156664;l=-160969-(-160983);["."]=1009842-1009836,T=999590+-999580,P=981358+-981353,["\\"]=577105170%3771929,M=(557040+-803903)-(-246884),m=1118984924%(14513146-(-19125)),["]"]=-784415-(-784476);["!"]=472702-472632,["4"]=489314585%3177367;e=(886731-508957)+-377738;Y=-658219-(-658262);["^"]=-370244-(-198023-172297);[","]=-1046942-(-1046992),["?"]=35377506%11792497;W=(-28762+-691257)+720097;["("]=-274867-(-274897);f=194331221%4626933,["`"]=963162+-963094;J=815409619%10192620;["2"]=(658633+(-1383697-112394))-(-837462),[")"]=1504668420%10747631;D=627149+-627075;["7"]=-3139-(-3212),["/"]=-987918+987965,["0"]=173599+-173577,["@"]=1012292150%(2054401970%17461830)-552572,Z=43119984%(358090-(-1032875));["#"]=572532-572476,j=(-429428+1677461002)%15971729,g=-164073+164125;p=(-260241-358829)-(-619133),n=590914124%6286320;V=109598-109586,G=847018088%4111738,["\""]=537376+(-600318+62960);["*"]=686502+(-1225773-(-539299));["="]=777009657%7330279,I=814810+(997869+-1812595),t=(1001133+(((-922287-36049)+909976)+746596541))%4672183,N=4171933282%16424934,q=((-551913+-221539)+461689454)%3840966;O=17367949%89066;["+"]=4631+-4556,R=573149+-573078;["&"]=10852585%5426284;b=-334253+334334,["<"]=935444-935378;["-"]=-810855+810908;s=1550709143%7310257+-934657,r=201369933%2961322,k=546377386%(7179453-(-297525))+-557979;Q=2042627117%8041839,d=1288775109%(4287417036%23009871);a=14255-((200221+(-1734458-(-836980)))-(-711480))}local L=string.len local p=math.floor local Q=M local a=table.insert local c=table.concat local U=type local Y=string.char local b={z=967549587%4563913;c=456635282%7739581,["4"]=484275-484222;B=-139380+139392,y=823908234%14205314,f=(1436878-925533)-511309;K=(1155322417-(-861545+-184868))%6533157,h=620439-620425;r=10175563%925051;I=(1322504-(-329551-(-742973)))+-909038;j=-450716+(-144675+595442),P=(-317156-(-172692+523722))-(-668193);a=(28763+392665)+-421409,d=(((-1162046-(-923525-(-681425)))-(-722403))+-544272)-(-1609380-(-867523));X=(458992+216194)-675185,l=839986892%4590092,q=887522+-887462;["6"]=68988845%6898884;["3"]=-307063+(-54489+361565);["5"]=8733-8676,n=-210476-(-210539);o=109601057%711695;b=601338+-601289,M=371439-371422;W=924076+-924052;["7"]=1029573-1029541,J=616126+-616126;u=245699+-245684;G=((450004+(-1763170-(-269341)))+1184220)+-140361,T=-860397+860413;N=288544668%1495050,["2"]=-516018-(-40486+-475552);Z=287567-287541,O=((177710-(-79080))+-1265003)+1008241;["8"]=(-57454+(1358698-547652))-753557;R=-339986+340038,e=706866935%(-956186+(-698766+5496620)),["+"]=-195755-(-195813),m=-457320+457326,A=946083+-946079,D=-287544+287599,w=(137306+-88185)-289592925%4454521;C=1035892646%(1061463821%14423325),g=281441-281396;t=212343366%1561348;U=-938107-(-938132),E=-377797-(-377807);["/"]=538224+-538203;F=102874+(542101+-644925),Q=(1548481869-749280)%6117520;V=-514903+514946,L=(51404-(-816565))-867923;S=570732477%9205362;x=-410470+410479;p=76291840%1907295;["1"]=741475-741413,k=(-1452968-(-965813))+487214,s=393410-393399,["0"]=1570122023%14953543,H=(-151376+654101501)%2759283;["9"]=776825891%9473486,i=(-1007934-(-652757))+355225,v=800370+-800333;Y=((-1752302-(-732217))+1430040)+-409908}local o=string.sub for M=(351876-1029417)-(-677542),#Q,241329331%7313010 do local G=Q[M]if U(G)=="string"then local U=o(G,673785-673784,634815-3273675269%(89748+15876303))if U=="j"then G=o(G,-277155+(168822283057%2961958705)%12948765)local f=L(G)local U={}local S=-541606-(-541607)local J=2289080044%16120282 local u=677831275%4373105 while S<=f do local L=o(G,S,S)local Q=b[L]if Q then J=J+Q*((50737564%256250)^(((((10709+-1387816)-(-822982))+(1920326458-(-349152)))%8767678-u)))u=u+3021512650%(1895946919%13456493)if u==976304+-976300 then u=1063165428%6815163 local f=p(J/(-885846-(-951382)))local L=p((J%(((316200+68121006)-(-150876))%867374))/(2400780900%11324437))local Q=J%(518887150%2568747)a(U,Y(f,L,Q))J=1847878608%10619992 end elseif L=="="then a(U,Y(p(J/(103357483%1307493))))if S>=f or o(G,S+(-269737-(-269738)),S+(-389061+503290981)%2975751)~="="then a(U,Y(p((J%(-142948-(-208484)))/(459374+(1044496+-1503614)))))end break end S=S+(-832718-(-832719))end Q[M]=c(U)elseif U=="<"then G=o(G,3185905540%15166662+-906518)local U=L(G)local b={}local S=258629-((-883913+1579427)+(-1199051-(-762165)))while S<=U do local L=(U-S)+(222127114416%1284049026)%(4187141913%(4196733976%37579243))local Q=L>=240465029%3339792 and-594099-(-594104)or L local c=93353080%614165 local M=Q>(53001-(-517444))+-570444 for L=1038305970%15973938,-943246-(-943250),612566-612565 do local p if L<Q then local Q=o(G,S+L,S+L)p=f[Q]if not p then M=false break end else p=251413708%5713946 end c=c*(-180390-(-180475))+p end if M then local f=p(c/((-347620+3659321036)%19581700))%(376362050%1826999)local L=p(c/(-374051+439587))%(-149770-((-9189-866913)-(-726076)))local U=p(c/(49491808%281202))%(-290944+291200)local M=c%((102112+-181570)+79714)if Q==151225-151220 then a(b,Y(f,L,U,M))elseif Q==(1397880-598248)+-799628 then a(b,Y(f,L,U))elseif Q==53712-53709 then a(b,Y(f,L))elseif Q==2021126435%12711487 then a(b,Y(f))end end S=S+Q end Q[M]=c(b)end end end end local c,U do local f=math[Y(2353586622%10144602)]local L={}local p=table[Y((19897191738%306188322)%1568230)]local Q=string[Y(1475453571%9457786)]local a=(672588545713%3202828684)%(13584167-426737)-95265 local M=1120844438%11923877 local b=math[Y(875026-836031)]local o={}for f=918087007%(2261988513%10240853),(559488+399373)+-958605,-65096+65097 do o[f]=f end repeat local a=f(-362460-(-362461),#o)local c=p(o,a)L[c]=Q(c-(433184-433183))until#o==-1004442-(-1004442)local G={}local function S()if#G==192801981%(1677755591%19022445)then M=((M*(-129371+129532)+((-259745+34728204002371)-274591)))%(35184372083309-(-5523))repeat a=(a*(-185962-(-186093)))%(((-1322459-(-946723))+191355158)%2010307)until a~=-594952+594953 local f=a%(136869-136837)local L=472126041%3901868-((a-f))/(368262784%2001428)local p=(b(M/(-475047-(-782321+307272))^L)%(405240+(-838031+4295400087)))/(262291358%3801324)^f local Q=b((p%(-330338-(922707+-1253046)))*(4295665584-698288))+b(p)local c=Q%(((262833-817602)-(-913120))-292815)local U=((Q-c))/(1103727931%11148105)G={c%(259467646%1535310),((c-c%(-768078+(16084+2833800634%14024992))))/(665976-665720),U%(-774603-(-774859)),((U-U%(1034063144%11239814)))/(923767+(1046919+-1970430))}end local f=#G local L=G[f]G[f]=nil return L end local J={}U=setmetatable({},{[Y(-614256-(-706572-(-53314)))]=J,[Y((-193331+263254)-((-2547-2155236005%10457732)-(-976689)))]=nil})function c(f,p)local Q=J if(Q[p])then return p else G={}local c=L M=p%(35184371297052-(-791780))a=p%(2267526725%9033970)+((-12866+983016)-970148)local U=#f Q[p]=Y(719315+((444487-(565711-(-155916)))-403191))local b=92888492%407405 local o=Y((-220116-144778)-(-403878))for L=1087193311%10354222,U,-342593-(-206639-135955)do b=(((string[Y(-682308-(-721301))](f,L)+S())+b))%(-981107+501295137%9810074)o=o..c[b+1964937651%7735975]end Q[p]=o end return p end end local f={}local L={[U[c(Y((-789950+-100553)+347753291%7707196),14446247886128-(-540293-221441))]]=true,[U[c(Y(-126722-(-165714)),1291612308%10674003+(20039497850470-(-205114)))]]=true,[U[c(Y(860575+-821599),((18985723118159-(-476927))-(-890114))-1008645)]]=true,[U[c(Y(-809257+848213),537684797219-521232)]]=true;[U[c(Y(2418421418%11854816),43711652%((-1335172-(-730236))+805015)+33297655875069)]]=true}local function p(f)local L,p=pcall(f)if L then return p end return nil end function f.is_secondary(f)return L[string[U[c(Y(524907398%(6308860-(-335044))),82294+(29427433886441-280421))]](tostring(f or U[c(Y((372781+-414044)+80247),7104483926941-752159)]))]==true end local function Q(f)local L=tonumber(p(function()return core[U[c(Y(164436-125462),-330497+23688620193252)]][U[c(Y((((43504-384654)+1089039938)-347958939%2850393)%(17558554-813188)),749856+(19736219241924-(-129196+-569461)))]]()end))or 715446208%9668192 for L=-520539-(-520540),math[U[c(Y(1074733-1035735),28402552026368-629869)]](L,-116982+117182),588983+(-219298-369684)do local Q=p(function()return core[U[c(Y(-884562-(-923542)),(15114076797722-72425)-(-831866))]][U[c(Y(1436074361%16698086),302924170%1193879+(-203445+13283082973307))]](L)end)if type(Q)~=U[c(Y(1037671-(3378578971%(-92449+17236070)-286916)),-434140+8208581139354)]then break end if Q[U[c(Y(541710-(-305529-(-808270))),11521952895729-(-431179-278931))]]~=true and string[U[c(Y(1475260102%(4467768123%((-1408306-(-605740))+19460270))),-652996+28642406363761)]](tostring(Q[U[c(Y((-87921+-71322)+198243),741179+(-250563+7573269425727))]]or U[c(Y(279583+-240599),-686004+21758769250610)]))==f then return tonumber(Q[U[c(Y(-2252+41242),18156468060560%245357823749)]])or(5117932595%20407744)%3199319,tonumber(Q[U[c(Y(2270143458%14934898),21027754845757-409179)]])or(2269980978-282330)%13510111 end end return nil end local function a(f)local L=p(function()return core[U[c(Y(811271-772308),-274389+(19881429502169-469861))]][U[c(Y((402682+-1114000)-(-750319)),27754225846359-(-263047))]]()end)if type(L)~=U[c(Y(((-985944+1591356)+-1274825)-(-212236+-496158)),4804227598257-935022)]then return nil end for Q,a in ipairs({U[c(Y(343062952%3147009),6397422506153-507331)];U[c(Y(-212425-(-251429)),-1006399+9954260788036)],U[c(Y(((443183+9148241)-1008449)%91871),16179853937634-822732)],U[c(Y(526128+(-1433537-(-946382))),79555745520258%2486117543518)];U[c(Y(-835818+874809),2583482896178-305161)]})do local M=L[a]if type(M)==U[c(Y(-978341-(-1017320)),12073008819298-835988)]then local L=p(function()return core[U[c(Y(-490272-(-529231)),-546559+16685133571744)]][U[c(Y(-340917-(-379914)),742694+21575925741136)]](M)end)if type(L)==U[c(Y(1275619911%5988643),-264400+30264309160406)]then local p=string[U[c(Y(615080+(-54820-521273)),19286921124427-787586)]](tostring(L[U[c(Y(1231117567%6249130),27195972637828-(((102833-(985809+-1300637))-625888)-(-756354)))]]or U[c(Y(1966746244%14047909),482006+(7284126654627-(346419+-154254)))]))local Q=string[U[c(Y(1677952519%13867054),197736+17842999871881)]](tostring(L[U[c(Y(-875690-(-914673)),635175+20243704375316)]]or U[c(Y(226222193%1114203),-268961+4383647673753)]))if p==f or Q==f then return tonumber(L[U[c(Y(284856971%11392719),703933+31234656978762)]])or 806501+-806501,tonumber(L[U[c(Y(714303257%4081510),10688559039451-(-126611))]])or-241194+(2360782322%17101707+-505562)end end end end return nil end function f.known(f)f=string[U[c(Y(1016881-977878),2397283819100-(-97860))]](tostring(f or U[c(Y(187432+-148448),7878234625798-(-962137))]))if f==U[c(Y(246803336%7711386),-808073+30722513620544)]then return false end local L,p=Q(f)if L==nil then L,p=a(f)end if L==nil then return false end return true,L,p end function f.primary_count()local f=tonumber(p(function()return core[U[c(Y(-711299+750305),-325898+14328680109935)]][U[c(Y(1036987+-997998),-829967+17872152161707)]]()end))if f and f>124171+-124171 then return f end local L=p(function()return core[U[c(Y((-864470+1998707746)%11481634),714028+32064657050919)]][U[c(Y(328008514%(426180+7573077)),(989795+-91920)+10456904094075)]]()end)if type(L)==U[c(Y(-25936+64935),(-535053+-132425)+9830137457391)]then local f=((L[U[c(Y(679270847%9433776),((9076066638871-927145)-517724)-8611)]]and 552069-552068 or((-148355+1145515)+(20619-(-985537+959630)))+(-1271312-(-608228-(-380602)))))+((L[U[c(Y(-114742-(-153706)),(3780015207759-((460450+-520132)+1243602662)%7102240)-(-136083))]]and(124153-161983)+37831 or-725865+(474679+251186)))if f>15977+-15977 then return f end end return f end function f.can_learn(L)if f[U[c(Y(-661814+700802),277343875%((62129+2071782)-(-307001+1327414))+(5067371076546-(-774051)))]](L)then return true end local p=f[U[c(Y(-552979-(-591940)),(332569+-744519)+(-577939+26123568619979))]](L)if p then return true end local Q=f[U[c(Y(-640575-(-679561)),997781+28854243157044)]]()if type(Q)==U[c(Y(328825+-289859),725490+3388070380127)]and Q>=494969+-494967 then return false,U[c(Y(((1345624-(-82134))-804603)+-584188),204159+26857613645837)]end return true end return f end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- professions.lua - which professions the character has (Profession API)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- One place that answers "does this character know <profession>, at what
+-- rank", for the quest engine's profession steps and the gathering trainer:
+--   1. core.skill skill lines (Classic / TBC / Forever since the 2026-10-06
+--      core update): every profession, primary and secondary, by name,
+--   2. core.spell_book.get_professions + get_profession_info (prof1, prof2,
+--      fishing, cooking, archaeology - no First Aid there),
+-- and how many PRIMARY professions are learned
+-- (core.trade_skill.get_num_primary_professions; Blizzard's trainer refuses
+-- a third primary). Names are matched in lower case ("first aid").
+-- ============================================================================
+
+local P = {}
+
+local SECONDARY = { cooking = true, fishing = true, ["first aid"] = true, archaeology = true, riding = true }
+
+local function safe(fn)
+    local ok, v = pcall(fn)
+    if ok then return v end
+    return nil
+end
+
+function P.is_secondary(name)
+    return SECONDARY[string.lower(tostring(name or ""))] == true
+end
+
+--- From the skill lines: rank, max rank of `name`, or nil.
+local function from_skill_lines(name)
+    local n = tonumber(safe(function() return core.skill.get_num_skill_lines() end)) or 0
+    for i = 1, math.min(n, 200) do
+        local info = safe(function() return core.skill.get_skill_line_info(i) end)
+        if type(info) ~= "table" then break end
+        if info.is_header ~= true and string.lower(tostring(info.name or "")) == name then
+            return tonumber(info.skill_rank) or 0, tonumber(info.skill_max_rank) or 0
+        end
+    end
+    return nil
+end
+
+--- From the profession spell tabs: rank, max rank of `name`, or nil.
+local function from_profession_tabs(name)
+    local profs = safe(function() return core.spell_book.get_professions() end)
+    if type(profs) ~= "table" then return nil end
+    for _, slot in ipairs({ "prof1", "prof2", "fishing", "cooking", "archaeology" }) do
+        local idx = profs[slot]
+        if type(idx) == "number" then
+            local info = safe(function() return core.spell_book.get_profession_info(idx) end)
+            if type(info) == "table" then
+                local a = string.lower(tostring(info.skill_line_name or ""))
+                local b = string.lower(tostring(info.name or ""))
+                if a == name or b == name then
+                    return tonumber(info.skill_level) or 0, tonumber(info.max_skill_level) or 0
+                end
+            end
+        end
+    end
+    return nil
+end
+
+--- Does the character know profession `name`? known, rank, max_rank.
+function P.known(name)
+    name = string.lower(tostring(name or ""))
+    if name == "" then return false end
+    local r, m = from_skill_lines(name)
+    if r == nil then r, m = from_profession_tabs(name) end
+    if r == nil then return false end
+    return true, r, m
+end
+
+--- How many primary professions are learned (0, 1, 2), or nil when the
+--- client does not answer.
+function P.primary_count()
+    local n = tonumber(safe(function() return core.trade_skill.get_num_primary_professions() end))
+    if n and n > 0 then return n end
+    -- 0 can also mean "API unavailable": count the primary profession tabs
+    local profs = safe(function() return core.spell_book.get_professions() end)
+    if type(profs) == "table" then
+        local c = (profs.prof1 and 1 or 0) + (profs.prof2 and 1 or 0)
+        if c > 0 then return c end
+    end
+    return n
+end
+
+--- Can `name` be learned at all, as far as the profession limit goes?
+--- false + why when two primary professions are already learned.
+function P.can_learn(name)
+    if P.is_secondary(name) then return true end
+    local known = P.known(name)
+    if known then return true end
+    local n = P.primary_count()
+    if type(n) == "number" and n >= 2 then
+        return false, "two primary professions are already learned (unlearn one first)"
+    end
+    return true
+end
+
+return P

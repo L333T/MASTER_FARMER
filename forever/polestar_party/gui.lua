@@ -1,1 +1,2385 @@
-return(function(...)local B5={"4uDQU6\\,";"(zB10HmYAUwecslHYRot=","4W=)_`A!";"4\\?%.m/.NGQOf29(gqQX>","(1+E4DvH=","(Bxc/","4->]LDl)\"o1";"4mj%d";"46^W>NqE","4Z8hSH;7>AQMBRCPBJ>eZ","4\\tZX.9$p","(Pzr1GdHM4vhD","(pXF54IF=";"(7P==","4u#gl6+H2T_Hp(2`a2S[[_!l";"(wTYZLu==";"4EDV\"`=@HR0","4Q*k(uU6=GQWbmaYZ]N_dMEkjsCGF,55j(O3mW","(sgrQppJ=","(FBBAmfmD","(EYL+gSJ=","4DudhoNSZ$o";"42P?<","42^!:\'.IC+";"(3zeaAVsEntP=";"(fYF9R+voO+Nr","(x+J0WRV=";"4U.KLpVl]";"(ngWm6Wi=";"4Of","(XLf/53Puu0t3JS72CKV=","(ZFHwPdi=";"(xe5fWtL=";"(MfN9Y32z","4mbZbDE\"G#-@*79%E:2Mg$kUW3N@@>eP*Y/f/WpfQ2N[)#\\I@d]tt$X>GfcL=uc:k@O6*4ts%:u/jM9,F3iR";"41e_Q:FV";"4IL=J2";"(sqNhHnR/kwy7cpAJCOQQYwjthsQWSH8CyfL6iMSROuorE3EwOp9Dg7TVYrmC778ttWGzJhGgboYQ7on25mpOwPYqFwQmic8lEBccTvPe";"(NugX";"(x6YmY4nRI6mbAZhJe/iI5zhFIMi=";"(aAIPeV==","(Y/tpnP==";"(FHhit3Br";"4@g)nDq(P.Gu5R`HVW^=VWc%WAT\"G:0","(mr3o+lt61cTwiP==","4+>ihM\\PXY4oGR7\\";"4R8+!/$WtW?1sAK,bb^";"(8BPEmbBc";"4m#R\\SZH5l\"67o.+S!kTEEU-gN.@2.@*b##E8!@\\O>mmNiL:P\'<gU`Vt3\\bj76Dj1GJ<";"(Y86jKgqswHJ=";"(ggQrQoBFEBachkQfjwmzvRg=";"(Xca00gxIptiA9v1iXIDzKxFnaTPRo8KAaWFlZvScmr1O0g==";"4^`6N;mP","(m/1kmvi=","(EJLTU1u=","(sqbXinQW";"(s1M6SmCybXDX";"(PfpRcZGRkVFzvau=";"(0OS5pjfQeolg";"4HFpU_";"(m3WWWP==";"(FoBh/Rm7iS1+F3tNt+25T5VmmkA13RlBRq0Skt5JST+BqQ/O3cNWaRnkszvBg8KMqQgcPmqNNxhkuWYGeaDu4SuYwtzU+ZsOMLqdUg9LGnS6OH23i3/Bb7u4aBCdnANaArT7XfULt358y1UlwaPHA2RRQ/8ha1aQLmfdQhqScXOVpZV6W7hWEkrZ127uzdmGfOJ519AlZPIPm4apQi19aNLp1cgX8yY6IZ4eqBEcudMP+m8OaPPcp1c+nyFLzANubyUWx9KDDYQu2wrIlbFjBvvyJutEkdHvwaA2pe2xAbt43VbyBFwmk4ADxJIHEhGxTu4ZGQ2I19NPCVt=";"(L3DSSRwvViAwZV==";"(zYuzKslX3wTsgCBHkIts","49jht*0t>gB","(2W7qRHF=";"4pi%!;G9","(0bFfr0m=";"4`O,5u","(Sva+6XmkpV==","(OLn743M5","(vYRjaeroMsmH";"42b6<(=RP=Lse.hL&,Gf+Z:@9/o,Ch3=G7";"(X8P7VWKfNuu2TaT=","4om","(dRknJfS=";"(3TuOL3W=";"(xbAshcEnqV==","44*\"Lf8$!h2HE`";"(hIRK";"46X.O-$3IZ","4Qp]*";"4PM@d*2Y";"(ah6FoyLK5MI8d9ZhdLESx05YlP==";"(U8v58pTtbpIWZ3f84P==","4_6Q8c`YqQu(2l[W","(jVfqNP==";"4IXYKj`k6^";"4`\"5e";"(KRCvgBiA815A","4__=IZFhT9";"(ZXpXUeJIJKdfSK2Zz3VeC4BITu==","(TXIOf+xgxlyJ","4\"Hf8*","(Z5CK","4V7OIQCg:8K0n/";"4Z#k#8`>","4MJQ]D*H2T";"4Q%Wg#_8I`p","4a2.==","4k)X0<","4@_t\'h@O","40hrmCF.M(@(A?J$-Bjd_0a","4>K7>Cs88(2hV";"(8JbrVcttjV==","4>rM8\"X`$cs:sW";"(DNr/9PXB0Gi5zTlQAsJMOTLlW/CGby9w","(/B2QvbJ=","4`+A4_JPk@>[kMn/:Su]I6$dVsZcD_,/U","4/33?9PADa(an/)";"423j:mJ<","4-PLSZ,Ynr%+$SRS3<pK?(6\\/+9l^)2&lPpe9_^Z@T@kuM\"^<qT)@Rdqa_[H\\Mlo?jcU.7-2^AGloVfN/.5OfC\\u\'CI","4^@9p2=O@1";"(Zc3hBbQ=";"(uUWYO0x/mpAO18Rr";"(eKgvZV==","47!^";"4dcmMl)&@mam@";"4c.(\\u#CA8D","(2OajKWg=";"(KNW6DXW=","40#6FXbsDm[k9EG%K@","(N8e3aXS=";"4?.,I2O,";"(E1Snje1bubGmBuGBJP==";"4Ut1l1i,+oMQLmi";"(faIlW8FzAazeaBCv+O3lG2W=";"4\"O%NDsEk9KAGh`1\\DYr$k<";"44gKBiNsm","4cgK@i@M86";"(phg1j/km0XmYaztEPlabfwYFBQENw5H0J+rkSkJrKaMfcjDc4iZIespwund4Ym4q","4iH9lNtI;]@/N-\"5n-a3;Q+7Bj45c$#KK","(7V7ACSuOsuLg","(j4hYQYV=";"4H>i\\9s=]\'aXZd0>gHp7PI[Ho:Zm";"(U3lLLR1wPZFVSu==";"4t\'F)j_]bm","4!lVdms5/3fljL&.%j2/e6%>";"(XXVK","4*bWTZ_\\lX";"4K_N(c","(yDOCc39nVp7w7lI/Gu==","4sLC`./4uR0)J(","(iZoN";"(gi5RxvEjdZbG";"4QSTtcB=`","(axEW";"4<q](CTCs:","4WTG1!,]e","44eoZpsY";"4NR@6HECg>4]ce$i&f*9q1YNnc;M^%C/h9jN1V*?-G,bX6:a2Nt\\,1;3!f/>oV_5?,%V@u)1IE\\*\'Qu5Z+E$,<gY.pfS^b=Gbg>C]j?96;9OkR<*p0n&3U_pQ2CX$GtL*%@4cV-PWDsQo;1-u\"KT7*9\"0/]%OTmCbmH8;mp.N&7B@\\/?UA%/OSm>63CHcTYd9R[FCqsJu0B+4aA`;#`(tGlJpNX1&c.q0:","(uxImRRbexuxlKz58Kk5nhlfBI6aMMvJGqyd=","4p+f6^3c","(vKDUVunXJ6CrSP==","4&&<^XR!","4>@","4Y/<nd6\\[g";"4[WN>","4U#]N*ZrJ/_:eS$2*ed/I.AE=HY>HZZ,Uq?u]E\"q>&/@sR)kGWG9Bu","(pEdI";"(rdNK","4P?l-2CA9";"4^2],hJ2.a10MJ";"(ihGrgV+tYFm=","(JFaVjgBecXMSkP==","4aM.q9`4=5t3b";"(j5xIUu3VZsH+l8VV","(tadQO5mg","(g/47qkH=";"(Qy03qK+K";"(7fgXDNQvDwRDzp0rzwJ=";"(ucCqVFWvV4QNnYhq","4UV\'Ca/,";"(NA5CXhAVhU9QouxGseV7kVwrffo1Io+Dxp9VbnxeVVpwVgNmcdfKml6csF050Pb3+PmzIu/udj1SqFt+juqaGEr2Cj3/BGiPlLHWow4cB5NjDJ9siQeEqmy/b/OKZL7Gtzn8KdWASu==";"4qZ5q3c![","4/iiWq";"4g*`_";"4:q?g<>@";"(goDA";"4(HVifXXf;\\?dQ";"(ofIi";"4Q8b$f6f","42Y","(II131vLbD37zWNi4iIJiaUF=";"49HSV\'1TG+P5[,$C";"4sLh]kH:K+","(mN4O";"(zSbRJHNHoQDYMGTBIEJ=";"4ZLm7(J([g","4,p3SjInS-H","4OTN]paQ";"4YVrrcW.&V","(2r22Ug==";"(MSR5hTF=","(HVp/DDtz1/vHJdvshUMGhV5MPO57XrU1DrbyvrZjIlqyiUJfCP==","4?0Stp\'*";"(QJimh/t=","47,u)KF[G]H@Wl-QqOf[6";"(qySU";"(adKa","(JmXfQzk1","(PTgRuDTnQn+c/g==";"(xelvGeIscPrsFMU5NHgZYe1+5OMGcLICDyEh0UXjp/ZDB7iHxg==";"46Kb3jPL$.fHl(AlJuV3Y";"4XG44^)kZ9";"4MPOojKh.kP&CZu)K))","4:6A.&!Wc-l5B9^5Ns(\\db4","(Jvo2PP==","4*rV]][slSB","4U!(P]X4","4DP","(7Rtak0fYVB9/W6a55yUzD3YNbbwcQYXT9ZBbKK1Hf8danjoJqah5Yjsq/PHYTZCODSq30QezVWO2/1yvMrEa2Q5zHAzmPDFHMbU5+Out2D0R";"(CsvQ0YMe6u==","(q8NM+Qibug==";"(IYOZf4o7g6zTh765","(i7fa";"(iek5Ey1U6P==","4Q4NMSbqM","4*^iN*6,","(RLaVBRg=","4(7IL";"(MXI/BWS9RiPa","(fm2W","4Om,[^&.FG","(Dtz2";"4ID#km!n=k%u04<?4^psuKI2%hmQsi$5?H.Rh@:5J>:&5sHJD!$@\\Zm8juC;%Qs4k0IoWWA=\\a_7+D1!NCJ6s,PG8]p","(We5CDfSj","(PqT4laJ=";"4rP<","4_m__sGd";"4*a2&.j$2#";"4iu7QTMW.J]si/.6t0;>An(\"&1qEtGmom";"(nt93ANYgo6Ruhk0kmP==","(AHTzCco82zKxWg==","(MDmztJHnDRg2u82lL2uaAP==","(YHTf8tWaoV==","4luLT";"4p*?[tF&@=","(znLJ/jFxwLB9/x5xDrr2";"(IhuzLfJ=";"(X8qvVzJRylvPUz8c3wLaOgkRo7NEWiuruKCfAZl6hqF3R/yYfi1Oo9N0t0Qqw7M3XWsq","4WmD`hTj6^t";"46aRYk`Ja:d";"(nxVPr7ahMLSmcpZkQ5Tn+spzhDcdDF0o13Fk8YEAnnXxlXktNFV0/CRn/+ggF44Hy5k5z9stPv3TqPxfV2GYRh+ZMQiXnfQZ+WtLiouMZa5EGHLBCLe6RvdNUnNPFf7zBAG5bC3pmrHQS2yOXD0XpMcIWTNQjFnGfSum5c9CY8AoA8r2IPfQ1UuYHZJfC+Fu1Ls5Yk9XCwu9bdrWm+DGniIUjOeO8QjiPjLi3V==","4BY";"4&6s?1?T&I";"(MISXru==";"(QszT";"4=?>C";"(jyS=";"4:E%&","48\\-qehi)4M%P-X%gn[","4dBj9f\\,","(9OYEsV==";"(hilIl7vG";"4:55>","(oj07t2CaSAP9";"(L4UZc+0HIAegBoBzuAjv4kEWZ39MjhngU1BTQ2MvrhlxGF237K1ik06WE2edLLU4Pu==","(D5YA/ujh","(8OtESqsJXuuaLRgzBI9KrPL=";"4g\'@lOPs4TLTr","4+bTs$\\HZ";"(vpyUWch+MeXkD275BV==","(FLN8WEBlttXvxV==","4KhD?";"4[1)H","4[<Z<4K5;";"4$6LX,P,","4&#j7*;iqt$III";"4AW-E]YnKb@=NLP","(dgv5","(ZYG1","(hLvD4eT9iDY1SMaCRu==";"(p8Uu","4Y50:hZ[/@WV/2qs9s\'a-VQ";"(ZFeLvMxMcaV=","(92Rt3GPqt8Rdebjs","4TLY;cBCF[";"4j\"m&J10@","4&;2%cFN";"(R4Iw/bTif5V=","4C33kgrUNq^$>8V\\CJEg;aQ";"(gZBimTd19WT=","44oOl(MUp","(wOWP";"(E9j+","(DnfLoOL=","453f@*0j@";"(t3VY3uJ=","4,Q<nM*6*-U";"4BL</;nWW";"(7I14xu==","(/MbxGoLllg23G3u5fB9KNxo28bVbrpCkrUYYxPwsbmzwgeyHYB+wMY5drdmN1VrpiRCu6vkiIxsYMy4su09h6v0VzQEBDu+IuGPl3OlPZH7R4XPqhkcNGdCPTbQRkbV=","4:@N^8Mf3=s@-@Sf@;X","4]=F4tX9<<r","(HX2+LwJ=","(WZxeuYv7ojuCBUPF","4=4VS4acdt","(8s/U/1J=","(CkMXLOyeWV==";"(YnCP1RJ=","4I,aB,3!C4+";"4hdfZ`\'Lg1`2dN=T5U,jZk<j^q";"(ah//gDoZV5S=";"4=\"?J_&,PCT%/*s^/_cf3C3%qt5<-;p&1@$ZkD[pO)812s.=Z7n/%\'\"\"NTI3D<!4cF$8W#sH@c:7-0HcZ1J)d+m-@QXN%<3OGaIZ1EVHo#RlPs%qkgZ:5N";"(UBufy3C3VV==","(cVcS4HjpbDINp9P=","(8Yg8WTml";"4\'4SA","(1WmsTrjwCu==";"4#SVY9-/)LbhQ60?6U9Z(E-WJlT[`624F3V\'4:un81iX#OjN_Em\"uIc(%Rj.,Q-Ct=>dKk):lUuchN";"4=r<IdY7Rn-Vs@";"(sa9z+fScb5DqNVlZ","(60uT5/EZEIIh8oc1zdigA7S=";"4lDX\"g6=K\"a";"(7GQXU0TJXEV=";"4=Ug\'V#!";"4T:s6hV^lKsJD33oOTQNNR0=cJhWnM4EG,t!qHfttD:rY_DM!Z0kj8";"(rKTl","48\"HR!:N";"4!*qfmV?^B","(1dEF","(JlfnCJctugCz";"4:n/2a\\f","(1Ab7m9ZMgRGx3P==";"4!+:0+<^,eh","(31ogmu==";"4=SUsI@O","4&/aO\"Kk-";"(A7FvjFfw";"(iPbqwJoq";"(kNTXF86X","(iwa0aWK77qxsU9sctDUb+GP=","(xC1WCenYxDT=","4&`#W";"(bj3/dRg=";"(caT5TnH=","(H2Yn","4RIdA","4a?E6$m!8g$";"4n1U?g2E","(Y1q7";"4++gH+C%H9+<#m+u)$Qap,>bO)m1*t<(9";"4;I2oa";"(yzI1a4oC92lqxmKDL4lUu3MQQmdbxTBGjlTVQaXIPsKNIKMwaefXNDA2";"4@]UnVH+6ft!]GYjZ-Xo\'kTH","(l/I2oV==","4Hka5\\Ig\"kGtq2[L/;Y_@=eZK-+`hoC+&80\\ste\'E(f]\'V\\U";"4%QDP_pPL\\X","4LM`n>[V","4)k7Yt\':C/LQU","(TmbYSWzeXV==","(rmXSpUN0ALMCzNcUWXYe8QV=";"4t2.n4T2CThNH>cHKZ?=&:`L(eSAU_C&Bd-d=!8D&*SQYr4\"%>VD?g-CuGP:[D=]H\\5o5*,nM<(r\\7#","4KKq@%D83","4oY9op^f+";"(kg==";"4HM5BZ\'q/";"4VAl\\";"(6fCE61vhxNvv2+Ss","(28xNwB+tXV==";"(naIKLJP=";"42*od:";"(Ge54ufxPCiga","4c5r6SG$c","49K.<VJ<";"(3EzILXNhGDd=","(lpqqwg==";"4U8,(UjP,D";"4,\\Ae8S/.Yd","(kHL=";"4+b\\8,Gm","4pS=&n.Wn+";"4;L+.d+#oKAMtN$3l,cWk","4`V9qu]sX7";"4uV18","(y25xQsMIx5S=","(uVbkeM9q","(qs2z9Mt=";"(iynccsL=","(KiMfaEAvSBT=";"(s20NSP==","4\\ap!W_[?";"(318f","(28HwEi3Zhu==";"(4+/+";"4poK/R";"4(->H=+&E\"","(j3oK6ejVBg==";"4@)1cQ\'WOkLmW","4M#J\")";"4.X@6VjOu","42KeZ","(r67y";"48aUbmC7^_&0+BE";"4PkaOTQ\"\'8\\u\\(bg_p_";"4EY*P","4\"%U*f.Y%C8p&P?M8X","4g+buP8&\"Xn[W8f";"(dBUR","40Tqq1^Ztl&jpOb&\\Z(8u]D";"41J<[t$IqlHikSK!@ni";"(hbKcrHvE";"46.JEon#d0";"4.\\W/b/mLJdUQdLCE6t]\\";"(nptMNAahVMz9yUwR6Mt=","4$m049C0D";"(aV==","(/Wn5FNF=";"4&O=b$`&J93/LA";"4h8=ZX3]\"M4X,K5","(AtIPHzk0UIH=","4\\#??G","(7epJ","4^P0id=*Ql;E\'r6sGr)@R,:X0-sb=f1=K!O(S!=c&9ZaYX(Ygm>uic_)KC_X,QX?bd2;icl`COC)k`]B]\'+Vh&7tKn8unbsDm1CK)mlFd?:)iA&8<$BZ5f+=6;A\'W6l:#qeAK@C!q_+4f&E[d2O*.8@2M[9fDr?jr2(H\\7;]jFW/dZWLQ@l1C6!E9Z*Zn?.K[@USbqG<X]l,IRD*R7@kDPF&n51%g!JfqZi^\\ruFW<d5@O2\\%.tk@BBjI+p\\(J1EMGZN^GO_Dr;D)9nRf;;D._XieQ6l+(Q!.)#@q4us$O!7fq1)TgKKZqF";"(07ZK1M17huHBAITO";"(/mcu3ol31ZNWPgSxI4gAvHrx3yF/A3P=","(cUtOxQg=";"4.Vf`(iV0","(w5Ib0DeQ/um=";"(eCvna8n9","(YjiTyk6BgP==","4Ue#!r7cQ[pHN","43c","(xrKv95p3fhJ=";"(xtQjdmS5sjP=","(cjzV","(7Ui/TJm=","4-pZ8";"(BjjfnJQpHqd=";"4N<fAap`e@(";"4lVLX?:N","(Pv66Qmji1u==","(rmo4Nu==","4d\\;J","4b-O]BjL59g#!","4:CNQS=PuA!W0SA";"(EW00nUzqcRILh7dPMmS=","467bU^lM";"(Bkds","(hN2uwPKOEV==","4;!l&","(L+gdEPre7Wd=";"(r36WuV==";"4u<0W=<g#OL,gS5P0csWRWFoN(K5jp-NE&j#^\'h7@BQ>XE\\d%E_i=F1];DD%6;CpFF33jQLDACPuY00\"R],8Jn0#7G-?\'D-W[hj\"I@$Ck#B\\]DN8!laH14(snbG\"Zf1!MIn7Q!i(mj/@t5tI<r!EGROb3R8aNG,e1aOj?nb!(:4=N>%__E`\\O=,a4=9Q!l,H!GGBY0;/fm9%QkDX.]Xjt0kW>Le-\"aDj*?a8`5\'2[]pq//]4/*=%BVKQ?:D=$%1I]\\AeEKKtZcqcEms]gOk[O->+g[tT@8@RX@_b%po9R<,","4HjY";"4kB5h)j;bRr%(Jt\'L(tWHXFUC;nCUH.r\\R-NP1Q;uAUjAcuiiL3TIXTu`h8jR1;Mct\'b(D42-]4&WeF<Q9.>b8$OD0i\'OsK9Oh(Y\'AZ`22_I\"R**j]G#29D_S\"=?4EDfK5/9OO<\',4*56<lXVuMSQ^lC92PXOCuF`U7S*lGKuWD:`)e+OnneU@SnXM0rh=5*!u(^u`K*G>>r]N&aAdNp4Y:0B*792?nnbMmKF\\3AIc?Kq.r5m8EPKeGQCF6R.2Q=2hEidHQ.5&*MsZN7&b0-XQK[MB*?Nq(\\o!k:;R[=uStJD1=[R5W^:`c!E>U1Ak?=sOEj3W@VZM!T&g6N=CO!2B0(Z.`Pul)^A``Wk<r!n@YcJko$sYeb3Q]Xq.n4kN*2+2&J/crZKlJ$$W&Fgh:0mr^EeHFLuUtOC[bUE(]u7mUMW40Q;ZVo)Bd6?$j0`;`XNXFj\'U4*/.J]uS6@+3EY]f-\'\"3t./e_-.V%Jr7E)\\##Ar0[cVHg<.[M2C)F>sR\\+)HG6^7*/!`0)_/=SmT/FeGY3[C8`i>(hYh-;f$C#/B=:^CrMDK\"o,e07s8nNA\\t?UC9:5+RoH\\E4%GQ;/7mtn\'loQE%KOu\"-adg7j0R$U`-(6Bb\\-TGII>Ja6@RT7V67M.o5t";"(56xnfKEQeYvz";"406j4MSGP2@";"4]5\"OB";"4g$1\"PB1&a[[$","4p1i","48F_u(%1L+GA0<$m4rD,o","(SJqpVsH=","4aiJ4kWh<E5";"4[&)lR+q$d","(nzuBiorALTmJdMm=";"(mDK9CTFs35gxdg==","4(qbln*VThj","(bgBrSNb1Iu==","(pFbet2vdJVV=";"4?`5O*Mp!a","(AhURhtjq";"(6IGrSIsY1g==","(POPf3yH=";"4;Qcq";"(r2N2";"(lCVF7MH=","(4Eu7QeeT18u=";"(M1xA97cC/g==","(7DsgPWL=","4_q2","(wpAJm4H=";"4,>;j=.Z])\"_s]81IZ","(1NLhS5yYJuu=","46#m\"!","4QPNno6A4*\'D1(WAu4g48","4)W5m:@;BetS9b@6T3LFH,p.6a:%U\'SEmcLqsPn?h1XN";"4S?0O+";"(0fwVxzEpcZIzq9St3yepXd0UqNTGWV==","(GOU3Q6g=","(pyzIFIjzJv/8mXOD7mt=";"(aE6+";"(PgwAqOTwtLo0","(b9avU+EOi1g=","(EfN1Sau=","4S0S(f<m";"(BRA081HbLlS=";"(o4f5","4uZCNjMM\\BB(\"o^>";"4C?Y:k";"4V)I)L#$\"fB","4T&`>3XAdod","(0537loH=","(9umxbzNUElS=";"4\'0<i$1cCf#U!$&bqL]0(//3CJ\'!","4NO0/","4dCI&Dn-.n[2&rDiH\"uc-@FC4-N1;MQO6_p]QbIlcu^\\VnPq2!F*#`lDr&2N&ACN:\"&o!";"4B.Kg\"tm","(h/HYVRg7UVL7KwsEnbF=";"4R,gH5nk";"4]Wsn0\\f";"(WDMRobjWZu==","(QpZOdH4BZBLDqV==";"4[u5(WPsqZ;j3j0","(dxMIXUL=";"(uyy8/RYTf5W=","4Y*Z93U08^$KOZhF";"(MP==","4*Q:keolGBT,W/8","(m1JbB2VELGfM2Jt=","4ieD-";"(Jo+PxYdCP0xCz5w/";"4hBptbcPSsY6UuJ4I4&oG";"(FShq66L=","4%o","(iX0XQkfQ","(1PoNh4m=";"4sS/piN?V.Thd(pi=^<s]#N(mX0,6?f+t","4-&C\\\'aktR+itJfQ3_qUXpH,22Q_lJg_p=<P_o#?k?#TOtsDq<()ciSQ#AS@W[PU:(%q(sZZeF5eh9\"cd\"g(<NE7rQn&T6B2%rarJ::#[\\MVe(Qa#\'Kmo1<i.JE+L62=!t,P%QYB:A$p","4QBP\\<sI.)ed3Xl$EHB:U#rjJ4](HE6nkDIFa+=MgO(`BI9Mb#BQ8&7ojI+]I=AM-l\\V(+;T4g4S+=hbkSH_3&>W","4W7-tk";"(VQ7+K9d=","4_%WQO","(CnEoQqNkCg==","4q]0";"(NP4wY/JC3LmZ","(pmna2y3RWyIs","4Z\"?$i[asZ?I@0";"(/p2b";"4)=d]c";"(mDj7DeB5qe4t3VAP8XdM7Hm=";"(VZO9R78n";"4g0)i";"(Qzeh7Q4AkWmu","4kdPq<Ttu";"(kWM5","4T:57","(gcD0EpRDpWLpU6em8hus4yUsQIYLPTwdllSb","(lBTH","(si4B";"4k3#:0](nt","4]17\\3u0S@[.+49","(EV==";"(uu==","(xnKWeHsxibV=","4jS0Za-*";"(098boUaGut1CkU5yhwG27UT=","4CAk^#<bl,","(FtxPidb0nV13m+T4";"(VIi8LZOJhCjMKMCe";"(/g==","4BqZ,CH;d#2H\'9mk";"4INN%oukdkggHP^!E/G(%dS?[&C`j%=g\\hm_7d:4MCN._cinm?Q!u\\KcF^N=H(\"]3j^*=#Hq)7V8?MX)N!OtP]&X9?sBSCGi)m7qU0#ip6+(8=r@f&.>Jn![U7#C\"%[9r<lRb1UWb*ne2pT7qVpUb&7Rp16mhZO.nc[:LL4r-Wn(;O,C1R1hf+-O[h,J;Am@DfPtt!8d#>)<.@^4&g!P%#%N1.MZo","(zxMz","(kKFDfhZn83K2","4Z<+/CjKa";"4p$","4Y,%.ct\\]2";"4J1j;Qom","4!IFIk5N","4I,#H","4?N?.,J,\'nT0aitfV2?","4X]Ka3bOGi?";"(oJMXWUs2cV6N";"4tCY@+&s/kLHV";"4M*[Ge/Z=\'1:Di9g?n\"_nuJ?\\@JelFU-U$8;Wjg3d2&C5Rhc]mN+^Z=@U99np\"5h;2d(OD9G4A,43OgV*8-gWI@\\9U/0CrMt#9]`K<.[L5S0=ZBb;pM$;_4bSc<uDhFlYKVChL:](+Ls=^\\/eY8^JCsAs-/1Q_iPB`Nr97qF)1:;AnqAThD[iFfUled*B8Cq61i=o[S?l$K]Hq+6!N,hr1LOp3qcO)EXTi8;8a;*0B0:\'>iora9LLXJ+<Hi#gq(s8d%*#;diu%(baba^)>/OCndUM[)07dJus]e\'FY=O-84/k9&.p/seC=F[EDdJ^E+[;.9+4N,)`koh4WsKn@fXWkS*<OsZ+;>mih%3_1t0Eku:UIXC,$?\'];[l*W7.2DJ/SEISI(!UN37!r2V%U?m@D`$(s\'TT8KLf=jHDSVB4\\,+@Lu/VNBF?,Kq@nWi8PTd2>-Tm5O_\\m3jcF9+a;AXYgCq4b8_I","(tn+wkrKf","(YrNWmtEXjR4LxMk9RzBFxHV=","(cTPyig4v","4KVHh(d%ur3\\,","(qS+QHY6JzM1ohF/TCxYkTZva1ss0Nyq6+AsICFW=";"(ILnQ77i=","(uEF/";"(kx7CRZXyDP==";"(UA7+2lH=","4\'i%IKd+eCd","(5nFzoBYT8P==","(mxhRp8A4biVGTknBo19EO7u=","(+yUVbJ6X","(qdjzt+aDCV==";"4$*?ctNBKQ2B\\FQ!%o";"4BXnFA#j\"#<","4D#?O","4jaiZ","4526I";"44ei6^sk","47=r\\4Bk","4Q71!B/h2J";"(ZYcC","4]c53";"(44vm";"(bXTwKsbcPu==";"(pg==","(qI7T6ysJxnm=","(VlLA","(E15czg==","4]gM\'sBW[U_","4-JO)Vtm","4\'D\\eX`Ik(";"(Hl/X";"4JH![0";"(IXj2dvArFtj1";"(q8A7g/OG","(aWLToQL=";"4Q/5H","(vomqhRm=","(M/0dPl2K7/F=";"4N0I\\M","(XeK6MGeXpzDLGP==";"(aXVB";"4L7=104IY%9u$Vg";"4#50&#W;Z:#";"4Oq!s";"(Jm+7b7SRFF4tog==";"(l4yvTVXEIkvH20p8Gu==";"4CT^\\hgLaWCDW0_oQ[:W";"(ACGZHoc/BCZDIg==";"4p0>s3MQ","(Q1plCeokQ9+EjuSuER7RFtQ=";"(OFYidtxx","4oOEM","45eRt$$`]*]*b0p\'P,","(Kuj4";"4W)6.m/tLo)D_*?VuC!2sWa0I&(#F[b/^cbtE-I7\'\"uKfc<JW.X\"e.;gR_RuXZ*Id\\Y1cLEp++u&\"&\\a0k0=:0a`iaSg,8\\BICBHEp_\'[id/;MR-V;<;a3k,*.=\\k]ZaR+#d]$7HPN^_3pjL#&#MCu@un4dJiA<p8ki7&AG]9uHU^4>>!V.&>lN";"(gPV=";"44g!5]0*";"(Lng=";"4uL8g2Pf","4Vp`_6P(OBTI:X<jMk09s","(rtr4R20jVKV=","(vqbJ3mpiPXWiGHioYg==","(O/qU7g==";"4qm8TQ^Tf","4<sXZ\'";"4?Y*&ot5N)e0qY3]\'fW\"\'\":.,9Js`K","(CvmyQg==","4?!RN(gL+`dl2W";"4%&mTLRJLl(Jo","43U5Cfb<bHSlg:I)\'&H51)NDdm2GJ%4KIM","4\"9Z\";nN*&p";"(pDJLw5vk","4Z=58Y;B\"a-)OV!","4QroJp9%j_C","4do.eA&)rDatg_>s3iG7H";"(tdgcY6m=";"(4Cytx+U2/Uxz","47Z>@M","(rD8/tu==","(Zy65h4M0kvoyqsIyBn4AKKJ=";"4#u_;f<4MRo6Z/..8VbALi_*nEQZ","4g,A<8$iaV\'9P";"(7S8MeDeqsZIZ";"(LD5dKSH29iPY","4kr7#o5C<PZ","4GN*4^8X","(q05pWSe+ew2Ud3sW/Sk4QAzxH+kV8P9HuN/2iGUBKrVjekGRs2rLOBxeF0A7xKTxp5RM+DjRVEu=";"(TKiRdB8PRYJ/GDTHseHmXAZvNk+d3sOVDob4","(Kdojo6wU","4KJqZ6N.>=?t5)SP_W)-\"^*XHtT*\\s/:HC";"(JZagOg==","4n\"]Pt,*Et+46,0iMCKmGFFb%cW[[*mT*3lnp&4XlWC#hdV&Pr9bGn#!\\Q?B.+[@RM;%)p1\\\\<Wdbp1>e(t^g9*d\'<rE*\'RubYmVD:$jeS&=te`p:JE[qQ>HllV-$%X\\AG>[4tc.W$lE>Tf_%]r9b[B]q6[*F1?Wcd_*]L?rms\\qhD3#?$9(3p2#hm1k+@DGseOFtpcaK";"4IVo:<[5C";"(Pg==";"(YQH2luRVzMYeguxpjTgAqu==","4?>]rT.YVZ","(4rUfbdGXo28MzmI6n4J=";"(sBm7m/1Dcxg=","4H?8O\\@CM";"4h:FsEo8r6$B^8","(7zNqjoZfjg==","43$4jWA[o<j`1b;R6f";"(FUORJsaBtBm=","4`SBZJb_%c","(BHDRAjguQPLk","(OYRiTOLC0CDZlV==";"(qZV6hVBS";"4\\q$6&VJYX";"4-AhEV.Ni";"4ueE4d0.-AWVDk%@M=s","(MG6+w2Un";"(fSu0L4VSkg==";"4GqoU";"(lU2NLnN4";"(u4aIF+WEKlnC6kFomKiELgW=","(bDeo+/4vi/P=";"4S\"/miTXK\"O=+V,0;rlk1","4%k#,r?sS[%.0b.<9l;X;","4+Mg;\'Y(-CSG9","4;FTjEE@0<khYM6&o_rd1C#;L/Zdp3P]84NNu\\/_fZtKgpAo#qZP,YM\"O-B`!lE3gBh8\'-q5Nd+Y\\!S5KCDklNJuI)N56tn:Qsb0T3EpX*P.OqbJDg8AS]:&Y(Ck!,$S9S=sCnJH4WJu8?u9tT<S*sQZY^p*P1\\!:`<L:^b+FYNhYQUF7pFE\'D8-o2=l\'\'Ab=s\"W%)Ec","4Eekq3To[","(hSL7Gai=","(eDcmTxJ=";"4A2/1<ND";"(U0L+","4?Ea!6rt";"4P&:E.:\">/oh8&@2&8?6ER*as(90nMEju\':%1,H34:t[VmC\\`]JSh@","(xjQ2fAkqDmpu7rmlSofFOw1jRMtS1KLmqjTjQ3QqC5SE/QiKhYtieydqNRnrhzAJwwS2SJftYxJ9/ITL/g==";"4a>bWTJ&\'cq>1tUDTcG>K)5V\\HZu!Br\'5*s39?aHU%Gn\\`0anbVZlaKiZFie4E6sA9\'k=<uJG_F@`1_/79\"H`b]=m*P*r]EK6`5&X7>fjA^Z-r(OMJ=.9X7p^$csV5<7Psd*Gl","(7gBiItQdvpBXTWP=";"4qEZ-XHNgK`WW#fY%i,fQZB6";"4d6t^jWjBZ","(11QlrfqQ";"4FKO%A+3l\'t(?7/E>=PTFC.[9","4\']cQG%(\'E9BY";"4a+VX6#UT@RQ\\n,dTnI%M$e1.V]ULt4;,>NhV!LO&=riPi0GT%LcfF(`/>R]2m%`C10P3Q=u)Gs:,2oeB(s^+S;qW_hsQI0StgLeR3[VA\"","(fmorTwugeeF8";"4V?2j[Qe>;GT&Ykq^Q<";"(bDGjcZKvo/teKzAe","4(OfTGV`,T1r=B)*","(313PYL3N/wvanP==";"4J]tRWiu,","4\"mrl1oF+>UI5D@E`/Hr<Eeh&_79","4kPm9_AT(K@`q;[9)$";"(Sl8rSdJ=","(MiSHLK8H","(w3T=";"(/RUWuUKS","4s5H(A\"U-","(g71QtGnm5nmL6x6VyAk2GMT0WjwOgg==","(PqwCP2msIL2l";"(0u==","4+0:+mn&F\'D%(c";"(HiYHxOP=";"4.\"";"4lk?HpRQq[>XE,&.","(9ZuNCBY4uZo1TVobrfKXY1W9CQbovfrk4YzPfN9rMRbLpoqWR4x6bYEt8ofK0BnM9LxgC7TKc+o+GnwCTjxXadTsYooCxHdQtf8WrxueMcOVZPrfYvPGEIHIbAt2mtri8keaGkC0AWJ=","(08Gwl6JeHybE";"4=$Mrbr_=d,9P","42gY&XGrtssdS:W.-a";"(6diwPcJ=";"(r4a2ENCs6V==","43b1XXdp875!l-\'N=>Sc]Z9";"4<fboZcJCX2\"TJEjTZuBJ";"(oyBsRWF=","(9BAeMu==","4;s9/>*H>";"4#K160n2R7G","(Fi6u";"(6dIn16d0tFNpi41r","45]>UJ<#u","43h8WD)Y:EuD#*VmB?Y6m";"4W5_oC`kp","(Bz73","4#Z[[0&!D\"Yi\"";"(J28iKLu4g+W=","(x7gJsaK+8HiETCg=","4n>fRh*a+2";"4)B%`T_j=?W.Y","4rO0h<MsI";"(E1Fz","4W]Wt5s#FU";"4r[)\"!^7/S";"(f/qtgc7aTbf8NBp6C0HY0jtmvAHNrV==";"45S(HFbBM>L","(LcHD571zqP==","4obmXFuHiLn";"(DYUGfhKfa/j7";"4I\'P`j2=p\'O2B%,f;16eiBKdCcTj93o[\'_-aH1VkR6q\"/?rSXd65a-[Kj;>d(r;cfnqA21X3%![l]i$FE#t`H\'%Nkru>s(ieo[JQt5XOX3;api[U`*n6]_-jB*s.R2$j!6[BBk^bE,_mhu2KdUk>P8nrB@US3,\"DN6QkP\\F#qU)FsRYuB1\"sDO7\"#:)YSlA+<C3tN5+Hn2RJ/SP7.PE0]EN,t-(Z0DHCDsIAt@2&,VVMQ;j*-Y\")sk\'hC5^^L:u1","(NupM/XCtpwH=","4$7-c","4+il!","(kFOapsxLag==","(9EFowug1fFa5mKf1fTT=";"(urvosYq7WglanBYOw9d=";"(lGZx+XQ5qRdp9xWWq3yczP==","46E=t";"(1bg43Lp2UtJ=";"4K8?C@QoG","(iL1z3kl/rV9lYKjsiLb+ICm=","(gU3jBOl3oT1wbvs2Y6svheuT","4I27I1k0t","(MkbgPxq7NlhlQPcRjP==";"4n/EcdJE-","4ALh,jDDe?";"4qoM%\"jo","(bNtf8GjhS16SDNT8Rx0mPyspVN5gebxbQTQZ/HE/KTnJeHJDYXtb7XFuPZVRoMh4HZkX/wPwQvPBpNIr/XFKPuXt68j5hQb37/xE/wM6+raa6YTvjLuBu6jt0dS0rbXbLb3o/rkVzvCKB/V4uss3JBzS6VmSPqYGGkxnTyn1c3CXUSk8OjDZWeTlh6roDWOJ/R476Ym2c+ZzpjZc6At21b3pJKIKch9KnY1qXYCGE69lDJeuiZDCbI7WAGKQhCwQ37BVEJy4g8AOIQGljy2fmg==";"4P5Oos8dI:IC\"jfauk`e\"^)U-;W`*cWWN._-!RC#`rW(B+kpSRIk+h.9S.@Oj8G*?qZD!!::\"=5pGmi2(@5R:0YPL,s(m,j\"W90d;BZ*.","(3R2UFw2dK3pp9I3RoL52","4).A9W5\"\"(q9?9MC^\"g26ZS","(hbV1fTzdTFGrXs59xmYb7XgN0TQT5cjfVY5T2PvueLj7H/nPQGppiwN0J06sv6lhwg7ncnjDlva139qn4WI7pgO4XHvUOUQzRUZsLvov9084GMVP1yCzlWF/DeNLFbhegzBpKylVCu==","(BH8Gu/NhopzGnJt1bQfVnRF=";"(+h2GOf8MPdNM";"43<1G,","(dz6efvOw7/V4OP==","(JQqEwoW8HKkv","4g\"U(5\"S\"iRc4","4NSud[&*7dns%6\\.[9,/X$f1uVoRL93U:U\\e,<U_%!4cWK@-D_L`nJa?&[:oAq,g@i\"W1u3a)X/H9bsWOi,Xh9)>]@Lm5?*!*rlC1Z:0I*Xm&Kq3/#Hg($r/SZTsq-a_g,%+D39R+Z$CQ?*j.o]+UI`:Z;sDu,,3k::9K5Uh+5:/j53!-MO^aa\\3qa#Q\"lAIJ^ZPFJM<JKL^\\)iM*5MD8q$a:ZSbS,G9#1GYOfb8EG4O(n+1N`E$G6WnaCZ+h0\\GZ&Rm8>I:/tZ:Cb-3!_^ss6u@59KG,U%@Bai&=c$qS_r9gNdqc`D]D$7$U\"YGIMSNN(jKa#n<Vdb/gB\"G)(p`KYSguBkHdM?<6m=$=+)-OWI,:[W%9[Q-7R)G7C<6d8)u+-h4_=%2)E)Lg;upl2g:nVHEpK+4dgJU`2Rl4BmUA-:n9]-HapiO8O,YMjaA<6TmkI?,gi\'^GMl:S6iM]S%(W?j][Tofb:N,G=AQ?+^Us.].Vn&h\'V!.VdO^/O#\\M7S1`d4$#@@ZK8D(\'[55\\T\\o85fUILYq\\_&OSi?pm*DQUnm","48b#;YXs-U";"(Xd0qtcFr/FeyeVnlzRSR3RY/pEnJGP==";"4%I&WA;*","445\'h]*qm";"(h6ISJQQdju==";"4>B<\"s2E+LH&1)cO^X>A5uo<=/R*";"45s,mp\"Q";"(NDM/DcK5Y5S5G1IH3+k3//lY";"4t5AZpSf";"4Tmqg0U4","(T4+DSV==";"(4QaX","4gqNHZBY","4li](6\'j]M-Cfl2nQ\'01:_b";"4N9>Og,2#p]X6O8M2Y","45dDfcY$N<ibJLP+Q!V[>I,","4<l;^tZ9";"(DbhmAlO+fcPpV3PTWUFGOIglou6veoQvJOa27YFJPBbqdxVlxP8ZJPR6VXOs5Euc+7TVR4ER89qE+YnEhYIivCq9Lwnp74JJXvOXTzxbJXtp03fNak3K4vPcvUiVHg==","4j-1Fp&!","(eqDqb7PIIcwE3u==","4j3>d3_-W","(jNChjSvm","(eSqH3IlzgTqJ6ihyKHwxWyhF4+3D6ohEEZv8v0DZMb2WTkRAjLYEIZ23bcu4Rt+V";"49i;nk.-2b","4_lHgl\"omYM";"(EV5X/+MsKGRXS0ZZwGefpI9+igV=";"(AkR+fBV=";"4S3,VH";"47D9&b`c:uM";"(S5kxv/GYbLP=","(gucoPE1sl8Q=";"4mYbBMrB=W;^U$";"(Z46slHRiD7pIq1yx";"4u_HN";"(50BMt2zPLV==";"(TTndeH/Ir0Jx","4@Y7NuG,ji5h8i";"(gmNX8I/p0F8dblKALdLsU3vLlxmFPXEGSCwDYhUig+ETFILwEvZmEor329vdu7tespP6OXO9TYCSOt8xOLI+5ab9K32IeUe0KVOS4OEv6gsvXBMaT1ArUeFGg8CyxC5nHSMF3dmbh/ZolYFuO+SLXgIPE4zmNwIZhURGiZKsTJIK0uLBhtBX+uf6W6AfO9PBxkNFEVYg9Z/odizRjYZcAPXpVA/DbaCjOb5imggG1zDdp99yrUtmB9I5nOFDm8rGFh8Fl88OzIXaNt0uL/gylSxPItm=","(4pKr2JI4L3vwj+mVFQJFQV==";"(MVE8XfP=","(Hh4eH5A0aV==";"(ACjIxV==";"(NL7bm6P=";"(HQFht7j15bnV4Mdsrkf2Mv9bGc2H+pND04RUWvzmnpzslqtljtvrT4Ca192NPREF18yWDQFpZiYLuuYM7CQAofP+3RjxNbzOMMG85oMEyv2GEupxwVOjWKFtEwTOrv3FS7N5VYNj15zueBP++FfkwVHVawsUz6BqDK4BT82Ciz4Mexiw8OhJdlvR/jebCp4wNx0TMizcGL4xCOBene7BjEiDAKo0YdQqtGRcsjWor8p6EEALHYcpU3bfHZ5OTMfBCRCfTXyZhRMWitDmrwKgg3f9KCIlV5s8rKrGXgDsMKBfUJOR9wJGGNj+D9vBqMj7QOZ4RKle9mcKXVh/P5rt8+h8YaMCS7Dx7GjJYLje/6TKt6VqTolwPyNd3u==";"(L1n942vMQu==","(6wj8jHu=","(9FXJ6mAjHV==";"4l%@>","(byIZQXKngV==";"4`QcCfGM4QCX4e_g=pgp","(KzrPfSJ2iX42vvryo63NjoRQ+aMTNWlz5U10oRLEWFT=","41f>bZ";"(5lYXvpXmZuWxW+7LuP8sXt0f";"(yptQtOBPMVMnXvKoqJlJ/jW=","(UOYTVxwrCVcTyu==","(lI6aFRlfi4rOTUJ=","47*8^r,imimTG-TI\'T^A3Zm";"(HFm/cbwRgPhWxP96Wg==";"(DlZkyD+e2JYKqNw90y/L1KS=";"4[]4IKH4>R","4&AmdY%Wa","(2zn/i+02zBcf/2Xf";"4S(pZ";"4W5:6";"(McALff/6czM7gYaaMP==";"4c=_;@MI+Hh*H[j!R\\QS","(hPl9jGiizF7mXrcycSGfw3WTA8daEbKBYsMp4yt0lcrfbmKVI8fqT8Djd/3S/HpWaDC44fPqT8au","(H9Erkqd=","4sUps","(YZ4qQGZGGV==";"4,=ho%^t","4mq9WRE<";"(kjphrKHkJV==","(AIrFk3elgoP=","4<=ee5J9h4k\'T1\"d=#\"bCP:Qu7Yin1\'Dj1=%/m\\.>Y?M*/^uduQC%/e#VD";"4,gXA(alu";"(2xfMLxHdm5wWy10gymZrPiuddyc3";"(YnJcCdHIGcnCuca0aV==";"(pQkgcYr3aV==","4IR!)k:*iZE!i3X!","4YgeT?Sf","4F]AQQ[+NRj&RNDo";"4P2D+o6V%rbcGicC+!nqa\\42ZF1GZmH/rQuCRK\\DC^/,r5[gEU#q929\'Cj^@VD6A6N\"X;]&BM`R0\\h+Rh*feFf!R3-O<do+>R(j+&Egn0p=eF8Dn_8[512d05g7,-S=.H@VV\\C\\>##O%od*C*LY%W\'sO2E=UcXfnT]2F\"!7bF3l8e2\\ZX;`V=9(h]U@>sF";"(Cl46HkP=";"(sFjKeDg=";"46fS:^ulo\'q@3&Q>F,2te=*";"4M](kIbX";"4#&QhfqY","(/614m+HPOx55hOQ=";"45+D*\"iGND";"(KN1SDdjoBDv6TjXWoBH89EHaw69A","4\',1>\\Q7<ofG8+g","(yY8Ka/m=","(N/oemx4h2EOAq/mNq8jAkG+h","(5aERau==","4o%J";"(Q3OS";"(hNlZ","4NO1^","(bAcl4Frp4/WAu9W3OP==";"4h8Jc";"4UB&:1+N-l5C!\"@\'=Jr.#@ChMe";"(vFuuvaLd","(pmczpCDPV9Ptfg==","(ObFSjL234u==";"4/CW$k6b[r";"(se+Jvhb8","4\"1udE^\'8U*1Z/h","(aKPJx94kG0O/eYCCDPWo7cF=";"4jrd(Yk);<<HXbPWJBjQjYB_MFP-[!6Xo.7V.qd0CCgbsY","4NpRYiC^D";"(fupb1Uu511d=";"4WfooT7K:tsp#*c3`5(?=7tK@","4AeE7%";"4jmeUa=MS";"(dZygwafZC/XqoBUyWu==","4obAdF\"`","(Azh1","(yvHg/S0iG4J=";"4:9A@8!`";"(fqNUNlxeH4fL","4SUSOM%\\i";"(gbalGUQdPR5ikMz+gdg=","(lIKhHQlD";"425V7F.JB22TXu%;Pf","(FSoZ4sP=";"(kFrOEMpjh+N5ohq7Y+WWEMfaLwXecvcLpSZMYiBYiE4/2P==","(dJ+y/FZ9tD+eZklf85g=","(pGnaqIHKy7Ekkc0S4kWX/pS=","4mDuP+";"4ZR4Gs_Zm#";"4blk#p$Qi";"(Aqza","(GA8S","4jS-%dk(","4&JEfblda]m]\"!","(OUlu2ltW1cys47wS+qyS5nEn","(UnV=";"(rnKcBZZONy7N0g==","4Za>oClN";"(45r+80g8N+T=","(+VSijTC35cdjK99E";"(zR2c";"4&A0Z+_o";"(PeRohQ9iZL2DK/C9AmQseh3SzQV=";"(eT4lq7h88Gu=","(/HnXHwGBrd6e5vZNGCZtmeiPMug=","(2ePLiWYUnSnY";"4(Cej%^PLq(VaM5]nC;:,^)A&ihtB","(NjslFu==","4#EP^7";"(meaJ","4uC*ci,9YA","(XAC8x1FZZu==";"4$j6ep","(762fI5/47V==";"(Sp2wHTikd/u=","(PMB7kV==","(WJ2gyP==";"4?g&WIZS";"(ES+9wylM622F3OsIWRqgjg==";"(tnMd3Ohd";"4Hd-h`d@";"(C3oIR3t=";"(wYlO60t=","(/nnf1CV=";"4DiXsW3o","4iEp0CW`\')O","47mZ?f\"D","4EDe8fF/ctH2aD#mDo(@_i\"\\FgSL@\\WMQ";"(KP==","4bq`bM";"(ksNWSV==";"42\\BO","(Kyh4vZW=";"(Ivndf5YwhPQZ4X3h4X7mo+8elru+q/X5+Hepdu==";"4na-oRN;SXku7DM&OJs5gkSL^<u/?>H%)`VC2U`KFHB_3[^C0Z>`:.UBdDWk;t9?dnAr8O7K<$9g&X\";g9,5SND84r%*[EmgAG>";"(VopdJvBhIXlvef3757YL9P==";"(za89aVXAhcn9xThv45I7","(CV==";"4(6nh/T.K8:\\_XP","(jZaXMHMpgV==";"4RRDgSd!Vm&itS";"4_fMJP]@`@[g/W";"4MZQtX=dJY_]5?g","4(ub._ZS";"(s85pkAB5QAIN5bHDJ8GYUP==","(hDTxZGugYAPIITkOnvS4xz0lCJt30DhfZ1rJBwOvlUdv4Xu=";"4\"shcU$P&";"(nXzfKOT=","(0oZjBysf","(3JaqKpbY";"4ZF(Fm/nrp9O/RQ#:k%PuF.Hk:X!M6,U+AU2KqW;i=UA2p[D/[@AcrKrJV=ZG;+73W5\"2D*NZ>-=i]nutZR(DMp&:ak,m","4gi!RDZXuT";"(HquEYkcfowBGMplUL3F=";"4;!";"4jc<jKJOkDRp>sacj#,6DEc","4-b4";"47`lqM";"(Zq06mbvP4XKw";"4*@5,";"(R4C6mY3vcwi=";"(qK0zhLhGCQQSchXJK8zipMS=";"(Q84KJbb36g==";"(nES=","(gTpobvOKHejBIBd=";"4ZGN;sE1\\","(9L7nUgW5Aq0O4bXCpgm=";"(iighyBB8","4nVAT;aXd/gX!<k=PdV^e#$,6K","4tnm?XVD","4]\"Ad","4Dqij%o;5?i","(wxy2rwGL";"4.]","(Otnk9nXZYHg=";"(HbnDYMt=","4WqF\'P","4)h?Z&UHmrM","(M/fGuZG3oiHDK4vkK0mk8VpMFPc/V1OKQu==","(jesVhYJ=","46?bDX4<T.O_#.RPp6p=)[BgB5","4;,moW\'ROHI";"(+eUDhvTY";"4,cZY#RctW";"4ls\"JZY\\","4\\Y>gnQ(fk-SZ","4/.jCF9j*gfTXsXr^T:&)!Z__g/]?a#P5Ql\"?17`KDZi#S>\\B$s!PTR*Vr?RS8L_\'\":<#EH/>F<^B3R:?0/Tdq(>H%_c=*4k2:Q","4tN(@/^M!RP";"4A@DZ","47(VGe/;%qXH(i]N4I?OJo?LC2_-@NU&*";"(w0s8","(flQ+SxT=";"(+CSfBalCAfU5HHcRxu==";"4WoInGX7";"(RRBF3YdN";"4]l1@JW/4MmE+/9_qg(81:Y.\\X(\'N0";"(laO7T84Gp0LJI7iaLV==";"(dtyvANZPYDmwM0Otx9Fv8yQG","453>N";"4O:\\u7?_i";"(4O8o5P==","(E/Uv/jCTVu==";"(EGMAASiTbfmt8o6kGT99w1ItN1E7FgQ+Jgl8RWateOl8i/hevgM+ETHXfAbnDlNdvijtEluTVSHU20FBd4ciCcDSrmirGdW++U3B3XUATBjgRTZnm6Y62S54FWB3beXJJqa43KZ/ZOPefEmwVUIRayZ84cB2QgKqfZdTUbvrEiWXOxsVbgwdtcg0Dapt/cjgv/UTYNlQgsMeIsv5O8S+a+ir7d/+5Z56WZ0Oxk0vlgvcWXNd9j5144TI4aj1WdN1+g==","(9m2X+Fk397PC";"4Z-4a(R1F16DP";"(vMnfU8Sp","4[%";"(PA7Knu==";"(OeRWrqX7","4l(%9tMiXjFRt@o**Jd","(f4YjKbWjVmwFAJxnLVRNhqEJiuLbb67lCrbKK3ZyfNZzs89YwVChhcI8a39emJOSz1p+liKr5/HEkszYAFZoAZ+jPe8LhJgn9pDDyeEeUri3hXKlxkftoLnvm+5DXJQrgHFGPf0AnPq8X1vPp/GTj5oUwHAokoUGuC9bAOoTb4H4j20fBs8c1NMRUxCogi7Du5nLR9q5oEdXJyDCTSThK/eG7n8IdSlQZpqSkZtHqPyuqY3FGlUh6ZEfSq4gOD8I5IIN2GZtJ3g9RoxSlL5Lajkq65a+Kk9OTewVvJvcOJxOGE/yzomL+54CRwcsPBZXAwRsdkcoVEtETcyIyQmq88ORo8+SfFJULdRPRapv8DQ6YUzLD0CHGydhnSfQCaXz8cK44Jgs+KdqGHH5I6KlQdddBCJ00J4DYks/q0Q+5XJPqs0ZSoyGmxkWbV==";"(PsRX","4%]tdlEF_GR\'!","4o1/U!3Gs@\\&!";"(Zmhb/g==";"4BRdnB9sZ`5_)3\"Y%![>2@@","4\"96Q","4B]MM*KU!h>0LRlk^+O","(GyNEPhswmQMTuyF=";"(rmBP8S4z4TctlNJpGAB02/BkF8liShS=","4s>?j,XJKXRbt";"4%WD/","(v+hAu/t=","(U3dPm2X3pu==","(Qwgb","(INB3vIfUMEww7V==","4i7l\\DSMG_9@Z6","(BP==","(pTCPAlW=","(g6QwNnA6mP==";"(0LbDdKc93zpz","(Y05e8KI7aAu=";"4^_,3(","4>)D?Djc";"4iS?-)$<";"(1v0WzJWJ6tH=";"(dwKgGMB3ZQKgZpbY41UkElLzVc5tQY9EdkwbHlCuifniVtke4pj8L3tbZ8NDs+UD3rkjREccNSku62flm4gdRNGvI1bdzgHbDAbsUo67zdH3sajgvJvW48QL8ghmMjalY9qC2pTRQWhLiex2NXpI/C9RbPYxIaCQ/alHdtJ=","4HU?;L,$7m6_C<SJpB\\97","(+ZcUBvJp1P==";"4o\\3&3(d";"(LxPG8d+Hfu==","4VKXuNb?\\VjY/q`I\'NlX!iY";"(9xQ4";"4n\"SHo<@3SK[ZW^3`@","(jUj5fhe/eV==";"4bs*QamP","4V/QNn:\"IlB+E7_0$(";"4[mhaW\'?Mb","4H`Ao`4ug","(zMz0Ngrq2pQ=","(KaPi";"48\"5[d@hO","(5RUSpMcAyV==";"4pr%*BX(Z:","4(B90jk<","4?1*E","4+P@EnNO#_","4[85sYc4","4\\*P!N>ku-p5N";"(uP==";"4","(Jh5T4UDv";"4X5&O","(2TcE";"4UWUsuK>","(txCmIe4cXnNMDR1ZsKMW";"4(\"fd4)1Ng(+5A\"+:6\\","45$MIj8,bhTFV","4dl]0akM0`tK+TX_@P";"(5J+NGc/6r8alcu==","(1mIIX2WOlu==","4,Gdk";"(QoN9gXjIL7bFC2LTNctZFLNPUaPHNuub4g==","4R<9In%_?Ui";"(oOct1Xt=";"453)J[3&2\'tI%]h\'gEPlCp@mW$bF-m54;e/F!pBK\'Nul2,=F<;?j)9-Jb-<emB.K$Mlu4o`2HT`+s?g/?Hsj_","411<?O7C,npo?T(WH/sd<69i!2os9(W*:@.2iN9g49,Lj0GM#&3?9%^p5>reY[q\\<Bl(cDgY;plBUj\\:V<ujn";"4IoL`(D7E";"4Ve),[]u","4unGg\\Y+g0t^[ck+X&&c%H2@#5,L]s]G=PW<0ZPVXP^$7Ud\'Q($93`$jdLR^HPB`Qj]eYaL;(XF3h94\'!19Ji3OEj=\"Tu-#[Fn6OE7FM*SiSrT?qYH\"]PHAQ@D=p3_;l#h1Zrkjp0>Pb2-k7jU0*/tV,jJ^3aIL3A3<V-&ntPq+F$je;E-!I+2>j,ZA[njj^G<<(*\"G*9K\\LR_K@93$@^i28!.6=#Yqq\'J\'(p<(LuB:bYNr.0b5DC8N7J\'(CE8ST-aJD*dk`pW1Mo!lha&nipB\'dXG?TJV)?2d)5^U#!-o]CZ/\"Lh1FSZ<\\(A>sA(\\&gX[?u2>q+\'Uq?R_?[56YPnl+*8_G/GY`-2<#hG9";"(2ObS","4XKQITd9_L?";"4t\'4%NJ<T=284";"(6Lm2Fa1+Oao0","(+pGTLCF=","(W4Kr","4MCB7#(1il^PW,6kS0aFIFN";"(aFdg5V+usP==";"4,A6CN@bNT:%*+&8tbD";"4[=loB]u";"4bP=,3T,";"4lfp:(qrM&f","4h\\k)XqY";"4k!/-","4Cr$Jr;90","(ymXYZnF=";"(vq1pNu==";"(br6J89bjA6H=","4V\\";"4VrQcfMKX:f&`+cTM>X","4_o";"48Z59g";"4NNX7BAmp";"40mL]s2k","(60b2kXcenbP=","4(o3<\">3`i*>?fXAOq.i","(dnRGW561wV==";"(HnjK3aS=","(mOZ6Gsu=","4T\\gd","(sBp1ZpEZgLsUfU5YiDzISqvfv5ZKI3mGWACG0DYI25VzbBZxjOpL4aNpEZ25TP==","(5jTcDk8HO+iOmtaFLP==";"(AZ5p7ew0emEv";"(Zvr6oIIBYu==","(7moDb5LCTfg=";"4LG,Tg","4b=RI,J\"AFZ=CFbKsK3\\FOu.bJ`>","(XXlnJrrPIztRlE9C7g==","(80uSp1lzJkJ=","4rdOC-sKG*.>sj?`qS@NODYK2jjqo\\Rd8T","4P;l^L";"4$`l/*c\'\\";"4]Ccdf$,\'Z?Eeo=-6e[QN84";"(2gcbAS+Rlu==","4qUUDuDuXbrCn(>.KpsE]BFM>psKd";"4u>nTF`Wo","(IjhIGHIR";"4;,J)CS#l";"4UXo_558I&69QEC%nlD\"";"(LY+CIZtjPV==","4IpR20:Im";"(D0GTi9d=";"(wlDke4SboDxg","(kKkYBjbiZibt1MdznnkfoP==";"(QeJ3s1Fz";"(CI3KFJD7sg==";"4#cl>@TFb3Z)]k_lTLK=!";"(8f/fW5wf","(7EUvJQfHe0H=","4IVZYd";"4`@$^#r>HIA#>&iHjJORpom","4-m0;j)$","4\'VH\\";"4%Npu!";"4+i6%oOtY";"4,AU+]?$>VW\"pu16$BuWVpO/u6u:RnTd5KEs5OJ";"4>;o";"4ao]X";"4:/[^FdLY9U@X3bJ$+P]6rt","4\\r=alNt,7BpM;jYABeAAi*!ul4WcC)\"!M4g3Qo.2g(1^)I)S2rY\\VJ3(@sE/>a^i!d^*$_GS6n48PTaiq0SKTW\'5!kQ0o44CjBphMJ@&Gnt6lfQ(5!jn!k:+P-^=/::7!qX$dI0X>r,P1W1qE-Zg)8ogU_k.>pt#*??uHDCrk+mh4c&i2/=pJBbJ#2FO<l7\\\"*-,j,^[p:uO9RM:-2n+g/R\"-Kq#JR(fpMib%[Da-S08b@T2/UnFE10dN,qT]c_B\\e(msgh*cQ]FZf","(YDWlxUfNhP==","(OuGo7mLp90W=";"4q*FTk";"(7RpoFbg=";"4=hb3k9\\U+>V,.lmEEi-dCFMcm";"4ad?)jliW";"4OsQEjBi,`^=[#P,$3qePkP\\6\'Rd/AkJo";"(kt3LN+ig1BQ=";"(uSsU3Lj3txZo","4\'naYXbl.C#\"9+nlZ+Z-aaD";"42USQl";"4GRf#6F$","4Z`+[0aEpUpF.f#^/!V";"44:R2TTU","(KZonCMKCwu==","4*hH]Pd>*","4cPr.>G\"5n;\"BhGTZi1.4Z@=fWs8M/XNl;_e1>L,7qtp2JK^Z[9Iegq0/5Q[KVZO-CJU05";"41qmo`gk";"4[F7LC";"4FJ@,e31E&","4DiET4B1t)";"4$NmD_Eo","(KcF=";"(rJ7JltDN2B0rJCL=","(MNlohP==","(Ny2ACIENABMSGv6o/RMcgRRJS0DdSVL=";"(0FwX24gcIOGXKAXb4DIMqY184+v5x63UR6V=","(+ZwnNyAZ1/xv","(3K5h6RdO";"4J8/:3:V";"(RpHqzaIbZsusdtO8bgyJ4Jwg6rqeMrxH3RRoUTDGl2OXJQBSNe5ka3+c4IIsAJ4S/G84v6hDfLQG1+F3jfxFsz2yrezbFgigkma0Ymx9WJhQXkctCK0YUGRM+3rLJISUsXRECEmpNMlQiEbGVeUXG+TdfcpXdpEThvRfI/lJpeuDwJDyeiA7NujhJSBmI2Ach9FYCxkJwPmQpD8ZMJDajVlvUn5QkBDmymcWaBv00yNXmYdO3Dx+foaeehElFRNmI1FZ6mNzaUmD2EcohgGESH0Diw/FoQJynuKbM0RtgQUVqu==","4S/Q0iaWoS/(oYQTR;<W]K),WsGiXMY1C]5!KH!ZnHm76?,JtDg(!hX8VLYQE)4k0Hl?_eLSU\\c;-!";"4qC[fA.*h","4P<;\"m,XbYdg`SZJ>5;=H;1";"4]C-p";"(2uVNmpl/nogJ79E6BHmKC8wBD/SXcVwn","(gp1aOP==","(Vxrn5GiKTLOfXzblzqEIPAT=";"4\\@W/","4nA.9$/r","(QUn611OHVLg=";"(dF3bg25HuiH=";"(TM+bwIiEZViqt0I4AuBT2MQkXFDg";"(bjFA";"4i^b18MQ/[r\'Tr8o","4kF@RNlV";"(NBkCQu==";"(O/GGHJloK9Q1rBQ1rZRnL5LxeUMP86+rLvnP/Plc/kr8rIqwQELi6UVRzhvtXVWUekdYF78KejOxwKHFFWwlV9CzEiAR73O67iJ=";"(XSeWkXeTJoT0FUH=";"4u;a5=l%4?Tj?TKmKmmpfZrUqMBOLV","(WTFJYgVXKKF=";"4hso=unk","4XDO.\"JV3";"(QON8Dx2xBlWZEvw85nV=","4/iB[@&(Y","(OBXGYKEt";"4$!s<DlF+RSW;Ac$[V@";"(Su==","(l04aP7eE";"(1CxzU7HGyJCq";"40JMcb>@OB";"(VVi=","4`Jm$";"(DwQec/Tt";"(dXE+3HdF","(s46EIUd=","(fkLa61qmPkAU";"(S5bPhYJXZX3dGP==";"(Awh6MQ9UUe4YFIqJIQS=","4Q?ql&gAP/","4#KrMMm*qs";"(ynfqh42tau==";"(1+yLYT+pEJLFbmrKfNV0PaNM89RXSkcC7mBg8ubvpDwTU6h2FNmHVg==";"4Or//";"(mrHOeDwP","4jZ$>,MD","(sR0vD+oVp4L=";"(fZw5U35ILV==";"(WvvhqNW=","4JFT","4OromkU-7PfWWE_-614=ID+!ob()t]uCQgbtBS3<d.?mFV^Q\'Bgc7f;3FP,C9_A+^FM*]/rpG6fBge/,O6sB)\"/m1.R*VKansDL^__].\\I74q3Pj)[63limE;Ob*e-&FddaQ6#LgU9U*!0ahK*L:r+<_U[EFE,7O;&Y=ENY&2ihHkug<jCSZ9!D";"(oDzM66mQHTRSe9We8tWYvMYkJ7ZLmQsJP6H=","(1iQD";"4OuGHgRRlGN\"6=6d.]";"(I0W3LrIfMV==";"4Nt:HsNQ","482@>\"FgEAt","(oMkhMg==","(qzW=","(eNRLBAPLpKF=";"4%N#<A?@=C","4r(ON";"(jXNGhFH=";"4[t9<@+e2h","(9o/5";"(Cgwo";"(+Tejd5T=","(jI7oZcFE+Jpn958W0P==","(1Ar1al2IkXu=";"4E$tjCV&mL`^?)E,";"4KU#b=GX@","4Dk5<VS%-63IZ";"42.!JK(Q*S","(J1IRu+nNSu==","(K3Z0qGqgZBOZsEsBZXh+","(w++roDJ=";"4:6?f.Sa*M=]D";"(gQ8yQTy4PP==";"(4V==","(myOV45DR993Tj6H=","40aZ#+","(WEvldDm=","(Ku==","4-aZ:CN`";"47\"jiN2L<";"(s0k01ML=";"(CkBl";"4p)\"X[0P));","4XY/T";"4G9","4Mq,kB)(3a\"Y_Po";"(im2A/uSjyV==","(d9zStGirFg==";"4YIKChb/r]Pme*JmG9","(J9LV2/IOwjvZCPzWv+u7";"4D/#Pmmf0\"0";"(C5g=";"4G?thcl\'ipG^Ep?Z(i,]";"4CqAV#rBt","(4E10fzF49KJQMV==","4[_bMoqk";"4hNUb3=nH$";"4,9";"(mijzOg7rMtYMcp4FMJdtjOMISKTh3znA";"(SpP4XSgS";"48T9;)1T0g";"(/XOzbwq4","(vfvwF2Tyc3Kp9bP=","4sVBcjN[2tu\'Q2967KTAe","(QxCzjGWsMJ/PFWu=";"(xi1v2HQUjV==";"41\'s5Lte\'7";"(fuT=","(KX3kr1d=";"4=WLY@s3V@8";"(CSSFxfv8/l9NnUHYKrYG/EAkpU6/wUHB7Zuf3AIHfSw1Q3l8pzz1SXEiyJjpraoKtdoFRyS2Fx4/KEtEpradikJcTdyPvB4kolPF9HVMe0SlTYuL2Lpv1GdvltKA3tIpefaC2MScBqnEBtIJObypSk/cuQg2bw1/GzjC6T95ibE7tUyZi/cb5xPHIC1CR4eXtmzv4K4JMEyVWJKzi6JE6yGJyw3NA++dS60/11uedgD0qn0cb26CqqFiIvwfX6WRiMUluCWWClEyE7OX1gEuXvB9jv+mcBfG6dzJXo/xZwhBdoFpefPwwN+qhKggq8o58TsXRcy4/5lGWMk3KLNtr9spDTo2g7/H4J0R0VxicuOB3ZbrGPUxZAxCW61acCql0uocZ9HIYYOXu4Em0EDmnNeK7tDZfsa9sCCo64hFTMx3XUNfUgn6VGu5NdvP+VS0x6BXRLJFSJfAAeYKlRoX9rbdzlHWWgumNv7Q5PDVWxO9SWLXTATpE1n8fCrOqEWPoykLD/S4UotfRrbNFRXreBmVzYrhiwOZpyBjTSaBk1BrttcVOwL=","(P/wY";"4auJgWFG>6`tqd?o\\ZQ.7/I^]1HN";"4?=!B@c9O)i5J2dBk\\e1";"4]Lm*S;1";"(tBys/RWZHP==","(9cIJ7+QLBrd=","(vmq+gfnpmyJ4dV==","4)L$OOBeGjaE,#5ZR&\'2Xgk";"42-(b#","4I%Ru0]#FAl";"46;<fP^bURs:LT","(2cp+0jW=","(idZOkyt=","(39D0HJ3YcV==";"(ZEAjIpG6S0S=";"(9g==";"465sBu\\,";"4)Zm&duCY<NU0d=\\PbR&;>&CZOhL-#5`TC%knGh==Tcq";"4$^7F";"(ihUUDNldRAV/KCH6/V==";"(moVoDgi=","4CYj>XN`7#r";"(uOXi","(LtIdhBxTMeltl8IJir0z4SCr5Wal2yQ3c7S=","(GaBVFOiIQGcOIjS=","(FYfBtbm=";"4?X","4rK8+f^?T[\'<X<","(knbO9svf4u==","(2eS5";"(+fjrVDkA";"41GPEIo!YZTnL)op/F?*m?I@1kFfB$2giq=Am0q9.Fsb_AOTU.go`iXaA3?SjGks1th>P\\:!\\1","(kd8EVZaLFEQ=";"4pTkNs=*]GFMQ","4b).C","(ROdN/MNYcg==";"4F/mep#1";"4b+l]DhFiHN\'o\'Gp9::AIGlf#brs-\"GTmqYr]3X+<ONNg\\$ZL8f<qO:`s^7>7sY]qO7?G64HpaFa0J:2f-$j_^)\\pLT9O0+dO&.\"M8%F\"a4LVsGC2F\\`XI5\"f9R`MJ","4Co27:oZ\"","4ZQP-9";"4td:\'5.]","(RrMCv0tF5g==";"4k]_&eR/dmY","4LK<A_IFD","4JZq4d,9";"(tsIqU+J9ted=","(vcmkG7DelgViEQV=";"(69qjng==";"4P*7[$UB\"Du[.G*4CiN=^ZIU<t$&VK<S,";"4tM(h:C.4MAX._OP3&SA;Wu4Fa";"4q/(FtOr";"(9GFB4/tF65nBQg==";"(9zK3ETXDcSo5lAT=";"4]+g1","4heON6trR1lG55k/p87ej&V-)X-dYKWB<b`rnOE8=TV_L-9GqnHibS;-6Y]F\'g7]&LoqM2A1LCY/5^4lM_u?kG5@NT<Tf)\'rU*3N;^tM2)RRoND:+FZS@RGd)$FSBDU1>b9TVDnE*%_N6Mfoa5]$NN\"U7LE)#2\\l:.tVo=K=)f2Otk1cWG\'r]WbY%Z`(TpJ@s/$=P8sC&`U!*n0.cIP&p+!;`Vg1nKH2JV],i;T?b@H*<.O!#Ul>\\B\'e*&%-XtLj]#;";"(E6zz";"(pqC7p9TtB+H=","(PuSIvdaO","4F8UTG1o","4Ia=VV317IgWt*i!";"4j8+QJ7m","(lg==";"4p%";"(Eg29N4H9+lW=","49T)6$`>","4(M(is+l7)","(CyvslUJz7g==","4Z!4L","4`-Ql";"(RaEHPwhdvP==";"(4DcUyxz+MVNH";"4hQ%k=V9?E)";"(0GLu";"(vdHJug==","(GFQmzqne7GZ24gj3n2FlDtVqOeIFNdCAGk+XwoMDjyfo5KMHE+KZ5mg=","(VXKTW36B7P==";"4BcU$f*l]RkGd";"(Ncbu8Ahb";"4;F1`4`$WpY7ZUp4";"(yYsI7VjnPzJ20izaSFP2","4Gc=GdIf";"(iE2Y";"4S3].d";"4>`\'?cN.p^`@P<46";"(p81i7u==";"(GNoF";"(FmlOhYsK2w+9gg==";"4o9Gp]LK-*Y,X6[?OU","(xeuCiqi=";"(XLZs";"(VmU3Q7Q7iSGITV==";"(THUOiIH=";"(OWNEFgUjDXg=","(1o6/hDXV";"(bJyaFrOxibpQfWKtBNwuD9ik5r1CiFSeG/wxdCx5bJgKmwbu8Obpfit=","(rbP2D6RBPV==","(zWhmOoIzQy2L";"(0MogajH59M3eQzuo5cbi","(RtHRowT=";"(mEJ1g8GKQ3W=";"(7Ji8KWt=","4C/9E9%,cW1=Q>=";"4TO*T4FV";"(YhgCk+u0Kid=";"4Rir:jRI2m\\h:O=1q0?e9uW","4K>2qS\'*";"(uxQbfmH=";"(M1qbVP7z7P3GxqkhKP==";"4rWJ)$XT[@>BRN","(dK6ZPkpyJg==";"(JAK1HDIK","4)^Y\\nk2.=\\sE","(EhE5oV==";"(J6WUailXJH3GiWO7","(5NP=","4P_76";"(E1pViu==","(W7R2IE7MK8qeKSF=";"4Gjk9U\".P8<uD`";"4b7qJ%5$";"4h?j[*A5<n";"4]]6N#Df8";"(lOg0";"4c2<";"(vS8CMP==";"4*#R`@KK";"(ELJOmPbQc7cLRdbv";"(sMgKvfjX";"(7CIW","4nV\"\\t\\pu";"4m-`jRCRZ","(Nh0mTvW=";"(f+G5sfEk","4NhD7o\'T1,";"4b.9sP/*J","(kzczHcAm";"(WFi9SOVzLu==";"4_`Ts+brh`-6SS";"(3PDlQxd=","4Z@p#oCk","(vX/Z","(ztBhmzXuI3zB";"(qXF9xki=","4bJ9h","(G3asJlIvov+n6uzyQAr4qO0fnslHRK1A/ikvLSQqXgwWJ8aQ+f9eMRtJ0b4sb4t6Nd2kU1urxh6Mm5KZkiXDxx8Jio44wgyFKC77eDtnaFEPbaShqM1zOSpvMTU1CIVtPLQ2JcqzGY6N2rEdh4TX1C6BEOUMTcjc46sOPiKYmZST46QUVdMKQOfZqPTEn+SjSaJbkP6MH7YBX6HT5rm+EAV7mmiasyoT8aWWVHhLyYU61/mRrqqMPcxlhD91+RKMmfxJe0PN/XX8738ts+lsyluEBzujyrujnTkEgeOeH6yIiBkVeyUzWhiAXgTyPVqe6uzfpma+LJTJ51Ktt7mLQQkFnWAtF7rXxzqDV64ak8EBMLF3ncUnSAV=","4VQn51dW";"4-#sp","40+OI?l:\\VA";"(UZYjxP==";"(cp/R";"44sf4qQ.sZ>P>2`4ufga=n[W:>`:*c!rNe]\"Qi:sa","(iMmr","(1/ir0yodQpBxjnUstED+vUJ=";"(jKvwUnTQsV==","(5QJUWw/dTl2ewVamIaJRCBQ=","4G*cil0=qS?gs^0G/)fX@qj\\E4dR.Y!X2l)";"(YDDjgLgi","(mpLilP==";"4IU*I1","40@@G&FiN";"4#7\"8^/r";"4\"Kc&TZVOeo\\f";"(GxBnhYkzAPi=","(s44xZJFBDg==","4g7aH-#1","4,/UiiMCs(rrZi2X","4pG54";"(k+mwcRLfDwJIkolP/9bBOkOa/6eI","(OeDF","(2odxoKsOQeT=","(5+lAk0uQ","4,H>::@fYPBaFQ]e","4u2q<ISEfI","4/ZNVN7O6#`";"(Tn7ddg94","(V1Y/YpLEpJQ=";"4X`h;-%]FT\\C.je_cMOXg0V\"e_usT#a4e,J.B]C,(Hh@DuR@pk3hop0t";"4S@qU";"(4yPm","(w3+9HD4uqoJ=";"4/3a?a8K!%[gtMUV(kgR$G70DC;7q<e\"6IAt/dj!=FpN.$IQKg@\\7K\"bC_[Z=[*H=6AI^Bg!8mB@QtaZ=H^TO.@J]MH[h7\'b7j^4_j7m@QcH;U)Ofal([C+iflNb`P,@aL#Kjf+gEqqkLj_;2oB@UacmZn5k$^SR\'lIG?YBfWT^;#N%5\'2U8!Hs#hWri_6I\"e$DuVBf9e35.M9mbc<5`oV7%a:qaYZ?mc\\nPeaj]`um6>!\\O5[1fC+MWKL5DPm.DtLYfFM3FK93jp@?7;n90>.V50GI(:[Y/X";"4n`Q6S$o","4(ZBmdpL0d.?.[ZTDP";"43hm:","4Rd<T","4=K<BG+uX","4$UL5DC@*S&Ui70ZQ>e&6","4A`m$";"4OnG\"mXt","(uS9pOb19CP==","(QUI6VZt=","(MTd7kcwVfeu=","4>X@bV";"(cP==";"459_";"(R1/23hrziV==","(zpl+QQWj4g2K3u==","4iH^iYO@6+;V.?^.QkX=oKeb";"4Dr8ficJN$k\\I`a";"4PEeI:V\\","(xo6z9pTQzCi=","4UcXQBBq3a[6f";"4=tD.","(c4ZmADB+nfp6Ml6qwIl0dtH=";"(CsfxiaJ=","(KI30xhqJ0yfDdqF=";"4IRZ\'2";"4:`dZF`d9Sp","(7VXeENy6","4)bai8*C(,?\\7]FLDU!QS\"CS5:0B^m%$,-+uiq!SD]))N83)GB7OCm!t&^0)-a=pN>8?XSfa_R:5!VI3c<cVLmIL\'**gP$#sP(0rt$?[IeM+44Z&;&91IL]EO4%iqPP<\'=VO>$g*Jm84(3_g6OnA.Y0Z-loCm+U","4Z$Z!QL7$k!*D";"4)/Yn+";"4aL`UBOZSS";"(XIUmsDlEbnP=";"4`Omp6$<";"(d6JBIk4JeTG1TpFeIoAH6FYuoUsC9Udvgt49cCPvSRHKvPwZAXiVK4tiWjTBF2EGUkKMe7XRAKeCu8QWfPp0TB90E0ByJM/hmGt9f1Oc6Ts0HiZ+ip8TqHp6R+glrn4ktjzIgKr+813Ut0W=","46;M5","(sHLoKOZoodituHX8";"(8UEW8tJHeS+IxL4Fyj7DHg==";"(1QYDCtTMsY8ELeskg/4INfEaxz906Gs6PD/giGsYJSC5BCHU87TvhpRNmRZ7wOFW3AJvm0nNOlTYbDtJbV==";"(sZRrcaPf8xiptP==";"4V*HJD","4G]5;%";"4AE\">9Y8BN@^#2p7UXGOGCk";"(4Svd7TEiDuLA7QJG";"4;AJV0+E(\'";"4Wd\"T>.+qpdX@DEmdPNHa>WH`D","(CrhbAU4M","4mjs36U)n#","(6sa2XpkvjDty6q1Mg1eDFg==";"4ms(","4!drq)k6K","(cZnW";"4q@h5-[%";"(K2sxho37TnZ0ICvU21BiEod6","4-\\]i","4crp:VZ1#fC`?T","4PI\'9","(3HfXl6roXbzNpNOv","4%(&as9W","(E/S5Ahd=";"(HJL7Uam=","4H$SfS2$k%@,m","(rG+atb0J","4M.;TUS9h","45TjSr","(3sO80dzLAV==","45Q`D,!F_7$EmGr,oJ!k";"49-WldC\'>:bpN6&8l:\'Of)!5)tYDY60W@";"(6MM8uz2Dr4J=","4Dm>H2PsOY","4!E)#]stlP<","(ZaJ3";"4[U`q`I4?_X!&!k1m.^s";"(vGEXocUfvaL=";"(yTUAsCi=","(61E/2V7iR9W=";"(p1qYoQ5WjExOf8K/VBd=","4E:doeZm";"(j9Z6kaDIcm8zrswe4wV3hWJ=";"(Cm4aCvPqdBAc6h3/zNvBHP==","(1M/s4wH=","(XWv8Lvd=","(PZmO";"4/8a-=BY","4#)*?";"4(`F2\"(GYJ@";"(+OVX+X0YypGK","4`rJ[%g\"";"4=3Lq","4$)gkP]&dGc\'>*OD`l2i\"","4a&\'k8Ba:","(xB6y3DvjRnqA1iWkIctkJP==";"(x4W=";"(UHKTOGmW/PQB6V==","4#b(<t+*i9","(4L9BYxGUffW=";"4??8OX","(76eN8n3RWd1hCUlk";"4rYG*O";"(iAlINMT=","4FW(IpV\\","4Pou)G$iMsY";"(QU+MemEReNxBagjDlj4GKqeK/ijjEGcmTqTIKfkanVnU6eNy+rbJ8OSMvh2hkxdzwNCkrXahXTIWGFDcLAESOoa6YvPKfVoVTpseW3UL3y2ilUHP0jiXhBjdHDaM/RlIOzFu4AVP9VTRfYx2Gu6qKaOevHk1Uu0Mfi9EwlI2tEVHRuk5CUkNKL2mFtK2L7vOolAuAdfr7rzUw2z90HyA6dX3jBTQcW7bZNhmSb7OVX513+1bVx+GKvhxVZ8/h+X8aU/otEIJTrw+NOwYJnF/eKDHmDE8cW2jdBJ=","4##u-?#*";"4,s`OF5u/","4[k5QmRd_;EW@";"(KZRFZbRQ","4\'Ta:RG\'0\\";"(jGp72nCn";"(5vttEV==";"4dh98K\\Z","4/R5f>V\\";"4F7K6","(fMVLL/Fjai6eBuaFKz4gqV8tAIN3slMu8g==","4Fr_\\/gsXmmn5bC*)`$Bm70\'$kt;fC\\S)4*lG(bI3.b]n/+-b*RQF(7U\"[D7%&q3>fsfmSH`.dD`gd)H$4s!5_S69fk5u<?`_=*4c)k4*Zh`lBQDXDqC@PhZO$Ttqq9F\'f@N!u+`S.GXE`?g[CuA_*H&1";"4cQAB<J[o\"EmV8!c4a8>!4WZ])Y6@O._sF$ea*E`1NLT+lP#QD","(FraINu==";"(+XbnKNtbxnAp","(dI99mDUcamj6BxjS3EqymnMjVONIEvtVUOB675kl1W0Vj0k0Rmoll5MdjoaTi6FXK3Y+rRIYF5eirfiKe3wvezGXtLNt7jH/2gDpLbBefkl4HagC5oYo1OsVPJt8kp+GoWAV9GShfjaqYYA3v65gR2UAt+lVFOhFm0AsEk1J5nzgFqyjl526Lf0CadXQ/iky/rblA1JCOCktp7+pm4pq/MjGswZy0Uis48WPp9mPz2dtbAqu5utfqy1XyhosQSDbIRaTIwidrWwju3/aLUY1oXs5BBpcPExbocJYgTLyf6x4Cp9nRdqmPjuY4wzfLzJBswisSeEuJxdpxJeL/pXNBtBKMnSDVTWJrdqpDE8745CkBpEfebmQnSayDwyPCnGF7ToqSIttTlPI7VbV1xtRJe4NucA41o5TaFSctJ/cm3Me0osibfhLAcu8051AUnfPV3qp2NPNOPlEZ5bdq3fV/ITsOTcLgZnBDfQ1B4Iv8EYpid0s","(Ip4Zqg==","(Z4I1CP5k","(u8c9OFzoBi4UdcS=";"(fEdQKUL=";"4nQ(<]9=Kon[Xb";"(BsvCPeJ=";"4`!D!kGfo","4]B+T$SQH$7+X";"4YUVA]M`4+","(tYXsosWestt=";"4]`";"(C1wnsprvKMj5+Bt=";"47k0Eg3c";"(7Rsw4nymDumEwP==";"(gRGq";"(fYmlwg==";"(coVFju==";"4#mEB8r29";"(rz5uSiDDZNMs+4iW";"(c8+lwDd=";"4&,0YRRa";"4!j!tM";"(BmrCDXXJcwhg";"(3bdC3s34s/pul7Cctt16D++9BP0SRzXy7v50A5JyKLwI92UJKB/kUWoytI3UyVZ/koY9gADjzXT=";"42bUa*SRQedc*(";"4spjq$m(X","(pfwaWUzechL=";"4nk";"(/pNUMkty+lJ=";"4:j+Eq\\U","41@leVWMF";"(RzL3jL62JrdpWjeeRj4Kpkm=","(vMm1kbvjDg==","41-eWrrL89\\a2$","4L.B4_","(0/G1aV==";"4XcaRa<TI%+q%A","43j@L?!d`W5ap6q:<S*H@","(nQJJOcQVhog=","(jAMQfohU6FH=";"4VK_bc=^gLD$a#^";"(3kHLau==";"(JDLly1FHy+d=","(wlv/Dn0jCqJ=","46:VWNbr3/","4G:iL","4j`JF2!+/HJPV/U4QU##nR+[H)7d=4:qH#Blr(JII.&B9t>29ur0XRVSuVJak_4hT`5V<LM!?1sfZ_,W>jEG17#lT?<DaBb6jTXu#OAgq8=m7SAm17,.aqs&>-pSWMnl<?6B#\\t7SG%uJJB%aaC(7Wb7:flp`q4IYor)h@M>@bW@2h=JR.i;0","4U9:7/h2o9j","4V[?sFPu6@oYQ","4`B1A","4=R+-a*Kj";"(PlK1ZxYXuJ4HrTZZhoE/","4kC//MTg#$$","4Gkb/`+KPIem]:";"(sq3dH8aHoN5Zsf3v55m=";"(FGMzZoViLu==","(gg==";"(Wg8I1lS=";"4]5WNF3R[";"4M?%=(mH$)@Q&s2";"42%SkRBe;MDR@<IVr\'h*\"u@:I4_E$","(hb8QcqV=";"4g]J]JcB2;D";"(nHvQ81BN";"42gW[u,S";"4O5\\l;A!\\m6k^r","(uaykP69vzzJWf2I/BP==";"(lFu=","(Dxdx4FabNE+1","4/q_gT\\G\"","47:1bhY/8NYU;cbcI5&gp","(WHQJd4/SUnQ=","4/IT-\'SZ";"4K[:sh%6MAMX/,]<iY","4_7!%c[],","(aueyGe+zkoJ=","4?98,$q>I3L","4<oD\'a7.W29","43J&]","4o5qE=^4jQMs-b;7:rTgT=*446Qoo","(drdVm5mSvO+cjg6syr+OKu==","(IEeyk83fQeeIXPLzqDH2mIeu","(7gwOo0R98XRhNaszMTo8uLXbBj5uSfNW03vAJhU+Vl/hV+4kQsMx69cV93Xhs0E6qT0ZS70l2ts7hUCmw1rRQFwbAIX2YGdvT3yJkLLksiK5gOcdkVUprPKzVW3Z5V0m7BSGXbK5aD0KLdRkyltTMCXIsMaWrABL/JjOjq9jfSMkR/LF5cfF3exQ3EiAmRG6PBpOCC19dWzMC+nVr9svEIyGqixe/Dlfs1km5jxEagSwJPGzfrgBuR+Uz4HljjHI92jmxz1nay9McTaUgww3QIhJMNkz+JtGrj6KJBhyo6sCFgcgfz2/akG3YicZHlOGnq/bkSAfBxQbhFEP2yRLmnu2H9bkn5OrJgfnARk5PiDIfEIOiV==","(EK4gmnV=","4[!Fg","47.W<\"4iE1q40Y-h","(jV==";"4ps4126,312","4#ek#@]f[ffACDaW82>&P91g+WW/+j?q5\"[";"(PV==";"43D<YY(^]","(iQ55rzXeZGVb2P==","(T6WiK+BK0CX3haO9BuJ=","4kZi5DQC8lRA<t\\cE-+@3g\"H","(Bp1rEbv1n4g=","(kNZXCQYDFP==";"(y5LOmCG2fvltCxyJK4CwWwh0YpT=";"44If&","4a.O,","(2FF=";"(ihqcOfd=","(orlc2mS=","(iAmITNlRi0iDdzKGr0z/wV==";"4\'HoW`FN","(yqau","4r,#t`1RG";"4BT.C,&B%";"4q8N?LukZ];#PtBc:N";"(tkSAWsg=","(K5Vs3iurqF81JFr6sP==","4IGd","4[a.Ij=l#d<";"4$gAR%S+M","(WMQCK/t91g==","4;nhDK_1\"cDg8I","4U*T/1X$8bSqE","4*b:\\/Qa#M:gHuXdS:AN6N-0DL02t\\H*Lb\'h?F6/L8gMR!/es","43pFE","4T%GSi179]$2[.u6cg4.olDQ`i","(W80PXdkI";"4FN4Dc%Qg","(Gl8SjfVspES=";"(JILmL5T5aV==","4q!`5","(XNKzZJ3YZr5CotP=";"4IKC&Ac7","4;).sWa6-(%:bA92";"4*\'u>I:N";"43DGn\\kb&EX6Xse.";"4\"0\\H-HV","4kmB%Bu)qV@","4o1NE";"4=&#X(5\'ZGroh1<g;W4Q9";"(hZEZXBlIrVbvZNWkSP==";"43V;Q]TOi4A","4[TXXSuW";"4P0o<mZ9","4?D7rc),@0]JU_I_nk";"4Rd@i=)$";"(IIHmhFHb","4A&?6Jua2$";"(NGAjqNsaOnFeuzaFUu==";"(SH6i5/MtlJW=","4/(UM6=CHD";"4S(mb`";"4Zf6k";"4RB?u]<(1\'T:M";"(WMNs2toj1g==";"(Ff8VhDiwqxi=","4g!SKZPoPNdMFmoW$0>UJ";"4#$$`X","4P0II";"41&^EQVO3AdV4Qg?=5-J\'\'LDU\"5$XF.%3YM3Hd79,Q&2nT)lNBHa1Cj-3R\\a>^>=Hfbq8<Cdt/4Z.\"@5AOJEV\'D^CQ9p:H:ZV-\\llbPVY#X`H12=>j`!8K_-g<FI\\!So-qS5;T*K3-2\'GI*:s2KF_O(QNltQ\\>C\\*Et/i-d3`/Q3]in7d7Anm6\"o(V+_@[ONCO7NplV=[N@MebM*7NQl/=UHqX@docmV>q?bZ!oS78H$Kg)mT^&9?f(@`r3BOC8Xsd5^fdtP\'","4G)=rQ","(7/1z";"(wre1LgF=","4oeNuJg*,+3";"4b3nhX_H\\gM";"(ME+Iwqsv1V==","(MV==","(agx9cXg=","4P*5U;l;8","(PlczG8t8AyzCUeB4f/hAard=","4\"0L#?WcI","(1JbCDUC15Hu=","(vOlSzRDqwu/Hh9MVprgFh3u297kN","4/O1c\"60cU)MM[i3";"(LeQSuq9OJoW2","4<!s&a\'\\:";"4t<5___apqcA-O\\a^X","(rq0ZX3L=","4jG$jl%E?3P\\a`\'#";"4K7Bd]Q7``";"(UQ1jzNGNVg7Rv1W=";"(8EmHl+MDlxA+vwV=","(cHjisYmxKEFwPV==","40$K@N@W?q2P,";"4;Z3AN;X94Wh^Xdj_b";"(SUlL5qcri1KMnt0YnSxK";"(N6+SXnQnxJaunUVeIRcI3FVFIfW0moNvoJziCBkFvg==";"(MypDGUkd6A0p","4oi,lt,m";"4[\'5Q!MnnOZ@P","(m/LjeOg=","(7u==","(omCk18L=","4d0f#\"<Hc","4:3Y>q,.VmU8js","(IwZXz46ProT=","4p8p#kR6YaErOU";"(2CtA49XR+tAlUAu=";"4Cod5DB*D^on#k=Mu?,V<J\\R-^]dZ]`Iq-WU]?idmBJ4Y9E@9$(";"(0x5pMVW=";"4mGKi";"(D8LKdJUmmxM9MVg+IiTXNFg=";"48CrJ","4J!\\@J*Vd";"4H1U)V?Q6S/c2f";"4gCg/uTr","(gqx1OaFAexYXXYpZLXkbN7iQVJPrPskCfNCSYUYH1WwQkXEYgPlSUdH64HWImG3wPuq5TDKk7htSAXFll1Ajk/DdnGP5Qri5gVZdhdjPkRlnSrA91fe1GvQKnjaqxwtegg6vJ53XOJ4SvidhIzMzJQxPV3pgw7gtDkLH4KH+6o761WGG6DBcU2/neve5wCTf3wY+j0x706mfPKzWgNiEEzB3vck8qj9eyap6eGCY+o8dXvBcJaQVKl6SL10vp+CIBQ5p17/KiyUfbNXEfOr6kzQGpQXmK8lloM2OA4qEy/vD+Y9+rVTV64FslBxVuvZkqdptIG0p1kQ=","4gr4fC";"(uzzq";"(kTRz7tF=";"4gVi/HIQ+","4C-\'r4B2X49?#/";"(nTMBRnZzaOdvqHF=";"(ZsgTI3Fu","(Pfo+K6t=","(hecJpv2563skvtAPk3P=","(BsKKrM7w46zdfWSq0g==","(ticrDngPqhY3qdYPZYu=","(mg==";"4#@&?fcJHo37!oRf0<L@toR4i>ARoR!=M>[[CsESCSU","(nGLQ";"4ZJA;*0tS)=DrUEeRl7^p%c","(Ku1d","(KWZjl8xrFBj/4y/qIeRtunuwpxs+LYhjFPRffcOeYu==","4\"UU7*)Y*?","4RPuR$*\"]9j\"V8P";"(+eJPYYV=","(FCrPDDyB3rdouZuP1OdVem2uo9vWT6vtXBjphgvxkZqarL5OWzxrst3tCf5NYfTixtcoUJpQ9vcV/45lxmGFk9Nx5zrBN/aM1WxsE91qO8KBqb/yJ84qHxgp7POZpJlMDL3nYxS9dkaA6yBGA3tdd+1s3YvXGzaI9Bia79zQ2JbDIgRn54i809Nu+sgMWqNpL8jmUz44OtEEzqTWH0cArkNaNW0Mbs/dOofhBCr8AITcJplrHhAHTUIsugkuACdyW5fqD6aaX2DoMrS/FHvWE69EWzDI3bDjRZ8EUbF8PR74m5koIHSFYKHBhgw7wABWo6NTbskZdKPly5Ldmcy8k/eetxCT";"49h\'Yb#=iZuAO)K";"(rGvvtxiKZpQrCmRQ","4O.sMP";"(pLc7";"(1fzq8Gi=";"(qpyMdckorV==";"49gg\"q<Hf","(7JHypepEc4aNm1Bp+t0J+z7beWWAyV==","4.^5G\'p%";"4rE\\]XZ[X","(gNG5XF0DLuu=";"4+2J[)DD(P1ER#cH7M\"1FlN","4jS-Q\\YuJf","4OEq\\NlfLj>bVijpg=sEDo7cXIEZe?","(5f4J8zoZcXJ=";"(RRjD0xvzK5XPKHex0CRkO9bHGRio";"4P/SQ#*G!,","(xiGgoFJGOhp6EzolpG+EbKfWf5Pc";"(iLpGD7EJnZaR";"4;fo+^iD31tku^E;(mAR+.\"5OP#\\KbcDmjE5/OL:O5&IsKpD_58c`j0G;.sg`Y)3#+<q)86M\'_TW/;F;aig#jf&N\\i#!@gn#a/+F07Df\">9&aL%Njh@P.Q\'P?X!a@K8?\\@D[;crnd4I-CHDG?XqL:S>_N*)Sq4JI?rBSodG-1K3\\\\<t]t;m5K]>PN(FX!fXlH&03>^&!n`>(Y`Z:W`j[[*JAsh`elXJP3X<k=bHK?BZ5Z[s^L7b%3Wkin55\"a]U.p9gP8,G7RU#s4]M,;J)k`h5;.[o,;H#ds9OP,=b%`/ER,U>UrrdcbIoB0R\"%2\\pr(`p#_!95mum?@E,[QjN#&7L`Zi)#m39l84+E4A-i,m.<BF*25)o*?u<RYgf(OKL>`eFg&=io=>A_","(pJLCLAi=";"(0PJB";"(GekQp3uKC5Q=";"42F*b";"4\"3\\?uV+iX:J]BYG78uAtZs5kVtC[htRa","(5F/KAlAqMYfg/pbvM/m=";"4RC<(PGJbKD^8?0I";"4m:?nB1i/0N=tQ46S+a","4YJ5E?","4+L9MWFo@o\"^MAi,;hj8";"(pCwAiL7gf2xG6g4bY3u/0Kzq6Deak4DM97MMAYId34oPQZ5UO/Fzuz/yUY6DU/mL";"(ktSn+V==","43U,e/";"4Gp(,%I!5JcE1hED";"(1B++z7Q/+P==","(KlvmEhkHVni=";"(a6YALX0Wx8nCpLLxyPMDLbXJ";"(k6dW","(2U5mSyP9yEmPR1BFug==";"(QE55ZeOb";"(mtrU1xxViX2++vm=","(tsLPyJy3pRV=";"4$<9`e%2q","(HsRD9Mqf";"4EH^AlV<)Ai";"(O8j9BP0L","(+FJ=","(crsd1hq5";"(v3U+LFfA6vrZb1U/";"(M93BpFi=","(IQ9lzi7sohJ=";"(+xv+sRg=";"(oUFTLPUa+abSHRFC3g==","(VcGn4eg=";"4p`CEh","(lkrJpjLEQP==","(/d4oa4Sa3Y6vgjwTmP==","(5oMODHHv";"(M4d3m2i=","(5H16","46u5=u@Q.lHbG**sKD4sq\\F@i80ITKE)$","4sVd+pq?V#/7CEQ\',/&DM3o","(XOeXYmCAYHpG","4!#GUUb-=\'%N<1=/RW$O1NQOZB_?THmsk","43`\"7C9kX1+","4mHaB\\_gfdW";"4n\'dN1HV7XPM`";"48iNte4f?@a[L)<$MsMJE7m","(GdR+WFEj3g==","4\"&_ofrfYJNKhn","4#fau=^N4n";"(c8f1uFgReP==","(vfe/E+1s2Gi=";"(W4FdEV==";"4Fg%JA>W","42t_5*_CSWl9W1*Jr^I","4;hQ-cYF40%";"4R\"\\7V5ID()ZZ^`","(Hs5jqxbD";"4n^JEITU[+t@mNd";"(J9a274d=";"(e5EuwmH=","46uYEH$O9=Y%<";"(rjqGCvd=","(MHo1KTdobP==";"41-R9Dn2P4c","4>,N5jjb","4-?NoP*]X7";"4u5S+C^d1@k","(HCsdmkZUoxPpwQmeEhL=";"(RaK6tCqCTLF=";"(oNfJ","(5OWztjab/uXL/Bzq+g==","44aC:ua1FcsM<]","4\'gj\"3;*";"4\\!g)oDP","4NaP/bR*","(4RUdTT9E/7U1YzAz";"4l/AYI-a";"(fnn43g==";"4$pX&kEUKQHO\'q%dNP[qQ7d","(E5d+5pRmidjP";"4E^13ZGeV";"4/_i*Yg+R(T=Ta._KSg[/VX,f[NK%K%K#\"4tNU1C.(=]of\\i\\N.%1E=(V6\',N@X2ed3o","(CGoT4o9xzGdEkXjl","4gj:j)<JfN","(zDU31J4sKTgDwQuJBP0YREuwN2Hcuu==";"(xREmzq9dqDAeQV==";"(AER0x3Q=";"(aC/6MlkIaV==";"43.Z76hZn)","4.Y\'";"4\"DW)\\","4`)=_Z84","4]TJ\\2&h4>l]p?#";"4qT\'lI";"4o(p*+l.AL","4FKVXn7m";"4c:[]g$0Kjsr^6HE_c"}local function q5(J)return B5[J-327715495%(-359869+(-986497+11275820))]end for J,D in ipairs({{522603+(-673699-(-151097)),560528+-558563};{-1023534+1023535,(-234289+((-865839+940743)-(-99100)))-(-62097)},{1583560227%12979987;772430+-770465}})do while D[538771441%4489762]<D[((-92755+543339)+-837111)-(-386529)]do B5[D[56630+-56629]],B5[D[93140367%433211]],D[2755099498%12580363],D[792209+-792207]=B5[D[(160751+-623166)-(-462417)]],B5[D[-252087-(-252088)]],D[-1013796-(-1013797)]+334982209%2768448,D[-568193-(-568195)]-((-682155-284213326%10514780)+(168727-(-827695)))end end do local J={E=-1012633+1012672,j=3337731242%13140674,Q=1371590560%11429921,Y=750464335%3166516,m=-96807+96843,["5"]=909509417%3723773+(-403016+-505784),H=1849378%369870,O=1629897713%9367228,["3"]=948912-948861,D=894279605%(11405343-884407),e=-269597+269615;p=(-43970+-726822)-(-992566+221752),A=444681+-444672;a=-750225+750251;["9"]=1120167702%4978523,h=213799+((-1013527-(693126+-693460))-(-1192936-(-393488)));o=1377239090%9837422,["/"]=924950775%12499334;n=82904597%4605808;F=566511128%6026714,w=916175+-916168;Z=(-926638+75773020)%1592475,["8"]=-238958+238972;v=(932270+-412719)-519534,["2"]=-804547-((469657-2264573569%(3007048025%(991643+16496084)))-652972),u=(224032+(-569310+-145680))+490958,x=-155951+155957,V=182775124%(534725+7773233),["+"]=(-806974-98289)-(-905265);G=(30464712-266790)%(2859929113%15211134);I=816650-816635;r=-810677+3310625443%16973409,d=563127-563083;P=56292+-56260,z=-327705+327752;b=9823-9762;M=445659203%13107622;g=-510402-(-510418),C=1227682116%10769141,T=-719309+719365;["1"]=(24450310455%120519673)%15048070;["7"]=44565321%243526,["0"]=638039154%5104313;R=281782-281761;S=460269+((-691841+(1421960-741682))+-448682);J=396142092%14147930;U=(367197168-982368)%3329225,W=1807743386%7725399,f=-28788-(-28825),s=-983161-(-983199),N=-596483+596514;["6"]=811453562%3688425;X=586131-3339253380%14329044,K=-1031012+1031070,l=1168969920%7589113+-246483;k=(197058+-240123)+43088,["4"]=3011802779%14071911+(88760-502555),c=442718+(-1420689-(-977972)),B=(1360146-875491)-484642,L=-765826-(-765830);y=635569-(391400-(334959-(1330445-(1419970-668620))));q=600204-600179;i=(-237823+-616412)+854295,t=162841-162833}local D=string.char local l=string.sub local p=type local W=string.len local O={d=1204415118%11470620,["<"]=-575755+575794,["7"]=(-68897-(-36377))-(-32541),P=-18704-(-18730);C=-590238-(-590317),Q=((-183099-(-846888))-385893)-277888;e=((981164-1042445)-(-421375))-360011;["\""]=212848257%2217169,_=-822566+822625,["4"]=(-579063+734129)+-155018;s=70901267%((8738527-(-553423))-(-836795)),["%"]=-491492-(-60318+-431215);a=67499-67475;q=(((939389+-1466896)-(-1609801-((935348+-291554)+-1529167)))-(-567116))+(638217+-1402193),["2"]=718581-718511,[":"]=519688152%4945719-373475804%(15732781-187441);["0"]=723292-723273,l=342646+-342642,G=(903654+665510079)%8227330,R=2596334800%12363499;["!"]=(429556+2683027412)%14663699,Y=-535194-(-535254);c=-732093-((-901874+2272262108%13282240)+-829298);["."]=((((-392447+1294626)-(-166013+543740))+-537377)-661181)+674113;g=299853+-299837,["\'"]=464230+(366112-1487213763%9843599);[">"]=(726147869-(-450592))%5632546,W=-86369-(19810-106233),["]"]=(-1350958-(-903706))-(-447258);["-"]=505304+-505303;["["]=((92484071676872%491936615533-(-756120))%1999753099)%11962765,Z=-899321+899351,o=2377470402%12382658;m=(487700860-751963)%(2605928-(-84397)),["+"]=-217206+217280,["`"]=-842761-(-842797),r=-130383-(-130412);X=-117777-(-117797);t=-537196+537271;f=399862-399778,[","]=-976790-(-976847);["9"]=-92248+(1635393964-((853669-945690)+(((583410-411632)+812111)+-1210194)))%7825933;O=39481451%(913599+-514797),B=-773253-(-773287);["#"]=(1104915-345567)-2140410644%8490680,n=(1028837+-668816)+(343682-703678);T=584853919%11935793,J=-1016977+((1874707460-903295)-(-432249+1112717))%9853193,["3"]=-432642+432719,["@"]=(558007+425230)-983156;V=67459-67390,["6"]=30932723%2577721;["\\"]=(74680741082%933589809)%13634502,i=535857+-535814;["/"]=384196+(-169305+(((42279337576%1208458441)%(14373929-357800)+-987343)+4135173213%17085869)),k=1050089765%8750748;U=920300056%(5022827321%22899672);["$"]=(428840+-743096)-(-314270),u=(25306765-845152)%679489;["^"]=33886320%2606635;["8"]=4240908002%16762482,["*"]=(-627978+1448321)+-820265,E=742820948%(11698600-774763),["="]=(1741377-697512)+(-364293+-679517);["&"]=559012-558939,[")"]=155022-154991,K=26845+-26845,L=1527799972%7106046,N=(327730210929%1630509294-(-965449))%13691744;F=44306785%7384456;M=425312+-425297,["1"]=226556+-226533;p=681693-681626;I=1696719404%(8768838-(-68242));["("]=156869-156857;S=-52077-(-52094),A=-364444+364490,[";"]=-703748-(-703785),H=349830+((-157394+-695798)-(-503420));D=1357113639%(322585+2845168162%14933751),["5"]=1092987726%6038606;h=((690237957267-(-377957))%3123264055)%14787882,b=-140788+140826;j=(341823-(-135059))+-476814,["?"]=194043+(838407+-1032403)}local a=math.floor local k=B5 local P=table.concat local C=table.insert for z=-879040+879041,#k,-106969+106970 do local A=k[z]if p(A)=="string"then local p=l(A,881252111%5577545,2561587337%(11562957-279315275%(805213-(-369957))))if p=="("then A=l(A,-439783+439785)local p=W(A)local O={}local V=708091+(-1293330-(-585240))local N=143210334%1256231 local h=225263045%3362135 while V<=p do local W=l(A,V,V)local k=J[W]if k then N=N+k*((669948840%11355064)^(((-40794+40797)-h)))h=h+2076429741%13483310 if h==166444339%11096289 then h=101934-101934 local J=a(N/((918236+-1628146)-(775629+-1551075)))local l=a((N%(209626355%16120063))/(-394383-((-348994-621122)-(-575477))))local p=N%(2252490132%(205877+12170441))C(O,D(J,l,p))N=1005454+-1005454 end elseif W=="="then C(O,D(a(N/((758085-853515)-(-160966)))))if V>=p or l(A,V+2817470826%16671425,V+(-291877-(-291878)))~="="then C(O,D(a((N%(-81045-(-146581)))/(-1007543+((538188-557074)-(-1026685))))))end break end V=V+(75384-75383)end k[z]=P(O)elseif p=="4"then A=l(A,-440370-(-440372))local J=W(A)local p={}local V=406424-406423 while V<=J do local W=(J-V)+(-606317-(-606318))local k=W>=(((1855938-999309)+(-2058948-(-1017334)))+-761681)-(167310+-1113981)and 1105241765%11512935 or W local P=83410208%372367 local z=k>164115+-164114 for J=-146593+146593,(390415544182%1619992032)%((8630645-28630)-634249),38307997%(1925774-861663)do local D if J<k then local p=l(A,V+J,V+J)D=O[p]if not D then z=false break end else D=((38103137760%(-583576+222185025))%1136868-(-677548))+(-941123+157390)end P=P*(-927502+927587)+D end if z then local J=a(P/(2101981711%17233095))%(-580322-(-580578))local l=a(P/(1550787352%(11269189-720061)))%(2423908284%14779927)local W=a(P/(-597848-(-598104)))%((((562307+-1075336)+979477346)%7358892-924604)-(-693179))local O=P%(151286-151030)if k==220192-220187 then C(p,D(J,l,W,O))elseif k==(2108151036-(-835288))%15064188 then C(p,D(J,l,W))elseif k==-111489-(-111492)then C(p,D(J,l))elseif k==(305253688%4297982-175050)+78086 then C(p,D(J))end end V=V+k end k[z]=P(p)end end end end local n5,w5 do local J=142065-142065 local D=math[q5(499660843%4946704)]local l=string[q5(-986539-(-1031436))]local p=math[q5(((198102-(-213415))-(272432+(222595+(-892033-(172117-627563)))))+-307792)]local W={}local O=table[q5(-263301+308551)]local a=-271009+271011 local k={}for J=526742-526741,2581972624%12121936,372138191%2355305 do k[J]=J end repeat local J=p(294720-294719,#k)local D=O(k,J)W[D]=l(D-(115922+-115921))until#k==-982968+982968 local P={}local function C()if#P==910316725%10453799-836212 then J=((J*(178325+-178144)+((-440818+1198531)+31805039970446)))%(35184371236495-(634174+-1486511))repeat a=(a*((880321+1033404731)%10662731))%(163176530%(4128195-(-55812)))until a~=(-265121-508772)+773894 local l=a%(-546663-(-546695))local p=(-821688+6866209)%(619910+-460844)-((a-l))/(998387+-998355)local W=(D(J/(137303831%551421)^p)%(305803481736%(4306342580-(244554+-1166466))))/((975661+-1047069)-(-16430+-54980))^l local O=D((W%(1824277006%13513163))*(4295831102-863806))+D(W)local k=O%(-369735-(-435271))local C=((O-k))/(2237739117%(14844583-(-803484)))P={k%(943008648%4860868);((k-k%(2879805184%15823104)))/(-918571+918827);C%(740791426%4572785);((C-C%(-870028-(-870284))))/(564719320%3036124)}end local l=#P local p=P[l]P[l]=nil return p end local z={}w5=setmetatable({},{[q5(-932460-(-977174))]=z;[q5((269147+3778217045%86151293)%1395030)]=nil})function n5(D,l)local p=z if(p[l])then return l else P={}local O=W J=l%(35184371619641-(-469191))a=l%(613698-613443)+365457152%((-442112+64042)+5250832)local k=#D p[l]=q5(654718-610268)local z=(-81573-(-914006))+-832222 local A=q5(-831582-(-876032))for J=-854964+854965,k,-454006+((2116600-627691)-1034902)do z=(((string[q5(-860798-(27447+-932136))](D,J)+C())+z))%(-614166-(-614422))A=A..O[z+(729241+-729240)]end p[l]=A end return l end end local J=require(w5[n5(q5(-84731-(-129582)),29087813816091-(-339002))])local D={}local function l(l,p,W,O)O=O or 728208949%7746901 local a=((((l*(911685+-911429)+p))*(-898995-(-899251))+W))*((325464+566475)+(443385+(-684929+-650139)))+O local k=D[a]if k==nil then k=J[w5[n5(q5(634079+-590433),1294179195191-(-240062))]](l,p,W,O)D[a]=k end return k end local p=require(w5[n5(q5(358583-313151),20474588291082-(-572547))])local W=require(w5[n5(q5(64527382%1053745+-204867),18518414571830-547107)])local O=require(w5[n5(q5(1241545151%5349953+(-61257-250771)),696903+16133256684557)])local a=require(w5[n5(q5(576840+-532732),-770819+10885713367179)])local k=require(w5[n5(q5(-411735-((163684+-164714)+-454511)),17036773044540-(-717072))])local P={[w5[n5(q5(-1031854+1076177),419839+16978539089438)]]=w5[n5(q5((-856004+(2412666-(-35054-(-772361))))+-775114),((29026170490543-55390)-(-1023572))-1020572)],[w5[n5(q5(178625572%2515214),975504+8347716896932)]]=w5[n5(q5(-834385-(-793979+-85500)),34127253296689-(-346878))]}local C=require(w5[n5(q5(2171405175%12063112),4535494439197-(-551083))])local z=require(w5[n5(q5(757818-713443),11604212034883-652548)])local A=require(w5[n5(q5(2111320731%10503857),-453645+21061064918508)])local V={}local N=W[w5[n5(q5(40109-(-3759)),255492+26038807195101)]][w5[n5(q5(-166259+210719),-248152+2572374149110)]][w5[n5(q5(914522312%(-522940+12098613)),1547540482192-(52822+-1095208))]]local h={w5[n5(q5(294439640%5075775),32929274133739-((-192423+659724)+((-791522+-1109710)-(-715509))))],w5[n5(q5(498135286%2707020),(28795908479371-(-938466))-(1601514-477915285%5300105))];w5[n5(q5(517395+-472797),29990625700487-942531)],w5[n5(q5((((-1020007+234153541)%(10710427-(-933015))-670595)-(-314900))-(-136335)),(31317207917738-108966)-(-72042))];w5[n5(q5(957298-913609),-129702+13468549002916)],w5[n5(q5(882173-838136),((925288-907041)+499126)+34247907579166)],w5[n5(q5(1074766-1029425),865978425641-(-911520))],w5[n5(q5(-352903+398180),-91918+(28643531397337-(-579637)))],w5[n5(q5(408117503%1961890),22248601620386-963372)]}local f={W[w5[n5(q5(-695025-(-739967)),(-213287-66882)+11716214689631)]][w5[n5(q5(-608432+652341),455362+19170816993071)]],W[w5[n5(q5(604542+-560425),-598799+((-27927+790968)+(34900220380034-363690)))]][w5[n5(q5((1019856+-1376922)+401861),8.2603160887833e+14%22325178631924)]],W[w5[n5(q5(1879061956%15790056),674171+3627185317316)]][w5[n5(q5(2359064099%15121915),8152391805141-(-240918))]],W[w5[n5(q5(1018067+-972819),(22117425649629-1041825)-964040)]][w5[n5(q5((915106377%(2996431933%50138778))%(549975162%21715408)),33135431222713-890358)]],W[w5[n5(q5((-597335-281154)+923503),6106848918462-129889)]][w5[n5(q5(2364230846%9729164),23742528461747%2638059127414)]];W[w5[n5(q5(1359962421%6903136),314866+15221664671144)]][w5[n5(q5(-661608-(-705538)),593022+21570551419958)]],W[w5[n5(q5(-338335+383685),8814580187101-478941)]][w5[n5(q5(652174+-608380),285230+(21893592861368-(-181970+-353059)))]],W[w5[n5(q5(664193-619822),19025452471838-95853)]][w5[n5(q5(-361781+406984),4425753203973-473542)]],W[w5[n5(q5(((152929118-(-919046))-(-930820))%7736724),12308577308356-(-923461))]][w5[n5(q5(929705587%7558214),78394255411737%(((126631+2623629668)%17143741+(9799280868269-(-298344)))-(159203+-207737)))]]}local x=require(w5[n5(q5((2472019851-250117)%(810539511%24840490)),(77159+(-130867+((-619684+-218023)-(-904301))))+8580862015437)])local F=k[w5[n5(q5(-21183+65941),((-977486+111870179081%(47177+(122924624450%602588239-1005003)))%(1298945328%20738160)+1512038098201)-(-322958))]]({[w5[n5(q5(803672-759286),(12836244240832-502866)-((((700738+-484770)+((-1349758-(-302135))-206431))-((-873655-(-122310-(-473470)))-(-295123)))-188005))]]=true,[w5[n5(q5(260565-216287),-207688+5883729510094)]]=w5[n5(q5(-248569-(-293019)),((-136854+204798)-235792)+15033777422803)],[w5[n5(q5(((448199527%1990149+24936648927)%102637343)%(92765805%(1615526-917988))),-799486+2642798435598)]]=w5[n5(q5(329326790%2152177),3594697433740-765822)];[w5[n5(q5(349838-(366471-62027)),614141+900513789556)]]=w5[n5(q5(538061292%6393093-996387),375979+11352017209469)],[w5[n5(q5(32844+10905),3792997855468-(-398486))]]=a[w5[n5(q5(130854-86553),660922+14533634807676)]];[w5[n5(q5(393061666%2932960),195687+32034161021409)]]=a[w5[n5(q5(-559126-(-604171)),1081012416298-((521701-980776)+203656))]],[w5[n5(q5((366533781973%2235003972-(-698529))%12809126),-86916+(2.3450553642035e+14%(21318685513995-300178)-924264))]]=a[w5[n5(q5(39661-(-4672)),31756034954573-(-671176))]];[w5[n5(q5((-382717+105198638)%2277626),24853990358554-(-439608))]]=w5[n5(q5((612468+3021405618)%11944557),267504+33578829661987)],[w5[n5(q5(-333939+378039),((361866+2861950365124)-(-131954))-1286087549%16700788)]]={{[w5[n5(q5(-628333+(948637-275221)),-260268+22163994614028)]]=w5[n5(q5(790833+-745896),793411+(4551400599499-(-709740)))],[w5[n5(q5((20050+120328)+(-1011009-(-914395))),5619392891981-(-951284))]]=w5[n5(q5(8381330%((179335457-930536)%1269740)),829975838257-(-975291))]},{[w5[n5(q5(531136568%((41562+-761620)+4540861)),-18009+13924922238570)]]=w5[n5(q5(((-398768-82300)+((639994+-637327)+362565360))%(6103547-(-858793))),18661170654037-(-442504+-37221))];[w5[n5(q5(2567633081%(-483073+13069295)),19360494055293-(-993509))]]=w5[n5(q5(-860715+906008),-152326+28940197077920)]};{[w5[n5(q5(865020690%(189240+14724139)),-813898+(-610548+15066199951493))]]=w5[n5(q5(-748250-(-792934)),6353776386323-(-853600))],[w5[n5(q5(354896140%6695303),29821076906887-((-436503+-586958)-(-507723)))]]=w5[n5(q5(-391800-(-436568)),781333+29291408327391)]};{[w5[n5(q5(1863208917%8392632),-778848+28286994176802)]]=w5[n5(q5(-134342-(-178883)),8088022336395-(-409521))];[w5[n5(q5(1032602+-987444),34601643953424-(-909709))]]=w5[n5(q5(((1858981154-469893)-(-1194358-(-437762+49589)))%13571334),78391259346719%13065212410903)]}};[w5[n5(q5(-228855-(-272812)),-177407+28849095319717)]]={[w5[n5(q5(-889302-(-934049)),(2969337006815-506548)-(-650387))]]=-24890-(-25850),[w5[n5(q5(-967688-(-1503758-(-491988))),638338+12199133213928)]]=991207+(908622+-1899134)};[w5[n5(q5(254469-210087),(-304547+-708101)+23240946618623)]]=true;[w5[n5(q5(483921+-439938),368168+8381333249199)]]=w5[n5(q5((91035949272%2023212765)%12750275),27569006458223-201413)];[w5[n5(q5(292587513%2089595),181104+5217003911265)]]=w5[n5(q5(311558033%2433706),677135+26613442501994)],[w5[n5(q5(-951444-(91122+-1086375)),1210234538%14237372+11538157920667)]]={[w5[n5(q5(657047+-612375),-526150+19980627320917)]]=-818835+818915;[w5[n5(q5(576578819%2392261),956898+28974473559800)]]=667150711%5903987};[w5[n5(q5(19089555%2380546),593284+24214180858371)]]=w5[n5(q5(941065591%14936858),16690410402748-(-611060))],[w5[n5(q5(-470618+(-188025-(-703955))),23686+31950038769512)]]=w5[n5(q5(556432-((822422-60239)-249650)),5466917991878-797240)],[w5[n5(q5(-842660+(945610-2160502595%13173442)),2761678143974-((-1328831-(-1045341))+611939))]]={{[w5[n5(q5(-536604+580950),-267898+(18044715836511-(-574223)))]]=w5[n5(q5(532161-488416),-711296+31400423696845)],[w5[n5(q5(-32114-(-77033)),31090630734817-(-416114))]]=w5[n5(q5((377010-(-393026))-724571),(-1185450-(-152122))+(((-145787-(-766073))+14111872404269)-(-210180+97661456)%1975857))]},{[w5[n5(q5(368092530%1449009),252753648%2870875+20755133706271)]]=w5[n5(q5(45913+-1867),7381320325196-780917)],[w5[n5(q5(349940+-305214),66215+16701447405739)]]=w5[n5(q5((1118195-574318)+((-96188+-546464)+142952)),31132169391775-604023)]};{[w5[n5(q5(-501407+545395),616881+7170094629230)]]=w5[n5(q5(630743-586090),28066254275800-((-302718-(-684310))-(-59511)))],[w5[n5(q5(246260+(474155-676257)),-254171+14431571387587)]]=w5[n5(q5(932820-888686),(-579139-(-812648))+28656580812547)]};{[w5[n5(q5(-296408-(-662613+321246)),21471020590783-755966)]]=w5[n5(q5(91104579%1543399),-79777+4844061143926)],[w5[n5(q5(-989703+((-90528+(1529070-(688520-(-338285))))+623226)),-491863+5591709632043)]]=w5[n5(q5((-677042-((-535323+-182679)+575746))+(996948-(660516-(-874958+1118342)))),24882718160744-326188)]},{[w5[n5(q5(-198389-(-241999)),-469246+34218654942166)]]=w5[n5(q5((-253287+-538550)+540541795%(-714516+3525479)),-606638+26613999098482)];[w5[n5(q5(739330989%3659834),28366453843868-(-773080))]]=w5[n5(q5(714245641%(13905108-(-378930))),-888646+(-80956+28785711678511))]};{[w5[n5(q5(-986824+1031624),347183+14891892843064)]]=w5[n5(q5(975139+-930426),856212+15206861555910)];[w5[n5(q5(-684068+729373),-122753+(1724538510%(771959+6208315)+21232350392137))]]=w5[n5(q5(34803864%(2344663-(756861+197388))),11055094736881-499196)]};{[w5[n5(q5((1054200155-1708283596%14595016)%11576809),(85032447080477-(-164411))%3401298204319)]]=w5[n5(q5(861183+((-976119-(605933-(714528+(-7878+262072))))+-202589)),-342544+22958079434064)];[w5[n5(q5(((615659+(-2149712-52099))-(-585335))+1045297),(-200929+2110633407)%15403348+28827958425269)]]=w5[n5(q5(-724542+769058),(1353634-529678)+21528740237935)]};{[w5[n5(q5(804303222%(-358960+(4952694-1066991349%4981874))),6769107802762-(-996159))]]=w5[n5(q5(834710+-791030),971755+6065670078893)],[w5[n5(q5((-63047-(-277139))+(-454760+284460)),8068010863180-(405140+203697))]]=w5[n5(q5(794743788%4730348),-614960+32538668618354)]}}})F:checkbox(w5[n5(q5(1603709462%7424377),-551773+8894370105576)],false,{[w5[n5(q5(442584+-397753),((453392+-276128)+-901755)+4.5615807945255e+14%((3212380908260-(-324995))-370296462%14798243))]]=w5[n5(q5(355615778%3699586-410171),777452+24571380829620)],[w5[n5(q5(1086777831%16219890),10199511811235-162667)]]=w5[n5(q5(-126182+906531309%5594818),319837+33304892305879)];[w5[n5(q5(152593+-107123),(93667-(-123556+845403))+(32989493983315-381649))]]=true,[w5[n5(q5(818517396%10104605),18950693310135-(-471681-(-793566)))]]=w5[n5(q5(1464016380%(14725426-782835)),-239698+985498440693)]})F:checkbox(w5[n5(q5(-235142-(-1294295-(-1015141))),((892179+-728772)+-1147872)+9612152952345)],true,{[w5[n5(q5(775714632%3218545),28420034363238-3827)]]=w5[n5(q5(-155345-(-200273)),20406604657577-(-962407))],[w5[n5(q5(605592127%4587478),(963682+-1699481)+24220688041535)]]=w5[n5(q5(2238398292%15763054),-489054+5799787153411)];[w5[n5(q5(1051236-1007041),-836623+24728466363468)]]=w5[n5(q5(1795030073%(12392912-(-1002507))),24181510946176-204742)]})F:checkbox(w5[n5(q5(-706542+(-943230+(83033+(124692+1486922)))),51197060981771%(-25680+8532843759961)-(-410691))],false,{[w5[n5(q5(-116203+161129),933642+27899129246314)]]=w5[n5(q5(-425949+471421),-585693+17603003130019)];[w5[n5(q5(747592-702364),13874675156707-760393)]]=w5[n5(q5(683069-639495),33760868189918-(-440655))];[w5[n5(q5(31779306%(2230785424%16640886)),5030694935796-683724)]]=w5[n5(q5(2280249202%(17428592-1024244)),7438047810951-(414419-((870290-701266)-110847)))]})F:checkbox(w5[n5(q5(-586784-(-632092)),(757973109%12838370+-1357976)+20036518004175)],true,{[w5[n5(q5(514322481%2179141),871441+4037448646912)]]=w5[n5(q5(((426026716-(-340572-(-728613)))%15507853)%573547),27808821505970-(-39157-263134))];[w5[n5(q5(2674493653%12268115),607954485%5016899+16102958354879)]]=w5[n5(q5(445367-(1018448-617308)),27803069635209-(-138834))];[w5[n5(q5((-545707-(-34456))+555170),19440795584701-868471)]]=w5[n5(q5(506001-462397),(10263362845352-(-601060))-(-244399))]})F:checkbox(w5[n5(q5(592086-548071),12458344209310-(-497058))],true,{[w5[n5(q5(579910+-535133),(33584176730369-(-447954))-((-985162+-356738)-(-1039467)))]]=w5[n5(q5(-739172-(-783111)),365447+4087758225799)],[w5[n5(q5(-298536-(-343400)),151499570570-(-173065))]]=w5[n5(q5(706689-1170783032%14626512),21259979911928-(-118441))];[w5[n5(q5(118837+-75156),-192543+27227312236954)]]=w5[n5(q5(1300064011%5284632),14933834474344-(-504708))]})F:checkbox(w5[n5(q5((-940094+729429)+(-627556+882794)),22203545496316-519105)],false,{[w5[n5(q5(-547728-(-592093)),(-267996+-209202)+24525737948606)]]=w5[n5(q5(-156457-(-201298)),((418831+1384984)-852422)+((25752111171489-(-655863))-602138))],[w5[n5(q5((22497556001%2250372960)%(-72701+(769697+16050429))),15522265210508-880088276%13126469)]]=w5[n5(q5(14954-(-30087)),(-723638-(-943889))+15479939605247)];[w5[n5(q5(347714+-303039),266650+13024363739163)]]=w5[n5(q5(-368024+412644),-997844+29873758946755)]})F:checkbox(w5[n5(q5(1079839045%11736895),578092+21014647669065)],false,{[w5[n5(q5((-627906+-65831)-(-738025)),5098951068325-443611)]]=w5[n5(q5((686313-379851)+-262751),6665139080559-(76146+(-1775242-(-953023))))],[w5[n5(q5(454499190%(4770588-85478)),-874362+(-889628+11510670627926))]]=w5[n5(q5(4229560167%16717450),15039080312858-747040)];[w5[n5(q5(727248052%(380183+2540317)),542612+17999552641421)]]=w5[n5(q5(22735+21402),-1027752+19753869600319)]})F:combobox(w5[n5(q5(-873069+917489),17229419399054-415899)],(-346143+670686)+-324536,h,{[w5[n5(q5(2540320712%13657400),5.2768202088635e+14%3178807415410)]]=w5[n5(q5(-310666+354706),22113489078615-53592)],[w5[n5(q5(433430-389088),-710438+32297511402326)]]=w5[n5(q5(1772472259%11509277),-1033914+(19747927759044-860293147%5513984))]})local Y={w5[n5(q5(-631348-(-675429)),-187728+(476126+24242168944859))];w5[n5(q5(1602148086%12045898),-773999+13508677637624)],w5[n5(q5(-190925+235210),(756906+6042001375009)-388395)];w5[n5(q5(-558425-(-603589)),740677+23824190599657)],w5[n5(q5(1324992217%10351150),483501261%(268238112%23013213)+25269715029644)],w5[n5(q5((361481283-(-337047))%8823763),91159+19040609521662)]}F:combobox(w5[n5(q5((34908423%(1854532115%9806079)+740727840)%3801435),(3837482069200-203191)-292042)],961678-961677,Y,{[w5[n5(q5(496717+(685300+-1137392)),(23730150981732-(-240805))-(-659725))]]=w5[n5(q5((-650122+((-775191+65449)+656028263))%(306531677%3700356)),-1025752+20837980458906)];[w5[n5(q5((((-1014315+552311)+1200906)+(799641128-609883))%8078044),33765491228378-(96244095324%1887382470)%7559861)]]=W[w5[n5(q5(-280121+324112),25635805751508-273342)]][w5[n5(q5((2072386072-(-892597-(-655271)))%16066503),(-1327926-(-437008))+29356686978120)]],[w5[n5(q5(-583437+627889),249551+22215527896659)]]=w5[n5(q5((-338534+(826480+-154008))-288960),-709500+31364775569396)],[w5[n5(q5(716975-672342),79024+17753311506990)]]=w5[n5(q5(1696136304%13789361),5.1152060019331e+15%20059631426810)]})F:checkbox(w5[n5(q5(-464056+508195),1020510+20382953622671)],false,{[w5[n5(q5(-121033+164892),23930503314746-(-701307-(-749757)))]]=w5[n5(q5(354559-310232),-805869+(19476327469485-(-513729)))],[w5[n5(q5(-908680+952574),11384413277353-269875)]]=w5[n5(q5(554052467%3551333),27585324455524-((551227+-1752662)-(-201207)))];[w5[n5(q5(1707039333%(11769899-(-956961-(-954376)))+14582),15653083794164-(-105241))]]=w5[n5(q5((3701+430344691)%13447000),966062+18326382218794)]})F:checkbox(w5[n5(q5(212863-168200),826799009%10591044+27086121084402)],true,{[w5[n5(q5((-235680+468335863)%2108359),((4131541709524-(-361124+423807))-(-220380))-440566)]]=w5[n5(q5(669969-624648),-983686+23208472011190)];[w5[n5(q5((-833102-(-773103))+104469),440138+(22539264554950-(641815+323124)))]]=w5[n5(q5(-416328+460511),1044973+34999730691130)],[w5[n5(q5(198250353%8617610),14971202050580-(-320441))]]=w5[n5(q5(-451970+(476636-(-19520))),(((-339628+-647340)+-652607)-(-896991))+1742525361294)]})local function g()local J=F:get(w5[n5(q5(-73628-(887759+-1005020)),32921032220229-(-370584-(-1043560)))])return J==true end F:slider_int(w5[n5(q5(676624-631203),(-956112+18671008403287)-540793)],843779170%15067485,2471257098%14041233,1620177836%12090879,{[w5[n5(q5(-174089+218914),20022349096399-790693)]]=w5[n5(q5(105588+(941919+(66695+-1069613))),-886167+34012026302103)];[w5[n5(q5(((-783742-(-185651))-(-1478770-(-734644)))+-101908),-154438+8320282463803)]]=w5[n5(q5((374993+80164)+(-399760-11262)),31408261589482-646553)],[w5[n5(q5(-575330+(1578793-959278)),(((944936+(104798+13126517769065))-(-752385))-374888)-(-360846))]]=g,[w5[n5(q5(184915123%11554369),(382330+3.3361054086437e+14%4068421313572)-(-43367+-877499))]]=w5[n5(q5(649077+-605197),12685023553288-294591)]})F:slider_int(w5[n5(q5(740073-695717),11305032766024-824485)],56924+-56914,-416582+416672,-177135+177185,{[w5[n5(q5((-920806+425569)-(-539852)),-669335+(22907541471414-(-607114)))]]=w5[n5(q5(-636574-(-680570)),150812+30818408986355)],[w5[n5(q5((-1381390-(-884918))-(-541609)),1006767+(-822594+5164841334619))]]=w5[n5(q5(5050+38732),(318543+-22649)+30429068176170)],[w5[n5(q5(-282202-(-325831)),27914580998712-(-1031249))]]=g,[w5[n5(q5(600212-556100),9893+11462716365167)]]=w5[n5(q5(309044-265059),15955770998244-(-199556))]})F:checkbox(w5[n5(q5(870815-825432),11442046476741-186227)],true,{[w5[n5(q5(382916294%15314838),558820+2234550569274)]]=w5[n5(q5((237493+-1179855)+986950),-109417+5557545326088)];[w5[n5(q5(782980-738062),6762749374541-620628)]]=w5[n5(q5(980155-935494),5.5038196811322e+14%11964825514583)];[w5[n5(q5(-664760+709515),16468309815067-512438)]]=w5[n5(q5(-815000-(-858858)),15872393541905-(-76167))]})local function y()return F:get(w5[n5(q5((745611+1573381373)%(-318814+14499743)),7.1822601094643e+14%13058655039509)])==true end F:slider_int(w5[n5(q5(911644-(524546+(-222642+564858))),629832+26490600629218)],84374+(423823-1661224728%8694851),-629129+629189,582484-582449,{[w5[n5(q5(2697730871%15962640),338314+22145207297432)]]=w5[n5(q5(628835-584621),202538+12528150304969)],[w5[n5(q5(125456+-81737),(12597926103228-(-107876))-266240)]]=w5[n5(q5(915471-871034),29667337683727-721640)];[w5[n5(q5(467461796%13354761),657447151720-342100)]]=y,[w5[n5(q5(-12639+57012),31703767962386-(-239663))]]=w5[n5(q5(-441776+485454),28432856112039-883889)]})F:slider_int(w5[n5(q5(870346514%((857216+3579917)-292842)),123079426786-531354)],-24977-(-24982),14426873%4808941,431402088%(2095902785%12516326),{[w5[n5(q5(-441990-(-487136)),(538350-552345)+14899189342210)]]=w5[n5(q5(535457-491864),205207+(-28048+21824851804393))],[w5[n5(q5(1621588168%7472554),-10291+((-658389+25893804210483)-(-866196)))]]=w5[n5(q5(-174557+219219),17769235193494-(-50477))],[w5[n5(q5(337376+-291915),-320723+34043340111209)]]=y;[w5[n5(q5(177909819%14822149),612852+7819308621290)]]=w5[n5(q5(-580820+625922),(451009+-336956)+7520615578089)]})F:slider_int(w5[n5(q5(-765035-(-809699)),32526699333358-988557)],23196700%257741,784740261%((478772+1713115993)%(11643884-846568)),902279735%3872445,{[w5[n5(q5(437318+-392134),(202231+(28793018703122-(-240767)))-(-319772+(713897+51258)))]]=w5[n5(q5(387608+-343082),-914194+22032214259256)];[w5[n5(q5(59637121%6621339),204363+12215660343510)]]=w5[n5(q5(-478061+522586),(-653263+((1597530-934306)+966962874%5524120))+8821033438780)],[w5[n5(q5(460028942%(5355706-846055)),(30793499755087-511617)-859815)]]=w5[n5(q5(563454-519288),662190+(769003+3871640479782))]})F:checkbox(w5[n5(q5((1152268771-(-235049))%14588090),-987775+33551246812693)],false,{[w5[n5(q5(157033+-113349),-960512+(22225888682901-(-866225+1122676066%5197038)))]]=w5[n5(q5(((22362968763522%88741985673)%964638695)%14815522),(-825414+15992161429905)%5330720749567)],[w5[n5(q5(336697-292746),32963439836119-864326)]]=w5[n5(q5(51267558%3658782),40011809910435%(-533346+10002954512910))];[w5[n5(q5(1801412817%8417606),31038587914624-(-1027178+(-320633+(-984753+2017293))))]]=w5[n5(q5(299374-(994685+-740343)),9974656550397-(-1150970-((591701+-608077)+-201913)))]})F:checkbox(w5[n5(q5(80108270%3812538),11169160738853-(-1018208-(-465187)))],false,{[w5[n5(q5(803867-759385),16897257509141-(575895-228891))]]=w5[n5(q5(-537201+581715),1442420494722-(-18597))],[w5[n5(q5(((-260565-(((387905+-2258526)-(-866090))-(-874752)))-(-867831))-(459466+(((-681811+(97637+3574248083%15272316))+((-571068-370702)+(625700854708-((-917581+539308)-(432422-(-107225+-129223))))))%(3225021728-(107443-((672224+(1047325+-2145991))-(-326861+-457071)))))%(15223608-505729))),21432946818706-718046)]]=w5[n5(q5(174623-130385),33585994383830-((194308668597%(539181536921%((4652502172129%110773888201)%(92660937307%2647744511))))%12764778-792581))],[w5[n5(q5(999375-954732),24587656017552-(-992222))]]=w5[n5(q5(-301080-(-345102)),(25411160717740-882907)-(-248130))]})F:checkbox(w5[n5(q5(-975135-(-1019281)),4063412700447-949092)],true,{[w5[n5(q5(157136750%7480544),832441+24442532856721)]]=w5[n5(q5(-595586-(-640899)),33128098577377-907801)];[w5[n5(q5(-606565-(-651005)),30629368974278-(-270933))]]=w5[n5(q5(1481962966%(16157172-(-463551-(-855634)))),863359+((22734214026047-(-564240))-694581))],[w5[n5(q5(-15267+59380),7729406873811-(-990416+(-834475+2068025)))]]=w5[n5(q5(1259372109%15172632),33330437993975-132400)]})F:checkbox(w5[n5(q5(481744-436664),10936769604949-86715)],true,{[w5[n5(q5(27074000%1039633),59892+((34950562093536-653768)-(-336802)))]]=w5[n5(q5(-479254-(-1184792-((-420652+311847)-551880))),21837256145206-726345)],[w5[n5(q5(-440070-(-627675-(-143960))),478679+10569618383153)]]=w5[n5(q5(606893+-561477),30988633084249-(-414344))],[w5[n5(q5(-626956+671515),15583354522450-2009561711%(211746616%(131532+14096438)))]]=w5[n5(q5(40714815%303515),831799+5811987012339)]})F:checkbox(w5[n5(q5(-89928-(-134084)),19202712617781-(-923276))],true,{[w5[n5(q5(-522860-(-566507)),-826457+11364722447363)]]=w5[n5(q5(913558+(-427373+-441641)),(16698331656759-(-1002553))-(-68449))];[w5[n5(q5(-304295-(-347854)),25482649693517-(821447-(-268447-(-343782))))]]=w5[n5(q5(3704968195%14702165+20958),1328764017919-134269)];[w5[n5(q5(317515-272906),-183916+22980947422870)]]=w5[n5(q5(1928675501%16344323),(-764551+7122280917709)-(-119310))]})F:checkbox(w5[n5(q5(465486375%(-311084+2649987)),(30618427622584-(-585269+1191913))-(-248369))],true,{[w5[n5(q5((1197289-445086)+((-1641400-(-285050))-(-648582))),-834402+5770705503774)]]=w5[n5(q5(-520038+565126),-882531+(108386+33939316117465))],[w5[n5(q5(1087187540%10066136),(26652407629574-(-919699))-471045)]]=w5[n5(q5((547208+1567421768)%9115837),-571159+32810709744307)],[w5[n5(q5(-945987+991210),-240912+22253738936118)]]=w5[n5(q5(-195845-(-239895)),(526805-(-181392))+6527352027042)]})F:checkbox(w5[n5(q5(252015+-208035),23091876263727-(-911440))],false,{[w5[n5(q5(-651006+695090),-722946+17798900136858)]]=w5[n5(q5(1023837-978674),17865966251548-(-740239-(-472797)))],[w5[n5(q5((463237+191328)+(-202619+-407786)),45402550001459%9080510296467)]]=w5[n5(q5((-147762+57889717)%11506004-166819),677416787511-(-566932))];[w5[n5(q5(-575577+620073),-227233+11602822042329)]]=w5[n5(q5(280203772%2015533),335981+((-518167+177898)+11783689006383))]})F:slider_int(w5[n5(q5(47510237%(-175566+1860484)+-288165),(55994862114538-488901)%1036941883214)],-1030795-(-1030796),(370209-85973194%3179065)+(-1002368+770608),631610-631608,{[w5[n5(q5(2563936396%12267423),((824977-1017257)+773077)+15121910470680)]]=w5[n5(q5(935484+(-740365-150416)),-110379+30346662834426)],[w5[n5(q5(575840047%(7409850-(-166411))),(((-485923-226971)+183697)-5030)+(22630240867182-(-975102)))]]=w5[n5(q5(799595+(-644639-110443)),28667253174678-(126254+-12108))];[w5[n5(q5(529491-485270),((-235617+350581)+((12742133910-815838)%174686861)%806930)+((-113295+-858090)+(25010367568607-806736)))]]=w5[n5(q5(700289+(88313-744461)),30710518856571-(-558197))]})F:checkbox(w5[n5(q5(586008-(796959+-254928)),-841705+11496353520763)],true,{[w5[n5(q5(((6235203681-(-692036))%82212469)%5826314),13366273506830-(-559797))]]=w5[n5(q5(270180+-225724),-677479+26191788193027)];[w5[n5(q5(722027-(1549380-872039)),218054+(2488192380%12374993+6750436656615))]]=w5[n5(q5(1783522334%13614332),(((-128630+-339761)-(-558413))+24886569580687)-(-673157))];[w5[n5(q5(-910940+954900),5899146570259-(-24225))]]=w5[n5(q5(420893+-375533),14979879308419-(-378474))]})F:checkbox(w5[n5(q5(194480419%5116717),941320+29029484968495)],true,{[w5[n5(q5(129995+-85416),684721+3257200536948)]]=w5[n5(q5(-417109+(663814-201749)),-769221+22842412846068)],[w5[n5(q5(851802+-807180),-411755+2759977112287)]]=w5[n5(q5(409664-364844),20884957560070-808801)],[w5[n5(q5(-91242-(-136697)),7810163728788-497568)]]=w5[n5(q5(687829+-643453),(((-218841-(-123078))+6124696700049)-313606)-(61614+-601223))]})F:checkbox(w5[n5(q5(448235491%4309532),-87598+((1166033-635715)+31936884214950))],true,{[w5[n5(q5((181489+-756466)+619451),-333825+8411192240142)]]=w5[n5(q5(-932838+976845),10617036072286-581192)];[w5[n5(q5(-610725-(-654707)),206497+8042946206864)]]=w5[n5(q5((337915+-1050759)+(-456214+1213077)),529175+(-358739+30474958938186))],[w5[n5(q5((-1815285-(-909138))+949859),-982577+(627606+30197283861900))]]=w5[n5(q5(((901088988-947634)%7685574+-1473369)-(-588953)),114313+8703167099734)]})F:checkbox(w5[n5(q5(688974406%10764543),-814660+(2009775355289-160514))],true,{[w5[n5(q5(808161600%10774903),288859+1965750179850)]]=w5[n5(q5(889550184%5263349),5325644675807-(-118872))];[w5[n5(q5(-503833+549238),((3815315968565-(-82270))-(-167270))-(-278039))]]=w5[n5(q5(1197853875%(1365079811%19634114)),((-1041715-(-974694))+6304778035965)-(-209203))],[w5[n5(q5(2572262746%10371848),25005343954806-(-977221))]]=w5[n5(q5((1168955-153277)-970816),(296810879297%(1368000670-207330))%6386917+22551113262966)]})F:checkbox(w5[n5(q5(887184+(-517331-((-343702-(-355980))-(-312293)))),926146+1354314165469)],false,{[w5[n5(q5((((-2458-897419)+460262)+1866406249)%(15366678-(240397-552823))-108172),4662517870277-693797)]]=w5[n5(q5(2597494895%12194602),17574564608482-(-910953))],[w5[n5(q5(36869-(-7872)),22175767314369-(-108045))]]=w5[n5(q5(1580104292%8729612),-69788+16302333042020)],[w5[n5(q5(1060034-(754243+260475)),5592926466423-(-760123))]]=w5[n5(q5(-926917-(-971899)),14772217693188-(-150944))]})F:checkbox(w5[n5(q5((-309673+83554581)%3328005),(-645402-(-345484))+32005161107355)],true,{[w5[n5(q5(729967+-684528),31092933605205-348027)]]=w5[n5(q5(1019367-975109),(-582441+480238)+6621861635005)],[w5[n5(q5(-255531-(-300235)),(-28147+419375)+4291630709247)]]=w5[n5(q5((-679095-(-605485))-(-119081)),-256605+14354501197594)];[w5[n5(q5(295233+-250125),29416524495522-562005)]]=w5[n5(q5(198135-(-773840+926790)),22729343491417-(-205295))]})F:slider_int(w5[n5(q5(525708416%3021053),((-714697-298)-301023119%(-798053+(165379923759%3375321257)%15531751))+(18719866984877-(-125156)))],1735786650%11571911,251698450%2796649,-366455-((-1252372-(-946386))-60469),{[w5[n5(q5(550456542%7752287),619175+33247389596685)]]=w5[n5(q5(-838129-(-883518)),707150+8853473549231)],[w5[n5(q5(928524051%16008276),34338620536690-824210)]]=w5[n5(q5(167589-122810),-338421+17418321422623)],[w5[n5(q5(-148276-(-192697)),(7394517474414-(-83973))-(-729452))]]=W[w5[n5(q5(372300-327813),(-888481-(-418591))+8882927575487)]][w5[n5(q5(1242473862%11193049),839430164%11036663+9742562555761)]];[w5[n5(q5(755940+-711817),25505683857111-(-996858))]]=w5[n5(q5(-744478+788616),2072260365547-636914)]})F:slider_int(w5[n5(q5(881683-(-519117+1355560)),453819+7498296994511)],777923271%4923565,24604+-24594,2636601413%13732299,{[w5[n5(q5(616959463%11216646),-715349+10431732160922)]]=w5[n5(q5(893790418%15959753),2462230536139-(1441595-466396))];[w5[n5(q5(2272054289%11029174),-202940+25661174168928)]]=w5[n5(q5((528567+1349410837)%12615837),18258017084498-(-299824))],[w5[n5(q5(-659460+703762),12279085610065-((-890552-(-635846))-260841))]]=w5[n5(q5(545141+((-863198-231101)-(-593627))),(24353906547895-49470)-(-92113))]})F:slider_int(w5[n5(q5(1070912296%8496764+-275761),(952453+-1516494)+18676280363870)],2333359701%10802591,392718251%6889793,3862182745%(16005401-(-429419)),{[w5[n5(q5((-601032-(-182478))-(-462892)),469770+13380663280642)]]=w5[n5(q5(230375-(76358725%479406-(-52139))),(-402666-(-117035))+31485718016053)],[w5[n5(q5((758790395%(-620872+13928661)+346642367)%2296981),-613659+34954776625418)]]=w5[n5(q5(133242-(765426-677239)),8236793512768-(-379590+865527))],[w5[n5(q5(450294-406359),-518743+20979845543326)]]=w5[n5(q5(393864-(-498920+848061)),4612145412859-(-1035056+((((-147700+(612453+(-3458448-(-289289))))-(-997388))-(-868385))+921807)))]})F:slider_int(w5[n5(q5(-638438+3079631%1198308),12552840930542-863366)],-494172+494177,906989-906929,-360424-(-721863-(-361419)),{[w5[n5(q5(1989288900%10253660-502937373%2527147),8889949432239-522894)]]=w5[n5(q5(867745-822511),8695230268169-(-970377))],[w5[n5(q5(-30343-((779061+-933217)+79923)),346947+34008046801622)]]=w5[n5(q5((-580093+213665)+1187513422%13190029),(-362907+17711205003902)-(-52798))],[w5[n5(q5(457559608%1938623),(-459852+(-13218+(234786-(-976207))))+20985112865882)]]=W[w5[n5(q5(648875-603940),1041068+(-95839+34198861971060))]][w5[n5(q5(837055+-793327),1419747180%11633594+29737286554290)]],[w5[n5(q5(309765-265723),((-479118+5513026126027)-(686973-356769))-729791)]]=w5[n5(q5(939899-3195110556%13948536),55212+(850865640%(-951806+(10557484-(-285251)))+11406622118103))]})F:slider_int(w5[n5(q5(2446044187%15984486-372925),1743834707411-(-790421))],868571-(1492276-623710),666510+(-300034-366416),(2271745730-7189)%(8863865-(-79294))-176135,{[w5[n5(q5((335088068-98651)%2029964),1939082481%15634106+(10126757343925-(-45128-(-459456))))]]=w5[n5(q5(-799826+(1882579-(662195-(-376352)))),21745381667260-(-1027802+361955))];[w5[n5(q5(-291394-(-336692)),26738437000766-30614)]]=w5[n5(q5(228270735%16301851),(-996438+31461022516408)-121338049%4296349)],[w5[n5(q5(981543-1736288807%7260888),-531294+14624371153708)]]=W[w5[n5(q5(339552+(-310997+16792)),-476125+289676121974)]][w5[n5(q5(-415419-(-460831)),19531584439812-(560745-391486))]],[w5[n5(q5(-870902-(495115+-1409841)),(19490054791953-(-621697))-69139)]]=w5[n5(q5(942582+-899048),25359757745911-(-428868))]})F:checkbox(w5[n5(q5(144758525%4823793),18908181018937-(-985246))],true,{[w5[n5(q5(-275727-(-321088)),6234120896917-174065)]]=w5[n5(q5(621612814%2667678),(83496+-815860)+18538023738466)],[w5[n5(q5((99162005642%2306399527)%15706720),5803517909779-51441)]]=w5[n5(q5(1043915876%(-494149+14412440)),(649476+((549888+12311735192415)-693170))-(-251143))],[w5[n5(q5(((-795243-(-781535+704424))+974451)+(-514180+(-790176+1092153))),-99829+14037672808718)]]=w5[n5(q5(605023+-559547),7236940502172-3957693253%15956777)]})F:text_input(w5[n5(q5(447826660%2926679),18289193745213-686964)],false,{[w5[n5(q5((44982594%5610728+575184)+-626843),((11108547116928-(-535928))-973952)-374902)]]=w5[n5(q5(749666-704289),17966473248075-(-862843-(-593631)))],[w5[n5(q5(102027-57781),5286131668187-962459)]]=w5[n5(q5(8982-(-35935)),30888830211000-(-726106))];[w5[n5(q5(499070+-454873),-571677+(4519505810560-829504))]]=w5[n5(q5((3104574055-18128)%14925537),(14295231726431-832119)-(-672933))]})F:checkbox(w5[n5(q5(-579223+623136),8398657657267-(-889859))],true,{[w5[n5(q5(841733-(1075913-279658)),-344054+9493229051975)]]=w5[n5(q5((8496+648541)+(-967650+355842)),1041663+12529289061123)];[w5[n5(q5(((1179410-(57873418%1725056+-458970))-(-193835))-842034),986070+(-465329+16360756501613))]]=w5[n5(q5((813063+718866920)%7269052),32404163429936-544834)],[w5[n5(q5(687200521%12270637),17601875403916-298014)]]=w5[n5(q5(-43142+86813),721550+30135006792444)]})F:checkbox(w5[n5(q5(461189619%2492673),28453074445669-(-839324))],true,{[w5[n5(q5(-137010+181958),598336+1640864803549)]]=w5[n5(q5(582539823%10219209),18207596433386-(-274248))],[w5[n5(q5(2752833480%11661966-565126),(-648987-(424269+-840632))+(29790967461000-(-428604)))]]=w5[n5(q5((283005+(-550457+(-1054693-(-1008877))))-(-357083)),4733857180300-462123)];[w5[n5(q5(-95723+140655),26335540016966-694405)]]=w5[n5(q5(221738-176753),56091+19623203013049)]})F:checkbox(w5[n5(q5(475409+-431843),(-60577+823121)+(163362+33619708879710))],true,{[w5[n5(q5(481664+((420344+-1445383)-(-588242))),35168370046157-(-710046))]]=w5[n5(q5(-131370+176590),-359117+(518978+11709240614848))],[w5[n5(q5(954191+-908992),18362898955121-(-266733))]]=w5[n5(q5(-480991+(39597+486036)),32134862205970-158821)],[w5[n5(q5(-540377+442925197%2730495),2194688631351-(-25616))]]=w5[n5(q5((-1222143-(-790976))-(-535532+59297)),12947060999973-(-932964))]})F:checkbox(w5[n5(q5(3352510094%(14943490-367553)),25211303626182-(257729-(-378413)))],true,{[w5[n5(q5(2452946208%(11874571-(-32719))),11511928959684-(-71106))]]=w5[n5(q5(-404434+449704),31468983622421-924336)];[w5[n5(q5(581958335%11875812),4.535895072129e+14%2201890867378)]]=w5[n5(q5(653783765%(10422013-(-122153))),10363184955270-476128)];[w5[n5(q5(3456852449%16539754),2.0392167261897e+14%25490210767273-51250)]]=w5[n5(q5((52456959-(-135626))%324368),23658599840187-89582)]})F:checkbox(w5[n5(q5(((-966116+5674742249%(-288917+270951298))-951345)%8949380),(23180896033222-768537)-(-945685))],true,{[w5[n5(q5(553038739%16264565),-388526+8813442686918)]]=w5[n5(q5(-778811-(725863+-1550137)),18287304705136-(-45611))],[w5[n5(q5(745122016%5478507),((-1046952+(886234+31532807270348))-(-772133-(-1791325-(-805475))))-(-590214))]]=w5[n5(q5(-86053-(-130472)),23631075239529-338801)],[w5[n5(q5(2270863266%(817901+11659121)),(-927508+35074065334539)-922451)]]=w5[n5(q5(-1038768+1082916),-561741+31198764547581)]})F:checkbox(w5[n5(q5((1201-85471)+129488),497453+12310066527133)],false,{[w5[n5(q5(-491447+535173),10105235740239-(-1095629-(-526769)))]]=w5[n5(q5(-429208-(-473783)),764403+30244829617060)];[w5[n5(q5(712444598%3871745),20536458876971-150488)]]=w5[n5(q5(1078226-(1105887555-(-664706))%9448869),-590006+23345048007498)];[w5[n5(q5(1199120078%(876339465%(4844480551%23777914-478846))),15809269764008-(-68096))]]=w5[n5(q5(982522442%13276728),1445835827%9150098+(866252+27661720498854))]})F:checkbox(w5[n5(q5(-851789-(-895587)),-523816+26796539012704%13398273933737)],false,{[w5[n5(q5(1274845638%(11685819-303670)),-957713+32104574483655)]]=w5[n5(q5(2170428952%12193170),(1236302-1024125)+27515362674540)],[w5[n5(q5(2448878313%13680640),13290362117616-(183130-844099))]]=w5[n5(q5(678442617%9422191),-724701+18257535780060)],[w5[n5(q5(-191833-(-236112)),6593935560961-921331)]]=w5[n5(q5(368702+-323807),29576477283850-96408)]})F:checkbox(w5[n5(q5(435789-391458),(-495341-(-119808))+20739086442254)],false,{[w5[n5(q5(479291014%(515979260%8114076)),1044280+20931719756562)]]=w5[n5(q5(3160263100%(312196+979801605%14654772)),(-419888-((-1256524-(-107772))-(-995341)))+6774561248558)],[w5[n5(q5(817450530%4257320),(32504041114922-494520)-(-966747))]]=w5[n5(q5(381682+-337378),-1008596+5718700214890)],[w5[n5(q5(641483+-596802),(17097374881892-(165459+-823908))-(961187+(357894-983329)))]]=w5[n5(q5(((-867994+33846928522)%(397878350-(-357525)))%2332563),145401+83674297986458%10459287899841)]})F:checkbox(w5[n5(q5(-630593+675703),26021541305252-(-231053-(-616989)))],false,{[w5[n5(q5(-597817-(-641804)),33712949607590-(-931279))]]=w5[n5(q5(-367662-(-411274)),12692693047760-333393)],[w5[n5(q5(-747849-(-793197)),13676373954140-(-56947))]]=w5[n5(q5(-407413+451362),892807+(31976825744924-(30140+(673229-978649))))];[w5[n5(q5((749868+2087500680)%8885256-(-798626+(267733-(-1181461-(611617+((634979+-1283534)+(884626+-1327539))))))),30756280591470-(-1073496-(-1024489)))]]=w5[n5(q5(-120105-(-163819)),(23191389653765-433147)-544423)]})F:slider_int(w5[n5(q5((22891+290311813499%1134069167)%10809178),515909+28758451343552)],2700616594%10889583,15120+(82930+-97750),-948032+948182,{[w5[n5(q5((505818+-186961)-273511),15697336392533-376336)]]=w5[n5(q5(193646-(-398317+546594)),-74807+6413440753764)];[w5[n5(q5((42903034-(-831110))%(-288105-(-716440))),-499496+(((((-1440767-(-304049))-665785)-(-826922))+251624)+11496970526255))]]=w5[n5(q5((-707139+583841)+(-370539+537566)),948097437398-326779602%8824512)];[w5[n5(q5(-960404+1005243),29847610202936-((616991007-(-341940))-(-224074))%3333426)]]=w5[n5(q5(990249+-945823),(648367+-381896)+25530592914955)]})F:slider_int(w5[n5(q5(3045203414%13182507),(-528236+33341677154381)-(-483230))],-275163-(-275173),230701501%6990947,(41131028420%1713997615-(-839284))%7338723,{[w5[n5(q5(-909240+952828),978215+((24249000967817-(-888014))-(889297+(-485821+188197))))]]=w5[n5(q5(415551-370930),-859339+26905988886540)];[w5[n5(q5(272246+(-625337-(-397722))),21653856944489-(-925855))]]=w5[n5(q5(217065+-173332),-868839+1694582845026)],[w5[n5(q5(-755602+799636),(678835+17447346851073)-(-890806))]]=w5[n5(q5(921923-876942),6046922406157-(-294541))]})F:slider_int(w5[n5(q5((122983976%640372+-843177)-(-854438)),461351+(23524399680427-789636))],1002098+(-852811+-149262),367123652%5921346,511481+-511281,{[w5[n5(q5(1039236+-994309),-674065+16038098843760)]]=w5[n5(q5(670318-(475321-(-150798))),18662538810939-854326)],[w5[n5(q5(550845-((-111579+-318316)-(-936491))),-696309+5673193662789)]]=w5[n5(q5(694016264%(1722801688%18488874)),29314223759904-(124904+-461926))],[w5[n5(q5(767903-722609),(734213+-1377626)+26148484179536)]]=w5[n5(q5(-601618-(-645684)),764173356867-(-1919434-(-1006828)))]})local function L()local J,D=pcall(function()return F:player_class()end)return J and D==W[w5[n5(q5(846664154%6719197),-479282+7241041845920)]][w5[n5(q5(671401+-626851),29086784793670-821885)]]end F:checkbox(w5[n5(q5(209141-164118),-883307+28478658343083)],false,{[w5[n5(q5(799085+-754711),-326536+28794537364466)]]=w5[n5(q5((-135217-(-46446))+133032),12964136822252-(-1002470+2034717759%17532218))],[w5[n5(q5(-452097-(-496219)),1006016+32501133586011)]]=w5[n5(q5(648073458%5586462),10443671094565-(-498989))];[w5[n5(q5(-1043433+1087027),19955453731431-170677)]]=L,[w5[n5(q5(-714653+626903679%4119375),117002+22299645453063)]]=w5[n5(q5(88756-44981),20744782744204-(-505579))]})F:checkbox(w5[n5(q5(684917120%10221982),3245310545272-(-121068+-203465))],true,{[w5[n5(q5(-999961-((571443+-1896792)-(291731-573063))),10978983674674-(-517163))]]=w5[n5(q5((615206+883213291)%(12906197-805456)+-430696),357378+19477912072033)];[w5[n5(q5(922555030%9413376),9015314684630-(-569935+-352512))]]=w5[n5(q5(-968591+1012187),23259519941189-(-347016))];[w5[n5(q5(-330809-(-376247)),7299931423995-(-715713))]]=w5[n5(q5((4094537864%141745021)%12563241),-249705+22259917040561)]})F:checkbox(w5[n5(q5((-184665-552998)+(482738+298915)),(-708015-(-114056))+(275075+31748315979417))],true,{[w5[n5(q5(1042769382%(6829602-(-781526))),300702+24788249612899)]]=w5[n5(q5(617819+(-440263-132485)),12837744716408-489926)],[w5[n5(q5(((489221-(322932861%10401341+-48543))-(93147+-533704))-443285),((361900+442510)-328858)+15259674482684)]]=w5[n5(q5(207927+-164086),(221001+166598)+23825375322281)];[w5[n5(q5((-702461+204803)+542676),5149969586198-(-759311))]]=w5[n5(q5(-396606-(240451-682283)),1009092+19754028117056)]})F:checkbox(w5[n5(q5(-407735-(-124244-328569)),(9536315954789-(-986046))-768181)],true,{[w5[n5(q5(358299397%2197886),-364319+18659701006194)]]=w5[n5(q5(3057860810%14492022),1.3927909056267e+14%(23213183916709-(-567305)))];[w5[n5(q5(78148690%13017454),434374+(588676+33003935662105))]]=w5[n5(q5(751516904%(10530352-1018045)),16266515214571-276473)],[w5[n5(q5(212316-166892),(899810+(18184874231662-(-1033980-(-619242))))-(-768486))]]=W[w5[n5(q5(3414704322%(4522828856%29456683)),-313717+32428978398267)]][w5[n5(q5(-396626-(-823567-((778217571%3598967+-2255723)-(-1037712+3565853494%15708579)))),31793064272045-(-394312-20266))]],[w5[n5(q5(-911657-(-1018681+62088)),6.1566663146207e+14%3754064838940)]]=w5[n5(q5((32124306-470448)%810480),6426874382784-(-95824))]})F:checkbox(w5[n5(q5(((459156+-612137)-(-408914))+-210851),15820890308365-(-467223))],false,{[w5[n5(q5(618630679%4236892),(-527675+24483369692173)-251286)]]=w5[n5(q5(1027545493%12685198),1.241182375516e+14%(-175729+24823650431075))],[w5[n5(q5(629558+-585998),5345460921457-(87069-(-133585)))]]=w5[n5(q5(-278689-(-322204)),208150+31390705078229)];[w5[n5(q5(29530720%9828541),(10006031386145-(-433283-(1576549329%11259640+-725345)))-((111365+-295357)-603994))]]=W[w5[n5(q5(1163744180%(14096620-(-822617))),192092+19294644714544)]][w5[n5(q5(164812-119883),2701672341112-333617)]];[w5[n5(q5(3187741243%(13865777-184675)),28778385955455-(-258673+703893))]]=w5[n5(q5(1081777678%7116661),(961867-408808)+30959324460039)]})F:checkbox(w5[n5(q5(1027050-982671),587308+29403523158419)],false,{[w5[n5(q5(1436596506%7147028),-221776+26191866716283)]]=w5[n5(q5((-128396+119790648)%4600719),971837+17965527100196)],[w5[n5(q5(386657-342410),-804120+15037986751314)]]=w5[n5(q5(172397722%15668447),-812265+(3244607420284-446069))];[w5[n5(q5(1056738-314264188%2074521),-968149+29105704565276)]]=W[w5[n5(q5(866908+-821637),-973002+2424707628162)]][w5[n5(q5(1826683588%11938822),25906845198844-(-117382))]],[w5[n5(q5(-661522-(-706648)),3374946230906-83828)]]=w5[n5(q5(29964+14776),((-461829+62010)+21373964507866)-617734)]})F:checkbox(w5[n5(q5(-164530+209983),((-998131+27620010855725)-(-511250))-920407)],false,{[w5[n5(q5((785154+-906712)+166002),-105544+12832294714704)]]=w5[n5(q5((22498971942%937531259)%4455759),-212564+10759884257443)];[w5[n5(q5(3600775948%14577859),(-407283-(((938139+-550221)+394124)+-1715643))+34226977074851)]]=w5[n5(q5(347303405%12861471),19465037148147-(-591062))],[w5[n5(q5((-715258+((-410335+(232081762584-380372)%2053965113)%9647443-77571))-(129150+302591)),59560592498707%29780296362792)]]=W[w5[n5(q5((12949213955%(16224162869%235361110))%3418410),-563965+19164531528861)]][w5[n5(q5(972139-928218),11194075743502-1022432)]],[w5[n5(q5(-71914-((993120+(-790960+(937732+-1399908)))-(-144518))),279847+11433078518567)]]=w5[n5(q5(-218406-(-262525)),(12117589355152-(-622145))-626735925%15271061)]})local S={}F:checkbox(w5[n5(q5(113768044%5686224),(-239710+17173009221579)-(-803482))],false,{[w5[n5(q5((-837154+479561)-(-402534)),7268584651545-(787193+-1009611))]]=w5[n5(q5(2367666716%15374172),121678+23265736377854)],[w5[n5(q5(1778666636%7473206),-17238+(717633+(13554507165791-(-331994))))]]=w5[n5(q5(314328-269280),(632331-566514112%(((-912890+1218068784)-(-34641))%6555522))+31388306457048)];[w5[n5(q5(785516-740618),16235948006970-(-286085))]]=w5[n5(q5(-872822-(-917014)),-79261+27557830723165)]})F:checkbox(w5[n5(q5(1038295755%10382505),445008+(461072+11251772765914))],true,{[w5[n5(q5((-50277-518256)+612113),147609+25150036318204)]]=w5[n5(q5(-788891-(-611077+-223088)),(266853541%5550685+32477301979767)-(-872079))],[w5[n5(q5(1258607317%(-586698+5965170)),-749922+18240098160999)]]=w5[n5(q5(225191639%11257392),28500813507012-(-336017))],[w5[n5(q5(1385363907%6325655),452733+23487220494317)]]=w5[n5(q5(-136490-(-180297)),278127+30888840311570)]})F:checkbox(w5[n5(q5((641123+-1331986)+((1711760-216204)-759773)),(16308988741657-34955)-(-858508))],false,{[w5[n5(q5(-480873+526332),13845+16288905185145)]]=w5[n5(q5((-929001+766769)+206738),-364734+26048803360825)];[w5[n5(q5(-236689-(-282158)),907888+(18767207735513-296396))]]=w5[n5(q5(1202204263%6533478),4197254222041-(-391718))];[w5[n5(q5(2574275114%10907753),(326089+(747396+-499103))+11963121430430)]]=w5[n5(q5(-570536-(-614936)),(23818475556582-786437)-(-179212+1094527))]})local function v(J,D,l,p,W,O,a)local k=string[w5[n5(q5(2748313861%11403606),168101+34485364938774)]](w5[n5(q5((319647589-(-309049))%13329668),405109+26634764788725)],D,J)F:slider_int(k,l,p,W,{[w5[n5(q5((-860266+(431094058-517923))%2148354),34902812119101-(343721+(-1681154-(-851385))))]]=O;[w5[n5(q5(-694471+(-287449-(-1027253))),(1047298+12355093866610)-634423)]]=w5[n5(q5(264450740%2843088),295464+((-700073+9398404916500)-(63535788418%(((-1125043-225775)-(382054+-939433))+489615284))%(2643897-(-934356+264102))))],[w5[n5(q5((684839-1007263)-(-366243)),(((-128431+918444)+-596515)+(-483465-(-55011)))+26189365432883)]]=J,[w5[n5(q5(276695+-232135),(1003146-981086)+6921889695114)]]=a})local P=S[J]if not P then P={}S[J]=P end P[D]=k end local b=w5[n5(q5(-675422+720796),933316+7992345475390)]local E=w5[n5(q5(-598173+642087),(430076+-235359)+27718503650477)]local i=w5[n5(q5(203453-159395),12134+25619454106639)]local G=w5[n5(q5(-36530-(-90663+((-392515+-15737)-(-418044)))),35183216580277-564789)]local o=w5[n5(q5(3145138492%16466463),-519699+27277652102179)]local u=w5[n5(q5(-80875-(-125884)),21972135683206-(972297-933517))]local H=w5[n5(q5(-910987+955558),710726+((8670984028116-227639)-(-496413)))]local Q=W[w5[n5(q5(87788-44145),68433826635221%1069278578969)]]v(Q[w5[n5(q5(928107+((-2678865-(-763749))-(-1031708))),((746971+90581)+(5814726465237-156298))-128837)]],w5[n5(q5(125899+-80740),1937976894186-(-747157))],-16089-(-16090),-519689+519694,617626917%3356668,w5[n5(q5(5825-(-38741)),35153186389991-979428)],b)v(Q[w5[n5(q5((-915579-(-200049))+759882),937071+14795265136783)]],w5[n5(q5(312718-((256480+-557741)+568766)),-77453+25373746098353)],-634016-(-634018),160786-160780,-758202-(-758205),w5[n5(q5(-246246+291703),-324020+(14510987483920-892170))],G)v(Q[w5[n5(q5(484822180%(5766830-(-966199))),247993+27616852273381)]],w5[n5(q5((1930530270-662691)%(3100700535%29401955)),((263504+((170579-642462)+4217856463646))-455621)-(-141862))],3442117323%15789529,(838428+(431724+(1207810861-(-82380-(-984041)))))%6071253,(182501+920056412)%3850372,w5[n5(q5(-150626+196103),-261431+5958592328687)],b)v(Q[w5[n5(q5((-1531221-(((25194+-925014)+1537490)+-1670829))-(-541722)),1045439+18344538254370)]],w5[n5(q5(1544498249%10365468),18717720224012-875675)],-275198-(498068-773286),1234170618%11534304,-862294-(-862344),w5[n5(q5(-822141+867050),-973962+25046048041815)],i)v(Q[w5[n5(q5((((-591444-135968)+1717590630%(1441514831%(3147336330%(35091+26529943))-(-407737)))+96750785)%13724512),-250501+33434789126240)]],w5[n5(q5(-870549+914819),32603196674685-(-992821))],945762+-945760,-140820-(-140826),3105452717%12993526,w5[n5(q5(106645-1200924326%6456244),590034+21596417974913)],G)v(Q[w5[n5(q5(-274295-(-318462)),9858+15367826635532)]],w5[n5(q5(1600950580%9307595),1009620+4957218607872)],3628226701%15244650,457397273%3132858,398345561%8659686,w5[n5(q5(1692057628%(8860877-(-385099))),28864877344493-(-288130))],b)v(Q[w5[n5(q5(701963934%(7493392-(-963459))),545868+1182749412175)]],w5[n5(q5(-761896-(-807112)),24526217608209-(-232775))],(-783254-(923213+-855595))+850874,-858492+858498,(-72181+753343)-(477270+203889),w5[n5(q5(-28503+72821),701822+28831662455196)],G)v(Q[w5[n5(q5(36438387%12131065),34704664325587-(-1003572))]],w5[n5(q5(190146641%9052448),(577363+14254562120841)-(208819+(879707+-1243510)))],625715-625702,(294776171-(-572285+284821))%1838308+-934315,-235161-(-235186),w5[n5(q5(506147-843741879%4346809),(-74864+-891674)+31229473770234)],E)v(Q[w5[n5(q5(173734-129139),-202285+1215100472727)]],w5[n5(q5(1476802374%12621858),23035812080000-620029)],629156487%8618582,-823721+823724,-288331-(-288334),w5[n5(q5(411712-366303),-490509+22167587574341)],b)v(Q[w5[n5(q5((881634+-423997)+-412874),((-506202-(-253156))+((361908+-800716)+(-370749+1170218)))+14037407491596)]],w5[n5(q5(107929+((469714+-1376008)-(-842002))),-840090+4018015545726)],((2101013337-300078)%10821767-(968956192-(-793099))%9227827)+-462985,666592569%3344462-1044541,-855120-(-855170),w5[n5(q5(-48478-(-92787)),30888407765670-(-470856))],u)v(Q[w5[n5(q5(988620+-943239),11204408491561-279569)]],w5[n5(q5(399224+-355443),26829699571986-505758)],858564682%5880580,3455389321%14337715,-705435-(-705438),w5[n5(q5(-438485+483465),20107318086992-284604)],G)v(Q[w5[n5(q5(592394-548032),182382+23520008057326)]],w5[n5(q5((931678+-1483669)-(-361798-234920)),(-248595-192663)+4101382860626)],257767+-257747,-135607-(-135697),899440+(-525223-374167),w5[n5(q5(1913835726%8860143),-952222+13492203387273)],i)v(Q[w5[n5(q5((66882871933%998476995)%4490167),((755152+8401533602376)-((-662823-(-11069-425479))+1010201970%9183350))-36377)]],w5[n5(q5(-162736-(-206738)),29626207587075-(-1025341))],-994748-(-994750),((-890257-(-810577))+-554428)+634114,31089+-31086,w5[n5(q5(230697-187105),(((695701820%3510736+35154712189181)-902543)-921109)-(-962288))],G)v(Q[w5[n5(q5((-316591+120715781%8022211)-22061),(483619+33806051125125)-(-387916))]],w5[n5(q5(600462+-556642),562057+22747460867235)],815982589%12358329+-332875,(579585-347430)-741805895%3026832,820468526%8822242,w5[n5(q5(1033241+-988703),1598407792975-133674)],o)v(Q[w5[n5(q5(854022-809047),888899+15799252844261)]],w5[n5(q5(-837136+(((150679277377-(-791701))-(-387199))%1133061571)%12970315),34988543969006-754341)],147427-(-889594+1037020),-340603+340608,2480111627%(688670+9775936),w5[n5(q5(892547247%9015170),(311441+-658048)+4523122989816)],b)v(Q[w5[n5(q5((-304297-(-343901))+5568),3500225476882-197773)]],w5[n5(q5(3458456873%14779544),22292924063348-(-169314))],636544320%4546745,(271668145-656215)%8469120,190857-190807,w5[n5(q5((-424564+((-587319+1226547)-(-130936)))-301692),532229+35125097376533)],i)v(Q[w5[n5(q5(894275756%13150463),29498386691858-(-696668))]],w5[n5(q5((245094062434%1425030239-(-921420))%14581905+(-1107880-((-2022401-(-991130))-(-246588)))),343782+13783147079635)],1004411480%(1428708437%17973390),-266734+266740,664530+(630351+-1294878),w5[n5(q5(-670230+714964),20387698475561-(-426469))],G)v(Q[w5[n5(q5(-604887+648895),-140958+(27463960991906-(-608617)))]],w5[n5(q5(-242140+(310602+-23788)),-810068+34084992716453)],(1905967692-(-481142))%8826152,1034253-1034247,-940662+940665,w5[n5(q5(1008928-963994),(718859+306172)+27972790105168)],G)v(Q[w5[n5(q5(-347352+391749),(18359045632130-(-1044178))-(-692742))]],w5[n5(q5((-472246+390631665%3099218)+(-468034+2435524322%13377302)),-109771+(25117733664334-(-279659)))],92860-92860,298755+-298695,518941646%15262989,w5[n5(q5(-574061-(-618492)),(4384404978347-(-935634))-(-156781))],o)v(Q[w5[n5(q5(172081+-126668),1019042+24957926932477)]],w5[n5(q5(-582548-(-627522)),555599+((-14248+(451908+22698856400094))-519656))],-91328+(-86434+177782),(962878+564153827)%16146189,8630-8585,w5[n5(q5(283481770%3672607-646789),15870230035746-748078)],i)v(Q[w5[n5(q5(-815024-(-859467)),(17216988201433-757438)-320524)]],w5[n5(q5(1021248-976237),96132+7769611880382)],1372786318%10244674,-855740+855746,802422370%7780473-(-928195+1961843),w5[n5(q5(-437047-(-482278)),-941505+23360547159088)],G)v(Q[w5[n5(q5(((543156353-254646)-(410091129%52614857)%(-797594+1399918))%8895575),1044966+(-349361+14306943380604))]],w5[n5(q5((60246864963%836928111)%(641555985%20396360)),79838291192599%19959576644280)],(45902-(-194050))+-239932,934052-933962,449134+-449084,w5[n5(q5(-599628+644779),3560754988880-(-33026))],H)v(Q[w5[n5(q5((701859+390023694)%5209088),14385431235355-(-621844))]],w5[n5(q5(672071950%2847570),282661+24017436837619)],-630396-(-630396),(-702664-(-76444))-(-1455677-(-829357)),(-861483+837401)+24102,w5[n5(q5((((299929-105068)+202555)-(-93922))-446498),-707659+(28168191856036-(-101347)))],o)v(Q[w5[n5(q5(1087842-1042718),946716+28893212546585)]],w5[n5(q5(69086+-25331),910716680472-(-548688+-273211))],(-889649+697080)-(-192570),304559-304554,-47116+47121,w5[n5(q5(284596+-240596),(1011527+32648220337691)-(-476161))],b)v(Q[w5[n5(q5(((-156771+-458820)+-57514)+717334),5.4343593232144e+14%14687457871019)]],w5[n5(q5(-696974-(-742103)),(32709+(147045+29596857282863))-((-202865-105970)+(468326-2666675430%(7620466026%((-824962+1226955987)%38594053)))))],854201+-854181,-943946-(-944036),(-147847-527564)+(1376569-1250241451%17116991),w5[n5(q5(928504-884459),81171+6724399470211)],i)v(Q[w5[n5(q5(-210932-((924912-997499)-183221)),(947070+33353019095507)-((-599174-457892)-(-727064)))]],w5[n5(q5(187475773%((1838373642-914498)%8382514)),17626672735274-(-598056))],843315010%(1642707502%(30588677-960846)),(-25355-81118)+(447664-341185),-973218+973221,w5[n5(q5(747157028%8033458),240125+(24287169207361-46465))],G)F:set_layout(w5[n5(q5(-582241-(-626071)),-697931+11084060906)],{w5[n5(q5(-98142-(-142570)),-894899+(22405965755894-((839633+-1307522)-(-158798))))];w5[n5(q5(-1000761+1045754),(-533086+20423477392825)-(-1038792))],w5[n5(q5(1050803-1005476),4006273135940-796376)];w5[n5(q5(-655131+698851),102104+(34752236865081-(-921896)))];w5[n5(q5(1049872-1005179),26668323680990-(-336286))],w5[n5(q5(620946+-575909),(171819+13535059779638)-196392)],w5[n5(q5(-924540+968223),13147471454574-629012)],w5[n5(q5((293584+596623)+-845684),(-591836+8528964549280)-817438)],w5[n5(q5(-242526-(-286780)),-422294+32387219182296)],w5[n5(q5(777782629%6762939),568135+30426753244841)],w5[n5(q5(2825099161%16143165),(3289666207033-((1032533+-1658252)+119637722%1013731))-(-905014))],w5[n5(q5(2550157783%((691525+11479011)-786099)),(-263106-518685)+30376710215311)],w5[n5(q5(849492321%(4089196-744911)),19198148648392-226579)];w5[n5(q5(1083976-1039775),-663196+30658946375759)];w5[n5(q5(339148168%5057119-276733),28454790027415-(-358606))];w5[n5(q5((274114452497%2092535889)%10269669),16584159041966-105029)];w5[n5(q5(-205894-(-250940)),12991376950824-(-636245))],w5[n5(q5(-963803+1007901),(-856006-(-145388))+5412220444915)];w5[n5(q5(140765+-95334),-329748+2858051222181)];w5[n5(q5(-91579-(-136470)),24868236604489-(82612+933838))],w5[n5(q5(104837622%14970504),-808677+26560672291537)];w5[n5(q5(2720123040%13807506),31003473674029-(-627593))],w5[n5(q5(2619785610%13298180),29054394879064-1885207747%16975364)],w5[n5(q5(150396-105635),-433265+11744912486634)],w5[n5(q5(2589023344%12816729),(79684+12849115909353)-366142)];w5[n5(q5(-291957+336433),33027065541526-787357)];w5[n5(q5((546876+-675425)-(-172682)),21767123912775-(-87871))]})F:set_layout(w5[n5(q5(517214+(-980214+507033)),7423071015390-(-1010104))],{w5[n5(q5(159612+-115204),-1040382+(-663724+27004616317165))],w5[n5(q5(899155+-854365),987488+34593403369444)],w5[n5(q5((161130+-275016)-(-158234)),11229682034475-(-220605))];w5[n5(q5(1001688-956773),16959941745499-(-753733))];w5[n5(q5(((892899+-1071994)+525304255)%11414778),(-969035+32778077703733)-198959)];w5[n5(q5((428010-926237)-(-541940)),-756847+28492432877059)],w5[n5(q5(403574+-358417),-603380+4918307528987)];w5[n5(q5(3900010484%15234243),-93998+23604050247587)];w5[n5(q5(-155452-(-200840)),-528426+8600056816761)];w5[n5(q5(-18393+((142435+-176293)+(-685005+2349402534%11130903))),-438556+13264104482976)];w5[n5(q5((-7171+743913)-691718),351755+16215141308353)];w5[n5(q5(142887591%887226),(369682+19476801967174)-(-855705))]})local s={[w5[n5(q5((888176+2444934092)%10633820),13703094911950-(-738160))]]=w5[n5(q5(350587-305287),22834733682248-91100)];[w5[n5(q5(2062049352%9043878),11437068837734-9429)]]=w5[n5(q5(-843809-(-888868)),26386191399825-473389)],[w5[n5(q5((745306-983491867%15596264)+226118),2942349033538-(279086-(-473710)))]]=w5[n5(q5(146218713%12181172),(217981-310474)+5631375296696)];[w5[n5(q5(762824-717377),(-240690-274195)+22981850153852)]]=w5[n5(q5(2442713624%14714880),39727305530246%5675329954820)],[w5[n5(q5(1177327748%11429926),(304252-(-460796))+((-1404047-(-857456))+993502577196))]]=w5[n5(q5(782438468%4470825),12143782401401-820387)],[w5[n5(q5(906922+(-389136+((-339374+-411560)-(-276990)))),306922+(769170+30798778636956))]]=w5[n5(q5((((888646292-480122)-(-933903))%6046202+(69477-(-465192)))+-798518),9887182667350-408297)],[w5[n5(q5(301464656%1578121),25369370729852%106148027159)]]=w5[n5(q5(554398-510633),((-1617381-(-207463))-(-1021143))+21993240177817)];[w5[n5(q5((471734-694337102%(598039+4359868))-197347),9352842174217-(573822-((-392803+311391628)%9146557-(-540157))))]]=w5[n5(q5(372980-(375972+(72217+-120105))),-818406+27006967106184)],[w5[n5(q5(886446054%6029946),13176602383606-(-636446))]]=w5[n5(q5(868701238%9241029),32065122622581-(154921+314647))],[w5[n5(q5(-998301-(-1042455)),31432285399034-(-851814))]]=w5[n5(q5(-82398-(-127665)),422813+3213503038109)],[w5[n5(q5(-354475-(-399683)),31471615127418-(-790386))]]=w5[n5(q5(84192-40458),25590779450269-535391)];[w5[n5(q5(1061754-1016641),(30606729348945-(-207827))-828315)]]=w5[n5(q5(3670722492%16029162),20256251671664-234580)],[w5[n5(q5(1687695932%10105703),962917+27934705556876)]]=w5[n5(q5(504025+-460319),12832935686289-(-628105))];[w5[n5(q5(724242-679007),25322527330158-(-73631))]]=w5[n5(q5(1039710+(-640694+-355340)),-858313+(18676781308931-157586))];[w5[n5(q5(381057726%15240492),23294994220511-(-607378))]]=w5[n5(q5(54172072%(2117469-(-731398))),(17525-904583)+10539192008404)],[w5[n5(q5(681111369%(3039648-((-1236079-(-828465))+1903503175%12772736))),(-1726270-(-773568))+5976733400127)]]=w5[n5(q5((-834159+40871984)%198973),-51854+32605228489095)];[w5[n5(q5(653334404%7870971),34687676619369-795723)]]=w5[n5(q5((1067295-462880)-559296),-1009753+17281292816736)];[w5[n5(q5(2438740477%((1937369260%27503538-1037747)-(-2549-526437))),14443326853090-584171)]]=w5[n5(q5(-726386+769934),24242979510437-347172)];[w5[n5(q5(-905232-(-950154)),28156994865357-964475)]]=w5[n5(q5(3859129698%16562594),-650873+11487919411468)];[w5[n5(q5(((-817726+(480280+36669394336))%152851026)%5983323),23964853008773-(-156825+-109672))]]=w5[n5(q5(2394904211%16072884),381350+12277393968397)];[w5[n5(q5(-173661-(-217709)),(16618359815349-(-389686))-88332)]]=w5[n5(q5((448993926-895264)%4978375),34862020288975%1025353609321)];[w5[n5(q5(266990+-222985),410728+12227469306366)]]=w5[n5(q5(589238235%5035845),-239474+3359031399737)],[w5[n5(q5(157532242%2157379),643652+2432684953720)]]=w5[n5(q5(-224174+268509),(333858+28834584038302)-(-429719))];[w5[n5(q5(-723884+768808),30220342258889-643624)]]=w5[n5(q5(285857999%8931652),1877546780657-(-420809))],[w5[n5(q5(2811431791%11112204),4708376176739-461493)]]=w5[n5(q5(56725+-11761),595271167832-(-496803))];[w5[n5(q5((-383467+3050721119)%12399566),20856201706302-(-596527))]]=w5[n5(q5(229988082%16424503),(14227+1623412608145)-(-935012))],[w5[n5(q5(2179549648%(859217+3005360056%15036898)-(-91661+974390)),(-110930-(-504078))+7117367587504)]]=w5[n5(q5(1043887977%7564081),((-589263-(-37037))+-119652)+25090860219988)];[w5[n5(q5(-341888+387083),11510986297934-101622594%788348)]]=w5[n5(q5(350653978%5654997),-933845+20842023676795)];[w5[n5(q5(232520+-187897),-411273+9127510627825)]]=w5[n5(q5(444398+-398970),18198116468161-(-641533))],[w5[n5(q5(888748-844567),-758061+28575573234964)]]=w5[n5(q5((521563783134%(774839533116%3124353641-1022950))%15517326-56462),7083225198374-(-450617+19984))];[w5[n5(q5((-890694-(145705+-634701))-(-445769)),710091+17846918212032)]]=w5[n5(q5(242833+-197890),11161139496551-754801)];[w5[n5(q5(1099635230%5757016),-929120+(20068923027257-293444))]]=w5[n5(q5(1493675117%(5659400719%23948221)),31328486425427-1552522137%9523770)];[w5[n5(q5(1170336737%4796283),2331840634%11894473+34193426589491)]]=w5[n5(q5(-517881+561501),777597+10720838114678)];[w5[n5(q5(379390652%10252597),10376777181816-(-239784))]]=w5[n5(q5((12452887-(-824881))%(-260211-(-399504))),32133156535972-(47578+628619))],[w5[n5(q5(268701803%(1171399068%(19160710-597306)-(839839+-882015))),9472354539304-(-637388))]]=w5[n5(q5(134474+(-1111830-(-1022301))),257997+10297913750780)],[w5[n5(q5(157356+(-402430+290058)),6646993341702-742973)]]=w5[n5(q5(-183255-(-296180-(-282101-(-214303)))),908135+16030384635160)];[w5[n5(q5(-1012055+1056693),11799169270790-(-656363))]]=w5[n5(q5(-808344+852574),17878316446082-416693)];[w5[n5(q5((32088438921%176370613)%11020877),11006898686540-925778)]]=w5[n5(q5((345971+328895268)%6454829),32322234402550-33882)];[w5[n5(q5((229293-95779)-88603),((-1233563-(-572580))+-20545)+(-838068+(-1025051+25482550761001)))]]=w5[n5(q5((492654319674%(61638446422%2801869914))%15043465),639597+13986535962333)],[w5[n5(q5(852829-808619),31621981753692-(93300+-1883))]]=w5[n5(q5(254152463%(-234928+3451474)),(984355-627738)+(94399+22468848315898))],[w5[n5(q5((1399202406-(-850364))%(9661936-(-557104))),435112+21665378971977)]]=w5[n5(q5(537560+-493918),972171+22680338395863)];[w5[n5(q5(1042500+-998530),1013981+4471477828611)]]=w5[n5(q5(-159231+202993),25160933611864-(412058-484565))],[w5[n5(q5(694619391%3142873),-466913+10969805999168)]]=w5[n5(q5(-943522+988898),5523319298235-317466)];[w5[n5(q5(-202818-(-246925)),(30114656529231-((597901+418887)-816692024%9486622))-136733)]]=w5[n5(q5(2173300286%(711728+11566553)),25840673178457%111382228817)];[w5[n5(q5(((1482685844%15587120-816210)-959190)+-90378),31579810795863-(-302521))]]=w5[n5(q5(-186277+230249),27310255129430-(-137085+644708))];[w5[n5(q5(-538928-(-582625)),(-263993+27619407274447)-725033233%(5736018-(-59278)))]]=w5[n5(q5(2614979730%(-351826+14958531)+-334648),273639571%4707897+10126954126949)],[w5[n5(q5(196071+-152112),14506146417880-717483)]]=w5[n5(q5(786395438%(412537+5327249)),-391203+6940001644378)]}local d={[w5[n5(q5(447316+-403405),20036633225061-141456)]]=w5[n5(q5(-74107-(-119173)),33549055285867-399920)];[w5[n5(q5(-817574+861411),9843137801465-(-251749))]]=w5[n5(q5(696226-651122),626161+11231161036812)];[w5[n5(q5((807650381%14421128-((-173750-183489)-(-699346)))+(285519412%1385093+128701)),-448194+7020520706933)]]=w5[n5(q5(-890599+934713),(885198+11579203288824)-(-673846))];[w5[n5(q5(-675796-(-721256)),10148559684397-(1037218+2031336796)%9275816)]]=w5[n5(q5(-469510-((-809695+(-1233810-(-920856)))-(-608593))),242365+19715581914164)];[w5[n5(q5(-521651+565179),(20688516129634-(-510049))-(-312872))]]=w5[n5(q5(-571015+(930719+-314967)),5500046428675-510438)];[w5[n5(q5(-483734-(-528430)),(26723022553415-1040658)-(-40047))]]=w5[n5(q5(1313912995%11627154),8002425050834-(-895763))],[w5[n5(q5(2443318300%16180624),26231578200445-755844)]]=w5[n5(q5(984257+(-188947+-750895)),12843360571841-631493)],[w5[n5(q5(1579888095%10192537),(814186+2.1911268544525e+15%((473412+(270897+16474637868886))-495035))-(-341294))]]=w5[n5(q5(701600-657830),700541+19484092856954)],[w5[n5(q5(-277101+322261),27620513831666-567630)]]=w5[n5(q5(469570258%4840469),98884+(-278705+31281926097896))];[w5[n5(q5(-982550-(-1026250)),32504202825401-907882)]]=w5[n5(q5(2644707666%10663967),792971+25847978404658)];[w5[n5(q5(895532-115074160%(4368361962%(23422734-385252))),-777946+(29998650131466-980333))]]=w5[n5(q5(3097317720%(-941667+16048862)-160594587%8436649),80221+20789919011627)],[w5[n5(q5(-876998-(-921792)),439080+11053891120269)]]=w5[n5(q5(-98202+1499509282%7933157),843470+1861097533525)];[w5[n5(q5(-287451-(-332696)),(-317813-9532)+(412128+26543134310104))]]=w5[n5(q5(207123-1655501140%(-121351+15737750)),-547449+12109957310610)];[w5[n5(q5(504993+-459622),-422099+10634469127118)]]=w5[n5(q5(-361223-(-405650)),-240565+9455543951027)];[w5[n5(q5(-167157-(-211060)),336127+22470771719484)]]=w5[n5(q5(-325162-(-369360)),-647129+11709023724782)],[w5[n5(q5((263353+((-2142241-(-375199))-(-1013090)))+535910),-599827+14347345592140)]]=w5[n5(q5(-970386-(-363971+-651750)),(-267756+16204253488566)-648202)]}local m={[w5[n5(q5(552228736%12549660),10730594911237-830500)]]=w5[n5(q5(1634284063%6837825),(10610589383398-235606)-(-588589))];[w5[n5(q5(286523+(454606-697456)),-804961+(((-323532-(-702117))+4747055316937)-(-731506)))]]=w5[n5(q5(548762717%3864215),33985274749820-623827)]}local function t(J)local D=s[J]or J return F:element(D)end local function Z()local J,D=pcall(require,w5[n5(q5(633013-(-869053+1865245487%8791456)),30078088851539-(-763522))])if J and(D and type(D[w5[n5(q5(177370955%2646671),14073227147049-(-952635))]])==w5[n5(q5(-346018+391462),18980268426532-946666)])then D[w5[n5(q5(66046+-21866),28446627017065-(-904177))]]()end end local K={}local function j(J)local D=K[J]if D~=nil then return D~=false and D or nil end local l=nil pcall(function()local D=F and F[w5[n5(q5(321851890%3785967),34117249554404-((-176472-799894)+(198101-(-407912))))]]if type(D)==w5[n5(q5(484092702%9878525),(156524+537871)+10782306621139)]then l=D[J]end end)local p=(type(l)==w5[n5(q5(169613+-124357),-887934+2649286526450)])and l[w5[n5(q5((853660-214046)+-596044),(-893749+3064263773%15786623)+16224612176646)]]or nil if type(p)==w5[n5(q5(3238998335%((31015852402%(178641848127%1294517628))%((923868+23904488)-(554619-27586)))),4642619154872-(-501617))]and p[79957+-79956]~=nil then p=p[710505+-710504]end if not p then K[J]=false return nil end local W=nil pcall(function()W=p:id()end)if type(W)~=w5[n5(q5(-928898-(-973714)),21334010693798-(-502980))]or W<=67352625%708975 then K[J]=false return nil end local O=nil if type(z[w5[n5(q5(3740543239%(16117049-466424)),429501235101-(-746938))]])==w5[n5(q5(-76637+121368),260569+17952563603039)]then pcall(function()O=z[w5[n5(q5(-177855+222932),31943913009267-(-655387))]](W)end)end if type(O)~=w5[n5(q5(-739426+783781),150512+32931581418567)]or O==w5[n5(q5(-397456-(-441906)),33854+25660421101041)]then K[J]=false return nil end K[J]=O return O end function V.reset_pick_names()K={}end local r=nil local function R()if r then return r end local J,D=pcall(require,w5[n5(q5(853260+-809472),((((-914541+-186114)-(-737047))+28484745752851)-(-749189))-(-1012145-(3544+-762040)))])if J and type(D)==w5[n5(q5(-99272-(-142823)),(-506484-(-437462))+16841839842541)]then r=D end return r end local c=false local function U(J)if c and((J==w5[n5(q5(-450474-(645359+-1141096)),((-198584-((-867297+739080)+-5289))-(-413728))+30965867443802)]or J==w5[n5(q5((551655882964%2614554887)%(-211473+(14844733-((819625-341376822%(3230329780%13739521))-353169)))),448341+8045803233934)]))then return false end if J==w5[n5(q5(1045662+-1001818),92669+23126503712664)]then return true end local D=s[J]or J local l=R()if l and type(l[w5[n5(q5(-909014-(-953980)),-786955+11666968164913)]])==w5[n5(q5(1445429653%(1205249879%10701314-(-20007))),15293009671747-895210)]then local J=j(D)if J then local D=l[w5[n5(q5(245966-200676),928000+(19551262330025-(-162630)))]](J)if type(D)==w5[n5(q5(582433+-538868),33101275789067-(-384555))]then return D end end end local p=F:get(D)if type(p)==w5[n5(q5(-162243-(-206396)),668964+26847485895987)]then return p end local W=t(J)if W then local J,D=pcall(function()return W:get_state()end)if J and type(D)==w5[n5(q5(-131697-(-176841)),-854924+13435712767569)]then return D end J,D=pcall(function()return W:get()end)if J and type(D)==w5[n5(q5(520633+(285669+-761421)),-666613+899184134066)]then return D end end return false end local function M(J,D)local l=D==true local p=t(J)if p then pcall(function()p:set(l)end)end end V[w5[n5(q5(1561376351%11073269),34653316193822-47507)]]=U V[w5[n5(q5(3641492535%14742703),30355145575440-274353)]]=M local X={[w5[n5(q5(502020-456936),736137+23380291539960)]]=w5[n5(q5(3364634349%13733021),(12892907236492-403750)-663125)],[w5[n5(q5(474362+-429232),6367077008375-335206)]]=w5[n5(q5(-687014+(1515144-783029)),((1584202-1065097365%12820745)+(32265328395764-(-645965)))-817816)],[w5[n5(q5(-584621+629365),423370+5272822584817)]]=w5[n5(q5((129679+(354848-355508276%7884501))-(-265966)),6282828011827-432905)]}local I=w5[n5(q5((-1837375-(-84905-819476))-(-706405+-270525)),(-573424+80828)+10981388367046)]local function n(J)if J~=w5[n5(q5(1299118072%7686830),8727987867454-620932)]and(J~=w5[n5(q5(134442473%9599819),197246+18512404052972)]and J~=w5[n5(q5(625309+((-506957-(-872931))-946142)),(240628+17481781837841)-892592)])then J=w5[n5(q5(-39720+(889718-805944)),(16537258572282-(-544395-167486))-950637)]end I=J F:set(X[w5[n5(q5((66939829444%1557099114)%(10955104-812848)),14488041079254-822193)]],J==w5[n5(q5(((4109752356125%22214967715)%95701596-(-158229))%8303856),34432134031052-(129632-249356))])F:set(X[w5[n5(q5(-436178+481205),20220102202473-(-810603))]],J==w5[n5(q5(1028854-983834),715627+7436743416302)])F:set(X[w5[n5(q5(132065-87914),-578084+28783851015303)]],J==w5[n5(q5(470980+-426278),38139158272368%(-488902+(-900427+2243481532727)))])end function V.sync_attack_level()local J=F:get(X[w5[n5(q5(905153+-860230),((-1063058-(-1040581))+104720)+16398305989871)]])==true local D=F:get(X[w5[n5(q5(910724358%11105851),412841+836152775216)]])==true local l=F:get(X[w5[n5(q5(961461+-916025),(-115302-(-941290))+3919756780153)]])==true local p=(((J and 23100406%4620081 or 336549-336549))+((D and(-371275-(-540648))+-169372 or(359357997325%(3152630075-358110))%(176673+784862222%17080579))))+((l and-1018718+1018719 or 3110399020%(11928070-(648333+-1626483))))if p==81462434%487799 then if J then I=w5[n5(q5(1656726396%8673725),-235149+26703564659506)]elseif D then I=w5[n5(q5(-866143+(881050+29355)),19955681393904-(-753795))]else I=w5[n5(q5((787768-(68908-284458))-958984),23201996865836-293950)]end return end if p==123254-123254 then n(I)return end if J and I~=w5[n5(q5(175383354%11689236),951405+((198877+14166685626379)-(-651417)))]then n(w5[n5(q5(2143149100%(899704+9161823)),-777620+(250245+13130064644032))])elseif D and I~=w5[n5(q5(-752190-(-796286)),4802683514238-(411316+(-860545+-396803)))]then n(w5[n5(q5(((1998413-1012993)+-1690042)+748619),611976+737351057372)])elseif l and I~=w5[n5(q5(((862188+309164)-710593)-416228),(((391325+(-335725-(-334961-(((201284-916234)+537165)+-666066))))-257859)-(-669517))+((49904084619565-(-1335745-(-319687)))%16634697183365-208892))]then n(w5[n5(q5((1030639+-940398)+-45294),29527447258078-(-908813))])else n(I)end end function V.attack_level_band()V[w5[n5(q5(-985640+(151252-(-878317))),-952984+31619938800639)]]()if F:get(X[w5[n5(q5(522106268%7901464-721066208%(3732204-(-49441+-807528))),33855952499275-(-1379571-(-353496)))]])==true then return nil end if F:get(X[w5[n5(q5(-687972+733357),19013277992010-429582)]])==true then return 388934+-388929 end return 218112045%960846 end function V.reagents_protected()return F:get(w5[n5(q5(-189334-(161784127%1680247+-713923)),-854711+20756395101726%6918801563165)])~=false end function V.slider(J,D)local l=F:player_class()local p=l and S[l]local W=(p and p[J])or d[J]or J local O=F:get(W)if type(O)==w5[n5(q5(-272357+316696),-649279+19242943350079)]then return O end return D end function V.combo(J,D)local l=m[J]or J local p=F:get(l)if type(p)==w5[n5(q5(-602919-(-647715)),888156+14957596177275)]then return p end return D end function V.shaman_imbue()local J=V[w5[n5(q5(1558153066%(196221+11257064)+-462605),3415091874102-946251)]](w5[n5(q5(((293301952-(241445-(812859-(667658-830770))))%10886029+75613)-145239),-224574+12943487514831)],891433-3274637422%13930834)if J==1764918207%7384595 then return false end if J>-653854-(-653856)then return Y[J]end end function V.get_menu()return F end V[w5[n5(q5(-926866+971098),8793804364796-893271)]]=P function V.mode()return P[w5[n5(q5((328672992245%2399123610)%((13357650-(-129084))-(-923731))),-684519+6379823386922)]]end function V.run_deferred()F:run_deferred()end function V.class_id()local J=F:get(w5[n5(q5((295061-968569)+718845),(617508+31515164390674)-532641)])if type(J)~=w5[n5(q5(74262+-29391),(1511904-468030)+(5373841104277-746523))]then J=577189751%4654756 end return f[J]or W[w5[n5(q5(-586818+(1017011-386287)),64545+10287045277061)]][w5[n5(q5((1099666060-(-434022))%7382920),6517243657264-(-876698-(-1027084)))]]end local w=(-817822+127222184)%4681643 local B={[w5[n5(q5(56946+-11933),5476403123708-(-503652+497356947%3032031))]]=888380+(225866+-1001114246);[w5[n5(q5(81626975%377697),30899006964875-(-248609))]]=nil;[w5[n5(q5(832419+(-588406-199105)),127931+21299230195506)]]=nil;[w5[n5(q5((-224206-(-69337))-(-199706)),12733684328311-(39443+-1012606))]]=nil}function V.sync_player(J)if not J then return end local D=O[w5[n5(q5(986473189%5219199),-549571+27788326096074)]]()if type(D)~=w5[n5(q5(814320-770248),-376321+29532955191434)]or(D-B[w5[n5(q5(30083+14261),6931169401766-(-1025043))]])>=w or D<B[w5[n5(q5(158023-113275),16053863043080-(65004+-1098940))]]then B[w5[n5(q5(-527050-(-571467)),6492186612560-347583)]]=type(D)==w5[n5(q5(259694229%12364233),842569+16830193900874)]and D or B[w5[n5(q5(-477963-(-523318)),447680+21899933447959)]]local l=nil pcall(function()l=J:get_class()end)local p=nil pcall(function()p=J:get_race_id()end)if type(p)==w5[n5(q5(-775407-(-991664-(849566-1020836))),25273213515507-412055)]and p~=B[w5[n5(q5((222492+352372407)%3456369),25786428109582-268233)]]then B[w5[n5(q5(552057+-507524),(-1227177-(-1017315))+(8442392647285-(-746119)))]]=p F:set_player_race(p)end if l and l~=B[w5[n5(q5(-724379-(-769190)),970999+(28055151737048-(-792467-246232)))]]then B[w5[n5(q5(872220-(-478462+69905312)%2365486),-818047+16328806084999)]]=l B[w5[n5(q5(509164-465369),-200858+14313842285100)]]=nil F:set_player_class(l)for J=-952429+952430,#f,36901-36900 do if f[J]==l then B[w5[n5(q5(518448761%10579685),-187179+(236543+31704123711339))]]=J break end end end end if B[w5[n5(q5((147853-(-490957))-386767238%12872432),33965059401238-268356)]]and F:get(w5[n5(q5(928576-884563),(228441-(-87163))+29145425162783)])~=B[w5[n5(q5(165828798%2240316),-37565+30147915647641)]]then F:set(w5[n5(q5(-660016+703941),37504084575989%9376022021200)],B[w5[n5(q5((93463+845529)+(956139+(-2238485-(-516048-(-128590))))),195571+12316545979466)]])end end function V.has_quest_profile()local J,D=pcall(require,w5[n5(q5(1014393+-970522),14511348978833-947980)])return J and(type(D)==w5[n5(q5(-481815-(-525821)),-192663+1646685179763)]and D[w5[n5(q5(-366043-(-410996)),180312+24073152904526)]]()==true)end local q={[w5[n5(q5(-890184-((-1483766-(-236440))-(-313321))),-869002+15426766263120)]]=nil;[w5[n5(q5(532790+(((-352511+(-2017065-(-923023)))-(-422276))-(-536643))),1343587730095-747336)]]=nil,[w5[n5(q5(-223586+267823),-306415+17224518318679)]]=w5[n5(q5(334889720%1579462),((-839834-(-235363))+20600357386568)-(-138601))];[w5[n5(q5(1056620-1011776),29607074100402-(-453234))]]=nil;[w5[n5(q5(933786227%9154334),1017929+24149280579685)]]=nil,[w5[n5(q5(-271455-(-315459)),12690333759719-(-976303))]]=false,[w5[n5(q5(2141420827%10445737),11958865993065%54358550790-1483304188%7414294)]]=false,[w5[n5(q5(867435+(436729+-1259036)),-718515+(31052847410286-(-381306)))]]=799555-799555,[w5[n5(q5(11825127%138603),276261+23336362215163)]]=nil;[w5[n5(q5(848459+(55774-859182)),22616053245836-(-758315))]]=nil,[w5[n5(q5(((3329467684%14475880+278524589122%1180195782)-856675)%16132792),20384051771731-(-128935-(939363618%3735498-860497)))]]=(-1000009644-475586)-(-485230);[w5[n5(q5(368492-323139),6449442377456-(272124-(1051666-(-659632+1445309010%(1589213821%22244962)))))]]=-1000551580-(-551580)}local e,T=565344.25-565344,((-174717+18055416665)%(482815546%(164916790-670569)))%(566741+(437981+3654729))function V.refresh_view(J)local D=O[w5[n5(q5(968125-924298),857426+14059636928272)]]()if type(D)~=w5[n5(q5(3599973384%14937466),388703+3675293159406)]or(D-q[w5[n5(q5(-947822+992474),4174362800675-(-529474))]])<e then return end q[w5[n5(q5(218307535%14550809),600692+8198418804711)]]=D if not J then return end local l,p=pcall(J[w5[n5(q5(68600885%1904355),490286+(10766776337946-709921))]],J)if l and type(p)==w5[n5(q5(710178-666648),32099608030431-940324)]then q[w5[n5(q5(11795091%559514),24578259802055-390059)]]=p end local W,a=pcall(J[w5[n5(q5(1047283600%5289083),-750387+31845543241909)]],J)if W and type(a)==w5[n5(q5(96963-52371),274947+17083225721713)]then q[w5[n5(q5(975734-(860716-(-70467))),-9557+14912748406389)]]=a end;(require(w5[n5(q5((-646287+19960)-(-671335)),21116330836130-(-793879))]))[w5[n5(q5(2651974854%16678813),-68874+10807658743156)]](D,U(w5[n5(q5(157105-111958),7176320698393-(-557047))])or U(w5[n5(q5(473555426%12141289),1365919690%9479886+11456347680636)]),J)local k=w5[n5(q5(839400984%4260691),19174780493291-814708)]pcall(function()local D=(U(w5[n5(q5(1199217303%5849622),-686913+28922630698039)])and J:get_target())or(C[w5[n5(q5(-258626-(-303355)),8679917801527-(-812144+1346614))]]and C[w5[n5(q5(-409039+453693),849565+(6305809206035-(-682754+(366672-(-211021)))))]][w5[n5(q5(28819-(-15032)),-618753+1214188568774)]])if D and(D:is_valid()and not D:is_dead_or_ghost())then local l=J:distance_to(D)k=string[w5[n5(q5(-668231-(-713385)),301862+5997633833240)]](w5[n5(q5(931194+-885945),-974575+(-139728+32137733998146))],tostring(D:get_name()),type(l)==w5[n5(q5(-985638+1029160),8337371496366-(-1001106))]and string[w5[n5(q5(126327+-81509),1728874422201-354121)]](w5[n5(q5(928434-884000),372834+29776789424300)],l)or w5[n5(q5(629450341%3861382),962804+(-67249+7580436126358))])end end)q[w5[n5(q5(1995298664%15835354),-1043260+3702406199496)]]=k if(D-q[w5[n5(q5((952925+(-35469-742882))+-130836),(-894568-(-516138))+10646783050292)]])>=T then q[w5[n5(q5(744489-699895),-162313+8982321839021)]]=D pcall(function()q[w5[n5(q5(-309673-(-354440)),14608660637658-(323618-703861))]]=core[w5[n5(q5(-414513+458415),857443+4718646986137)]][w5[n5(q5(190365823%5767324),10790966645113-539129)]]()end)local l=package[w5[n5(q5((933310388-90492)%(395345+6176306)),20197914105308-564972)]][w5[n5(q5(-384757+428613),85597+29542938426527)]]if l and type(l[w5[n5(q5(-212761+258050),-528196+24676366016604)]])==w5[n5(q5(1054273-1010158),70755596322521%832418833147)]then local D,p=pcall(function()return l[w5[n5(q5(-503545-(-547559)),915973+16844741044254)]]((x[w5[n5(q5(390705-345543),4160508810762-749054)]](J)))end)if D then q[w5[n5(q5(1042160-998633),(998057+14141286311696)-(-726142))]]=p end end local p={}for J=457052068%(720327903%7930044),772008+((-464999+-948585)-(-641580)),((824657+23484200147)%1381674700)%16213212+-106583 do local D,l=pcall(function()return core[w5[n5(q5(-197686+56082842%521881),33802557975731-(334698+(1635571-1033568)))]][w5[n5(q5(461271-415915),(560240+-1436368)+29786108924803)]](J)end)p[J]=D and(type(l)==w5[n5(q5((-1597426-(-986750))-(724448+-1379890)),-446260+((11585832303010-475546)-51000))]and(l[w5[n5(q5(227368-182178),(101063+-163130)+413644505663)]]==true and l))or nil end q[w5[n5(q5(697925+-653824),27369037528079-(-761761))]]=p local W=package[w5[n5(q5((-964405+(2532390-691545))+-832677),33391453586697-948752)]][w5[n5(q5(448578492%11803516),14726628346864-773863)]]if type(W)==w5[n5(q5(-364877+409306),26844937630986-(-796211))]and type(W[w5[n5(q5(30224582%887621),9409569837131-134751)]])==w5[n5(q5(759596-714905),33015518907399-25258)]then local J,D=pcall(W[w5[n5(q5(967398-922399),15503806443926-(-1043548))]])q[w5[n5(q5((6853317-(-488115))%429287),-404802+20895379501968)]]=J and tonumber(D)or 1489563656%7337752 end local O,a=pcall(require,w5[n5(q5(-190480-(-235037)),31207672765987-914317)])if O and(type(a)==w5[n5(q5(126083608%(1004583+7998178)),29795918100212-(1031452+-1087772))]and type(a[w5[n5(q5(4148285418%(206520+16254757)),27723287310224-68660)]])==w5[n5(q5(1982985259%11733378),30857630387078-975104)])then local D,l=pcall(a[w5[n5(q5(182762504%2404193),(34285017701999-(-760215))-(-915702))]],J)q[w5[n5(q5(772889-728911),-568765+18662782675901)]]=D and l or nil end local k,P=pcall(require,w5[n5(q5((-1092914-(-498284))-(-639069)),-638044+32647218411853)])if k and(type(P)==w5[n5(q5(-501152+(3574404723%13958908+-378073)),9967368806947-(-952200))]and type(P[w5[n5(q5(-48418+(692176+(341304-940763))),1618811130549-(-301849))]])==w5[n5(q5(1036080-991464),22455327639109-607801)])then pcall(P[w5[n5(q5(1043301710%11991452),1578912262728-599197)]],U(w5[n5(q5(1181274923%(5484742-(-865960))),28026000105257-(-110421))])==true)end end end function V.window_open()return F[w5[n5(q5((-813387+306917289)%9872868),-230122+7453500192529)]]~=false and not F[w5[n5(q5((1424927-949938)-429764),-741198+27285243422311)]]end function V.is_started()if not U(w5[n5(q5(134422435%622124),(546701+33242112308593)-(-795399))])or not V[w5[n5(q5(1742865578%(1598513754%13238428)),-992714+3426143075482)]]()then return false end local J,D=pcall(require,w5[n5(q5(23524065%149548),-971381+(14294583282429-73860))])if not J or type(D)~=w5[n5(q5(-417516+462694),((18336+-928774)+22453368633010)-(-32625))]then return false end local l=q[w5[n5(q5(-143892+188641),246625+(28347197268833-(-676067+-232653)))]]or V[w5[n5(q5(511019041%8809896),21134185409023-(-468179))]]()local p,W=pcall(require,w5[n5(q5(-152190-(-197657)),342692+2771159576460)])if not p or type(W)~=w5[n5(q5(-744986+789992),(916581+10946320506954)-(-197779))]or(W[w5[n5(q5(635414-591141),23092207721342-478609)]](l))~=true then return false end return D[w5[n5(q5(1354554490%5396457),13619152238871-611402)]](l)==true end local J5={[w5[n5(q5(40701546%9986166+-712481),761360+(14498007075700-(-449000)))]]=nil;[w5[n5(q5(-947879-(-991610)),((-457150-(-49656))+(-1028574+(1605033-144644)))+(32796909166660-(-604185)))]]=false,[w5[n5(q5(-382298+426975),5033085139203-826395)]]=false,[w5[n5(q5(845532619%6818456),-60092+(24339579691762-740520))]]=false}F[w5[n5(q5(329756175%3106980+-370905),-652872+1166631853606)]]=function()if J5[w5[n5(q5(1655671717%10219922),1627988285248-614497)]]and(J5[w5[n5(q5(242612840%9329589),4737947643453-(-106049))]]and U(w5[n5(q5(669148+-623780),19214896070570-691223)]))then J5[w5[n5(q5(-936080-(((-762464+746754)+-1301784)-(617975-955324))),371021+2073727333447)]],J5[w5[n5(q5(726633-682052),11195782666204-(-887546))]]=false,false return end if type(V[w5[n5(q5(-811150+856517),448530+15376381091481)]])==w5[n5(q5(1028962-984646),19949052625537-228215)]then pcall(V[w5[n5(q5(495411-450410),-870125+27871584224068)]],w5[n5(q5(308069-1113460017%10403710),9658014621248-(1288452-869748))])end if type(MASTER_FARMER)==w5[n5(q5(-973727-(-1018732)),348135+((569706+(135701+((-994358-25242)+5584913269208)))-322494))]and type(MASTER_FARMER[w5[n5(q5(953380-908650),24330460418852-(-648480))]])==w5[n5(q5(143825-100098),1559073029299-388145)]then pcall(MASTER_FARMER[w5[n5(q5(860253+-815835),5508161173803-1042537)]])return end M(w5[n5(q5(-697047-(-741747)),41760582%(852939373%17691179)+30485816075600)],false)end local D5=require(w5[n5(q5(486292043%5065074),33238527561356-(-924605))])D5[w5[n5(q5(306724-261451),16293396111467-17693)]]=D5[w5[n5(q5(242328-198210),12726343745906-81893)]]or{}local l5=D5[w5[n5(q5(590031770%15945578),12131420551853-57831)]][a[w5[n5(q5(391476263%15621317-899716),28369633632964-(-993444))]]]local p5={[w5[n5(q5(-358489+403595),22385597149528-(-571451))]]=844482-844483;[w5[n5(q5(708870-(425699-(630922+-869585))),-341609+27557982554098)]]=135304+-135305}local W5=false local function O5()local J,D=pcall(require,w5[n5(q5(-884996+929703),29757585371133-136227)])if not J or type(D)~=w5[n5(q5(902878034%3582669),544466+(85960+27656992453799))]then return false end local l=nil pcall(function()l=O[w5[n5(q5(-363573+409015),((-577413+(568176+-1005007))+3224486059867)-(-969735))]]()end)local p=nil if l then local J,D=pcall(function()return l:get_class()end)p=J and D or nil end if not p then return false end return D[w5[n5(q5((419545806744%2996845096)%15958792),471470+30522418179998)]](p)==true end local a5=false local function k5()a5=false c=false local J=package[w5[n5(q5(-613049-(-657621)),302457+19787547580797)]][w5[n5(q5(115676770%2181749),26481890106687-(-405437))]]if J then J[w5[n5(q5((62748319352%1364224689)%8281484),17940949689504-(-533803))]]()end if D5[w5[n5(q5(459203437%3279713),-595103+11979513212253)]][a[w5[n5(q5(-852090+896531),9745406599051-(-971417))]]]~=l5 then return end do local J=package[w5[n5(q5(-152277-(-196100)),113762+20790666840125)]][w5[n5(q5((33705882110%193754266)%((1678452-728318)+62635)),8042950890246-(439007-402983))]]if type(J)==w5[n5(q5(354606936%1885966),16181451807325-(-657170))]and type(J[w5[n5(q5(679470+-635583),519366+25708393176875)]])==w5[n5(q5(2282707307%14817981+-693808),10675584181600-((549429+-2192575)-(-776145)))]then pcall(J[w5[n5(q5(13869318%2304145),19008124991788-(((576180-(-64011))+-388392)+179867))]])end end V[w5[n5(q5(361912507%2478554),699699+17813940644475)]]()do local J,D=pcall(require,w5[n5(q5(1775417356%15711263),1046340+5563522170128)])local l,p=pcall(O[w5[n5(q5((185836-(42204+552025))+453478),2542170956957-(24904-328666))]])local W,a=false,w5[n5(q5(-44304+89481),557248+(1337413691234-(1530716-999222)))]if J and type(D)==w5[n5(q5(-265644+((449766-(-510309))-650600)),889018+24170778668819)]then W,a=D[w5[n5(q5(246093099%1108330),-686509+22483322348072)]](l and p or nil)end if W~=true then if not a5 then(require(w5[n5(q5(2469725069%10205288),15383490075268-1875337899%((-77216+(-430938-(-575446)))+10013212))]))[w5[n5(q5(62017498%7746744),-588288+2593721078351)]](w5[n5(q5((815440+2294293581)%14806870),861409+28924039926388)]..tostring(a))end a5=true C[w5[n5(q5(305219+(-84360-177256)),-4351+14820331320483)]](w5[n5(q5(243333566%2616010),20085370394327-(-863390-(-837194)))],a)return end end if not O5()then(require(w5[n5(q5(-57073-(820432-921615)),6151529788991-(-268107))]))[w5[n5(q5(539333-(-295985-(-377660-414067))),139893+3716321006607)]](w5[n5(q5((-43728+250608)-161517),(-27479+(367436+(-716585+4041541924941)))-(-404795))])return end A[w5[n5(q5(-518950+564390),9346755371511-(-482302))]]()if not V[w5[n5(q5(1018984+-974639),683028+3291152197487)]]()then(require(w5[n5(q5((-813148+849175948)%7854806),-19028+(24034938976307-571300))]))[w5[n5(q5(-1047222+1091394),32657804573648-(-461429))]](w5[n5(q5(344575+-299988),-54423+18056202780819)])C[w5[n5(q5(135983+-91723),(((-545480-(-502831))+425307)+20431947273458)-((-91614+-357662)-(-1004756-(-917851-(-115377)))))]](w5[n5(q5(759072-((364824+2172548911%(15483834-79407))-(-17359-(-193194)))),17261830975986-(624027-658892))],w5[n5(q5(-468017+512582),(19052325855976-492947)-256662)])return end M(w5[n5(q5((288082882675%2323321756)%14374304),20988944613567-(-1206035-(-801516)))],true)J5[w5[n5(q5(253135-(-879228+1087554)),(-543109+-209404)+(12687877672839-(-393310)))]]=true local D=O[w5[n5(q5(344139-300403),-996100+26230398383673)]]()local l,p=pcall(O[w5[n5(q5(386982432%(-185547+2530625)),23730444379194-25672)]])if l and p then local J,D=pcall(require,w5[n5(q5(-907863+952415),5064121877261-(-859566))])if J then pcall(D[w5[n5(q5(-227188-(-272492)),13482968507055-155761)]],p)end end;(require(w5[n5(q5((569731+175275)+-700407),14082365120177-562796)]))[w5[n5(q5(-170320+215574),5226423049063-132005)]](D,true,l and p or nil)J5[w5[n5(q5(-257051-(-301838)),-871778+25448186832086)]]=true local W,k=pcall(require,w5[n5(q5((46819177405%263074342)%6537790),7109893999612-186187)])if W and(type(k)==w5[n5(q5(-774798+820150),31531787056989-(-965575))]and type(k[w5[n5(q5(1316486683%(12475380-397922)),1722278150412-(-471005))]])==w5[n5(q5((590251404-(-805845))%5851619),1698820011%12769415+21034162936880)])then pcall(k[w5[n5(q5(-872425+917693),997183+13351010669040)]],true)end local P=w5[n5(q5(1741480179%(3701385297%16792954)-646740),28193359616749-(-989649))]C[w5[n5(q5(1033264-135298473%2034986),3606019796994%(-207876+((4121191685853-(-564866))-251477)%515149356736))]](w5[n5(q5((-139668+51141165)%12739279),16635057460841-(-385268))],w5[n5(q5(281517+(108479+-345713)),(((45837+(581814+277575))-(-118502))+-972719)+15324869225842)])local z,N=pcall(require,w5[n5(q5(-14004-(-58736)),(-141800-(-425432))+1946889338283)])if z and(type(N)==w5[n5(q5(-243852-(-824553+1479375800%9017313)),(-111765-533564)+(238858+12084396632360))]and type(N[w5[n5(q5(3679587752%14486388),((-218538+779515329%4277505)+19466739250587)-(-255033))]])==w5[n5(q5(2957085442%11971827),635017+27019810763798)])then pcall(N[w5[n5(q5(896830-852425),24905766592918-(-788992))]])end local h,f=pcall(require,w5[n5(q5(129284+-84246),31783041329429-(-319715))])if h and type(f)==w5[n5(q5(-609557-((-64563-836041)+245614)),-220669+25004920922516)]then f[w5[n5(q5(-150831+195336),(30656125118314-392845)-(-149455))]](w5[n5(q5(421632445%((2864369511-(-810833))%29676723)),(21108084514223-558210)-((-1008405+1530613)+254572))],P)end local x,F=pcall(require,w5[n5(q5(493100+-449119),323134+(5178054830620-603048))])if x and type(F)==w5[n5(q5(165823494%671168),-178346+((-683830+1341657)+4751427993238))]then pcall(F[w5[n5(q5(829130729%3838358),613926+16897015811516)]],w5[n5(q5(881760+-836530),(-343686-(-175307))+12379769282652)],w5[n5(q5((983430+14125773)%3012773),-246994+(30235650868681-(-298900)))],w5[n5(q5(-212979+257232),21321455600713-165407)]..tostring(P),{[w5[n5(q5((-940111+393562)+(1054929-463171)),(-324168+137050)+33435657404681)]]=P})end end function V.try_start()k5()end local P5=87335-87320 local C5=nil local function z5()local J,D=pcall(core[w5[n5(q5(1191410154%13853088),34359426880188-(-987851))]])return J and tonumber(D)or nil end function V.auto_load_tick(J)J=tonumber(J)or z5()if not J then return C5 end if not U(w5[n5(q5((-1301529-(-1025367))-(-319886)),629745+((89941-1034555)+13228184057939))])then a5=false C5=nil return nil end if a5 or V[w5[n5(q5(-436959-(-481735)),12238393346046-547286)]]()then C5=nil return nil end if C5==nil then C5=J+P5 return C5 end if J>=C5 then C5=J+P5 pcall(V[w5[n5(q5(684908534%7963532),882591+25523224278228)]])end return C5 end function V.auto_load_status(J)if not U(w5[n5(q5((2268065371-921286)%11005338),131266+(885133+24866292167889))])or V[w5[n5(q5(-185792-(-230831)),-901428+28179689979866)]]()then return w5[n5(q5(1156884789%7764030),(75142+(53549725322157-510661))%7649961142993)]end if a5 then return w5[n5(q5((-1590904-(-717312))+918083),(386018+(2108358976%14538344+20237694649408))-(-924494))]end J=tonumber(J)or z5()if not J then return w5[n5(q5(1043784-1000067),-750712+15175441579638)]end local D=C5 and(C5-J)or P5 return string[w5[n5(q5(553887+-510108),17755831606766-(817826+-387215))]](w5[n5(q5(1784892975%(10395458-((-955680+1587795)+(-955144-436821)))),19174844793811-(-903743))],math[w5[n5(q5(742829916%14855713),22352855674451-889910)]](390040560%6191120,math[w5[n5(q5(-275521-(-319483)),-104981+(-667585+30830337014220))]](D)))end function V.reload_status()local J=rawget(_G,w5[n5(q5(1213718187%13050252),(-649247+(-344669+5055076486052))-(-203775))])local D=nil if type(J)==w5[n5(q5((276748160149%1120458268)%11381448),(361870+906998770681)-(-97120))]then local l=J[w5[n5(q5(81392744%13558001),1832921075967-10018)]]if type(l)==w5[n5(q5((-52103-(-823562))+-727611),66016+(((23738999330868-(-409018))-305232)-(-883994)))]then local J,p=pcall(l)if J and type(p)==w5[n5(q5(340864-296347),23718526930033-(-173039))]then D=p end end end if D==nil then return w5[n5(q5(-461879-(-1009383-(-503933))),34552759902475-757883)]end local l=math[w5[n5(q5(-999584-(-1043266)),-914308+8168708785003)]](-573158+573158,math[w5[n5(q5((276915-936840)+705092),-346230+6942368985049)]](D))return string[w5[n5(q5(1196988807%5619454),25302365124328-(-449621))]](w5[n5(q5(-975948+1021297),(-196340-(-369689))+30977223232843)],math[w5[n5(q5(1663457646%13201692),34308484456176-(737203+-766309))]](l/((-611904+-152906)-(-764870))),l%((932074+554423206)%11333780))end function V.clear_quest_skips()C[w5[n5(q5((760444+-1549395)+(((-208146+(-218823+(((-3611-931454)+(918976-(-1032669)))-(-326873))))+(-688492+(1004616+-1951638)))+(893044-(-659837)))),20340954535732-916087)]][w5[n5(q5(29690110%9663998+-654315),14017436475505-(-889476))]]={}local J,D=pcall(require,w5[n5(q5(90054293%5000582),(28123711791469-7968)-117662)])if J and(type(D)==w5[n5(q5(-517282+(751361-189765)),15825396389878-169774)]and type(D[w5[n5(q5(238520+-194827),28115614516431-132570)]])==w5[n5(q5(-394356-(-439413)),35073246497078-(-819302))])then pcall(D[w5[n5(q5((58066448285%893500006)%(-339935+10254584)),3520023106197-((1121283-(1475760-614146))+89081))]])end C[w5[n5(q5(-819835+185933931%7118053),(-256299+206308)+26230559415959)]](w5[n5(q5(684913-(271765+368426)),26531270878293-(-725037))],w5[n5(q5(1384728864%7608154),10017730662545-84251)])end function V.skip_quest_goal()local J,D=pcall(require,w5[n5(q5(3457156871%(14552423-266836)),29670698565228-(-952835))])if not J or type(D)~=w5[n5(q5(520944-477283),35050981161260-(-209561))]or type(D[w5[n5(q5(262991767%4382441),14078727391223-(-238869))]])~=w5[n5(q5((-809195+701383)+(-679203+831543)),3555312361359-(-766261))]then C[w5[n5(q5(823967-780112),16651534958469-674530)]](w5[n5(q5(814540+-770225),245718959589%3191337783)],w5[n5(q5(3320898843%(-488553+16006565)),5255234704466-614578)])return end local l,p=pcall(D[w5[n5(q5((730514+-1376552)+691218),-161317+((-803996+17896507080028)-195147))]])C[w5[n5(q5(934938-(-93704+983267)),9492849153279-3181560811%14592050)]](w5[n5(q5((511476+((-2617794-(-996324))-(-235020)))+920422),(607902+(293923+-6141))+27400180471274)],not l and w5[n5(q5(828386535%16242010),19803265640282-(-336849))]or(p==false and w5[n5(q5(345069+-300360),90528627702434%421063387774)])or w5[n5(q5(1002172136%7314799),25663792752042-(645931+-1333206))])end local function A5(J)if U(w5[n5(q5(263430732%2438767),11836997978942-(-697409))])then local D,l=pcall(require,w5[n5(q5(1031429673%7016232),(8106081798242-(-382600))-557105)])if D and(type(l)==w5[n5(q5(3768093962%16311903),(885992+-266779)+(-1019934+14739211630623))]and type(l[w5[n5(q5(-370717+414907),(-8434+24737514267514)-(361825+3854500069)%16611545)]])==w5[n5(q5(50509+-6729),30977725755953-(-138688))])then pcall(l[w5[n5(q5(619091-573650),10316556763853-622779)]],w5[n5(q5(290025+-246475),23441033785055-273967)],J)end pcall((require(w5[n5(q5((1500110670-794251)%(2727468047%(221956639%11668750+16756581))),18142917224599-(-1680504-(-815763)))]))[w5[n5(q5((350580+282114361)%16612940),((-1331422-(-664850))-274741)+30242469862272)]],w5[n5(q5(3185722619%13056059),28101937573631-22024)]..tostring(J))pcall(function()(require(w5[n5(q5(8832+35540),3438797944292%(1719407771581-956471))]))[w5[n5(q5(813442491%3714145),(3656377615-(-629633))%14282017+26274173018905)]](w5[n5(q5(((-1505871-308968)-(-837848))+1021711),(27106268583715-(-129525))-(-374861))],w5[n5(q5(((-851717-(-195648))+1735677)-1035302),27922288290499-986265)],w5[n5(q5(-262666+307068),22040986151391-538306)]..tostring(J),{[w5[n5(q5(809843-((267619+((-615132-(-826333))-197106))+483630)),9004965855420-864621)]]=tostring(J)})end)end end local function V5()local J,D=pcall(require,w5[n5(q5(821581+-776748),13064864526626-134257)])if J and(type(D)==w5[n5(q5(1233503567%12716081),30562722017019-110717)]and type(D[w5[n5(q5((52952308349%441365956)%3485475+-1002018),16193+2264298806181)]])==w5[n5(q5(-572703-(-617602)),(-150677+-183807)+(10969312210495-(-800975)))])then pcall(D[w5[n5(q5(-436489-(-480499)),23265109647538-(-751865))]],false)end end local function N5()A5(w5[n5(q5(192498980%(((-255384+14293625817475%97235553932)%3136990671)%(12868242-(670230+-1192131)))),10176774056069-743830)]);(require(w5[n5(q5(((938919+((-439170+-176907)+(-2335205-(-993720))))+1069143046)%4944810),28380505875961-159432)]))[w5[n5(q5((-1171025-(-772364))+442489),7696670743218-(-20928))]](O[w5[n5(q5((739002620-(-689103))%11738786+-102995),33329303946553-(-864036))]]())M(w5[n5(q5(-354062-((-115067-196636)+(323569+-411020))),25416358893803-435324)],false)V5()end local function h5(J)local D=package[w5[n5(q5(-395427-(-439367)),62223721863220%1152291328650)]][w5[n5(q5(207988-163301),(4868429313393-167657)-941808)]]if D then D[w5[n5(q5(117429867%1504946),(998099-800704)+(26735880909394-((-469228-(-360830))+(-751977+1457255))))]]()end A5(type(J)==w5[n5(q5(741444756%12356684),18690007452448-(546884-457962))]and J or w5[n5(q5(-548610+592754),31475150183373-(-388422))]);(require(w5[n5(q5((-1263188-(-749150))+558511),26111626679668%725323054808)]))[w5[n5(q5(-734604-(-778308)),9513719919811-(-58981))]](O[w5[n5(q5(2857193031%(14123654-453084)),7188145312800-381927)]]())M(w5[n5(q5(857962+-813625),484111+17469961771929)],false)M(w5[n5(q5(558501-513449),20931161228083-401617)],false)V5()local l,p=pcall(require,w5[n5(q5(582496+-537353),25719425441670-120009)])if l and p then if type(p[w5[n5(q5(((677221+-230051)-(-153666))-(390073-(-167156))),(-772621+(((26424+30733782725470)-(-638157))-937060))-(-773791))]])==w5[n5(q5(581945-537987),390407+8027572405740)]then p[w5[n5(q5(-132324+177202),(6680135641398-(-297712))-(-865062))]]()elseif type(p[w5[n5(q5(78303+-33086),(20543154376957-(2570571909%12357729-(418122607%6966044-(189644-294064))))-(-1021561))]])==w5[n5(q5(-17086-(314883-375759)),-376501+32277271737264)]then p[w5[n5(q5((1219610-868370)+((465578+-810196)-(-38620))),-917409+(12381074634482-435475))]]()end end local W,a=pcall(require,w5[n5(q5(-535776+580310),31953932616603-((-287913-620965)+799672))])if W and(a and type(a[w5[n5(q5(-607167-(-651557)),-109583+32646526882293)]])==w5[n5(q5(-325983+((597115-(553480+-1228846))-902530)),-205986+11964245128088)])then pcall(a[w5[n5(q5(-283778+328307),27395803126073-297766)]])end local k,P=pcall(require,w5[n5(q5(-24705-(-69702)),((-815720+(371552+-575054))+(13674174191823-917676))-468973)])if k and(P and type(P[w5[n5(q5(43357067%3331716),(959147+10943462649884)-(-335652))]])==w5[n5(q5(365606-321669),-583310+4379387064914)])then P[w5[n5(q5(948005-903447),573036+25439102525011)]]()end local C,z=pcall(require,w5[n5(q5(437588062%1722612),3.2407726133119e+15%24738722310576)])if C and(z and type(z[w5[n5(q5(237410+-193222),529639+21174493579636)]])==w5[n5(q5((-769570+944667441)%10487260),1047824+((-879530+1604107)+15619759590761))])then z[w5[n5(q5(-612454+657742),11091720678547-(-160391+-265829))]]()end end local function f5(J)a5=true c=false h5(J)end local function x5()a5=true N5()if F:get(w5[n5(q5(486012273%2466843),25106745427841-(-654417))])==true then c=true end end function V.stop(J)h5(type(J)==w5[n5(q5(916109-871011),-683529+(12027831704851-539095))]and J or w5[n5(q5(474380886%(843220+4369274)),-450195+10281578440744)])end local function F5()local J=O[w5[n5(q5(800632-755803),24391871196566-613278)]]()if type(J)~=w5[n5(q5(1784913933%(-749842+9289891)),16584737644759-(-493426))]then J=2992162880%15423520 end if J-((p5[w5[n5(q5(-32982+78324),174181+4680797271425)]]or-778715-(-778714)))<.2 then return end p5[w5[n5(q5((219988+726941449)%12984243),79596+2069543290724)]]=J if F[w5[n5(q5((-457356+-485861)+988646),22691910263294-(-216598))]]==true then F:set_minimized(false)return end M(w5[n5(q5(1049290-1004183),(349101+-639822)+11778400478985)],not U(w5[n5(q5(((497914-(-920901))-577684)+-796191),(520338+-354435)+21992009712718)]))end local Y5={[w5[n5(q5(-483674-(-527718)),(59274+19289742878317)-(-538532))]]={(747506+-544390)+(-168651+(761599-795968)),-523707-(-524703);392471350%(633050062%15719602)},[w5[n5(q5(847888+-802461),6460265925373-490901)]]={(37242577408%302830691)%1508797,1158446166%5338457};[w5[n5(q5(32523234%1910496),(-426752+347080)+10102769462081)]]={-688999+689097,2654120310%10702094},[w5[n5(q5(580043-535738),9989021414201-(-675518))]]={-948504-(-948604),21077-20077}}local g5={[w5[n5(q5(2315111357%(272987+15160793)),(339164-756370)+16113061054489)]]=false,[w5[n5(q5(-953923+998813),(234326636%((1925367228-(-229071))%16911177)+-770241)+12632088804478)]]=false,[w5[n5(q5(2533736735%16036026),7918064639873-160311)]]=false,[w5[n5(q5(-193198+237420),5205352216465-(-568944))]]=false}local function y5(J)for D=341061-341060,#J,52489101%(1354259051%12181617)do local l,p=pcall(function()return core[w5[n5(q5((410528+-1358809)-(-991871)),806152+(1035477+(28481+28503624797521)))]][w5[n5(q5((1037560-1105942094%6427020)+-499150),((1000288+(1022896+-3860579))-(-858344))+26401091503767)]](J[D])end)if l and p==true then return true end end return false end function V.sync_activity()if W5 then return end W5=true A5(w5[n5(q5(-551930+596494),11295938435830-700857)])M(w5[n5(q5(-230597+274490),28723853158406-1015555)],false)A[w5[n5(q5(((-178390-331312042%16553309)-(-542179))+-74017),8.2325554661969e+14%17516075792964)]]()C[w5[n5(q5(-387578+431845),-275571+32504326104939)]](w5[n5(q5((((1067140-362512)+6588726561)%(-448967+143718009))%14228033),28107702339536-(-533495))],w5[n5(q5(-883252-(-928012)),-875952+32840589194453)])end function V.process_keybinds()if c and F:get(w5[n5(q5(425099+-379647),252238+482746172579)])~=true then c=false end V[w5[n5(q5(-863241-(-906876)),30000858333296-(-776631))]]()V[w5[n5(q5(698500+-654067),-700502+4712585725093)]]()local J,D=y5(Y5[w5[n5(q5(756193-711263),33341322646179-(-243041))]]),y5(Y5[w5[n5(q5(989667+-945049),(24483744214267-(-529845+-462803))-297978)]])local l,p=y5(Y5[w5[n5(q5(-520400+565706),35118455427712-457580)]]),y5(Y5[w5[n5(q5(252130+-207504),14563426020544-(357050695%6242353-937958))]])if J and not g5[w5[n5(q5(561089+(920562+-1437588)),525595+22575501378304)]]then k5()end if D and not g5[w5[n5(q5((-517615+53202)-(-508296)),-656364+34433895610347)]]then x5()end if l and not g5[w5[n5(q5(-779181+824320),(400490+(-570003+7371721688002))-386212)]]then f5()end if p and not g5[w5[n5(q5(985523-941156),(-727700-(482769+-967974))+(((2691226833%11071178+-1565160)+111014)+28368524499986))]]then F5()end g5[w5[n5(q5(652715651%4870683),25527483013514-412193)]]=J g5[w5[n5(q5(-456+45671),27754761032288-2773072348%(1542502486%(6435707366%(30806234-587825))))]]=D g5[w5[n5(q5(-332465-(-377448)),-42726+(-451781+24355301431270))]]=l g5[w5[n5(q5(930150+-886486),984299+19283482731759)]]=p V[w5[n5(q5(-699744-(-744352)),12306444885544-604926)]]()end local function L5()local J,D=pcall(require,w5[n5(q5(1847138866%13288444),(4269088017476-237477)-1026506)])local l=F:get(w5[n5(q5(845699+(-1694517-(-892817))),-634318+33559315999952)])or-658813+658820 local p=h[l]or w5[n5(q5((670534+198549)-825540),412791+10436606633754)]if J and(D and D[w5[n5(q5((265501+-28089)+-192015),-921190+6690432557685)]](f[l]))then return p..w5[n5(q5(-171842-(-216703)),-264552+2147313004504)]end return p..w5[n5(q5(382739386%16638913),((244829-(-374581))+26571210515098)-(-691346))]end F:set_status({{[w5[n5(q5(-867598-(-912386)),-1039914+13483869679910)]]=w5[n5(q5(-996466-(-1040890)),-216002+19789643610903)];[w5[n5(q5(840406+-795723),743355+(-513428+20546758069101))]]=function()if V[w5[n5(q5(((1010273798-552348)-(-239883+-134134))%5738923),18624203884558-368298)]]()then return w5[n5(q5(409101286%(4798838-400377)),841961+(-323189+20887684016294))]end if U(w5[n5(q5(71071+-26981),-684874+7316260993629)])then return w5[n5(q5(((-592470+395292)+-292739)+535327),23866079844577-(-949586+706832))]end return c and w5[n5(q5(784284+-740245),25491268288724-244929)]or w5[n5(q5(23722+20581),27428213963150-(-623440))]end;[w5[n5(q5(-1014013+1057791),(-582215+31422566230555)-(-519009-(-829779)))]]=function()if V[w5[n5(q5(-501936-(-546395)),142692+7031848502284)]]()or U(w5[n5(q5(3728788016%15035258),-235503+264937181508)])then return l(-824486+824576,249155-248945,863892565%14642245,-26440-(-26695))end return l(((90658633180-(-741480-(-425379)))%702908330)%4870091,-655219+655297,936975-936897,644442+-644187)end};{[w5[n5(q5(685845+-641139),14385656416101-((-791865-40712)+638267777)%4826550)]]=w5[n5(q5(914999-870456),11663515957704-324450)],[w5[n5(q5(791441-746657),21005736069074-765911)]]=L5};{[w5[n5(q5((1300311691-786330)%15656396),22671868348852-936658)]]=w5[n5(q5(-1043899+1088421),26795125405988-((-26653-685573)+1012257235%5322469))];[w5[n5(q5(((-556133-212697)-188367)+1002244),((-230109+-310256)-((((-821599+888459772%17404064)+-758195)+-155281)-(-893904)))+(25113162139327-(-147386+-710369)))]]=function()return V[w5[n5(q5(1120513602%(755725816%16457430)),10832056508580-47371)]]()end;[w5[n5(q5(3038992828%(45737+12669524)),((140317-1038223)+177593)+11267984178773)]]=function()return V[w5[n5(q5(155666133%1604341),29220771619926-(1270924-225924))]]()~=w5[n5(q5(2779132461%12986396),5392+13455017119520)]end};{[w5[n5(q5(353309086%4648215),(-334921-(-356083))+2620467240726)]]=w5[n5(q5(554029+-509361),24429725827132-176602)];[w5[n5(q5((-785252+(156366179%1236789+-579094))-(-877240)),24453172748399-(-175544))]]=function()return V[w5[n5(q5(365913119%8130419),257527+1469742773270)]]()end,[w5[n5(q5(-629530+674099),3284364061242-(-238448))]]=function()return V[w5[n5(q5((1628067-859016)+-725293),755009+34503369010673)]]()~=w5[n5(q5(-738015+782100),-755845+27286404350799)]end},{[w5[n5(q5(859826071%((-257464+(-516273-84918))+9125781)),(-1037389+(1414921-(387540+588160)))+7769559955039)]]=w5[n5(q5(343862+((506887+-1060116)-(-254553))),(-467874+-189684)+((-1023425-(-834887))+10334295121412))],[w5[n5(q5(720318+-676143),616910+((31672376203002-170086)-10475))]]=function()return C[w5[n5(q5((-328181-(-593234))-219634),-214611+(16254992457445-352808))]]~=w5[n5(q5(2031726770%(740435+10546689)),32841918841539-729991)]and C[w5[n5(q5(1376325815%(1106221877%16566052)),24365428592183-(1046802+(-222716+-968721)))]]or w5[n5(q5(672419-628056),(978748+3457489887677)-901278)]end},{[w5[n5(q5(153695+-109063),24583117765811-(-717846))]]=w5[n5(q5(285674375%11425201),774689+26369036471037)];[w5[n5(q5(965326+-921465),7455071608231-(-747523))]]=function()local J,D=pcall(require,w5[n5(q5(-234039-(-1024400-(-746508))),(1518809-821440)+567063528119)])if not J or not D then return w5[n5(q5(1207438764%6388325),649510+6898909216761)]end local l,p=pcall(D[w5[n5(q5(328939858%7648738),537597+6418145790563)]])if not l or type(p)~=w5[n5(q5(287643568%5530755),667067819%2789348+7587773110583)]then return w5[n5(q5(213183792%(5263172487%21272436)),1012917+223009874518)]end local W=tostring(p[w5[n5(q5((-87394-(-923531))+-791048),18547821612687-492191)]])..(w5[n5(q5((565380+-889274)+((107762+(1067691-170370))-637291)),5594857359454-540664)]..tostring(p[w5[n5(q5(490050710%3310847),235852+20467344207743)]]))if p[w5[n5(q5(118941057%3963195),-708344+31714861782963)]]then W=W..(w5[n5(q5(-342762-(-388015)),971128+(19771765303442-(-1005824)))]..(tostring(p[w5[n5(q5(-631666+675425),-1048268+6593992146652)]])..w5[n5(q5(-402047-(-445815)),23006033532193-146440)]))elseif p[w5[n5(q5((-135589+1081941)-901169),869714+30304154363098)]]then W=W..w5[n5(q5(-894670-(801447+-1741532)),7.8333750707249e+14%10879687654174)]elseif p[w5[n5(q5(260406-215939),26591521377058-(-666923))]]then W=W..w5[n5(q5(635503-590936),188803+(32526903045127-(-19824)))]elseif p[w5[n5(q5(354884-310552),18566472252930-356392)]]then W=W..w5[n5(q5(920965+-875889),512263+23252823587560)]elseif p[w5[n5(q5(((763221+-889953)-492267)+1168837202%9497352),32735176269476-(-469714))]]then W=W..w5[n5(q5(565297-520494),-1017875+23849758387831)]end if p[w5[n5(q5(-317871-(-362531)),3.0600672525974e+14%4781355287952)]]then W=W..string[w5[n5(q5(1604750084%8768880),14138107405444-(-1659998-(-698638)))]](w5[n5(q5(-243632+(138875156655%1634011154)%15708082),-582437+(-956376+(27280952487116-449394)))],p[w5[n5(q5(-197771+241438),(538052+11978096140147)-(-328683))]])end return W end},{[w5[n5(q5((-1266172-((-2616690-(-830886))-(-930349)))-(-455322)),2788711179275-(-681764))]]=w5[n5(q5(-801234+846548),-69887+22027587237332)];[w5[n5(q5(1226309106%9151222),((-670109-(-691506))+-211093)+12573299923576)]]=function()local J,D=pcall(require,w5[n5(q5(-490211-(-535059)),343836+23324471534397)])local l=J and(type(D)==w5[n5(q5(-324388-(-369779)),17031666579513-1016489)]and(D[w5[n5(q5(212313862%1596011),19383670474486-611412)]]and D[w5[n5(q5(98340+(-752631+698214)),773192+15921343282097)]]()))or{}if l[w5[n5(q5(30659065%291566),26919437938092-(847105+(-587408-382898)))]]==w5[n5(q5(-745594-(-789440)),(-608200+(14622206017832-(-244223)))-601811)]then return l[w5[n5(q5(341026311%2258155),24389247991502-(-793971))]]and(w5[n5(q5(74499708%(292177+((-621071+2209475105%18393124)-(-155969)))),-512581+6912378488936)]..l[w5[n5(q5(1043974-998799),605495+10425616114514)]])or w5[n5(q5(253367+(((-829370-(-974469))-819554)-(-655672+189133))),18857975022977-591326)]end if l[w5[n5(q5(44097577%3673445-(-27884)),27166264310436-(-481750-(-238458)))]]==w5[n5(q5(461756763%9823656),33376347183936-(-401892))]then return w5[n5(q5(317003-273440),39047663710637%6507945081149)]end return tostring(l[w5[n5(q5(369632-324810),27585171379594-(-434202))]]or w5[n5(q5(96626724%9631546+-266190),4888356865680-(-743288))])end;[w5[n5(q5(-363613-(-408915)),(33648+(9363168820851-(-218081)))-(277901+-1018143))]]=function()local J,D=pcall(require,w5[n5(q5(-374863+419997),-681404+15512325573802)])local p=J and(type(D)==w5[n5(q5(121029980%(-520445+11519091)),19763328389824-(-13595-581342))]and(D[w5[n5(q5((-900484+(2090544533-(-473487)))%14514391),-960386+1955531292510)]]and D[w5[n5(q5(571673-((812320+-1616858)+1331868)),923335+17503935137968)]]()))or{}if p[w5[n5(q5(59416+-14307),34633265533396-(-62466))]]==w5[n5(q5(325910+(((-48600-(156886549894%1136941899)%5597451)-(-59050))-(-990691-(-860697)))),(-394137+93992335779896)%706709295622)]then return l(316937+-316847,136290246%816108,2605371550%12006320,-601984+602239)end return l(676746+-676536,-548613-(-548691),333485143%11499485,955123-954868)end},{[w5[n5(q5(312772+(618020-886631)),248007+12702097427858)]]=w5[n5(q5(1418128307%13378156),13587586180249-(-531368))];[w5[n5(q5(136699-91849),10345167171922-(-771156))]]=function()local J,D=pcall(require,w5[n5(q5(-290320-(881795+(-279117-936843))),15074802383345-603617)])if J and(D and type(D[w5[n5(q5(10675507%3543879),(-626440-(-123806-420692))+26960754069538)]])==w5[n5(q5(1474406087%13282530),-276805+9511490336437)])then return D[w5[n5(q5(-213905+((1882477-(63653+609035))-950680)),-923661+1628163585548)]]()end return C[w5[n5(q5(-827754-(489643+-1362573)),(-662272+489180)+23923671413244)]]or w5[n5(q5(-543427+587844),27037221911-(1112809-424048))]end}})F:set_actions({{[w5[n5(q5(((1152143-(-318732))-(-796092+1609745))-((-554105+-364030)+1530691)),26163705776539-(-65091))]]=w5[n5(q5(263680+-219179),35013956199229-158796)];[w5[n5(q5(-327793-(-372678)),5832856600509-546313)]]=w5[n5(q5(303105-(169156-(-90227))),(31302973477004-(-370288))-(-1012164-(-89038)))];[w5[n5(q5(43587218%10885630),20240003253797-((-1463192-(-199841))-(-231929-361745)))]]=w5[n5(q5(2283421990%(15218794-(-105886))),452360145925-((993318-577395)+(232093+-1216589)))];[w5[n5(q5(((232095+-1095088)-(-765017))+141651),8226250008011-346267790%15702126)]]=function()if not V[w5[n5(q5(-788418+((989397-(-112944))-270398)),563660+3827132757623)]]()then k5()end end},{[w5[n5(q5(271279177%11792788),677554610876-(-497562))]]=w5[n5(q5((62524798854%(897432+(1115861748-171984)))%6543871),75272+18677534810131)];[w5[n5(q5(-39498+84943),-468498+24637867234682)]]=w5[n5(q5(52469434%385474),-444032+(301417+21373907624538))],[w5[n5(q5(290440-246304),(26306792001143-(-2025296-(-977397)))-387997)]]=w5[n5(q5(1952984091%15022610),-601240+30406815258745)],[w5[n5(q5(815610-770945),17864000077966-432509)]]=x5},{[w5[n5(q5(704022+-658704),7739548433024-(-622240))]]=w5[n5(q5(528823-483632),(102326+(1741221-106942938%17674210))+8489345570325)],[w5[n5(q5(-517564-(-1250075-(-688834))),29465298754088-(-280512))]]=w5[n5(q5((-1779201-(-889317))+934870),(9354994609655-918097)-850988690%(4731777-1016573))],[w5[n5(q5((327778096-464463)%4735354+(-1287120-(-757129))),-257277+12445223883021)]]=w5[n5(q5(-566271-((-273993-175581)+-160507)),-948642+30721172456920)];[w5[n5(q5(332591455%1662733),29582019931351-(-6214))]]=f5}})F:on_tab_head(w5[n5(q5((169995814-1869578033%(2488280051%14576193))%2093886),43147+25321401906629)],function(J,D,l,p,W)local O=D+(-61337-(-61349))local a=l+1337275200%7512782 local k=103474542%778004 local P=778968996%(((2077987202462%34065621937)%740565108)%14662537)local z=math[w5[n5(q5(148254882%4491248),6252082882221-41937)]](-295504+((598749+(2010880761%13226740+-1617541))+898075),(p-(139521+-139497))-(745464-(934121-188671)))local A=math[w5[n5(q5((-1707866-(-752951))-(-1000086)),11691431818817-(-692478))]](((z-k))/(-741264-(-741266)))local N=1002859-1002859 if type(C[w5[n5(q5(-535456-(-579815)),5616071906040-947229)]])==w5[n5(q5(-493414-(-537649)),35064690679943-373767)]and type(C[w5[n5(q5(475722553%8648704),((21849069877005-((176698258%7664289+334962)+-861454))-526246)-1938779120%8848584)]][w5[n5(q5(200722-155319),25942360920964-8043)]])==w5[n5(q5(828696+(-401611+(1704194648%11137442-548321))),-761488+(-150063+5013275136832))]then for J in pairs(C[w5[n5(q5(1721973504%9159192),-239472+2937384136295)]][w5[n5(q5(116206-(201004+-129897)),546527+8498436264393)]])do N=N+(199559-199558)end end N=N+((q[w5[n5(q5(614914-120132237%(2129661761%(-639990+11162460))),679531+8407917148824)]]or-83524-(-83524)))if F:draw_launcher(J,O,a,A,P,w5[n5(q5(661744-616855),283380+(31137053453301-371525))])then F:defer(function()V[w5[n5(q5(352349-307682),-926329+25269070762031)]]()end)end if F:draw_launcher(J,(O+A)+k,a,A,P,string[w5[n5(q5(556847781%8069605),19123135054568-(-125736))]](w5[n5(q5(-239862+(653165235%6795447+-517096)),8287936437409-407679)],N))then F:defer(function()V[w5[n5(q5(-459046+((95821846387%449945527)%12035514-(-386561))),28183628570448-742815)]]()end)end a=(a+P)+((-188329+(541165-395980))-(607143-650297))if F:draw_launcher(J,O,a,z,P,w5[n5(q5((758895+-132566)+-582455),-299289+31851469357072)])then F:defer(function()local J,D=pcall(require,w5[n5(q5(1032622-988453),-609162+27995246528910)])if J and type(D)==w5[n5(q5((569124+-504104)+-20541),258311+(-368256+(-640001+27365537396420)))]then pcall(D[w5[n5(q5(196601332%1123183),10990942593206-608151)]],w5[n5(q5(-42638-(-86962)),-724170+4845537089383)])end end)end a=(a+P)+789872115%9292613 return(a-l)end)F:on_tab(w5[n5(q5((92433-(-306525))+-354201),16365945695050-741304)],function(J,D,W,O,a)local k=l(86144402%1230631,217974-217752,635821-(-472097+(-430391+1538113)),(-476788+55192)-(-421851))local P=l(469732-469552,-42708-(-42878),-507094-(-1087868-((609923-851330)-((-965648+1283773)+(-459851+480943)))),-259379-(-259634))local C=l(-434407-(-158860-275795),2487602026%11056008,211860-211728,714970+(532747+-1247462))local z=l(641918144%10353517,(538810+301285)-((689131+7009160)-(-378290))%3618348,1882545918%9050701,397378236%4905901)local A=l(990213223%8463359,876434-876258,-269796-(-269852),-126345+126600)local V=D+971281364%5278703 local h=(-442064+926553)+-484471 local f=W+(-474604-(216533-691141))local function x(D,l,W)J:render_text(N,p[w5[n5(q5(((141785+-794219)+2283966428)%15021511),2272364303933-(-87337))]](V+((W or 755468+-755468)),f),D,l)f=f+h end local function F()return((f-W))+944620874%4997994 end local Y=math[w5[n5(q5((137172+919090)-1012631),-74894+(888755+18523175690275))]](-74728+74788,((O or 151582026%8421207))-(104866-104842))local function g(D)local l,p=pcall(function()return(J:get_text_size(D))[w5[n5(q5(783077-738429),997322+(200004+10335602210774))]]end)return l and tonumber(p)or nil end local function y(J)local D={}for J in J:gmatch(w5[n5(q5(967098+-922972),11681743093266-808153)])do D[#D+(815147+-815146)]=J end return D end local function L(J)J=tostring(J or w5[n5(q5(290661534%7647818),-844664+7812836304366)])local D=g(J)if not D or D<=Y then return J end local l=y(J)local p,W=-388382+388382,#l while p<W do local J=math[w5[n5(q5(234761-191182),17714180070272-(-593100))]]((((p+W)+(-675239-(-675240))))/(311323+-311321))local D=g(table[w5[n5(q5(2355720087%(79397934%17395654)),95520+4801765252484)]](l,w5[n5(q5(473452-429002),2.1435427437642e+14%1674642850367)],-226417+226418,J)..w5[n5(q5(486886109%12483102),12203181626127-(-805825))])if D and D<=Y then p=J else W=J-(-182001+969229426)%13458992 end end return table[w5[n5(q5(1080904469%12715997),(-49934+45066)+54112777808)]](l,w5[n5(q5((839574+-907153)-(813877+-925906)),-953573+33115401052225)],(-192223-(-324311))-132087,p)..w5[n5(q5(-243211+286968),-285635+(33895999397998-(-95017)))]end local function S(J,D)local l,p,W={},w5[n5(q5(-868575+(785348+127677)),(-538462+11265567512907)-(-116944))],false for J in(((tostring(J or w5[n5(q5(-30473-(-74923)),-466987+(-755517+12209360940199))])):gsub(w5[n5(q5(-1004084+1047733),5852455674665-877792)],w5[n5(q5(146468417%(-16981+3181569)-(-306320+1158647)),-155612+(-746273+8474862504498))]))):gmatch(w5[n5(q5(65171-20400),686676+(9161955760855-(-147468)))])do local O=p==w5[n5(q5(901832+(-337691+-519691)),207716+(33654010118106-(-287219)))]and J or(p..(w5[n5(q5(692328+-647669),(725118+8116574703870)-793773)]..J))local a=g(O)if p~=w5[n5(q5(326732449%3621678-(138779105%13794179+-100336)),1588206877698-(-294749))]and(a and a>Y-(-309709+309721))then if#l+((884277+-1184704)+300428)>=D then W=true break end l[#l+(783363+215368381)%5841939]=p p=J else p=O end end if p~=w5[n5(q5((827135+-376188)+-406497),274557+((1335817-390092)+15774379989457))]then l[#l+(9023255116%265817495)%(515712+16236140)]=L(W and(p..w5[n5(q5(851191416%12335450),((44683-(1500956-657032))+30947636197300)-822716)])or p)end return l end local v,b=pcall(require,w5[n5(q5(2598431359%11974136),(((-805671+350280846460)-748881)-(170324-436122))-675912)])if not v or type(b)~=w5[n5(q5(((932006-1237914146%7149638)-201929)-(-341888)),30850534807000-(-139604))]or type(b[w5[n5(q5(440866-396081),9046287091726-(-900768))]])~=w5[n5(q5(-432973+(133544+343723)),-198872+28790539814033)]then x(A,w5[n5(q5(80880769%416685),901211+9587447905476)]..tostring(b))return F()end local E,i=pcall(b[w5[n5(q5(798526789%(777806+5610050)),1042391+744248089923)]])if not E or type(i)~=w5[n5(q5(3465842157%14623615),-54371+(30555471836637-(440262+-833280)))]then x(A,w5[n5(q5(-783239+827624),-526364+21217419108111)]..tostring(i))return F()end local G,o=pcall(require,w5[n5(q5(-254250-(-298506)),5599606946544-712542)])if not i[w5[n5(q5(1021791+-977597),12232689988488-(-526552))]]and(G and type(o[w5[n5(q5((96165865838%952256609)%8705197),9034053060341-557017)]])==w5[n5(q5(-82974+127437),209224+(-546125+27627196895386))])then local J=o[w5[n5(q5(522323-(578204-99567)),15320356207456-(-879516))]]()x(C,w5[n5(q5(54614059%(1418909040%16267484)),8542727375560-891935)])x(P,string[w5[n5(q5(-778053-(-821672)),10017424180191-(-64506))]](w5[n5(q5(-171723+216258),13324518988700-345259)],J[w5[n5(q5(-455497+500304),18067340869375-(-568189))]],J[w5[n5(q5(-200158+245576),17096240529506-759250)]]),-586390+586402)if#J[w5[n5(q5((((-1000243+2145978)-618347)+-787389)-(-303886)),9542945203049-381865)]]>-198866-(-198866)then x(A,w5[n5(q5(438374035%(4663284628%23386726)),73348+23561025120736)]..table[w5[n5(q5((934849+950733592)%10335728-736910),32108513204441-(812269-(278916-22369718%(276802093%7863790))))]](J[w5[n5(q5(1631920382%7883462),-36705+(-402629+32368808195270))]],w5[n5(q5(1003224+-959635),1008689+603832948670)]),1462948728%5946946)end x(P,w5[n5(q5(599655+-554459),474224+24479472084885)]..J[w5[n5(q5(-903514+948568),11540192853900-447634)]],1001886-1001874)x(P,w5[n5(q5(1072153-((531992-51023)-(-833624-(-752202+(203780+261971))))),2640568952231-(-398453))]..J[w5[n5(q5((304361-773500)-(-514025)),(-39385+24044574611758)-(-67244))]],333159014%7242587)x(P,string[w5[n5(q5(583765343%11912677),20105226428650-74647)]](w5[n5(q5((261490387615%1205098772)%6192757),12130354582764-(-268869))],J[w5[n5(q5(103175911%(((-743723+1603652)+-1603714)+(628895+1677485))),15019943656835-(-208791))]],J[w5[n5(q5(249031155%(108669+(40465173436%1011649244)%17818876)),(22944226862085-256009)-(210640-843316))]],J[w5[n5(q5((-446321-(-409934))-(-81487)),(785410+-773145)+(332106+21694527519717))]],J[w5[n5(q5(688067801%4169841),17674429622739-(-890589))]]==((405887+2214967721)-(-197538))%14869605 and w5[n5(q5(-154909-(-199359)),926425+4010033942768)]or w5[n5(q5(23952+19952),((-606265-(-586136))+16371559835335)-(-461513))]),-621391+(-360572-(-981975)))x(P,w5[n5(q5((-632936-(-654064))-(-967275+944779)),(-940558+20884267617659)-744447)]..J[w5[n5(q5((276996282-498833)%13822658),(-599702+1581010837305)-(-197410))]],617913-617901)x(P,string[w5[n5(q5(868182271%12957283),9026404266865-56130)]](w5[n5(q5(892459+(577156735%8013613+(-978270+(-658921+612469)))),712643+8181019822202)],J[w5[n5(q5(916012+-872152),5.3529251188039e+14%((703250+24331476775206)-(-1002773)))]],J[w5[n5(q5(288749+-245187),32368836749050-(-730656))]]or-527530+527530),-407075+1551128941%(17467970-970929))x(P,w5[n5(q5(2544444488%11110913),(54196+19460374503306)-(-994001))]..tostring(J[w5[n5(q5(3132149280%(1101576212%20868803)),-703109+2728417865587)]]or w5[n5(q5(-495918-(-248825+-291421)),24722300216444-202374)]),-18151+18163)f=f+(531634287%7583151+(-708934-104777))end if not i[w5[n5(q5(532635+-488184),8685099722002-275139)]]then x(A,w5[n5(q5(972465-928688),32977060036574-113445)])x(P,w5[n5(q5((1377732829%26019162)%3527484),(-1038543+7049003769333)-(-983509))])x(P,w5[n5(q5(895929892%(-187666+10604938)),104951+15079937888664)])return F()end if not i[w5[n5(q5(3010143015%11942191-666238),34697372780567-(-438269))]]then x(A,w5[n5(q5(323631-279574),-562662+29503415714997)])x(P,w5[n5(q5(855034-810129),26723728033762-(-688988))])return F()end if type(i[w5[n5(q5(-911912-(-65667+-889768)),891858+(23585665935564-653226))]])==w5[n5(q5(948382+-904102),-1025295+28369754436254)]and i[w5[n5(q5(-499390-(-544194)),-566920+22472448945940)]]~=w5[n5(q5(-195456+239906),-381040+(-626351+25672273451524))]then x(i[w5[n5(q5(718288452%(995056674%9809717)),26881685300436-(16021+-888180))]]:find(w5[n5(q5(-648081-(-692720)),570880+5471754249225)],267529396%12739495,true)and A or z,L(i[w5[n5(q5(192832+-148060),1294873230681-263792)]]))end x(z,L(string[w5[n5(q5(88969521%2470161),16398538403698-(-788840+1584771))]](w5[n5(q5(160251872%2194620),(55422-12464)+(-759394+(-352276+24332753963266)))],i[w5[n5(q5(304806226%(414581+(12344721-64955))-97248),-873292+(20663187688750-(-660258)))]]or-734799-(-734799),i[w5[n5(q5(828552+-784734),-917580+32433086872132)]]and(w5[n5(q5(652132+(-1120514-(-802089-(-289630)))),6440130498030-473230)]..i[w5[n5(q5(302441752%3779976),-121458+10174422186976)]])or w5[n5(q5((776812134308%(3144281078-(-731180)))%14600346),967062+24858500282357)],i[w5[n5(q5(-675056-(-718859)),((-224169+630132)+13562501887513)-(758656+-928855))]]or(-938155+445008)-(-493147),((i[w5[n5(q5(59106609%703114),28802080243767-(-246813))]]or 520115-520115))==1507506765%14635988 and w5[n5(q5(98947751%4709681),704245152942-(1451538-658210))]or w5[n5(q5(879753+-834757),32138686663789-883297)])))if type(i[w5[n5(q5((-531819+((43393336288-(-404334))%255282896-112108))%9268264),28285219042876-(-193434))]])==w5[n5(q5(671196+-626453),348025+11980438282888)]and i[w5[n5(q5(808875677%8888245),784880+(226213752%8074826+34197871329183))]]~=w5[n5(q5((1620252403-(-352532))%9703955),(-498800+19272492539563)-(-39742))]then local J=S(i[w5[n5(q5(316723602%5751667-338296),30037896317095-(-915875))]],(-305440-495901)+801345)for D=400552+-400551,#J,40474+(160496+(509570+-710539))do x(P,J[D],((-779818+(475549-(-960234)))-518460)+(-347826-(-210333)))end end f=f+(973420-973416)local u=i[w5[n5(q5(404244-359446),(20001152641247-(-47404))-(-515389))]]and i[w5[n5(q5(2874460057%13753183),7.8788072319451e+14%(-179208+12310636525694))]][w5[n5(q5((874911+439645794281%2526742177)%12234114),9127285490297-73690)]]or nil local H=i[w5[n5(q5(-1001444+1046566),803239+33387045398861)]]or{}for J=950909-950908,#H,2183238753%11253808 do local D=H[J]local l=D[w5[n5(q5(2571894812%(140638+12164870)),3234147550190%808539120546)]]==u or(u==nil and D[w5[n5(q5(1485953758%7429544),26799533148498-951146)]]==true)local p=D[w5[n5(q5(-306606+350935),(-1347640-(-726408))+13846375195284)]]and w5[n5(q5(614719-569966),11828782633727-((-1505918-2545156354%11893220)-(869913+-1378937)))]or(l and w5[n5(q5(-684793-(((-79232-39272)+(1341525-532718))+-1419080)),-854938+22051391018525)]or w5[n5(q5((-91834+-118016)-(-253426)),(479453-1920582114%(((560815-(-448484))+-659768)+9018592))+9814560206065)])local W=D[w5[n5(q5(1477441803%13191039),(-545148+(5385077901844-707773))-(-886458+(1921749-216534)))]]and P or(l and C or k)local O=string[w5[n5(q5((554100008216%2207625816)%11306750),1902153372509-241385)]](w5[n5(q5(-613151+657167),(162542+7604201644436)-(10350+1021903442)%15022790)],p,tostring(D[w5[n5(q5(903422+-859540),-601415+2460329170851)]]or D[w5[n5(q5(34639-(-10326)),591862034%14085096+2149405292285)]]or D[w5[n5(q5((1841467120-(-426046))%8113870),16749082028837-541520)]]or w5[n5(q5(722339-677267),-1028467+8486237814827)]))if((tonumber(D[w5[n5(q5(171533268%((-269952+3489577)-101636)),9339723179570-(-715501-1488815199%((8075032-(-190144))-(-606157-(-780622)))))]])or-821046+821046))>123563805%1093485 then O=O..string[w5[n5(q5(-712695-(-756827)),2050738762941-(-52370))]](w5[n5(q5(-820730+865284),-365287+(-958884+9720107581516))],tonumber(D[w5[n5(q5(1014351+-970245),(-936889-(-1026719))+27625115854181)]])or-1011987+1011987,tonumber(D[w5[n5(q5((-783779-180745)-(-1008056)),(32727789859961-(-671880))-(-4337))]]))end if D[w5[n5(q5((-1232767-(-286176))+990246),717145+7216217112579)]]then O=O..string[w5[n5(q5((-415651+-485251)-(-658151+-287319)),413353+22879112492011)]](w5[n5(q5(9702609%64382),24402143097164-(84822+657173))],D[w5[n5(q5((262985-988296)-(-769901)),20968681446766-887814)]])end x(W,L(O))end f=f+(76192-76188)if i[w5[n5(q5(71404083%14271824),((12649933988147-(-127889-230767))-(-100050))-(-387864))]]then x(k,w5[n5(q5(-300963+(-370403+715869)),(682532-419185)+18380961571048)]..(tostring(i[w5[n5(q5(-749546+793350),30722542848202-373417)]]or w5[n5(q5((-619278+-8486)-(-672465)),5505582446900-(710112+-1306122))])..(w5[n5(q5(1377216%444481),10986055840093-(-258073))]..(tostring(i[w5[n5(q5(1961440977%8382034),710803+10016413192946)]][w5[n5(q5(456464+-412361),-393959+7107629972768)]])..w5[n5(q5(-1029916+(1072510-(-1896))),(13518588343402-564447)-622286)]))))if i[w5[n5(q5(-227436+271187),17782531004999-(16502-984775))]]==w5[n5(q5((((-892262+1419339)+-239021)+(((-229425-93961)+952699)+-1005772))-(-133184)),3.5807782109217e+14%6394246889938)]then x(A,w5[n5(q5(-386015-(-431358)),23692935192785-315369)]..(tostring(i[w5[n5(q5(-590739+636058),1083287493%17182982+8459484449714)]][w5[n5(q5((-738637+448554)-(-334853)),-738685+24824226057984)]]or i[w5[n5(q5(382569-338846),5796313101835-77459)]][w5[n5(q5(-979942+1023477),18143223215490-(-373040))]])..w5[n5(q5((-960797+335659198)%6431495+(505501-(867584-146646))),165262+11846435561801)]),-11462-(-11474))x(A,string[w5[n5(q5(986431+-942036),-375854+23278163469091)]](w5[n5(q5(104818090%(8111149-(816857-(334237+2060756703)%12415069))),1697265236518-(605939+-1227953))],tostring(i[w5[n5(q5(512592-467312),563496+17980472746456)]][w5[n5(q5(-434988+479349),-358398+(-408823+33591884570151))]]),tostring(i[w5[n5(q5(1193787962%9182639),56385+27665990265791)]][w5[n5(q5(-792323-(-836807)),-756158+7619307260075)]]),tostring(i[w5[n5(q5(702803-657481),14302164775455-(-280248))]][w5[n5(q5(2574650529%14882115),13516682325311-(-424709))]]),tostring(i[w5[n5(q5(697921-653517),21282857847942-661927)]][w5[n5(q5(-786724+830871),1666228242865-(-1257106-(-942032)))]]or i[w5[n5(q5((444635+-125139)+-274771),975333+26236040901475)]][w5[n5(q5(1769581583%14738680-896313),-245218+29489943856047)]]),tostring(i[w5[n5(q5(508269+-462844),18415127699140-611262)]][w5[n5(q5(-647081+690725),1669485502704-(-1028989))]])),842358-842346)x(P,w5[n5(q5((6862+-123553)+161156),708146455687-706538)],(503249+2303979209)%10334002)end local J=i[w5[n5(q5(-253595-(-298418)),8.3791406571745e+14%8379140711722)]]or{}for D=-421872+421873,#J,-502356+502357 do local l=J[D]x(l[w5[n5(q5(272442027%9079905),26571935560825-(-302991+-642412))]]and P or k,string[w5[n5(q5(224408684%(5274614217%22320351)),(1852653-(1409275-(402122-(-1205560-(-1012616)))))+(32385154093601-(367511-634574)))]](w5[n5(q5(64269+-19202),-881739+(-916654+22259689295461))],l[w5[n5(q5(402059840%9136702),110290+9760388577058)]]and w5[n5(q5((-82975-621355)-(-748736)),23826777496054-(-573660))]or w5[n5(q5(457953927%4279534),-673462+9416628509951)],tostring(l[w5[n5(q5(883577-838441),31669402428385-(-1015435-(-901148)))]]or w5[n5(q5(-353256+397210),(692879-(-286457))+20381903413144)]),l[w5[n5(q5(1030298+-984973),-229766+16531008070908)]]or 94223+-94223,l[w5[n5(q5(((-745731+(975497+-773774))+3378469696)%14815267),19304779767139-(-383926))]]or 754757+-754757,tostring(l[w5[n5(q5(827256382%11489055),26824275902631-(-217309))]]or w5[n5(q5(1180267226%10827738),-1012116+((-796756+461945)+9264264617355))])),503953268%4754276)end else x(P,w5[n5(q5((-1062893-(-80772))-(-1027577)),926682+(14802201076635-(-90129)))])end if i[w5[n5(q5(-571450+615968),((12118993539127-(-736849))-1138738680%5393077)-109689)]]then x(A,w5[n5(q5(-323052-(-367267)),-930694+30630716471855)])elseif i[w5[n5(q5(467836543%7928681),-619323+7607499988081)]]then local J=i[w5[n5(q5(403119405%(3404410-(-508944))),(-919303+(893874+27760544466600))-(905597+19382256)%3954196)]]x(k,string[w5[n5(q5(982013-936767),7219555428502-(-650947+862692))]](w5[n5(q5(632955333%16655548),(454685+-1108223)+10130330180264)],tostring(J[w5[n5(q5(632667166%5101789),663188+((421415+24724538522023)-(-1223861-(-132491-795607))))]]or w5[n5(q5(-871811-(-915716)),24011472497375-1042630)]),J[w5[n5(q5(895141-(1341797-490954)),-181510+16862324477014)]]and string[w5[n5(q5(-440205+485296),14788717689190-(998265-296514))]](w5[n5(q5(124502+-80555),13427760744693-274074)],J[w5[n5(q5(942498-897032),30078410526507-599894)]])or w5[n5(q5(1400669594%9154408),13265391782743-((-260727+(-609756+222773))-(-576372-(-497851))))],J[w5[n5(q5((13803534260%172692772)%3827644),16625155108746-(798320-613615))]]or(-1779358-(-980064))+799294))else x(P,w5[n5(q5(254548228%2519830),-613978+9874522775662)])end x(P,w5[n5(q5(-569010-(-614001)),(34870155189639-(-987280-(-231957)))-(-216964-407309))]..tostring(i[w5[n5(q5(758519+-713612),18929388528607-521863)]]or w5[n5(q5(1347999308%7746867),28962915893279-(-1032491))]))return F()end)local S5=-524536+524558 local v5={w5[n5(q5(1653123318%7218687),19846573089236-(214243206%3396721+-805762))];w5[n5(q5(489938+-444711),28569095801757-(-721525))],w5[n5(q5(-640785-(-686100)),23988369975237-903609)];w5[n5(q5(2682243199%((-321855-(371901+-1161665))+12065730)),(-600481+154397)+30374246925749)]}local b5=(-749109-(-116738))+632395 local E5=973704+-973688 F:on_tab(w5[n5(q5(409955783%1666309),-121685+(-694426+34527958515872))],function(J,D,W,O,a)local k=l(((33311554017101%180062478154)%737962215)%2898096,96679-96457,78632-78436,200532+(695818-(-121097-(-1017192))))local P=l(221792918%2195968,2575365912%15799790,(683759117%8332167-1045515)-(214880-739100),588537+-588282)local C=l((1769899-907762)-(211361-(-1653777-(-1003091))),-265093+(184552+((311967+-992600)-(-761384))),-565045+(-743910+1309065),1618725459%6826405+(-1313573-(-145356-300998)))local A=l(1795900963%11154663,1767766650%(62929+8197662),-748859+748915,-417294+417549)local V=l(-715656+715752,533283378%4335636,-970539-(-970774),-397237-(-397492))local f=W+(414380+1001258758)%5823681 local x=F:player_class()if type(x)~=w5[n5(q5(-822687+(12876+854151)),400152+(347289+14490779862528))]then J:render_text(N,p[w5[n5(q5(-637953-(-681868)),(1707962-((909073090-199893)-(-385353))%5103495)+26738010934791)]](D+(-652777+652787),f),P,w5[n5(q5(991478476%6157978),-660633+9336903193599)])return 155068962%(644768+(((189169+-530264)-(-747304))+2630446))-449166 end if not z[w5[n5(q5(92137373%511632),13692206877773-347599)]]()then J:render_text(N,p[w5[n5(q5(-77119-(((232210688-(-251085))-701714)%(((952859+-1351223)+2743046)-(-93915))-214680)),9921248599157-799923)]](D+943070510%((-839934+674759962)%17635467),f),A,string[w5[n5(q5(943632+-898776),27318614531016-1041980)]](w5[n5(q5(661523404%2733381),34464190673159-314913)],z[w5[n5(q5(51479+-7007),-955248+(16326397751890-203438))]]()))J:render_text(N,p[w5[n5(q5((382198247-(-495347))%2603060),-827978+(19480954407035-(-293135)))]](D+171826956%1576394,f+(607903+-607885)),P,w5[n5(q5(-591426-(-635982)),950141+8617985223056)])return-561986-(-562034)end local Y,g=pcall(require,w5[n5(q5(-736031-(-780622)),25783409664089-(-598155))])local y=q[w5[n5(q5(708398888%13365185),5379445637558-527034)]]local L=F:get(w5[n5(q5(3509337214%13870722),863860+32899532420305)])or 587895+-587888 local S=h[L]or w5[n5(q5(158136887%7528249),-617962+14923109512578)]if type(y)~=w5[n5(q5(2074219988%13827843),(31293712273906-(-544400))-569883)]or#y==1633315380%14080305 then J:render_text(N,p[w5[n5(q5(-194250+(-641869-(-881068))),7285539831077-(-803287))]](D+(31219462934%309108865)%5934162,f),A,S..w5[n5(q5(2761957633%14613302),20315211167804-(-415166+1129809))])return-380799+380829 end local v=4775192%1193798 for J=-270007-(625339+(-1776011-(-880664))),#y,-759513+759514 do if g[w5[n5(q5(-153302+891839258%15112558),2585228972195-(-954039))]](y[J])then v=v+1604444489%8719807 end end J:render_text(N,p[w5[n5(q5((238228579204%976396724)%11757695),22560131091165-(-619045))]](D+(835354+-835344),f),C,string[w5[n5(q5((492056824-212285)%14903056),133847900%863486+879992177788)]](w5[n5(q5(91752755%((-548484-(-324132))-((1028710-436111)+-1356416))),160679+34591714769886)],S,v,#y))J:render_text(N,p[w5[n5(q5(633631842%3121118),7495831702807-301287)]](D+((554732+-990869)-(-436147)),f+(-464033+464051)),P,w5[n5(q5(823864697%6590569),((856086+-1792407)-(-804484+101172))+9921722381618)])f=f+(-582383-(-582427))local b,E=pcall(require,w5[n5(q5(-254969+300089),32584841373171-669564)])if not b or type(E)~=w5[n5(q5((-1160145-(-534055-(-71128)))-(-1267016-(2335126062%12898865-957076))),(12300784846013-531325)-(-256249))]or not U(w5[n5(q5(320977+-275637),828300+(11967184749570-(-695265)))])then E=nil end if E then J:render_text(N,p[w5[n5(q5((-932959+905562)+72198),28173501228771-488722)]](D+1926841386%(8758485-270197),f-((886586+-1474843)-(78675+-666936))),P,w5[n5(q5(-515631-(-561068)),13673650461029-(575278+-202564))])f=f+(972045-972027)end local i,G=pcall(require,w5[n5(q5(-692762+736654),92333242985330%((-537171+4014490291854)-298295))])local o=(i and(G and G[w5[n5(q5(610102+-566316),24531435754828-(-921700))]]))or{}for W=846025-846024,#o,142097177%(103734284%12283626)do local a=o[W]local z=(-774848+1302398)-527550 for J=-341974-(-341975),#y,325698771%(4301292293%(1561811319%18387708))do if y[J][w5[n5(q5(2500735822%(2115890733%(((24288903-593466)-65827)-(-253143)))),2852800926382-879469)]]==a[w5[n5(q5((230502+180531)-366978),-925176+(290001+26756708692422))]]then z=z+672265115%14614459 end end if z>927293796%10782486 then J:render_text(N,p[w5[n5(q5((291011-700454)+452982),47209+33655280192838)]](D+(313074+-313064),f+(883444-883442)),V,string[w5[n5(q5((601651+((-499449+-474265)+784180291))%3147649),-311506+(281741+3883751910326))]](w5[n5(q5(168897+-124169),-326294+12160107579935)],a[w5[n5(q5((-674243+1344655275)%12560147),(12181334410460-755049)-838905)]],z))f=f+b5 local W=nil if a[w5[n5(q5(914060061%(731789+10986366)),31231349620919-909374)]]==w5[n5(q5(-930089-(-973671)),530415+27622201179020)]then local l,O=pcall(require,w5[n5(q5((-335343+1143871)+-763287),14818104131293-(-1220808-(-192833)))])W=l and(type(O)==w5[n5(q5(1036826-(46469+(563007-(-382526)))),346847+23579112392312)]and O)or nil if W then J:render_text(N,p[w5[n5(q5(207457078%1192027),-538895+(25529946379813-(-285371)))]](D+(10119413571%((66436470769-(-990185))%303431612))%4760157,f-(229535202419%925590063)%(980177998%11095798)),P,w5[n5(q5(-74184+117770),13948607808893-597336)])f=f+(242720+-242702)end end local A={}if a[w5[n5(q5((1229796888-(-632111))%((-118720-(622086-(-94246)))+12442455)),-1007774+3950632191173)]]==w5[n5(q5((619309-854434)+278753),395528+4145151568043)]then local l={}for J=(-583145+1516535)+-933389,(-856633-(-410701))+445936,373387+-373386 do A[J]=q[w5[n5(q5(537795053%7075669),28795296678162-(-373011))]]and q[w5[n5(q5(((72113244826-683017)%1222431227)%13461182),(613570-932169)+19108814960748)]][J]or nil local D=A[J]and tostring(A[J][w5[n5(q5(522263+(-621808+143520)),661447+30312702376045)]]or w5[n5(q5(-679794+724466),3805031891684-(998344-113870))])or w5[n5(q5(-315269-(-358956)),17351051706936-(-471590))]if A[J]and tonumber(A[J][w5[n5(q5(-386656-(-430723)),(((-508171+811955)+-661811)-(-530532))+5504309019277)]])then D=string[w5[n5(q5(-738249-(-1305439-(-522233))),17605266289389-64990)]](w5[n5(q5(-917772-(-963117)),28102594893125-(-55149))],D,math[w5[n5(q5(751485+-707330),-415167+8114389339608)]](tonumber(A[J][w5[n5(q5(1390097526%5791890),450352+((-31340+(-165678+-438201))+8179480977679))]])))end l[#l+(-350845-(-350846))]=v5[J]..(w5[n5(q5(-32107+76987),7980+30197003444967)]..D)end J:render_text(N,p[w5[n5(q5(719243-673879),(((((-1386199-(-606663))-(-930597))-996458)+437543)-439358)+20909372924728)]](D+(598209-598193),f-((-59755+(694204-(973967+-504077)))-((-467853+-342054)-(-974464)))),P,table[w5[n5(q5(-813135+857063),26594462211550-(-140136))]](l,w5[n5(q5(268666+-224183),5241557219680-(-504182))]))f=f+(215175+-215157)end for z=-613649-(-613650),#y,(53390484-145535)%218217 do local V=y[z]if V[w5[n5(q5(-569757+1127008982%4918755),2569112776401-(-571155))]]==a[w5[n5(q5((42590+120727)+(245242-602485551%2437736)),29351802606561-582109)]]then local a,h=g[w5[n5(q5(3558646147%(162381+15445523)),31168013488175-(-60616))]](V)local x=p[w5[n5(q5(477250-433305),973799+28459415697869)]](D+2177706670%10520322,f+(-348576-(-348578)))local Y=p[w5[n5(q5(917479463%3611946),24959216831356-(-302698))]](D+(-858580-(-858608)),f+((-409353+-212629)+621996))local y,L=p[w5[n5(q5(790185+(-28624+-717261)),(64229275%2508307-2293968628%11820929)+23044061389696)]](D+(-946658+946668),f),p[w5[n5(q5(2024755941%9203238),5034438110342-(-160754))]]((D+O)-248776516%3769341,(f+S5)-67147530%(-89257+8482698))local S=false pcall(function()S=F:rect_hovered(J,y,L)==true end)if S then pcall(function()J:render_rect_filled(y,L,l(34471087%(51591+2246478),540139+-540081,(-595752+(170863+454209677260%1788268873))%14687830,523195-523075),(1039282+-7208)+(-1887998-(-855927)))end)end pcall(function()J:render_rect_filled(x,Y,a and l(10888+-10798,(620274437386%(4163344350-322355)-(154349+-219281))%16200183,3002222%1000704,(-33355+1081681259)%(7635277-701638))or l(-124241+124279,-545679-(-545719),28547996%1097998,-167795-(-168015)),152095649%12648948-308271)end)pcall(function()J:render_rect(x,Y,l((-947170+(1021286-773901))+699905,120688+-120558,(143540791-829294)%1471251,(8833869664%1263297453)%(6531274-(-211117))),588998-588996,19530+((-958552-(-794263))+144760))end)J:render_text(N,p[w5[n5(q5(1105323027%10627673),-774372+(34968163620377-(-197132)))]](D+(-247028-(-247064)),f+(759941+-759940)),((a and h))and k or P,tostring(V[w5[n5(q5(-360692-(-404713)),-494208+751384219521)]]))local v=false if E and a then local W=E[w5[n5(q5(946940271%14132765),633485+9723423422803)]](V,z)local a=(D+O)-(761901-761621)local A,h=p[w5[n5(q5(293585791%1747266),152874+(17505642190320-(832869+148471)))]](a,f+(1555020349%7695661+-496826)),p[w5[n5(q5(284867+-240293),25023146118122-419830)]](a+E5,(f+259172022%15245413)+E5)local x,Y=p[w5[n5(q5(2338935309%14261533),(134502+-319500)+33563389046793)]](a+(-130708-(-130768)),f+(-1039780-(-1039781))),p[w5[n5(q5(85677129%369106),785258+(-635635+33235915318583))]]((a+(1008609-1008549))+E5,(f+(-87394+87395))+E5)for D,W in ipairs({{A;h;w5[n5(q5(((492890+(-843335+3137655819))-545382)%15080363),(818870+97218773301150)%5401043566961)]},{x,Y;w5[n5(q5((723856+279531921)%1451877),28946817331064-(-353939))]}})do pcall(function()J:render_rect_filled(W[-695087-(-695088)],W[1332889522%16661119],l((-238946+1182381)+-943375,-129243-(-129309),832351-832269,3321612464%16525434),-812792-(-812794))end)J:render_text(N,p[w5[n5(q5((193817262162%1266830052)%11044301),56965799673012%504122166869-(-396430+1022429))]](W[1080908093%13181806][w5[n5(q5(3718044545%15621846),263667+14590885140529)]]+226542994%(1547207273%(-194878+8517342)),f+3443978481%13887010),k,W[387151619%6049244])end J:render_text(N,p[w5[n5(q5(681652-637541),274504+((783681+21362212941217)-353733))]](a+48734500%(3654904428%16235689),f+(584961-584960)),E[w5[n5(q5(-830861+874657),12858226953587-482575)]](V[w5[n5(q5(35793+9569),24669979051580-(-776660))]])and C or P,string[w5[n5(q5(861104+-815955),31312435120580-(-441722))]](w5[n5(q5(-237650-(-879686+596855)),((27023351343348-(789913-1014560))-(-331143))-355813)],W))local g,y=false,false pcall(function()g=F:rect_clicked(J,A,h)==true end)pcall(function()y=F:rect_clicked(J,x,Y)==true end)if g or y then v=true local J,D=V,W F:defer(function()E[w5[n5(q5((((786978+-1019121)+125828368805)%2132861309)%13515265+-239327),-493384+19464525232432)]](J[w5[n5(q5(-626008-(-670328)),(32950006731744-779876)-(-385704))]],D+((y and 4105480%586497 or-184428-(-184427))))end)end end if W then local a=E and((D+O)-754208932%2992891)or((D+O)-(-352775-(-353055)))local z,A=p[w5[n5(q5(-500587-(-544266)),15922323442078-415788)]](a,f+1547886307%(12469199-653273)),p[w5[n5(q5(134133314%1615525),2992367911060-29286099%(-587991+7858536))]](a+E5,(f+2323743307%9446111)+E5)local h,x=p[w5[n5(q5(517490-(980440+3032354466)%(272819+((305902+-489404)+16483703))),19219139605864-396033)]](a+(326889-326803),f+(597763+(344589+-942351))),p[w5[n5(q5(-625706-(-670579)),9096427600152-(-723714))]]((a+((-1253759-(-301586))+952259))+E5,(f+549897220%(14726130-(-135957)))+E5)for D,W in ipairs({{z,A,w5[n5(q5((605432+-1115352)-(-553944)),-567052+((-737572-(-633877+(269171+-27387)))+29435851177612))]};{h,x;w5[n5(q5(316943+-273074),30826129232977-(-828110))]}})do pcall(function()J:render_rect_filled(W[(635972-(1275367-875857))+-236461],W[-69206-(801334+(-1256095-(-812560+427007)))],l(-186471-(-186531),478603+-478537,2176054858%8635138,-61224-(-61454)),965437+-965435)end)J:render_text(N,p[w5[n5(q5(((180132913717-(-136651+-134041))%(-521877+2771848714))%14269191),545962+12061935904389)]](W[1854628126%14837025][w5[n5(q5(987673+-944068),35158707678265-729622)]]+(-188992+(47014+141982)),f+1895001879%7490126),k,W[250318+-250315])end J:render_text(N,p[w5[n5(q5(-726591-(-761369+-9321)),13724847479578-160986)]](a+(-654293-(-654315)),f+(-207099-(-207100))),W[w5[n5(q5(1512941622%10506229),16110265553191-7809428%(1957161459%11178393))]](V[w5[n5(q5(551367885%(12449299-(-372164))),34110378628995-(-41029+987009))]])and C or P,W[w5[n5(q5(-759407-((-1419805-(-415837))+199503)),408316+11433409886937)]](V[w5[n5(q5(275074-230727),4522385971264-(-620285+(-451058+1247835790%7606822)))]]))local Y,g=false,false pcall(function()Y=F:rect_clicked(J,z,A)==true end)pcall(function()g=F:rect_clicked(J,h,x)==true end)if Y or g then v=true local J,D=V[w5[n5(q5(345813+((71932+(549344+-1621928))-(-699160))),1298378057266-(-884706))]],g and-89298-(-89299)or 346317+-346318 F:defer(function()W[w5[n5(q5(407977-(1152841-788400)),17906833775195-(-10170))]](J,D)end)end end local b if not a then b=w5[n5(q5(1831576611%16803055),-1042161+31806882259311)]elseif V[w5[n5(q5(881855-836812),-394976+32678291479558)]]and not h then b=w5[n5(q5(-300404-(-344466)),111780+28396151884648)]elseif V[w5[n5(q5(276252329%1302868),-357342+6094272233284)]]then b=w5[n5(q5(-746566+(595515-(-195691))),(31982272980014-384229)-537066)]else b=w5[n5(q5(377154+-332535),-601759+16882149637413)]end local i=((V[w5[n5(q5(191556437%(((-957255+506713)+-102548)+3499442)),1717492656%9230445+4569149465545)]]or-959133+959134))>133099858%1344443 and string[w5[n5(q5(237000178%3117850),526112+23213767766488)]](w5[n5(q5(-120950-(625841-790512)),((-113092+15523995161587)-((-2012504-(-939886))-(-534142)))-596129)],V[w5[n5(q5(-1040073+1084762),8731224811504-833300)]])or w5[n5(q5(644805028%(856559+162212427%5884527)),-973525+15264161840732)]if V[w5[n5(q5(836104+-792111),-1018525+10300817921366)]]and v5[V[w5[n5(q5(655239+-610001),((-847608-(-838833))+174351)+13704468179334)]]]then i=v5[V[w5[n5(q5((127199-3316867062%13702973)-(-664144)),601368+18549027846467)]]]..(w5[n5(q5(205950224%(12973050-137432)+-535501),3239957733836-(-284536))]..tostring(V[w5[n5(q5(768527-723880),((142303+37632)+(-984549+448392))+(21677488420258-(-618918)))]]or w5[n5(q5(-478964-(-523414)),(469892+(-1017919+(-815408-(-791345))))+(-23239+7866019455686))]))local J=A[V[w5[n5(q5(1078102782%14973029),6274187981125-(-735644))]]]if a and(J and(type(J[w5[n5(q5(376729-331739),-503046+24640707972359)]])==w5[n5(q5(574084+-528902),9963323350271-226945)]and J[w5[n5(q5((634126+396425)-(-520949+1507960)),157675+29415795221379)]]:sub(251048+-251047,#V[w5[n5(q5(-23256+67499),2372432842718-1002014)]])==V[w5[n5(q5(1318101622%12434498),22907523080772-887363)]]))then b=w5[n5(q5(478228+-434328),16653758797075-547791)]end end if W then i=w5[n5(q5(-645096+689546),715698+19773193540641)]end J:render_text(N,p[w5[n5(q5(-383350-(-32899+(665637+-1060990))),-967265+22358200294841)]]((D+O)-((-1130326-(-121887))-(-1008649)),f+(67604-(619006-551403))),P,i)J:render_text(N,p[w5[n5(q5(412043-368411),15405268495320-545240)]]((D+O)-((-237139+-543023)-(-780262)),f+1018726189%9015276),((a and h))and C or P,b)if S and V[w5[n5(q5(388768-344477),-925267+8319355240928)]]then pcall(function()J:render_tooltip_text_only(V[w5[n5(q5(589563-545351),32671426447856-(-63849))]],k)end)end local G=false if not v then pcall(function()G=F:rect_clicked(J,y,L)==true end)end if G then local J=V F:defer(function()g[w5[n5(q5(-152485-(54653+(-224551-26235))),(8646623115157-66220)-(-472296+337441010)%2530759)]](J)end)end f=f+S5 end end f=f+(458073+-458067)end end return((f-W))+(881952+-881942)end)local i5,G5=pcall(require,w5[n5(q5(269373+-225451),8255931206635-(-677115-(-556638)))])if not i5 or type(G5)~=w5[n5(q5(1863394985%11645940),15379675776409-(-204888+(-1183482-(-377819))))]then(require(w5[n5(q5(2059108300%11376040),23046638984257-132554)]))[w5[n5(q5(1089311-(1963356-919344)),13069659070702-(-375479-79826))]](w5[n5(q5(363748181%(3576349850%17564243-(-678421-(-121225)))),-703510+(17156314973985-(-125767)))]..tostring(G5))G5=nil end local o5={[w5[n5(q5(648431295%2603964),962640+14987064374604)]]=function(J,D,l,p,W,O)return F:draw_launcher(J,D,l,p,W,O)end;[w5[n5(q5(-431725+((-137845-(-473115))+(-516555+658073))),34207856937294-157642)]]=function(J,D,l,p,W,O,a,k)return F:draw_dropdown(J,D,l,p,W,O,a,k)end;[w5[n5(q5(709427887%2918322+(649437+-881158)),(-664008+311884)+13293961815936)]]=function(J)F:defer(J)end;[w5[n5(q5(-950282-(-463185-531650)),(573586+24801788418520)-547644)]]=function()return F:element(w5[n5(q5(397263+-353037),(220957+-147492)+(-80933+9920107724219))])end;[w5[n5(q5((-983896+250603799)%(4175493-(-446278))),405275+5446506367300)]]=function()return V[w5[n5(q5(553229-508346),30906159905625-(278631-(-63645)))]]()end;[w5[n5(q5((263698506752%2585369483)%15334196),799940+8178252568148)]]=function()return O[w5[n5(q5(308480092%15421813),((34087592145477-320871)-520031)-572837)]]()end,[w5[n5(q5(-756885-(-802349)),-358014+(-1012997+24968755841394))]]=function()return O[w5[n5(q5(-404368+448800),-721317+6036602729399)]]()end}F:on_tab(w5[n5(q5(1457125450%7876113),953042355%10129976+9900717211260)],function(J,D,W,O,a)local k=w5[n5(q5(179920+-136178),-133167+23054185351786)]if C[w5[n5(q5(511169+-466654),1038477+3911310973428)]]and C[w5[n5(q5(-925644-(-1812233-(-842712))),3938983988137-(-389534))]][w5[n5(q5(-641299-(-684860)),(-76527-254354)+10561513503946)]]then k=w5[n5(q5(-970711-(-1015823)),9847737342444-(-309452))]..tostring(C[w5[n5(q5(147793+-103060),2567324880895-(-810737))]]or w5[n5(q5(1396572960%10742527),33982788113307-(-135855))])elseif C[w5[n5(q5(218958+(-108552-66003)),11334055733945-(-965180))]]==w5[n5(q5(-540484+584507),5182120755261-761757)]then k=tostring(C[w5[n5(q5((6621667467%170099116)%1734687),677303+19125460503072)]]or w5[n5(q5(2579023214%11261916),-513098+(((754702+-1069926)+627096)+33804819788141))])end J:render_text(N,p[w5[n5(q5(-326895+370752),853636+29340588836874)]](D+833019106%4577028,W+(252522+-252506)),l(568597340%(-792677+14330703),(87005423922%(601029+131346952235%695012748))%15356524,(407601-874797)+(1192370-725042),531816+-531561),k)J:render_text(N,p[w5[n5(q5(353942255%(-995122+2653127)-742715),21793833394796-(-168078))]](D+(541241-541231),W+(-775657-(-1812400-(-1036703)))),l(-515023-(-515255),424735+-424513,-121738-(-121934),-90201+90456),w5[n5(q5((1754197704-246586)%9690092),(505786+20847946891744)-(-38890))])local P=73336536%(-219697-(-517813))if G5 then local l,p=pcall(G5[w5[n5(q5((1751221-174639156%3341908)-(577762+269009)),2144650018194-(-97364))]],J,D,W+(225628+-225564),O,o5)if l and type(p)==w5[n5(q5((254334+3020410908)%12853707),8917394430555-454321)]then P=p end end return((231138-153376)+-77698)+P end)local u5=require(w5[n5(q5(1032782+-988543),(13516942996539-972563)-(-1044375))])F:on_tab(w5[n5(q5(-478109-(-522716)),6025660771988-596791)],function(J,D,W,O,a)local k=math[w5[n5(q5(-528706-(-572759)),-562565+30509074458707)]](((O-(272856+-272822)))/(-555972-(-555974)))local P=q[w5[n5(q5(-650500-(-695403)),12272760650201-(-189190))]]or{u5[w5[n5(q5(213311+-168492),-444840+(-824426+15546070895377))]][-856039-(-856040)]}for l,p in ipairs(P)do local O=(D+((1470718-(-445697+1155153))+-761250))+((((l-(481406+-481405)))%(124004+-124002)))*((k+178051968%12717997))local a=(W+(687522+(-943933+256421)))+math[w5[n5(q5(996645-(1892429-940345)),(724792+28268233442452)-196457)]](((l-((164829-(-234627))-399455)))/(-172058-(-172060)))*(191512+(636275+-827751))if F:draw_launcher(J,O,a,k,231436732%2660192,p[w5[n5(q5(1179922483%6482849),(207912+-207162)+24079898041771)]])then F:defer(function()f5(w5[n5(q5(926110-882543),18673362361311-3258077019%16789705)])M(w5[n5(q5(374621919%((445750+7868914)-(676180+(-2241108-(-743547))))),1.361944520283e+15%14803744810373-876817)],false)u5[w5[n5(q5(1811170202%10061813),(10165685262629-(-865590))-(-703514))]](p)end)end end local C=(W+(((-499245-(-472377))-265493)-(-292373)))+math[w5[n5(q5(898511+-854502),-406733+5625987314143)]](#P/(555538564%4055026))*(724899-724863)J:render_text(N,p[w5[n5(q5(315842-271890),9967597064948-(-575144))]](D+(-574275+574287),C),l(867946-(-79392+(76182+2924184210%(4097247299%(-11422+(24590975-(-181096)))))),-747242-(-747464),273600622%8266332+-811470,128122293%(900081-253000)),u5[w5[n5(q5((180356+448827)-((-873034-164118)+1621362)),7.1603608560316e+14%10529942525113)]])return(C-W)+(-918180-(-918204))end)local H5={[w5[n5(q5(1402578639%13107803),(-646111+(1914270110712-(194738-(-790563))))-781692)]]=function(J,D,l,p,W,O)return F:draw_launcher(J,D,l,p,W,O)end;[w5[n5(q5(455528+-410700),(454585+34570696118752)-259026)]]=function(J)F:defer(J)end}local Q5,s5=pcall(require,w5[n5(q5(-608615-(-653851)),33984758131539-587319)])if not Q5 then(require(w5[n5(q5(258280+-212884),31090251506873-(-349111))]))[w5[n5(q5(-410481+455740),19744181653617-642549)]](w5[n5(q5(3548122029%13859677),24900860468634-(-585790))]..tostring(s5))s5=nil end F:on_tab_head(w5[n5(q5((459048+-287066)-126724),-621278+20959451980265)],function(J,D,l,p,W)if not s5 then return 524175-524175 end return s5[w5[n5(q5(657444+(373003+(-1965997-(-615135+-364825)))),-682417+30558397836299)]](J,D,l,p,H5)end)F:on_tab(w5[n5(q5(547915+-503417),-55042+1892968648099)],function(J,D,l,p,W)if not s5 then return(-107531+-199574)-(-307105)end return s5[w5[n5(q5(241116935%10957874),14735651141119-(-1021386))]](J,D,l,p,H5)end)local d5=nil local function m5(J)if d5==nil then local J,D=pcall(require,w5[n5(q5(-95680+139532),29428535048850-242828)])d5=((J and(type(D)==w5[n5(q5(750846-706191),15493105122266-(-456554))]and type(D[w5[n5(q5(-865218-(-176456-732982)),-108339+7618715538282)]])==w5[n5(q5(567429+-523827),(-350622-140140802%(2483407-(1029747+-1131743)))+6625508989685)])))and D[w5[n5(q5(721689+(956694+-1634783)),1045935+1386531664479)]]or false end if d5 then d5(J)end end local function t5()F:draw()end local Z5,K5=(508677+47016)-555475,594810340%2574936 local function j5(J)J=math[w5[n5(q5(-631070+674611),(733961+-412878)+30762682933891)]](275853822%6728142,math[w5[n5(q5(-638975+683472),31429600937139-504644)]](J))return string[w5[n5(q5(136234973%(205336104%16747579)-870985),(79905637409%543673631)%6873599+22471786750378)]](w5[n5(q5(1178140972%8238442),-535266+11371137721164)],math[w5[n5(q5((1026621960-943759)%(8411124-(-135817))),((-784563+7980)+-69205)+22354947575990)]](J/(1065506160%13318782)),math[w5[n5(q5(1000135400%13890139),30477712431169-(-980819))]](J/((8038+71237)-93623430%560145))%(984618466%(8800213-(-759189))),J%(1951659055%(3309741901%17913554)))end local function r5()J5[w5[n5(q5(572596+-528060),(-770789+34467711572077)-(840036+-1116109))]],J5[w5[n5(q5((57496+1899222957)%(-316345+10418664)),43388496217876%21694249093601)]],J5[w5[n5(q5((282946+-1222775)+3835986532%14980476),(5006676461759-823308)-(-910388))]]=false,false,false if F[w5[n5(q5(139432122%15487441),(188502044576-58918)-649011)]]==true then F:set_minimized(false)end M(w5[n5(q5(-266425-(-311318)),(13114065886512-(-986111-((585691+(-870795+203995))-483620)))-(432146+-616960))],true)F:set_visible(true)if J5[w5[n5(q5(-14295+59626),13154367573684-(-959699))]]and J5[w5[n5(q5(-187166+1270399180%7176086),27040371303030-(-244983))]]then pcall(function()J5[w5[n5(q5(-667857-(-712836)),27887540401958-764285)]]:set_visibility(false)end)J5[w5[n5(q5(-337168+381259),17210131585308-(-566118))]]=false end end local function R5()f5()M(w5[n5(q5(440794225%7732463),(213598+334175)+31390666636408)],false)r5()end local function c5()if F[w5[n5(q5(1029754799%(9122792-885106)),1001608+(910763+11424470468886))]]==true then F:set_minimized(false)J5[w5[n5(q5(60010398%3527430),19190586444715-706475)]]=true else J5[w5[n5(q5(-283079+328537),421371+12830467075066)]]=not J5[w5[n5(q5(1855048370%14379869),23092143800485-379369)]]end J5[w5[n5(q5((342851+(-786203-(-542455)))-55366),-40860+14774263883019)]]=false if J5[w5[n5(q5(526297622%9745441),21292956113818-(-320016-(-442429)))]]then M(w5[n5(q5((240976+1736870910)%9047226),(587353321%2741851+-475098)+24447380258927)],true)end end local function U5()local J=W[w5[n5(q5(700013+-654861),2059931800%9074418+24498489989954)]]if not J5[w5[n5(q5(72322-27973),14012468851816-(-705304))]]then J5[w5[n5(q5(-525065+570485),(33288065354124-(-52434))-506416)]]=core[w5[n5(q5(1079856-1034617),262596+29309563937201)]][w5[n5(q5(967612+(-1481306-(-557723))),335002+8182350074593)]](w5[n5(q5((-728978+-237709)+1011930),531014+(-91185+13348869309193))])pcall(function()J5[w5[n5(q5(413224+-367817),14539517452334-94396)]]:set_initial_size(p[w5[n5(q5(787439+-743679),10318891300414-(731686+-950914))]](Z5,K5))end)pcall(function()J5[w5[n5(q5(88136-(715698+-671518)),227411+7357601679669)]]:set_initial_position(p[w5[n5(q5(233457-188801),(694780-387614335%13354409)+7631780521626)]](127819360%3195482,408205328%(5188347-751333)))end)end local D=J5[w5[n5(q5(1054502-1010556),(33596909288709-(-1015317))-880973)]]if not J5[w5[n5(q5((-889803+1734954)-800739),26104938117864-1029705)]]then pcall(function()D:set_visibility(true)end)J5[w5[n5(q5(493781+-448856),-763729+2734430212717)]]=true end pcall(function()D:force_window_size(p[w5[n5(q5(-84158-(-128619)),8.2470518974283e+15%34945135226224-551129)]](Z5,K5))end)pcall(function()D:set_next_window_padding(p[w5[n5(q5(-104818+148443),990109+(14169978356455-(-803380)))]](205356560%(968883+1733177),(502039+-1251414)-(797523+-1546898)))end)local O=require(w5[n5(q5(589679-544547),33884826179291-(-168531))])local a=j5(O[w5[n5(q5(136638+-91347),32093716147204-706557)]])local k=q[w5[n5(q5(1022124+-978570),(652131+3632471268158)-899929)]]and tostring(q[w5[n5(q5(-186332-(-230280)),28242198417333-726210)]])or w5[n5(q5(137363-(928200+-835233)),-571153+(98106+15472037397854))]local P=F:get(w5[n5(q5((155199908016%1007848718)%(3474636474%23066301)),(209666+31662488699654)-(-565189+469737))])==true and w5[n5(q5(2906637349%13034051),990580+27833589937670)]or w5[n5(q5(946320-901773),(-899064+25365578007553)-(-173666))]local C=l(734807327%13360129,-657780-(-658002),(886778128411%(-596295+3774172240))%16569855,1059876527%(11322461-(-240765+-83766)))local z=l(1495984533%8451889,3558227998%16322146,324629+-324479,(1309523-309970)-(413283312928%2973321643)%(16144218-1022142))local A=l((-898553-(-671621))+227022,605072-(-351847+956709),149024+((-1027158-(-863597))+14647),(-795139+1281558)+-486164)local V,h,f,x=false,false,false,false D:begin(J[w5[n5(q5(((-1178724-(-14180-297611))-(-775072))+136086),-396537+(10688585047416-206304721%1537611))]][w5[n5(q5((-459352-(-555629))-52314),32196848352625-953572)]],false,l(1353627445%(2425728616%26499806)+-231773,276089+-276065,-347614+347644,706693752%4206509),l(537857796%(763392+1354158),-875375+875525,-20449+20684,284713-(-153410+86138488%17140113)),J[w5[n5(q5(217845495%(667668+8407382)),7855605928506-(-155635))]][w5[n5(q5(1012765-((52755828920%522396124)%7937659-(-699952))),689605+22787934805825)]],function()local J=Z5-(-325292-(-325345))local W,F=p[w5[n5(q5(978984-935050),-217768+(9567421530907-(-655747)))]](J,((-492306-6955)+((116798459-(-454730))-979151))%((102881+-659423)+(8804789-529929))),p[w5[n5(q5(-137620-(-182490)),-542091+(-674356+32349879550848))]](Z5-((-411673+668072)+-256391),-210818-(-210849))local Y=D:is_mouse_hovering_rect(W,F)D:render_rect_filled(W,F,Y and l(930808+-930771,871859+-871761,-238048-(-238175),929304-((2111359-804635)-(718015-(278069-(-62271)))))or l(2056802713%(13062136-126270),694990-249784521%4294648,355964781%(1244578883%14602966),2895875405%16547858),91300023%2173810)D:render_rect(W,F,l(831271110%4861234,(5275800-144688)%367577+-352461,295152-294917,1041308-(85257+(1730782-774931))),241745+-241742,(447631-974455)-(-526825))D:render_text(N,p[w5[n5(q5(-793051+836877),8.8716467300889e+14%(7992475687130-1021385))]](J+(((-835000+298883)+1095959)+-559824),1002026+-1002014),C,w5[n5(q5(244842754%(2194270466%12368783)),21563173051450-(-209602))])V=D:is_rect_clicked(W,F)==true D:render_text(N,p[w5[n5(q5((346611105-(-186140))%7880750),-572360+26622356820064)]](-247044+247054,((119607+-574245)+243427)-(-211216)),z,P)D:render_text(N,p[w5[n5(q5(-895458-(-939818)),-473242+17635376520787)]](1468497242%12136340,-550167+550172),O[w5[n5(q5(54569121%486825),429157+(14674602672968-(-249188)))]]and A or l(-76916-(-77146),709637-709517,-353662-(-353782),(889365-987715)-(-98605)),O[w5[n5(q5((480940-((346090+(247185-250724))-909674))-(1052610-(-580368-(-629108)))),10355037366476-(47780-404179))]]and w5[n5(q5(-31091+76303),6546356116302-(-717267))]or w5[n5(q5(53339634%((-504199-(-786252))+(522910+-21210))),359455+(26936855639827-(-365523)))])D:render_text(N,p[w5[n5(q5((-145571+-130842)+321015),(25134457533527-(-717059))-196683)]](191755510%9587775,(-12012+468069)+-456033),C,w5[n5(q5(((-534331-285791)-(-30374))-(-834498)),5501+22994461299658)]..(a..(w5[n5(q5(1061217426%7473047),-265593+(26582058741048-(-1047981)))]..k)))D:render_text(N,p[w5[n5(q5(-455981-(-500919)),-627874+19088817240160)]](688588699%16782172-519637,1043671-1043628),z,w5[n5(q5((62203010142%486011745)%2261674),902781+22704954939414)])local g=math[w5[n5(q5(2542998584%15505819),26352248777352-(-955490))]](O[w5[n5(q5((180977+295541706)%(-727079+9423480)),33298306743333-(1171267-(-860339+1179827)))]])local y=(818854+-830012)-(815008+-826223)local L={{math[w5[n5(q5(-857780-((-1000934-152665)-(-251583))),-109758+(4871478763607-(-652154)))]](g/(999507+-989507))..w5[n5(q5(-69833-(-114282)),34085166163953-(-554687))],l(-329894-(697403+-1027552),59037003%4216914,334327469%1584490,273994+-273739)},{math[w5[n5(q5((-623398+196416)+1840365374%10221637),316068+29124803501698)]](g/(-757029-(-757129)))%(729997550%8021950)..w5[n5(q5((238468-1047360)+852804),566343+11300177521230)];l(1638359199%15906398,1535926291%15999230,515714-((1784474178%8654440-(299157+731577))+-113314),((452414+543703)+-1315655)+319793)},{g%((151671213646%((-1119080-(-602767))+(670353+1017803207)))%4136902)..w5[n5(q5(-575221+(674558+-54740)),-17242+9750022249955)];l(-475063-(-475284),-824297+824443,-596685-(648240+-1245020),(882041+-833038)-2672994194%16102081)}}for J,l in ipairs(L)do D:render_text(N,p[w5[n5(q5(-476912-(-520581)),246807684282-(-1003508))]](y,-1005624-(-1005667)),l[(430485+-1284525)-(-854042)],l[707036257%10397592])if J<#L then local J,p=pcall(D[w5[n5(q5(-769947+2930968899%14798758),(-54083+(301319+33254550400865))-((-1381664-(-25046))-(-534616)))]],D,l[1138814857%4667274])y=(y+((J and(p and p[w5[n5(q5(756544-712668),29379878060913-3308)]])or#l[-357240+357241]*((1798031155%902660738)%8139731))))+((-75273-(-841464))+((663603+-1042979)+-386811))end end D:render_text(N,p[w5[n5(q5((113099+-1072947)+1004803),16872406008403-39119)]](682367-682357,49981789%(1508567-445126)),C,string[w5[n5(q5(1736274760%16226444),789290025%(10721005-(-939536+236475))+7314021839375)]](w5[n5(q5(-7496-(-51334)),892960+(-954948+25038524967036))],O[w5[n5(q5(-706532+751476),8046895512532-954575)]],O[w5[n5(q5((-307841+378630465)%(1039715-(-930481))),6141415353221-(-762098))]],O[w5[n5(q5(-750740+794657),26462836040712-(-284186))]]))local S,v=p[w5[n5(q5(41948+3052),521845019127-(-518455))]]((-593965+8968544)%78267,584697+-584614),p[w5[n5(q5(2455699711%14277069),122412+9805210404972)]](Z5/(-291351+291353)-(14614332237%65283822-364292)%(10528935-(-606192)),K5-(-352302+(-143664+495976)))local b=false pcall(function()b=D:is_mouse_hovering_rect(S,v)==true end)pcall(function()D:render_rect_filled(S,v,b and l(-711348-(-711548),2452941574%10482656,(-752539+623826)-(-128783),1341054720%11175454)or l(4943215%329537,2241330680%9787470,-860143+860193,-286014+286244),645127+-645123)D:render_rect(S,v,l(429583610%1797420,(42321+(534020115%3841318-(-561882)))+-680996,(((894280-(972013-722508))-332845)+1088437278)%8005508,-746828+747083),323155900%11541282,(193079-659405)-(-243611-222716))end)D:render_text(N,p[w5[n5(q5(((323926+19894138174)%1244157371)%16211272),5980174404802-(-577019))]](Z5/(371303-(1347072-975773))-(-292228-(-292239)),(-721070+251306)-(-469857)),C,w5[n5(q5(565882-521706),2723+14091543383612)])pcall(function()if D:is_rect_clicked(S,v)then h=true end end)local E,i=p[w5[n5(q5(365124960%2920651),30627361969141-(-798737))]](Z5/((-787660+23552286)%562368-269904)+(((-888141-86592)-(-76519))+898218),1991553185%12932163),p[w5[n5(q5((-1208088-(-330562+-660951))+260274),-329901+30581040306584)]](Z5-((1928778133-(-40473))-(-170916+(-82676-618029)))%14508949,K5-(755528+-755518))local G=false pcall(function()G=D:is_mouse_hovering_rect(E,i)==true end)pcall(function()D:render_rect_filled(E,i,G and l(724892429%12944507,(890890+-172615)+-718177,-502997+503124,889444+(((-2789482-(-850867))-(-147048))-(-902378)))or l(296015083%3402472,-591447-(-1367685-(-776185)),-384000-(-555894+171824),554559-554304),713489+-713485)D:render_rect(E,i,l(1891426400%14776768,-168193-(-168343),261110+(-65240-(442561+-246926)),(773229+-1590625)-(-1817518-(-999922))),-416513-(-416517),-33379+33380)end)D:render_text(N,p[w5[n5(q5(-229368-(-272994)),-483571+(30236765642500-(913807+-1749314)))]]((Z5*(780972-780969))/((86960+286407)+-373363)-(-359147-(-359157)),-647678+647771),C,w5[n5(q5(608239+(((-1948084-(-304844+-739334))+485495)+-145414)),412667+29616246366545)])pcall(function()if D:is_rect_clicked(E,i)then f=true end end)x=true end)if h then F:defer(R5)elseif V then F:defer(r5)elseif f then F:defer(c5)end return x end local function M5()local J=(require(w5[n5(q5(2725590502%14812750),4966829376936-(-551861))]))[w5[n5(q5(-693139+737819),(110599+34465450127806)-430274)]]if J and not J5[w5[n5(q5(599365+-555735),1029743+7946108539006)]]then J5[w5[n5(q5((-125952-(-761406))-591468),31383532971956-796417)]]=true end if J5[w5[n5(q5(152485998%(-528306+1008487143%5959506)),482849+27849008487449)]]and F[w5[n5(q5(153257747%4377512),24474764562346-((497098-961593)-408753))]]==true then J5[w5[n5(q5(476521+-431802),-558858+1374002490792)]]=true end J5[w5[n5(q5(884720+-840366),7.9619887170178e+14%7238171699114)]]=J if not J5[w5[n5(q5(-1032604+1076490),30207613230542-(-892048))]]then if J5[w5[n5(q5(654570+-610936),-397505+17769321681906)]]and J5[w5[n5(q5((425007+425540)+-805432),-942918+8141161257561)]]then pcall(function()J5[w5[n5(q5(359956982%5537110),-750651+(9251749585211-(-636133-68756)))]]:set_visibility(false)end)J5[w5[n5(q5(392974893%(1231418-(-340300))),279675+26784673192783)]]=false end return false end local D,l=pcall(U5)if D and l then J5[w5[n5(q5(567826+-522657),126714+29923568470168)]]=nil if J5[w5[n5(q5(2124771143%(15685665-(-272930+-512155))),-345944+16323035651463)]]then if U(w5[n5(q5((((56646-712537)+-20937)+426966)-(-293817)),(26977388094864-(830398+-1810836))-(-548628))])then return false end J5[w5[n5(q5(72996-29246),28803759325456-898312)]],J5[w5[n5(q5(13263624%12980365+-238297),22487555411079-(-879299))]]=false,false end if not J5[w5[n5(q5(480625122%9067549),(558870+28853707683302)-168176)]]then F:set_visible(false)J5[w5[n5(q5(2172654195%9167128),842116+3941882213999)]]=true end return true end if J5[w5[n5(q5(1082157-1037017),730878520789-(-59224-(-922181)))]]then pcall(J5[w5[n5(q5(-954215-(-998176)),367342+25104449974905)]][w5[n5(q5(-10826-(-55304)),9847692995503-(-999057))]],J5[w5[n5(q5(198139+-154385),-223361+16591183899266)]],false)end J5[w5[n5(q5((-1625584-(-1865289-(-62786-931684)))-(-798732)),(-760239+22128453980800)-(-450630))]],J5[w5[n5(q5(179176221%6397587),-736329+27937242404065)]]=false,false if not U(w5[n5(q5((-1507071-(-222506+-783643))+544572),614145+(24348893379909-(-878363)))])then F:defer(function()M(w5[n5(q5(-977802+1021830),6.3104883737307e+14%(1466375210%17239737+8888010941191)-1002627)],true)end)end if not D and J5[w5[n5(q5(250965224%3390832),21172327478457-1046725)]]~=l then J5[w5[n5(q5(635769+-590581),(361907+(374717+16932214444969))-(((227385-(428924+-610381))+-459724)-780206))]]=l;(require(w5[n5(q5(2781876673%(661245157%23933638)),-439909+19118115661949)]))[w5[n5(q5(1009281+-965339),160075+5846725578161)]](w5[n5(q5(123743980%1005694),41775+27806943187767)]..tostring(l))end return false end local X5 local function I5()local J=u5[w5[n5(q5(668940+-624951),(813708355%4470562+71968)+3661812425923)]]if not J[w5[n5(q5(-633132+678046),15798274121938-455023)]]then if X5 then X5:set_visibility(false)end return end local D=W[w5[n5(q5(1027074+(((13809+(-198929+-337796))+1276109)+-1735503)),(-221816-651667)+30050982003714)]]if not X5 then X5=core[w5[n5(q5(245581142%3664728),382726+18509508158842)]][w5[n5(q5(1146211144%5005095),9314234148747-177117401%1056710)]](w5[n5(q5(115543+-71134),(30532079239205-(-696288))-(-331797))])X5:set_initial_size(p[w5[n5(q5((-514676-(-168233))+391709),31995773743534-(-658568))]](-93181-(-93475),483271+(-966220+483079)))X5:set_initial_position(p[w5[n5(q5(972026-927200),11464536288153-131334)]](51305+-50985,726004753%6540583))end local O=X5 O:set_visibility(true)O:begin(D[w5[n5(q5(-385280+430502),-933427+((-375538-(33236-740404))+2317848314595))]][w5[n5(q5(((645441324-140615)-(-40807))%(11798129-1043169)),-927810+13928241548798)]],false,l((1289612-898018)-391582,693362+-693351,1010649+-1010630,143389518%1886701),l((-705548+147652302)%1689041,408004-407846,-758155+758401,((-485218+-194004)+1601335)-921893),D[w5[n5(q5(-533124+(1498197-921410)),((-99319-798088)+29963639394772)-(438696+-180344))]][w5[n5(q5(-543411+(265951-(-322238))),97888+27238931499306)]],function()O:render_text(N,p[w5[n5(q5(389483+-344768),13313441365135-(-234903))]](425534-425522,3201367005%15029892),l(-599659+599880,-861456-(-861658),-46453+46708,378038-377783),J[w5[n5(q5((8645+190254212)%8646303),14149+20341496884817)]])local D=J[w5[n5(q5(845313324%7043915),(413931+(924305+25453180038047))-483196)]]and string[w5[n5(q5(813860-(700435-(-68822))),-795588+35026795284458)]](w5[n5(q5(-420915+465361),8.1825803991859e+14%4571274040316)],J[w5[n5(q5(915157059%(6689440-1005516)),484184+25886873631141)]])or w5[n5(q5(639836-595154),22055642595241-(-372051))]O:render_text(N,p[w5[n5(q5((-390743+871764)-(174678+262822)),24759847810490-(-1199732-((-997907-(-555670))+(99373-(-567742-(-876127))))))]]((267970322%(9176022%(261956610%4869287))+(964302+-749600))-((-325668-(-703857))-(-434263)),28508993%116840),l((-301661+11714565)%(385905993%10427186),309671-(1045652-736229),(-911972+607706)-(-304521),-228251+228506),((J[w5[n5(q5(-740232+784300),-417620+(-450028+24082654162802))]]or w5[n5(q5((589067-(-126132))-670951),570138+26279738883985)]))..(w5[n5(q5(98286905%5170631),(144123+-532867)+(-580999+26626961098048))]..D))local W=J[w5[n5(q5(69052803%346780),7715593584864-248831)]]and j5(math[w5[n5(q5(-826033+869917),4937379463937-(-818612))]](J[w5[n5(q5(986717973%(4445173-(-438441))+-183091),3788780668189-(-481445))]]))or w5[n5(q5(-240022-(-284623)),4507794274621-548851)]O:render_text(N,p[w5[n5(q5(-510674-(-555428)),34191153449358-103161)]]((735934-(-114305))+-850227,722850-722796),l((262449+1055476753)%13891302,-950772+951020,2399733795%((1078127953%9290167+-378322)+14722911),-69962+70217),w5[n5(q5(-324967-(-369092)),32200881832774-(-224885))]..W)O:render_text(N,p[w5[n5(q5(-755904+801021),826298+12722068122382)]](-476469-(-476481),-889084+889159),l(-998689+(163162-(-835726)),424336+(979000+-1403142),(275232+-913270)-(-638251),1045952+-1045697),u5[w5[n5(q5(831754+-787150),19785838746308-975101)]])if F:draw_launcher(O,((-82952-(-255678))+858954)-1031668,-838730+838826,(-1127291-(-560550))+567011,-129029+129054,J[w5[n5(q5(755478-710954),(33585560331998-883084)-308145)]]and w5[n5(q5(-771846-(-815643)),375231+23461761517681)]or w5[n5(q5(667859+-622648),-772815+33825113037120)])then F:defer(function()if J[w5[n5(q5(735621147%4807686),34920066416339-(-306445))]]then u5[w5[n5(q5(2036546081%(6321626894%27427082)),135232+29688487634844)]]()end J[w5[n5(q5(-611117+((453180-390156)+592034)),-102172+27799002006244)]]=false end)end end)end function V.draw()I5()if M5()then return end if not U(w5[n5(q5(((304339-(26004001654%928941452)%10720529)+(2932107953-(-127045+-649846)))%15937648),(69492+-477318)+5163613160791)])then F:set_visible(false)return end F:set_visible(true)F[w5[n5(q5(404259+-358879),-691887+16098580337814)]]=433222+-432262 F[w5[n5(q5(463831498%6023211),((209776-1020779)+(-735678+9946848644324))-152343)]]=73657-72962 local J=V[w5[n5(q5(984741-939731),(21048662620782-873719)-(1592028-764605))]]()local D=F[w5[n5(q5(235052-190834),894649+17121359015886)]][((326464+(-539620-(-850562-(-948239))))+2393010416)%12333503]local l=F[w5[n5(q5(113999174%2998822),311525+26690879568542)]][885149+-885147]if D then D[w5[n5(q5(1313763668%9877595),-495818+26993761032941)]]=J and w5[n5(q5(-214594+258143),292411+1.4999699037656e+14%943377321933)]or w5[n5(q5(-190661-(-234953)),-369963+(-859037+32798927043015))]D[w5[n5(q5(-708899-(-1632839-(-879888))),780260+12974557124480)]]=J and w5[n5(q5(-861430+(404109-(-502716))),116545+221321357456)]or w5[n5(q5((1359515423-668227)%8766465),30963367150889-754400)]end if l then l[w5[n5(q5((380540-793233)+457390),611094+24792774741146)]]=w5[n5(q5((727085-191818)-491442),(441818135%1891895+11283394008220)-(-809822))]end m5(w5[n5(q5(508646945%4753285),(118851-(-333726))+23869215599022)])local p,W=pcall(t5)m5(w5[n5(q5(412998465%4009261),-392942+(26995030402785-(-289833)))])V[w5[n5(q5(29511582%5893475),-630710+5430887335099)]]()m5(w5[n5(q5(1640248145%7388304),(9827035736380-(-1046933))%(4913521756418-775916))])if not p then if F[w5[n5(q5(1020869-976780),-111560+18047836014225)]]==true then F:set_minimized(false)end;(require(w5[n5(q5((704102-882535)+222148),817539+29737882940068)]))[w5[n5(q5(828365-783242),21009395679754-(-168081))]](w5[n5(q5(166078930%(669785+4864669)),1196295507666-(409776+-607010))]..tostring(W))end end M(w5[n5(q5(372422926%1731995),(-361695+618641)+10468964890815)],true)return V end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- GUI - the tabs, the stats pop-up and the travel pop-up; class auto-detect
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+
+---@type color
+
+local color = require("common/color")
+
+-- Every colour this file draws with, built once (2.27.0). They were created
+-- inside the draw functions - 54 call sites, every frame - and the GUI draw
+-- was the largest source of garbage in the plugin: about 83 KB a frame, 60%
+-- of everything allocated, in the 20:25 session log.
+local COLOR_CACHE = {}
+local function C(r, g, b, a)
+    a = a or 255
+    local key = ((r * 256 + g) * 256 + b) * 256 + a
+    local c = COLOR_CACHE[key]
+    if c == nil then
+        c = color.new(r, g, b, a)
+        COLOR_CACHE[key] = c
+    end
+    return c
+end
+
+---@type vec2
+local vec2 = require("common/geometry/vector_2")
+
+---@type enums
+local enums = require("common/enums")
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local identity = require("version")
+local ui = require("ui")
+-- The bot modes (were modes.lua, removed in 2.217.0 with the unused Path
+-- mode; Gathering added in 2.237.0). gui.mode() returns one of these;
+-- main.lua reads them as gui.modes.
+local modes = { GRIND = "grind", QUEST = "quest" }
+local state = require("state")
+local spellbook = require("spellbook")
+local loader = require("loader")
+
+local gui = {}
+
+local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
+
+local CLASS_LABELS = {
+    "Warrior", "Paladin", "Hunter", "Rogue", "Priest",
+    "Shaman", "Mage", "Warlock", "Druid",
+}
+
+local CLASS_IDS = {
+    enums.class_id.WARRIOR,
+    enums.class_id.PALADIN,
+    enums.class_id.HUNTER,
+    enums.class_id.ROGUE,
+    enums.class_id.PRIEST,
+    enums.class_id.SHAMAN,
+    enums.class_id.MAGE,
+    enums.class_id.WARLOCK,
+    enums.class_id.DRUID,
+}
+
+local factions = require("data/factions")
+
+-- The window id carries no version (1.39.0), so saved size, position and tab
+-- survive a release.
+
+local menu = ui.new({
+    native_chrome = true,
+    font = "", -- readable built-in typeface; no decorative font pack
+    id = "mfz_main",                       -- 1.39.0: fixed (was "mfz_<version>_main")
+    name = "MASTER FARMER",
+    version = identity.version,
+    header_text = identity.description,
+    subtitle = identity.description,
+    footer = "Contact Us On Discord: 1stblizz",
+    header_hints = {
+        { key = "Numpad 0", command = "Start" },
+        { key = "Numpad 1", command = "Pause" },
+        { key = "Numpad 2", command = "Stop" },
+        { key = "Numpad 4", command = "Show / Hide GUI" },
+    },
+    size = { w = 960, h = 695 },
+    fit_to_screen = true,
+    restore_label = "Polestar Questing",
+    close_tooltip = "Stops the bot and closes the product. While the stats pop-up is up it only hides this window.",
+    position = { x = 80, y = 180 },
+    nav = "top",
+    product = "Polestar Automated Questing",
+    tabs = {
+        { id = "general", label = "General" },
+        { id = "questing", label = "Questing" },
+        { id = "class", label = "Spells" },
+        { id = "healing", label = "Resting" },   -- id kept: saved settings and code refer to it
+        { id = "settings", label = "Settings" },
+        { id = "navigation", label = "Navigation" },
+        { id = "vendor", label = "Vendor" },
+        { id = "party", label = "Party" },       -- Polestar Party: mode switch, party status (party/gui_party)
+    },
+})
+
+-- 0.2.49 (user 2026-12-11: "remove any minimum distance settings"): the Party tab's leash slider (mfpp_party_leash) is gone;
+-- every follow / wait distance is fixed in party/constants.
+
+menu:checkbox("mfz_enable", false, {
+    label = "Start Bot",
+    tab = "general",
+    skip_draw = true,
+    tooltip = "Internal run flag. Set by Start after Grind or Quest and a profile are chosen.",
+})
+-- One switch for all looting, on the always-visible General tab: grinding,
+-- questing and path mode all loot through loot.lua.
+menu:checkbox("mfz_mount", true, {
+    label = "Use Mount",
+    tab = "general",
+    tooltip = "Questing and grinding: mount (or Travel Form, or a shaman's Ghost Wolf) before every walk to a destination more than 100 yards away - cast once the player has moved 15 yards on foot without combat, after the buffs are up. A class mount spell, a mount in the bags or the mount list, from level 30, outdoors and out of combat. Dismounts for a fight; no buffs are cast while mounted.",
+})
+-- 1.2.73: the ESP (esp.lua) - a 360-degree, 200-yard scan of enemies, quest targets and gathering nodes
+menu:checkbox("mfz_esp", false, {
+    label = "ESP",
+    tab = "general",
+    tooltip = "Shows the 200-yard ESP scan ring, enemy markers (green ordinary, yellow a pack or higher level, red an elite or much higher level near), quest targets in cyan and herb / ore nodes with their names. Mining and herbing scan for nodes during quest travel even when the overlay is off.",
+})
+-- 1.30.0 (user): the local A* fallback (movement/astar) - raycasts, so off by default
+-- 1.32.0 (user: "Remove Raycast and traceline rules"): on by default
+menu:checkbox("mfz_astar", true, {
+    label = "Off-mesh Path Fallback",
+    tab = "general",
+    tooltip = "When Axiom cannot reach a spot within 15 yards (off its navmesh), search a short local path with game raycasts and walk it through AXIOM. Budgeted per frame; on by default.",
+})
+menu:checkbox("mfz_loot", true, {
+    label = "Auto Loot Corpses",
+    tab = "general",
+    tooltip = "After each kill, walk to the corpse and auto loot everything on it (core.input.loot_object). Also picks up any lootable corpse within 15 yards. Anything attacking you is fought first. Turn off to leave corpses alone.",
+})
+menu:checkbox("mfz_rotation_only", false, {
+    label = "Rotation Only (no movement)",
+    tab = "general",
+    tooltip = "Fight your current target with the Spells tab rotation. The bot does not move. Pause holds it until Start, or until you untick and tick it again.",
+})
+-- 1.9.1: Auto Load - while the bot is not started, press Start every 15 s
+-- (gui.auto_load_tick, from the update tick).
+menu:checkbox("mfz_auto_load", false, {
+    label = "Auto Load",
+    tab = "general",
+    tooltip = "While the bot is not running, press Start by itself 15 seconds after this is checked (and again every 15 seconds if Start is blocked). Your own Stop or Pause holds it until you press Start or tick this again.",
+})
+
+menu:combobox("mfz_class", 7, CLASS_LABELS, {
+    label = "Class Rotation",
+    tooltip = "Hidden selector. Synced to the loaded player class.",
+})
+
+local SHAMAN_IMBUES = { "Automatic", "None", "Flametongue Weapon",
+    "Windfury Weapon", "Frostbrand Weapon", "Rockbiter Weapon" }
+
+menu:combobox("mfz_shaman_imbue", 1, SHAMAN_IMBUES, {
+    label = "Shaman Weapon Imbue",
+    class_id = enums.class_id.SHAMAN,
+    tab = "class",             -- 1.2.195: there is no "spells" tab
+    tooltip = "Main-hand imbue. Automatic uses the imbue ticked in the spell list; any other choice overrides those ticks.",
+})
+
+-- 0.2.49 (as Polestar Questing 0.1.70): "Stop and Turn on Sharp Turns" (mfz_sharp_turn_stop) removed with movement/pivot.lua -
+-- since audit L4 no turn was ever started (AXIOM steers its own corners), so the box changed nothing.
+
+-- 0.1.61 (R3, AXIOM "Walk options" jump_fences): per walk, never the player's global setting. Off by default.
+menu:checkbox("mfz_jump_fences", false, {
+    label = "Jump Low Fences",
+    tab = "general",
+    tooltip = "Quest and travel walks let AXIOM NAV jump low fences and low rocks instead of going round them. "
+        .. "Fights, NPC visits and indoor walks never jump. AXIOM's own Jump fences setting is left as it is.",
+})
+
+menu:checkbox("mfz_eat_drink", true, {
+    label = "Eat / Drink",
+    tab = "healing",
+    tooltip = "Out of combat: when health or mana falls to the percentages set below, stop and eat / drink until that resource is full. Uses the highest-ranked food and water in the bags. Untick to turn eating and drinking off.",
+})
+-- Shown only while Eat / Drink is ticked (ui.lua visible_if). 10-90%: the
+-- old 20-35% range was too narrow to be worth a slider.
+local function eat_drink_on()
+    local v = menu:get("mfz_eat_drink")
+    return v == true
+end
+menu:slider_int("mfz_eat_hp", 10, 90, 50, {        -- 1.7.8: default 50 (the rest starts at 50 % or lower)
+    label = "Eat when Health below %",
+    tab = "healing",
+    visible_if = eat_drink_on,
+    tooltip = "Out of combat, sit and eat when health falls to this percentage or lower, and keep eating until health is full.",
+})
+menu:slider_int("mfz_drink_mana", 10, 90, 50, {    -- 1.7.8: default 50
+    label = "Drink when Mana below %",
+    tab = "healing",
+    visible_if = eat_drink_on,
+    tooltip = "Out of combat, sit and drink when mana falls to this percentage or lower, and keep drinking until mana is full. Classes without mana never drink.",
+})
+menu:checkbox("mfz_potions", true, {
+    label = "Use Potions",
+    tab = "healing",
+    tooltip = "Drink a health or mana potion at the levels set below.",
+})
+local function potions_on()
+    return menu:get("mfz_potions") == true
+end
+menu:slider_int("mfz_hp_pot", 10, 60, 35, {
+    label = "Health Potion %",
+    tab = "healing",
+    visible_if = potions_on,
+    tooltip = "A health potion is used below this health.",
+})
+menu:slider_int("mfz_mp_pot", 5, 50, 20, {
+    label = "Mana Potion %",
+    tab = "healing",
+    visible_if = potions_on,
+    tooltip = "A mana potion is used below this mana.",
+})
+
+-- 3.0.3: enemies are searched for within this many yards of the player
+-- (grinding, and Zygor "grind to N xp" steps)
+menu:slider_int("mfz_pull_radius", 10, 50, 50, {
+    label = "Pull Radius (yd)",
+    tab = "general",           -- 1.2.195: "grind" was never drawn
+    tooltip = "Guide 'grind to level / XP' steps: enemies within this many yards of the character are pulled.",
+})
+menu:checkbox("mfz_atk_any", false, {
+    label = "Attack Any Level",
+    tab = "general",
+    tooltip = "No level band of your own when the bot picks enemies; very low and much higher level enemies are still skipped. Only one level option can be on.",
+})
+menu:checkbox("mfz_atk_5", false, {
+    label = "Attack within 5 levels",
+    tab = "general",
+    tooltip = "When the bot picks enemies: up to 5 levels below or above you (enemies 5 or more below are only taken when a quest names them). Only one level option can be on.",
+})
+menu:checkbox("mfz_atk_3", true, {
+    label = "Attack within 3 levels",
+    tab = "general",
+    tooltip = "When the bot picks enemies: up to 3 levels below or above you. Only one level option can be on.",
+})
+-- 1.2.200: flee.lua
+menu:checkbox("mfz_flee", true, {
+    label = "Flee When Overwhelmed",
+    tab = "general",
+    tooltip = "Run when, from your health and the damage coming in, you would die before killing what is attacking you - "
+        .. "one enemy or many. Runs away from them and around other hostile mobs. Mobs can be faster than you: after 20 "
+        .. "seconds it fights again.",
+})
+-- 0.1.57 (user 2026-12-09): Grind while Questing - targeting.path_band / quest/engine IS.path_threat
+menu:checkbox("mfz_grind_questing", true, {
+    label = "Grind while Questing",
+    tab = "general",
+    tooltip = "While walking to quest goals, attack enemies whose aggro range is on your path when they are from 3 levels "
+        .. "below to 3 levels above your character. Higher enemies are walked around. Unticked, the bot only fights "
+        .. "what attacks it or what the quest needs.",
+})
+-- 2.273.0: travel steers around the aggro range of hostile mobs at or below
+-- the player's level (targeting.scan_enemies -> movement danger map).
+
+-- Every questing setting lives on the Questing tab, under Enable Questing.
+-- There is no quest list to pick from: Zygor decides what comes next.
+menu:checkbox("mfz_skip_trivial", true, {
+    label = "Skip Grey Quests",
+    tab = "questing",
+    tooltip = "Skip a quest the NPC reports as trivial (grey). The bot moves on to the step's next goal; advance the Polestar guide yourself if the whole step was that quest.",
+})
+-- DEBUG LOGGING (0.1.48, user: "replace the logic for logging game play and errors ... remove all other logging
+-- logic and GUI elements and replace with a GUI option named 'Debug Logging'"). The Action Log, Action Log: Verbose
+-- and Record Spell Sequence boxes are gone; this one box drives actlog.lua (events, the detail trail written with
+-- each incident, state on change, settings, a session summary). Off by default: nothing is written then, and a
+-- Lua error is still reported once to the console.
+menu:checkbox("mfz_debug_logging", false, {
+    label = "Debug Logging",
+    tab = "settings",
+    tooltip = "Writes a session log for Claude to read: what the bot decided and why, every problem (error, stuck, failed walk, death, stall) with the bot's state and the detailed trail of the seconds before it (code stages, spells tried, native calls, gate reasons), state changes, setting changes and a summary at the end. Files: scripts_log/mfz_debug/session_<date>_<time>.jsonl and _summary.json. Give Claude the summary and the log.",
+})
+
+menu:slider_int("mfz_death_blacklist_count", 1, 10, 2, {
+    label = "Deaths before blacklisting an area",
+    tab = "general",
+    tooltip = "Blacklist an area after this many nearby deaths within one hour. Applies when recording the next death.",
+})
+menu:checkbox("mfz_vendor_sell", true, {
+    label = "Sell at Vendor",
+    tab = "vendor",
+    tooltip = "Walk to the zone merchant when free bag slots drop to the trigger.",
+})
+menu:checkbox("mfz_repair", true, {
+    label = "Repair at Vendor",
+    tab = "vendor",
+    tooltip = "Walk to the zone merchant when equipped durability is at or below the trigger.",
+})
+menu:checkbox("mfz_sell_grey", true, {
+    label = "Sell Grey",
+    tab = "vendor",
+    tooltip = "Sell grey (poor) items at a vendor visit.",
+})
+menu:checkbox("mfz_sell_white", true, {
+    label = "Sell White",
+    tab = "vendor",
+    tooltip = "Sell white (common) items at a vendor visit.",
+})
+menu:checkbox("mfz_sell_green", false, {
+    label = "Sell Green",
+    tab = "vendor",
+    tooltip = "Off by default. Greens can be upgrades.",
+})
+menu:checkbox("mfz_delete_junk", true, {
+    label = "Delete Grey Items When Bags Are Full",
+    tab = "vendor",
+    tooltip = "When the bags are full and loot is left on a corpse, delete the cheapest grey item so the loot fits (the guide rule: a nearly full cheap stack goes first). Greys only - never food, drink, consumables, ammo or quest items. Deleting cannot be undone.",
+})
+menu:slider_int("mfz_max_shards", 0, 40, 0, {
+    label = "Max Soul Shards",
+    tab = "vendor",
+    class_id = enums.class_id.WARLOCK,
+    tooltip = "Keep at most this many Soul Shards and delete the rest (out of combat). 0 = no cap.",
+})
+menu:slider_int("mfz_bag_free", 1, 10, 5, {
+    label = "Vendor at Free Slots",
+    tab = "vendor",
+    tooltip = "Default 5. With Sell ticked: out of combat, at this many free bag slots or fewer, the bot walks to the nearest vendor from where you stand (one in sight, else the nearest known one), sells / buys / repairs with the settings on this tab, then goes back. No free slot at all always goes.",
+})
+menu:slider_int("mfz_repair_pct", 45, 50, 45, {
+    label = "Repair at Durability %",
+    tab = "vendor",
+    tooltip = "A repair trip starts below this durability or at a broken item. 45 is the lowest; raise it up to 50.",
+})
+menu:slider_int("mfz_conjure_water", 5, 60, 20, {
+    label = "Conjured Water",
+    tab = "vendor",
+    class_id = enums.class_id.MAGE,
+    tooltip = "Mage: when usable water in your bags drops below 5, conjure until you carry this many. Set from 5 to 60.",
+})
+menu:slider_int("mfz_conjure_food", 5, 60, 20, {
+    label = "Conjured Food",
+    tab = "vendor",
+    class_id = enums.class_id.MAGE,
+    tooltip = "Mage: when usable food in your bags drops below 5, conjure until you carry this many. Set from 5 to 60.",
+})
+-- Follow-up E (2026-12-05): the Do Not Sell list (dns.lua draws it under these two; the list itself is kept in settings.lua,
+-- per character - a text_input keeps no free text, so this box saves nothing).
+menu:checkbox("mfz_protect_reagents", true, {
+    label = "Protect class reagents",
+    tab = "vendor",
+    tooltip = "On: your class's reagents (Arcane Powder, Soul Shards, candles, seeds, totems...) and every item of the Reagent item class are never sold or deleted. They are listed below as auto.",
+})
+menu:text_input("mfz_dns_input", false, {
+    label = "Do Not Sell: item id, name or link",
+    tab = "vendor",
+    tooltip = "Type an item id (17020), a name (Arcane Powder) or paste an item link, then click Add below. A name must match an item in your bags or a class reagent.",
+})
+menu:checkbox("mfz_show_gui", true, {
+    label = "Show GUI",
+    tab = "settings",
+    tooltip = "Unticking hides this window at once. Numpad 4 shows it again.",
+})
+-- 0.1.2: sleepbag.lua. On by default.
+menu:checkbox("mfz_cozy_bag", true, {
+    label = "Use Cozy Bag",
+    tab = "settings",
+    tooltip = "Use the Cozy Sleeping Bag (item 211527) from your bags until you have Well-Rested (aura 429959). "
+        .. "The bag goes down on your own position; once the Resting aura (1331671) is on, nothing runs for 3 minutes so Well-Rested builds up. Only out of combat with no enemy near, outside towns and buildings; "
+        .. "a bag that cannot be placed is skipped and tried again away from that spot.",
+})
+-- Party 0.2.16: quest/ps_travel.lua (from Polestar Questing 0.1.23-0.1.40). All on by default.
+menu:checkbox("mfz_always_fly", true, {
+    label = "Always Use Flight Paths",
+    tab = "general",
+    tooltip = "Take every flight Polestar's route suggests (walk to its flight master, fly, carry on after landing), "
+        .. "and fly toward any goal over 500 yd away when a known flight point lands clearly closer. Off: only goals over 1000 yd, "
+        .. "and only when the flight leaves at most 60% of the walk.",
+})
+menu:checkbox("mfz_learn_fp", true, {
+    label = "Learn Nearby Flight Paths",
+    tab = "general",
+    tooltip = "Out of combat, a flight point of your faction within 150 yd that this character has not learned is visited: "
+        .. "talk to its flight master, open the map, close it. Each flight point once; known ones are saved per character.",
+})
+menu:checkbox("mfz_mage_teleport", true, {
+    label = "Teleports & Hearth",
+    tab = "general",
+    tooltip = "Do what Polestar's route arrow (and its minimap hearth button) suggests: \"Cast <spell>\" casts that spell if this "
+        .. "character knows it (a mage's Teleport: <city> also needs a Rune of Teleportation), \"Hearth to <place>\" uses the "
+        .. "Hearthstone, \"Ask <npc> to teleport you to <place>\" talks to that NPC and picks the place. A step's Teleport goal "
+        .. "counts when the next goal is over 1000 yd away. Out of combat, dismounted, standing still; 3 tries each.",
+})
+-- 0.1.44 (finding 6): quest/polestar.lua optional_taken. Off by default.
+menu:checkbox("mfz_optional_near", false, {
+    label = "Do Optional Goals Nearby",
+    tab = "general",
+    tooltip = "Polestar's optional goals are passed by default. On: an optional goal within 150 yd of you when its step "
+        .. "comes up is done like any other goal. Polestar never waits on an optional goal, so the step can still move on "
+        .. "without it.",
+})
+menu:checkbox("mfz_auto_reply", false, {
+    label = "Auto Reply",
+    tab = "settings",
+    tooltip = "Automatically reply to incoming whispers using the chat response dictionary. Replies are delayed at about 28 words per minute.",
+})
+
+menu:checkbox("mfz_mining", false, {
+    label = "Enable Mining",
+    tab = "general",
+    tooltip = "Harvest nearby ore deposits when it is safe to leave the quest route.",
+})
+menu:checkbox("mfz_herbing", false, {
+    label = "Enable Herbing",
+    tab = "general",
+    tooltip = "Harvest nearby herbs when it is safe to leave the quest route.",
+})
+-- 1.2.179: how far from the Zygor waypoint quest items and quest targets are looked for
+menu:slider_int("mfz_quest_item_range", 10, 300, 150, {
+    label = "Quest Item Range (yards)",
+    tab = "general",
+    tooltip = "Ground quest items are taken within this distance of the step's Polestar waypoint "
+        .. "(of your character when the step has none).",
+})
+menu:slider_int("mfz_quest_target_range", 10, 250, 100, {
+    label = "Quest Target Range (yards)",
+    tab = "general",
+    tooltip = "Quest enemies are hunted within this distance of the step's Polestar waypoint "
+        .. "(of your character when the step has none).",
+})
+
+menu:slider_int("mfz_gather_range", 25, 200, 200, {
+    label = "Mining and Herbing Range (yards)",
+    tab = "general",
+    tooltip = "Maximum distance from your character to ore or herbs worth gathering while questing.",
+})
+
+-- SPELLS TAB SETTINGS (2.64.0). The tab lists the known class spells and
+-- racials; these four tune how smart.lua uses them.
+-- ENGAGE DISTANCE (2.90.0): how close the bot gets before the rotation starts
+-- on a target. Melee classes (and a Cat / Bear druid, a Stormstrike shaman)
+-- use the melee distance; casters and hunters the ranged one, capped just
+-- inside the longest ticked damage spell's own range.
+-- BUFF RANDOMS (2.91.0): mages only.
+local function is_mage()
+    local ok, cid = pcall(function() return menu:player_class() end)
+    return ok and cid == enums.class_id.MAGE
+end
+menu:checkbox("mfz_buff_randoms", false, {
+    label = "Buff Nearby Players",
+    tab = "class",
+    visible_if = is_mage,
+    tooltip = "Out of combat, cast Arcane Intellect (Rank 1, spell 1459) on friendly players within 30 yards who do not have it (or Arcane Brilliance). Not in a fight, while resting or under 50% mana; one player every 4 s, each player at most once per 10 minutes.",
+})
+-- STRAFE COMBAT (2.212.0): rogues only. class_id is the same per-class gate
+-- the Spells-tab sliders use, so no other class ever sees the row. strafe.lua
+-- checks the class again at run time, because a menu element is saved per
+-- account and a tick made on a rogue is still set when a mage logs in.
+-- 2.284.0: Hunter - the pet takes the aggro first, back-jump at 5 yd
+-- (smart.lua HUNTER PET AGGRO). Hunters only, off by default.
+-- 1.7.12 (user): on-use trinkets (trinkets.lua) - each slot's "Use:" effect
+-- decides when: a heal / mana / defensive one when low, an escape one under a
+-- stun / fear, an attack one at the target, a burst buff at a fresh target.
+-- 1.7.13 (user): minimap click to walk (mapwalk.lua), with the bot stopped
+menu:checkbox("mfz_minimap_walk", true, {
+    label = "Minimap Click to Walk (while stopped)",
+    tab = "general",
+    tooltip = "With the bot stopped: left-click a spot on the minimap and the character walks there with Axiom Navigation (stops within 3 yards, or after 15 seconds without progress). A new click replaces the goal; Start hands over to the guide.",
+})
+menu:checkbox("mfz_use_trinkets", true, {
+    label = "Use Trinkets",
+    tab = "class",
+    tooltip = "Use equipped on-use trinkets in combat. Each trinket's Use: effect decides when: a heal below 45% health, mana below 35% mana, a damage shield / armor below 60% health, a stun / fear breaker when you lose control, a damage trinket on your target, a stat buff at the start of a fight. Passive trinkets are left alone.",
+})
+-- 1.7.15 (user): Mage Blink Away (rotations/mage.lua escape, movement/locks.lua)
+menu:checkbox("mfz_blink_away", true, {
+    label = "Blink Away",
+    tab = "class",
+    class_id = enums.class_id.MAGE,
+    tooltip = "Mage: when an enemy fighting you comes within 5 yards and Blink is ready - turn away from it, run, Blink after 0.25 s, stop after 1.5 s, face the enemy again and go on with the rotation (at most once every 3 s).",
+})
+menu:checkbox("mfz_hunter_pet_aggro", false, {
+    label = "Pet Takes Aggro",
+    tab = "class",
+    class_id = enums.class_id.HUNTER,
+    tooltip = "With a pet out: the pet is sent in and you hold your own attacks (Auto Shot too) until the mob is on the pet "
+        .. "(or attacks you, or 6 s pass). If the mob gets within 5 yd of you, you walk backward for 2.5 s with a jump "
+        .. "0.5 s in, then stop (at most once every 4 s).",
+})
+-- 2.294.0: the same for Warriors, in their own box (a menu element is saved
+-- per account: one shared box ticked on a rogue would switch warriors on).
+menu:checkbox("mfz_strafe_combat_warrior", false, {
+    label = "Strafe in Combat",
+    tab = "class",
+    class_id = enums.class_id.WARRIOR,
+    tooltip = "In combat, once in melee range of the target, tap strafe right and left (0.2-0.5 s each, random) so the warrior does not stand still. Stops the moment the target leaves melee range, so the bot can chase it.",
+})
+menu:checkbox("mfz_strafe_combat", false, {
+    label = "Strafe in Combat",
+    tab = "class",
+    class_id = enums.class_id.ROGUE,
+    tooltip = "In combat, once in melee range of the target, tap strafe right and left (0.2-0.5 s each, random) so the rogue does not stand still. Stops the moment the target leaves melee range, so the bot can chase it.",
+})
+-- Spells-tab sliders, one saved element per class (2.129.0). The menu
+-- stores a slider by its id for the whole account, so a single mfz_sp_heal
+-- was the mage's value on a hunter. class_id hides every other class's row.
+local class_slider_ids = {}
+
+-- 1.2.177: talent points on Zygor's recommended build (talents.lua). Off by default: a
+-- point cannot be taken back without a paid respec.
+menu:checkbox("mfz_auto_talents", false, {
+    label = "Auto Talents",
+    tab = "settings",
+    tooltip = "Spend talent points on a recommended leveling build (the Polestar addon's talent builds, "
+        .. "read from its files), one at a time, out of combat. "
+        .. "With points already spent it follows the build that matches them. A spent point can only be "
+        .. "undone with a respec at a trainer. Off by default.",
+})
+
+-- 2.274.0: adaptive rotation (adapt.lua)
+menu:checkbox("mfz_adaptive", true, {
+    label = "Adaptive Rotation",
+    tab = "class",
+    tooltip = "Learns, per character, what kills fastest and casts that: reads every spell you cast and the damage it does, "
+        .. "orders the ticked damage spells by damage per second of casting (by damage per mana when low on mana), "
+        .. "casts a spell that kills the target now first, skips DoTs and cooldowns in fights too short for them, "
+        .. "and in melee waits for the swing instead of clipping it. Saved per character (scripts_data/mfz/adapt_<guid>.txt) "
+        .. "and updated when new spells or ranks are learned. Untick for the plain Spells-tab order.",
+})
+
+-- 1.9.2 ROTATION ORDER (priority.lua; smart.lua priority_combat). Off by
+-- default: a user who never ticks it keeps the built-in role order.
+menu:checkbox("mfz_rotation_order", false, {
+    label = "Use My Rotation Order",
+    tab = "class",
+    tooltip = "Fight with the enabled spells in an order of 1 to 10 (by default the built-in role order: heals 1, defensives 2, interrupts 3, racials 4, buffs 5 ... damage / filler 10): lowest number first, the first spell whose own checks pass (buff missing, range, resource, cooldown, its condition) is cast. Off: the bot's built-in role order.",
+})
+
+local function add_class_slider(class_id, key, min_v, max_v, default, label, tip)
+    local id = string.format("mfz_%s_%d", key, class_id)
+    menu:slider_int(id, min_v, max_v, default, {
+        label = label,
+        tab = "class",
+        class_id = class_id,
+        tooltip = tip,
+    })
+    local map = class_slider_ids[class_id]
+    if not map then
+        map = {}
+        class_slider_ids[class_id] = map
+    end
+    map[key] = id
+end
+
+-- 2026-12-10 (user): no "Ranged attack distance (yd)" row (casters use the spell's own maximum range, rotation.lua
+-- combat_range) and no "Defensives below %" row (each defensive spell has its own Health / Mana % in the Spells tab,
+-- section "Defensive Spell Cast %", castpct.lua). The Hunter keeps its "Shooting distance" row.
+local TIP_MELEE = "How close this class walks before it starts swinging."
+local TIP_SHOOT = "The Hunter closes to this distance, then uses the ranged weapon (13-40 yd, never past the weapon's real reach). Default 25. A mob at 11 yd or closer is fought in melee at 3 yd."
+local TIP_HEAL = "Ticked healing spells are cast on yourself below this health."
+local TIP_AOE = "Ticked area spells are used when at least this many enemies are in reach."
+local TIP_WAND = "With a wand equipped, Shoot once mana drops below this. 0 never wands; higher values start wanding sooner."
+local TIP_PET = "Mend Pet is cast when the pet's health drops below this."
+local TIP_FUNNEL = "Health Funnel is cast when the pet's health drops below this."
+
+-- Not named C: that upvalue is the colour helper, and a second local C here
+-- shadowed it for the rest of the file. The Spells list and the mini window
+-- then called the class-id table (gui.draw: attempt to call upvalue 'C').
+local class_ids = enums.class_id
+-- Melee classes.
+add_class_slider(class_ids.WARRIOR, "melee_yards", 1, 5, 5, "Melee attack distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.WARRIOR, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+add_class_slider(class_ids.PALADIN, "melee_yards", 1, 5, 5, "Melee attack distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.PALADIN, "sp_heal", 20, 90, 50, "Self-heal below %", TIP_HEAL)
+add_class_slider(class_ids.PALADIN, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+add_class_slider(class_ids.ROGUE, "melee_yards", 1, 5, 5, "Melee attack distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.ROGUE, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+-- Hunter: shooting distance, then melee only after the mob closes. No wand.
+add_class_slider(class_ids.HUNTER, "ranged_yards", 13, 40, 25, "Shooting distance (yd)", TIP_SHOOT)
+add_class_slider(class_ids.HUNTER, "melee_yards", 1, 3, 3, "Melee distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.HUNTER, "pet_heal_pct", 20, 90, 50, "Mend Pet below %", TIP_PET)
+add_class_slider(class_ids.HUNTER, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+-- Casters.
+add_class_slider(class_ids.PRIEST, "sp_heal", 20, 90, 50, "Self-heal below %", TIP_HEAL)
+add_class_slider(class_ids.PRIEST, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+add_class_slider(class_ids.PRIEST, "sp_wand", 0, 100, 20, "Wand below mana %", TIP_WAND)
+
+add_class_slider(class_ids.SHAMAN, "melee_yards", 1, 5, 5, "Melee distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.SHAMAN, "sp_heal", 20, 90, 50, "Self-heal below %", TIP_HEAL)
+add_class_slider(class_ids.SHAMAN, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+add_class_slider(class_ids.MAGE, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+add_class_slider(class_ids.MAGE, "sp_wand", 0, 60, 20, "Wand below mana %", TIP_WAND)
+
+add_class_slider(class_ids.WARLOCK, "sp_heal", 20, 90, 45, "Drain Life below %", TIP_HEAL)
+add_class_slider(class_ids.WARLOCK, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+add_class_slider(class_ids.WARLOCK, "pet_heal_pct", 20, 90, 50, "Health Funnel below %", TIP_FUNNEL)
+add_class_slider(class_ids.WARLOCK, "sp_wand", 0, 100, 20, "Wand below mana %", TIP_WAND)
+
+-- Druid stands at range until Cat or Bear, so both distances are kept.
+add_class_slider(class_ids.DRUID, "melee_yards", 1, 5, 5, "Melee attack distance (yd)", TIP_MELEE)
+add_class_slider(class_ids.DRUID, "sp_heal", 20, 90, 50, "Self-heal below %", TIP_HEAL)
+add_class_slider(class_ids.DRUID, "sp_aoe", 2, 6, 3, "Area of effect at enemies", TIP_AOE)
+
+-- 1.2.198: the rows of the two long tabs, in groups. A "#" entry is a heading;
+-- a control of the tab that is not listed follows at the end.
+menu:set_layout("general", {
+    "#Travel", "mfz_mount", "mfz_always_fly", "mfz_learn_fp", "mfz_mage_teleport", "mfz_jump_fences", "mfz_astar", "mfz_minimap_walk",
+    "#Combat", "mfz_pull_radius", "mfz_atk_any", "mfz_atk_5", "mfz_atk_3", "mfz_grind_questing",
+    "mfz_death_blacklist_count", "mfz_flee",
+    "#Looting and gathering", "mfz_loot", "mfz_mining", "mfz_herbing", "mfz_gather_range", "mfz_quest_item_range",
+    "mfz_quest_target_range", "mfz_esp",
+    "#Run control", "mfz_rotation_only", "mfz_auto_load",
+})
+menu:set_layout("settings", {
+    "#Automation", "mfz_optional_near", "mfz_train", "mfz_auto_talents", "mfz_auto_equip", "mfz_equip_weapons", "mfz_cozy_bag", "mfz_auto_reply",
+    "#Interface", "mfz_show_gui",
+    "#Logging", "mfz_debug_logging",
+})
+
+local aliases = {
+    enable = "mfz_enable",
+    eat_drink = "mfz_eat_drink",
+    potions = "mfz_potions",
+    debug_logging = "mfz_debug_logging",        -- 0.1.48: the one logging switch
+    rest_debug = "mfz_debug_logging",
+    session_detail = "mfz_debug_logging",
+    buff_randoms = "mfz_buff_randoms",
+    astar = "mfz_astar",                                   -- 1.30.0
+    strafe_combat = "mfz_strafe_combat",
+    strafe_combat_warrior = "mfz_strafe_combat_warrior",   -- 2.294.0
+    skip_trivial = "mfz_skip_trivial",
+    train = "mfz_train",
+    -- 0.1.65: untapped / avoid_players are always on (targeting.claimed_by_other) - no boxes
+    grind_questing = "mfz_grind_questing",   -- 0.1.57
+    loot = "mfz_loot",
+    sell = "mfz_vendor_sell",
+    repair = "mfz_repair",
+    sell_grey = "mfz_sell_grey",
+    sell_white = "mfz_sell_white",
+    sell_green = "mfz_sell_green",
+    delete_junk = "mfz_delete_junk",
+    protect_reagents = "mfz_protect_reagents",  -- follow-up E
+    hunter_pet_aggro = "mfz_hunter_pet_aggro",  -- 2.284.0
+    use_trinkets = "mfz_use_trinkets",          -- 1.7.12
+    auto_talents = "mfz_auto_talents",          -- 1.2.177
+    cozy_bag = "mfz_cozy_bag",                  -- 0.1.2
+    always_fly = "mfz_always_fly",              -- quest/ps_travel.lua
+    learn_fp = "mfz_learn_fp",
+    mage_teleport = "mfz_mage_teleport",
+    optional_near = "mfz_optional_near",        -- 0.1.44
+    minimap_walk = "mfz_minimap_walk",          -- 1.7.13
+    blink_away = "mfz_blink_away",              -- 1.7.15
+    adaptive = "mfz_adaptive",                 -- 2.274.0
+    move_debug = "mfz_debug_logging",
+    jump_fences = "mfz_jump_fences",           -- 0.1.61 (R3)
+    rotation_only = "mfz_rotation_only",
+    auto_load = "mfz_auto_load",               -- 1.9.1
+    show_gui = "mfz_show_gui",
+    mining = "mfz_mining",
+    herbing = "mfz_herbing",
+    buy_supplies = "mfz_buy_supplies",
+    vendor_debug = "mfz_debug_logging",
+    auto_equip = "mfz_auto_equip",
+    equip_weapons = "mfz_equip_weapons",
+    equip_debug = "mfz_debug_logging",
+    atk_any = "mfz_atk_any",
+    atk_5 = "mfz_atk_5",
+    atk_3 = "mfz_atk_3",
+}
+
+local slider_aliases = {
+    gather_range = "mfz_gather_range",
+    quest_item_range = "mfz_quest_item_range",        -- 1.2.179
+    quest_target_range = "mfz_quest_target_range",
+    death_blacklist_count = "mfz_death_blacklist_count",
+    eat_hp = "mfz_eat_hp",
+    drink_mana = "mfz_drink_mana",
+    hp_pot = "mfz_hp_pot",
+    mp_pot = "mfz_mp_pot",
+    pull_radius = "mfz_pull_radius",
+    bag_free = "mfz_bag_free",
+    max_shards = "mfz_max_shards",
+    repair_pct = "mfz_repair_pct",
+    conjure_water = "mfz_conjure_water",
+    conjure_food = "mfz_conjure_food",
+    food_target = "mfz_food_target",
+    drink_target = "mfz_drink_target",
+}
+
+-- Combobox ids read via gui.combo(). Kept separate from checkbox and slider
+-- aliases because gui.slider() only accepts numbers and gui.is_on() only
+-- booleans, so a dropdown routed through either silently returns the fallback.
+local combo_aliases = {
+    class = "mfz_class",
+    shaman_imbue = "mfz_shaman_imbue",
+}
+
+local function checkbox_element(key)
+    local id = aliases[key] or key
+    return menu:element(id)
+end
+
+-- ============================================================================
+-- THE SPELLS TAB IS THE ROTATION
+-- ============================================================================
+-- A checkbox registered with a `spell` names a rotation ability. The Spells
+-- tab lists those same abilities by name, so a tick there has to win over the
+-- class checkbox - otherwise the tab is a display that lies about what the
+-- bot will cast.
+--
+-- picks answers three ways, and the third is what makes this safe: nil means
+-- the user has not touched that spell, and the class checkbox keeps deciding.
+-- Adding the tab therefore re-armed and disarmed nothing.
+--
+-- The name is resolved through the spellbook family, because the registry
+-- holds a spell OBJECT while picks is keyed by name. A key whose spell is not
+-- in the book yet simply has no override.
+--- Tell settings.lua something changed, without making gui depend on it.
+local function mark_settings_dirty()
+    local ok, settings = pcall(require, "settings")
+    if ok and settings and type(settings.mark_dirty) == "function" then
+        settings.mark_dirty()
+    end
+end
+
+local pick_name_cache = {}
+
+local function pick_name_for(id)
+    local cached = pick_name_cache[id]
+    if cached ~= nil then
+        return cached ~= false and cached or nil
+    end
+
+    -- Everything here is guarded: is_on is the hottest function in the
+    -- project, called many times per frame from every rotation, and a menu
+    -- whose `elements` is not a plain table must cost a nil rather than an
+    -- error thrown up through the whole combat tick.
+    local rec = nil
+    pcall(function()
+        local els = menu and menu.elements
+        if type(els) == "table" then
+            rec = els[id]
+        end
+    end)
+    local sp = (type(rec) == "table") and rec.spell or nil
+    if type(sp) == "table" and sp[1] ~= nil then
+        sp = sp[1]           -- "Ice / Frost Armor" registers a list
+    end
+    if not sp then
+        pick_name_cache[id] = false
+        return nil
+    end
+
+    local sid = nil
+    pcall(function() sid = sp:id() end)
+    if type(sid) ~= "number" or sid <= 0 then
+        pick_name_cache[id] = false
+        return nil
+    end
+
+    local name = nil
+    if type(spellbook.name_of_id) == "function" then
+        pcall(function() name = spellbook.name_of_id(sid) end)
+    end
+    if type(name) ~= "string" or name == "" then
+        pick_name_cache[id] = false
+        return nil
+    end
+    pick_name_cache[id] = name
+    return name
+end
+
+--- Forget the resolved names. The scan replaces the book, so a name that did
+--- not resolve before the scan must be retried after it.
+function gui.reset_pick_names()
+    pick_name_cache = {}
+end
+
+-- picks is required lazily because it loads after this file. The require stays
+-- lazy; only the LOOKUP is remembered.
+--
+-- is_on is the hottest function in the project - see the note above
+-- pick_name_for - and it was paying a pcall and a package.loaded lookup on
+-- every single call, of which there are roughly twenty per frame from the
+-- rotations alone. Resolved once, on the first call that succeeds.
+--
+-- Cached on success only. A call that lands before picks is loadable must
+-- leave the slot empty and retry, not remember the failure for the session.
+local picks_mod = nil
+
+local function get_picks()
+    if picks_mod then return picks_mod end
+    local ok, mod = pcall(require, "picks")
+    if ok and type(mod) == "table" then picks_mod = mod end
+    return picks_mod
+end
+
+-- 1.2.196 -> 1.2.197: a Pause holds Rotation Only; its box stays ticked.
+local rotation_held = false
+
+local function is_on(key)
+    if rotation_held and (key == "rotation_only" or key == "mfz_rotation_only") then return false end
+    -- ZYGOR QUESTING (1.0.0): questing is the only mode of this product
+    if key == "use_quest" then return true end
+    local id = aliases[key] or key
+
+    -- A Spells tab choice outranks the class checkbox, but only when one was
+    -- actually made.
+    local picks = get_picks()
+    if picks and type(picks.state) == "function" then
+        local name = pick_name_for(id)
+        if name then
+            local st = picks.state(name)
+            if type(st) == "boolean" then
+                return st
+            end
+        end
+    end
+
+    local via_menu = menu:get(id)
+    if type(via_menu) == "boolean" then
+        return via_menu
+    end
+    local element = checkbox_element(key)
+    if element then
+        local ok, st = pcall(function()
+            return element:get_state()
+        end)
+        if ok and type(st) == "boolean" then
+            return st
+        end
+        ok, st = pcall(function()
+            return element:get()
+        end)
+        if ok and type(st) == "boolean" then
+            return st
+        end
+    end
+    return false
+end
+
+local function set_on(key, value)
+    local on = value == true
+    local element = checkbox_element(key)
+    if element then
+        pcall(function()
+            element:set(on)
+        end)
+    end
+end
+
+gui.is_on = is_on
+gui.set_on = set_on
+
+local ATK_IDS = {
+    any = "mfz_atk_any",
+    five = "mfz_atk_5",
+    three = "mfz_atk_3",
+}
+local last_atk_mode = "three"
+
+local function apply_atk_mode(mode)
+    if mode ~= "any" and mode ~= "five" and mode ~= "three" then
+        mode = "three"
+    end
+    last_atk_mode = mode
+    menu:set(ATK_IDS.any, mode == "any")
+    menu:set(ATK_IDS.five, mode == "five")
+    menu:set(ATK_IDS.three, mode == "three")
+end
+
+function gui.sync_attack_level()
+    local any = menu:get(ATK_IDS.any) == true
+    local five = menu:get(ATK_IDS.five) == true
+    local three = menu:get(ATK_IDS.three) == true
+    local n = (any and 1 or 0) + (five and 1 or 0) + (three and 1 or 0)
+    if n == 1 then
+        if any then
+            last_atk_mode = "any"
+        elseif five then
+            last_atk_mode = "five"
+        else
+            last_atk_mode = "three"
+        end
+        return
+    end
+    if n == 0 then
+        apply_atk_mode(last_atk_mode)
+        return
+    end
+    if any and last_atk_mode ~= "any" then
+        apply_atk_mode("any")
+    elseif five and last_atk_mode ~= "five" then
+        apply_atk_mode("five")
+    elseif three and last_atk_mode ~= "three" then
+        apply_atk_mode("three")
+    else
+        apply_atk_mode(last_atk_mode)
+    end
+end
+
+function gui.attack_level_band()
+    gui.sync_attack_level()
+    if menu:get(ATK_IDS.any) == true then
+        return nil
+    end
+    if menu:get(ATK_IDS.five) == true then
+        return 5
+    end
+    return 3
+end
+
+--- "Protect class reagents" (Vendor tab). On unless the box reads unticked: a box that cannot be read keeps the reagents.
+function gui.reagents_protected()
+    return menu:get("mfz_protect_reagents") ~= false
+end
+
+function gui.slider(key, fallback)
+    local cid = menu:player_class()
+    local map = cid and class_slider_ids[cid]
+    local id = (map and map[key]) or slider_aliases[key] or key
+    local value = menu:get(id)
+    if type(value) == "number" then
+        return value
+    end
+    return fallback
+end
+
+--- Read a combobox as a 1-based index. Returns `fallback` when the element is
+--- missing or has not been resolved yet, so a caller never has to guard nil.
+function gui.combo(key, fallback)
+    local id = combo_aliases[key] or key
+    local value = menu:get(id)
+    if type(value) == "number" then
+        return value
+    end
+    return fallback
+end
+
+function gui.shaman_imbue()
+    local index = gui.combo("shaman_imbue", 1)
+    if index == 2 then return false end
+    if index > 2 then return SHAMAN_IMBUES[index] end
+end
+
+function gui.get_menu()
+    return menu
+end
+
+gui.modes = modes
+
+function gui.mode()
+    return modes.QUEST           -- questing only (Zygor)
+end
+
+--- 3.0.0: carry out the menu clicks queued during the render pass (main.lua
+--- calls this first on every update).
+function gui.run_deferred()
+    menu:run_deferred()
+end
+
+function gui.class_id()
+    local idx = menu:get("mfz_class")
+    if type(idx) ~= "number" then
+        idx = 7
+    end
+    return CLASS_IDS[idx] or enums.class_id.MAGE
+end
+
+-- ONLY WHEN IT CHANGES (2.193.0). This ran twice a frame (on_update and
+-- on_render) and pushed class, race and the class combo into the menu every
+-- time - the largest steady cost in the 2026-10-01 PERF lines (0.069 ms a
+-- frame). Class and race are read once a second and pushed only when they
+-- differ; the combo is put back only if something moved it.
+local SYNC_GAP = 1.0
+local sync = { t = -1e9, class = nil, race = nil, idx = nil }
+
+function gui.sync_player(player)
+    if not player then
+        return
+    end
+    local now = izi.now()
+    if type(now) ~= "number" or (now - sync.t) >= SYNC_GAP or now < sync.t then
+        sync.t = type(now) == "number" and now or sync.t
+        local class_id = nil
+        pcall(function()
+            class_id = player:get_class()
+        end)
+        -- The race drives which racial toggles appear on the Class tab.
+        local race_id = nil
+        pcall(function()
+            race_id = player:get_race_id()
+        end)
+        if type(race_id) == "number" and race_id ~= sync.race then
+            sync.race = race_id
+            menu:set_player_race(race_id)
+        end
+        if class_id and class_id ~= sync.class then
+            sync.class = class_id
+            sync.idx = nil
+            menu:set_player_class(class_id)
+            for i = 1, #CLASS_IDS do
+                if CLASS_IDS[i] == class_id then
+                    sync.idx = i
+                    break
+                end
+            end
+        end
+    end
+    if sync.idx and menu:get("mfz_class") ~= sync.idx then
+        menu:set("mfz_class", sync.idx)
+    end
+end
+
+--- Questing has no profile of its own: the Zygor guide is the profile, so
+--- questing is ready whenever the addon is loaded.
+function gui.has_quest_profile()
+    local ok, guide = pcall(require, "quest/guide")
+    return ok and type(guide) == "table" and guide.is_loaded() == true
+end
+
+-- ============================================================================
+-- RENDER CACHE (3.0.0)
+-- ============================================================================
+-- The windows are drawn on the render pass, where no game call may run (a
+-- game call while drawing can take WoW Forever down). Everything they show
+-- from the game is read here, on the update tick (main.lua -> refresh_view),
+-- and the draw code reads only this table.
+local view = {
+    class_id = nil, level = nil, target_line = "Searching...",
+    herb = nil, mine = nil, has_herb = false, has_mine = false, prof_cap = 0, map = nil,
+    spell_rows = nil, t = -1e9, slow_t = -1e9,
+}
+local VIEW_EVERY, VIEW_SLOW = 0.25, 1.0
+
+--- Update tick only: read what the windows show.
+function gui.refresh_view(player)
+    local now = izi.now()
+    if type(now) ~= "number" or (now - view.t) < VIEW_EVERY then return end
+    view.t = now
+    if not player then return end
+    local okc, cid = pcall(player.get_class, player)
+    if okc and type(cid) == "number" then view.class_id = cid end
+    local okl, lvl = pcall(player.get_level, player)
+    if okl and type(lvl) == "number" then view.level = lvl end
+    require("run_stats").update(now, is_on("enable") or is_on("rotation_only"), player)
+    -- the HUD target line: Rotation Only fights the player's own target
+    local line = "Searching..."
+    pcall(function()
+        local u = (is_on("rotation_only") and player:get_target()) or (state.target and state.target.unit)
+        if u and u:is_valid() and not u:is_dead_or_ghost() then
+            local d = player:distance_to(u)
+            line = string.format("%s  %s", tostring(u:get_name()),
+                type(d) == "number" and string.format("%.0f yd", d) or "?")
+        end
+    end)
+    view.target_line = line
+    if (now - view.slow_t) >= VIEW_SLOW then
+        view.slow_t = now
+        pcall(function() view.map = core.game_ui.get_current_map_id() end)
+        -- 1.2.195: the Navigation tab's buttons for this faction and game
+        local dest = package.loaded["movement/destinations"]
+        if dest and type(dest.available) == "function" then
+            local okd, list = pcall(function() return dest.available((factions.of_player(player))) end)
+            if okd then view.destinations = list end
+        end
+        -- 1.2.197: the totem slots and the held goals, never read while drawing
+        local totems = {}
+        for s = 1, 4 do
+            local okt, info = pcall(function() return core.spell_book.get_totem_info(s) end)
+            totems[s] = okt and type(info) == "table" and info.have_totem == true and info or nil
+        end
+        view.totems = totems
+        local qg = package.loaded["quest/guide"]
+        if type(qg) == "table" and type(qg.held_count) == "function" then
+            local okh, n = pcall(qg.held_count)
+            view.held = okh and tonumber(n) or 0
+        end
+        local oks, smart = pcall(require, "smart")
+        if oks and type(smart) == "table" and type(smart.rows) == "function" then
+            local okw, rows = pcall(smart.rows, player)
+            view.spell_rows = okw and rows or nil
+        end
+        -- 1.9.2: the spell sequence recorder follows its box (update tick)
+        local okp, prio = pcall(require, "priority")
+        if okp and type(prio) == "table" and type(prio.tick) == "function" then
+            pcall(prio.tick, is_on("mfz_debug_logging") == true)
+        end
+    end
+end
+
+--- 0.1.35 (audit PERF-03): is the main window on screen (shown and not minimized)?
+function gui.window_open()
+    return menu.visible ~= false and not menu.minimized
+end
+
+function gui.is_started()
+    if not is_on("enable") or not gui.has_quest_profile() then
+        return false
+    end
+    local ok, rotation = pcall(require, "rotation")
+    if not ok or type(rotation) ~= "table" then
+        return false
+    end
+    -- 3.0.0: the class from the render cache (this runs on the render pass)
+    local class_id = view.class_id or gui.class_id()
+    -- Polestar Party: Mage only (party/classes.lua)
+    local okc, classes = pcall(require, "party/classes")
+    if not okc or type(classes) ~= "table" or (classes.gate_class_id(class_id)) ~= true then
+        return false
+    end
+    return rotation.supported(class_id) == true
+end
+
+-- show_main: the main window was opened from the pop-up's GUI button (1.2.191)
+local mini = { win = nil, on = false, was_running = false, shown = false }
+
+menu.on_close = function()
+    -- 1.2.191: opened from the pop-up while the bot runs, closing it only hides it
+    -- again - the run goes on
+    if mini.on and mini.show_main and is_on("enable") then
+        mini.show_main, mini.hid_main = false, false
+        return
+    end
+    -- 1.69.0: closing the window stops the bot first (AXIOM, attack, keys).
+    -- Unload is queued after that; a deferred nav stop would never pulse.
+    if type(gui.stop) == "function" then pcall(gui.stop, "GUI closed") end
+    if type(MASTER_FARMER) == "table" and type(MASTER_FARMER.close) == "function" then
+        pcall(MASTER_FARMER.close)
+        return
+    end
+    set_on("show_gui", false)
+end
+
+local NS = require("product_session")
+NS._sessions = NS._sessions or {}
+local MY_SESSION = NS._sessions[identity.folder]
+
+local last_toggle_at = { enable = -1, show_gui = -1 }
+local activity_ready = false
+
+local function can_start()
+    local ok, rotation = pcall(require, "rotation")
+    if not ok or type(rotation) ~= "table" then
+        return false
+    end
+    local me = nil
+    pcall(function()
+        me = izi.me()
+    end)
+    -- audit 1.19.0: native call guarded (start_bot runs from the keybind / deferred click)
+    local class_id = nil
+    if me then
+        local okc, cid = pcall(function() return me:get_class() end)
+        class_id = okc and cid or nil
+    end
+    if not class_id then
+        return false
+    end
+    return rotation.supported(class_id) == true
+end
+
+-- 1.2.194 (user): a Stop or Pause the user made holds Auto Load until the next
+-- Start, or until its box is ticked again. A stop the bot made does not.
+local auto_load_held = false
+
+local function start_bot()
+    auto_load_held = false
+    rotation_held = false
+    local destinations = package.loaded["movement/destinations"]
+    if destinations then destinations.cancel() end
+    if NS._sessions[identity.folder] ~= MY_SESSION then
+        return
+    end
+    -- audit M2 (2026-11-28): Start is the user asking for movement again after AXIOM answered "banned"
+    do
+        local ax = package.loaded["movement/axiom"]
+        if type(ax) == "table" and type(ax.clear_ban) == "function" then pcall(ax.clear_ban) end
+    end
+    gui.sync_activity()
+    -- Polestar Party: Mage only. A refused Start leaves "enable" off, so the update tick never runs.
+    do
+        local okc, classes = pcall(require, "party/classes")
+        local okm, me = pcall(izi.me)
+        local allowed, note = false, "Polestar Party class gate failed to load"
+        if okc and type(classes) == "table" then
+            allowed, note = classes.gate(okm and me or nil)
+        end
+        if allowed ~= true then
+            -- 0.2.44 (B5, logs 2026-12-10: 1305 lines, one per Auto Load retry every 15 s): the class does not change in a
+            -- session, so a class refusal holds Auto Load (ticking its box again re-arms it) and is said once per hold
+            if not auto_load_held then
+                require("actlog").console("[Master Farmer - Polestar Party] Start blocked: " .. tostring(note))
+            end
+            auto_load_held = true
+            state.set_note("Start", note)
+            return
+        end
+    end
+    if not can_start() then
+        require("actlog").console("[Master Farmer - Polestar Questing] Start blocked: no rotation for this class.")
+        return
+    end
+    loader.ensure_quest()
+    if not gui.has_quest_profile() then
+        require("actlog").console("[Master Farmer - Polestar Questing] Start blocked: Polestar is not loaded.")
+        state.set_note("Start", "Load the Polestar addon")
+        return
+    end
+    set_on("enable", true)
+    mini.on = true
+    -- Update stats immediately so the popup can render on the first frame.
+    local now = izi.now()
+    local ok, player = pcall(izi.me)
+    if ok and player then
+        local loaded, bag = pcall(require, "quest/bagstart")
+        if loaded then pcall(bag.observe_bags, player) end
+    end
+    require("run_stats").update(now, true, ok and player or nil)
+    mini.was_running = true
+    -- 1.7.4: the input-driver claim (a no-op since the 1.10.0 AXIOM port)
+    local ok_mv, mv = pcall(require, "movement")
+    if ok_mv and type(mv) == "table" and type(mv.want_input_driver) == "function" then pcall(mv.want_input_driver, true) end
+    local what = "questing"
+    state.set_note("Start", "Quest")
+    -- 1.4.3: Start gives held goals (a stall recovery that gave up) a fresh try
+    local ok_qg, qg = pcall(require, "quest/guide")
+    if ok_qg and type(qg) == "table" and type(qg.forget_local_done) == "function" then pcall(qg.forget_local_done) end
+    local ok_e, errorlog = pcall(require, "errorlog")
+    if ok_e and type(errorlog) == "table" then
+        errorlog.info("Start: %s", what)
+    end
+    local okl, al = pcall(require, "actlog")
+    if okl and type(al) == "table" then
+        pcall(al.event, "gui", "start", "Start: " .. tostring(what), { mode = what })
+    end
+end
+
+function gui.try_start()
+    start_bot()
+end
+
+-- AUTO LOAD (1.9.1). Runs from the update tick (gui.process_keybinds, called
+-- by main.lua on_update) - never from the render pass. The run flag is only
+-- ever set by gui.try_start; a blocked start waits another LOAD_AFTER.
+local LOAD_AFTER = 15
+local auto_load_at = nil
+
+local function time_now()
+    local ok, t = pcall(core.time)
+    return ok and tonumber(t) or nil
+end
+
+--- `now` is optional (izi.now()). Returns the deadline, or nil when idle.
+function gui.auto_load_tick(now)
+    now = tonumber(now) or time_now()
+    if not now then
+        return auto_load_at
+    end
+    if not is_on("auto_load") then
+        auto_load_held = false
+        auto_load_at = nil
+        return nil
+    end
+    if auto_load_held or gui.is_started() then
+        auto_load_at = nil
+        return nil
+    end
+    if auto_load_at == nil then
+        auto_load_at = now + LOAD_AFTER
+        return auto_load_at
+    end
+    if now >= auto_load_at then
+        auto_load_at = now + LOAD_AFTER
+        pcall(gui.try_start)
+    end
+    return auto_load_at
+end
+
+--- Status text: whole seconds to the next Auto Load start ("12s"), or "-".
+function gui.auto_load_status(now)
+    if not is_on("auto_load") or gui.is_started() then
+        return "-"
+    end
+    if auto_load_held then
+        return "held"
+    end
+    now = tonumber(now) or time_now()
+    if not now then
+        return "-"
+    end
+    local left = auto_load_at and (auto_load_at - now) or LOAD_AFTER
+    return string.format("%ds", math.max(0, math.ceil(left)))
+end
+
+--- Status text: the launcher's reload countdown ("m:ss"), or "-".
+function gui.reload_status()
+    local mf = rawget(_G, "MF_CORE")
+    local left = nil
+    if type(mf) == "table" then local f = mf.reload_left if type(f) == "function" then local ok, v = pcall(f) if ok and type(v) == "number" then left = v end end end
+    if left == nil then
+        return "-"
+    end
+    local s = math.max(0, math.floor(left))
+    return string.format("%d:%02d", math.floor(s / 60), s % 60)
+end
+
+function gui.clear_quest_skips()
+    state.quest.skipped = {}
+    -- 1.2.197: and the goals Skip Goal (or the bot itself) holds
+    local ok, guide = pcall(require, "quest/guide")
+    if ok and type(guide) == "table" and type(guide.forget_local_done) == "function" then
+        pcall(guide.forget_local_done)
+    end
+    state.set_note("Quest", "Cleared skipped quests and goals")
+end
+
+--- 1.46.0: the Questing tab's Skip Goal button. Zygor has no skip-step call
+--- (quest/guide.lua: skip_current answers false by design), so this is the
+--- same hold the engine uses when it gives up on a goal itself -
+--- guide.mark_goal_done - which takes the goal out of play locally and lets
+--- Zygor move its own step on. The guide is never told the goal is complete.
+function gui.skip_quest_goal()
+    local ok, quest = pcall(require, "quest")
+    if not ok or type(quest) ~= "table" or type(quest.skip_current_goal) ~= "function" then
+        state.set_note("Quest", "Skip Goal: quest engine not loaded")
+        return
+    end
+    local ok_s, skipped = pcall(quest.skip_current_goal)
+    state.set_note("Quest", not ok_s and "Skip Goal failed"
+        or (skipped == false and "Skip Goal: no current goal") or "Skipped the current goal")
+end
+
+local function off_log(why)
+    if is_on("enable") then
+        local ok_e, el = pcall(require, "errorlog")
+        if ok_e and type(el) == "table" and type(el.info) == "function" then pcall(el.info, "Stop: %s", why) end
+        pcall(require("actlog").console, "[Master Farmer - Polestar Questing] Stopped: " .. tostring(why))
+        pcall(function() require("actlog").event("gui", "stop", "Stopped: " .. tostring(why), { why = tostring(why) }) end)
+    end
+end
+
+local function release_driver_wish()
+    local ok_mv, mv = pcall(require, "movement")
+    if ok_mv and type(mv) == "table" and type(mv.want_input_driver) == "function" then pcall(mv.want_input_driver, false) end
+end
+
+local function pause_bot()
+    off_log("Pause")
+    require("run_stats").pause(izi.now())
+    set_on("enable", false)
+    release_driver_wish()                                -- 1.7.4
+end
+
+local function stop_bot(why)
+    local destinations = package.loaded["movement/destinations"]
+    if destinations then destinations.cancel() end
+    off_log(type(why) == "string" and why or "Stop")
+    require("run_stats").stop(izi.now())
+    set_on("enable", false)
+    set_on("rotation_only", false)
+    release_driver_wish()                                -- 1.7.4
+    local ok, movement = pcall(require, "movement")
+    if ok and movement then
+        -- 1.69.0: halt (force AXIOM stop). nav_stop skips an NPC approach
+        -- and defers a fresh walk, so Stop left the player moving.
+        if type(movement.halt) == "function" then
+            movement.halt()
+        elseif type(movement.nav_stop) == "function" then
+            movement.nav_stop()
+        end
+    end
+    local ok_st, strafe = pcall(require, "strafe")
+    if ok_st and strafe and type(strafe.stop) == "function" then pcall(strafe.stop) end
+    local ok_path, path_runner = pcall(require, "path_runner")
+    if ok_path and path_runner and type(path_runner.stop) == "function" then
+        path_runner.stop()
+    end
+    local ok_vendor, vendor = pcall(require, "vendor")
+    if ok_vendor and vendor and type(vendor.reset) == "function" then
+        vendor.reset()
+    end
+end
+
+-- The user's own Stop / Pause (button, key, pop-up, Navigation tab).
+local function user_stop(why)
+    auto_load_held = true
+    rotation_held = false           -- Stop unticks the box itself
+    stop_bot(why)
+end
+
+local function user_pause()
+    auto_load_held = true
+    pause_bot()
+    if menu:get("mfz_rotation_only") == true then rotation_held = true end
+end
+
+--- Stop the bot, as the Stop button does. Used by the NPC-stuck watchdog.
+function gui.stop(why)
+    stop_bot(type(why) == "string" and why or "stopped by the bot (watchdog)")
+end
+
+local function toggle_gui()
+    local now = izi.now()
+    if type(now) ~= "number" then
+        now = 0
+    end
+    if now - (last_toggle_at.show_gui or -1) < 0.20 then
+        return
+    end
+    last_toggle_at.show_gui = now
+    if menu.minimized == true then
+        menu:set_minimized(false)
+        return
+    end
+    set_on("show_gui", not is_on("show_gui"))
+end
+
+local KEY_CODES = {
+    -- 2.315.0: the extra codes the IZI watchers listened for are polled here too
+    enable = { 0x60, 996, 1006 },
+    pause = { 0x61, 997 },
+    stop = { 0x62, 998 },
+    -- 1.2.194: 0x25 removed - it is the Left Arrow key, WoW's turn left
+    show_gui = { 0x64, 1000 },
+}
+local key_was_down = { enable = false, pause = false, stop = false, show_gui = false }
+
+local function key_is_down(codes)
+    for i = 1, #codes do
+        local ok, pressed = pcall(function()
+            return core.input.is_key_pressed(codes[i])
+        end)
+        if ok and pressed == true then
+            return true
+        end
+    end
+    return false
+end
+
+--- First call of a load: nothing runs yet (a saved run flag is cleared) and
+--- the quest pack is loaded.
+function gui.sync_activity()
+    if activity_ready then return end
+    activity_ready = true
+    off_log("load")
+    set_on("enable", false)
+    loader.ensure_quest()
+    state.set_note("Mode", "Quest - load a Polestar guide, then Start")
+end
+
+function gui.process_keybinds()
+    -- unticking Rotation Only ends the hold, so ticking it again runs it
+    if rotation_held and menu:get("mfz_rotation_only") ~= true then rotation_held = false end
+    gui.sync_attack_level()
+    gui.sync_activity()
+    -- audit 1.19.0: each key set polled once per frame (was twice: 18 native reads a frame)
+    local d_enable, d_pause = key_is_down(KEY_CODES.enable), key_is_down(KEY_CODES.pause)
+    local d_stop, d_gui = key_is_down(KEY_CODES.stop), key_is_down(KEY_CODES.show_gui)
+    if d_enable and not key_was_down.enable then
+        start_bot()
+    end
+    if d_pause and not key_was_down.pause then
+        user_pause()
+    end
+    if d_stop and not key_was_down.stop then
+        user_stop()
+    end
+    if d_gui and not key_was_down.show_gui then
+        toggle_gui()
+    end
+    key_was_down.enable = d_enable
+    key_was_down.pause = d_pause
+    key_was_down.stop = d_stop
+    key_was_down.show_gui = d_gui
+    gui.auto_load_tick()
+end
+
+local function class_status()
+    local ok, rotation = pcall(require, "rotation")
+    local idx = menu:get("mfz_class") or 7
+    local name = CLASS_LABELS[idx] or "?"
+    if ok and rotation and rotation.supported(CLASS_IDS[idx]) then
+        return name .. " - ready"
+    end
+    return name .. " - no rotation yet"
+end
+
+menu:set_status({
+    {
+        label = "State",
+        value = function()
+            if gui.is_started() then return "Running" end
+            if is_on("rotation_only") then return "Rotation Only" end
+            return rotation_held and "Paused" or "Idle"
+        end,
+        color = function()
+            if gui.is_started() or is_on("rotation_only") then
+                return C(90, 210, 110, 255)
+            end
+            return C(210, 78, 78, 255)
+        end,
+    },
+    { label = "Class", value = class_status },
+    { label = "Auto Load", value = function() return gui.auto_load_status() end,
+        shown = function() return gui.auto_load_status() ~= "-" end },
+    { label = "Reload", value = function() return gui.reload_status() end,
+        shown = function() return gui.reload_status() ~= "-" end },
+    {
+        label = "Note",
+        value = function()
+            return state.note ~= "" and state.note or "-"
+        end,
+    },
+    {
+        -- Movement state machine at a glance: which state, who owns the player,
+        -- and why it is not moving when it is not moving.
+        label = "Movement",
+        value = function()
+            local ok, movement = pcall(require, "movement")
+            if not ok or not movement then
+                return "-"
+            end
+            local okd, snap = pcall(movement.debug_snapshot)
+            if not okd or type(snap) ~= "table" then
+                return "-"
+            end
+            local text = tostring(snap.state) .. " / " .. tostring(snap.owner)
+            if snap.restriction then
+                text = text .. " (" .. tostring(snap.restriction) .. ")"
+            elseif snap.retreating then
+                text = text .. " (kiting)"
+            elseif snap.paused then
+                text = text .. " (paused)"
+            elseif snap.nav_active then
+                text = text .. " (nav)"
+            elseif snap.quiet then
+                text = text .. " (settling)"
+            end
+            if snap.target_dist then
+                text = text .. string.format("  %.0fyd", snap.target_dist)
+            end
+            return text
+        end,
+    },
+    {
+        -- Is out-of-combat travel going through Axiom Navigation (1.10.0)?
+        -- 1.7.2 (menu callback policy): no navigation call on the
+        -- draw path - the state comes from movement's update-tick snapshot.
+        label = "Navigation",
+        value = function()
+            local okm, mv = pcall(require, "movement")
+            local snap = okm and type(mv) == "table" and mv.debug_snapshot and mv.debug_snapshot() or {}
+            -- 1.10.0: Axiom Navigation through movement/axiom.lua
+            -- 1.16.0: + the live status (progress, distance, zones, failed paths)
+            if snap.nav == "ready" then return snap.nav_status and ("Axiom: " .. snap.nav_status) or "Axiom ready" end
+            if snap.nav == "down" then return "Axiom server not answering - retrying" end
+            return tostring(snap.nav_why or "Axiom Navigation not loaded")
+        end,
+        color = function()
+            local okm, mv = pcall(require, "movement")
+            local snap = okm and type(mv) == "table" and mv.debug_snapshot and mv.debug_snapshot() or {}
+            if snap.nav == "ready" then return C(90, 210, 110, 255) end
+            return C(210, 78, 78, 255)
+        end,
+    },
+    {
+        label = "Last Action",
+        value = function()
+            local ok, rotation = pcall(require, "rotation")
+            if ok and rotation and type(rotation.last_action) == "function" then
+                return rotation.last_action()
+            end
+            return state.last_action or "-"
+        end,
+    },
+})
+
+menu:set_actions({
+    {
+        id = "toggle_enable",
+        label = "Start",
+        style = "start",
+        -- 1.2.198: while running the button only says so (a click restarted the run)
+        on_click = function() if not gui.is_started() then start_bot() end end,
+    },
+    {
+        id = "toggle_pause",
+        label = "Pause",
+        style = "pause",
+        on_click = user_pause,
+    },
+    {
+        id = "toggle_stop",
+        label = "Stop",
+        style = "stop",
+        on_click = user_stop,
+    },
+})
+
+-- ============================================================================
+-- QUESTING TAB
+-- ============================================================================
+-- The Zygor detection panel is a diagnostic: shown only while the guide has
+-- no active step (1.2.198).
+
+-- 1.75.0 (user: "the Vendor button isn't shown"). ui.lua draws a tab's controls first and its custom
+-- block after them, so these buttons sat below every Questing checkbox - past the bottom of the panel.
+-- They are now the tab HEAD (Menu:on_tab_head): drawn first, at a fixed place, whatever the controls do.
+menu:on_tab_head("questing", function(win, x, y, w, h)
+    local LEFT = x + 12
+    local cy = y + 4
+    -- Quest actions stay here; all vendor controls live in the Vendor main tab.
+    local gap = 10
+    local btn_h = 26
+    local full_w = math.max(60, w - 24 - 14)              -- 14 px kept free for the scroll bar
+    local btn_w = math.floor((full_w - gap) / 2)
+    local skipped = 0
+    if type(state.quest) == "table" and type(state.quest.skipped) == "table" then
+        for _ in pairs(state.quest.skipped) do
+            skipped = skipped + 1
+        end
+    end
+    skipped = skipped + (view.held or 0)
+    if menu:draw_launcher(win, LEFT, cy, btn_w, btn_h, "Skip Current Goal") then
+        menu:defer(function()
+            gui.skip_quest_goal()
+        end)
+    end
+    if menu:draw_launcher(win, LEFT + btn_w + gap, cy, btn_w, btn_h,
+        string.format("Restore Skipped (%d)", skipped)) then
+        menu:defer(function()
+            gui.clear_quest_skips()
+        end)
+    end
+    cy = cy + btn_h + 10
+    -- Mark moment: a line in the action log that Claude should look at ("it got stuck here"), with
+    -- the position / step / goal snapshot, so the person at the keyboard does not have to describe it.
+    if menu:draw_launcher(win, LEFT, cy, full_w, btn_h, "Mark This Moment") then
+        menu:defer(function()
+            local okl, al = pcall(require, "actlog")
+            if okl and type(al) == "table" then pcall(al.mark, "marked from the Questing tab") end
+        end)
+    end
+    cy = cy + btn_h + 10
+    return (cy - y)
+end)
+
+menu:on_tab("questing", function(win, x, y, w, h)
+    local gold = C(232, 222, 196, 255)
+    local mute = C(180, 170, 150, 255)
+    local hi = C(248, 226, 132, 255)
+    local ok_col = C(90, 210, 110, 255)
+    local warn = C(220, 176, 56, 255)
+
+    -- 1.46.0 (user: the Questing tab shows no Vendor or skip button): the
+    -- buttons are the FIRST thing drawn, at the top of the custom block, and
+    -- this draw now RETURNS the height it used so ui.lua's scroll area fits
+    -- them (tab_content_height reads _tab_custom_h).
+    --
+    -- They used to be drawn at a fixed y + 330 + 8 and 30 tall - 368px into a
+    -- block ui.lua only reserves (row + gap) * 8 + 24 = 360px for when a tab
+    -- draw reports no height. The left panel is 484 mockup px, which is 305px
+    -- on a 1080p screen, so the bottom of the scroll range stopped ~120px
+    -- above the buttons: they could not be reached at any scroll position.
+    -- Three things above them could also take them out, because ui.lua runs
+    -- this whole draw inside a pcall: the two early returns, and
+    -- quest.snapshot() unguarded (an error there drew nothing at all).
+    local LEFT = x + 12
+    local LINE = 18
+    local cy = y + 4
+
+    -- The status text flows from under the buttons with no cap: the panel
+    -- scrolls, and used() tells ui.lua how far it ran.
+    local function text(col, str, indent)
+        win:render_text(FONT_SMALL, vec2.new(LEFT + (indent or 0), cy), col, str)
+        cy = cy + LINE
+    end
+    local function used()
+        return (cy - y) + 8
+    end
+    -- 0.1.10: Polestar's lines can be long. Measured with the window's own text size (the same call the
+    -- row is drawn with), cut on whole UTF-8 characters, never sized by character count.
+    local MAX_W = math.max(60, (w or 300) - 24)
+    local function width_of(str)
+        local okz, wx = pcall(function() return win:get_text_size(str).x end)
+        return okz and tonumber(wx) or nil
+    end
+    local function utf8_chars(str)
+        local out = {}
+        for ch in str:gmatch("[%z\1-\127\194-\244][\128-\191]*") do out[#out + 1] = ch end
+        return out
+    end
+    local function fit(str)
+        str = tostring(str or "")
+        local wd = width_of(str)
+        if not wd or wd <= MAX_W then return str end
+        local chars = utf8_chars(str)
+        local lo, hi = 0, #chars
+        while lo < hi do                                     -- the longest prefix that fits with "..."
+            local mid = math.floor((lo + hi + 1) / 2)
+            local wm = width_of(table.concat(chars, "", 1, mid) .. "...")
+            if wm and wm <= MAX_W then lo = mid else hi = mid - 1 end
+        end
+        return table.concat(chars, "", 1, lo) .. "..."
+    end
+    local function wrap(str, max_lines)
+        local out, cur, cut = {}, "", false
+        for word in (tostring(str or ""):gsub("[\r\n]+", " ")):gmatch("%S+") do
+            local try = cur == "" and word or (cur .. " " .. word)
+            local wd = width_of(try)
+            if cur ~= "" and wd and wd > MAX_W - 12 then
+                if #out + 1 >= max_lines then cut = true break end
+                out[#out + 1] = cur
+                cur = word
+            else
+                cur = try
+            end
+        end
+        if cur ~= "" then out[#out + 1] = fit(cut and (cur .. " ...") or cur) end
+        return out
+    end
+
+    local ok, quest = pcall(require, "quest")
+    if not ok or type(quest) ~= "table" or type(quest.snapshot) ~= "function" then
+        text(warn, "Quest engine not loaded: " .. tostring(quest))
+        return used()
+    end
+    local ok_s, info = pcall(quest.snapshot)
+    if not ok_s or type(info) ~= "table" then
+        text(warn, "Quest snapshot failed: " .. tostring(info))
+        return used()
+    end
+    local ok_g, guide = pcall(require, "quest/guide")
+
+    -- What the bot actually reads from core.addons.rested_xp, raw. Shown on
+    -- request, and always when the addon is not being read, because that is
+    -- exactly when the answer is needed.
+    if not info.ready and ok_g and type(guide.diagnose) == "function" then
+        local d = guide.diagnose()
+        text(hi, "Polestar detection")
+        text(mute, string.format("core.addons: %s   polestar: %s", d.addons, d.namespace), 12)
+        if #d.missing > 0 then
+            text(warn, "missing: " .. table.concat(d.missing, ", "), 12)
+        end
+        text(mute, "is_loaded() = " .. d.is_loaded, 12)
+        text(mute, "has_current_step() = " .. d.has_step, 12)
+        text(mute, string.format("get_current_step(): %s  step %d  %d goal%s",
+            d.step_type, d.step_num, d.goal_count, d.goal_count == 1 and "" or "s"), 12)
+        text(mute, "waypoint: " .. d.waypoint, 12)
+        text(mute, string.format("step waypoints: %d   objectives: %d", d.step_waypoints, d.objectives or 0), 12)
+        text(mute, "Quest data: " .. tostring(d.questdata or "-"), 12)
+        cy = cy + 6
+    end
+
+    -- 1. is the addon there, and does it have something to say
+    if not info.loaded then
+        text(warn, "Polestar is not loaded.")
+        text(mute, "Install and enable the Polestar addon. It supplies every")
+        text(mute, "quest, NPC location, waypoint and mob to kill.")
+        return used()
+    end
+    if not info.ready then
+        text(warn, "Polestar is loaded but has no active step.")
+        text(mute, "Open the Polestar window and pick a guide for this character.")
+        return used()
+    end
+
+    -- 0.1.10: Polestar's own guide line (title, live step, "window shows step N"), then the step title and tip
+    if type(info.guide_line) == "string" and info.guide_line ~= "" then
+        text(info.guide_line:find("window shows", 1, true) and warn or ok_col, fit(info.guide_line))
+    end
+    text(ok_col, fit(string.format("Polestar step %d%s   -   %d along step%s", info.step or 0,
+        info.step_title and ("  " .. info.step_title) or "", info.stickies or 0, (info.stickies or 0) == 1 and "" or "s")))
+    if type(info.step_note) == "string" and info.step_note ~= "" then
+        local lines = wrap(info.step_note, 4)
+        for i = 1, #lines do text(mute, lines[i], 12) end
+    end
+    cy = cy + 4
+
+    -- 2. the step's goals, the one being worked on highlighted
+    local current = info.goal and info.goal.index or nil
+    local goals = info.goals or {}
+    for i = 1, #goals do
+        local g = goals[i]
+        -- 0.1.10: Polestar's own line and count; Polestar's marked goal when the engine has none
+        local here = g.index == current or (current == nil and g.polestar_current == true)
+        local mark = g.is_complete and "[x]" or (here and "[>]" or "[ ]")
+        local col = g.is_complete and mute or (here and hi or gold)
+        local line = string.format("%s %s", mark, tostring(g.line or g.text or g.action or "?"))
+        if (tonumber(g.progress_max) or 0) > 0 then
+            line = line .. string.format("  %d/%d", tonumber(g.progress) or 0, tonumber(g.progress_max))
+        end
+        if g.quest_id then
+            line = line .. string.format("  (%d)", g.quest_id)
+        end
+        text(col, fit(line))
+    end
+    cy = cy + 4
+
+    -- 3. what the bot makes of the current goal
+    if info.goal then
+        text(gold, "Doing: " .. tostring(info.kind or "?") .. "   (" .. tostring(info.goal.action) .. ")")
+        if info.kind == "unknown" then
+            -- never guessed: the bot is paused on this goal until it is defined
+            text(warn, "PAUSED - Polestar goal type '" .. tostring(info.goal.verb or info.goal.action) .. "' is not handled yet.", 12)
+            text(warn, string.format("quest %s  npc %s %s  target %s %s", tostring(info.goal.quest_id),
+                tostring(info.goal.npc_id), tostring(info.goal.npc), tostring(info.goal.target_id or info.goal.item_id),
+                tostring(info.goal.target)), 12)
+            text(mute, "Send this line to Master Farmer support so the action can be added.", 12)
+        end
+        local objs = info.objectives or {}
+        for i = 1, #objs do
+            local o = objs[i]
+            text(o.finished and mute or gold, string.format("%s %s  %d/%d  [%s]",
+                o.finished and "[x]" or "[ ]", tostring(o.text or "?"),
+                o.num_fulfilled or 0, o.num_required or 0, tostring(o.type or "?")), 12)
+        end
+    else
+        text(mute, "Step complete - waiting for Polestar to advance.")
+    end
+
+    -- 4. where it is going
+    if info.wrong_continent then
+        text(warn, "Waypoint is on another continent - travel there yourself.")
+    elseif info.waypoint then
+        local wp = info.waypoint
+        text(gold, string.format("Waypoint: %s   %s   map %d",
+            tostring(wp.title or "-"),
+            wp.dist and string.format("%.0fy", wp.dist) or "-", wp.map_id or 0))
+    else
+        text(mute, "No waypoint for this step.")
+    end
+    text(mute, "Bot: " .. tostring(info.note or ""))
+    return used()
+end)
+
+-- ============================================================================
+-- SPELLS TAB (2.64.0)
+-- ============================================================================
+-- Every spell of the character's class that it knows - DPS, healing and
+-- tanking only, from data/class_spells.lua - and the race's castable
+-- racials, grouped by what they do. A tick means smart.lua uses it; the
+-- rotation for Rotation Only, grinding and questing is built from exactly
+-- these. Groups that cannot stack (aura, seal, armor, stance, pet...) use the
+-- first ticked spell and show the rest as "standby".
+local SPELL_ROW = 22
+local TOTEM_SLOT = { "Fire", "Earth", "Water", "Air" }     -- core.spell_book.get_totem_info slot order
+local SPELL_HEAD = 24
+local ORDER_BTN = 16          -- 1.9.2: the - / + order buttons (priority.lua)
+
+menu:on_tab("class", function(win, x, y, w, h)
+    local gold = C(232, 222, 196, 255)
+    local mute = C(150, 142, 128, 255)
+    local ok_col = C(90, 210, 110, 255)
+    local warn = C(220, 176, 56, 255)
+    local head = C(96, 150, 235, 255)
+    local yy = y + 6
+
+    local class_id = menu:player_class()
+    if type(class_id) ~= "number" then
+        win:render_text(FONT_SMALL, vec2.new(x + 10, yy), mute, "Waiting for player class...")
+        return 30
+    end
+    if not spellbook.ready() then
+        win:render_text(FONT_SMALL, vec2.new(x + 10, yy), warn,
+            string.format("Scanning the spellbook... %.1fs", spellbook.wait_left()))
+        win:render_text(FONT_SMALL, vec2.new(x + 10, yy + 18), mute,
+            "Your castable spells appear here once the scan is done.")
+        return 48
+    end
+
+    local ok_s, smart = pcall(require, "smart")
+    local rows = view.spell_rows     -- 3.0.0: built on the update tick
+    local idx = menu:get("mfz_class") or 7
+    local name = CLASS_LABELS[idx] or "Unknown"
+    if type(rows) ~= "table" or #rows == 0 then
+        win:render_text(FONT_SMALL, vec2.new(x + 10, yy), warn,
+            name .. ": no castable class spells known yet.")
+        return 30
+    end
+
+    local ticked = 0
+    for i = 1, #rows do
+        if smart.row_state(rows[i]) then
+            ticked = ticked + 1
+        end
+    end
+    win:render_text(FONT_SMALL, vec2.new(x + 10, yy), ok_col,
+        string.format("%s rotation - %d of %d known spells ticked", name, ticked, #rows))
+    win:render_text(FONT_SMALL, vec2.new(x + 10, yy + 18), mute,
+        "Click a spell to tick or untick it. Used by Rotation Only, Grinding and Questing.")
+    yy = yy + 44
+    -- 1.9.2: with Use My Rotation Order on, - / + beside a ticked spell set its
+    -- order number 1-10 (priority.lua; 1 = tried first)
+    local ok_p, prio = pcall(require, "priority")
+    if not ok_p or type(prio) ~= "table" or not is_on("mfz_rotation_order") then prio = nil end
+    if prio then
+        win:render_text(FONT_SMALL, vec2.new(x + 10, yy - 4), mute, "Your rotation order: - / + set a ticked spell's number (1 = cast first).")
+        yy = yy + 18
+    end
+
+    local ok_c, cats = pcall(require, "data/class_spells")
+    local sections = (ok_c and cats and cats.sections) or {}
+    for si = 1, #sections do
+        local sec = sections[si]
+        local count = 0
+        for i = 1, #rows do
+            if rows[i].section == sec.key then
+                count = count + 1
+            end
+        end
+        if count > 0 then
+            win:render_text(FONT_SMALL, vec2.new(x + 10, yy + 2), head,
+                string.format("%s  (%d)", sec.label, count))
+            yy = yy + SPELL_HEAD
+            -- 2026-12-10 (user): Defensive Spell Cast % - each spell's own Health (HP) or Mana (MP) %
+            local cp = nil
+            if sec.key == "defensive" then
+                local okcp, m = pcall(require, "castpct")
+                cp = okcp and type(m) == "table" and m or nil
+                if cp then
+                    win:render_text(FONT_SMALL, vec2.new(x + 16, yy - 2), mute,
+                        "- / + set the Health (HP) or Mana (MP) % each spell is cast at or below.")
+                    yy = yy + 18
+                end
+            end
+            -- 1.2.24: what each element slot holds right now (slot 1 Fire .. 4 Air; read in refresh_view)
+            local live = {}
+            if sec.key == "totem" then
+                local parts = {}
+                for s = 1, 4 do
+                    live[s] = view.totems and view.totems[s] or nil
+                    local label = live[s] and tostring(live[s].totem_name or "?") or "none"
+                    if live[s] and tonumber(live[s].remaining) then
+                        label = string.format("%s %ds", label, math.floor(tonumber(live[s].remaining)))
+                    end
+                    parts[#parts + 1] = TOTEM_SLOT[s] .. ": " .. label
+                end
+                win:render_text(FONT_SMALL, vec2.new(x + 16, yy - 2), mute, table.concat(parts, "   "))
+                yy = yy + 18
+            end
+            for i = 1, #rows do
+                local row = rows[i]
+                if row.section == sec.key then
+                    local on, active = smart.row_state(row)
+                    local bmin = vec2.new(x + 16, yy + 2)
+                    local bmax = vec2.new(x + 28, yy + 14)
+                    local rmin, rmax = vec2.new(x + 10, yy), vec2.new(x + w - 10, yy + SPELL_ROW - 2)
+                    local hover = false
+                    pcall(function() hover = menu:rect_hovered(win, rmin, rmax) == true end)
+                    if hover then
+                        pcall(function() win:render_rect_filled(rmin, rmax, C(52, 58, 72, 120), 3.0) end)
+                    end
+                    pcall(function()
+                        win:render_rect_filled(bmin, bmax, on and C(90, 210, 110, 220) or C(38, 40, 48, 220), 2.0)
+                    end)
+                    pcall(function() win:render_rect(bmin, bmax, C(120, 130, 150, 220), 2.0, 1.0) end)
+                    win:render_text(FONT_SMALL, vec2.new(x + 36, yy + 1),
+                        (on and active) and gold or mute, tostring(row.name))
+
+                    local consumed = false
+                    if prio and on then
+                        local n = prio.number(row, i)
+                        local ox = x + w - 280
+                        local minus_min, minus_max = vec2.new(ox, yy + 1), vec2.new(ox + ORDER_BTN, yy + 1 + ORDER_BTN)
+                        local plus_min, plus_max = vec2.new(ox + 60, yy + 1), vec2.new(ox + 60 + ORDER_BTN, yy + 1 + ORDER_BTN)
+                        for _, b in ipairs({ { minus_min, minus_max, "-" }, { plus_min, plus_max, "+" } }) do
+                            pcall(function() win:render_rect_filled(b[1], b[2], C(60, 66, 82, 230), 2.0) end)
+                            win:render_text(FONT_SMALL, vec2.new(b[1].x + 4, yy + 1), gold, b[3])
+                        end
+                        win:render_text(FONT_SMALL, vec2.new(ox + 22, yy + 1), prio.is_custom(row.name) and ok_col or mute,
+                            string.format("%2d", n))
+                        local hit_m, hit_p = false, false
+                        pcall(function() hit_m = menu:rect_clicked(win, minus_min, minus_max) == true end)
+                        pcall(function() hit_p = menu:rect_clicked(win, plus_min, plus_max) == true end)
+                        if hit_m or hit_p then
+                            consumed = true
+                            local r, cur = row, n
+                            menu:defer(function() prio.set(r.name, cur + (hit_p and 1 or -1)) end)
+                        end
+                    end
+
+                    -- 2026-12-10: the spell's cast % (castpct.lua): - / + step it inside its class range
+                    if cp then
+                        local ox = prio and (x + w - 400) or (x + w - 280)
+                        local m_min, m_max = vec2.new(ox, yy + 1), vec2.new(ox + ORDER_BTN, yy + 1 + ORDER_BTN)
+                        local p_min, p_max = vec2.new(ox + 86, yy + 1), vec2.new(ox + 86 + ORDER_BTN, yy + 1 + ORDER_BTN)
+                        for _, b in ipairs({ { m_min, m_max, "-" }, { p_min, p_max, "+" } }) do
+                            pcall(function() win:render_rect_filled(b[1], b[2], C(60, 66, 82, 230), 2.0) end)
+                            win:render_text(FONT_SMALL, vec2.new(b[1].x + 4, yy + 1), gold, b[3])
+                        end
+                        win:render_text(FONT_SMALL, vec2.new(ox + 22, yy + 1), cp.is_custom(row.name) and ok_col or mute,
+                            cp.label(row.name))
+                        local hit_m, hit_p = false, false
+                        pcall(function() hit_m = menu:rect_clicked(win, m_min, m_max) == true end)
+                        pcall(function() hit_p = menu:rect_clicked(win, p_min, p_max) == true end)
+                        if hit_m or hit_p then
+                            consumed = true
+                            local nm, dir = row.name, hit_p and 1 or -1
+                            menu:defer(function() cp.step(nm, dir) end)
+                        end
+                    end
+
+                    local tag
+                    if not on then
+                        tag = "off"
+                    elseif row.group and not active then
+                        tag = "standby"
+                    elseif row.group then
+                        tag = "in use"
+                    else
+                        tag = "on"
+                    end
+                    local info_text = (row.ranks or 1) > 1 and string.format("rank %d", row.ranks) or ""
+                    if row.slot and TOTEM_SLOT[row.slot] then
+                        info_text = TOTEM_SLOT[row.slot] .. " - " .. tostring(row.purpose or "")
+                        local cur = live[row.slot]
+                        if on and cur and type(cur.totem_name) == "string" and cur.totem_name:sub(1, #row.name) == row.name then
+                            tag = "out"
+                        end
+                    end
+                    if cp then info_text = "" end      -- 2026-12-10: the cast % control uses this column
+                    win:render_text(FONT_SMALL, vec2.new(x + w - 210, yy + 1), mute, info_text)
+                    win:render_text(FONT_SMALL, vec2.new(x + w - 100, yy + 1),
+                        (on and active) and ok_col or mute, tag)
+
+                    if hover and row.tip then
+                        pcall(function() win:render_tooltip_text_only(row.tip, gold) end)
+                    end
+                    local hit = false
+                    if not consumed then
+                        pcall(function() hit = menu:rect_clicked(win, rmin, rmax) == true end)
+                    end
+                    if hit then
+                        local r = row
+                        menu:defer(function() smart.toggle(r) end)   -- 3.0.0: update tick
+                    end
+                    yy = yy + SPELL_ROW
+                end
+            end
+            yy = yy + 6
+        end
+    end
+    return (yy - y) + 10
+end)
+
+local ok_dns, dns_gui = pcall(require, "dns")
+if not ok_dns or type(dns_gui) ~= "table" then
+    require("actlog").console_error("[Master Farmer] Do Not Sell list module failed: " .. tostring(dns_gui))
+    dns_gui = nil
+end
+local dns_hooks = {
+    button = function(win, bx, by, bw, bh, label) return menu:draw_launcher(win, bx, by, bw, bh, label) end,
+    dropdown = function(win, id, dx, dy, dw, label, items, index) return menu:draw_dropdown(win, id, dx, dy, dw, label, items, index) end,
+    defer = function(fn) menu:defer(fn) end,
+    input = function() return menu:element("mfz_dns_input") end,
+    protected = function() return gui.reagents_protected() end,
+    player = function() return izi.me() end,
+    now = function() return izi.now() end,
+}
+menu:on_tab("vendor", function(win, x, y, w, h)
+    local line = "Idle"
+    if state.vendor and state.vendor.active then
+        line = "At vendor - " .. tostring(state.note or "")
+    elseif state.note_head == "Vendor" then
+        line = tostring(state.note or "")
+    end
+    win:render_text(FONT_SMALL, vec2.new(x + 10, y + 16), C(248, 226, 132, 255), line)
+    win:render_text(FONT_SMALL, vec2.new(x + 10, y + 40), C(232, 222, 196, 255), "Sells and repairs at the nearest vendor, then returns to the guide.")
+    -- follow-up E: the Do Not Sell list (dns.lua; clicks run on the update tick)
+    local used = 0
+    if dns_gui then
+        local ok, h = pcall(dns_gui.draw, win, x, y + 64, w, dns_hooks)
+        if ok and type(h) == "number" then used = h end
+    end
+    return 64 + used
+end)
+
+local destinations = require("movement/destinations")
+menu:on_tab("navigation", function(win, x, y, w, h)
+    local width = math.floor((w - 34) / 2)
+    -- before the first update tick only the class trainer is offered
+    local choices = view.destinations or { destinations.choices[1] }
+    for i, choice in ipairs(choices) do
+        local bx = x + 12 + ((i - 1) % 2) * (width + 10)
+        local by = y + 10 + math.floor((i - 1) / 2) * 36
+        if menu:draw_launcher(win, bx, by, width, 28, choice.label) then
+            menu:defer(function()
+                user_stop("Manual navigation")
+                set_on("rotation_only", false)
+                destinations.start(choice)
+            end)
+        end
+    end
+    local below = y + 12 + math.ceil(#choices / 2) * 36
+    win:render_text(FONT_SMALL, vec2.new(x + 12, below), C(232, 222, 196, 255), destinations.status)
+    return below - y + 24
+end)
+
+-- Polestar Party tab. The mode switch is drawn as a button (the mode lives in settings.lua, so there is no second saved copy);
+-- the click runs on the next update tick. party/gui_party draws only inside this window's callback.
+local party_hooks = {
+    button = function(win, bx, by, bw, bh, label) return menu:draw_launcher(win, bx, by, bw, bh, label) end,
+    defer = function(fn) menu:defer(fn) end,
+}
+local ok_party_gui, party_gui = pcall(require, "party/gui_party")
+if not ok_party_gui then
+    require("actlog").console_error("[Master Farmer - Polestar Party] Party tab module failed: " .. tostring(party_gui))
+    party_gui = nil
+end
+menu:on_tab_head("party", function(win, x, y, w, h)
+    if not party_gui then return 0 end
+    return party_gui.draw_head(win, x, y, w, party_hooks)
+end)
+menu:on_tab("party", function(win, x, y, w, h)
+    if not party_gui then return 0 end
+    return party_gui.draw(win, x, y, w, party_hooks)
+end)
+
+local draw_probe = nil
+local function dprobe(tag)
+    if draw_probe == nil then
+        local ok, mod = pcall(require, "errorlog")
+        draw_probe = (ok and type(mod) == "table" and type(mod.probe) == "function") and mod.probe or false
+    end
+    if draw_probe then
+        draw_probe(tag)
+    end
+end
+
+local function draw_menu()
+    menu:draw()
+end
+
+-- ============================================================================
+-- MINI STATUS WINDOW
+-- Stop and Close return to the main GUI. Runs stopped elsewhere retain their summary.
+-- Stats are collected on update and game events, then read here for drawing.
+local MINI_W, MINI_H = 218, 124
+
+local function fmt_elapsed(sec)
+    sec = math.max(0, math.floor(sec))
+    return string.format("%02d:%02d:%02d", math.floor(sec / 3600), math.floor(sec / 60) % 60, sec % 60)
+end
+
+local function restore_main()
+    mini.on, mini.hid_main, mini.show_main = false, false, false
+    if menu.minimized == true then menu:set_minimized(false) end
+    set_on("show_gui", true)
+    menu:set_visible(true)
+    if mini.win and mini.shown then
+        pcall(function() mini.win:set_visibility(false) end)
+        mini.shown = false
+    end
+end
+
+local function mini_stop()
+    user_stop()
+    set_on("rotation_only", false)
+    restore_main()
+end
+
+--- 1.2.191 the pop-up's GUI button: the main window beside the pop-up, or away again.
+--- Nothing is stopped or paused; settings are read live by the running bot.
+local function toggle_main()
+    if menu.minimized == true then
+        menu:set_minimized(false)
+        mini.show_main = true
+    else
+        mini.show_main = not mini.show_main
+    end
+    mini.hid_main = false
+    if mini.show_main then set_on("show_gui", true) end
+end
+
+local function draw_mini()
+    local WE = enums.window_enums
+    if not mini.win then
+        mini.win = core.menu.window("mfz_mini_status_v2")
+        pcall(function() mini.win:set_initial_size(vec2.new(MINI_W, MINI_H)) end)
+        pcall(function() mini.win:set_initial_position(vec2.new(80, 40)) end)    -- clear of the main window
+    end
+    local win = mini.win
+    if not mini.shown then
+        pcall(function() win:set_visibility(true) end)
+        mini.shown = true
+    end
+    pcall(function() win:force_window_size(vec2.new(MINI_W, MINI_H)) end)
+    pcall(function() win:set_next_window_padding(vec2.new(0, 0)) end)
+
+    local stats = require("run_stats")
+    local elapsed = fmt_elapsed(stats.elapsed)
+    -- 3.0.0: level and target line from the render cache (refresh_view)
+    local level = view.level and tostring(view.level) or "?"
+    local mode = menu:get("mfz_rotation_only") == true and "Rotation Only" or "Questing"
+
+    local gold = C(232, 222, 196, 255)
+    local mute = C(180, 170, 150, 255)
+    local ok_col = C(90, 210, 110, 255)
+    local restore, stop, open_gui, drawn = false, false, false, false
+    win:begin(WE.window_resizing_flags.NO_RESIZE, false,
+            C(22, 24, 30, 240), C(96, 150, 235, 200), WE.window_cross_visuals.NO_CROSS,
+            function()
+                local left = MINI_W - 53
+                local close_min, close_max = vec2.new(left, 7), vec2.new(MINI_W - 8, 31)
+                local close_hover = win:is_mouse_hovering_rect(close_min, close_max)
+                win:render_rect_filled(close_min, close_max,
+                    close_hover and C(37, 98, 127, 255) or C(19, 53, 70, 255), 3.0)
+                win:render_rect(close_min, close_max, C(96, 150, 235, 200), 3.0, 1.0)
+                win:render_text(FONT_SMALL, vec2.new(left + 18, 12), gold, "X")
+                restore = win:is_rect_clicked(close_min, close_max) == true
+                win:render_text(FONT_SMALL, vec2.new(10, 5), mute, mode)
+                win:render_text(FONT_SMALL, vec2.new(102, 5), stats.running and ok_col or C(230, 120, 120, 255),
+                    stats.running and "Running" or "Stopped")
+                win:render_text(FONT_SMALL, vec2.new(10, 24), gold, "Time " .. elapsed .. "    Lv " .. level)
+                win:render_text(FONT_SMALL, vec2.new(10, 43), mute, "Looted")
+                local copper = math.floor(stats.copper)
+                local x = 57
+                local amounts = {
+                    { math.floor(copper / 10000) .. "g", C(255, 207, 79, 255) },
+                    { math.floor(copper / 100) % 100 .. "s", C(205, 211, 224, 255) },
+                    { copper % 100 .. "c", C(221, 146, 95, 255) },
+                }
+                for i, amount in ipairs(amounts) do
+                    win:render_text(FONT_SMALL, vec2.new(x, 43), amount[2], amount[1])
+                    if i < #amounts then
+                        local ok, size = pcall(win.get_text_size, win, amount[1])
+                        x = x + (ok and size and size.x or #amount[1] * 7) + 4
+                    end
+                end
+                win:render_text(FONT_SMALL, vec2.new(10, 62), gold,
+                    string.format("Kills %d    Quests %d    Deaths %d", stats.kills, stats.quests, stats.deaths))
+
+                local bmin, bmax = vec2.new(10, 83), vec2.new(MINI_W / 2 - 4, MINI_H - 10)
+                local hover = false
+                pcall(function() hover = win:is_mouse_hovering_rect(bmin, bmax) == true end)
+                pcall(function()
+                    win:render_rect_filled(bmin, bmax, hover and C(200, 70, 70, 240) or C(160, 50, 50, 230), 4.0)
+                    win:render_rect(bmin, bmax, C(230, 120, 120, 255), 4.0, 1.0)
+                end)
+                win:render_text(FONT_SMALL, vec2.new(MINI_W / 4 - 11, 93), gold, "Stop")
+                pcall(function()
+                    if win:is_rect_clicked(bmin, bmax) then
+                        stop = true
+                    end
+                end)
+                local gmin, gmax = vec2.new(MINI_W / 2 + 4, 83), vec2.new(MINI_W - 10, MINI_H - 10)
+                local ghover = false
+                pcall(function() ghover = win:is_mouse_hovering_rect(gmin, gmax) == true end)
+                pcall(function()
+                    win:render_rect_filled(gmin, gmax, ghover and C(37, 98, 127, 255) or C(19, 53, 70, 255), 4.0)
+                    win:render_rect(gmin, gmax, C(96, 150, 235, 200), 4.0, 1.0)
+                end)
+                win:render_text(FONT_SMALL, vec2.new(MINI_W * 3 / 4 - 10, 93), gold, "GUI")
+                pcall(function()
+                    if win:is_rect_clicked(gmin, gmax) then open_gui = true end
+                end)
+                drawn = true
+            end)
+    if stop then
+        menu:defer(mini_stop)
+    elseif restore then
+        menu:defer(restore_main)
+    elseif open_gui then
+        menu:defer(toggle_main)
+    end
+    return drawn
+end
+
+--- Run the mini window; true when it has the screen (main window hidden).
+--- False with the pop-up still drawn when its GUI button opened the main window.
+local function mini_tick()
+    local running = require("run_stats").running
+    if running and not mini.was_running then mini.on = true end
+    if mini.on and menu.minimized == true then mini.show_main = true end
+    mini.was_running = running
+    if not mini.on then
+        if mini.win and mini.shown then
+            pcall(function() mini.win:set_visibility(false) end)
+            mini.shown = false
+        end
+        return false
+    end
+    local ok, drawn = pcall(draw_mini)
+    if ok and drawn then
+        mini.error = nil
+        if mini.show_main then
+            if is_on("show_gui") then return false end   -- gui.draw goes on to the main window
+            mini.show_main, mini.hid_main = false, false -- hidden with the show / hide key
+        end
+        if not mini.hid_main then
+            menu:set_visible(false)
+            mini.hid_main = true
+        end
+        return true
+    end
+    if mini.win then pcall(mini.win.set_visibility, mini.win, false) end
+    mini.shown, mini.hid_main = false, false
+    if not is_on("show_gui") then menu:defer(function() set_on("show_gui", true) end) end
+    if not ok and mini.error ~= drawn then
+        mini.error = drawn
+        require("actlog").console_error("[Master Farmer - Polestar Questing] Stats popup: " .. tostring(drawn))
+    end
+    return false
+end
+
+local travel_window
+local function draw_travel_popup()
+    local popup = destinations.popup
+    if not popup.visible then
+        if travel_window then travel_window:set_visibility(false) end
+        return
+    end
+    local we = enums.window_enums
+    if not travel_window then
+        travel_window = core.menu.window("mfz_navigation_progress")
+        travel_window:set_initial_size(vec2.new(294, 130))
+        travel_window:set_initial_position(vec2.new(320, 40))
+    end
+    local win = travel_window
+    win:set_visibility(true)
+    win:begin(we.window_resizing_flags.NO_RESIZE, false, C(12,11,19,242), C(187,158,246,220),
+        we.window_cross_visuals.NO_CROSS, function()
+            win:render_text(FONT_SMALL, vec2.new(12, 9), C(221,202,255,255), popup.title)
+            local remaining = popup.distance and string.format("%.0f yd", popup.distance) or "--"
+            win:render_text(FONT_SMALL, vec2.new(12, 33), C(250,248,255,255),
+                (popup.distance_label or "Distance left") .. ": " .. remaining)
+            local eta = popup.eta and fmt_elapsed(math.ceil(popup.eta)) or "--"
+            win:render_text(FONT_SMALL, vec2.new(12, 54), C(250,248,255,255), "Est. arrival: " .. eta)
+            win:render_text(FONT_SMALL, vec2.new(12, 75), C(199,194,213,255), destinations.status)
+            if menu:draw_launcher(win, 12, 96, 270, 25, popup.active and "Stop travel" or "Close") then
+                menu:defer(function()
+                    if popup.active then destinations.cancel() end
+                    popup.visible = false
+                end)
+            end
+        end)
+end
+
+function gui.draw()
+    draw_travel_popup()
+    -- gui.sync_player runs from on_update (main.lua) - not again here (2.193.0).
+    if mini_tick() then
+        return
+    end
+    if not is_on("show_gui") then
+        menu:set_visible(false)
+        return
+    end
+    menu:set_visible(true)
+    menu.width = 960
+    menu.height = 695
+    -- Once per frame, not three times: is_started walks the quest guide, the
+    -- rotation registry and the player object.
+    local started = gui.is_started()
+    local start_btn = menu.actions[1]
+    local pause_btn = menu.actions[2]
+    if start_btn then
+        start_btn.label = started and "Running" or "Start"
+        start_btn.style = started and "neutral" or "start"
+    end
+    if pause_btn then
+        pause_btn.label = "Pause"
+    end
+    dprobe("gui:menu.draw")
+    local ok, err = pcall(draw_menu)
+    dprobe("gui:sync_attack_level")
+    gui.sync_attack_level()
+    dprobe("gui:done")
+    if not ok then
+        if menu.minimized == true then menu:set_minimized(false) end
+        require("actlog").console_error("[Master Farmer - Polestar Questing] GUI draw failed: " .. tostring(err))
+    end
+end
+
+set_on("show_gui", true)
+
+return gui

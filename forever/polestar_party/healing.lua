@@ -1,1 +1,199 @@
-return(function(...)local J={"5";"dbCTYVU+c","duJTo8UPgOYR6sf1UMhNz9TZtCX==","5gH%s[\\D";"dox8lGPWbMsxduE==","dqkBLUOG=";"d11/viTezBaP=";"5U$Imc7o$[W";"dVbWkOfzPTJkt";"d9gOfMHk=";"5ltHR7Q?";"do+tc0bvFRMen","dZlKDVIA=","dBmluAjm=";"duItazf1l3gycsX==","dmLyKsIMx";"5X!tn\'u+_dD","5ID1=Fbm","5qAM+a,O\'9$F`s6","dwarLrvP=";"d3BjbqrZKr/==";"5VP6jqMkuM^","5@DDRP>M`","5[Hs8$26";"dP5eGpCP=";"dxRaC01wcuxij4bjFlsGa","d4sNAkBP=","5;7!rUfaD#bLO\\;fK(#q/KBeE","dQ/dZbwm=";"dvlyyRh==","dPp5qPr/=";"dPl/1+/==";"dWOjIj/+CY033hX==","dO5QS0LfMsBt=";"5*;<%$F@@ZJ","dzl/osYpWbh==";"dkV14cwKmT6m4OTTY9/GXz46Ag/DG","dSpo5Jwk5","dy/RLwAvDs6+mf7sQKKI9iQAcYnMe";"5cN6XYXTKCO^Ot82hN;W4","d4Ff2S3T=";"dGBfyMxmqOAk=";"5I7&n`i#oKM";"5Iq&a+c`AS$T/a","5#dP0]","5DP]!joJdfl7m4cPQt]6","5bEb9PLb3","5<GO)RXYXg/UQT","dtQDEvT7C","dRgpWMH9S";"5[)Bh","5lb.Idj[F";"dLRcBEIk=","dlCsZYsSFbTNRLfg/1lV1opf0";"5->SP$R0","5LG<.\'ZfC;F9R";"54*8J[):1.O/&u","dGkYfS/OVRlNYLXE=","5\\N3W%Et_","de3U1MgnSYX==";"dz2PoPPkHYvuUVE==","d1+p7BGPprf86oE==";"5[Spbuhq&PuYFC","de3UW9eny4IF5MIm=";"5R@nrq`YIdU";"5FWeCm@,1qH";"5\":Y-_";"542r(RR85sto1";"dItZKNtszBYbP";"5O7P+_O8R32#m","darfbNVaYQ6R=";"dDb9km0Io9WCAUxnlaTB=","dyK36CDwzGqUb","df+W2BlN=";"5J5PLo";"dv7SP9/==";"5cW[X_JhLr&";"5@bc7n#SPI\"","d5fE8vi6RToyePbhjzIh=";"5JEYIP3t@kPI/;P","dRrdTBNvQB/==","5Dgp93H=8";"5TKs\'t";"dSQe0pTwcsZi46fql/X/=";"dy5hdWjN=","5O1cD\"Ji"}for G,f in ipairs({{(353825-404802)-(-50978),192986663%3063279},{531298666%11806637,(396821+-404283)+7487};{((144844430653-(-49609))%(-966731+1464208703))%(14947194-763204),-326665+(424858-98107)}})do while f[-831113-(-831114)]<f[727712706%11370511]do J[f[381713-381712]],J[f[750432-(1752093-1001663)]],f[-31397+31398],f[(-624895+650439907)%2630830]=J[f[-695577-(-695579)]],J[f[-725407-(-725408)]],f[550551-550550]+(555312+(44705+-600016)),f[-184002-(-184004)]-(-680134-(-680135))end end local function l(G)return J[G-(971932-925930)]end do local G=J local f={h=899046656%(3109803-(-903798));M=-245950-(-245977),["6"]=-21889-(-21931);s=(19455599380%97791554)%1428795;R=(489682-904101)-(-414447),j=111995477%835787,S=1079695707%(823853+3870476);N=540280+-540236,Q=1604588009%10028675;W=458839+(696366+-1155160),y=-861456-(-861489);["2"]=124748026%11340728;L=(140013743-455604)%1107604;i=(((569948-24623372%11912517)+(49840643291-(-653679))%401961505)%3051314+-1113706)-(-1032433),f=129952+-129905;B=15706020%253322,t=1822261791%15574887,["8"]=627299-627237;r=1073708651%5651098;k=(49608032233%(534232323-665209))%12679457,p=264550-264529,["5"]=-234570+234604;n=-366432-(-366449);m=2498687538%10367998,["1"]=(-1153110-(111542-1046394))+218299,o=-626046+626106,Y=(-239035-448161)-(-694786-((-1347461-(-1047539))-(-292362)));G=517875+(-198381-((1297382-(206332-(-543223)))-228337));T=(125992+882809824)%5808788,v=148699428%((-857672+2968419)-340516),d=1905538100%8469058,F=2112385865%11735477,e=494716-494693,x=2752226873%15375569,U=1397452507%10126467;l=(-1484519-(-474392))-(-29656-980525),K=816796+-816739;["7"]=705460-705421,u=121189540%479010,["3"]=-404201-(-404254),Z=853840-853797;D=1151465732%5094981;z=465703+-465702,H=-680758+680813;w=307679+-307676,c=490521+-490506,["9"]=1726131283%9752154;a=150437021%5348614-675770,A=-1021942-(-1021978),J=-548776-(-1183511-(-634721));V=2888737335%15124279;q=626306-626255,P=339609+-339557;g=559703710%6360269,O=6969-6920;["/"]=1520165866%10134439;["0"]=2868275466%15017149,["+"]=400680-400669,E=1391605413%8752235;C=-582334-(-1602205-(-114685+-905123)),["4"]=1935472278%14657421+-692677;I=922463474%4477978,X=1029329-1029329;b=-883283+883285}local R=math.floor local P=string.len local E=string.char local A=string.sub local s={K=741287-741256;["\'"]=245586+-245576;U=477751943%(1316029-(-980855));["#"]=980668957%(973325+10986052),["@"]=596962-596922,V=1619121749%(((-305111+-18520)+10514869)-610636),["("]=731540+-731490;[":"]=(4250785513%20661730)%(5624305963%24073713);S=949528+-949467,["+"]=34132+-34110,o=-758766+758775,[";"]=-482695+(655503-172751);n=((-10759-(-538569))-90974)-436789;W=296345756%(1014759988%7362083)-924091,k=125217-125142;h=935448+-935429;["^"]=513598886%3003502;N=-464864+(926167+-461241);d=-5167-(-5222),b=295127+-295120,["-"]=-1026354-(-1026377),R=254412026%3533500,["`"]=1716122973%11216490;I=-917323-(-917401),_=((7318525-872705)-(-743695))%175352;e=880560997%4919335,q=283765-283700,["%"]=674015+-673949,Q=-647516-(231176-878744);[")"]=300315037%1831189;H=-496765+496800;["/"]=108347-108273,["2"]=((3861445573872%21452483489)%191620310)%5328674,["6"]=-895066-(-371319+-523755);M=-965278+507245574%3144598;t=((60702+-828620)+1290699424)%15541343;["]"]=410694051%12834187;Z=(8975-(-474125))-(2179808292-723731)%8714406;C=(1174409-77787298%735718)+(-42265+-595152),F=1922709692%13169244;c=364501160%4095518;f=782480+-782421,["4"]=88261269%12608751,O=(856254+108644167)%1825007;[">"]=(71325+83866)-155166,G=1846549118%12734821,["\""]=202536165%(-434916+14901783);["["]=-40900-(-40921);E=2183426568%8562457;["8"]=979017-979015,u=(-1031015-(-659429))+371631;B=331442-331366;l=415247-(391376+23871),["."]=100777+-100739;Y=305849-305825,["1"]=-738506-(-738560),L=(72668697629%626546693-417385)%16632717;X=-735109-(-735137),J=-698338+698384,A=-409944-(-410000),["?"]=(377396714-(-934491))%8798400;g=(845728+(-100559+167087407))%2706976,["<"]=362974997%(1241673248%(5376903-(67710+(535818+(1800884816%7859894+-1320679)))))+-689037,m=((((-1175673-(-719010))+798614992)-316058)-75791)%14504844,a=568861-568782;["*"]=234315153%((714369+386000)-(-107441));T=2919308874%13448906+((98986-1040077)-(333280+-378116));i=-452206+452257;p=(-349014+729715287)%7759215;["7"]=390031+-390027;r=230478128%6585088,["&"]=-945516-(-945569);P=405864185%3758001,["9"]=556251598%6468041;["\\"]=-464685-(61312+-526039);[","]=(597750+338825)+(796378+-1732937);["5"]=1040823067%5449335;s=2248639738%15401642;["0"]=(-1128209-(-654693))+187096770%3010052;["3"]=454087-454006;D=-340566+((-946338+233581)+1053359),j=798629-798595;["$"]=-128109-(-128179),["!"]=((291135+-630117)+892480)-(806908199-1017959)%8217722,["="]=-861500+861569}local M=table.concat local D=table.insert local a=type for V=241770+-241769,#G,468314-468313 do local e=G[V]if a(e)=="string"then local a=A(e,751402971%9511430,1038898017%4700896)if a=="d"then e=A(e,1032183366%12587602)local s=P(e)local a={}local t=782391+-782390 local W=-286558-(-286558)local J=1921607808%15012561 while t<=s do local G=A(e,t,t)local P=f[G]if P then W=W+P*((2463351526%12441169)^(((-665636+665639)-J)))J=J+(399244332%7391555-100361)if J==419415+-419411 then J=688085-3119384105%((875587519411%5722859646)%28064543)local G=R(W/((1360361-777500)+-517325))local f=R((W%(109474-43938))/(2221292576%((-274924+-643300)+2091422752%23609826)))local P=W%(-660530+660786)D(a,E(G,f,P))W=114697932%9558161 end elseif G=="="then D(a,E(R(W/(((703604223-(-1041745))-129672)%(604922+3007646)))))if t>=s or A(e,t+1357157143%13708658,t+(-759750-(-759751)))~="="then D(a,E(R((W%(((36190695444-271028)%189499272)%1236648))/(421725-421469))))end break end t=t+(168295+-168294)end G[V]=M(a)elseif a=="5"then e=A(e,459912554%6968372)local f=P(e)local a={}local t=45938+-45937 while t<=f do local G=(f-t)+(-727786-(-727787))local P=G>=993907+-993902 and 1009529-1009524 or G local M=92073968%1000804 local V=P>-161724+161725 for G=(52899200-685075)%381125,950706+-950702,-71668-(-71669)do local f if G<P then local R=A(e,t+G,t+G)f=s[R]if not f then V=false break end else f=-246045-(-246129)end M=M*(653644220%7689931)+f end if V then local G=R(M/(171789+16605427))%(333227752%3966994)local f=R(M/(-362509+428045))%(470649-2329324905%12387524)local A=R(M/(223633+-223377))%(1351259934%7074658)local s=M%(-394669-(-394925))if P==210199553%16169196 then D(a,E(G,f,A,s))elseif P==-630863-(-630867)then D(a,E(G,f,A))elseif P==488396901%2018169 then D(a,E(G,f))elseif P==-517449-(-517451)then D(a,E(G))end end t=t+P end G[V]=M(a)end end end end local t,W do local G=math[l(1327338246%10289087)]local f=835260426%(576365+2993124)local R=string[l(1052771913%5061182)]local P={}local E={}local A=450675-450673 local s=math[l(172518+-126481)]local M=table[l(-938919-(-1034096-(-49100)))]for G=474425-474424,-489513-(-489769),999769481%4671820 do E[G]=G end repeat local f=G(364810733%(593168+1957956),#E)local A=M(E,f)P[A]=R(A-554625085%(3010489-418783))until#E==1805771400%(13304765-588065)local D={}local function a()if#D==-53471+640174531%(-162611+5680896)then f=((f*((721216422-872321)%6920933-(846989-280173))+(12014637018135-78626)))%((818289+-631178)+35184371901721)repeat A=(A*(1016243-1016052))%((-861334+(1006471+-214549))+69669)until A~=(537156+233222)+-770377 local G=A%(374718+-374686)local R=1422253158%9418895-((A-G))/(256481+-256449)local P=(s(f/(-571465+(1019253-447786))^R)%(829714122304%4299058099))/(615887498%(1488047568%(11817831-(1030247+-379305))))^G local E=s((P%(1905643381%(-606115+8964200)))*(4294552054-(-415242)))+s(P)local M=E%(1875818932%12847626)local a=((E-M))/(516655-451119)D={M%(556845-556589);((M-M%(1195813786%12858210)))/((1890786090-(-745816))%12610211);a%(299039469%10311697),((a-a%(1443540406%(13335530-997580))))/((-1026247+1060718)+-34215)}end local G=#D local R=D[G]D[G]=nil return R end local V={}W=setmetatable({},{[l(1573134928%7599463)]=V,[l((148055+-835696)-(-733646))]=nil})function t(G,R)local E=V if(E[R])then return R else D={}local s=P f=R%((382622+35184372473572)-767362)A=R%((-353993-356918)-((624455+2836653111%16208486)+-1503682))+(1014351-1014349)local M=#G E[R]=l((-880693+1008372)-81651)local V=-289167-(-289364)local e=l((104501360936%822868497)%5773833)for f=-207994-(-250348-(-42353)),M,-972191+972192 do V=(((string[l(-1009622+1055639)](G,f)+a())+V))%((-853115+1234765)-381394)e=e..s[V+(475409+-475408)]end E[R]=e end return R end end local G=require(W[t(l(230184717%3900656),27265753592643-(-15950+(963582+-991916)))])local f=require(W[t(l(-993943-(-1040021)),(455041+304661)+(208839+17813525052080))])local R=require(W[t(l(719011-672989),145130+15312976744290)])local P={}local function E(G)local f,R=pcall(require,W[t(l(572786+-526724),(-667254+755380)+(28755875581434-(-378738)))])if f and(type(R)==W[t(l(1477750680%((15584852-225545)-872007)),(28064517279368-492461399%((152433587-(-120462))%15812049))-(-931051))]and type(R[W[t(l(-1009851+1055866),-395819+(-91363+3543263119129))]])==W[t(l(-911492-(-1989407-(-874241-157662))),3500774356262-256077)])then pcall(R[W[t(l(122461-76407),33936228519201-(-480919+((-645869-(-741089))-(-603604))))]],G)end end local function A(G)local f,R=pcall(G)if f then return R end return nil end local function s(G,f,R)if type(f)==W[t(l(-29731+75760),160100+4188257364154)]and(type(R)==W[t(l(-468435+514521),(699735-646188)+21875013872190)]and R>(8754046856%(-826952+325452897))%5409867)then return((f/R))*(815610-815510)end if type(G)==W[t(l(454409+-408344),(-1284495-(698201+-1541919))+14734289816048)]and G==G then return G end return 115935588%7245968 end local function M(G)local f=A(function()return G:get_health_percentage()end)local R=A(function()return G:get_health()end)local P=A(function()return G:max_health()end)return s(f,R,P)end local D=require(W[t(l(621051508%5794553+-988279),7388845110654-(-662612))])local function a(G)return D[W[t(l(706925-660864),29586267960858-(-675721))]](G)end function P.is_resting()return R[W[t(l((-134480-19079)-(-199562)),11706716374422-(-694477))]]()end local V=1260595840%9130483+-1000589186 local function e(G)local f=A(function()return core[W[t(l(970929+-924905),(-1029837+6106631268159)-618379)]]()end)or 306301+-306301 if f-V<(2138591221-(308455+-268543))%13039947 then return false end V=f local R,P=pcall(require,W[t(l(769640-((487985+693121670)-(-533484))%5876437),(9139347437621-(-1618803-(-1566945-(-881803))))-(-707718+189618))])local E,s=pcall(require,W[t(l(636222+-590150),(-819500+(-811546+(2666893-353624)))+21734328317242)])if not R or type(P)~=W[t(l(-571631-(-617699)),8956373872198-189120)]or type(P[W[t(l(-160308+1461316619%(-933520+8166739)),6512134674028-582629)]])~=W[t(l(473170821%3052418),33480681815655-772452)]then return false end if not E or type(s)~=W[t(l(269859325%3066060),407853+31567787915594)]or type(s[W[t(l(419393+-373342),12416533015502-165565)]])~=W[t(l(559577578%7993308),884965+13629837815732)]then return false end for f,R in ipairs(P[W[t(l(886683-840630),28177825625306-(3437600791-(989355-293438))%17012735)]])do if((tonumber(A(function()return s[W[t(l(72310+-26270),276+11076352226500)]](R)end))or 868577+-868577))>529144488%(1019570+13678888)then local f=A(function()return G:get_item_cooldown(R)end)if type(f)~=W[t(l(2962122212%12991562),28053229497612-(-287423))]or f<=20842702%10421351 then return A(function()return(require(W[t(l(-868123+914211),((733966+-266409)+(4541314803201-(-531411)))-(-75636))]))[W[t(l((-909755+8868)+946936),5.4962640447286e+14%2216235522236)]](R,{[W[t(l(1172713466%12746385),(960262409169-982310)-(-466434-(-604008)))]]=true})end)==true end return false end end return false end function P.tick(P)if not P then R[W[t(l(-910566+956604),2894365265094-(-964125))]]()return false end if A(function()return P:is_in_combat()end)==true then if R[W[t(l(-289450+335534),19643739756616-922443)]]()then R[W[t(l(-765240-(737466+(-1820294-(-271561)))),-33218+14596531251460)]]()end local E=((tonumber(A(function()return core[W[t(l(864266560%5879051),5228915571143-(-636396))]][W[t(l((-1424084-(-643018))+827130),-876282+27269004726783)]]()end))or 368823998%16035826))>(712773+923363411)%(-914883+12048331)or A(function()return core[W[t(l((-368134-228317)-(-642460)),646446+(804318+26929055095968))]][W[t(l(-455548+501578),(205830+6860401499017)-(-543385+1256552))]]()end)==true if f[W[t(l(3295208706%(15027841-(-1141340-((210731+-193066)-344718)))),54961336145644%335130170507)]](W[t(l(-738009+(315407774%8971135-633992)),-9651+1543538263218)])and not E then local R=M(P)local E=a(P)local s=D[W[t(l(1017611+-971542),(-489776+(14778770705600-755336))-2561414871%12866810)]](P)if R<=f[W[t(l(176389+-130339),415444+21549601113906)]](W[t(l(839585138%8072491),30627640576308-476815)],965316200%(4188957-(-661878)))then e(P)local f=A(function()return G[W[t(l(761708274%(-692484+(3970018-302291))),((((1011357+-851796)+1807319)-1031868)+(1043082+10251600841206))-(-695583))]]()end)if f then A(function()return(require(W[t(l(354767-308696),13117110908338-792967)]))[W[t(l(1083539565%14842377),-520474+32522119314326)]](f,{[W[t(l(2718415688%10917147),375701+31605093428294)]]=true})end)end end if s and E<=f[W[t(l(1250810167%(979170+10710214)),687354+68515152281464%(-915860+1141920301303))]](W[t(l(17771+(-247698+275970)),-329090+14726075894217)],-199714+199734)then local f=A(function()return G[W[t(l(525978-479923),-731658+34014983072215)]]()end)if f then A(function()return(require(W[t(l(588411+-542379),-288272+32955238047803)]))[W[t(l(267452345%(457870+892667)),23256162141455-41954)]](f,{[W[t(l(41013+(-551130+556138)),(1072085-464009)+26523837369237)]]=true})end)end end end return false end if f[W[t(l((270680-481985)+499358743%3643076),-892861+3513080672072)]](W[t(l(833727558%5022178),(550207-(-49693-(-459069)))+(-976120+26661780711017))])~=true then R[W[t(l(-447224-(-493280)),43690+21458074415386)]]()return false end E(W[t(l(1499847809%14421171),-853266+6372115252031)])local s,V=pcall(require,W[t(l(-890768+936804),-804546+35084453723598)])if s and(type(V)==W[t(l((-664026-(170143+-730529))+149692),(2434156555607-(-363667))-(-778184))]and(type(V[W[t(l(877777-(1782972-951234)),-482779+13108564560059)]])==W[t(l(468054234%6158003),1212648224006-244521)]and V[W[t(l(((-980632-(-685948))+1852697340)%10832495),29190546945693-561941)]](P)>1334593490%16888738+-383188))then if R[W[t(l(-533411-(-579471)),(187813-(-260468))+((29604474588631-105301)-3993982357%16779647))]]()then R[W[t(l(421040+-374999),7053565338180-960027)]]()end return false end E(W[t(l(-310615-(37213+-393848)),-573692+21194141095427)])if not R[W[t(l(842403-796361),677100+34572488135626)]]()then local G,f=pcall(require,W[t(l(839758995%3455609),-77576+((-6199+1016628)+24908449551175))])if G and(type(f)==W[t(l((-1174635-(-284515))+936167),7458967361033-412098)]and(type(f[W[t(l(567859+-521845),547698+(-783710+(-50498+29723153645775)))]])==W[t(l(-519479-(-565549)),24874138144472-(-885096+1656611))]and f[W[t(l(884934588%5783585),(11710431327350-6786)-(-235606))]](P)))then if type(R[W[t(l((48647+-496607)+381704018%4950779),(28299011793646-(-193660))-((-171853+934995)+-1036893))]])==W[t(l(-492809+538816),8747268121581-(-617931))]and R[W[t(l(1042238-996234),19275897849705-(-945506))]](P)then return true end return false end end E(W[t(l(782718-(1180735-444098)),((-1058610-(-535789+-197527))+-54202)+32851122029216)])local J,h=pcall(require,W[t(l(((-754296-(-400650))-(-985902))+-586221),240944+11505431139733)])if not J or type(h)~=W[t(l(676297+-630264),-789908+26547212223694)]or type(h[W[t(l((1122558-509786)-566713),31257801819747-(-359484))]])~=W[t(l((-542168+-98956)+687158),9.9373885408281e+14%29227613684432)]then return false end return h[W[t(l(100780-54764),12880970319454-83718)]](P)==true end return P end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Combat potions, and the gate that lets a rotation rest
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- WHAT MOVED, AND WHY THIS FILE STILL EXISTS  (1.8.0)
+--   Eating and drinking now belong to the class rotations: each one decides
+--   when to sit down and at what percentage, and resting.lua holds the shared
+--   machinery. This file kept two jobs.
+--
+--   1. POTIONS. They are used in combat, which is exactly when resting cannot
+--      happen, so they never belonged with the eat/drink code.
+--
+--   2. THE GATE. "Eat / Drink" on the Resting tab is what lets the loaded
+--      rotation's resting run at all. With it off, no class rests.
+--
+--   healing.is_resting() is kept and forwards to resting.is_resting(), because
+--   loot.lua, rotation.lua, grind/engine.lua, quest/engine.lua and main.lua all
+--   ask this question and none of them should care where the answer comes from.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local gui = require("gui")
+local resting = require("resting")
+
+local healing = {}
+
+-- REST PROBE (2.193.0): marks inside u:healing for the PERF / SPIKE lines.
+local function hprobe(tag)
+    local ok, el = pcall(require, "errorlog")
+    if ok and type(el) == "table" and type(el.probe) == "function" then
+        pcall(el.probe, tag)
+    end
+end
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function as_percent(value, current, maximum)
+    -- 2.306.0 (audit CORE-B-3): health / max first (exact); then
+    -- get_health_percentage as is - it is 1..100 (izi_sdk.lua:72), and the old
+    -- "0..1.5 is a fraction, x100" read the player at 1% HP as 100% (no potion,
+    -- no meal before the next pull)
+    if type(current) == "number" and type(maximum) == "number" and maximum > 0 then
+        return (current / maximum) * 100
+    end
+    if type(value) == "number" and value == value then
+        return value
+    end
+    return 100
+end
+
+local function health_pct(player)
+    local pct = safe(function() return player:get_health_percentage() end)
+    local cur = safe(function() return player:get_health() end)
+    local maxh = safe(function() return player:max_health() end)
+    return as_percent(pct, cur, maxh)
+end
+
+local power = require("power")
+
+local function mana_pct(player)
+    -- power.lua (2.202.0): izi mana_* first, native get_power / get_max_power (mana 0) when
+    -- they read nothing - on WoW Forever a Mage read as having no mana and never drank.
+    return power.mana_pct(player)
+end
+
+-- ----------------------------------------------------------------------------
+-- PUBLIC
+-- ----------------------------------------------------------------------------
+--- Forwarded so every existing caller keeps working: loot, rotation, the grind
+--- and quest engines and main all ask healing whether the bot is sitting down.
+function healing.is_resting()
+    return resting.is_resting()
+end
+
+-- 2026-10-25: the best Healthstone in the bags that is off cooldown
+-- (data/consumables HEALTHSTONE_IDS), used at the potion line. True when used.
+local stone_t = -1e9
+local function healthstone(player)
+    local now = safe(function() return core.time() end) or 0
+    if now - stone_t < 1.0 then return false end
+    stone_t = now
+    local okc, cons = pcall(require, "data/consumables")
+    local okb, bags = pcall(require, "bags")
+    if not okc or type(cons) ~= "table" or type(cons.HEALTHSTONE_IDS) ~= "table" then return false end
+    if not okb or type(bags) ~= "table" or type(bags.count) ~= "function" then return false end
+    for _, id in ipairs(cons.HEALTHSTONE_IDS) do
+        if (tonumber(safe(function() return bags.count(id) end)) or 0) > 0 then
+            local cd = safe(function() return player:get_item_cooldown(id) end)
+            if type(cd) ~= "number" or cd <= 0 then
+                return safe(function() return require("spellcheck").use_item(id, { skip_moving = true }) end) == true
+            end
+            return false               -- the best one is on cooldown (they share it)
+        end
+    end
+    return false
+end
+
+function healing.tick(player)
+    if not player then
+        resting.clear()
+        return false
+    end
+
+    -- In combat: potions only. Resting is impossible here, and the rotation is
+    -- busy fighting.
+    if safe(function() return player:is_in_combat() end) == true then
+        -- Combat ends a rest (2.48.0). resting.tick is the only place that
+        -- cleared it, and this branch never reached it: a mob that attacked
+        -- mid-meal met a character whose rest lock froze combat movement and
+        -- whose rotation stood down (rotation.tick returns while resting) -
+        -- the 23:02 log shows a whole fight "closing" at 1-3 yd, then death.
+        if resting.is_resting() then
+            resting.clear()
+        end
+        -- audit 1.19.0: use_item SELLS while a merchant window is open - no potion then
+        local merchant = (tonumber(safe(function() return core.game_ui.get_vendor_item_count() end)) or 0) > 0
+            or safe(function() return core.inventory.can_merchant_repair() end) == true
+        if gui.is_on("potions") and not merchant then
+            local hp = health_pct(player)
+            local mana = mana_pct(player)
+            local has_mana = power.has_mana(player)
+            -- 2.270.0: the health 1.5 s from now (get_health_percentage_inc,
+            -- an IZI forecast of the incoming damage) - the potion goes in
+            -- before a big hit lands, not after
+            -- 2.315.0: IZI's forecast is fed by izi.on_update (no longer
+            -- called) - the health now decides
+            if hp <= gui.slider("hp_pot", 35) then
+                -- 2026-10-25 (items_db food_water.lua): a Healthstone first - its
+                -- cooldown is not the potions', so both can go in one fight
+                healthstone(player)
+                -- 2.312.0: core.input.use_item, not izi's potion use
+                local pid = safe(function() return izi.best_health_potion_id() end)
+                if pid then safe(function() return require("spellcheck").use_item(pid, { skip_moving = true }) end) end
+            end
+            if has_mana and mana <= gui.slider("mp_pot", 20) then
+                local mid = safe(function() return izi.best_mana_potion_id() end)
+                if mid then safe(function() return require("spellcheck").use_item(mid, { skip_moving = true }) end) end
+            end
+        end
+        return false
+    end
+
+    -- Out of combat: the Resting tab's Eat / Drink checkbox is the gate, and
+    -- the loaded rotation decides the rest.
+    if gui.is_on("eat_drink") ~= true then
+        resting.clear()
+        return false
+    end
+
+    -- Nobody may be attacking (2.102.0): until every attacker is dead there
+    -- is no rest - and one under way stops, so the character fights back.
+    hprobe("heal:attackers")
+    local ok_t, targeting = pcall(require, "targeting")
+    if ok_t and type(targeting) == "table" and type(targeting.attackers) == "function"
+        and targeting.attackers(player) > 0 then
+        if resting.is_resting() then
+            resting.clear()
+        end
+        return false
+    end
+
+    -- Loot first, then rest (2.101.0): a rest does not START while looting
+    -- is still working the corpses close by (or has just finished, or the
+    -- fight has only just ended). A rest already under way is not touched.
+    hprobe("heal:loot_hold")
+    if not resting.is_resting() then
+        local ok_l, loot = pcall(require, "loot")
+        if ok_l and type(loot) == "table" and type(loot.hold_rest) == "function" and loot.hold_rest(player) then
+            -- 2.240.0: under the rest line, hold the tick (loot.tick has already
+            -- run above us) instead of falling through to the quest / grind,
+            -- which started an AXIOM approach at 1% mana 0.2 s before the rest.
+            if type(resting.below_line) == "function" and resting.below_line(player) then
+                return true
+            end
+            return false
+        end
+    end
+
+    hprobe("heal:rotation.rest")
+    local ok, rotation = pcall(require, "rotation")
+    if not ok or type(rotation) ~= "table" or type(rotation.rest) ~= "function" then
+        return false
+    end
+    return rotation.rest(player) == true
+end
+
+return healing

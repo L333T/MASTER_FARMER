@@ -1,1 +1,306 @@
-return(function(...)local Y={"BGMY","Bb4";"IP3nuFY==";"IGJEfeVxqbO9DCqpO65KZtK==","IFhRxIgNB","B$om,E";"BY#SYd\'a";"B(>5","I8hmaNK==","BhQc","ISo0Bxmz=";"I6zMbiY==","I3zG=";"IHvGaWr==";"Ilrve1JxQ8a0PMq9ZptF=";"BFn/YG<FZ";"B-?)f3gugueV.jSZjpCBYhPkt";"I+VK=","IFNRVGgQt";"IzV3g/p7Ou3F=";"BhPWR8&nQA<a:piEEnsB.jMl?aA.","ITm9uFJ3g";"ITK==";"Iilp6N3R=","BfQ)IopUA","B[4";"BbQi/TE[o";"BYZI","IwY==";"I","IQs==","IWv1EKiYol4Bl2YReNMPEqkhr","BE-/K02\"","IWjT2AOQZiwd4MpHcU2+OzmW=","I8JTXz0eC";"IdYEzJn6SDs==";"BbBl!DekL";"B`\\P/J73OKAXf,\\>d$@o0s^`";"BHdrsB@Ru%";"IPPrzy0K2/bR=","IsdOBgKIitAJco22KZMqNoppIzbe1OhZ2XuR=";"IB6R=";"II3WY+s==","IOYmq7oiUoLz=";"It8MMb5/b";"IXc06pkWR";"BY%]!.c.r\\N1dQ\\m";"IWgDoud2xDYNKR5Aa";"Bd7G[mD#Y5f$AP_","I0oE5f/VNcY==","IUtF=";"Ik/IefLG=";"B4pR8[D=!DD5qf*t*McHI:fI","BM*hUed?^";"Bl:C*nQS";"B(ku","B(71\"0hERWMUS9$JP<Vlqej=o=)4*2%$cdkjH#$2$??iN,G6K*sr8*r7S:_S+:W@5i<:j";"BJi)u/!9[";"Bm+RB;C0EV2ck";"ILJQcuGr=","B&i1\\Y,$RFSL!;kpUHmd";"ITXAtIXmjts==";"B-JKh9h.U!c\\\"H13&(`u*$[X","IpZjN8F78lZvKe9GErr==","IugIKfqA=";"IrUlnYRKd8Ww=","IX8gYwUu8zs==";"BKo21[@;B*T\"`n=WFd","I6rDYO/t7","I4XCEHQXI","B`a(=e\"@C","B[8Z7$uetW1G-6.","B(B@8Wg9#";"IzmLyWpDAgRw+b4i3";"BN2r\'pd\'p";"BVh";"IuyubsCR=","BNsZ`@<O,\'","BYIHk<6We;[?\"";"IlHowFJcnAY==","IxZMNESP2","IZnxi7iOU3s==";"BhFt62&DVU\"l(aI","IJmiQRAUoZNB2vZFpZR5YtfkEXdQJXr==","B(6<hkIP\"";"ITnMBENJ=";"B$+)A>Put","I83v=";"I2Y==","I7B2nIFJ568cgHvAc8nP=","B\\r","BmNos8Qr4e+Bb","IK/891+o0F43gcJz/","BPt_KZ>@l;","BR4(ou+9*";"BQV`ZGlVSneluL[@,n?";"B$7cLi";"B?;*uZGH92uSpn","Bbu","B@p5?6)N,?-#%5M6;u";"Bg#:";"Ixtlg2FZPiAqMPQG=","B-pNMp/.eV";"BGs-F5n^@:n4h";"IjsKXQwya4r==","BiV3P\"4Bh";"ITpcYzJesU86F0HNYeaHj4GK5","Ip0oiahia","B;[3Nisb_";"BQs@@jUAQBkKa";"I/AzdwYn0uY==";"BeM_AjMD\'^\'[MN"}for D,F in ipairs({{479911-479910,937601-937489},{699786+-699785;-258781-(-258882)},{116180082%9681665,335721979%(4017798-(-710679))}})do while F[500513657%13171412]<F[45570+-45568]do Y[F[-972096+972097]],Y[F[253400+-253398]],F[(20689782169%766451256)%7056014],F[22617862%337580]=Y[F[385023+(-891178+506157)]],Y[F[772377+-772376]],F[456615+-456614]+(613583-613582),F[-171803-(-171805)]-((1666466-780901)+-885564)end end local function q(D)return Y[D-(245844+-237729)]end do local D={u=31143+-31124;v=866936+(-1879595-(-1012663));F=(511220-(-263399))-774599;l=(-859938+76026)+783974;["1"]=(204168709655%963085119)%4911536;i=585833+(-1028622+(272154+170649)),p=-490094+490139;K=(-732728+(-911266+193154026))%1532080,["4"]=-441425+(86839-(-354620));x=((1227785-(-213972+1098743))-(-623188))+(-2000099-((1720384-(793339-75099))+-2036044));S=1869228512%8535290,j=((717903991589%9834515135)%41273295)%12376965,h=-133416-(-133451);B=2486650976%(436814547%20051250);["3"]=121484958%535176,["9"]=204839425%2202574,y=(-481524-324337)+805918;L=204852331%(817175+10563507),G=101663+-101655;q=124775500%1980563;n=1335328161%9606677;T=-677355+677418;Z=-162132+2045960969%12706825;J=5311+-5259;k=567527-567502,U=(-44895+(925454305-151111))%10167673,H=-1026237+(555299-(-470939));P=(-981816-((113495+109770)-(265571+(647505+-664566))))-(-956611);m=337691341%6371534,C=538531765%14554912,V=941727-941710;R=245248+-245188,w=-398869-(-398913);M=767539+-767488;d=-26271+26276,g=-537692-(-537738),Q=(-881433+1720281)-838826,s=-942684-(747917+-1690617),b=462140018%5436941;["/"]=691326-691288;c=164865715%1298155;X=723241-723230;E=(-52901+(-909116-(-262573)))+699505;["5"]=788906-(((-656076+-89132)+1468413)-(-65660)),W=(-18030-(((308163-314896)-207542)+-486796))-683005;["6"]=1025587389%9157030;["7"]=1000762099%5054354;o=(-29182-(-250298))+(216220+(-456327+19044)),I=572597265%2533616;["+"]=1560070248%6420042,["0"]=513096343%(1591109252%8821680),["8"]=332956+((808990+-721264)+(-392713-27959));N=(396870201-753515)%(5550433-660104),f=159430909%14420087-809925;t=284801+-284747;z=((1015818+-1829931)+49454)-(-764687),["2"]=-295845+295860;r=(85856151674%469197832)%3667827;Y=(376370+-226831)+-149539;O=(303116267-((590446-583966)+-522313))%14458671,e=-850633+850680;a=596641+-596623,A=306027256%1219232;D=-593393-(-593406)}local F={["+"]=505608+-505526;q=(-1292412-(-672287))-(((1024788+-948584)-238854)-457537),u=59039882%4217131,["]"]=3338412528%((905469-986856)+15754685);t=(-138771-266940)+405769,g=(631891+((((137241-(-854624))+-1344872)+-295089)-155318))+1921065371%9750730,E=-468474+468548,["^"]=736231+-736218;Q=-943422+(310520+632928);M=149427+-149377,U=530450012%2080196,b=826996+-826976;F=(281392052-(-514254))%4085598,o=652420-652340,O=1663778044%10874366,["!"]=1528458692%6065312;C=371787288%10048305,c=-15771+15789,K=(44238020-(((-628171+516017)-278310)-(-987454)))%10910240,P=(497819065-277384)%(3985134-(-1009676+1389436)),["0"]=-249840+(250954+-1097),["2"]=((1556575663-(-821890))-864618)%9376704;D=382660565%3085972,d=962019-961989;B=504464170%(3198139118%18907765);["\""]=397919909%(140474+2186543),S=-493921+(-620614+1431045936)%7771366;["-"]=172629292%1644088,["%"]=-43622-(-43701),["5"]=(11649185778%554944870)%(498193+3075108);["<"]=885954-(1678927-793036);[">"]=((13079464358967%108094853231)%480428511)%10130103;n=-483388+483410,i=304621131%7615528;Y=(458992+-831866)-(-372907),V=-785730-(-785769),X=657079-657051;["["]=(902054+1158380718)%11255172;k=(-171990+-449743)-(-621814),["="]=(652506+-1359162)-(286987-993662),N=(7835310707%45559082-(-300618))%6429748;R=927298801%(6314386-253610);["\\"]=((-183923+-423377)-(-354190))+253124;J=13890939%6609418+-672027;[";"]=57742-(955543-897848);["&"]=-593967+593979;["/"]=-365118+365125;["\'"]=-318290+318351;["8"]=-929670+929679;["@"]=512681-512666,a=2138524661%(11434036-951072),A=1015145-1015092,["4"]=-345387+(99576905169%1778440329)%8855988,W=-642252-(-1287559-(-645297)),["?"]=(96477534%5028680-398644)-533962;m=-271461+271521,["9"]=328205380%3418806;["6"]=-269843-(-269907);["#"]=31236538%200234,[","]=36680-36655,r=352527557%3422597,p=3829937963%16651904;G=678983+-678943;["1"]=-212378-(-212399),I=(-926479-(-820236))+((-907599-(-65085+((-1427105-(-777313))+66059)))-(-365059)),[")"]=259101-259052,f=-605909+605910,["$"]=1915262243%15445663,Z=922183+-922156,["3"]=602576818%10213165;s=208719093%2371807;j=1789135750%((3366305478-680988)%22077946);T=-40021+40080;["*"]=450829485%10018433;l=261674-261596;L=(182182+560054815)%7269819+(803173+-1264101),h=-807042+(919502315%11208063-(-365965)),_=-380189+380240,H=2451548898%11958775,["."]=518236849%(513538409%7358196);e=732642+-732601;[":"]=-118275+118317;["`"]=1198474474%5903815;["("]=451157-451121;["7"]=305484850%1851423}local V=string.len local X=table.insert local U=math.floor local K=string.sub local L=table.concat local W=type local c=string.char local t=Y for Q=-22931-(-22932),#t,37371-37370 do local l=t[Q]if W(l)=="string"then local W=K(l,706047-706046,-119606+119607)if W=="I"then l=K(l,2797114220%11370383)local F=V(l)local W={}local d=647417+-647416 local j=87058700%(846064547%6501492)local g=((-953430+867804)+604179138)%13729398 while d<=F do local V=K(l,d,d)local L=D[V]if L then j=j+L*((2751117703%12562181)^(((-105456-(-105459))-g)))g=g+103404237%7954172 if g==-1025541+1025545 then g=-755251-(-898138-(-142887))local D=U(j/(2495231356%12231205))local F=U((j%((-559595+260168159)%1718828))/(25086016%238912))local V=j%(-275573-(-275829))X(W,c(D,F,V))j=-66719-(-267848+201129)end elseif V=="="then X(W,c(U(j/(788903+-723367))))if d>=F or K(l,d+(1574776016%8795473-386348),d+(297390+-297389))~="="then X(W,c(U((j%(208808776%6958108))/(132506410%2007669))))end break end d=d+((-31909+416895)-384985)end t[Q]=L(W)elseif W=="B"then l=K(l,-988742-(-988744))local D=V(l)local W={}local d=1003408137%14756002 while d<=D do local V=(D-d)+(360297-360296)local L=V>=(-385812-(-940708))-(884963-330072)and(24051-(1981829108%12695447-532973))-(-782357)or V local t=(-206957-(-57277))+(670871-78901778%1478879)local Q=L>-1048139-((75687-160287)+-963540)for D=1310827460%(4971987-(-1040983)),-480387-(-480391),501057+-501056 do local V if D<L then local X=K(l,d+D,d+D)V=F[X]if not V then Q=false break end else V=(-285430+317912)+-32398 end t=t*(100007140%3703965)+V end if Q then local D=U(t/(17539913-762697))%(674376+-674120)local F=U(t/((484824-(-546878))+-966166))%(259519-((1036421-557111)+-220047))local V=U(t/(-997374-(-997630)))%(18251664%2281426)local K=t%(202351+-202095)if L==566871+-566866 then X(W,c(D,F,V,K))elseif L==(598548453-(-551362))%10510523 then X(W,c(D,F,V))elseif L==(1616481-708129)+(-750087+-158262)then X(W,c(D,F))elseif L==-651110-(-651112)then X(W,c(D))end end d=d+L end t[Q]=L(W)end end end end local w,i do local D={}local F=606849-606849 local V=math[q(-305914-(-314070))]local X=string[q(594518510%(12185704-(-1122689-((-306865+(-170840-526767))+81710))))]local U=math[q(-384684-(-392873))]local K=table[q(598120+-589943)]local L=(1179554-132110)+-1047442 local W={}for D=215698586%925745,86332+-86076,-852512+852513 do W[D]=D end repeat local F=U((9341+-815747)+806407,#W)local V=K(W,F)D[V]=X(V-(848227+-848226))until#W==((-1070841-(-925063))-(-1041807))-896029 local c={}local function t()if#c==((-269241+2497917515)-619876)%(-814824+12483181)then F=((F*(183083+-182994)+(4210623145117-30484)))%(35184372729779-640947)repeat L=(L*(-1005657+1005782))%(-348907-(-349164))until L~=2486330071%10446765 local D=L%(3299868886%(1038072+14097304)-356886)local X=(471937142099%1974659097)%(-692271+15164896)-((L-D))/(-425582-(-425614))local U=(V(F/(521897004%(1646994079%12751405))^X)%(-84374+(1028516+(-52383+4294075537))))/(279295-279293)^D local K=V((U%(175225+-175224))*(-826325+4295793621))+V(U)local W=K%(2063452829%8561773)local t=((K-W))/(833155+-767619)c={W%(96565-96309);((W-W%(899681-899425)))/(-799076+(1624517-825185));t%(-356816+357072);((t-t%(1166081526%15757855)))/(-949533-(199842+-1149631))}end local D=#c local X=c[D]c[D]=nil return X end local Q={}i=setmetatable({},{[q(-96503+104657)]=Q,[q(481642-473489)]=nil})function w(V,X)local U=Q if(U[X])then return X else c={}local K=D F=X%(35184371930554-(-440679-(-282401)))L=X%(5098+((((-784890+-1091537)-(-904573+143492))-(-254037))+856466))+(402153236%3322579-121175)local W=#V U[X]=q(102166-94032)local Q=350517-350486 local l=q(((-402914+622880047252)%2617198905)%(679751+13242686))for D=199122721%6637424,W,-226078-(-226079)do Q=(((string[q(-390868+399069)](V,D)+t())+Q))%(973270-973014)l=l..K[Q+(271553-(27383600113%(((113486566-((-1440333-(-610713))+(113701399832%1103914270)%5482337))-(-213110))-(-747212)))%1452076)]end U[X]=l end return X end end local D=require(i[w(q(-573274+581450),154672867%(1686147-(-516265))+(16633272370770-(-1014007)))])local F=i[w(q(437607+-429429),(28763684648686-28925)-755332)]local V=i[w(q(-1033364-(-1041509)),(321508+(360274+119848))+33634020918868)]local X={}local U={}local K={}local L=false local W=nil local c={i[w(q((511101+78669979)%(1147846005%(12355655-285887))),438955+24024013751377)];i[w(q(27194-19024),(550421+158313)+34301319732400)],i[w(q(2693827%1342810),-721510+34229357385930)];i[w(q((-1107258-(79917-951383))-(324407+-568374)),824667+5115854657509)]}local function t(D)local F,V=pcall(D)if F then return V end return nil end local function Q(D)if type(D)~=i[w(q(35834023%(150897530%(-932785+5908421))),12441609278886-(-978261))]or D==i[w(q(69179+-61045),15410479998665-952024)]then return false end local F=(654587835%(274895907%4522947)-(-597916))-635568 while F<=#D do local V=D:sub(F,F)if V~=i[w(q((2005316690%15176853-975394)-988497),(29544670878048-785125)-(-316747+(796953-964159)))]and(V~=i[w(q(1334604474%(14271956-(-234526))),11970676946562-(838350-(-199617)))]and(V~=i[w(q((178632129930%842672914)%8365019),430150+23565877944755)]and V~=i[w(q(-857696-(-865829)),25799754495633-480857)]))then return V==i[w(q(-714753-(-722946)),865005+25812663324494)]or V==i[w(q(((26396+-1151745)-(-196644))-(-170336-766496)),-81086+32108571323427)]end F=F+(887186-(-80545+967730))end return false end local function l(D)return F..(i[w(q(24784900%8258894),57921338883672%1158427025789)]..D)end function X.folder()return F end function X.ensure_folder()pcall(function()core[i[w(q(214690+-206548),18878913093749-(-190369))]](F)end)end local function d(D)if type(D)~=i[w(q(343752304%7638759),-153216+(462654+(23669659098039-381398)))]or D==i[w(q((-31727+429895525)%15351988),((459336+(-1124894-135795))+25939796850147)-908902198%7208812)]then return false end if D:sub((((-198855-(-386088))+-1295004)-(-490960))+616812,(893345-(-51328))-944672)==i[w(q((858567+-981680)-(-131248)),33643787551552-(-209361))]then return false end return D:match(i[w(q(-763993-(-772136)),396427+21113305110629)])~=nil end function X.refresh()U={}local D=t(function()return core[i[w(q(-146269+154417),10624488103049-(-73383))]](F)end)if type(D)~=i[w(q((439297+-465093)-(-33933)),1010623+3759183096125)]then return U end for F=860182057%(11997678-50705),#D,-15552+15553 do local V=D[F]if d(V)then U[#U+703176245%9252319]=V end end table[i[w(q(2574719545%10639303),3184320773123-(-809996))]](U)return U end function X.region_of(D)if type(D)~=i[w(q(793436+-785251),9694028156774-(-480242))]or D==i[w(q(4434226%100593),-164322+11351069521368)]then return i[w(q(-450110-(-458260)),(11815+17793960248710)-67853)]end local F=D:gsub(i[w(q(1747743921%6990943),-1048224+(24347617794074-((((((29388+739859)+-1028867)-((-112636-(-174637+1044427))-(-475131)))-(-770643))+-1917061)+(-675198+(828632+15841)))))],i[w(q(734240-(-85385+811491)),22502398629953-(406819-695070))])return i[w(q(761127-753007),23041986082956-(-291970))]end function X.apply_region(D)local F=c[D]or i[w(q(92247115%1464111),-168217+(879528+21006342481402))]K={}L=true for D=2802060561%12182872,#U,-1044362-(-1044363)do if X[i[w(q(735485-727271),-520859+32703022319619)]](U[D])==F then K[#K+((-1022449+596664)-(-425786))]=U[D]end end return K end local function j()if L then return K end return U end function X.list()return j()end function X.count()return#j()end function X.labels()local D=j()local F={}for V=-800900-(-800901),#D,-291323-((-12631-312527)+33834)do local X=D[V]F[V]=X:gsub(i[w(q(-312935+(100153-(-220964))),24833365057744-(-333704))],i[w(q(541802-533668),30650184837119-737117)])end return F end function X.file_at(D)if type(D)~=i[w(q(87112+-78933),10051972266081-359892)]or D<-498468+498469 then return nil end return(j())[D]end function X.index_of(D)if type(D)~=i[w(q(-93611-(516072+-617824)),11509738845874-738266)]then return 393942-393941 end local F=j()for V=916447-916446,#F,-151-(-152)do if F[V]==D then return V end end return(961589195-(-470768))%6971449 end function X.read_selected_name()local D=t(function()return core[i[w(q((-1055459-(-811078))-(-252592)),-824120+3190409573981)]](V)end)if type(D)~=i[w(q((((1690768-606227)-522627)+-176521)-(-292324+((486978-784248)+(-323207+1710599208)))%(11361697-262287)),552229+16821032199829)]or D<=1914769180%13484290 then return nil end local F=t(function()return core[i[w(q((756135583-582999)%5767515),-516544+16534772305428)]](V)end)if type(F)~=i[w(q(-166074+174213),607197+(593428+26173478391721))]then return nil end F=(F:gsub(i[w(q(-38764-(-46882)),(-301734+1104577)+(983622+12909591526905))],i[w(q(25315+(-163415+146234)),(21392058806383-(-497420))-233683)])):gsub(i[w(q(428974-420858),6196133742897-(-157567))],i[w(q(1387245121%8112497),1663+632901035109)])if F==i[w(q(-881776-(-889910)),(-919165-(-726616))+25092721752840)]then return nil end return F end function X.set_selected(D)if type(D)~=i[w(q(186430504%1359913+-114294),-549434+18363096303263)]or D==i[w(q((489635+-922082)+440581),572542+26109382231768)]then return end X[i[w(q(949344031%15562883),164883+(32618145370748-(-184265-(-413-2046175957%9132675))))]]();(require(i[w(q((-576774+46422717)%15279273),20229535154221-(-1290830-(-887417)))]))[i[w(q(651134-642994),21569663882133-8458)]](V,D)end function X.load_file(F)if type(F)~=i[w(q((3090706718%13092968+-577135)+(86733+-267647)),561938+29084721112248)]or F==i[w(q(972393566%(2319446557%19961428)),12307723974349-(-334493))]then return nil,i[w(q(-818867+826988),-263160+3083634144008)]end local V=l(F)local U=t(function()return core[i[w(q(-131453-(-139589)),27541182863881-875683)]](V)end)if type(U)~=i[w(q(818972+-810841),((212062+563487)+(34301571020277-(-385476)))-923007)]or U<=-15093+(((714856-(-162572))+-1114387)+252052)then return nil,i[w(q(-56230-(-64368)),297250+28495072351052)]..F end local K=t(function()return core[i[w(q((-511924+2335232282)%9809715),32578518404569-(-1001823))]](V,691131+-691131,-335490-(333208-(200720+468042)))end)if not Q(K)then return nil,i[w(q(491953-483828),-1014848+787983159094)]..F end local L=t(function()return core[i[w(q(-222296-(-230496)),-578868+(-47113+(24153175106645-(-1014080+1573466))))]](V)end)if type(L)~=i[w(q(869055+-860843),21658407277529-848316496%(1324122320%11943479))]or L==i[w(q(283028+((2529614954%9995585+(-1140901-(-692028)))-557970)),(12530305174003-((231978-972474)-(333700+(-567206+-626332))))-(-693341+44317))]then return nil,i[w(q((289749094641%2246209733)%14051828),404625+33730641333397)]..F end local c,d=D[i[w(q(196821754%10358609),5717415649393-329768)]](L)if not c then return nil,d or(i[w(q((157839+46793987)%9388722),-246098+30988196914762)]..F)end if type(c[i[w(q(-258355+266472),-804584+(131544+20296447614105))]])~=i[w(q((-460177+-438543)+906930),27293929108893-(-480893))]or c[i[w(q(761197290%3323970),16032265461024-865222)]]==i[w(q(411131+((-59446-68209)-275342)),((1023414-391999)+21117455690285)-(-696501))]then c[i[w(q(-1030730-(-1038935)),((14397281198478-1037827236%(((873652005524%15063200050)%((-848453+(197565+-202247))+2152035725))%(-322645+21836299)))-(1670515483%(-1010757+(504567508954%4505079989)%20209746)-(-87149)))-(-966808))]]=F:gsub(i[w(q(-941019-(-949234)),8130117491801-(-177655))],i[w(q(-1039179+1047313),12698576698127-(-912781))])end W=c X[i[w(q(793608+(-899642+114186)),15616418938426-182099)]](F)return c end function X.save_path(F,V,U)U=U or{}local K,L=D[i[w(q(3142231168%14892052),(-375971-310581)+2786521369371)]](F)if not K then return false,L or i[w(q(750642+(-733119-9303)),-1037261+6050294238594)]end if type(V)~=i[w(q(1411398506%15509784),8213609628647-(-955055))]or V==i[w(q(817541+(((326226-798425)+195893)+(1135120523%9866619+-992439))),30163477576277-(-288147))]then V=((K[i[w(q(2491678782%14238118),404890+425883628382)]]or i[w(q((-90307-4055)+102587),(36950-(-208020))+(-775291+(16481560596550-(-603566))))]))..i[w(q(166146-157923),17289329880699-(215311-(-400090)))]end if not V:match(i[w(q(1508319028%11602391),26788847642980-(-742722))])then V=V..i[w(q(680524057%(-72364+13159208)),7065605797586-799461)]end V=V:gsub(i[w(q(-27183-(-35385)),4183294064566-619017)],i[w(q(955875+-947695),10077978179433-(((4537874989%216678818)%1094214-(-146391))+-325669))])local c,t=D[i[w(q(247419-239213),-1002140+7986297116130)]](K)if not c then return false,t or i[w(q(-382986+391143),594282+27595113713435)]end X[i[w(q(3657548230%14570483-348825),21310096863654-(-139609))]]()local Q=l(V)local d=(require(i[w(q((-495397-(-864977))+-361436),681701+22183079660534)]))[i[w(q(777039-768855),((584550+361548)+711660136604)-(-106047))]](Q,c)if not d then return false,i[w(q((-1271145-(358544-979679))+(767984-109780)),17660885014386-(-977756))]..V end if U[i[w(q(-429317+437498),3992528436404-621352)]]~=true then W=K X[i[w(q(138452591%3461111),59621624599836%7452703195603)]](V)X[i[w(q(-903756-(-623039-288883)),21704814328869-737705)]]()end return true,V end function X.last_loaded()return W end function X.remember(D)if type(D)==i[w(q(1996789943%13135586+(((-175065-(-393215))+1182218449%6460183)-395817)),-750189+33158608998412)]then W=D end end local function g(F)if type(F)~=i[w(q(-803305+811532),971611+29799389545604)]or type(F[i[w(q(1936002133%13633760),11452650322050-1386710875%8014451)]])~=i[w(q(1861526718%(4255675494%17176005)),5506689904770-((571705199-(-916146))-(-631883))%5021674)]then return false end local V=F[i[w(q(42632730%343746),4775158504152-1024750)]]or i[w(q(1112865527%13738980),267646+(-574581+34277366125358))]local U=V..i[w(q(1579440705%6193853),(2253771142942-(-662529))-(-984509))]local K=l(U)local L=t(function()return core[i[w(q(626273640%4505507),356914+5266144331409)]](K)end)if type(L)==i[w(q(787078+(-1397953-(-619049))),622644+3900112799003)]and L>-779475+779475 then return false end local W,c=D[i[w(q(-980321+988508),927675+25656142115668)]](F[i[w(q((-1000650+1761548)+-752740),11132112825557-(-895618))]])if not W or type(W)~=i[w(q(820862712%(5139523168%22607896)),20214372449167-(-1028828))]then return false end local Q,d=D[i[w(q(853785+(166275-1011897)),23849453626238-(323820+-889569))]](W)if not Q then(require(i[w(q(970754+-962581),32664020187181-(-490987))]))[i[w(q(333611392%1863705),1387819293351-333728)]](i[w(q((-73270+243145651)%1736173),29080076500066-361188)]..(U..(i[w(q(392092+-383868),(65647-910378)+29668163622596)]..tostring(d))))return false end if type(Q[i[w(q(807161-798969),893554+13890874290826)]])~=i[w(q((((-429536-(-663502))-(-520295))+-1073642)+327572),(((368720+-1659138)-(-389396))+1861272)+31573504751101)]or Q[i[w(q(370731898%2942252),(415897-(-42928))+27688826961325)]]==i[w(q(411245469%7759195),562384+5047322172410)]then Q[i[w(q(1830664077%8321163),28106428650717-941359)]]=V end local j=X[i[w(q(-387838+396046),28739208361025-(622517848%(785857+6702952)+(-2359595-(-367811))))]](Q,U,{[i[w(q(410620549%12076835),(25548365769016-1036364)-987449)]]=true})return j==true end function X.seed_one(D)local F=g(D)if F then X[i[w(q(-268567+276753),443694944%8861455+13118416419489)]]()end return F==true end function X.prepare()X[i[w(q(22038+-13834),(25347544113693-956293)-(-271919))]]()X[i[w(q(699089+-690880),-655015+19599360190258)]]()return U end return X end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Path profiles — save / load / play PathTool JSON from scripts_data
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- Files live in scripts_data/mfz_profiles/*.json (do not prefix scripts_data/).
+-- ============================================================================
+
+local path_format = require("path_format")
+
+local FOLDER = "mfz_profiles"
+local SELECTED_FILE = "mfz_profiles/_selected.txt"
+
+local path_profiles = {}
+
+local files = {}
+local view = {}
+local use_view = false
+local last_loaded = nil
+local REGION_KEYS = { "ek", "kalimdor", "outland", "custom" }
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function looks_like_json(chunk)
+    if type(chunk) ~= "string" or chunk == "" then
+        return false
+    end
+    local i = 1
+    while i <= #chunk do
+        local c = chunk:sub(i, i)
+        if c ~= " " and c ~= "\t" and c ~= "\n" and c ~= "\r" then
+            return c == "{" or c == "["
+        end
+        i = i + 1
+    end
+    return false
+end
+
+local function join(name)
+    return FOLDER .. "/" .. name
+end
+
+function path_profiles.folder()
+    return FOLDER
+end
+
+function path_profiles.ensure_folder()
+    pcall(function()
+        core.create_data_folder(FOLDER)
+    end)
+end
+
+local function is_json_name(name)
+    if type(name) ~= "string" or name == "" then
+        return false
+    end
+    if name:sub(1, 1) == "_" then
+        return false
+    end
+    return name:match("%.json$") ~= nil
+end
+
+function path_profiles.refresh()
+    files = {}
+    local names = safe(function()
+        return core.read_dir(FOLDER)
+    end)
+    if type(names) ~= "table" then
+        return files
+    end
+    for i = 1, #names do
+        local name = names[i]
+        if is_json_name(name) then
+            files[#files + 1] = name
+        end
+    end
+    table.sort(files)
+    return files
+end
+
+function path_profiles.region_of(filename)
+    if type(filename) ~= "string" or filename == "" then
+        return "custom"
+    end
+    local id = filename:gsub("%.json$", "")
+    -- path_catalog is gone (2.9.0): it indexed routes that were never
+    -- shipped. Every profile on disk is a custom one now.
+    return "custom"
+end
+
+function path_profiles.apply_region(region_index)
+    local key = REGION_KEYS[region_index] or "ek"
+    view = {}
+    use_view = true
+    for i = 1, #files do
+        if path_profiles.region_of(files[i]) == key then
+            view[#view + 1] = files[i]
+        end
+    end
+    return view
+end
+
+local function listed()
+    if use_view then
+        return view
+    end
+    return files
+end
+
+function path_profiles.list()
+    return listed()
+end
+
+function path_profiles.count()
+    return #listed()
+end
+
+function path_profiles.labels()
+    local src = listed()
+    local labels = {}
+    for i = 1, #src do
+        local name = src[i]
+        labels[i] = name:gsub("%.json$", "")
+    end
+    return labels
+end
+
+function path_profiles.file_at(index)
+    if type(index) ~= "number" or index < 1 then
+        return nil
+    end
+    return listed()[index]
+end
+
+function path_profiles.index_of(filename)
+    if type(filename) ~= "string" then
+        return 1
+    end
+    local src = listed()
+    for i = 1, #src do
+        if src[i] == filename then
+            return i
+        end
+    end
+    return 1
+end
+
+function path_profiles.read_selected_name()
+    local size = safe(function()
+        return core.get_data_file_size(SELECTED_FILE)
+    end)
+    if type(size) ~= "number" or size <= 0 then
+        return nil
+    end
+    local text = safe(function()
+        return core.read_data_file(SELECTED_FILE)
+    end)
+    if type(text) ~= "string" then
+        return nil
+    end
+    text = text:gsub("%s+$", ""):gsub("^%s+", "")
+    if text == "" then
+        return nil
+    end
+    return text
+end
+
+function path_profiles.set_selected(filename)
+    if type(filename) ~= "string" or filename == "" then
+        return
+    end
+    path_profiles.ensure_folder()
+    -- 0.1.33 (audit API-02): datafile.replace checks the create, skips the append after a refused create, checks the size
+    require("datafile").replace(SELECTED_FILE, filename)
+end
+
+function path_profiles.load_file(filename)
+    if type(filename) ~= "string" or filename == "" then
+        return nil, "no profile selected"
+    end
+    local rel = join(filename)
+    local size = safe(function()
+        return core.get_data_file_size(rel)
+    end)
+    if type(size) ~= "number" or size <= 0 then
+        return nil, "profile missing: " .. filename
+    end
+    local header = safe(function()
+        return core.read_data_file_partial(rel, 0, 64)
+    end)
+    if not looks_like_json(header) then
+        return nil, "profile is not JSON: " .. filename
+    end
+    local raw = safe(function()
+        return core.read_data_file(rel)
+    end)
+    if type(raw) ~= "string" or raw == "" then
+        return nil, "failed to read " .. filename
+    end
+    local path, err = path_format.normalize(raw)
+    if not path then
+        return nil, err or ("bad path: " .. filename)
+    end
+    if type(path.id) ~= "string" or path.id == "" then
+        path.id = filename:gsub("%.json$", "")
+    end
+    last_loaded = path
+    path_profiles.set_selected(filename)
+    return path
+end
+
+function path_profiles.save_path(path, filename, opts)
+    opts = opts or {}
+    local normalized, err = path_format.normalize(path)
+    if not normalized then
+        return false, err or "cannot save path"
+    end
+    if type(filename) ~= "string" or filename == "" then
+        filename = (normalized.id or "path") .. ".json"
+    end
+    if not filename:match("%.json$") then
+        filename = filename .. ".json"
+    end
+    filename = filename:gsub("[^%w%._%-]", "_")
+    local json, enc_err = path_format.encode_json(normalized)
+    if not json then
+        return false, enc_err or "json encode failed"
+    end
+    path_profiles.ensure_folder()
+    local rel = join(filename)
+    -- 0.1.33 (audit API-02): datafile.replace checks the create, skips the append after a refused create, checks the size
+    local ok = require("datafile").replace(rel, json)
+    if not ok then
+        return false, "write failed: " .. filename
+    end
+    if opts.quiet ~= true then
+        last_loaded = normalized
+        path_profiles.set_selected(filename)
+        path_profiles.refresh()
+    end
+    return true, filename
+end
+
+function path_profiles.last_loaded()
+    return last_loaded
+end
+
+function path_profiles.remember(path)
+    if type(path) == "table" then
+        last_loaded = path
+    end
+end
+
+local function seed_entry(entry)
+    if type(entry) ~= "table" or type(entry.module) ~= "string" then
+        return false
+    end
+    local id = entry.id or "path"
+    local filename = id .. ".json"
+    local rel = join(filename)
+    local size = safe(function()
+        return core.get_data_file_size(rel)
+    end)
+    if type(size) == "number" and size > 0 then
+        return false
+    end
+    local raw, err = path_format.take_module(entry.module)
+    if not raw or type(raw) ~= "table" then
+        return false
+    end
+    local path, err = path_format.normalize(raw)
+    if not path then
+        require("actlog").console_warn("[Master Farmer - Polestar Questing] Profile seed skip " .. filename .. ": " .. tostring(err))
+        return false
+    end
+    if type(path.id) ~= "string" or path.id == "" then
+        path.id = id
+    end
+    local saved = path_profiles.save_path(path, filename, { quiet = true })
+    return saved == true
+end
+
+function path_profiles.seed_one(entry)
+    local wrote = seed_entry(entry)
+    if wrote then
+        path_profiles.refresh()
+    end
+    return wrote == true
+end
+
+
+function path_profiles.prepare()
+    path_profiles.ensure_folder()
+    path_profiles.refresh()
+    return files
+end
+
+return path_profiles

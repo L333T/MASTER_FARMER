@@ -1,1 +1,334 @@
-return(function(...)local R={"(\'N:U=e^]";"75de=";"76Q==";"7N+PaiT==";"(X.","7iST05mCn";"71hmTJV==";"70iY=","(UJ";"7RHKC";"(pCt0";"(a>Ie6)(l2+ud";"(p-]bT!cK";"7FQw5VnoN";"7LSfS/aHFUne=","(uMKJ1";"7LE+hwXTf1iQf";"()bD&2.q$","(%+8MJ_6L(O<ho+ajW8\"O","(E/!@N!o<";"(uD2+/o&#";"(E[/\\*YmNu^/=uq6VBn","(,]4g[e]P","(?D4,+","7ShB9cYHTUT==","77oMXAJPv","7wT==";"7bhAZ+neP","(d8LO3)OUp","7s69c7u2p","(u(";"7IEp=";"7Qp+tHR76";"7COQCcvs=","(Rba;XQ2M";"7LxDr2Q==","(\"JmWM_PK9","7m7zOUpf+GiYNggvTHtdICQ==","(Hme94Yb)";"7LnyiitB81CQ=","(=/@68OKC7%QnJ+","7tw21xQ==";"(pSWi\"ZJm";"7LQJk","7r2OciE66S9T=";"7UMC=","(Zm","7ZTveF7p2";"(\'t3u.BI:[";"(*S%]S((pOXEp9NB4bo","(\\i&S&","7/NLkQAE=";"7v7hVxF5=","(","(>m","7SMLr";"(S+","(h>)O";"(?3>K)p1","(.?6DRE$MI","(sf","((.Q?","(g)TNa]])41";"7/NMSKqgJFxo=","7odZoosEDku5O/QXz5FHDAFFNmwhSWfApQE==","(^gZeYPnd";"(M1%c)0A1Zc*Cj;";"(bnF#";"(.H","7rE==","7pO+L1UV=";"7xagsXwLw","7Z/OLprThfV45z8tsXV==";"(652N$odkJF&6\\hk:L+","(N#F[\\\\H","7EWmvWWoNpV==","78McXLw5B","(O+","7xqSCGd/3";"7bV==";"76T==","7F/Ew3e8p";"(U>.dYBZ/\\r";"7BV==","7JK6xDE==";"7UV==","7u7jtMvTN0TjlYtVZ5c9U";"(c^Vo.Cjp","(j)+m:W5o@$e-A\\r";"7uT==","7YM11eT==";"(K5in\\F\"/","7WLE=","7tIy/atXs/o02";"7kvuD","(KGFSA-](C?\'>m:6","(V#ThY;=a\'";"(Kq\\S)Q=:8eG]L;A:5Y","7ZTOO3jYBOPVW","(1*";"(T5A?WL&X","71XNf","((rM::YBBi&2i","7zE==";"76owd";"(b\"","(]>","7bxklPsPKghO7";"(Cfg.js3r5";"7jTJq1E==","7vE==";"7pERTET==";"7auwuvvVZ";"(J-.20)>Pi*p7G;","7UnEKyQ==","(-\"4Qafru5\"5[>/(","(=/@<-?e8q","7WT==";"(^u9\'A9bPn($q";"7QT==","7Jfr=","7iecEAE==","($m","7+nYIA3zE";"7rT==";"736hxqiu+TTC=";"7IT==";"(Y%_mJrgS0Y2`","(#\"","7c0hI3l8M";"(s737T_C>__8W";"(VL\';8aV,\\\\","($sJ","(Q/NrH","7IcOTaHk=","(,V\\G";"76Myk","7EiuYjYfpoeEE","7IhNr","(0B7C[5G)";"78sR4S0fF";"72E==","7zt1B1i5=","7JK8LoeV=";"7W8WsHjMz";"7kV==","(Zq";"7ET==","77fvp8gPLUHogmWBz+ec2";"(+RF","7jE==";"7IcnTkU/hsz5=";"71JVYHhVF";"(<H<mMH:"}local function Z(B)return R[B+1645093887%10281787]end for B,G in ipairs({{51410+-51409,-935069-(-935223)},{(-664060+((870090428-(-279639))-(-808977)))%(1293469606%15494329);-177320+177400};{449145+-449064,-1004782+1004936}})do while G[1099450466%6355205]<G[87637934%14606322]do R[G[(1640437-859771)+(-763448-17217)]],R[G[366045-366043]],G[-875207+875208],G[445813-445811]=R[G[-344069+344071]],R[G[938494-938493]],G[-576452+576453]+(606088-606087),G[2092420693%11887361+-245155]-(825855+-825854)end end do local B={x=2734076030%10849508,m=-178612+(-830350-(-1008972));R=3923695708%16555678;W=(519578432-(-707839))%3770190,Z=(1401887-200969)%400300;p=511998-511954,K=-622829+622891,["2"]=483479-(((-706372+1680999)-501200)-(-10023));["0"]=-768304-(-768338),s=944963708%5135672,i=3999857178%(4199107492%20402893-641978);B=1499603900%16300042;Y=475940+(39351-1544070191%10572294);["7"]=-302994-(-303003),D=642495-642437,y=-457320+457345;e=-177839+177867,S=-174616-(-174655);r=286214+-286162,g=672691155%3737173,I=(418311+-1325059)+906785,E=-879926-(-879926),q=989217145%5888197,u=627638+-627600;U=-666069+666074,c=2119879703%((12621052-(749509+-213865))-(73881100%4546672-632982));H=(-516936-(-107303))-(-409675);V=-593471+593519;T=-946839-(-946871),["3"]=284318-284307,w=-950433-(-950490),l=2303163749%(1551280871%20567533-(-840800));j=(856145-451738)+-404381,a=539988334%8852267,N=377086067%3969327,G=-132809-(446737+-579602),v=(3302537680-(-485926))%15580300,["9"]=88636+-88615;["1"]=956125533%9561255;A=825476401%11464950;n=973879-973833,k=37540-37532,M=-887466+887520;b=761466-761463,["4"]=95453243%926730;C=166834-166794,P=(931123-232270)+-698812,Q=-447421-(-447437),X=8181980%371908,F=872904+-872877;o=482152316%2634712;L=1732978727%9846470,d=849885-849850,O=1358429360%9368478,t=-119815+119858,f=296585-(-257189-((-543400+(-399894+1502596))+-1113053)),J=-263102+263121;["+"]=271508-271463;["5"]=759480+-759468;["/"]=685834+-685773,z=1202936431%8910640;h=2574599060%14068847;["8"]=-792378+792433,["6"]=199823+((-991251+670268)-(-121223))}local G=string.char local J=string.len local z=table.insert local O=R local M={V=-407796+407801,R=42079520%((818328-910247)+14118403),[">"]=534936649%12440387;f=1055339076%7484674,c=601849+-601845;E=-34199-(-34251),["."]=(1332913586-(-178283))%14484249+(-179986+-360952);["\\"]=619834676%(747739329%19475975),s=601759+-601701;j=1719482141%(4533741238%((-44941+4385948629)%38897930));L=741150546%(6415168-842608);["!"]=793946-793908,[":"]=700189+(-547617-152551),G=1755357891%11860526,["&"]=-951930+952010,t=985044-985041;D=280886678%11703611,U=1308246944%(1153160312%14280519)-(-157195+((-376627-(-110465))-(-977664))),["8"]=149851158%(3577082151%(7072642775%31221090));["#"]=-833707+(758276+75476),["/"]=-915371+915426,Q=256219135%6742608;["9"]=304459380%13839059,k=1254117403%10032939,p=-227647+2100321968%(11977826-625965);n=77295-(-185995+263237),O=989696+-989659,h=479325+-479278,P=163859427%728264;["\'"]=81849-(225688+-143918),_=638286-638286;b=319293-(306879935-286771)%(1060763905%(9520697-994217));["*"]=-1039396-(-1039422),["-"]=153075-153010,[";"]=549515+-549490;d=-108145+108202,r=(-146067+485632)+-339559;J=(197717319195%1719328239)%11129220,["]"]=4298-4283,["="]=994201338%4539732,A=563618-563535;["<"]=(682141-79666)+-602431,["1"]=362785-362731;F=-365455+365503;q=(-175707-(-255523))+-79732;W=-272462+(-112855-(-385380)),["+"]=((-407710+652423)+41432655)%4630813,["$"]=-428809-(-428880),B=691292+-691242,e=845213-845191,S=((915867+(-2110249-(377743+-613747)))+1040007)-81565;a=(-295879-272147)-(-568101),["^"]=297636-297620;["`"]=670103-670086,["2"]=796703+-796664,u=595636835%2556381;T=-1028144+1028154,["6"]=1040654682%4407978-371818;C=1842926727%7776062;I=263636126%1730091+-662233;["0"]=-210923+210964;["5"]=-21321-(-21391),o=2416608572%14735418,[")"]=714269-714262,["4"]=1043429+-1043353;["("]=((-340426+607346681%(3026161-(-995442)))-(-932525))+-676698,["@"]=-939115+939155,["\""]=-6467-(-6548);K=334896-((273549+-1310085)+1371398),H=54398-54387;m=149418+-149416,N=937237473%6125735;["3"]=-1003864+(865830-(-138112));M=3015970582%15309495;["?"]=1373465480%6667308,["7"]=422375-422351,Z=(715280209%4766392+-398809)+77435,l=-109814+109888,["%"]=(423470+608529155)%10874154,X=718183-718110;[","]=-545833+545882,Y=(16391453677%(201708108-(-735492)))%4665849;["["]=679264-679218,i=(656704+(383073387%(1504957549%11049991)+-2490380))+863182;g=9486097%9486085}local C=string.sub local s=math.floor local w=type local P=table.concat for a=179350+-179349,#O,(847212+472487512)%9281073 do local E=O[a]if w(E)=="string"then local w=C(E,-271860+(-282076+553937),277354+(654509+-931862))if w=="7"then E=C(E,1322068610%((-81452+502737)+955633555%16951957))local M=J(E)local w={}local A=-788825+284844906%1721552 local o=-363171+(207523-(-155648))local u=-993626-(-993626)while A<=M do local J=C(E,A,A)local O=B[J]if O then o=o+O*((1031135-1031071)^(((-138713+138716)-u)))u=u+(-788925-(-788926))if u==((752921+-1360786)-(-231949))-(-375920)then u=(-1002337+(-245220+2286206))-1038649 local B=s(o/(318900+(869306+-1122670)))local J=s((o%(-712572+778108))/(2885165531%(1111065039%14844136)))local O=o%(2278746718%10218594)z(w,G(B,J,O))o=1313659620%6950580 end elseif J=="="then z(w,G(s(o/(2204641457%8783171))))if A>=M or C(E,A+(517705+-517704),A+(-149559-(-776020+(-15383+(819376-177533)))))~="="then z(w,G(s((o%(3269417326%(13571727-(-642846))))/((-1139247-(-215573+-399248))-(-524682)))))end break end A=A+(-66653+252234689)%7204801 end O[a]=P(w)elseif w=="("then E=C(E,1781770772%15228810)local B=J(E)local w={}local A=576354151%6403935 while A<=B do local J=(B-A)+((-378375+(-569294+1830960))-(-382464+1265754))local O=J>=431267-431262 and-623124+623129 or J local P=-952038+952038 local a=O>707397-707396 for B=428428+-428428,314934310%2837246,973157832%9094933 do local G if B<O then local J=C(E,A+B,A+B)G=M[J]if not G then a=false break end else G=426790060%(355173+8008154)+-260299 end P=P*(684435205%5703626)+G end if a then local B=s(P/(-384115+17161331))%(-338396-(-338652))local J=s(P/(840861520%11677722))%((-299421+(36084+313593425)%10102268)+-159524)local M=s(P/((714593+-741722)+(9174013430%(192670+71512807))%278473))%(229622-229366)local C=P%(59859+-59603)if O==276476-276471 then z(w,G(B,J,M,C))elseif O==492707+-492703 then z(w,G(B,J,M))elseif O==909852-909849 then z(w,G(B,J))elseif O==1663308272%6844890 then z(w,G(B))end end A=A+O end O[a]=P(w)end end end end local f,U do local B=math[Z((72081+-268577)+188668)]local G=((400729-533075)+-349190)+481536 local J=string[Z((65103446-407856)%3783037+-391911)]local z={}local O=112416050%(1065555448%16901187)local M=table[Z(-452643-(-410257-(1005570+-971058)))]local C={}local s=math[Z((-78074+1122674)+-1052444)]for B=-206143+206144,757139268%8803942,1452669269%10450856+(-146547+146263)do C[B]=B end repeat local B=s(561000+-560999,#C)local G=M(C,B)z[G]=J(G-(983611-983610))until#C==2561795736%(14831661-108697)local w={}local function P()if#w==21267+-21267 then G=((G*((1519918072-(85118263-262704)%12115264)%16520318)+(6346378325493-383314)))%((142900-1008108)+35184372954040)repeat O=(O*(-984290+(1635580-651180)))%(-25621+25878)until O~=310034+-310033 local J=O%(-1036529-(-1036561))local z=1198682813%(295171413%25860808)-((O-J))/(-277805-(-277837))local M=(B(G/(-87377-(-87379))^z)%(((-736598+424501)+1151773)+4294127620))/((185574850224%914200279)%5460204)^J local C=B((M%(608250133%6540324))*(1080878887296%4306335680))+B(M)local s=C%(-379473+(-51484-(-496493)))local P=((C-s))/(154505-88969)w={s%(3429910274%15176593);((s-s%(-141053-(36152+-177461))))/(-965845-(121396+-1087497)),P%(-197373-(-128077+-69552));((P-P%(3006+(13531-16281))))/(1393535066%12117694)}end local J=#w local z=w[J]w[J]=nil return z end local a={}f=setmetatable({},{[Z(-142827-(-134903))]=a;[Z(794956-802802)]=nil})function U(B,J)local M=a if(M[J])then return J else w={}local C=z G=J%(35184372049753-(-39079))O=J%(-925190-(-925445))+243546528%1996283 local s=#B M[J]=Z(2276+-10109)local a=712551-712352 local E=Z(-164096+156263)for G=1409443071%10063237-589890,s,-265490+265491 do a=(((string[Z(-423367-((36983-1045168)+592725))](B,G)+P())+a))%(921274-921018)E=E..C[a+(255331+-255330)]end M[J]=E end return J end end local B=require(f[U(Z(732564+-740456),8971277032850-(-91321))])local G={}G[f[U(Z(-266959-(-259107)),(184535+11026276201323)-(769767+-1311914))]]=f[U(Z(676270-(1567725-(1462779-579148))),(-1047298+10313480734344)-(-341001))]local J=912853110%6761873 local z=866169544%15748536 local O={[f[U(Z(159801-167680),14178465683432-925999)]]=true;[f[U(Z(-1037677-(-1029806)),36914966301020%(5273568163696-102059))]]=true,[f[U(Z(205171-213022),(24385656670825-(-531307))-362528)]]=true,[f[U(Z((-57589-((-1117687-517339)-(-624628)))-960741),7731586484069-2097205114%9663049)]]=true;[f[U(Z(-127202-(334748-454125)),(16118348494103-(363972596451%1946438958-((-71512+(3619210582-616421))%15265937+-638759))%9579670)-(-831207+157743))]]=true,[f[U(Z(-452356+444448),30904711895221-(-1021276))]]=true;[f[U(Z(-499389-(715396768%2930468+-854089)),503188+5834382648262)]]=true,[f[U(Z(-874568-(-866733)),31291814958249-(-637675))]]=true;[f[U(Z(549719+((-538529-2662)+(733704+-750095))),(816348-331084)+6204248027816)]]=true}local M,C=string[f[U(Z(-77065-(376635+(505331-951102))),(31773005871683-(-228014))-1044411)]],string[f[U(Z(((-1795240-(-757782))+1307338)+(376544929%(13128809-153369)+-534953)),11224508085545-441476)]]local function s(B,G)if type(B)~=f[U(Z(181760+-189627),737725+15215007620067)]or#B==717699-717699 or#B>-227146+(-421473-(-648628))or M(B,f[U(Z(24530-32450),33633130376709-(10364689535%2592909868)%11754341)])then return false end return G==nil or tonumber(B)<=G end local function w(B,G)if B==f[U(Z(-107027+99194),995964+18221153094979)]then return G and true or false end local J=-749572+749573 while true do local G=M(B,f[U(Z(-838488-(-830671)),(34466375159073-653680)-(-86002+-493604))],J,true)local z=C(B,J,((G or#B+((1234727-(475786+(12217067206%239865893)%1976954))+-382186)))-(761200996%7841438+-581509))local O,s=z:match(f[U(Z(424357+-432309),-1024475+31470923039297)])if not O or#O>433343-433334 then return false end if s~=f[U(Z(116518+(318714+-443062)),88531541215794%1735912606907-(-207908+785706))]and s~=f[U(Z(-986808+978845),-218072+5724588064648)]then for B in((s..f[U(Z(-491588-(-483770)),(22879285027655-225181)-949329)])):gmatch(f[U(Z(712895+-720737),14332130302173-43182)])do if not B:match(f[U(Z(-711018-(-703108)),417350+26936905095794)])or#B>147056702%1861477 then return false end end end if not G then return true end J=G+(290907-290906)end end local P={[f[U(Z(-926151-(-368741-549578)),619683+28815515211876)]]=function(B)return#B==516445+-516444 and(B[1015087494%9486799]~=f[U(Z(59903+-67736),1620023549016-220671)]and#B[-593150-(-593151)]<=-226458+226474)end,[f[U(Z(-213334-(-205418)),32019802806064-((2841456263%(15357309-936280)+43745)+(-1371674-74570)))]]=function(B)return((#B==-9385-(-9393)or(#B==403126997%1665814 and((B[-38392+38401]==f[U(Z((-479086-39312)+510463),(-619776+(599510+(326005-623068)))+6792328091387)]or B[-810940-(-810949)]==f[U(Z(-288550-(-933819-(679893+-1333055))),(-110537+(9615943621051-356870))-1287350872%14456682)])))))and(s(B[-568819+568820],1508954749%7360750)and(s(B[2201727530%8737014],391947679%(22949385%1778036))and(s(B[(-578268+-193659)+771930])and(s(B[947918024%6770843])and(s(B[40819+-40814],826139-825139)and(s(B[-796753-(-796759)],1048278885%12332681)and(((B[-190518+190525]==f[U(Z(-448123-(-440182)),(433146+-336498)+23675928448862)]or B[216534-216527]==f[U(Z(507926-(-684228+1199994)),-237860+28421955559852)]))and s(B[1425606198%10882490],1053547507%4164219))))))))end,[f[U(Z(-93326-(-85432)),((-439759-(-108644+(-1285280-(-1037309))))+17417870661056)-(-998098))]]=function(B)return#B==-497698-(-437047+-60653)and(B[-465168-(-465169)]~=f[U(Z(-808343+800510),33098907556757-(-727106-272234))]and(#B[952337886%8281199]<=(246952+-790966)-(-544062)and(s(B[-85557+(213876+-128317)])and tonumber(B[1909736987%13739115])>=(193036127-(-950198))%(1697908-(-410639)))))end;[f[U(Z((1992224787-90080)%10822335+-832951),-315010+32998743065218)]]=function(B)return#B==(-489217+-146643)-(-635862)and(((B[182578881%1659808]==f[U(Z(197810-205740),14442188518412-(-390967))]or B[808697-808696]==f[U(Z(937009-(712450+232419)),(520118-965656)+16346709509923)]))and w(B[(206010+(((-1722758-(-1090820-(-91730)))+957779)+-816243))+376124],B[-970521+876647626%12162182]==f[U(Z(893550-901487),1951811638630-399196)]))end,[f[U(Z(447734+-455629),(-1059281-(-58885))+11400709307829)]]=function(B)return#B==717058212%4877947 and(s(B[605485+-605484])and(B[963223219%11605099]~=f[U(Z(-533523-(-525690)),965099+35173247143157)]and O[B[689559+-689556]]==true))end}local function a(B)return type(B)==f[U(Z(-274235+266349),363471+25769840552242)]and not M(B,f[U(Z(999098+((-1640245-(-594207))-(-39027))),230487+17526840268848%5842281841622)])end function G.decode(B)if type(B)~=f[U(Z(-664270-(-656369)),-715042+10771096849730)]or#B>J or#B<1163124203%5815621 then return nil end if not a((B:gsub(f[U(Z(-136655-(-128694)),6582551708366-416403)],f[U(Z(-467970-(-460137)),-173478+(23736269696553-(-954167+1406034)))])))then return nil end local G=C(B,216166-216165,(138431339963%804850343)%9661823)if C(B,-747685+747687,-1029954+1029956)~=f[U(Z(-431963+424029),6967744013563-794696)]then return nil end local z=P[G]if not z then return nil end local O={}for B in((C(B,1015851123%8833488)..f[U(Z(423423+-431305),(755527+807688098209)-(-999481))])):gmatch(f[U(Z(690329-698152),847440+15551358913477)])do O[#O+(710656+-710655)]=B end if not z(O)then return nil end return G,O end local E=nil local function A(B)if type(B)~=f[U(Z(453329188%2324135-(695404-564601)),((741792+-2037094)-(-663338))+(33561284421318-(-1006746+624939)))]then return f[U(Z(-631786+(208862+415091)),24806403946344-(-1046847))]end return(B:gsub(f[U(Z(29019-36878),-593329+(-1020551+(1134150546090-(-192753))))],f[U(Z((244524403098%(775744+1576813233))%10568374+(6693+-1027440)),4840654978252-688172)]))end function G.local_realm()if E then return E end local B=type(core)==f[U(Z((-1390537-(-1006205))-(-376498)),20696529076674-(-698638))]and core[f[U(Z(922996-930938),-367841+32882738332485)]]or nil if type(B)==f[U(Z(-748311+740405),81469+(34946904069101-286966))]then for G,J in ipairs({f[U(Z((717789+-478844)-246767),-916136+942611973143)],f[U(Z(171718-(-78123+257784)),20668554742308-(-215669-385353))]})do if type(B[J])==f[U(Z(401412+-409259),(542905-496690)+15279008437920)]then local G,z=pcall(B[J])local O=G and A(z)or f[U(Z(-95310-(-87477)),-926667+4462834717775)]if O~=f[U(Z(628218411%4617894-192660),15509740592913-596161)]then E=O return O end end end end return f[U(Z(837219+-845052),16947650558881-(-946765))]end function G.key(B,J)if type(B)~=f[U(Z(-420701+412853),-281068+1936217502749)]then return f[U(Z(-993137-(113119+-1098423)),-867731+16520008146261)]end local z,O=B:match(f[U(Z(-152887-(-145038)),12413858364967-756798422%(744207932%3410115+(58036+6706970)))])if not z then z,O=B:match(f[U(Z(133318+(319406+(-462667+2075))),203849+34319772711379)])end if z then B=z if J==nil or J==f[U(Z(804202-(100919+711116)),31955304193341-(-335152))]then J=O end end J=A(J)local M=G[f[U(Z(-104416-(-96596)),30303387046426-(279519+((-2170568-(-89382))-(-933019))))]]()if J==f[U(Z(159308+-167141),358612+1340829967236)]or(M~=f[U(Z(-944109+936276),-925709+20927335513332)]and J:lower()==M:lower())then J=M end if J==f[U(Z(-142756-(-134923)),-945803+(33961903810481-547969))]then return B end return B..(f[U(Z((-1207+381675915%3634042)-108221),10375437140109-249513)]..J)end local o={}local u=(-354142-(154507-(-484841-(-131078))))-(-862412)local function y()local B=package[f[U(Z(128741-(-321879+458531)),23836744254393-896715)]][f[U(Z((617039+-945929)-(-391282-(-70229))),9390871046079-(-309815))]]if type(B)~=f[U(Z((1076758-640671)-443974),5777816484708-670468)]then local G,J=pcall(require,f[U(Z(-385111+(-87805-(-465051))),14642660741130-(-212984))])B=G and J or nil end if type(B)==f[U(Z(683339-691237),1001799132%17257988+17258448687491)]and type(B[f[U(Z(-744010-(-1677439-(-941306))),269127+(1023465+((((674785+(-494197+(412353+-660815)))+-757978)+631678)+16486170722523)))]])==f[U(Z(703569+-711478),19260620459918-263881)]then local G,J=pcall(B[f[U(Z((95953-(-234616+-146479))-386191516%1988178),19037804905815-(1147010-406503))]])if G and type(J)==f[U(Z(156980-164853),(-718437-189647)+1143527417788)]then return J end end if type(core)==f[U(Z(931105-938958),(439734+-397726)+16868865709163)]and type(core[f[U(Z(779381+-787307),-650160+((-283514+(29143609626047-981761))-(-864358)))]])==f[U(Z(-989973+(-62483-(-1044541))),8421680172699-(-544601))]then local B,G=pcall(core[f[U(Z(210952+(232563-451471)),6112698220627-((1388381964%7841014+-686795)+281469))]])if B and type(G)==f[U(Z(-76328+68464),9090443614167-(-491281+207782))]then return G end end return 95432+-95432 end local function T(B,G)local J=o[B]if J then return J end if u>=z then local B,G=nil,math[f[U(Z(-830968+(-588953+1412002)),104325+(3277567769409-418437))]]for J,z in pairs(o)do if z[f[U(Z((345991+-585729)-(-231883)),415976+21178492391944)]]<G then B,G=J,z[f[U(Z(-465928-(((((-119330+-313648)+2807)+-380420)-659231)-(-1011735))),-949423+33266710400753)]]end end if B then o[B]=nil u=u-(-844401-(-844402))end end J={[f[U(Z(790884-3395876274%16807314),-316362+25057529971474)]]={},[f[U(Z(-642213+634351),-532696+17671769705158)]]={};[f[U(Z(342285-350155),3293460008198-204227)]]={},[f[U(Z((86075+-832670)+738704),28772816467865-(-48313))]]=G}o[B]=J u=u+(510412590%6376401+(-1311121-(-1010612)))return J end local function e(B,G,J)if J then B[f[U(Z((889560+-1732817)+1286709847%6211954),-345047+(15139721186212-(-396987)))]]={}end if G==f[U(Z((343206+(928894958%6230609-2229))-883027),30583183628319-(-538932))]then return end for G in((G..f[U(Z(-60395+52505),-986475+23771354483520)])):gmatch(f[U(Z(-981586-(-973628)),776888+25098605746204)])do local J,z=G:match(f[U(Z(275194-844723115%8983404),148754+28518419493536)])J=tonumber(J)if J then if z==f[U(Z(-473102-(-465184)),15547738244588-(-508796))]then B[f[U(Z(-472433-(-464537)),32509879912578-743069)]][J]=false elseif z==f[U(Z(68683-76638),(1011663+(12823718953668-(371844+-1202807)))-(-875110))]then B[f[U(Z(-449464-(-441564)),759107+30548386562307)]][J]=f[U(Z(-852769+844943),255392+2803229816038)]else local G={}for B,J in((z..f[U(Z(538180-546020),6159367222325-1041766)])):gmatch(f[U(Z((-291704-(-595243))+-311464),1259006652645-((-1719131-(-984039))+1456929))])do G[#G+(-260133-(-767535-(-1124086-(-616685))))]={tonumber(B);tonumber(J)}end B[f[U(Z(4131023340%17353522-892943),-146501+32553997872289)]][J]=G end end end end local function L(B,J,z,O)if J==f[U(Z(-1007476+342233086%2080692),13506319632807-(-670466))]then B[f[U(Z(764460-772274),22871675607890-(-236230))]]=z[1599474631%12303651]elseif J==f[U(Z(472507-480419),11456860708658-1682)]then B[f[U(Z(-921413+913516),-407769+7698424864291)]],B[f[U(Z(-767109-(-774946+15785)),326943+15938314858617)]],B[f[U(Z(836991-844863),33837444873880-(-213223))]],B[f[U(Z(((-64435+-28439)-236705)+321662),-109116+20547852880144)]]=tonumber(z[(55498-(-678423))-733920]),tonumber(z[753021+-753019]),tonumber(z[-781883-(-781886)]),tonumber(z[419907063%2936413])B[f[U(Z(1027098-1035058),186793+21367944671172)]],B[f[U(Z(-1022339+1014409),19812684352634-(-594981))]]=tonumber(z[1969802840%16552965])/(763405+(-481867-280538)),tonumber(z[991520+(-1326682-(-1110601-(-775433)))])/(919049+-918049)B[f[U(Z((-952083-40484)-(-984722)),(-435814+30326527500343)-167092)]]=z[470950+-470943]==f[U(Z(729409-737366),13158704804402-(-829234))]B[f[U(Z(909087+-916923),92254+37351954735409%2334497312969)]]=tonumber(z[170018-67844018%1990412])B[f[U(Z(773347+-781230),16400232150940-(-699985))]]=z[-638589+638598]==f[U(Z((994687+-1966478)+963870),-338963+31394804929934)]B[f[U(Z(-184253+176373),299893+1207015332955)]]=O elseif J==f[U(Z(423460+(455871+(70445+-957690))),28383354398131-170264)]then B[f[U(Z(576032+-583921),12434285130844-(-906897-(-983547)))]],B[f[U(Z(107607-115538),14361243528116-(-687979))]],B[f[U(Z((-191308-(-99192))+(-269928-(-354100))),4439189945723-(-44755))]]=z[-358368-(-358369)],tonumber(z[(245688482707%(1834159849-559405))%(303610879%9772836+8051895)-308331]),O elseif J==f[U(Z(980382+-988238),(520743-17594)+(30408216173960-(-641906-10950)))]then e(B,z[240664652%(442835-(-858055))],z[-513638+513639]==f[U(Z((-446122-(-503929))+-65758),(593725+34765088889823)-833319)])if z[732030571%6594870]==f[U(Z(374785+(-868925+486241)),24885968149410-(-367894))]then B[f[U(Z(747378+-755332),-767917+6399048386166)]]=true B[f[U(Z(-262809+254882),28498063318237-476207)]]=O end elseif J==f[U(Z(-118438+110598),(-257040-56697)+18651598702568)]then local J=tonumber(z[657711-657710])local M=B[f[U(Z(350333-358160),259077+19286407088688)]][J]if not M then M={}B[f[U(Z(((-721902-(-622028))-290611)-(-382647)),-141717+10159875657963)]][J]=M end local C=G[f[U(Z(-132684+124853),(3343266669122-174302)-(-65413))]](z[(276276+-933972)+(995508-337810)])M[C]=z[((907015-1039250)-654847)-(-787085)]local s=B[f[U(Z(61773337%1172655+-803224),375713+8239663847532)]][J]if not s then s={}B[f[U(Z(364829+-372704),17068684584960-561411)]][J]=s end s[C]=O end end function G.on_addon(B,J)if type(B)~=f[U(Z(258335+-266151),999676+((-785940-(-426468))+3460278825955))]or B[(-737067+247710)-(-1383320-(-893962))]~=G[f[U(Z(-215413+207454),(33394332184388-484391)-902144)]]then return false end local z=B[(697879980-915186)%3083915]if type(z)~=f[U(Z(-786072+778144),-638392+19132578776506)]or z==f[U(Z(907829-915662),10766203408775-(-544156))]then return false end local O,M=G[f[U(Z((-636846-(-359773))+269212),(512673942%12491023+-1218514)+((-99416+2535558087118)-(-33109)))]](B[-43297+(-680672+(147623+576348))])if not O then return false end local C=G[f[U(Z(-145036-(-137131)),(-735560+-303515)+(-737998+7483447129592))]](z)if C==f[U(Z(-572174+564341),2496544469744-(-1019655))]then return false end J=type(J)==f[U(Z((-688122-(-221939))-(-458317)),267024+(1011798+((510021+33186235489608)-(-470698))))]and J or y()local s=T(C,J)s[f[U(Z(-189772+181887),-399507+26237284111861)]]=J L(s,O,M,J)return true end function G.get(B)if type(B)~=f[U(Z(-175248+(-702308-(-869735))),289527+26701390241407)]then return nil end return o[G[f[U(Z(-256889+248987),32995756416494-80489)]](B)]end function G.result(J,z,O,M,C)local s=G[f[U(Z(359729+-367572),(385406-((132663+-256883)+231458))+25992279747095)]](J)if not s or type(z)~=f[U(Z(-1039548+(1620772-589177)),(30522739708300-(874199486%5073875-(1122356-320912)))-(-576677))]or type(O)~=f[U(Z(49705986%1025863+((-637792+1196974)+((-648018+1010656)+(293052+-1687383)))),(-925102+5133851903001)-(-916569))]then return nil end local w=s[f[U(Z(-201900-(-194050)),5750937060452-(-59180))]][z]if not w then return nil end O=G[f[U(Z((-683581+760537)+-84785),14512189904712-295010)]](O)local P=w[O]if P==nil then return nil end if type(M)==f[U(Z(440566+-448447),27717536168046-873749)]then local G=type(C)==f[U(Z(657227+-665191),(((316401+-193268)+234468)+(-1522604-(-767092)))+20712053331671)]and C or B[f[U(Z(-48649-(-40836)),16723172397369-(-919886))]]local J=s[f[U(Z(28111+-36044),1229032637%13808929+31260869280280)]][z]local w=J and J[O]if type(w)~=f[U(Z(248658+-256515),375136+13356155938075)]or M-w>G then return nil end end return P end function G.forget(B)if type(B)~=f[U(Z(35962-43816),-941749+20063782994186)]then return end B=G[f[U(Z(574380-582326),12310748898872-337185)]](B)if o[B]then o[B]=nil u=u-((6651841247%180130564)%2256930-128122)end end function G.prune(B)if type(B)~=f[U(Z(898482+((-761091-(-307649+(-739064+424278)))+-767792)),(955898-212438)+16220480520187)]then return end local J={}for B,z in pairs(B)do if type(B)==f[U(Z(-61259-(989472-1042916)),19458980578565-(-247062))]and z==true then J[G[f[U(Z(664322+-672141),26880650508115-(-845991))]](B)]=true elseif type(z)==f[U(Z(732773-740642),(-167787+(29851415490275-(-1925-(-426335-(-261725)))))-1042940)]then J[G[f[U(Z(-178499+170560),-907064+15824432564271)]](z)]=true end end for B,G in pairs(o)do if not J[B]then o[B]=nil u=u-(97423+-97422)else for B,z in pairs(G[f[U(Z((-1164429-(-299392))+857072),34656669231604-(-54327))]])do for O in pairs(z)do if not J[O]then z[O]=nil if G[f[U(Z((-776015+(1820079-157143))+-894859),-600842+34971823231205)]][B]then G[f[U(Z(528707-536610),543431+(162065+15885700497157))]][B][O]=nil end end end if next(z)==nil then G[f[U(Z(771900+-779758),20850909891985-(734444+-1407988))]][B]=nil G[f[U(Z(-94839-(-86917)),(-709598+-183439)+29937568715777)]][B]=nil end end end end end function G.reset()o,u={},-255058+255058 E=nil end function G._seen()return o end return G end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- wire: decodes the MFParty addon's hidden addon messages and keeps what each member reported
+-- (required as "party/wire")
+-- ============================================================================
+-- The addon (products_src/forever/mfparty_addon/MFParty) sends lines of the form  <kind>|<field>|...  with the prefix
+-- MFPARTY1. The game event CHAT_MSG_ADDON delivers them: args[1] prefix, args[2] message, args[3] channel, args[4] sender
+-- "Name-Realm" (core.lua stub, the LibKS example at core.game_ui.request_party_keystones).
+--
+-- THE DECODER BELOW IS A COPY OF MFParty/Codec.lua (decode side). The product cannot load that file at run time (the addon
+-- lives in another install folder), so the two must accept and reject exactly the same lines, leading zeros in numbers
+-- included. tests/test_polestar_party_wire.lua loads the real Codec.lua and compares both decoders on the golden fixture
+-- tests/fixtures/mfparty_wire.txt and on mutated lines. Change one, change the other.
+--
+--   wire.on_addon(args [, now]) -> boolean   true when a valid MFPARTY1 line was decoded and stored
+--   wire.get(key)               -> Observed | nil
+--       Observed = { level, xp (0-100), class_id, map_id, x, y (0-1 map fraction, the addon sends 0-1000), dead (boolean),
+--                    mana (0-100), lead (boolean: the sender's own client leads its group, U field 9 of addon 0.2.0+;
+--                    false for an older addon's eight-field line), u_at (product-clock time of the newest U line), quests = { [quest_id] = { {cur, max}, ... } | "C" | false (left the log) },
+--                    quests_snapshot (true once a Q|S full-snapshot line arrived: a quest absent from `quests` is then NOT held),
+--                    snapshot_at (product-clock time the newest Q|S arrived; party/quests trusts the silence of a snapshot only
+--                    C.Q_SNAPSHOT_TRUST seconds, because a Q|D lost after it is never seen),
+--                    results = { [quest_id] = { [member_key] = reason } }, result_at = { [quest_id] = { [member_key] = time } },
+--                    addon_version, at }
+--       `results[q][m]` stays the reason string; `result_at[q][m]` is the product-clock time that reason was received.
+--   wire.result(key, quest, member [, now [, max_age]]) -> reason | nil
+--       The reason sender `key` last reported for `member` on `quest`, nil when there is none or when it is older than
+--       max_age seconds (default C.RESULT_MAX_AGE = 300; "older" = now - received > max_age, exactly max_age is still fresh).
+--       With no numeric `now` the age is not checked. Consumers must read results through this call, never through
+--       `.results` directly: a stored result never expires on its own (party/quests reads only wire.result).
+--   wire.forget(key)            drop the record of one member (key as for wire.get)
+--   wire.prune(live_keys)       keep only the records of members still in the party, and drop, inside the surviving records, the
+--                               results about members that left. live_keys is a set { [key] = true } or an array { key, ... }
+--                               (every key goes through wire.key, so "Name" and "Name-Realm" both work). Include the local
+--                               player's own key when it may appear as a sender.
+--   wire.key(name [, realm])    -> "Name-Realm" for a same-realm sender too (the one key shared with party/roster)
+--   wire.decode(text)           -> kind, fields | nil
+--   wire.reset()
+-- ============================================================================
+
+local C = require("party/constants")
+
+local wire = {}
+
+wire.PREFIX = "MFPARTY1"
+local MAX_LEN = 255
+local MAX_SEEN = 64          -- records kept; the oldest one goes first (a party is at most 5, this only bounds spam)
+local REASONS = { ok = true, done = true, full = true, invalid = true, far = true, on = true, low = true, class = true, race = true }
+
+local find, sub = string.find, string.sub
+
+-- ---- decoder: verbatim from MFParty/Codec.lua --------------------------------------------------------------------------
+local function uint(s, max)
+    if type(s) ~= "string" or #s == 0 or #s > 9 or find(s, "%D") then return false end
+    return max == nil or tonumber(s) <= max
+end
+
+local function questBody(body, allowEmpty)
+    if body == "" then return allowEmpty and true or false end
+    local pos = 1
+    while true do
+        local semi = find(body, ";", pos, true)
+        local entry = sub(body, pos, (semi or #body + 1) - 1)
+        local id, state = entry:match("^(%d+):(.+)$")
+        if not id or #id > 9 then return false end
+        if state ~= "-" and state ~= "C" then
+            for pair in (state .. ","):gmatch("([^,]*),") do
+                if not pair:match("^%d+/%d+$") or #pair > 19 then return false end
+            end
+        end
+        if not semi then return true end
+        pos = semi + 1
+    end
+end
+
+local CHECK = {
+    H = function(f) return #f == 1 and f[1] ~= "" and #f[1] <= 16 end,
+    U = function(f)
+        return (#f == 8 or (#f == 9 and (f[9] == "0" or f[9] == "1"))) and uint(f[1], 999) and uint(f[2], 100)
+            and uint(f[3]) and uint(f[4]) and uint(f[5], 1000) and uint(f[6], 1000) and (f[7] == "0" or f[7] == "1")
+            and uint(f[8], 100)
+    end,
+    G = function(f) return #f == 2 and f[1] ~= "" and #f[1] <= 48 and uint(f[2]) and tonumber(f[2]) >= 1 end,
+    Q = function(f)
+        return #f == 2 and (f[1] == "S" or f[1] == "D") and questBody(f[2], f[1] == "S")
+    end,
+    R = function(f)
+        return #f == 3 and uint(f[1]) and f[2] ~= "" and REASONS[f[3]] == true
+    end,
+}
+
+local function clean(s)
+    -- No "|" and no control characters (they cannot cross chat either).
+    return type(s) == "string" and not find(s, "[%z\1-\31\127|]")
+end
+
+function wire.decode(text)
+    if type(text) ~= "string" or #text > MAX_LEN or #text < 3 then return nil end
+    if not clean((text:gsub("|", ""))) then return nil end
+    local kind = sub(text, 1, 1)
+    if sub(text, 2, 2) ~= "|" then return nil end
+    local check = CHECK[kind]
+    if not check then return nil end
+    local fields = {}
+    for field in (sub(text, 3) .. "|"):gmatch("([^|]*)|") do fields[#fields + 1] = field end
+    if not check(fields) then return nil end
+    return kind, fields
+end
+
+-- ---- keys ------------------------------------------------------------------------------------------------------------
+local local_realm_cache = nil
+
+--- A realm the way the client writes it inside "Name-Realm": no spaces, no punctuation.
+local function normalize_realm(realm)
+    if type(realm) ~= "string" then return "" end
+    return (realm:gsub("[%s%p]", ""))
+end
+
+--- The local player's realm, normalised ("" while the client gives none). Cached once it is known.
+function wire.local_realm()
+    if local_realm_cache then return local_realm_cache end
+    local character = type(core) == "table" and core.character or nil
+    if type(character) == "table" then
+        for _, getter in ipairs({ "get_normalized_realm_name", "get_realm_name" }) do
+            if type(character[getter]) == "function" then
+                local ok, value = pcall(character[getter])
+                local realm = ok and normalize_realm(value) or ""
+                if realm ~= "" then
+                    local_realm_cache = realm
+                    return realm
+                end
+            end
+        end
+    end
+    return ""
+end
+
+--- One key per player: "Name-Realm". A same-realm player is "Name" in a roster and "Name" or "Name-Localrealm" as a
+--- sender, and all of those give the local realm's key. With no local realm known a bare name stays bare.
+--- The name may carry the realm itself ("Bob-Proudmoore"); an explicit realm argument wins over it.
+function wire.key(name, realm)
+    if type(name) ~= "string" then return "" end
+    local base, suffix = name:match("^([^%-]+)%-(.+)$")
+    if not base then
+        -- 2026-12-05 (probe log): a character here is "Mister Bisket" (a space) in an addon sender and a system message, while
+        -- get_party_members splits it into name "Mister" + realm "Bisket" - the same player must give the same key
+        base, suffix = name:match("^(%S+)%s+(%S.*)$")
+    end
+    if base then
+        name = base
+        if realm == nil or realm == "" then realm = suffix end
+    end
+    realm = normalize_realm(realm)
+    local mine = wire.local_realm()
+    if realm == "" or (mine ~= "" and realm:lower() == mine:lower()) then realm = mine end
+    if realm == "" then return name end
+    return name .. "-" .. realm
+end
+
+-- ---- state -------------------------------------------------------------------------------------------------------------
+local seen = {}
+local seen_count = 0
+
+local function clock()
+    local izi = package.loaded["common/izi_sdk"]
+    if type(izi) ~= "table" then
+        local ok, mod = pcall(require, "common/izi_sdk")
+        izi = ok and mod or nil
+    end
+    if type(izi) == "table" and type(izi.now) == "function" then
+        local ok, t = pcall(izi.now)
+        if ok and type(t) == "number" then return t end
+    end
+    if type(core) == "table" and type(core.time) == "function" then
+        local ok, t = pcall(core.time)
+        if ok and type(t) == "number" then return t end
+    end
+    return 0
+end
+
+local function record_for(key, now)
+    local o = seen[key]
+    if o then return o end
+    if seen_count >= MAX_SEEN then
+        local oldest, at = nil, math.huge
+        for k, v in pairs(seen) do
+            if v.at < at then oldest, at = k, v.at end
+        end
+        if oldest then seen[oldest] = nil seen_count = seen_count - 1 end
+    end
+    o = { quests = {}, results = {}, result_at = {}, at = now }
+    seen[key] = o
+    seen_count = seen_count + 1
+    return o
+end
+
+local function apply_quests(o, body, replace)
+    if replace then o.quests = {} end
+    if body == "" then return end
+    for entry in (body .. ";"):gmatch("([^;]*);") do
+        local id, state = entry:match("^(%d+):(.+)$")
+        id = tonumber(id)
+        if id then
+            if state == "-" then
+                o.quests[id] = false
+            elseif state == "C" then
+                o.quests[id] = "C"
+            else
+                local counts = {}
+                for cur, max in (state .. ","):gmatch("(%d+)/(%d+),") do
+                    counts[#counts + 1] = { tonumber(cur), tonumber(max) }
+                end
+                o.quests[id] = counts
+            end
+        end
+    end
+end
+
+local function apply(o, kind, f, now)
+    if kind == "H" then
+        o.addon_version = f[1]
+    elseif kind == "U" then
+        o.level, o.xp, o.class_id, o.map_id = tonumber(f[1]), tonumber(f[2]), tonumber(f[3]), tonumber(f[4])
+        o.x, o.y = tonumber(f[5]) / 1000, tonumber(f[6]) / 1000
+        o.dead = f[7] == "1"
+        o.mana = tonumber(f[8])
+        o.lead = f[9] == "1"
+        o.u_at = now
+    elseif kind == "G" then
+        o.guide_id, o.step, o.step_at = f[1], tonumber(f[2]), now
+    elseif kind == "Q" then
+        apply_quests(o, f[2], f[1] == "S")
+        if f[1] == "S" then o.quests_snapshot = true o.snapshot_at = now end
+    elseif kind == "R" then
+        local quest = tonumber(f[1])
+        local per_quest = o.results[quest]
+        if not per_quest then per_quest = {} o.results[quest] = per_quest end
+        local member = wire.key(f[2])
+        per_quest[member] = f[3]
+        local stamps = o.result_at[quest]
+        if not stamps then stamps = {} o.result_at[quest] = stamps end
+        stamps[member] = now
+    end
+end
+
+--- Event handler body for CHAT_MSG_ADDON. Only decodes and records, so it is cheap enough for the event callback.
+--- args = { prefix, message, channel, sender }; `now` is optional (the product clock).
+--- The channel is not checked: a consumer only reads the records of members who are in the roster.
+function wire.on_addon(args, now)
+    if type(args) ~= "table" or args[1] ~= wire.PREFIX then return false end
+    local sender = args[4]
+    if type(sender) ~= "string" or sender == "" then return false end
+    local kind, fields = wire.decode(args[2])
+    if not kind then return false end
+    local key = wire.key(sender)
+    if key == "" then return false end
+    now = type(now) == "number" and now or clock()
+    local o = record_for(key, now)
+    o.at = now
+    apply(o, kind, fields, now)
+    return true
+end
+
+function wire.get(key)
+    if type(key) ~= "string" then return nil end
+    return seen[wire.key(key)]
+end
+
+function wire.result(key, quest, member, now, max_age)
+    local o = wire.get(key)
+    if not o or type(quest) ~= "number" or type(member) ~= "string" then return nil end
+    local per_quest = o.results[quest]
+    if not per_quest then return nil end
+    member = wire.key(member)
+    local reason = per_quest[member]
+    if reason == nil then return nil end
+    if type(now) == "number" then
+        local limit = type(max_age) == "number" and max_age or C.RESULT_MAX_AGE
+        local stamps = o.result_at[quest]
+        local at = stamps and stamps[member]
+        if type(at) ~= "number" or now - at > limit then return nil end
+    end
+    return reason
+end
+
+function wire.forget(key)
+    if type(key) ~= "string" then return end
+    key = wire.key(key)
+    if seen[key] then
+        seen[key] = nil
+        seen_count = seen_count - 1
+    end
+end
+
+function wire.prune(live_keys)
+    if type(live_keys) ~= "table" then return end
+    local live = {}
+    for k, v in pairs(live_keys) do
+        if type(k) == "string" and v == true then
+            live[wire.key(k)] = true
+        elseif type(v) == "string" then
+            live[wire.key(v)] = true
+        end
+    end
+    for key, o in pairs(seen) do
+        if not live[key] then
+            seen[key] = nil
+            seen_count = seen_count - 1
+        else
+            for quest, per_quest in pairs(o.results) do
+                for member in pairs(per_quest) do
+                    if not live[member] then
+                        per_quest[member] = nil
+                        if o.result_at[quest] then o.result_at[quest][member] = nil end
+                    end
+                end
+                if next(per_quest) == nil then
+                    o.results[quest] = nil
+                    o.result_at[quest] = nil
+                end
+            end
+        end
+    end
+end
+
+function wire.reset()
+    seen, seen_count = {}, 0
+    local_realm_cache = nil
+end
+
+--- The record table, for tests.
+function wire._seen() return seen end
+
+return wire

@@ -1,1 +1,219 @@
-return(function(...)local q={"%FpRX","vpYGhhlKIuFy9Ga==";"%H\\3L+.H]";"vduJQnGt=","%qRErGc`V7\'";"%\"PATuM-+Hl)K=","vuIMkwjzS","vkStq","%[qH(87-uf-i3";"vQtnd","vwK==";"v2EQfd3Xzw2+l3DsgqBfq00p8wK==";"v8K==";"%dg:u)pJK";"vuMnb";"%_RQ5UUafI","vVweQFdItA727M4==","v4ehU4rI=";"vWZlvjXBwcK==";"%`\'f\'E4#t.=","vco0FqBEtFnSn/4DCoCS=","%F/RgfZWsBC<9";"vukFlWRAXVBoFGjgg","v7DHsKyTt";"v2Djm";"v6he99wQRNLzK","%3;FCtWGHA`1G";"%i7D9]9[b";"%Up;P";"%n,XNStZ<,","v","v0isvC3NETX6P4vqqJbXNNkjZva==";"%8;n[*","v5J==";"vWZlqnWBoHdxNjdT=";"vhnuhu7Xq7vKtRZVi";"vnXimj6I=","vUXx7ndlq","v9NQdpvA0RLCg";"vz7eLZiof","vvL54jkZp","vQ6AlzrxlX+r9Ng5=";"%GBBftN:?rWl/AM";"%b@`[L4[\"";"%2rre.2GlXAsG\'";"%8F_^Z";"v2sN5k5I8Jrg4vq0sK/U=";"vfC3pqgWxDWik","vfBn0AJ==","v9NKmRPaHz2iBwMUm";"%\'BfT";"%lR,nE";"%ne1d";"%@J/d6uI*If#0";"%=%sr","%Yr$+R.d1L);>h","vDDBB5yFJta==";"vrOa8lK==";"v5TUm3VU0iFw7";"%(2Gd(=i5eq1_d";"%<.T%)B->";"vAoXyRQme"}for P,N in ipairs({{365635681%1523482;1091105066%4312668},{-209524-(((-667939+1674045)+-1845714)+630083),-795038-(-795082)},{-803509-(-606909+-196645);-605796-((-559253+-1001881)-(-955276))}})do while N[316716+(280237+-596952)]<N[1020455-1020453]do q[N[69158827%349287]],q[N[-557723+377774500%1934445]],N[-634538+634539],N[65617689%((-261869+3803129263)%15835674-909513)]=q[N[757221170%11473048]],q[N[-93046-(-93047)]],N[1212426319%7303773]+2906929609%16706492,N[-1006377-(-1006379)]-(-734323+734324)end end local function h(P)return q[P+(31412767-((-2278329-(-833581))-(-410677)))%1349966]end do local P=table.insert local N=string.char local J=table.concat local B=string.len local Y=string.sub local H=math.floor local a={["&"]=306180-306131,H=405291-405246,e=860062-860048;[")"]=(-424733+1300140)+(478514+-1353911),F=352630+(-870741+(446230+(-192345-(-264281))));["@"]=2907172451%11400676;["3"]=-928783+928788;p=446779+-446727,j=50573-40376292%399265,O=-854237+854321,D=(-1298274-(-472995))-(-825349);["2"]=561997759%8646119,W=65406691%5450551;["%"]=2963128542%(14840503-(159882-2146803890%16020467)),g=(-775960-11443)+787475,K=271438-271391,i=-378309+3131952837%12994085,[">"]=-181678-(-181712);b=-432093+432154,P=717489+-717416;B=-126882-(-126920),C=(-145601+305990)+-160333;["8"]=(863794-((162974864%(753106+1353926134%(1407890024%(902554+24867485)))+(942716+-1530464))+452127))-721190;_=-314563-(-314581),[":"]=98351-308274239%11006282;m=-382280+(885192+-502829);f=858876-858794;Q=930686-930629,J=159461662%((9301068-630255)-(-188166)),A=90506493%12929494,["-"]=(174321615-(-375961))%1139895-251273127%5577322,["]"]=288162-288084;["\""]=986544865%(455992+(7777795-404066));M=2016353608%8033281;E=-14695+14761;["`"]=-515388-(-515425),L=(-740053+2667824925)%13010170;["\\"]=-678878-(-678895),U=167861+-167834;[";"]=(410851+(-184062+172941155))%1691531+-631702;["?"]=878099-878097;["."]=422994-((-549336-378150)+1350415);["\'"]=-282317-(-282338);q=113047+-112983;[","]=-545811+(((-749323-178681)-(-428466))+(-430736+1476153));a=575748280%3163452,R=268787-(127715+141018),["9"]=685088268%12019091;["^"]=(((-780777+240603)+-489366)-(298473-988288))+339731;["7"]=-395080-(-395155);["+"]=453603+-453596;["/"]=930143+-930090;s=420141903%3590956;l=374691-(-857923+1174568605%(560390767%(3529822313%15350252))),["1"]=((-1533665-(-834078))+847119027%9613249)-453452,["#"]=187032+-187019;X=137860785%(1535161827%13303126);Z=(939584192-(-324558))%4068869,c=-353168+353188,Y=2015638974%15871173;["="]=-237190+237229;n=-786403-(-786463);t=(1511040534%5893457)%((-832669-(-918005))-(-171940));S=(977507+(-1315311-498494))-(-836327);r=587023+(-189079+-397916),I=(-166095+37798485)%6272063,["!"]=695225+(-7314+-687910),["*"]=855663-855589,u=159631-159589;["5"]=127187-127124,["<"]=1302818506%7042262;N=(-1093532-(-313597))-(391293+-1171258),["0"]=1602499809%(606241059%15613623);d=-773824-(-773886);["["]=448589+-448564,V=12089472%6044736,["4"]=(((587871086-69411)-(-265277))-(-468631))%3049407;h=442956122%2516796,k=505681394%(755369+5987049),G=664053+-664012,["6"]=253889475%15868088;o=(-376134-(-100973))+275220,T=(3418285378-(-416822))%16050245,["("]=-368307+368355,["$"]=-41802-(-41835)}local j=type local k=q local F={M=(-170758-(-880264))+-709484,h=-532455-(-532505);G=3666868%(983515959%8702849);z=(-192687+4142762199)%(3722079013%(449392+20605010));P=101574-101518,J=588093+(-436975-151070),t=55087-(-278464+333539);F=((28324315819839%590089969709)%2438416633)%12650182,H=-777842+777871;X=-832799+832837,w=(-1579400-(65541+-639577))-(-1005401);W=952300394%4785429;j=177996-177969;["9"]=881100-881098,Y=756625-756562,x=-616990-(-616995);D=750643736%9031603+-1020666,R=152024+-151982,f=(555185+-226676)+-328458;T=-522195+522215;s=55262654%6140291;["6"]=8061535%38388;r=-817998+818013,b=-529975-(-530035),["2"]=209096-209083;I=594591+-594583;["+"]=-998781-(-998835),["0"]=1492857839%16226715;u=611941+-611915,V=(623745+1781229741)%(391456+15368639)-962699,p=769348+-769341,g=15023-15012,m=94272-20285105%4038176;["5"]=320815+-320791;A=142303512%2682915-(-267803-(-376776));B=(-185469+275191736)%3666750;n=131739475%1756526,v=518598+(535902+-1054459);d=-997785-(-997791);c=787932-787902;Z=(-46697-20852)+(265295-((1338006533%13242316-(-151074))-485998));l=592982+((-1166514-(-918859))-(187663-(-157603))),C=-420005+420023;["4"]=592841639%11185691,L=(166781305691%2059058395)%15580561;O=-150707-(-150716);K=(-387568+1108141536)%6020402,Q=292050988%6490021,["8"]=-682301-(-682315);e=-507581+507639;["3"]=225576451%3048330;E=952257+-952200;y=-1028408+(400706889921%1993626017)%14352595;S=2485594888%11724504;a=(-260796-142666)+403494,["/"]=(190874542-(-1033546))%6853859;U=(687986+-213437)-474521;i=919128+-919079,N=-980814+980848,k=(739697530-726908)%4151520;q=1125275627%(355544+15059190),o=578503623%2754779,["1"]=550568-550564;["7"]=(-113540-(-414826))+-301240}for y=278190+(-263562-14627),#k,(-537364-(-953655-(-891500)))+475210 do local f=k[y]if j(f)=="string"then local j=Y(f,416546+-416545,2104955217%(841876867%21360757))if j=="v"then f=Y(f,-31384+(-433740+(-3193+(1239051831-(729821+-1540637))%8374286)))local a=B(f)local j={}local m=226767+-226766 local s=(-1274030-(-827585))+446445 local n=1036691+-1036691 while m<=a do local J=Y(f,m,m)local B=F[J]if B then s=s+B*((1381081924%(11110431-(1702477-822282)))^(((-550202-(-550205))-n)))n=n+(3284600288%117632041)%2087215 if n==485832964%7591140 then n=482397-482397 local J=H(s/(21678+43858))local B=H((s%(914646+-849110))/(-1042943-(-1137511-(-94312))))local Y=s%(700710-700454)P(j,N(J,B,Y))s=233641368%6490038 end elseif J=="="then P(j,N(H(s/(41143902%419167))))if m>=a or Y(f,m+(-940659+940660),m+(21025895932%259734059)%(4135191-749284))~="="then P(j,N(H((s%(727695+-662159))/(616628+-616372))))end break end m=m+567697621%13516610 end k[y]=J(j)elseif j=="%"then f=Y(f,970641886%10541617+-813120)local j=B(f)local F={}local m=-863057+863058 while m<=j do local J=(j-m)+((611401+-31269)-580131)local B=J>=913466+-913461 and 2493572645%12787552 or J local k=-147522+147522 local y=B>(823720+245410521)%3908480 for P=(343853+-283461)+-60392,-191496-(-191500),-664695+664696 do local N if P<B then local J=Y(f,m+P,m+P)N=a[J]if not N then y=false break end else N=507917-507833 end k=k*(711767+-711682)+N end if y then local J=H(k/(-64652+16841868))%(92406383%8400557)local Y=H(k/(2886313561%12827769))%((489168+-766963)+278051)local a=H(k/(277288-277032))%(2530341922%15619393)local j=k%(756826753%5524281)if B==-315135+315140 then P(F,N(J,Y,a,j))elseif B==488876175%2408257 then P(F,N(J,Y,a))elseif B==((-869156+871075)+(-723087-(-590451)))-(-130720)then P(F,N(J,Y))elseif B==(1300782-482492)-818288 then P(F,N(J))end end m=m+B end k[y]=J(F)end end end end local d,I do local P=table[h((-494556+1287362)-840417)]local N=(809013+-1010217)-(613385+-814591)local J={}local B={}local Y=-742231+(-260551+28903998)%1743826 local H=string[h(785347-832986)]local a=math[h(-208869-(-161235))]local j=math[h(-942537-(424233317%4032321+-1734514))]for P=((428042+-1372578)+1656904)-712367,1436136364%10879819,2545031371%12119197 do J[P]=P end repeat local N=a((-16944-(-365945))+-349000,#J)local Y=P(J,N)B[Y]=H(Y-(1217314013%16219663-(-587676+1426963)))until#J==-364268-(-694991+330723)local k={}local function F()if#k==373945+-373945 then Y=((Y*(582234-582013)+(-642311+27081652120002)))%((707993+-365008)+35184371745847)repeat N=(N*(1713155399%7384290))%(-861892-(-862149))until N~=807084186%8495623 local P=N%(804651+(8200+-812819))local J=(166627-166614)-((N-P))/(743938+-743906)local B=(j(Y/(-1030953+2120851859%8944392)^J)%(494896093738%(-485245+4304003898)))/(-996794+((-546970+704777)-(-838989)))^P local H=j((B%(-438483-(-602245+163761)))*(4295929205-961909))+j(B)local a=H%((-178922+557422)+-312964)local F=((H-a))/(418219001%2260289)k={a%((1636261182-(-947065))%6522741);((a-a%(946459+((-912464+574375)-(-452520+1060634)))))/(1367538304%10683891),F%(1194070496%6784490),((F-F%(667169-666913)))/(269633+-269377)}end local P=#k local J=k[P]k[P]=nil return J end local y={}I=setmetatable({},{[h(-171728+(309043-184968))]=y;[h(419740+-467377)]=nil})function d(P,J)local H=y if(H[J])then return J else k={}local a=B Y=J%(-330725+35184372419557)N=J%(-481193+481448)+(-132916-(-132918))local j=#P H[J]=h(-857770+810129)local y=((1189129720-(-641694))%6325966+-675518)+185881 local f=h(763391+-811032)for N=-719835+(-98276-(-818112)),j,138758521%5781605 do y=(((string[h(((66623854%395368-224817)+(-24874-847013))+(416361+51602163799%806438836)%3941022)](P,N)+F())+y))%(434765-434509)f=f..a[y+(945594+-945593)]end H[J]=f end return J end end local P=require(I[d(h(719114+-766765),(639458-75605)+(21146436359454-164110))])local N=require(I[d(h(-55165-(-7529)),-491834+26432778316525)])local J=require(I[d(h(-598047+550404),23950144153092-258835)])local B=require(I[d(h((892946-100289)+-840251),359317+13756715489328)])local Y=require(I[d(h(-366217-(-318575)),13102668477049-(-754808))])local H=require(I[d(h(-878754-(-831134)),33184430726240-251719)])local a=require(I[d(h(-386321+(-182087-(-520816))),-762390+7904059009646)])local j=require(I[d(h((-755559+-141287)-(-579031+-270202)),-765155+1296169179015)])local k=require(I[d(h(((-584818+1050371)-(-114481))-627640),15617005181362-(-635860))])local F={}local function y(P)local N,J=pcall(P)if N then return J end return nil end function F.class_id()return N[I[d(h(59200-(-466904+(-794476+1368185))),34801207103507-563209)]][I[d(h(-538788+491156),19501061060776-663507)]]end function F.label()return I[d(h(-112979-(-65376)),46788669969213%11697171561056)]end local f=1275748255%7685230 local m=-350950-(-12051-338907)local s=(352888-((181047+((1671439926%12194042-(-576347+368063230)%11109415)-(((56983-(-1538101-(-628167-2909400040%13104090)))-746494)+-172535)))-239954))-187604 local n=-646022-(-646033)local z=-590658-(-590661)local T=-690255-(-690295)local X={(-548997-(-895827))-343856;-5580+19847;(-1030239+663563)+380944,416191-396962,-219992+225108;(-434431+(-163900+-46374))+(-49385+(1683455-975555));-502568-(-521753),(1295437-663223)-612711;247370-244015,616610797%2866892+-214709,73418+-59109}local G={[I[d(h(-471080+423483),66045603103405%33022802554482)]]=(684856+513458708)%2103630-857845;[I[d(h(125675-173292),-955060+26774079618402)]]=nil,[I[d(h(319316-366925),23324453739077-(-244259))]]=nil}local function M()local N=P[I[d(h(-234665-(-187044)),(14623227721225-(-1031163))-(1172941-299310))]]()if(N-G[I[d(h(534238+-581837),(764550+17803359680402)-(255197-(-561235)))]])<-723370+723380 and G[I[d(h(-912447+(1540725-675878)),10315384814495-(-902502))]]then return G[I[d(h(-98825-(-51206)),9664081967973-(-361284+386333))]],G[I[d(h((-535261-(-664188))+-176522),806516+4256739311643)]]end local J=y(function()return core[I[d(h(908336+-955940),-23461+11182682151358)]][I[d(h(-318804-(-606150+2049803460%(-209896+12195092))),10311659756000-(-184379))]](f)end)local B=y(function()return core[I[d(h(-386658+339031),354931+17957154658774)]][I[d(h(-162087-(-114447)),(-509488+(((-770163+17145)+529423)+6122248365627))-(-265400))]](f)end)if type(J)~=I[d(h(-527808-(-480198)),447236+20205026489663)]or J<=-445468-(-445468)or J>-696233-(-696248)then J=m end if type(B)~=I[d(h((-852832+709946)-(-95238)),-363442+34324907386154)]or B<34138280%6827652 or B>-695697-(-695747)then B=s end G[I[d(h((-331326-728211)-(-1011899)),-52001+30271263674103)]],G[I[d(h(-100875+(266346-213118)),5536883809197-(-288280))]],G[I[d(h(813050-860652),19069565978981-(-421142))]]=N,J,B return J,B end function F.dead_zone()local P=M()if P>n then return P end return n end F[I[d(h((72495-(-87104))+-207215),1002989+16707293374212)]]=n F[I[d(h(845442-((-664464+1316461)+(-176391-(-188401-229065)))),-426535+17660408381712)]]=z F[I[d(h(-636292+588680),-534104+2522725099314)]]=T function F.gun_range()local P,N=M()return N end local function r(P,N)if type(J[I[d(h(-859328+811700),455342+(29735022738144-(-862112)))]])==I[d(h(((1395504252%9489805+(-163655-(-11609)))-105132)+-293391),1827200558%16754207+15452934330129)]then local B=J[I[d(h(-90468-((-502492-(-777249))+-317594)),(10885426569388-(-1275703-(-666659)))%63657536371)]](P,N)if type(B)==I[d(h(-185654-(-138010)),26690939555726-(-851352))]then return B end end return N end function F.can_kite(P,N)if not P or not N then return false end local J=y(function()return N:get_target()end)local B=J and y(function()return J:get_guid()end)or nil local Y=y(function()return P:get_guid()end)if B==nil or Y==nil or B~=Y then return true end return k[I[d(h(-956316-(-1014525+105859)),32317857465686-(-951260))]](N,X)==true end function F.melee_mode(P,N)if not P or not N then return false end local J=y(function()return P:distance_to(N)end)return type(J)==I[d(h(496282-543889),26323094774811-412862)]and J<=F[I[d(h(400190+((-50494-(1479631-(367028-(-140715))))-(-574559))),10778488611669-(-795623))]]()end function F.engage_range(P,N)if F[I[d(h(329713+-377321),636842+31929288634456)]](P,N)then local P=r(I[d(h(561216+-608845),-819574+(546142+5791063762337))],z)if P<2409647509%11697318 then P=(-510408+(1033957-(-507299)))-((633324-289189)-(-686712))elseif P>z then P=z end return P,true end local J=r(I[d(h(552223+(-728370+128525)),32500386548254-1007033)],75895+-75870)local B=F[I[d(h(-531199-(-823268+627314977%(-282051+4250249))),1334112230762-(-413340))]]()-(-641536+641537)if B>T then B=T end if J>B then J=B end local Y=F[I[d(h(442129-489747),6234976584265-(-980979))]]()+667347572%14829946 if J<Y then J=Y end return J,false end function F.combat_range(P)local N=F[I[d(h((-272493-(-888695))-663847),2349054546416-959853)]]()-(-569619+569620)if N>T then N=T end return N end function F.is_melee(P)return false end function F.scan_range(P)return 843896-843796 end function F.combat_profile()local P=F[I[d(h(-749582-(-701936)),-1016989+(8592996566941-794316))]]()return{[I[d(h(161546-209169),25798863451174-(-504443))]]=I[d(h(484239-531835),-479539+11305143357477)],[I[d(h(901463+-949112),-218086+(13885792901550-194189))]]=P,[I[d(h(54259-101852),2294356966769-335812)]]=P+(((57685895%1840309-(1233030-860085))+(229997-530291))-(-36929));[I[d(h(-158312+110687),90662618326360%656975581192)]]=function(P)return false end}end function F.rest(P)return B[I[d(h(-57929-(-10315)),5877708274688-(-178511-(-200070)))]](P,{[I[d(h((748471+-1662574)-((520877+-431486)-955879)),-152382+1255367721456)]]=1138895220%12654391,[I[d(h(119822+-167423),16277165453698-(-984191))]]=104591-(96890426123%(996839+392885103))%5260078})end return F end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Hunter grind filler + OOC buffs (TBC)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- Pet handling lives in pets.lua, shared with the Warlock.
+--
+-- THE DEAD ZONE
+--   A Hunter cannot shoot inside roughly 8 yards and its melee is weak, so the
+--   combat profile keeps the target OUT, not in. This is the only class here
+--   whose melee_danger means "too close to shoot" rather than "about to die",
+--   which is why it is the only one that retreats unconditionally when closed
+--   on - see combat_profile.
+--
+-- SPELL IDS
+--   Highest rank first. A wrong id fails CLOSED but silently; mfz_hunter_debug
+--   prints what the scanner actually resolved. Run it once before trusting the
+--   rotation.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+---@type enums
+local enums = require("common/enums")
+
+local gui = require("gui")
+local resting = require("resting")
+local racials = require("racials")
+local pets = require("pets")
+local state = require("state")
+local spellbook = require("spellbook")
+local auras = require("auras")
+
+local hunter = {}
+
+local function safe(fn)
+    local ok, r = pcall(fn)
+    if ok then return r end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- IDENTITY
+-- ----------------------------------------------------------------------------
+function hunter.class_id() return enums.class_id.HUNTER end
+function hunter.label() return "Hunter" end
+
+-- ----------------------------------------------------------------------------
+-- RANGES AND THE MELEE / RANGED SWITCH (2.120.0)
+-- ----------------------------------------------------------------------------
+-- The gun range and the dead zone come from Auto Shot itself (the spellbook's
+-- min / max range), not from constants: the dead zone was a hard-coded 8 yd
+-- and the combat range a hard-coded 34, and the Ranged attack distance slider
+-- defaulted to 25 - well short of a gun's reach.
+--
+-- A Hunter is ranged AND melee:
+--   * outside the dead zone it shoots, standing at the Shooting distance
+--     (GUI, default 35 = max gun range, capped 1 yd inside the real range);
+--   * inside the dead zone it steps back out and shoots again ONLY when that
+--     can work - the pet holds the mob, or the mob is slowed or rooted (Wing
+--     Clip, Concussive Shot, Frost Trap, Entrapment);
+--   * otherwise it stays and fights in melee at the Melee distance (GUI,
+--     default 5): Wing Clip, Raptor Strike, Mongoose Bite and melee swings.
+--     Wing Clip landing makes the mob kitable, so the next tick backs off.
+-- The old profile backed off from anything inside 8 yd, always: a mob on the
+-- hunter just followed, and the bot stepped back, got hit, stepped back.
+--
+-- MELEE BAND AND 40-YARD RANGE (2.222.0)
+--   Replaces the kite-out rule above. At or inside MELEE_BAND (11 yd) the
+--   Hunter always fights in melee: it closes to MELEE_CLOSE (3 yd), swings
+--   and uses the ticked melee spells; no shot is cast there (the shots carry
+--   min = 11 in data/class_spells). Beyond it, Auto Shot and the ticked
+--   shots, from the Shooting distance - at most RANGED_MAX (40 yd), and never
+--   past the weapon's real reach, where no shot can land.
+local AUTO_SHOT_ID = 75
+local DEAD_ZONE_FALLBACK = 8
+local GUN_RANGE_FALLBACK = 35
+local MELEE_BAND = 11
+local MELEE_CLOSE = 3
+local RANGED_MAX = 40
+local SNARE_IDS = {
+    2974, 14267, 14268,          -- Wing Clip
+    19229,                       -- Improved Wing Clip (root)
+    5116,                        -- Concussive Shot
+    13810,                       -- Frost Trap Aura
+    19185,                       -- Entrapment (root)
+    19503,                       -- Scatter Shot
+    3355, 14308, 14309,          -- Freezing Trap
+}
+local range_cache = { t = -1, min = nil, max = nil }
+
+local function spell_ranges()
+    local now = izi.now()
+    if (now - range_cache.t) < 10 and range_cache.min then
+        return range_cache.min, range_cache.max
+    end
+    local mn = safe(function() return core.spell_book.get_spell_min_range(AUTO_SHOT_ID) end)
+    local mx = safe(function() return core.spell_book.get_spell_max_range(AUTO_SHOT_ID) end)
+    if type(mn) ~= "number" or mn <= 0 or mn > 15 then mn = DEAD_ZONE_FALLBACK end
+    if type(mx) ~= "number" or mx < 20 or mx > 50 then mx = GUN_RANGE_FALLBACK end
+    range_cache.t, range_cache.min, range_cache.max = now, mn, mx
+    return mn, mx
+end
+
+--- At or inside this many yards the Hunter fights in melee (2.222.0): the
+--- 11-yard band, or the game's own dead zone if that is ever wider.
+function hunter.dead_zone()
+    local mn = spell_ranges()
+    if mn > MELEE_BAND then return mn end
+    return MELEE_BAND
+end
+
+hunter.MELEE_BAND = MELEE_BAND
+hunter.MELEE_CLOSE = MELEE_CLOSE
+hunter.RANGED_MAX = RANGED_MAX
+
+--- The gun's (bow's, crossbow's) real reach.
+function hunter.gun_range()
+    local _, mx = spell_ranges()
+    return mx
+end
+
+local function slider(key, fallback)
+    if type(gui.slider) == "function" then
+        local v = gui.slider(key, fallback)
+        if type(v) == "number" then return v end
+    end
+    return fallback
+end
+
+--- Can the hunter open the gap on `target`? The pet (or anyone else) holds
+--- it, or it is slowed / rooted - then stepping back out of the dead zone
+--- works. A mob that is on the hunter and moving freely just follows.
+function hunter.can_kite(player, target)
+    if not player or not target then return false end
+    local tt = safe(function() return target:get_target() end)
+    local tg = tt and safe(function() return tt:get_guid() end) or nil
+    local me = safe(function() return player:get_guid() end)
+    if tg == nil or me == nil or tg ~= me then
+        return true
+    end
+    return auras.debuff_up(target, SNARE_IDS) == true
+end
+
+--- Fight this target in melee right now? At or inside the melee band,
+--- always (2.222.0) - no stepping back out to shoot.
+function hunter.melee_mode(player, target)
+    if not player or not target then return false end
+    local d = safe(function() return player:distance_to(target) end)
+    return type(d) == "number" and d <= hunter.dead_zone()
+end
+
+--- The engage distance rotation.combat_range uses for a Hunter: the Melee
+--- distance while fighting in melee, the Shooting distance otherwise.
+function hunter.engage_range(player, target)
+    if hunter.melee_mode(player, target) then
+        local m = slider("melee_yards", MELEE_CLOSE)
+        if m < 1 then m = 1 elseif m > MELEE_CLOSE then m = MELEE_CLOSE end
+        return m, true
+    end
+    local want = slider("ranged_yards", 25)
+    local reach = hunter.gun_range() - 1
+    if reach > RANGED_MAX then reach = RANGED_MAX end
+    if want > reach then want = reach end
+    local floor = hunter.dead_zone() + 2
+    if want < floor then want = floor end
+    return want, false
+end
+
+function hunter.combat_range(player)
+    local r = hunter.gun_range() - 1
+    if r > RANGED_MAX then r = RANGED_MAX end
+    return r
+end
+function hunter.is_melee(player) return false end
+
+-- The dead zone: a Hunter cannot shoot inside ~8 yards. Unlike every other
+-- caster here, being closed on is a DPS problem rather than a survival one, and
+-- the pet is holding threat anyway - so this retreats whenever something is in
+-- melee, with no profile condition to satisfy.
+--- How far out to look for something to fight.
+---
+--- A hunter pulls at range and has a pet to hold what it pulls,
+--- so it wants the same warning a caster does.
+function hunter.scan_range(player)
+    return 100
+end
+
+function hunter.combat_profile()
+    local dz = hunter.dead_zone()
+    return {
+        name         = "hunter",
+        melee_danger = dz,
+        melee_safe   = dz + 6,
+        -- No backing out (2.222.0): inside the melee band the Hunter closes
+        -- to 3 yd and fights in melee.
+        should_retreat = function(ctx)
+            return false
+        end,
+    }
+end
+
+-- ----------------------------------------------------------------------------
+-- COMBAT
+-- ----------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
+-- RESTING
+-- ----------------------------------------------------------------------------
+--- Sit down and eat or drink. The thresholds are this class's to choose; the
+--- machinery lives in resting.lua so a fix lands once rather than nine times.
+function hunter.rest(player)
+    return resting.tick(player, { eat_pct = 30, drink_pct = 30 })
+end
+
+return hunter

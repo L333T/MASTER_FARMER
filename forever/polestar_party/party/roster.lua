@@ -1,1 +1,261 @@
-return(function(...)local H={"HVtr\'i,.uYR";"H:Q))<";"rU89aZ/0=";"Hk0g`.i`","rwMlbCR0=";"rZC94Ek+B","H%0","H\')h5=5k7`6","HgV=i@","HHXIK\\a0";"ryNfjmA==";"HbusY2TCPX%]O4!\"A7&","rQ6RQ/zh9Dj8=";"re4gK","Hq(Sh08<,0=";"rWn4+KNm2","HPhRX>nmj";"re6srAu5=","r8XvwXW3dUZxG1jG+Y70RZVgWCWYUHqHJ","HAfUo.$\'>W-63";"Hr`nHa(Q5aE","He$IA9][,","H/$ZjF*?";"r4SlGgGk=";"HrZZBI1j(Y";"rh80ShL+=";"HP&\'3q$i9;f<9=JuL_2BJ,&+","rkkxQWcsT","HAR^n.Y*>7-B>","r9xLqeetts0==","H\\(OB","H5DWq";"H:ukrc","roVyzsWf=";"HK_&d(Bh\'6";"Hi!OZn##b>1VtTiii=?^E33";"HefRg","H:t\"D5qS4","rviz+Z7Syj31Iq8==";"ryc/lbw==";"rgcjTc1E=","HPD[oc","HoG8C`,PTJFTJ","Hmla9+$pOq//fsJW7D.";"rpe7b";"rRBnv5Af=";"rMnB7UO656GqHSNBy";"rKijOzY8=";"rSyYXJuROJam=";"rTRJUbA==";"rMrRc41cEkhi0";"H=9T_MHqsf","rqJ0M8Dw=";"H(iG%\'\\s";"rtzUtB2L=";"rruaZlryKPbIpFbM=";"Hsmnq";"HIU$cb.&","Hp[n`hj/1MP\'H","H@]3gM(YD>V9[T4X-O\'s.uXf","HPifVL>lD0MXgu&)JR7M(";"rEEI3cBW4oDlWUJ6xP95r","HHEg\'#7Rk[#1DuX","H+GnXG`Z-s";"rdmlhqE4s","r+o1dlw==";"H<<Y8#\"?","rG/InPw==";"H%.AOG=KhA","Hu(DZ?iBeX)1CY";"re/S8GeR/66px";"HX]0>D@*`]\"","HoGceu.CKc>","Ht*%t\\","rf/5f2lHr";"rKoiC09qUxEE=";"r52H8qM/pQIg1pzgBwDiWwD+=";"H5]sko","Ht]jZd1ln";"H/Dd-.m!kXr","H0V%qVFu","rO0ty0Bk=","rWT8Sbj5=","rfXspVZh1fDzZMrNO";"r8w3dpYYV";"HoWR$!2N","rWHo8Jck=";"H\\V5,+","r3HWWXA==","rK68X";"rs4bd";"rRQ41+lwN";"HuE)]e","H<R%=n;6sW9\"(P[Y24C&^";"runPhjw==","H[<e6a";"HcYU%K4N#`","H(/Q`Z","rSSZ3xA==";"riQA6rJg=";"H%2>hSO4U$F","rpppzeoCVBgNERv5=","H37^p:%HCqn";"HTQ)jDl&RgV;E","H+N+JV,.0";"HFU\'i\\=N[E7K`UZlF2m_n";"r","H]^:A","H-eXAj3B","r8u6p4Gw=","HQ=$6EMVlK";"HnP1#OU66","rOn2ZFBl1","H/U!1FD#f","rBaQO1Kht3A==";"HHu;1;";"HS;Pab+FOs","H@+i>I","HonbX*#PX@X8<B4.rYF?$";"rxVI760==","H%6\'(\"+a";"rUesvvx4C","r/fFIS2+=";"H^cJD","rp7EKa1VXprAC";"HkbI38U+Z","Hai1j>l-l";"rJt8Lf6gIJzYLa5Y7mvvjL1Z/";"H28CG","H^g>ZFaLslU:KY^","raQGWp4buBA==";"H:bVXbV/","rWKVBj8==","HpYLYo<\"","H*@(26r?F","rgXiU";"HOOt7]Lqce%.Oo6@","H]EsDj7OL";"r9LqtO0qsuw==","r2h4xnlS+","H*cm!m]O";"HkN>t`";"rL75W4va3orf=","H-f","H_40\"","HdRf$\'i$?";"Hnr+","rOp7iIl8sGCV7wA==";"H/=cS]KrGM","HU\"oYNAO","rTHjkiFf=","ruXcjy8==","rbqxyHA3w";"rRjJgxZ4=","rLRsMjnxPQA==";"rSjq3I14s","H6.2E!","rOnIDlbaZ";"rIfwPdC6q";"H=:-T","rkNa1","HmR4?l\'s";"rY737VExwnT3pNIyG","Hi+GCb5J","rmQbG","H-N&C!`Wu#m&,";"H3M[i>j.","HATe=g\\3%(bhA?8uCt-lAOu","rxwQizPjAM3llWw==","rA6uKIKhpZwpo1CxOYSVt5w==","rpacgWiCAWA==";"r66rUYA==","HSYe_3G3","r8zwc","rcIHeLEDHYOO=","HE^j=OUb27","rgMVwr0==","HroJRa","ryiV2OFf=";"HU]3!"}local function f(W)return H[W+(-237446-(217892+-520757))]end for W,P in ipairs({{455921533%13815804;570090-569910},{4151512%112203;940898768%6867873};{-539830-(-539998);-266055-(123190-389425)}})do while P[(761273+599379731)%7794039]<P[854053818%15250961]do H[P[-1013180-(-1013181)]],H[P[858435671%13625963]],P[2854269812%14943821],P[-141602-(-141604)]=H[P[385537-385535]],H[P[462336+-462335]],P[47724577%3977048]+246637657%1141841,P[(814657-638165)-927094682%(1025659+5072487)]-(182213-(1192564-(813974-(-196378))))end end do local W={O=(((-472264+1968680552%(935601+13329123))-(279566+1052043231)%(649973+(754422+7584453)))-50760)-(-1001993),l=1947233523%9884434;["5"]=(137435348660%547578034)%4961836;["+"]=1256828586%5172134;L=-292314-(-292326),["7"]=(-1092508-(-226146))+260801407%(1669747-577583);z=-431683-(-778908-(-347167)),b=(-919656+3643708146)%14929461;H=2729731998%16541528+-379867,g=1526718082%6082542;s=(2037423234%113844957)%500289,n=971688918%5114152;F=732485638%5122277,v=-23402+23461,B=995281123%6068787,["4"]=(-538081+(2575888432-(-624053)))%16099840,X=1833071029%7421340;h=-772247+772262,E=(903914+-1205411)+301505,r=1243746951%9145198;Q=755740+-755698;R=333063-333033,V=188522-188468;c=881023681%(8960974-61745),["9"]=(469534+-226066)+-243466,["6"]=463657+-463639;["3"]=889228075%4780796;C=708246641%(3631275-(-1922717-(-894475))),G=363807-363760,i=1302461558%7752747;x=2861498447%12073833;["8"]=98784-(857067-758331),o=473545199%(((-346702+-459991)-(-844501))+(569560425%(23332847-18553)-(-707213)));K=41002959%577506;["0"]=2147790684%13767889,Y=880506+-880499;M=-580972+233658017%9323081;t=-970705+(1333982-363255);j=102639029%5702166;a=1503073311%12024586,I=(505861050-136753)%14047897,f=(1589076187-((-206997-(-226864))-700990713%3787154))%11272507;w=388117+-388101;["/"]=374155-374141;u=1032918038%6663987,e=(799592+1023167229)%14628097;Z=-47836+47881,S=526046-(51475+474508);N=1695650343%6728771;T=-436289+436332;J=862419-862416;A=1892246162%(423050988%(981507+15379867)),m=(-1019004-(-319387))+699661,k=-546024-((-503196-(-96968))-139856);d=485297+-485245,q=2458447492%15658901;W=(704481-9514)-(-60421-(-755338)),U=835361-835360;p=257948-257914;P=((657432284%10432977-(-74958))+77655292346%606773240)%13530012;["1"]=1776675235%(2062949501%21837646);D=7937003%734758+-589377,["2"]=(-114323-809270)+(-964595+1888209);y=2874240971%12283081}local P=math.floor local t=string.sub local Y=string.len local q=string.char local w={V=450833+-450833;["3"]=((521306476166-571015)%3407276306)%15311188-822822,g=-585065+585147;["2"]=3375324%(-149651-(-993469)),N=-212504-(-212509);X=1273871622%9650542,O=-139948-(-140005);["8"]=(-1157548-(-126732+-356109))+674769;L=142674-((-740059+(-40722+1644709))-721321);["7"]=874650-(304748-(-569876));["5"]=891957744%5712426-(740081559-(-847626))%3190129,["\\"]=510367-510360,Z=559204639%12709196,C=((746187+4506)+-325501)+(473134+(221831+-1120110));["1"]=-78994+79044,i=-227084-(251119+(89008+-567225)),F=-907322-(-907361),Y=-579762+579831,_=20983+-20939;j=122565-6486794%198884,B=(69332357461%433381463-719537)%4370982;["-"]=756310001%(2659390420%(2187138887%15211003-(-461912+3326066619)%14207631)),["&"]=162306524%9017028;Q=156399146%3637189;k=-482640-(-482665),["*"]=-680887-(-680943);E=939538-939515;["\""]=-510075-(-510086),["("]=1046567-1046524,a=1927930119%13673263;["0"]=1765258494%8023902,U=-214131-(-214149),n=2268539574%(1475307666%(97706+20823057));p=849496+-849483;h=(((183259-(-403303))+3375656176)%23374693)%(-422331-(-466292)),I=205700408%5142510,H=(-854296-(-1386379-(-660348)))+632458956%15422699,["9"]=426175703%14695712;c=401567381%4097626,["\'"]=8746133%190132;R=638233203%(1684691979%16646684),s=1494765023%10904373+-865862,r=-959791-(-959864),["?"]=959224089%9404157,u=333865+-333848,["!"]=-4186+4232,G=-570607+570670;[")"]=-473761-(-473765),["$"]=-1011260+1011288;D=-667568+667574;["]"]=((1330154-908863)+-946765)+(-597149+1122703);["["]=1453057121%10453648;["6"]=(-140009-831526)+971580,["`"]=425298-425286;M=276577034%3284946-641505,["%"]=-361277-(-361286);[";"]=(133258+-1054696)-(-921475),["<"]=-330198+330266;["@"]=2448323076%10738259,["="]=(427582+(-867199-208350))-(-647997),l=(941655+((-1870191-1025333)-(-970412)))+983536,[":"]=581083+((-513928-358292)+291178);b=14162-(261146318220%1339240254)%6910336;t=19925-(-1023482-(-1043391));["4"]=372595-372537;["/"]=827005-826978;q=-457134+255861058%((164089+2271843732%((104449-(629596-39427))+10784278))-(71190+-294947)),J=812032338%4413219,K=140273+(-715652-(-575413)),W=601297+(-1528797-(-927583));m=913656+-913580,S=2027038143%11261323,["."]=((-758363+199164)+1472991)+-913754;["+"]=(-726251+1427215)-(89446765636%(-64571+667603202))%13268536;o=818079-818005,A=740155+-740120;T=96723238%1824966,[">"]=(168060+1728166228)%10165587-184496,["^"]=-77181+77210,P=-553540-(-123868-429673);f=-261086+261170;["#"]=832554+-832477,[","]=1038503299%5380846;d=(1045635-(1469598-530705))-106732,e=350095024%1944972}local m=table.concat local p=H local B=table.insert local d=type for y=-819780-(-819781),#p,(597376-(-138917))+(-16375-(90656+629261))do local N=p[y]if d(N)=="string"then local d=t(N,836392+-836391,627692-627691)if d=="r"then N=t(N,953660094%3908443)local w=Y(N)local d={}local j=-624748-(-624749)local O=(-576322+240772132)%16013054 local U=627022176%4750168 while j<=w do local Y=t(N,j,j)local m=W[Y]if m then O=O+m*((((668400+-2260680)-(-1025455))+566889)^((659692407%7853481-U)))U=U+(217825-(368560+-150736))if U==491984458%(13720081-(-750050))then U=-876720+(((-171715+-513091)+(-909715+1468870))+635569475%8813432)local W=P(O/(530140112%4953968))local t=P((O%(338219506%1326094))/(519922+-519666))local Y=O%(228362-228106)B(d,q(W,t,Y))O=(709789-712154)+2365 end elseif Y=="="then B(d,q(P(O/(-511341+576877))))if j>=w or t(N,j+(645767+(514130+-1159896)),j+(929104606-(-312719))%(1419057549%10615429-(-289809)))~="="then B(d,q(P((O%(279035-213499))/(((-402661-586162)+893614)+95465))))end break end j=j+(-713256+713257)end p[y]=m(d)elseif d=="H"then N=t(N,63573-63571)local W=Y(N)local d={}local j=(-918328-(-156860))-(-761469)while j<=W do local Y=(W-j)+(526499-526498)local m=Y>=523880-523875 and 1774840765%12677434 or Y local p=597263640%(9623364-(-331030))local y=m>339468+-339467 for W=-263138+263138,-364554-(1923020209%12167129-978385),-329856-(-329857)do local P if W<m then local Y=t(N,j+W,j+W)P=w[Y]if not P then y=false break end else P=-956095-(-956179)end p=p*(-752820+(-125052-(-877957)))+P end if y then local W=P(p/(16375930-(-401286)))%(981497+-981241)local t=P(p/(((1010317-1006730)-(-424915-(1262534-662531)))+-962969))%(1018959-(-835385+1854088))local Y=P(p/(-185175-(-185431)))%((-478902+-112735)-(-591893))local w=p%(((948398+-386510)-62197)-499435)if m==1841260040%14609872-416163 then B(d,q(W,t,Y,w))elseif m==-839855+839859 then B(d,q(W,t,Y))elseif m==537576+-537573 then B(d,q(W,t))elseif m==-715285-((-387725+-313394)-(521250+(-880207-(-879712-(-506587)))))then B(d,q(W))end end j=j+m end p[y]=m(d)end end end end local v,R do local W=600017089%7595153 local P=-856060-(-856060)local t={}local Y=math[f(271304-(-174275+510853))]local q=math[f(796232-861474)]local w=string[f(236283+-301637)]local m={}local p=table[f(657235-722554)]for W=-126676+126677,144471680%4514732,28199221%402846 do m[W]=W end repeat local W=Y((((164184+-1173658)+(28838440570-246491))%524512955)%5034167,#m)local P=p(m,W)t[P]=w(P-(-163020+163021))until#m==205311+-205311 local B={}local function d()if#B==986905+-986905 then P=((P*((69406291563%439340577)%9145127)+(-493644+(13769518277841-129582))))%(-364380+35184372453212)repeat W=(W*(463113281%4979710))%(-780601+780858)until W~=641886-641885 local t=W%(2213640448%10642502)local Y=((207852+-463095)-(-255256))-((W-t))/(2103235637%((15457989-(928150-660587))-(-389097)))local w=(q(P/(412900999%5815507)^Y)%(4294824881-(-142415)))/(-525407+525409)^t local m=q((w%(-48007+48008))*((657711+-1125118)+4295434703))+q(w)local p=m%(1618718341%15415741)local d=((m-p))/(406610+-341074)B={p%(650238586%9289119),((p-p%(351135171%3696157)))/((61295940338%721190587-(-689780))%3062481);d%(-1037853-(-1038109)),((d-d%((85261+-928599)+843594)))/(231050+(-632587-(-401793)))}end local t=#B local Y=B[t]B[t]=nil return Y end local y={}R=setmetatable({},{[f(320743-386123)]=y;[f((-1413632-(-541964))-(-806292))]=nil})function v(Y,q)local w=y if(w[q])then return q else B={}local m=t P=q%(35184373071759-(1888955-906028))W=q%(((7704844386133%51025541949)%1342800724)%15826985)+(-511296-(-511298))local p=#Y w[q]=f(-145456-(-43224+-36907))local y=(1091527-998577)+((2610907000%10399955+-743087)+(-789941-(-545718+-376212)))local N=f(248626+-313951)for W=2828858855%11270354,p,-352931+352932 do y=(((string[f(281385+-346751)](Y,W)+d())+y))%(469963+-469707)N=N..m[y+(593439+(863067+-1456505))]end w[q]=N end return q end end local W=require(R[v(f(835752+-901122),357940+10204427981331)])local P=require(R[v(f(415952-481314),853571+17419399027996)])local t={}local Y={R[v(f(-885644-(-820276)),61932+4635006264310)];R[v(f(-496836+431559),7498263467756-(-879275))];R[v(f((373737+-466097)-(-950601+923588)),31000203716462-(-584762))],R[v(f(((-1784797-(-710991))-(-787346))-(-221086)),9343049811777-702335)],R[v(f(-271454-(-206168)),(1038236+1804396067)%12804241+11503251026820)],R[v(f(959428+-1024797),(2141827114147-116758)-615116)];R[v(f(-473038+407685),-720446+31102587468201)],R[v(f(-357061+291806),2552618036348-666353)];R[v(f(965515+-1030912),30528236404962-(-912852))];R[v(f(381950-447340),673862+13548689921979)];R[v(f(738784+(-183344-620699)),10582975653170-(-101141))];R[v(f(-427232-(-361902)),18290244748065-(-397767))]}local q={}local w=nil local m={}local p={}t[R[v(f(-567572+502300),-824198+7083822315469)]]=P[R[v(f(-351385+286043),17006725049457-(-186666))]]local function B(W,P)if p[W]then return end p[W]=true local t=R[v(f(356838+((8682+-339548)-91385)),(140329+26160540616621)-(-630758))]..(W..(R[v(f(((-752546-(-882973))-509509)+(-326132+639929)),25353783099590-171195)]..tostring(P)))local Y=package[R[v(f(574399+(-142449-497270)),445781+25860890402041)]][R[v(f(-991046+925717),32942401332700-614607)]]if type(Y)==R[v(f(927748+-993093),7888006459196-141886)]and type(Y[R[v(f(-543445-(-478066)),-574535+(13686978085447-(-193674)))]])==R[v(f(-509552+(1126602-682402)),30643725216736-(-507324))]then local t=pcall(Y[R[v(f(-618303-(-586501-(-33549))),216485+4530183017013)]],R[v(f(835882+-901199),15763848786718-589021)]..W,tostring(P))if t then return end end if type(core)==R[v(f(-66621-(-1289)),32840900677582-(-815001))]and type(core[R[v(f(483479-548868),-62247+33405503446920)]])==R[v(f(687717-753128),(854945-146166)+7524599654600)]then pcall(core[R[v(f(55762486%297208+-249918),23391635410864-148294)]],t)end end local function d()return type(core)==R[v(f(171756-237140),-846824+21223530899759)]and(type(core[R[v(f(812956-((-284591-(261708+453626))+404244585%18289378)),(-1493472-(-577118))+24649404248167)]])==R[v(f(140114-205405),29307694569105-6586)]and core[R[v(f(358991-424231),(60244+12919392002670)-593342)]])or nil end local function y(W)local P=type(W)return P==R[v(f(((812017+-1386136)-418807)-(-927548)),23500821582399-(-903206))]or P==R[v(f(656652+-721941),812424+16451702000661)]end local function N(W,P)if not y(W)then return nil end local t,Y=pcall(function()return W[P]end)if not t then B(R[v(f(-838444-(-773122)),764982+15706077514894)]..P,Y)return nil end if type(Y)~=R[v(f(192475+-257835),943632+32983434061089)]then return nil end local q,w=pcall(Y,W)if q then return w end B(R[v(f(738715+-804038),3893889141385-(-1011444))]..P,w)return nil end local function j(W)return y(W)and N(W,R[v(f(42607+-107846),-1002022+15796727353083)])==true end local function O(W)return type(W)==R[v(f((-1625188-(-990972))-(200262-769151)),2.6892163207678e+14%16807602657099)]and(W>479041868%5841974 and W)or nil end local function U(W,t)if j(t)then local W=O(N(t,R[v(f(860005+-925417),13619190541503-843743)]))if W then return W,R[v(f(2342425701%10051425+-509020),377908+34241870325534)]end end local Y=P[R[v(f(-649102-(-583794)),8597166804316-124938)]](W)local q=Y and O(Y[R[v(f(820050+-885331),(31688120894858-(-28100))-616665)]])if q then return q,R[v(f((-667839+-259815)-(-758164-104200)),23582600315395-950162)]end return nil,nil end local function u(W)local t=d()if not t or type(t[R[v(f((59502-532935)+408171),22250822501878-1687230081%8606439)]])~=R[v(f(-807559-(-742308)),-896402+(67172349%5097745+30111926018087))]then return nil end local q,w=pcall(t[R[v(f(((842368+-32351)+767)+-876122),15440678163975-38946)]])if not q then B(R[v(f(69497-134810),283634+21137699224492)],w)return nil end if not j(w)then return nil end local m=N(w,R[v(f(803636+-868992),6802959974525-78652)])if type(m)~=R[v(f(-199871-(-134577)),450636+29083746469644)]or m==R[v(f(337091+-402416),250611+5774082990661)]then return nil end local p=P[R[v(f((795340+-389788)-470939),3170133782208-(-598460))]](m,R[v(f((1871297-845949)+(-125143-965530)),640927+20059211856916)])local y=N(w,R[v(f(7334-72715),1810586323141-739001)])local u=O(N(w,R[v(f(-57212+(-234047+3129858743%12518531)),32093526173959-(-624907+1241346))]))local s local A=type(core)==R[v(f(-20808+-44541),(8338050842029-(-581935))-510369)]and core[R[v(f((-999152+1865131)-931386),317595+(24767850862754-(-959727-(-34599))))]]or nil if type(A)==R[v(f(-251947-(593516+-780198)),-125589+18160909634974)]and type(A[R[v(f(-1019172+(1068512-(502011+-387367))),(879503+((-830480-(-283750))+(-370080+33262838854719)))-(386538-(-106934)))]])==R[v(f(-408429+343046),(23946616618848-137011)-120803)]then local W,P=pcall(A[R[v(f((1004129+-1029008)+-40526),29475659344365-524852)]])if W then s=O(P)else B(R[v(f((907168+-392498)+-580042),6451002305878-(-129072-(-11002)))],P)end end local z={[R[v(f(214648+-279900),((-675847+364290)-(-23873))+(26754700307302-(-242421)))]]=p,[R[v(f(600386+-665744),691984332800-345717)]]=m,[R[v(f(-814107-(-748860)),11741488032593-(-198989))]]=P[R[v(f(1035428+-1100730),28924013840667-(-230091))]]();[R[v(f(-864446-(-799198)),22204670472053-674765)]]=R[v(f(532957+(-307479-290872)),1009988+15363636003042)],[R[v(f(-1092499-(-1027194)),34652781714810-(-696543))]]=true,[R[v(f(427403-492696),18007156043030-647958)]]=true;[R[v(f(((-1713993-(-376350))-(-916506))-(-355839)),((-1098129-(-359815))+855974)+3023395303527)]]=type(y)==R[v(f(-364272+298868),(1454193400224-(-203801-(-5455)))-(71557-(284075-739234)))]and Y[y]or nil,[R[v(f(-279290+(-403983-(-618016))),150932+18292371855264)]]=type(y)==R[v(f(-105888-(-40642)),24437162856572-423195)]and y or nil;[R[v(f(-101942-(-36534)),34397136397403-(-733757))]]=u;[R[v(f(711775-777044),592515+(-967999+34757537146087))]]=u and R[v(f(-830343-(-765009)),412263+7855970166639)]or nil,[R[v(f(46923-112229),27215744528464-164772)]]=s;[R[v(f((350563-790910)+375010),-193596+13801766838754)]]=w;[R[v(f(((-1092201-(-649039))-515583)-(-893484)),19903367236036-(-951962))]]=true,[R[v(f((-578070+-188474)-(-701229)),-469809+(833266+25644786922902))]]=W,[R[v(f(65612+-130926),3.7840242430766e+14%19915917604388)]]=false}if not u then z[R[v(f(909169+-974447),(683223-621744)+15845676045613)]],z[R[v(f(690878+(122775+-879038)),80480863403698%((-867468-(-430668))+7981721310258%665144517494))]]=U(p,nil)end return z end local function s(W,t)local Y=P[R[v(f(561709+-627127),-743909+10396285300143)]](W[R[v(f(999844+-1065143),902168+5961640476030)]],W[R[v(f(812454+-877819),29294648941594-(-877250))]])local q,w=U(Y,W[R[v(f(-154209-(-88891)),27049962638799-170359)]])return{[R[v(f((934527+-31328)+-968466),12276295058354-676588)]]=Y;[R[v(f(-686650-(-621338)),744489+17779341893335)]]=W[R[v(f(-740545+675304),-868659+((150768-616550)+(10156674086557-974003)))]];[R[v(f((1011378+(-2726542-(-845996)))+803868),(-548040+(22434399101356-(-425876)))%1725723160054)]]=W[R[v(f(-174240-(-108931)),-577353+10490547109929)]]or R[v(f((-340164-118497)+393336),-820446+18995430115742)],[R[v(f((369138+-1178005)+743453),(-383255-947548629%(50810+6864658))+10850470989960)]]=W[R[v(f(698420-763704),(1000953+26685006650740)-556096)]];[R[v(f(130005+-195372),(24571155626020-(-444680+-291087))-69044)]]=W[R[v(f((-831222+899438)+(-710657+577038)),1000794+12386104173474)]]~=false;[R[v(f((-473939+(214002-37177))+231831),8093888345739-200186)]]=W[R[v(f(-554738-(-489475)),827937+18466747536645)]]==true;[R[v(f(279000+-344260),453731+(11555943755725-(-244745)))]]=W[R[v(f(-621582-(-556239)),14090992253098-(-679588))]];[R[v(f((319907+-1304507)+919191),(-583437+856265)+(781860+33002901027541))]]=W[R[v(f(344744-410137),5769213819164-(-616346+(41700+1180973)))]];[R[v(f(-893245-(-827914)),14142648507135-429037)]]=W[R[v(f(148089-213448),32597938956746-382902)]];[R[v(f((-683542+1730787)+-1112643),25466328198710-(-1021981))]]=q,[R[v(f((1529857-487353)+-1107799),(362117+15897483790345)-(-733579))]]=w,[R[v(f((-1104302-(-558397))-(-480632)),32619650991153-773547)]]=W[R[v(f(918338+-983678),883314+19937407591912)]],[R[v(f(-650810-(-585522)),1013464+(21107752946940-(-261574-(372276+242158))))]]=W[R[v(f(-507527-(-442150)),7533898407732-(-665319-(-401170)))]];[R[v(f(669328+(-887250+(416690590497%1803870006)%(-742461+13602007))),78946322%(4716336-380613)+(-219960+15078459414491))]]=W[R[v(f(-654858-(-589547)),967951+10473511907541)]],[R[v(f((-1756754-(-758557))+(329906+602975)),22578238436145-(-525434))]]=j(W[R[v(f(2051129410%13579136+-745184),588335+21101512018273)]])and W[R[v(f(934646-1000062),55168+14039467225648)]]or nil,[R[v(f(-233975+168612),(-764688+1295340)+17361513026650)]]=false,[R[v(f(94986-160307),19931409513408-(-638522+325353))]]=t;[R[v(f((((-642412-238853)+(-1021796-(-984623)))-(-519720))+333326),11035402503211-(-1031189))]]=false}end local function A()local W=d()if not W or type(W[R[v(f(-52679+(-769052+(1528258-771923))),14373927689841-299674023%5157071)]])~=R[v(f(-103322-(-37905)),(101118597661%2298528874)%10916268+23755524139950)]then return{}end local P,t=pcall(W[R[v(f(-1104250-(-1038986)),24780260506927-59227)]])if not P then B(R[v(f(146826-212181),1074262647%6930343+13311584286303)],t)return{}end return type(t)==R[v(f(867602+-932993),23983880070517-715667)]and t or{}end function t.read(P)P=type(P)==R[v(f(-814656+749377),16026940425647-(-315524))]and P or(-447019+-410606)-(-857625)local t={}local Y=u(P)if Y then t[800015-800014]=Y end local p=A()if#p==604340+-604340 then if w==nil then w=P end if#q>865921+-865921 and P-w>=W[R[v(f((18993+-968601)+884282),16157993695418-163017)]]then q,m={},{}end for W,P in ipairs(q)do local Y={}for W,P in pairs(P)do Y[W]=P end Y[R[v(f(416684+-481934),18661735353595-1039611)]]=true t[#t+((107553-(-147892))-255444)]=Y end return t end w=nil local B,d={},{}for t,Y in ipairs(p)do if type(Y)==R[v(f(-619734+554388),3200697527418-(-384396+115771))]and(type(Y[R[v(f(309980-(686945+-311629)),-353905+(1548361847871-1045857))]])==R[v(f(332637+-397913),(417006-(-358213))+2071012311008)]and Y[R[v(f((-108829+185248)-141699),32464006838669-238576)]]~=R[v(f(-325846+260521),2121123613660-(93879+477072))])then local t=s(Y,P)if not d[t[R[v(f(736741-(1379297543%10284041-433967)),14256196281428-324990)]]]then d[t[R[v(f(-471738+406480),33676884818688-(-51245+-984260))]]]=true if t[R[v(f(-1107471-(-1042114)),3559878159092-984253)]]then m[t[R[v(f((-87007-790964)+(400943785-(-587161))%7857221),34093+24616113678793)]]]=nil else m[t[R[v(f(-498865-(-433594)),142757+21413973658043)]]]=m[t[R[v(f((-750333+1772949)+(-146784-941227)),((-29474+52726)-(-91300))+8693692002613)]]]or P end if not m[t[R[v(f((-656512-(-21990))+569198),15123068024662-(-600084))]]]or P-m[t[R[v(f(811541+(-1356626-(-479782))),-769590+19941475753855)]]]<W[R[v(f(62106+-127454),-393282+((15046854305410-(-635011))-745820))]]then B[#B+(-67120+67121)]=t end end end end for W in pairs(m)do if not d[W]then m[W]=nil end end q=B for W,P in ipairs(B)do t[#t+(-3609-(897703+-901313))]=P end return t end function t.live(P,t)local Y={}if type(P)~=R[v(f(-723674+((461969+(-644316+-176481))-(-1017234))),-280132+11026115589433)]then return Y end for P,q in ipairs(P)do if q[R[v(f(243802-309094),209823+31671604693830)]]~=false and not((q[R[v(f(213494-1149734680%12631383),-875214+7105633346449)]]and(type(t)==R[v(f(-229030-(-163615)),-391410+8032867213019)]and(type(q[R[v(f(-324834+(272052-12620)),29994708519887-712612)]])==R[v(f(891195+(518414+-1475019)),32578482301804-137904)]and t-q[R[v(f(-268562+203261),-570746+10490083897061)]]>W[R[v(f(466200-531571),92560+11578921465349)]]))))then Y[#Y+2697039325%11332098]=q end end return Y end local function z()local W=type(core)==R[v(f(-914588+849202),(-110695+9004343226171)-3589683514%16694353)]and core[R[v(f(-188448-(-123178)),986561+11186505057537)]]or nil if type(W)~=R[v(f(-176244-(-110991)),19071447121471-(-475013-233965))]or type(W[R[v(f(-720014+654653),392958+19106137242225)]])~=R[v(f(-250429+185185),-642940+29876476501311)]then return nil end local P,t=pcall(W[R[v(f((-381343+-421591)+737561),-21462+9705887915836)]])if not P then B(R[v(f((816638+-995688)-(-113743)),24782753765417-702056)],t)return nil end if t==true or t==false then return t end return nil end function t.leader(W)if type(W)~=R[v(f(-361285+295879),26628202598975-455028)]then return nil,R[v(f(-374852+309488),28813930960619-95158)]end local t,Y=nil,{}for W,P in ipairs(W)do if type(P)==R[v(f(-377085-(-311735)),-811561+((629630+(-638805+-493107))+26959134527543))]then if P[R[v(f(-617732-(-1060350-(-507953))),(14231193745687-(-306692))-((-1076034-(223267-597141))+1073406))]]==true then t=P else Y[#Y+(-357718-(-357719))]=P end end end if#Y==871922+-871922 then return nil,R[v(f(-898518-(-833264)),9077433699109-(-1008062))]end local q=z()if q==true and t then return t,R[v(f(647355-(895707900%15164604+(916016+-1199586))),2981523633911-(-608027))]end local w,m=nil,nil local p={}if t then p[(191252039%8303561-990351)-(-720216)]=t end for W,P in ipairs(Y)do p[#p+1647544132%((2457453998-(((-301443+(1702753-1484847433%9218211))+3241324753)-655312)%(16949708-242894))%(((582195-360087)-305775)+17840483))]=P end for W,t in ipairs(p)do local Y=t[R[v(f(386635-452035),-798192+8874366986070)]]~=nil and P[R[v(f(-195320+129919),(-69432+2426745497806)-721067)]](t[R[v(f(-420320+354945),597682+30694855073549)]])or nil if type(Y)==R[v(f(704311-769593),-951733+(796703+19242040004918))]and Y[R[v(f(343692-408967),826884+9628765861707)]]==true then local W=type(Y[R[v(f(-713809-(-648566)),9703108875469-876976)]])==R[v(f(221847-(-598523-(-885667))),2.3402039870125e+15%23638424213533)]and Y[R[v(f(36672-102071),81856+587029982718)]]or-184372-(-184372)if w==nil or W>m then w,m=t,W end end end if w and w==t then return t,R[v(f(567949-633331),12706966850988-386706)]end if w then return w,R[v(f((-162988-741514)-(-839253)),34520942596327-472836)]end if q==false and#Y==2750150481%14946470 then return Y[208608-208607],R[v(f(697249+-762536),13199360343211-(-895282))]end return nil,R[v(f(138314-203570),29935561758443-(-185073))]end function t.reset()q,w,m={},nil,{}p={}end return t end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- roster: the party as one list of Members, local player first (required as "party/roster")
+-- ============================================================================
+-- Source: core.object_manager.get_party_members() (everyone but the local player, one entry per occupied slot, at any range:
+-- name, realm, flags, class, map position; `object` only in object range) and core.object_manager.get_local_player().
+-- That call has NO level. The level is the game object's get_level() when the member's object is present and valid, else what
+-- the member's own MFParty addon reported (party/wire), else nil. It is never 0.
+--
+--   roster.key(name, realm)     -> "Name-Realm" (one key for "Name" and "Name-Localrealm", see party/wire)
+--   roster.read(now)            -> Member[]  (self first)
+--       Member = { key, name, realm, token, online, visible, role, class, class_id, level, level_source ("game"|"wire"|nil),
+--                  map_id, x, y (0-1 on map_id), unit, is_self, seen_at, held }
+--   roster.live(members, now)   -> the members that are online and not a stale held entry
+--   roster.leader(members)      -> Member | nil, why ("self" | "addon" | "duo" | "unknown" | "solo")
+--   roster.reset()
+--
+-- Hold rules (the product clock `now` is always passed in, never read here):
+--   * an empty read (or a throwing call) keeps the previous members, marked held, for EMPTY_READ_GRACE seconds counted from
+--     the first empty read, then the party is dropped. One empty frame must not break the party.
+--   * an offline member stays listed (online = false) for OFFLINE_HOLD seconds, then is dropped.
+--
+-- WHO LEADS (follow-up F; user: "The party invite and leader will be set before the Polestar Group plugin is ran, and will remain
+-- the leader"). There is no election: the leader is the game group's leader. core.party.is_leader() answers ONLY for the local
+-- player (core.lua.txt:3424, UnitIsGroupLeader("player")) and get_party_members() entries carry no leader field, so:
+--   1. core.party.is_leader() == true -> the local player leads ("self")
+--   2. is_leader() not true and another listed member's MFParty U line carries lead = 1 (that client's own
+--      UnitIsGroupLeader("player"), party/wire) -> that member ("addon"); two flagged members (a hand-over whose lines cross)
+--      -> the one whose U line arrived last.
+--   3. is_leader() == false, no flag, exactly one other listed member (a 2-person party) -> that member ("duo")
+--   2b. (fix wave) is_leader() not true and MY OWN echoed U line (the addon receives its own party messages) is the newest
+--      line with lead = 1 -> me ("echo"); another member's newer flag wins ("addon"). The flags are read whether is_leader()
+--      answered false or nothing; the duo rule (3) still needs a known false.
+--   4. otherwise nil ("unknown": no addon data yet, or MFParty missing; the follower holds and the status panel says so).
+--      is_leader() not answering a boolean (missing, throwing, nil) is "unknown" too: rule 3 needs a known "I do not lead".
+--   No other member -> nil ("solo"). party.lua asks every tick, so a replaced member (a roster change) is read again at once.
+-- ============================================================================
+
+local C = require("party/constants")
+local wire = require("party/wire")
+
+local roster = {}
+
+-- Blizzard class ids to class files, for the local player (a game_object only knows the numeric class).
+local CLASS_FILES = { "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "DEATHKNIGHT", "SHAMAN", "MAGE", "WARLOCK", "MONK",
+    "DRUID", "DEMONHUNTER" }
+
+local held = {}                  -- party members (not self) of the last non-empty read
+local empty_since = nil          -- the first `now` of the current run of empty reads
+local offline_since = {}         -- key -> first `now` seen offline
+local reported = {}
+
+roster.key = wire.key
+
+--- Report an error once per place (AGENTS.md section 4: not every frame).
+local function report(where, err)
+    if reported[where] then return end
+    reported[where] = true
+    local msg = "[Polestar Party] roster " .. where .. ": " .. tostring(err)
+    local errorlog = package.loaded["errorlog"]
+    if type(errorlog) == "table" and type(errorlog.error) == "function" then
+        local ok = pcall(errorlog.error, "roster." .. where, tostring(err))
+        if ok then return end
+    end
+    if type(core) == "table" and type(core.log_error) == "function" then pcall(core.log_error, msg) end
+end
+
+local function om()
+    return type(core) == "table" and type(core.object_manager) == "table" and core.object_manager or nil
+end
+
+--- Game objects and positions come from the client as userdata, tests use tables: both can be indexed.
+local function indexable(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+--- A call on a unit, guarded: the value or nil.
+local function unit_call(unit, method)
+    if not indexable(unit) then return nil end
+    local okf, fn = pcall(function() return unit[method] end)
+    if not okf then report("unit." .. method, fn) return nil end
+    if type(fn) ~= "function" then return nil end
+    local ok, value = pcall(fn, unit)
+    if ok then return value end
+    report("unit." .. method, value)
+    return nil
+end
+
+local function valid(unit)
+    return indexable(unit) and unit_call(unit, "is_valid") == true
+end
+
+local function positive(n)
+    return type(n) == "number" and n > 0 and n or nil
+end
+
+--- level, source for a member: the game object in range, else the member's own addon report, else nil.
+local function resolve_level(key, unit)
+    if valid(unit) then
+        local level = positive(unit_call(unit, "get_level"))
+        if level then return level, "game" end
+    end
+    local seen = wire.get(key)
+    local level = seen and positive(seen.level)
+    if level then return level, "wire" end
+    return nil, nil
+end
+
+local function self_member(now)
+    local mgr = om()
+    if not mgr or type(mgr.get_local_player) ~= "function" then return nil end
+    local ok, me = pcall(mgr.get_local_player)
+    if not ok then report("get_local_player", me) return nil end
+    if not valid(me) then return nil end
+    local name = unit_call(me, "get_name")
+    if type(name) ~= "string" or name == "" then return nil end
+    local key = wire.key(name, "")
+    local class_id = unit_call(me, "get_class")
+    local level = positive(unit_call(me, "get_level"))
+    local map_id
+    local game_ui = type(core) == "table" and core.game_ui or nil
+    if type(game_ui) == "table" and type(game_ui.get_current_map_id) == "function" then
+        local okm, id = pcall(game_ui.get_current_map_id)
+        if okm then map_id = positive(id) else report("get_current_map_id", id) end
+    end
+    local m = { key = key, name = name, realm = wire.local_realm(), token = "player", online = true, visible = true,
+        class = type(class_id) == "number" and CLASS_FILES[class_id] or nil, class_id = type(class_id) == "number" and class_id or nil,
+        level = level, level_source = level and "game" or nil, map_id = map_id, unit = me, is_self = true, seen_at = now,
+        held = false }
+    if not level then m.level, m.level_source = resolve_level(key, nil) end
+    return m
+end
+
+local function party_member(entry, now)
+    local key = wire.key(entry.name, entry.realm)
+    local level, source = resolve_level(key, entry.object)
+    return { key = key, name = entry.name, realm = entry.realm or "", token = entry.unit_token, online = entry.is_online ~= false,
+        visible = entry.is_visible == true, role = entry.role, class = entry.class_file, class_id = entry.class_id,
+        level = level, level_source = source, map_id = entry.map_id, x = entry.map_x, y = entry.map_y,
+        unit = valid(entry.object) and entry.object or nil, is_self = false, seen_at = now, held = false }
+end
+
+--- The raw party entries, or an empty list when the call fails or answers nothing.
+local function read_entries()
+    local mgr = om()
+    if not mgr or type(mgr.get_party_members) ~= "function" then return {} end
+    local ok, list = pcall(mgr.get_party_members)
+    if not ok then
+        report("get_party_members", list)
+        return {}
+    end
+    return type(list) == "table" and list or {}
+end
+
+function roster.read(now)
+    now = type(now) == "number" and now or 0
+    local out = {}
+    local me = self_member(now)
+    if me then out[1] = me end
+
+    local entries = read_entries()
+    if #entries == 0 then
+        if empty_since == nil then empty_since = now end
+        if #held > 0 and now - empty_since >= C.EMPTY_READ_GRACE then
+            held, offline_since = {}, {}
+        end
+        for _, m in ipairs(held) do
+            local copy = {}
+            for k, v in pairs(m) do copy[k] = v end
+            copy.held = true
+            out[#out + 1] = copy
+        end
+        return out
+    end
+
+    empty_since = nil
+    local members, present = {}, {}
+    for _, entry in ipairs(entries) do
+        if type(entry) == "table" and type(entry.name) == "string" and entry.name ~= "" then
+            local m = party_member(entry, now)
+            if not present[m.key] then
+                present[m.key] = true
+                if m.online then
+                    offline_since[m.key] = nil
+                else
+                    offline_since[m.key] = offline_since[m.key] or now
+                end
+                if not offline_since[m.key] or now - offline_since[m.key] < C.OFFLINE_HOLD then
+                    members[#members + 1] = m
+                end
+            end
+        end
+    end
+    for key in pairs(offline_since) do
+        if not present[key] then offline_since[key] = nil end
+    end
+    held = members
+    for _, m in ipairs(members) do out[#out + 1] = m end
+    return out
+end
+
+--- The members worth acting on: online, and not a held entry older than the empty-read grace.
+function roster.live(members, now)
+    local out = {}
+    if type(members) ~= "table" then return out end
+    for _, m in ipairs(members) do
+        if m.online ~= false and not (m.held and type(now) == "number" and type(m.seen_at) == "number"
+            and now - m.seen_at > C.EMPTY_READ_GRACE) then
+            out[#out + 1] = m
+        end
+    end
+    return out
+end
+
+--- core.party.is_leader(): true / false, or nil when it cannot be read (missing, throwing, not a boolean).
+local function self_leads()
+    local party = type(core) == "table" and core.party or nil
+    if type(party) ~= "table" or type(party.is_leader) ~= "function" then return nil end
+    local ok, v = pcall(party.is_leader)
+    if not ok then report("is_leader", v) return nil end
+    if v == true or v == false then return v end
+    return nil
+end
+
+function roster.leader(members)
+    if type(members) ~= "table" then return nil, "solo" end
+    local me, others = nil, {}
+    for _, m in ipairs(members) do
+        if type(m) == "table" then
+            if m.is_self == true then me = m else others[#others + 1] = m end
+        end
+    end
+    if #others == 0 then return nil, "solo" end
+    local mine = self_leads()
+    if mine == true and me then return me, "self" end
+    -- the newest lead flag among the other members AND my own echoed U line (fix wave: if is_leader() wrongly answers false
+    -- or nil, the addon's echo of my own line, UnitIsGroupLeader("player"), still says that I lead)
+    local best, best_at = nil, nil
+    local candidates = {}
+    if me then candidates[1] = me end
+    for _, m in ipairs(others) do candidates[#candidates + 1] = m end
+    for _, m in ipairs(candidates) do
+        local rec = m.key ~= nil and wire.get(m.key) or nil
+        if type(rec) == "table" and rec.lead == true then
+            local at = type(rec.u_at) == "number" and rec.u_at or 0
+            if best == nil or at > best_at then best, best_at = m, at end
+        end
+    end
+    if best and best == me then return me, "echo" end
+    if best then return best, "addon" end
+    if mine == false and #others == 1 then return others[1], "duo" end
+    return nil, "unknown"
+end
+
+function roster.reset()
+    held, empty_since, offline_since = {}, nil, {}
+    reported = {}
+end
+
+return roster

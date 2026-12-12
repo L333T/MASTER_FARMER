@@ -1,1 +1,347 @@
-return(function(...)local y={"wXF1/5G<\'_";"3BQChWyotBwA=","3UP2UlXNQ","wue:^H`A","3aNgMAv==","w\"W%prluP","3NDQZRYMyxOwS","3hYb78B8=","wqLU<i^0[hF","w%hqQFA[!:O","3aBVQ0Wo6g3VB","wOma)HSV5b/","wP%e\'\'2C6@kWU3","3aufQ8DoL0oNqL+sD","w#=G,COX","wC\"h=`G>%";"w9]0T7NQE","w=?j5)qJ0sp-qIFRZpE","wSsS[s#Jh+1";"3g+VL","3jlvEfYTQfP8wKM1F";"39smdC+NmTd==";"w8ka0FfHu&\'";"wu%ZJmLX)";"3YsVyXDicQnsa80km","3DnUSAc/=","wK/a>HQW6bBlq","3IcMbyxCE","3GQG5qt5Lov==";"wN)<JY4N=,i";"32VUhx18pQf056F==";"35oTyKrFP3QiB","wK&(i@","3nBWk5RRJat==","32hw2FBlOJg1kZt==";"wX3_Vg4XB!";"3YzpygtiP1d==","wmg\"-TF-bs!>?9nK*se";"wf^u^e6o!T!4<u\\a::!JARerHupD%";"36dW1uzUKNhYd7O+YPO2ry8Pq9bj7HO+29REgmaJ3FwoMNfz8P7d=";"3JX/JTJDjGCmt7XCHRt==","w.BNeX5$H28";"w@Yt7K5/`VT","wL;LUopq]gdo`A8e`-";"w,IRj","ws43\\BTMH]4nGR";"w=d@G_VYCN\\m6","3hrA=","wjJhdEf&XEG(+/R5UeUbT";"wNMI)T=-";"38buzBj05qkv=";"wbp&5KsnY7I";"3i2uqq0mCM4FR940k2ngo";"3pPyFU6N00d==","3eXMxpnn/Rd==";"wY7m`s&u*r","w.R9/R(L";"wWEOafSng0a_A2.b^lQIq:^OK%","w._lkW%l-VG;J","wR-.&;HFIU,Y(#05","3qU4zqG4FOMs=","w_Kg^3u,]a3\\U\'";"3VDyy4LP=","w$!-=#jV+Olu1e\':OkX-,u`-[IJ\'<","wVt*SW";"3NhyKg+n4DF/=";"38lQrp7K8","wEeAU7\'#o-.HcE_Cm.!";"3JFLlmXVmGFN=";"wCuJ)b\\>5(","3yY9+7iZGcvY=";"3642EmbSPQEpM","w::2d\\]C";"33N3KjQ6Swt==";"wA`R$dO*","w,KWWk#-o;","wRX(pg","w#imdi45";"w";"w4+1rVZaDg","wJ/tked11.-k=8A!-+*(o?s*.$fU#g";"3drldejoTFDzAo8Se";"wY7mo*FOXHfV_qb","wJK!JY-Xpo;IVOcSG+$";"38IDyVF==","w&^JOi4!","3FjV1orta";"375R42OKQ9+dOeWUfoAl=";"381/L0wrl6x/Aggt9nz/57R8nognJfHt=","3EwUO";"3oDaP4How1T+RcF==","w&\\X<&-C";"w5F_^.o71<T";"w!2ZKK7@";"3IcOEwayX","wmCl:Yf5UV","3/7Xsyv==","3MQld6NRracY=","w;KG/Dd8!8","w@#ne::CQd/";"3z+04DGxbwCp=","3YfWyeKjPdNF/HuAm37U/qF=="}local function k(M)return y[M+(883418+-856175)]end for M,m in ipairs({{629885+-629884;570254367%16292979},{(1349812-920005)+-429806,952442-((348425+-1119798)+1723813)};{538663-538660;(281644-(-220325))-501867}})do while m[-658669+658670]<m[(387965+-857867)+469904]do y[m[-581563+581564]],y[m[43930877%1417125]],m[810892+-810891],m[381045296%3928302]=y[m[(1085765-846530)-239233]],y[m[66417+((-697949-(-351626))+279907)]],m[(-987599+2771687650)%13515610]+(-1038228+1038229),m[1003429-1003427]-(394823+-394822)end end do local M=table.concat local m=string.len local T=y local Q={["^"]=-553030-(-553108),["*"]=598801-(129223+635434458%10241370),["\""]=(-354846+-507036)+861943;G=2738993350%15741341,Z=532017+(345820-877790);[")"]=-867956+868002;n=-906229-(-906267);d=261333+-261260,E=(2756925159-3428262900%((14184939-663011)-(-820968)))%12090414,[":"]=(-1165180-(-885060))-(-280197),["]"]=1056367423%7439207,j=241731-(825229-1006609047%9315051);B=-465573+465656;X=3277202328%13161455;c=((792329+-94036)-(-213092))+-911382,R=(178767111-412731)%1143297;W=4075133148%16043831,K=-856808+856880,["("]=2447262320%9634891;m=(56184+-164494)-(-108350);["#"]=141278+(-245859-((-396428-(-510360))-218583));["&"]=-193873+193905;g=-662941-(-662959),["\\"]=(-238499-307411)-(-545915),["%"]=2419316560%11520555;O=(450910+206922)-657798,f=314703+-314702;T=-606450-(-606477);["8"]=-714194-(-714222),s=(-412682+-124681)-(-537428),e=-151636+151688;["="]=-92544-(-92570);H=858303+-858279;U=2335868833%13119127+-664156,J=385908814%((375684+3603702805)%14337817),r=-825097-(-825181);[","]=156911+-156899,["0"]=1114285548%10413883;["-"]=(-129106-(-297759))+-168651;a=150225+-150167,u=2682243498%14343548;C=(625955+331838560)%9498984,o=355228-(770898-415726),["$"]=1307342322%(-188390+7332337),I=-782458-(-782520),["+"]=-454729-(-454792),h=822535368%8393218;["!"]=1020597-1020543;["2"]=((368546378-(-563004))-661214)%8568561,F=234977-234940;M=(-627845-(-595674))-(844402+-876592);["3"]=727503503%9572414,[";"]=-884174-(-884189),["<"]=-419169-(-1012282-(-593031)),S=1036329-1036304,["\'"]=-730975+731039;["4"]=580707253%13504819,["`"]=-416060+416104,P=662264797%6827472;["?"]=(-53716+(826805-898502))+125430;q=-597631+597700,b=128352+-128301,["@"]=-751058+751081,["7"]=((-363481+-921896)-(-453533-(-857541-(-743719))))-(-945721);[">"]=1427532575%6344589;i=573304531%3675029;L=-1035181+1035190,["5"]=176092899%3322506,["9"]=1172928716%12612136;k=-699613-(-699648);N=(578283+2230918059)%(545211+9597954);p=1029097-1029077,t=(302199696358%(1778194441-530003))%9146424;["."]=(763603-53936)-709588,A=-668529-(-668586),V=120966-120935;Q=-3304+3347,Y=1177444550%(((-10360+1957251626)%(1047771192%15011078)-(-720100))+6461984),["1"]=111477-111418;_=(201840+122849585)%2158796;l=-689145-(-689194);["["]=-450816-(-450816);D=-1027307+1027373;["6"]=-309737+309751;["/"]=(-517819+-155715)-(-673610)}local S=type local d=string.char local g=math.floor local Z={["6"]=-227317+227360,P=-481951+481995;L=(604098527-(-666110))%(359963556%5564243);F=(504763403535%2728499610-((-483987-(-483186))-989904))%(15741059-(113493+-565684));A=954501-954465,w=3030003696%13116899,B=-390132-(-390135);v=-875326-(-875342);R=-964276-(-964278),i=956172727%7711070,j=251086179%9299487;D=589259+-589226;E=338466446%3719411;k=759931292%15198625,u=-703102+703106,C=(-761411+358502)-(-402970);r=2218694948%10565214;J=565236+(-628726-(-63504));Y=3082225257%14747489,T=91040704%6069377;V=694073-694058,["9"]=387605154%((-478130-(-1069246-(-98072)))+2535121),G=686718+-686660;Q=(1219160378-(-10848))%7525748;["5"]=47581139%11895283;N=(44462089283%3176262555)%13435068,H=43972+-43943;z=137855320%9846807,f=324401850%1698439,["3"]=776405653%3577906,S=121373-(55129-(-66218)),["8"]=1250439706%10968769,g=447893776%6890673;["/"]=809022+-808998,U=-26864-(-26917);["0"]=665429+-665412;s=(632830+(684474+-1281577))-35675;["2"]=(1023348+-1697366)+674072;h=-179281+(225571+-46279),W=146812-146753,b=(7756672350%74662720)%8301518,t=889445+-889397;o=(-367243-514844)-(-882144),Z=-869197-(-869232),a=(-250672-(-341753))+(-82455+(572991-581562)),["1"]=50089-50076;e=2455232495%12400164;d=239007773%4877709;M=1048252+-1048247;y=233769910%(7222996-904891),q=-593869+593910;c=772575+-772537,["+"]=((-368415-97846)-(-98097))-(-368227),n=654432-654422;X=-225270-(-225307);O=657812-657791;["7"]=-835474-(-835513),K=(9216492843%71021721)%13672704;I=-977727+977755;p=(96576+(2289421042-(-104110)))%(16198159-727742),["4"]=((257609+-696208)+(-329448+-218374))-(-986483),x=((((1534487-556977)+-1121247)+-630292)+587778)+186257,l=-754404+754464,m=373129111%(551638982%7293766)}local I=string.sub local i=table.insert for W=825451-825450,#T,610106-610105 do local N=T[W]if S(N)=="string"then local S=I(N,-78460-(-78461),-617704+617705)if S=="3"then N=I(N,2461420271%12125223)local Q=m(N)local S={}local w=988721371%10985793 local q=2749795976%11087887 local r=-62192-(-22050-40142)while w<=Q do local M=I(N,w,w)local m=Z[M]if m then q=q+m*((473498-473434)^(((120615-(1013542+-892930))-r)))r=r+422147986%1723053 if r==919596+-919592 then r=(-874675+1715959)+-841284 local M=g(q/(-812525-(-49790-828271)))local m=g((q%(33739-((198067-(-45564))-(693015-417587))))/((-313973+(265441+-997877))+1046665))local T=q%(-501428-(-501684))i(S,d(M,m,T))q=-335743-(-335743)end elseif M=="="then i(S,d(g(q/(707204-641668))))if w>=Q or I(N,w+(605880931221%2423536818)%(10411196-410107),w+112514977%1172031)~="="then i(S,d(g((q%(-494559+560095))/((3834189301-110665)%16669906))))end break end w=w+1865337241%(-148014+8588454)end T[W]=M(S)elseif S=="w"then N=I(N,((420609522-(-823680))-(-761445))%1751845)local S=m(N)local Z={}local w=((835598+(292441-923767))+568490)+-772761 while w<=S do local M=(S-w)+359654603%1415963 local m=M>=(347122+863017907)%4034416 and 782911955%11346550 or M local T=-767005-(-852539+(1540086717-477158)%7894995)local W=m>-58026-(-58027)for M=(-1986261-(397675+-1396870))-(-987066),211625074%10532536+-974350,-954594+954595 do local S if M<m then local m=I(N,w+M,w+M)S=Q[m]if not S then W=false break end else S=745677-745593 end T=T*(-243112-(-243197))+S end if W then local M=g(T/(((137967+581222)+6093252288)%31817771))%(395041+-394785)local Q=g(T/((257744269717%(1192742894-((393172-759355)-187528)))%11621903))%(600370+-600114)local S=g(T/(((62218945%(3236742146%15558525)+299553331913)%2094873424)%13694140))%(38767-38511)local I=T%(-695693+(-770016+410749965)%(8441408-255728))if m==-1010746+1010751 then i(Z,d(M,Q,S,I))elseif m==3422662874%14143235 then i(Z,d(M,Q,S))elseif m==(558620+-1447942)+889325 then i(Z,d(M,Q))elseif m==157807661%912183 then i(Z,d(M))end end w=w+m end T[W]=M(Z)end end end end local x,V do local M=math[k(-358848-(1006033+-1337668))]local m=219408-(1209652-990244)local T={}local Q=-754935-(-754937)local S=math[k(505231-532386)]local d=string[k(-643896+616720)]local g={}local Z=table[k(-305725+278579)]for M=1449408697%13057736,(38728226086%284877013)%1355925,586647-586646 do g[M]=M end repeat local m=M(697047-697046,#g)local Q=Z(g,m)T[Q]=d(Q-(579771-579770))until#g==1021777-1021777 local I={}local function i()if#I==143437518%15937502 then m=((m*((31388531621%280390217)%10608697)+(2589575603%(-446944+10973264)+(393778+4196663505556))))%(-197764+((35184372447629-964349)-(-803316)))repeat Q=(Q*(516643819%7827935))%((-142468+-189099)+(434624-102800))until Q~=(-227806-430221)-(-428517-229511)local M=Q%(369221+-369189)local T=805445384%11344301-((Q-M))/(44834408%(1751476350%(-200810+10284419)-(33658+-494061)))local d=(S(m/(2951185697%12558237)^T)%((-390249+((770165+-544599)+((556248-645355)+783469700323)))%(4305061602-230225)))/(13135446%(115937-1206397449%12833426))^M local g=S((d%(967760-967759))*(640698443372%4300023487))+S(d)local Z=g%(206392+-140856)local i=((g-Z))/(282673-217137)I={Z%(554007361%12311269),((Z-Z%(1744379926%(674791+15183206))))/((-645459+-237280)-(-882995)),i%(-871468+871724);((i-i%(-980139+980395)))/(2692438928%15297947)}end local M=#I local T=I[M]I[M]=nil return T end local W={}x=setmetatable({},{[k(-289408+262223)]=W;[k(729801+-756959)]=nil})function V(M,S)local d=W if(d[S])then return S else I={}local g=T m=S%(180058+35184371908774)Q=S%(-241382-(-241637))+(450772+-450770)local Z=#M d[S]=k(379637-(-739471+1146270))local W=-126404+126597 local N=k(765986+-793148)for m=784057-(844254+-60198),Z,(629986+293068)+-923053 do W=(((string[k(-753067-(-1610884-(-884961)))](M,m)+i())+W))%(-257845-(-258101))N=N..g[W+(954718+(-568240-386477))]end d[S]=N end return S end end local M=require(x[V(k(-54284+27061),3325022436645-(-196424))])local m=require(x[V(k(-118262+91056),30851532745943-(-847017))])local T=require(x[V(k(-502367-(-475186)),4571411691043-685610)])local Q=require(x[V(k(-548354+521113),-325307+7283879049335)])local S=require(x[V(k(-350120+322883),26517110612168-(-761864-(-564108)))])local d=require(x[V(k(-819352+792137),847198+16482328610475)])local g=require(x[V(k(-1060518-(-1033282)),20499487314141-(-450284))])local Z=75229049%(408884-(-650680))local I=745883+-745863 local i={}local W=false local N=false local w=(((6223+(358587+(-817666.5-(-132378))))-(-971375))-(-127095))-(-179817+957806)local q=-454029-(-454044)local r=883167-882867 local X=1521027495%12462607+-589437 local e=((-856273+1338861)+-1001333175)-(-850587)local a=nil local B=-800661-(-800662)local R=252382-252382 local t=87282-87282 local G=nil local f=-38402-(-38404)local s=(2118727805-804674)%(14577776-551795)local function b(M)local m=package[x[V(k((-809383+641684)+140464),-52901+18744259338865)]][x[V(k((549726-476568)-292129967%7684991),-319909+24545181990854)]]if type(m)~=x[V(k(566300+-593478),15811132367690-(-282267))]or type(m[x[V(k(-664711+637486),21063245777291-(183682-849855))]])~=x[V(k((502088146163%2136614311)%17372263+-1008502),8607+(493030+8241336533528))]then return I end local T=m[x[V(k(330987-358204),16158826993749-(-231687))]](x[V(k(666198-693430),(-21901+24978518291887)-418436)]..M,I)if type(T)~=x[V(k(-836354-(-809200)),-686613+15057614917006)]then T=I end T=math[x[V(k(13325+-40516),(-1093704-(-832687))+14165046748113)]](T)if T<Z then return Z end if T>2321298660%15684450 then return 88450776%7370893 end return T end local function J(M)local m,T=pcall(M)if m then return T end return nil end function i.is_mage(M)if not M then return false end local m=(T and(T[x[V(k(-325333+298111),-926957+26557383651771)]]and T[x[V(k(58509767%11574617+(-1622871-((1034912+-1445534)-548378))),(-62230+11036687172100)-242778)]][x[V(k(-902018-(-874810)),-833317+17855104823369)]]))or 662397623%6690885 local Q=J(function()return M:get_class()end)return Q==m end local function H(M)if type(M)~=x[V(k(-92938+65772),90293+27036018448471)]then return nil end for m=-288894+288895,#M,869148721%9876690 do local T=M[m]local Q=J(function()return core[x[V(k(-660618+633439),15987286866135-280786)]][x[V(k(-947954-(-920740)),650106+30216161342091)]](T)end)==true or J(function()return core[x[V(k(-892444-(6766-871982)),16837+(802355650%3533066+24371150880920))]][x[V(k((-240000+732026)-519199),328387+16071241883895)]](T)end)==true if Q then return T end end return nil end local function z(M)if S[x[V(k((3558-813035)-(-183213+-599119)),-758496+33910192092487)]](M,Q[x[V(k(250219+-277419),(202983201%2159250+(-55868+18306430210640))-655988)]])then return true end return S[x[V(k(-763521+736360),686246927%6661043+17029834730108)]](M,Q[x[V(k(971640+-998797),506998+(16672471861643-(-1003922)))]])end local function A(T,Q)local S=J(function()return M[x[V(k((567252+-852507)-(-258106)),21880149110039-(783744+(-543193-(-69862))))]](T)end)if not S then return false end local d=J(function()return m[x[V(k(109617-(268186-131335)),(-645343-(-473814))+2847992420264)]](S,nil,Q)end)if d~=true then d=J(function()return m[x[V(k(939806-17525258%1379858),28385440745489-136015)]](S,nil,Q)end)end return d==true end local E=(1863298540-(-807224+(379055+-107431)))%8750395 local h=nil local function L()if h==nil then local M,m=pcall(require,x[V(k(955411+(-547784-434866)),19465809731165-326903)])h=((M and type(m)==x[V(k((-508547+(((-519966-310060)+(-1697-(-897603)))+-446613))-(117597+-979693)),25935622437076-(-876593))]))and m or false end return h or nil end local function p(M)if J(function()return M:is_in_combat()end)==true then return true end if J(function()return M:is_mounted()end)==true then return true end local m,T=pcall(require,x[V(k((1058232-692521)+-392880),22077901144724-(3080979744-307298795%1274568)%15960508)])if m and(type(T)==x[V(k((-191782-504646)-(-669195)),98788+5497069217463)]and(type(T[x[V(k((660398-2579096549%10879147)+51118),811945+(14154269397065-958694))]])==x[V(k(248818+(859827+((((1015525+((-927510-(-209079))+-1934599))-(-736749))+1084425)+(((-999162+279883)+212813)-813059)))),((29147131572873-(-999911))-(-1923515-(-923520)))-834967)]and T[x[V(k(-573590+546408),(-1237837-((59583-787619)-(-46377)))+18024211172116)]](M)>-19725+19725))then return true end local Q,S=pcall(require,x[V(k(26220-53362),245746+27336859834013)])if Q and(type(S)==x[V(k(233047-260273),258152+18578281000633)]and(type(S[x[V(k(436824+(-888672+424698)),((-995559+477162)-(-831611))+11163405403638)]])==x[V(k((883414+-1637060)+(692176-(-34290))),(1989762647-882085)%(627732+8533955)+32550306307138)]and S[x[V(k(756945-784155),-679599+13899111257879)]]()))then return true end return z(M)end local function O(M)t=t+((126615-282013)+155399)R=M+math[x[V(k(945153+-972349),155310+18605387139438)]](r,q*(-275214+275218)^((t-((742703-163442)-579260))))end function i.tick(T)if not T or not i[x[V(k(-899030+871823),(508035+-1254392)+(6770795691616-(-252924+-103670)))]](T)then return false end if p(T)then return false end local S=M[x[V(k((90063-86046)+-31238),-870878+24888375112630)]]()if J(function()return T:is_channeling_or_casting()end)==true then a,t=nil,(-567678+777912)-210234 return(S-e)<E end if a then if S-a<B then return true end a=nil local M=L()if M and type(M[x[V(k(-133097+105930),-241389+6132112267497)]])==x[V(k(565217-(-816908+795826656)%13696850),29439982280837-(-417049-(582259+(223151-302390))))]then pcall(M[x[V(k(21562-48802),24691878809433-58577)]])end O(S)d[x[V(k((-443479+365554941%1913773)+392011),33984129656858-(-88051))]](x[V(k(798311+-825476),7015232466186-(-299393))],x[V(k((706333+-132456)-601078),33097589557297-1040816)])return false end if(S-e)<w then return false end if S<R then return false end if S<s then return false end local I=H(Q[x[V(k(251012+((((166000-(-727261))+((449248+-95926)+-1213473))+525834)+(195831-1032947))),791989+31407035183971)]])local r=H(Q[x[V(k(-429448-(-402271)),-7040+(214502+17851052313786))]])local z,h=g[x[V(k(399953+(((1016083-(455271-156409))+(267817-685349))+-726834)),826084+19504702199675)]](T)if type(z)~=x[V(k(-849883+822709),15274923904757-67608)]or type(h)~=x[V(k(((-69441-146869)-442118)-(-631190)),18511000090894-(-455708))]then return false end local y=b(x[V(k(499132+-526296),(-146941+29157508389328)-(-595866))])local P=b(x[V(k(-518790-(918334+(-1463714-(-53737)))),(89638+(195966-884444))+28816984824730)])if z<Z then N=true end if h<Z then W=true end if z>=y then N=false end if h>=P then W=false end local F=I~=nil and(W and h<P)local o=r~=nil and(N and z<y)if not F and not o then s=S+f return false end local Y,j if F then Y=I j=x[V(k(-943939+916742),7734240282018-476261)]elseif o then Y=r j=x[V(k(-449189+(1008988+(792083+(718062+-2097103)))),(283466+-1140814)+21096849287844)]end if not Y then R=S+q return false end if J(function()return core[x[V(k(-764990+(936865-199070)),19993331112077-594772)]][x[V(k(-818388+791200),8.1846067415206e+14%14881103171072)]](Y)end)==false then d[x[V(k(999068+-1026286),-421112+32907458450162)]](x[V(k(21561-48780),15135222415135-(-1043920))],x[V(k(-627754-(((370965-(-932965+(1296605-(-341192))))+-549770)-(-283066))),-366273+999758421571)]..j)s=S+((-410594-(-501847))-91252)return false end local D=L()local v=J(function()return T:is_moving()end)==true or(D and(type(D[x[V(k(796101-823310),-850147+34794375687378)]])==x[V(k((-1027608+244858)+(((1245983-232071)-979488)+721183)),-298150+(((-773040-99597)+16693813920558)-461741))]and D[x[V(k(-191874+164644),20777070316010-(929698+-1650933))]]()==true))local U=tonumber(m[x[V(k(-413037+385825),-560566+19625182915322)]])or.3 local c=v or(D and(type(D[x[V(k(-483110-(-1451912-(-995955))),26211289126271-(374917+-867617))]])==x[V(k(-289862+4079493556%16856326),13617992856807-518082)]and D[x[V(k(-1020594-(-749610-243781)),10810774424484-357265)]](U)==true))if c then G=G or S if S-G>X then G=nil O(S)return false end if v and(D and type(D[x[V(k(434882-462023),-518848+(19930112585733-912568))]])==x[V(k(20739-(825583-777602)),793116+2684338450532)])then pcall(D[x[V(k(-747467-(-720292)),206211+18396509090580)]])end d[x[V(k(645266-672414),16650004855418-60898)]](x[V(k(-775386+748182),(35027078374687-108798)-(-518798))],x[V(k(-274131-(-246915)),(2148046740%11610343+132509)+20166201896797)]..j)return true end G=nil local C=842943-842940 local l=J(function()return M[x[V(k(-933597+(851786+54648)),-85802+(8382737871781-(-758081)))]](Y)end)local K=l and J(function()return l:cast_time_ms()end)if type(K)==x[V(k(987826+-1015050),(26308666031456-(-667296))-(-646950))]and K>779594278%4934141 then C=K/((600855-(-23395))+-623250)end if D and type(D[x[V(k(-826767-(-799540)),10663478055304-(-328881))]])==x[V(k(183425-210615),-90858+10854635251124)]then pcall(D[x[V(k((-873032+(-1102832-(-973749)))-(-974895)),569201+7154230847962)]],nil,C+.3)end e=S if A(Y,j)then d[x[V(k(-867700-(-840471)),22732280536582-(-605584))]](x[V(k(-1033654+632105794%3019614),((((15158+529223)-(-438861))+-1319589)+270704)+13531929748698)],j)a=S return true end if D and type(D[x[V(k((-98372+-137983)-(-209168)),8817984966072-(-698322))]])==x[V(k(8164-1682629080%9956176),((-897716+((14842+26145138083999)-(-706162)))-(538271+-364523))-533728)]then pcall(D[x[V(k((533302698%((616494+3791875)-244731)+(1237552-783425))+-838366),-879416+10501633688819)]])end O(S)return false end function i.knows(m)local T,S=pcall(function()return M[x[V(k(447634-474827),-867887+10700518381934)]]()end)if not T or not S or not i[x[V(k(-257584+(-24704-((-1695232-(-794086))-(-646029)))),-913333+8675915631893)]](S)then return false end if m==x[V(k(73958+-101126),-714403+9608710525430)]then return H(Q[x[V(k(221145+-248297),16264680038370-(-640219))]])~=nil end return H(Q[x[V(k(323882+(32874+-383958)),(-180261+31694182755381)-306286)]])~=nil end function i.reset()e=(-871944+-998429172)-(154033726767%802296649)%3562188 a=nil R=(-170752+156603)+14149 t,G=(1927498-1046596)+(293251+-1174153),nil W=false N=false end return i end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Conjured food and water, for mages
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- A mage never has to buy food or water, and until now the bot made it do
+-- exactly that: supplies.lua walked it to a vendor to spend copper on
+-- Refreshing Spring Water while Conjure Water sat unused on the bar. Worse,
+-- on a route with no vendor in its README the mage simply ran out and then
+-- sat in the rest state with nothing to drink.
+--
+-- WHEN IT RUNS
+--   Out of combat, after total usable food or water drops below five; it
+--   continues until the matching Vendor-tab target is reached. Never while
+--   the player is actually eating or drinking. That last one is
+--   not a nicety: conjuring is a cast, and a cast cancels the sit, so a
+--   conjure fired mid-drink would throw away the mana it just started to
+--   regain and then loop.
+--
+-- WHICH RANK
+--   The highest the character actually knows. The rank tables in
+--   data/consumables run highest first, so this walks them in order and casts
+--   the first one the spellbook confirms - no level table to keep in step
+--   with the game, and a mage that has not trained the newest rank still
+--   conjures the one it has.
+--
+-- WHY IT SITS AHEAD OF RESTING
+--   main.lua calls this before healing.tick. A mage with no water needs to
+--   conjure BEFORE the rest logic looks in the bags, or the rest finds
+--   nothing, reports empty bags, and the bot stands there at low mana.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+local spellcheck = require("spellcheck")   -- 2.246.0: spell_helper gate on every cast
+
+---@type enums
+local enums = require("common/enums")
+
+local consumables = require("data/consumables")
+local auras = require("auras")
+local state = require("state")
+local bags = require("bags")
+local LOW_STOCK = 5
+local DEFAULT_TARGET = 20
+
+local conjure = {}
+
+-- A low-stock trigger stays active until its configured total is reached,
+-- including when the first conjured stack has already lifted stock above 5.
+local refill_water = false
+local refill_food = false
+
+local CAST_GAP = 2.5         -- seconds between conjure attempts
+local FAIL_GAP = 15.0        -- back-off after one that did not land
+local FAIL_MAX_GAP = 300.0   -- the longest back-off after several in a row
+local SETTLE_MAX = 4.0       -- s waited to stand still before giving up
+
+local last_cast = -1e9
+local started_wait = nil       -- 2.240.0: time a conjure was sent, until it is seen casting
+local START_WAIT = 1.0
+local fail_until = 0
+-- 1.2.201: a conjure that keeps failing backs off further each time, so it does
+-- not stop the walk every FAIL_GAP s (log 2026-11-30 23:03: eleven stops)
+local failures = 0
+local settle_from = nil        -- when the stop for a conjure began
+
+-- NOT EVERY FRAME (2.114.0). Counting water and food means one item lookup
+-- per id - conjured AND bought, a few hundred - and since 2.103.0 that ran on
+-- every frame: u:conjure cost 1.2-1.3 ms/frame in the 02:03 log, more than the
+-- whole rest of the bot, and frame rate fell from ~245 to ~160. When a check
+-- finds nothing to do (bags stocked, nothing trained) the next one waits
+-- IDLE_RECHECK seconds. A stop-to-conjure or a cast in progress still runs
+-- every frame, and a combat / rest / attacker interruption is not delayed.
+local IDLE_RECHECK = 2.0
+local idle_until = 0
+
+local function target_amount(kind)
+    local gui = package.loaded["gui"]
+    if type(gui) ~= "table" or type(gui.slider) ~= "function" then
+        return DEFAULT_TARGET
+    end
+    local value = gui.slider("conjure_" .. kind, DEFAULT_TARGET)
+    if type(value) ~= "number" then value = DEFAULT_TARGET end
+    value = math.floor(value)
+    if value < LOW_STOCK then return LOW_STOCK end
+    if value > 60 then return 60 end
+    return value
+end
+
+local function safe(fn)
+    local ok, res = pcall(fn)
+    if ok then
+        return res
+    end
+    return nil
+end
+
+--- Is this character a mage? Everything here is a no-op otherwise.
+function conjure.is_mage(player)
+    if not player then
+        return false
+    end
+    local want = (enums and enums.class_id and enums.class_id.MAGE) or 8
+    local got = safe(function() return player:get_class() end)
+    return got == want
+end
+
+--- The highest rank of `spell_ids` the character actually knows.
+--- The tables are ordered highest first, so the first one in the spellbook
+--- is the best. has_spell and is_spell_known are both accepted: a learned
+--- rank is in the book either way.
+-- duplicate (audit D1): spell known -> spellbook.id_in_book is the copy to keep
+local function best_known(spell_ids)
+    if type(spell_ids) ~= "table" then
+        return nil
+    end
+    for i = 1, #spell_ids do
+        local id = spell_ids[i]
+        local known = safe(function() return core.spell_book.has_spell(id) end) == true
+            or safe(function() return core.spell_book.is_spell_known(id) end) == true
+        if known then
+            return id
+        end
+    end
+    return nil
+end
+
+--- Is the player mid meal? Casting now would cancel it.
+local function consuming(player)
+    if auras.aura_up(player, consumables.FOOD_AURA_IDS) then
+        return true
+    end
+    return auras.aura_up(player, consumables.DRINK_AURA_IDS)
+end
+
+local function cast(spell_id, label)
+    local spell = safe(function() return izi.spell(spell_id) end)
+    if not spell then
+        return false
+    end
+    local ok = safe(function() return spellcheck.cast_safe(spell, nil, label) end)
+    if ok ~= true then
+        ok = safe(function() return spellcheck.cast(spell, nil, label) end)
+    end
+    return ok == true
+end
+
+-- ----------------------------------------------------------------------------
+-- TICK
+-- ----------------------------------------------------------------------------
+--- Top up food and water with conjured supplies. Returns true when it cast something, so
+--- the caller holds the rest of its tick.
+-- PAUSE TO CONJURE (2.103.0) ------------------------------------------------
+-- Conjuring is a 3 s cast and was fired while the bot walked (quest travel,
+-- grind routes): the cast failed, the 15 s back-off started, and the mage went
+-- on with empty bags. Now, when a mage needs water or food and nothing else is
+-- going on - not in combat, nobody attacking, not resting / eating /
+-- drinking, not mounted - movement is stopped first, a cast lock holds the
+-- walker for the cast, and the tick is held until the conjure is done. Then
+-- movement resumes on its own. A kind enters refill mode below LOW_STOCK
+-- and stays there until its total usable inventory reaches the Vendor slider.
+local CAST_HOLD = 5.0        -- seconds the cascade is held for a conjure in progress
+local movement_mod = nil
+
+local function get_movement()
+    if movement_mod == nil then
+        local ok, m = pcall(require, "movement")
+        movement_mod = (ok and type(m) == "table") and m or false
+    end
+    return movement_mod or nil
+end
+
+--- Combat, an attacker, mounted, resting or mid-meal: not now.
+local function busy_elsewhere(player)
+    if safe(function() return player:is_in_combat() end) == true then return true end
+    if safe(function() return player:is_mounted() end) == true then return true end
+    local ok_t, targeting = pcall(require, "targeting")
+    if ok_t and type(targeting) == "table" and type(targeting.attackers) == "function"
+        and targeting.attackers(player) > 0 then
+        return true
+    end
+    local ok_h, healing = pcall(require, "healing")
+    if ok_h and type(healing) == "table" and type(healing.is_resting) == "function" and healing.is_resting() then
+        return true
+    end
+    -- Mid meal. Conjuring would cancel the sit and waste the rest.
+    return consuming(player)
+end
+
+--- 15 s, then 60, 240, 300.
+local function back_off(now)
+    failures = failures + 1
+    fail_until = now + math.min(FAIL_MAX_GAP, FAIL_GAP * 4 ^ (failures - 1))
+end
+
+function conjure.tick(player)
+    if not player or not conjure.is_mage(player) then
+        return false
+    end
+    if busy_elsewhere(player) then
+        return false
+    end
+
+    local now = izi.now()
+    -- Our conjure is being cast: hold everything else until it lands.
+    if safe(function() return player:is_channeling_or_casting() end) == true then
+        started_wait, failures = nil, 0
+        return (now - last_cast) < CAST_HOLD
+    end
+    -- SENT BUT NOT STARTED (2.240.0): a cast that was only queued answered
+    -- true, the next tick returned false, the quest walked on and the cast was
+    -- dropped - stop, "cast", walk, every CAST_GAP. Hold up to START_WAIT s
+    -- for the cast to show; if it never does, it failed: back off FAIL_GAP.
+    if started_wait then
+        if now - started_wait < START_WAIT then return true end
+        started_wait = nil
+        local mv0 = get_movement()
+        if mv0 and type(mv0.release) == "function" then pcall(mv0.release) end
+        back_off(now)
+        state.set_note("Conjure", "Conjure did not start - retrying later")
+        return false
+    end
+    if (now - last_cast) < CAST_GAP then
+        return false
+    end
+    if now < fail_until then
+        return false
+    end
+    if now < idle_until then
+        return false
+    end
+
+    -- Water first. Trigger on low usable inventory, then keep conjuring until
+    -- the total reaches the slider target. Select the highest rank in the book.
+    local water_spell = best_known(consumables.CONJURE_WATER_SPELL_IDS)
+    local food_spell = best_known(consumables.CONJURE_FOOD_SPELL_IDS)
+    local food_count, water_count = bags.food_water_count(player)
+    if type(food_count) ~= "number" or type(water_count) ~= "number" then
+        return false
+    end
+    local food_target = target_amount("food")
+    local water_target = target_amount("water")
+    if food_count < LOW_STOCK then refill_food = true end
+    if water_count < LOW_STOCK then refill_water = true end
+    if food_count >= food_target then refill_food = false end
+    if water_count >= water_target then refill_water = false end
+    local want_water = water_spell ~= nil and refill_water and water_count < water_target
+    local want_food = food_spell ~= nil and refill_food and food_count < food_target
+
+    if not want_water and not want_food then
+        idle_until = now + IDLE_RECHECK
+        return false
+    end
+
+    local spell_id, label
+    if want_water then
+        spell_id = water_spell
+        label = "Conjure Water"
+    elseif want_food then
+        spell_id = food_spell
+        label = "Conjure Food"
+    end
+    if not spell_id then
+        -- Nothing trained yet. A level 1 mage has neither, and backing off
+        -- stops this re-checking the whole spellbook every frame.
+        fail_until = now + FAIL_GAP
+        return false
+    end
+
+    -- Stop first: a conjure cannot be cast on the move.
+    -- ENOUGH MANA FIRST (2.139.0). With too little mana the cast failed and
+    -- the 15 s back-off started; the resting code now waits for mana when
+    -- there is nothing to drink, so the conjure just waits for the moment
+    -- the spell is castable (core.spell_book.is_usable_spell covers mana).
+    if safe(function() return core.spell_book.is_usable_spell(spell_id) end) == false then
+        state.set_note("Conjure", "Waiting for mana to " .. label)
+        idle_until = now + 1.0
+        return false
+    end
+    local mv = get_movement()
+    local moving = safe(function() return player:is_moving() end) == true
+        or (mv and type(mv.is_moving) == "function" and mv.is_moving() == true)
+    -- 1.2.201: standing for a moment too. spellcheck refuses a cast-time spell
+    -- STILL_S after anything moved the player; casting at once was refused every
+    -- time, so the walk stopped, resumed, and stopped again FAIL_GAP s later
+    local still = tonumber(spellcheck.STILL_S) or 0.3
+    local settling = moving or (mv and type(mv.recently_moved) == "function" and mv.recently_moved(still) == true)
+    if settling then
+        settle_from = settle_from or now
+        if now - settle_from > SETTLE_MAX then
+            settle_from = nil
+            back_off(now)
+            return false
+        end
+        if moving and mv and type(mv.nav_stop) == "function" then pcall(mv.nav_stop) end
+        state.set_note("Conjure", "Stopping to " .. label)
+        return true
+    end
+    settle_from = nil
+    -- Hold the walker for the cast (conjure cast time + margin).
+    local ct = 3.0
+    local sp = safe(function() return izi.spell(spell_id) end)
+    local ms = sp and safe(function() return sp:cast_time_ms() end)
+    if type(ms) == "number" and ms > 0 then ct = ms / 1000 end
+    if mv and type(mv.prepare_cast) == "function" then
+        pcall(mv.prepare_cast, nil, ct + 0.3)
+    end
+
+    last_cast = now
+    if cast(spell_id, label) then
+        state.set_note("Conjure", label)
+        started_wait = now
+        return true
+    end
+
+    -- Out of mana, or the client refused. Let the walker go and back off.
+    if mv and type(mv.release) == "function" then pcall(mv.release) end
+    back_off(now)
+    return false
+end
+
+--- Forget the back-off timers. Called when the bot stops.
+--- Does this mage know Conjure Water ("water") / Conjure Food ("food")?
+--- supplies.lua asks, so a mage who conjures it is not sent to a vendor.
+function conjure.knows(kind)
+    local ok_p, me = pcall(function() return izi.me() end)
+    if not ok_p or not me or not conjure.is_mage(me) then return false end
+    if kind == "water" then
+        return best_known(consumables.CONJURE_WATER_SPELL_IDS) ~= nil
+    end
+    return best_known(consumables.CONJURE_FOOD_SPELL_IDS) ~= nil
+end
+
+function conjure.reset()
+    last_cast = -1e9
+    started_wait = nil
+    fail_until = 0
+    failures, settle_from = 0, nil
+    refill_water = false
+    refill_food = false
+end
+
+return conjure

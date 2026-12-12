@@ -1,1 +1,152 @@
-return(function(...)local P={".DcDUmRNWSzBHJANsOx==";".Hn3x",".",".SWRl77snMojplQm8PLXR7h+Rb2YFPwZRs5UA4Kq6wsqnIqJyaF56smV5wA5q2UQiDdyilpk/jHx+z6pvAOMpt35XN/dWthDCOTYgTcpM5ITsv1/BOMrXGo0IiiqJuzOc0eK=","C/:>GCu^","CbJ+!u";"C\\j`U\'_C^",".0ttY";"CIK?6QK6G-<TH3/Jr8s>Y","CK>!?84ITEB";".14H/","C?C@&N_8J>p7[oMF";".bmn83EK3/RgjK6ecKkZf";".iUWqXG+Qd95223DZ";".JpHIolr+J07bcBQxtLUl9r==";".guCF","C6T_","CaX+Ek`R";"C9JL]&PF12",".TevWDog2Pi==";"CaZVS_sFun-;se_5]rM";"CkLm","C!ku";"CZC","C9:$8+";"Clm%N","Cag?V",".KVbFpnH6",".mE5bp06bLVBu28Iil+kQNNAVZglkyOn+n1tl";".MOJZ4f4q";"CaZCG_.(.M";"C$l4N<<BA";".mVumewFFd42vLZuJTw==","CdNO\\",".kidAuep=";"C4^/m5akZ)R/O2?1:%Ujm,\"oc0","C<]m+6IZrooW$3Cf","C4WD";"C+g/e7";"CM?[U",".y6OoMT9bWmo+TYdLXRC7",".vXn4TwJTEv+OmR7UMZgbMXS/DpK518hZAZrbAeRx",".C1aRri==","C_)h#30coPOnq</A\'Nu<#","CX&W(=Y3V",".ZsviZebKli==";"C)ZQtG3k+gji6jjP8*@kkN:8\\6(q\"u*_Uo_[4/gp6L2D3)J^`Cpd(9m,";".w+OrDrx=",".oZNe","Cd><])","C9JLt1qV6KGb\'_0",".2pWhoDZzHId=",".JE2ljx==",".O+0x3x==";".AGegYEjkcr==";".1lQX3oi=",".lrRRiS2=",".we3y+x==","C`R+f3","CRkgHU",".hq4Ibspjw2DwLT5/8i==";"CjHpE`p<","C:P?k-","Cl$",".8bKiQWp=",".fM1B5hbwA9BwjZ12DRYHyr==",".XPyCCi==","C&N";"CNs<]";".BUWz2BFeomtE";"CnAg",".uJlsIaK=",".2M00jr==","C,^V`.C6YU\\Z%cekbr%k@";"C/9n+.,3nR",".svJEpr==";".mACclX9P9N7ahtwI",".ZgrjqX7VJWdEx6c6iJwX","C`NMV%",".JPNJbdqm9w==";".J9C4oR+N1Sj=","C0Z;o",".jJ8SuC4P",".7BRk8ZqJe9qAMLtXnq9wKBhpyx==","CM1:clXH\"[+o\"+`]e:)o",".Eht2qEXmtzqrt4OViBZn",".d+eTYEB=","CFKrMQ&Ja8I7K",".jI0sVpg="}local function k(U)return P[U-1019275188%(4140346-((-96785+-8396)+-186049))]end for U,p in ipairs({{(-61855+-980834)-(-1042690),(61214677098%(28971692811%281426663))%3183142};{908149-908148;-736688-(-736761)},{877363994%10967049;-870065-(-870154)}})do while p[-968291+968292]<p[-389442-(-389444)]do P[p[778948+-778947]],P[p[383781-((303714+905093)-825028)]],p[1428439645%13226293],p[1016254+-1016252]=P[p[-767715-(-781764+14047)]],P[p[500993109%11386207]],p[-416509+416510]+95320037%3404287,p[190947127%7637885]-(-789542+789543)end end do local U=string.len local p=string.sub local u=string.char local t=math.floor local a={[";"]=((183976-(-197170))-(528870-289408116%6554127))-878745;C=1367241952%9836273,["1"]=(-1043568+341813184)%(((-414535+-147864)+2573048)-340210),f=2212457656%9180322;F=-640966+640988;["#"]=501814-(302940+198831);[">"]=(912367+-530205)-382082;R=700017+(-1188115-(-488106));K=-460985+461009;a=1306231906%12806195;A=-380882-(-380924),["7"]=901832+-901813,["2"]=-836205-(-836289),P=-217168+217200,["]"]=(-827253+1787775)-960478,["*"]=-497331-(-497398),l=-892814-(-892837);r=-272968-(-272980),c=-13745-(-13790);[")"]=(1592358989-(-174891))%9710572,["`"]=123232278%616161;I=340511834%(2095804-621727),["3"]=-38795-(-38799),["."]=718900-718823;["\\"]=969300913%(4581713-94209);N=944211+-944191,["\'"]=312111-312058,G=260893825%10870576,["!"]=-123988-(-123994),["$"]=-198732+198798;e=-468997-(-468999),j=-716810-(-716838);["="]=-506629-(-506639),S=1322637735%11304596,k=956303-956296,t=(383221-(-48979))-432144;["9"]=-515918+128945053%3669403;Z=129199+-129147,["-"]=165889412%842078;["6"]=-955685-(-955718),X=723321-723285;B=(431992+7906924)%8338853,["^"]=(((585698+30100560178742)%385904710795)%1949007799)%15800787,["<"]=565500611%8078579,i=2358963857%14466926-854905,T=22998236%1277676;J=-405001+((-893113+1229963)-(-68206)),Q=(-316658+321346)-(381763+-377136),O=-857162+857197;M=721116-721037;["/"]=875005-874929;H=296000+-295971,n=-370973-(-371043);u=(-423836+143913)-(-279934),["@"]=1031645+-1031574,Y=-380084-(-380122),s=1036973-1036923;["4"]=3261711995%13422683,m=823885635%(8465712-393418)-511606,E=68483557%5706961,p=397069323%1741532,["?"]=1405262888%9431294;q=750258-(-75999-(381786+-1208006)),["%"]=-279700+279773,["&"]=294369-294304;[","]=-948994+949069,["0"]=(462564-776008)+313495;W=764139555%(2338196159%(21145471-(-189029))),["["]=711370+-711287;d=3570164989%16452373,["8"]=(58114884645%2324683893)%16241057;["+"]=698875-698857;["("]=-412355+(-788609+1200973);h=5215323%((-425814+-374656)-(-937715)),[":"]=40448-40448;U=((3997093359-363059)-355821152%3007129)%16443417;D=379336-379319;o=1978570594%15956214;["5"]=318321613%11368627;L=1039189-1039149;b=92693+-92662,V=-653748+653782;g=(2068671425-180961)%13789936,_=(347616012560%1655363979)%(8017195-540191);["\""]=1427204824%5708819}local q=type local r=P local c=table.insert local X={F=-528454+528485;r=338282+-338250;h=97525-97481,A=989885+-989862,f=(2570466527%10488259+67241961)%13616998;["1"]=-550962-(-550998);I=(-796107-(-988131))+-191997;M=-722936-(-722990),["+"]=-646996-(-647053),p=561508+-561504;L=764402648%3171795,n=-67655-(-67665),U=-430960-(-430975);z=-167020+167029,T=630880+-630866,["9"]=-602882+602901;["0"]=(283704427664%2510696837-(((600056+385532)+782730)-925369))%10753386;B=561857-561837;["7"]=724913+-724874;u=(163507715-(-411409))%8627321;m=125045-125016,O=-943096-(-943147);["8"]=-354270+354275;k=405871+-405854,["4"]=-982596-(-982657);X=655437-655407,P=-581370-(47864-629279),Y=-42425+42432;i=319448544%(-182956+3314804),V=253554+-253520,G=273775-273713,H=1046391+-1046328;o=936381-936339;N=938205+-938145;C=907850+(-443817+-464027);["5"]=(-428974+-442796)-(-871791),l=390192-390143,Q=(1014548+2196824799)%(609081+11738331);S=40433641%8086719;Z=-79110-(-79113),b=602444548%(-188102+4258673);E=556929026%9129984;["6"]=31732+-31691;["2"]=915443+-915419,D=116082-116045;x=2164052803%16775603,J=291450+-291412,["3"]=(281759-447982)+166236,t=97738516%7518346;j=(-764525-(-427083))+(214977+122493);q=-741289-(-741290),e=(1399048-(721865+(1035777+-1343031)))+-984387;y=-449412-(-449471);w=1030232+-1030232;s=292761967%(93644017%7017269),R=-861368+861426,W=1022720-(1117210-94516),g=-371976-(-372032);d=-88621+88673,a=4860-4805;v=261066628%13740347,c=869991876%12793998,["/"]=694149+-694127;K=371211390%(-835032+4439026)}local i=table.concat for T=(622272-475266)-147005,#r,-989821+989822 do local e=r[T]if q(e)=="string"then local q=p(e,425253+-425252,-349184-(-349185))if q=="."then e=p(e,73385+-73383)local a=U(e)local q={}local z=1303056753%7945468 local d=517511+-517511 local l=389955342%12989682+-264882 while z<=a do local U=p(e,z,z)local r=X[U]if r then d=d+r*((3530935604%16422956)^(((400546-400543)-l)))l=l+(-1030781+1030782)if l==((-670681-(-942990))+509933261)%13082194 then l=629562-629562 local U=t(d/(1845694758%7722298))local p=t((d%(2124073932%(11801244-503327)))/(431121-430865))local a=d%(-728692-(-1713110-(-984162)))c(q,u(U,p,a))d=360330+-360330 end elseif U=="="then c(q,u(t(d/(495318-429782))))if z>=a or p(e,z+203944196%6578845,z+1654522816%8314185)~="="then c(q,u(t((d%((679763+(-137580-735543))+258896))/((3395503434%(53663+121775789)-(-90194-817352))%(3734218-(-724762))))))end break end z=z+1694826211%8070601 end r[T]=i(q)elseif q=="C"then e=p(e,-442798-(-442800))local q=U(e)local X={}local z=-483445+483446 while z<=q do local U=(q-z)+((148049-493104)-(-345056))local r=U>=-658372-(-658377)and 69629+-69624 or U local i=688405-688405 local T=r>393283243%3449853 for U=-511711-(-487472-24239),634198274%8932370,-103992-(-103993)do local u if U<r then local t=p(e,z+U,z+U)u=a[t]if not u then T=false break end else u=-134013+134097 end i=i*(283600069%4170588)+u end if T then local U=t(i/(17178465-401249))%(-642211-(-642467))local p=t(i/(368788-303252))%(-672517-(-672773))local a=t(i/(-309720-(-309976)))%(-305313+305569)local q=i%(-997113-(-997369))if r==(2436950699-811494)%15225870 then c(X,u(U,p,a,q))elseif r==-295664+295668 then c(X,u(U,p,a))elseif r==516316-516313 then c(X,u(U,p))elseif r==(211754923301%860820535)%(912260+10323164)then c(X,u(U))end end z=z+r end r[T]=i(X)end end end end local s,B do local U=2716263064%14001356 local p=-670347-(-670349)local u=table[k(10301123%5144193)]local t={}local a=string[k(-909170-(-668515-(509131+-255711)))]local q=math[k(831765-819001)]local r=math[k(-184423+197198)]local c={}for U=(-82542-571387)+653930,209938-(-314963+524645),1103820805%10220563 do t[U]=U end repeat local U=r(-1008746+(759516+249231),#t)local p=u(t,U)c[p]=a(p-2716412057%14763109)until#t==229336308%3017583 local X={}local function i()if#X==(14883191048%(557701+(372032514-((450793-(-771555))-950875))))%4267766 then U=((U*(1045653+-1045540)+(15179820842779-(-962370))))%(35184372190645-101813)repeat p=(p*(233716707%5435271))%(((((400372+-546183)+-173134)+-542749)+162161)-(-724515+24725))until p~=672328+(265217+-937544)local u=p%(814036144%9807664)local t=3368646658%15242745-((p-u))/(1271654598%12976067)local a=(q(U/(580353526%(7840046-1023514)-948304)^t)%(((-1430618-((314054+(1055532-2871997445%15355393))+-1653610))+4295599469)-24533))/((99318+(-1448960-(-532687)))-(-816957))^u local r=q((a%(((-188870+-191524)-(-186536))+193859))*(281018+4294686278))+q(a)local c=r%(432907+-367371)local i=((r-c))/(345926+-280390)X={c%((((-2186400-(-824551))-(-595856))+152849)-(-613400));((c-c%(1041290+-1041034)))/(127695+-127439),i%(-976915+(993373+-16202)),((i-i%((593479+1892032265)%9099161)))/(413259426%(1985244-188465))}end local u=#X local t=X[u]X[u]=nil return t end local T={}s=setmetatable({},{[k(-810824-(-823535))]=T;[k(62013818%2480043)]=nil})function B(u,t)local a=T if(a[t])then return t else X={}local q=c U=t%(170452+35184371918380)p=t%((996970+-1126017)+129302)+(-961715+(1681841-720124))local r=#u a[t]=k(-273904+286688)local T=963458-963311 local e=k(936533+((-315957-857900)-(-250108)))for U=-64515-(-64516),r,-1041301+1041302 do T=(((string[k(3574887844%15083861)](u,U)+i())+T))%(-390635+390891)e=e..q[T+1198953253%11101419]end a[t]=e end return t end end local U=require(s[B(k(205045838%12814566),13420369457220-(-920597))])local p={}local u,t=-928408-(-928448),(43329016-(-215049))%340188 local a=1.2 local q=-582131+(910239+((-244375-(-26109))+-109836))local r=-373869.5-(-373872)local c=252048933%4667572 local X=nil local i=(-999698880-860733)-(-559613)local T,e=nil,false local function z()if e then return T end e=true local U,p=pcall(require,s[B(k((-458975+63910)+407799),-139506+20099733925165)])if U and type(p)==s[B(k(1221446921%6231807),20256635715655-(-305850))]then T=p pcall(p[s[B(k(-160387-(801406-974570)),-960681+10852646890100)]],p,true)pcall(p[s[B(k(781763+-769038),(247955+31418567873423)-(-424736))]],p,1040751.5-1040750)pcall(p[s[B(k(319802-307026),21126687359628-71154)]],p,.8)pcall(p[s[B(k(1003292-990579),21017948865694-19420)]],p,.3)end return T end local function d(U)local p=select(-393138-(-393140),pcall(U[s[B(k((67941769-792486)%(926553+443580)),359724+((179668+34932355868798)-(-801782)))]],U))local u=select(((-1340902-(-690653))+528871)+121380,pcall(U[s[B(k((937997562-16730)%10770064+-972536),9169353527082-119575)]],U))return p==true or u==true end local function l(p)local u=z()if u then pcall(u[s[B(k(1719378180%12194081),(-1025778-((-937275-(-694294))+-693442))+1236086823537)]],u)pcall(u[s[B(k(-552537+(-643678+1209005)),1387993577381-(124017-(-674505)))]],u)end if X and p then U[s[B(k(1016318+-1003537),31411078558985-(-598482))]](s[B(k(847146-706596354%4833986),32452010538055-(-716003))],s[B(k(755652-742923),-606391+14698550189253)],X[s[B(k(577382-564627),(-615374+29982117672790)-990081)]],p)end X=nil end function p.active()return X~=nil end function p.available()return z()~=nil end function p.off_angle(p,u,t)local a,q=pcall(p[s[B(k(-548778+561571),27590236348511-423717)]],p)local r,c=pcall(p[s[B(k(-704437+717232),9907873255908-(451311-(872196+-429371)))]],p)local X,i=U[s[B(k(188666200%6505292),(-815700+28675427972503)-(172954411896%3529728660)%14107640)]](a and q or nil)if not X or not r or type(c)~=s[B(k(-796641+809363),32170145895281-(-61566))]then return nil end local T=math[s[B(k(971160+(((500520+((493533-(-788089+718448))+-2831099))-(-976515))-1887716411%7431295)),(-504071+82583)+9338357979155)]](((((math[s[B(k((61670+764520)+-813436),235455+4581441480056)]](t-i,u-X)-c)+math[s[B(k(683258-670549),-671943+(2198770598060-(-199549)))]]))%(((-705826+705828)*math[s[B(k(156114243%6787023),29029055222890-366322)]])))-math[s[B(k(-505391+((929110+-532121)+121117)),33365321845988-(483486-353628))]])return math[s[B(k(-225955-(-238747)),10003876893975%370514490142)]](T)end local function Q(p,u,t,a,q)local c=z()if not c then return false end do local U=package[s[B(k(-825614+838402),473104+2727552788034)]][s[B(k(-418752-(-431472)),4.0040171722857e+14%((19066748363033-432910)-(-619226+(-141848+(-724136-(-658557))))))]]if U then U[s[B(k(-405967+418684),-903341+28059463037683)]](s[B(k(-993341+1006138),4221926691305-(-897136))]..tostring(p))end end local i,T=pcall(c[s[B(k(199785-340378601%(2549480-(-994182))),-262723+25266795832508)]],c,{[s[B(k(203315+-190599),1014937+8496214874161)]]=u,[s[B(k(((-880326+556646)-294175)-(-630615)),31302720616688-560130)]]=t;[s[B(k(1051820-((1041552+-532232)+(366676+(711027843%11831492-975255)))),-641913+9107623280375)]]=a})if not i or T==false then return false end X={[s[B(k(330307-(((668775-769455218%16366797)-(-508261))+(-1055223-(-411511)))),23043085600763-179677)]]=p;[s[B(k(529881+(-819664-(-302513))),1.9786415312064e+14%9422103008629)]]=U[s[B(k(777919+-765201),81860765538879%4093038938820)]](),[s[B(k(-679245+691995),31965111286938-(-651031))]]=U[s[B(k((840920-1031766)-(-203607)),18431804805226-18766)]]()+((q or r))}return true end function p.face(u,t)local a,q=pcall(require,s[B(k(-835557+848351),31625840078594-((68338494462%458723307)%1877286+-1098310))])if a and(type(q)==s[B(k(-712488-(-725228)),20605312297098-((825106+-1511506)-(-614919)))]and(q[s[B(k(917638-904858),7254855765024-(-830707-(-205800-(-227081))))]]()and not X))then return q[s[B(k(-865396+(880038-1871)),400853+31395992361316)]](u,t)end if X then return X[s[B(k(-55143-(-67894)),671199+8528948016969)]]==s[B(k(-41936+54704),(-653362+17494047901924)-(-133949))]end if not((a and(type(q)==s[B(k(-368272+381051),9808086332961-499824)]and q[s[B(k(-723886-((-981792-(-4356))-(-240788))),29136466205040-(-633945))]]())))and not p[s[B(k(512982+(566644+(765861+-1832729))),72777600438967%(1155200073613-(636186-611398)))]]then p[s[B(k(450704386%4418545),(322177+147462128%14742778)+(-645606+(8364999655611-524103)))]]=true U[s[B(k(272498-259715),834755+14112263318871)]](s[B(k(154864951%((-1917135-(-281392+-672428))+12024184)),(706677+-782914)+6225892587238)])end return false end function p.kite(p,u)if X or not p then return false end if U[s[B(k((-251762-(-871916))-607416),(94669+29951046165905)-1351917601%7387171)]]or U[s[B(k(-364987-(-770180+392415)),6981481415197-(825912+-966109))]]or d(p)then return false end local t,a,c=U[s[B(k(417309+-404535),-778605+6840214687773)]](select((-31676+(1253182869-(1186534-908216)))%6628957,pcall(p[s[B(k((((390586-628852)-(-779048))-947725)+419712),(619163+(9385666597625-(-235642)))-(-837622))]],p)))local i,T=U[s[B(k(1287577673%13995271),16847150953250-824104)]](u)if not t or not i then return false end local e=U[s[B(k(-68098+80825),34618052282752-(750792+(-1517412-(-327985))))]](t,a,i,T)if e<676498153%3033624 then return false end local z=math[s[B(k(-862923+875649),4724064088770-(-549363+97799))]](q,e)if Q(s[B(k(-132695-(-145447)),(29234071996624-2552042216%(548046863%(1030461583%31530440)))-322450)],t+(((i-t))/e)*z,a+(((T-a))/e)*z,c,r)then U[s[B(k(463202-450492),-1045116+2545788237955)]](s[B(k(-248764-(-261550)),632969+6449286986084)],s[B(k(922087+-909348),176072+30448099395532)],z)return true end return false end function p.tick()if not X then return end local p=z()local u=U[s[B(k(367517-354754),222699+17925600194042)]]()if not p or not u then return l(s[B(k(1511195665%((917007527-(-1001993))%10933918)),25905411855944-554773)])end if U[s[B(k((-510737-(-255400))-(-268056)),((646590-811359)+77162284981979)%329753393591)]]()>X[s[B(k(640998-628253),890913465%9788296+27035231845878)]]then return l(s[B(k(627997+-615251),738115+6181485571316)])end if U[s[B(k(1072550251%9166987),1025520+(27155302125443-478609))]]or U[s[B(k(-332446+345179),30013499231679-(-550643))]]then return l(s[B(k(((1001155178%7694697-(153143+2853980045)%15258020)+1239857586)%13331247),(-465021+1030372)+(15500373959238-520794))])end if d(u)then return l(s[B(k(185983-(502316-329064)),-134008+24586714506030)])end local t,a=pcall(p[s[B(k((23032198905%853267976)%10861779),29065417641137-(-330231))]],p)if not t then return l(s[B(k(531770-519017),-242597+8456140881055)])end if a==true then return l(s[B(k(-886446+899193),-917038+12521342545044)])end end function p.release()if X then l(s[B(k(1472894759%9091864),401585+13440672511738)])end local U=package[s[B(k(50419969%800115),14026184866493-(-526019))]][s[B(k(103932-91162),32325483413218-368755)]]if type(U)==s[B(k(459550423%2890174),3946210521310-1006758)]and type(U[s[B(k(-209471+222194),824159+(122870+9709389832508))]])==s[B(k((-1258079-(-735627))+535225),(-938877-52035)+2263890200594)]then pcall(U[s[B(k(-537637+(1213701-663352)),-670389+7680708987910)]],s[B(k(4098915786%16461458),591581+20015213944111)])end end function p.reset()X,i=nil,-1000326441-(-326441)end return p end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- movement/front.lua - face the target and keep enemies in front (Simple Movement)
+-- ============================================================================
+-- 1.2.34 (user: "Use Sylvanas Simple Movement API for all player classes, for facing targets
+-- and keeping enemy position in front of player"). Every class, in a fight:
+--   FACE  The target is more than TURN_DEG off the player's facing -> a short walk
+--         (STEP_YD) toward it with the Simple Movement look_at system turns the player
+--         onto it. At most one per TURN_GAP s; never while casting.
+--   KITE  A fighting enemy is behind the player (movement/combat front_check) -> a
+--         walk of up to KITE_YD toward the point a flee path gave (none under AXIOM) (away from
+--         them all); the followers then trail in front when the player faces them.
+-- Simple Movement (common/utility/simple_movement, colon API) is a walker with no
+-- "face" call, so a face is a very short walk. :process() runs every frame while a
+-- move is active (movement.pulse -> F.tick); a move ends on arrival, after RUN_MAX s,
+-- on a cast, a rest, combat release or a halt, and :stop() / :clear_navigation() always
+-- follow. Travel stays with AXIOM; while a move runs AXIOM is stopped and
+-- nav refuses other walks (N.refusal "front"), so one system owns the keys at a time.
+-- API: simple_movement:move_to_position / process / stop / clear_navigation /
+-- set_use_look_at / set_threshold / set_final_threshold / set_turn_speed (all declared
+-- on the live stub), game_object:get_rotation / get_position / is_casting_spell /
+-- is_channelling_spell.
+-- ============================================================================
+
+local R = require("movement/core")
+
+local F = {}
+
+local TURN_DEG, TURN_GAP = 40, 1.0
+local STEP_YD = 1.2
+local KITE_YD = 6.0
+local RUN_MAX = 2.5
+local FACE_RANGE = 45          -- yd: only targets this close are turned on
+
+local st = nil                 -- { kind, t0, dead, x, y }
+local face_t = -1e9
+local sm_obj, sm_tried = nil, false
+
+local function sm()
+    if sm_tried then return sm_obj end
+    sm_tried = true
+    local ok, m = pcall(require, "common/utility/simple_movement")
+    if ok and type(m) == "table" then
+        sm_obj = m
+        pcall(m.set_use_look_at, m, true)
+        pcall(m.set_threshold, m, 1.5)
+        pcall(m.set_final_threshold, m, 0.8)
+        pcall(m.set_turn_speed, m, 0.3)
+    end
+    return sm_obj
+end
+
+local function casting(player)
+    local a = select(2, pcall(player.is_casting_spell, player))
+    local b = select(2, pcall(player.is_channelling_spell, player))
+    return a == true or b == true
+end
+
+local function finish(why)
+    local m = sm()
+    if m then
+        pcall(m.stop, m)
+        pcall(m.clear_navigation, m)
+    end
+    if st and why then R.trail("front", "%s ended: %s", st.kind, why) end
+    st = nil
+end
+
+function F.active() return st ~= nil end
+--- Is Simple Movement loadable here?
+function F.available() return sm() ~= nil end
+
+--- The player's heading off `x, y` in degrees (0 = straight ahead), or nil.
+function F.off_angle(player, x, y)
+    local okp, pp = pcall(player.get_position, player)
+    local okr, rot = pcall(player.get_rotation, player)
+    local px, py = R.xyz(okp and pp or nil)
+    if not px or not okr or type(rot) ~= "number" then return nil end
+    local diff = math.abs(((math.atan2(y - py, x - px) - rot + math.pi) % (2 * math.pi)) - math.pi)
+    return math.deg(diff)
+end
+
+local function go(kind, x, y, z, hold)
+    local m = sm()
+    if not m then return false end
+    do local fr = package.loaded["actlog"] if fr then fr.note("sm_" .. tostring(kind)) end end 
+    local ok, r = pcall(m.move_to_position, m, { x = x, y = y, z = z })
+    if not ok or r == false then return false end
+    st = { kind = kind, t0 = R.now(), dead = R.now() + (hold or RUN_MAX) }
+    return true
+end
+
+--- Turn the player onto `unit` (any class). True when a turn was started or
+--- one is already running; false when nothing was needed or possible.
+function F.face(player, unit)
+    -- 1.2.81: the Movement Handler faces the target (look-at lock, no key press); the Simple Movement walk below is the fallback
+    local okf, FA = pcall(require, "movement/facing")
+    if okf and type(FA) == "table" and FA.available() and not st then
+        return FA.face(player, unit)
+    end
+    if st then return st.kind == "face" end
+    -- 0.1.61 (R6, AGENTS.md section 5: facing through the verified movement handler only): the Simple Movement face walk
+    -- (a STEP_YD step toward the target) is gone. Without the handler nothing turns the player; said once.
+    if not (okf and type(FA) == "table" and FA.available()) and not F._no_handler_said then
+        F._no_handler_said = true
+        R.log("Facing: common/utility/movement_handler is not available - the player is not turned toward targets")
+    end
+    return false
+end
+
+--- Walk up to KITE_YD toward `point` (a flee point), away from the
+--- enemies behind the player. True when started.
+function F.kite(player, point)
+    if st or not player then return false end
+    if R.resting or R.backpedal_until or casting(player) then return false end
+    local px, py, pz = R.xyz(select(2, pcall(player.get_position, player)))
+    local gx, gy = R.xyz(point)
+    if not px or not gx then return false end
+    local d = R.dist2(px, py, gx, gy)
+    if d < 1 then return false end
+    local len = math.min(KITE_YD, d)
+    if go("kite", px + (gx - px) / d * len, py + (gy - py) / d * len, pz, RUN_MAX) then
+        R.trail("front", "kiting %.0f yd so the enemies trail in front", len)
+        return true
+    end
+    return false
+end
+
+--- Every frame (movement.pulse): the active move's process() and its end.
+function F.tick()
+    if not st then return end
+    local m = sm()
+    local me = R.me()
+    if not m or not me then return finish("no player / Simple Movement") end
+    if R.now() > st.dead then return finish("time") end
+    if R.resting or R.backpedal_until then return finish("rest") end
+    if casting(me) then return finish("cast") end
+    local ok, reached = pcall(m.process, m)
+    if not ok then return finish("process error") end
+    if reached == true then return finish("arrived") end
+end
+
+--- The fight is over / the bot halts: let go of the keys.
+function F.release()
+    if st then finish("released") end
+    local FA = package.loaded["movement/facing"]
+    if type(FA) == "table" and type(FA.release) == "function" then pcall(FA.release, "released") end    -- 1.2.81
+end
+
+function F.reset() st, face_t = nil, -1e9 end
+
+return F

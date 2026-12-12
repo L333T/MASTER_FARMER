@@ -1,1 +1,1426 @@
-return(function(...)local TE={"|J8X","sNrk9JnM=","sO5a3svl/";"sLSduzkf=";"|ohBbR41l<VO\"l(";"soNg0Cr==","slouOhf==","s/tTL4r==";"|5^pt@MsB";"|)/,:?","snr==","s3xDDG4L=","si3/zuL==";"|<J-UIfQl9","|\\o";"s7cs1d1bC1TzRJhHEdZUTT/p=";"|/@A+EFfS";"|Ah+X487j";"sKM45e2T=";"sGnr1Xa+/JZr1","sXtCCL7wtnDPP","|lu/!,LPM";"|50qU-3H/>M\\k","|FAMe8b>%C!-Pq\'9d@","|qgbi9@Z&E0TeSTkfagSKUH\\a&`:V2hhoLj";"|=(pX/Spci5","sur==";"sjba32WrmdWbQ30QA3SCz5W51FsZfBZUkgf+FkMJ4K1dJTyd6XXTMyRl21g12DUktYGXs","sfRYv";"|$*5","sHSNT9LGxlSYPpjO6u9NObidq+opi4FwE/rASZ5oMgpTWfY0zNIdDfF9YJPsFMyhx","sF3nbGASD";"|<k";"s","sKA1gVBMZKlkABxdMEErMN+97kuKHwpT=";"sZD7QYkWN";"sMXrE";"sBQ9wrh+H";"sGuDpzQqxPp==";"|Nm","s4f==","svz7mShmAqHT=","|<UUeu";"srL==","sn7HI","s1ut9AZR2HY5ztB7U5rq4hcBSmJL=";"|Gh";"|$[O&2jm*";"|XW";"s9RS4SI+=","sVhKEamI4yaqe","|-6GUO;gYQGi&[hGLPYQRH4K";"sfOu=";"|gHEA\"GE\"sK;6","sdpoaUcY/qp==";"|feP$r[+pI";"|`5Y\"!;+1";"sHBsc4VSySY1Yof==","sOlh5WojesuT2H5AwjrgCFwPgfNUklCcikl4U+Ng8TRSXx8h=","|cYJo8,P5-8od6FWVel_","|uq):F8rcdY2A31_*n","|\\c7\':?\"","shL==","sNteu7zCJjyyWtQHKdLpa/8k6Y2IbziE3mSgDWtLxp1Pe9na=";"|%+Ri","|BtgBZ*1BfD";"sVf==";"|*n","s1YPKary/W7t71vLd","snevoPL==";"|\"S1b\"\\QK4","|jc$J3/%\'iKS)Q\'E%aVD0tR2;gSlI.]?km5?PXf8]0%85\"NG_$N.E/rP.Z4US]aUW","|*!64IugSPP";"|WWptG";"s+17wZf==","sDs6u","|Rs";"|&@@#&&YjfoD_ljoYR";"|>44ca=Yn_6[6:a`3+&0]:H;Sq/OO3XV=+";"|-I?`f","|=1Vc=";"sB142","|Fp<dAMSNUa\"Z*gtljq";"snwr=","|6Y2E!>eu6)";"sTCVs/p==","sFZfIBf==","|cP*al=p\\";"|9!Q:Kt[\\","suQ0AvbEAETS8S+lHexMxDk7Pya9=";"sQ2vzcSGpffT=";"sayJiC5j8vCqRt/7hmp==","saXGXUs60";"saUBYi285";"|@Ls.XKm";"srtCj5f==","sqE66rGz7IAL=";"sDtD8";"|]q\'JA7,]:h";"sYfrzSefYLoaW1S5gnPF6F6uTcfMm";"s7KrK1uT1DinSiCYs";"sGdeGXZrwIS2=","sM2QQ/Th=";"|jFg/\'[>B","s19Lk16fpzeLhwYI5V0Gq","sOwtOy3HlNtp=";"s4ibZxha=";"|KB!n.";"|3PRIHIT0X)","su1bdymB3SKq3";"|c;i";"|mfL@E0W","|C29[`";"s1yWfG4XRUl3vFp==","|a:m","sD53PzRNSur==","suzSy/5zG","|K3DH\"4OM,Z\"nnc";"|Jg\"`n>F";"|Y8HVlD_";"stPe2/L==","sLN4sXdy8B7PCBr==","|\\\\.3\"","|fVnL4uG\\?0%EA(bsEf:@5<&O3l6Oh=U:\"QPlf0\\F3h)0F\"DtA/8fUPu?#*?W(^gCXt5^]T)0O_4,_T?ji.+J!MngTrUG8Lrs`u\\AK>C<JZ=II?J%j^\'PL:1DUsdcNo.^Hb79TD>.:+(\'","ssV1lSr==","sIC+=","|\\YNSnK`bhQ";"sQNq1ue6T","|Nf-keLA$Y";"s2sRyqQXlk0X8j88AqAuvLlLtevAwmSpv/JG0VlwYbdaAPZD+2qC2+S/zQeEUwa2NBqikOHITr83iN+d2h13l","|kC(Z`Q@d","sMr==";"|*$","s1S09l0TF","|@SKdlh8";"|WF";"|#C3U5O-\"","sR4xBZTa=";"|\'0q5=Est";"sEmKj5E5u","shY/nPf==";"|#$I7#1Vl.q";"snbwrxsFMeXnasp==","|ObXeZpa#+","|tee]+8ANig";"sdYnp","sPxq/LZ6xJIvvos9DM7a=","sHdSVl+xrt5w8PMa=","|`a\"Dt\\0)MdAs","s00nnkSf=","sOJCl16/Husa=","|qk","sYRKb","sIXzDAGx9KVoiVLesxPZNYVjQe2IzOq0KAp==";"|a><R3O,+","s9WJMBbFg","sTr==","|MQ/B<>>","shBLyQ73g7Z2=","s0u9f0p==";"sdVVDkYG3";"|dM%;^@oADBR6R.au6","slRizBn0CWjkN7h4D","|\'T=k","|p94mn&3o0r";"sIh5p+BGtif==","sufLrJFUd","s8zefNOrBBjr=";"|,t_+U8po).d+?uB";"s3cud5+/3rui5hsoCdr==","|ISgEa/]e";"swj4E3ZdZx5h=";"s5pLs8HOcYzL0BtL=","scftt5CrjSUPyNEMEzXueC045fylK2iSdTBKOaAkgqdDOnrxqKKfHc3y4X5kzMWl0EV4gTj2Xd37Xlzne0r==","|9F";"syRnuhn9=";"|s@;<.Qm>e\"c9,#LMZJV[Xs<R*gS=<TEW<IJUb+1s_\'[\"tj>i","sA0zg3c8BDBaVZK2bgW4bEYJr4L==","smL==","sMEzG4+DkboG=";"s86w4rbUzOKTr53lnArUjap==";"|C6%m6","|Oi\\J$P2R","scBEO8Cj=";"|HI";"s/pQX/p==","|\"dan@";"sB3H8Qf==";"sGEfmGJ8vLrr=";"s2p==","srUOkWLeJhS2=";"sMqa=","swimUqRVy+0bK72HzWDiP2YH2","sN+ab3KBLwJWV+HIzMhMj","s6BA3RUXB";"|*4UEP\\7q/-V_TYdc-","s+dhTus1nElCmTX9=","|-FcZ!","sReV9";"s6XK49k2=";"sq33MQc2=";"|\"goMsD+*\"","sv9zUsPTbtp==";"s/SeFsp==","slwmYblZbzlKbCbQA","svOtQVp==","sxBqXRDUO","sEL==","|<<_NUhQs5Gc^";"|)+dmA`\\t;>YqrO*?*$b?\"X","szYKvIp==","s2uSY";"s3C2UvOPI82f=";"|GSUbFN@0*TF<[gcH2?Wp7]aH!B,p!!O%P+CT2o>?Ri.11`*Q>lV-u*eOI3VG\\HG/9#XQ-:oTaig";"s7iYT8L==";"sb7jq4FEdiP2=","|I/=08";"st76l5Pcu";"sGSKmoiiY","|V)\\Wc","|mf!L7","sW3hVZAty9UoG";"|#,^t8Rsh-&+E7";"sM52O2/bg","sfPcp9Hf=","smTBcUr==";"|Yn";"|\'.","|u%]*;","sqBc2zOse";"s0f==","|L/fFrp/pK","s8YIe1Mk4Mr==";"s2/Ds3EL=";"|KMG","sGvSiY+51";"|e_CY:Vs","s4gJ5xpU5Okj=","sWYDuqiwcBgbSZTR7mqQLhAzUV0TLtKJ8CHQwN/rBMpsL5vr=","sTfyt/LT=";"sN/9ZwnsK","s7LENau2noz9H","|0^gp,";"|%I","|e@";"|k&PdmTpVo`+b=m";"|4$e]>-FQ\\\\1jU,<hNDeC(SQe#C=(rKQUnP##JIl_V_6/M";"sqkTpCen08xA/R9lV2G2=";"|-=XJfdub?I.:","|kY`";"sSHXC3pu6hL==";"|W&_b//@T","|1ciu3!-9dfGcQJ*oKe","seJyWPBJnaq9=","s4Mlm8Ta=";"|H47VgAj","|m:","|/G5T";"|J^][;-!\"","sPULH+c9=";"|TF29hk5>\\8gj","sdc8Sup==";"s2fn8AxM=";"|1\"","sNUlwO3P7Ot1mEQI/iL==","sKIaqrQhq";"|JGD`ks]9QF!&]I";"sNKYqajUX8XEBXwG=","|jLq?fQ5Nd.!Z>o2jkdd\\CGo$\\M^,W)/3VL9Cac@^qPRb4u\"h9d9cN)WFF[\"0!JGuNU\'knXsa.T>oN\',J4Rgk!o?Ak<Rk2!S\"Y","|4X%G","|#Q=Q";"sUbNl9ebkVd0k";"|K)=\"D@X","scRpUEO92ef==","|Adn6u";"szqRkGm9hAL3xXI8YtISazer=","|;49*al%l]T61b=#6B>-N$G;l","sNf==","|,YTjq","smeqepStth3l=";"|[Z@)gP<*";"|Ci_S\'\\;bcIpa","|R$A&","|W$Bp5ZT","srHy4JH9=";"sF6fyCTp=","s8CAPkCE=";"|$E0r#GuWaF:Q^Sj[`o*As4[U\'Z@[.oV.Y9sZJ`mV","|+9?";"sqPhp7VM=";"|&,\\/o";"|#kHOUj8";"sh3U/";"|,Cl\"u","skH/MYC99x33d";"|CrNnZ\"U";"|<7A1CqE","sRili9B9=","sHElZFMl=","sH+vf4Ymjn1/j9r+xIQT=","snUH6VQQ+2Fr=","sIQ0q","sHf==","|s/X9u:gRQ8_cngV;gZ.D;IBt>fJG8+j8","|dpXSOpII2<","si5MfFnhC";"sE1mqDJp=","swGf=";"s57hkZ+7NYS6Cqf==";"|ZaZt:2>eRhKHAKuj\\(67;^6W)\\\'gAa)oqQR!E+[PV(c+=`),U]","sixipfloQG6u=","seRIhWSCpa9E=","|GXt!?!n";"|SBH5";"|\'\"QN)","sB1nV","sdr==","|aB80\"","|8<pH*\'2Q";"sghCg";"sjt+BgsdZdwCj";"|ifBHg:@^F]Vsl","|QDt]uJTC","s8L==";"s9qLh7nrFLC2=";"|a7VA","sGxo5MVf=";"s8a4vJcf=";"srKU0CaK8QL==";"|:%,S","s8+pfALE8","sgTkjYnYjjf==","|YX.:pER))r","sep==","|S%(-SQ`";"|),EFe";"sr+El";"|`L:s!JeW";"|8Sj>,-*";"sjJ+Vqap=";"sKtQ/vp==","|t\\[cef8TT*8W","|\'V0\"UI6aOj","|.Xfo2/Un";"|!TbiE,R";"s4L==","sXJM34dAR";"|`1Ok9jF6T]","|_#:V";"ssPZSLL==","s0nn9m7tNuL==","sJNWWvp==","|qQ+j9?*,mP";"|*P&2H","|tX@.\\";"|\"iS";"s3o4b2p==";"s2KnVIU+a","|ii8p=";"|u!gF0";"|FN1RoI<f(X";"s76aLI2HfnGMgN7wZPfBjQW77Ul/aQjNcHqlwZCFuP06PEf==","sDcG=","sh/KBkJHV";"sZqEVqta=";"swKK+2+FmcVtWYxH/t8o5sxT=";"sfLIKr77Q";"|p5JtEGh";"scGCrTkj=","|[YCd*513-cJ!aK-Q;e#R\\;\"YR[_SUN\'o^kZ","s4lMc+m43GKT=","|pm\"P";"sSJ2nTUr=","s5ucw45j6","|MW%<(ea","|)d@2e","|bUko-";"s/10Y","s72Kt2Tj=","sZiu5zp==","sZT/E4cHKBfh=","|NCEN<","sQpNxSr==";"s2neEuYKCnp21kP5gWx8n";"sxvFgi22Q3p==","|fo(S7Q</";"sMf==";"ssIG=";"|i0C5m,3_j7";"sorVi3Y0BJC16","srQWO";"shgqz","s0nPFf3kT5tARZAMomcis4l4F3kOrkoa2TwK9d0Ed3gKCxeXbFsBDCMY/aKJy";"sjy0An9E1fp==","|$^";"sVkS1gn+RLg2=","|^fFHSMZe]=`HG?","swMu=","soZqTd0kEWsh=","s7mjfaBG=","|Lj";"|P^\\mi";"|(L$armc";"|m\\Am9h=\\DL5\"B+ii&>uMQ/I\\\"";"|[9aJ;-%t@","szgnMef==","|m\'Tp&","|p@tbs","sNQQd";"|I*Iif\'9[\']E>:s","s8vzr";"|qXoA)tbc";"sctuzNL==";"sTdVqzL==";"|KkWSfM,KJ2$j\'_tp%+B";"s1nwd","sGx4eTLq0","saYXXhL==","|JhNeYLYZ$\'";"|L+T\'FRf:##","s22VTfLYd";"sQBhewFtufj+=";"|del</^*W\\<","swV7gMfJdsL2=","sF3fNuFku","szjl=";"s843spyl1xL==";"sB8efYRl=","|_9<A";"sns3WIf==";"|4r37i+qdu\\W61hk=q8hNq#QP[?9rM4Cu\'_70^(;\\VUt>ZEKr<JRcs!*ubS:-On5\\2Xtdd";"|mV)lRtuI>o5/M23a!gV#/a)O";"sqCrAQE09Fr==","|`8%C+YMhnaq2[Aj_5/#lL6:H\"";"sclnF2DXYoVVqSsQb1Wef","swC7yKdiMpb+=","smr==";"saSJWpVSv4avmUERWOp==","|c>l-J`I#KB;n";"s/knvIzfq0ZwqYOrYvQyzUtQb","sxp==";"|tq7u)[P2";"skPZu","s//NggPt/NL==","|]F>(m7_HpC,kr5*MgY*n0.f;>Yl.BZ<U!`/D&$`b";"|FF","|?7Sd>_:KG9_9F@=Sm","|]kg/afuJumto";"sqeo4fCZBnp==";"srPgr","|NT1>iLA3QIS@h2D9_dmo!KgD6b4","swbbx1J9=";"|a0oT38:+c[u$";"sUcMRwKRoyMLR","syYNpSQ9=","|\'/3kg[?pML";"sMtsHk5V+i7yk","|=\\6(\'Wl`1&$^";"swU3jCtr=","|ArJE","|QAU:","sbp==";"|KJKY;=J","sVGyd";"sBvIp";"|Y6";"szp==","sc+D1tvdvoKjWPXaZ","soUhI3gHgKucK1lG=","|\"1W8!&I";"|0*1b-bI0@neT","|R@G\\`\\Z9JkfYQtFs^","sG36RIr==","|\\6kpT#]`s77[M<lP;`/]P][2h%XFuX+2HD.";"s/p==","|24,j0!l.kK]Nf%/)hR","ss5H3yZ/ubD66zxVsB5r3A+ukSU8GoxMX30pJ","sVHDjiuYO/05dqXHAqf==";"s2ERr1NpEbF39ogJtpoXODBh=","s4oE/","|*/3Qk]U;o7&4)","s/B2/QSWw";"sc63y5kf=";"|]/R^-mi\"GlC+WBBZ3T0s]4;";"|VlmV&","svJQI","|d)2Z";"|.G_8(d^RP\'","sJkMpJlpoZ4XvXKx39XeCz/Fb4fUjdtui5Cd7wL==","sEpIDwPp=";"|/mdI]Wt!gG";"sebLG","sQb3U/W6N6f==","|1dhX2As";"|u?6Z32)(3*","|Yb\"*UgNK","s1HSwCQ6xo5yu+Hu9OuT=","|.s#7_","sx7CsLj6etwT8kDE7k2dOyNgKareyPziKMw0EVTDUY0L=","|R?\"Bht<!A3hO5b^A7I=A-5ncW]V";"spzR5ZWE=";"sWr==","|ZBS%VR9u8L","s04zAktTsQyh=","|cAceuW*","sV74eW2Ic","sQSJdsVu=";"|bR.QTjP&:p+9#W_dT";"spo+Ghhkg","sFr==","|K)qJs0K\"^0=J";"|psqO8W95iV95?7n;:;;GW,P7C_G&7^F6$`_j4NBqP\\UEQ";"srYngj0OQDgT=","sAlFNgON6","|\"mko","snywH";"s1ij/td3Q","sWtikSL==","sfm10mCeq","|<X?3sdi4";"sYef2hJvB6ROEIVh=","sNH+rmDuu";"sOCtnI/j=";"s11dkfxM8S2kEEjVPif==";"sC7qrIUNE1Hpo8aM4pJ8TCqvIAKND8fZVJh67w5jo3r9=","s+Hu=","sY6fFVRrW";"|gU8UV";"|p@V)<4U","s9rmccja=";"sz7yjbvGc","s/L==","|k=3?)da","|PuDN6+D<0)_pX_U5V@Lfd9*b@inI[?>B&P#),p\\fC6";"sUr==","|68";"|=)[afL1O9Fk\'&:nNVub7;ItME@k]/$pFp","|(7/!_#0","sQBF7rL==";"|7<shB]6hUmha+OtX*","|NUdmsQhm,D<u$\"Yg>!>cuk)K","syxlvwGRW","suk22T3wj";"|c]ICcCR","|lo[4S\\`,E";"|BmZ^i7$","s490e";"stT8mJf==";"s+5nvjirM","|,Q85&=j\'","|2lX","spev/m6oN","|CqaC%","|>?uU+","|l8*2G(rBuCj*A\\lIFTDhk+>OB5W/O9mjQ.a*ik`9A89<","|U[L\"Y\\]Y@<j8";"sqoT=";"|P%`D3XW";"|U(";"s1PUA";"sQf==";"|%)#&,UJ\\Hs[/","s5ciYJ6M=";"|>9%4.MDHD","|$oq>qP`";"|KC,/(Nlao<^569`G<fk17FC^8!>?FLlXbF","sSkHVhLmNj7tUzWNg/r==","|3]ZpdC%49;;6";"|Ms\')e)Rn";"saZpdcy8LyEuUnm0/obc57r==";"sAMHoSDOZtrdS";"|R7_s/","siDLuXCoAYlDIxIGf";"sBY22","s2r==","|(46M:","sTYZ24tknCtMU","|@jUAp)I[";"|$11$lc8";"|eWC,_fIu1q?!n-;tYSj^,G";"|=>19?WKH";"sErm1TG8Cyv0jgqp=","|-FLFd)n^6%ea","szL==","s4gigISeu","|2K:CXk>jBCE.Z\'UDQ9=3TQBF\'HXV\'<<-n(?bPoPS<1aml[\"\">PF0c^bQc","smU8y9xRzKL==","sJ0i5LLVH","|+Y[?DP\\=>/";"sT+qi","|8)hW#*dh\"hM`HT";"sCf/4wdSwBtzA6Ud+","|f$\'9`-E@cs+9gD)p/S^EbRGhp!7rV","sz4eJAVxySu3rTf==","stp==","|-`P;#8PDPV9F","scoCvJaM=";"|Vh","sgRlIHL==";"sOou15Qr=","szmxfDhgl","|B9Z`<";"|$Jg3pV.)/`";"soghnCOxV";"|=JgK^`,FKrJJ\"A!Ah";"sLBm4";"|:L6F^m%SY7/C,SBm2";"|E>N7pKo","sAEHctL==";"ska+vjoafwp==","|*BD9k\"R0=UsT5OdSueT8dKeC,6l9X#A;)\'$^%oV$(\\m`gK8k=9<n9Ooj0-Ii@4.G^m2LV@","sob1IvU4A382=","|Ap8lY>KZ=2Fb_@","|\"R#\"gY,u\'e","swp==","sOKks9GryIBhhRaqsof==";"|20","s90M=";"|=7#<T88I&WX*";"s0o5tR71KAfLwVWSZgN6z","syEj=","sNVzeHSkCT1jzt/i0T59=","|mf?n%";"|m2","|KT?`2";"sgRkLyL==";"s4sFj0L==","sosv7kHV4S0L=";"|!5,\\)O0=qN3@";"sjTs5NL==";"sr/ydR8O5pHu=","sEXe0Yhfx4tIN0Qit","sZ8fJ0r==","sJH+JfZcX","|K8EsI5tiJ@$h\\Wr4#CuDi\')P","sSdkinr==","|%a$l","|#A0.O";"sBkhBOLl=";"sGS9HuNrtpxFHphWYEHRQG1aCUAEPY01k9f==";"|A_6Sq","|#8","|%FR?rV$bSG-W";"sCWc2","|0P6e&","|Bm*\'qRssFo","|?MZaS\'i1=^u<(";"|;nVWD-ZHY","|<o4,P>W","|Ef=qlOrGs";"sgr==";"|arm\\3","sFvaDEXM=","sDFIz","|FIWYY:9c:E/$Vt;%+)nu","skc8OM6f=";"|Cd0pI8ce$1Q_P-i=`2<";"sA1fAj6p=","|K[,AVZOG","|Tm\'mZ>F","|ofSHKQ^;mgq<e55p6(";"spE+SpsUpW+p5tEE=";"|7DR","s1KKUVqWS3RFUcp==","sKXXLZf==","s1OGmcQYX3Ur=","s/L+=","sjf==","|u--f0","|fAg^n8W";"|apkF","seXIAQXlUbIQA9pN1Ef==","|FDd_mF,Pki;*%rM","s9JoXQr==";"swQ2Q5OR5B8SAoT0umr==","sp8qIEHWIDYzMAc3xXXKkapF4pPo+y6QzUSUZ0K+0SIsnij06jOICXcx//HuWrTaNxIgVjfTndb/O/mzQop2KpJ6p2YS+XviHeAjeNFE=";"sRL==";"shoFcnmmpmL==","sRnf/HSl+";"sB1oRYMvXvhtsniw2";"|];G@OF)<OhXLGMuR>+hL,ViuJNo";"|0@E";"swvwHXL==","s1/n1oABehef=";"si/XD8p==";"sX+/7uZd5nT2FiABC2M2X+LPpxafmS43sq2aZg5V9rxZ4RaOBygjBGs45","shyVPBuooXX/w","sQr==";"|$M<gBdf_\"?N;kT";"|Z4un2AiX\\[`A";"|][;ih$\'p/";"|#dYd2SJU";"|;)`","|lk1a1@Z=t";"seItYVmZA","|l&%,b1s0A","sNcIBRTuj","sqQiZBvKm";"s8Yh7BL==";"sTNw41Jyq","|\\2;I)8W";"|kqcYl>6uTQjl,k8";"|sC616$7SsC?DEY!?At)A:UbOD.eE.AT*m3GTQ9";"|SO;g\\","|l=qt?CNW";"sx6HoDotKlf==","|,G#.H79RlF","sTXYc5Qkbfr7Qln3LqovQdt5G3NTkeqZ/EENO/L==","sbOi27PGSvf==";"|_2t","sIydZir==";"s+Il=";"stxm0PpfCSL2=","s8lZ1NyXfQ7BoWXhsEeM0kXrQBa3lTvkaX+eBuIEmwfevHhCHzLEd3Qo/5lIF1znWDB3ykLLcvb0xNEclsXel6oDN3/E=","smgVzf4iQ+Pwx";"|No";"sE3y+oL5oTV+=";"|]DU4qf)d","scXd+rW+=";"|KRGBW\\E";"smut4eDM=","sAEHP","sqQx4TS+5fyT=";"|fh\\W","|$mNuhd&blO!ggb/P-DjYW\">h*";"sf+gXH1nG","sqT1swf==";"sM+WjCP+7","|Aj";"|eh.S^9(","|Lk_[eW67eD","sop==";"sRD31SbeuB5bUBh1fC22UaoIl5UKHEwAk";"|*+o_,$f&.&bl+/W\'_)","|=e3;N68","|T(B$2T[XJ?akAB+H!6B";"sTZslHf==";"|5IG\"V";"sv3mPnJ/MTP08";"|LWAs/\\<3";"|3cC1NY(,J","|jmJujC,FC!4X";"sb1xloyMCZVgAx/FOL7dk";"|Umn8\\7t[V\\ah69Itm";"sNL==";"sA7QaWTcik5Ad/e4B2f==","sXq3uJp==","sofnr973HPIK5MNkjYlkJnRUxPS6oVnnkxit8AADTfAstlJlGDrk4g5W+Br==";"sq4kj2gTNl5WLQvM=","sKJM6QUP6";"|V7WiB8IC","|@!t!C","slMW4oFplIjjk";"|FP*5","sDgE=","shj0LFu8FW9EvEVl=";"|$W-1!B\'k","|s4$nS#N<teeKl:fs^";"sYdZMtQCilq+=","|Zqp3?bn<g)l_K*ju]^sgli38tX&WXk[ee>R[3TsL6DpmL6s+Nr;7*oWg13h?f[@3ZVkEra8sXL\\?\">%6476r4Ap=l!;n2sFC2cop7$";"sD9/HQE2s";"|gg4T>Yp5<","sOejqcHE48NM=","s9AaTTDT=","sU6Y7xgG=","|<*:-[1G-";"sM6f+oQCK","snznZsm9=";"|UeX8FukR","srPLGJ/M=","srb2aTr==","s1Lh8yyknltqmjp==";"|Wl)du-oRh!]<DPeLp:k^fR=qG&X:Nm*;>[@4:__mlYL@/:kW2L_\\C/";"sW2XsTNgem8PTOj/RP7sOVlr0vbJtvCT96q5L0JrWgq840sqvQ3MeyA0dNnrF7dx3yLVxv5tUcoog7RdxRl4vcg/rn+SKOkXDuHppYyWqgh2Il0SBc4Lcy8s6PH15AbZjq2M=","sUPUR50FAJ4l6lWzReg1p";"|pXQN:","sM+PwXVMhLe2=","|hWC3f?NF","swcbk","s2OwNIp==","spfMv";"sgWr=";"|&W!.5b&o_L:k)&rEbm","sTnbo669JH52=";"sQIHwUp==","sVprxsmSgz8LoBy/eMBuMVFHUI56D","sEAaHMLGs","|EX";"sDWYT9vl7AYEY";"|RS:0\\dLEf#OjBFki>aVr*KH7`O(;Y?s/Kcd#rX7-4-<fa=K8+-d59H=G_LSE";"|HTafi\'Bim=I>;S(jZ-,,>BtbY^?1n&U15U%K?_?FdTtMB?O]";"|B12_dpZkaluR";"|;ChqeV9X";"|EY";"|GFH8OdXN","sC/YWeR9=";"|pd0O.]I56","|m4cIa\\o\"[uk\'1Dc20","|4MZH)a4MOR.P!,kj8","|V?X/9mS*N";"|GtWTL#onGR","s5r==";"sqUQ+lGiO07my","sEl+5fp==","|FEo@)/U#e$A,8D";"|\\mXi*,.k%d","s/Dp=";"|[`)#","sfOC7fI9cN+dw/lWr";"|GrP8&";"|8I:!Ktn;3N","|iNjBZCE9J]Z?K<Q%/uElKTe8@Z#a[*dck$_UOs8Af6q;.\'FG)*\'kk^";"|p`et5kWA","s414CMVQgCOl=";"|Z?t./","|\"B-u`","sYjEDasiHOFL=","ssAvqfehpjWDtJcXfB/HF2rOGPOPq+nTz2uunPuf+44YsfqCaKKbK5UVXpqEC2vmQps9hFr==","soiAKUr==";"|JcmK@]!3","s121LER/pcaT=","|uR","|>K\'fC;R","sR8aRW6HsZy5kHznS";"|O`","|\"U";"sN8svlWx1","sI4h0CDL=","|7\"r\"\"<m";"s6MGTSClE","|8hdnI?S?BO\'\\m";"|NmNN@?!W<(8i*;DLDlF(ZYGfP=.QaNqYD?iOr6]u?G_kPo_2T<:TmI7l2%Fg";"|OJC1";"|@eQeq28";"sBxku0sIE2Fwg";"spuwJNSoHL/sDie/OSGVFizT1yqrs7I9OJEekSm4KFB87If7/mvj=";"sQqKt7cc42r==";"|.c";"|ZM:I-Km","sOlQOvEw0Gr==";"sZp==";"s74quYsG=";"slp==","|eP;qh=I\'","skX9TszpyZWVcUwsM0r==","|\\d5[AA$-,YiT","|E6V.a","spNLRraeU";"|E?XORD:+k)","sn/bRuh2=","|bZ$n,","st77p";"snJkCzf7qNr==";"spXZlM6hTP0bvj+2wHq7wcT/VzMHpOxrplrKR13XsB/A2Bjbt4UVqS2iuirDLKDQqQOBeUAHievGWQ+Lx0SE=","sdXiGBL==";"sCmc3FGRIniWfQIO1/L==","|$(I!7","|MX_&(^6FN";"|Pi9?sU;Y_";"|?Mi";"sqNbC3eRCsPWY+kAKeFkmDq5eQOdS0aogdIFVv68Pv/YaEHOi4CfAy+jl0r4+CDL0WfjEoW5G3GvtJD5wdwySDm5kO624XxUj2jYAMZBxDwt4+HwOwQh=","s5bJyIlG=";"swMJMye2=";"sHR09Mwl=","sp/zFIFRMXL==";"sx0mKiwoV";"|U8k\"Ch#N>0DC_\\b[#)*,J$)N&";"|7XqN","sBkTTcL==";"sYjmLBL==","s4+GOkZjl3QevECvC+eRsDPjHdHSTVFD8xsplvcIyv8bO9fUspDzTCnjA0gd3Mh3jnFYvXF8mojN737DKijqJ5UnVmIcwYHXTLVaHC+GH3c5CuoYCAZkfd6qh";"sOgOLhHAJf4r=";"|\'=Sl%XpFmD";"|K,Qud1@","sKllDoS7IUwvrTSnCB2h=";"sFydY2SmYp32KYfQuAvT6bV2/";"sVSpMde3qu4uBTFDdcbcfuYmzNneO47XRp3tbWIyrWp==","s0chQEf==","|4(lT5u1\'o;";"|W\\u)4lY^Wo,uD.86R*pMWC1/i=T56fu(M:93Uk^=1KjlqK2U9_m?TnTmG\'RSDARPupP),Tc#oajuL<ea";"sWLzKmloH1bl=";"|lE","sokRFduvuT3wT";"|tn.P1_is+Lie2X47BRXB:@uP+?[9";"sxBAy";"|[,@=L>\"!!Nm:","sKbgbYV+GkMQ2BFDdL+AwjsilUhS5uM1wNblCmp==","|QnhY_IH5F","sHhXqkTDaJe3vM8rAIp==";"|Jc","sORCD8r==";"sD9EuOL==";"|0(","sdaQ5hp==","sY2oWZaHR","sDP9iBaA2TCe8+a1l8ST=";"s7mDZ5MQ7yQ99RSa=";"srrmCPAE=";"|!<J@tS:RF(";"s25Bk","|<oLD\"qTn>ECiF6","|g7u[,j(iK";"seyBT3f==","|NM04V";"|faX9";"|U@No","sU0ow","s11UX6p==","sCSmB","stXG=";"saic/7L==","scUJM15LbJriZYlt5wiNkU9CP";"|#ofDE","s8kBPpe2=";"sS7O3lgdZkJ9JPsSArhUlWbDSj0BjPN0viQNZ","s6r==","|,9m`pj*L0ZPQ0:^tH^5XfCBbJ:ZtM&/We/27R!]";"|S9Oo=s<j","sv1yVXRL=";"|h%5SBh\'H`6=B?R%R\'o$k@Bs\'Z0LO*Y$i:]%p(3\\YtsDBWC$?3[#q\\:5QpAF0^P3mj";"sUC9o2J5kXoGg3vLPXZlaq0lgzuMF7fKGSey5IuGCYPqrAjCi","|g8?AB9W";"shflT8L==";"sk178Sx1sFf==","s/UIBYDTo/pnB";"|E/*U!-D4S\\[`.rk+A**.ImG";"syoLgVwtD0JM=","sBY30cp==","ssID0n+MzUUh=","|;(WLuOHV1>@X";"|Go:$aH_Cs>";"sZgZ7N1cjZSh=","|CG";"|8)$jp","|BK=E:Dmq","s9ljzusE=";"|ln?H/l[KGUpVi","sqNUkhHkoIL==","|b_","|T@@","|Ze2gr[A";"|#t_b)h0","|1SWkpIc","|76","|//M.^a#aXI3ISgoZ/_","saO5i";"|MuW!N3cPX5";"|^9&n<Gh";"sK8c6LuKkFkY5Nkf56RyqVe3aPQMt5f==";"s73czoclnAtkx2Tss+oM2Qhay";"sQRgNqvL76Y5qXPlpELD73XswZANanaeECSXu";"|V+2<>;MM";"|>[_kL[>\"p","sZTBvtjUOGyIK";"sbZ7dktL=","|l]X.a!6","syCcgQr==";"|&I","s0DH27x+=";"sIOBj4Hu/nnkKyaPf1mwypLlN9oZj";"|0[/N9<7lJ";"|IYpu","s/0qlyQ8FZE/2";"sTjIX","sDFWAuJmugf==";"|3\\bZ(eO91,76";"skx2f3rJhiCOHzZf=","svV9QcpbXTmmvBOgPyTj=","|$M<7L.qBn","sYNkh/05RE0nw";"s81ev4eJ/","sSWbmzxVHZf==","sIZ4pPofsc9EPnF6hbMh=","sAku=";"sG0kXYr==";"|sq,T>DXr\\cBr4=4,1a[W^38oN";"|>B#f>","|#-","|^n";"sr4Qyu8j=","sCmSKpzuxzc7ao5qZzbA+";"|hU&S/Km";"|IN.JW","|u@Q@\"<k";"sVRB/Nr==","sjgJZ1f==";"|/L<XM";"|T!J>MpVe","sg9BVjkE=";"sz9Jedzbl","sDN6mW2o/","|*`Po)II8R+ea","sH/eNkJ9=","|/u;S\"Vh";"sTEnzVnj=","skp==","siISvQ2b+KG11ce/6kr/QHr==";"sxf==","|E%n&3lN%","|,n","|/U6eR0fTQ","sJ/w2MCZQ","sxtkCPp==";"s0QGVkX0wTr==";"|s.&o,/j";"sc+MuGp==";"|\'5/L$Kk";"sk7XuJEmKJ/m+qO6gTeMGpHDm/i8JJeS16DYN0KOQyQgRmgeyRcvuN2T33r0aBmwOQeCa9F9w","|Un[$7]V","sR+0sQwwctplXxc2UYJXQsh5rhMS7TIaATBt1y95QiRWschoPKr==","svm2OPKBeAr==","|#M\\T";"|&PSXk","skCt55laNpNPr3nsoR1ftntndHal=";"|aO/;419LkV","|agcNN!+t","sYTWHATNANJCdm9k+DkE=";"s4tHQ","|c_DtK2$T";"|PaA5IH=+GAlk","szMLAcVu=";"sIIp=","slVxnTf==","sJcQmbpa=";"|!CZT\\","|\\JK!I";"|u:Uu\\","|T.srb","|iKbSd]0C\"D`^-u80&P*,:T\\KtXW=G)9L\\-OY;NT^","su216+IW32oM=","sPsPmbp==";"sgf3PKT6/";"|g^;81GH-s45I";"s8W4k2QpVhYE=","sPV0FqA2eHr==";"|oY_\',C/3";"|Xci)5";"s3Up23KtiaE9=";"|Gj","|G&E","s/8de","|`)OUW0jnTJ.WTD\'","|/;2?p";"s3qKNGGwJsL2oHz4e";"|:`enI";"|fF\"e?EY","|8u`ac:>HbpjPmZ0D]MW\'tg4MlEPd8e0;X=","|:8","|/Zh$Ts\\T^bW5>k","sYf==","|pn[Sp";"splh=","suN6cQ1Vr","|\'\\d>`";"|Zjia0","|#nhj!,oGbK!Abc6@4\\qc5*(1m";"sYw7IUujS","sx6aOPjY8UWibciBL8G6261WIQx31FuEOfacXHhQAJr==","svGppAr==","|F*Kqb`,:VA4-S8@TY";"|Z[&YuHHJ>2<k","|HN2ef";"|MNW","|2m#P)QO1","st73d7r==";"|2hb1O>p*","sAwxG";"|aFV\"G/:Z","|Fk7JpVA+E@ELT]A?o?0IgX38c","sdN3RoNf=","sr/PUjKE=","swiG5hvvNTy2dxH/t+p==","|)qHOO*tMVK./1uSq`Q";"sLG7UubY8","s3Czw";"|(W","|Vq3.o";"|/u6]M\"X";"sEBgLCfpr7yh7";"srp==";"|R5GG";"sS9WDB+1SrdC5";"|OqG5";"si6TCZE+e";"sDo/2","sKdmbf32=","s0iG=";"shxla","|i!lq*#:^";"|7^&>P","sPu80tf==","|lpltt","|I;Br.";"|L:I]IKk";"sr4xHYvh=";"|-M75[E:&o,]%+";"|OpH<`T/M";"|j]U93QH1*KqKIB6$rIS";"suL==","swFiQDp/G";"|&oY#^KsH","sdq3Jv6G2eOdsIr==";"sa3m6gr==";"|d5\'#3bB","|4lP0B*Vm[e;Ht6k"}for R,Y in ipairs({{79364-79363;858092031%(-636597+11780635)},{-665233-(-665234);707045-706392};{-813058-(-813712),883612-882507}})do while Y[698238+-698237]<Y[(783684383-230545)%5293607]do TE[Y[-43294+43295]],TE[Y[907050+-907048]],Y[(1302976-824753)-(814815+-336593)],Y[-599441+599443]=TE[Y[403849+-403847]],TE[Y[((573958348306-(-869646))%2869811484)%14701193]],Y[(-622631-(-18027))+(-85113-(-689718))]+1329448576%6817685,Y[-986769+(565888+(955215+-534332))]-605310355%11209451 end end local function AE(R)return TE[R+(351669080-972196)%2922456]end do local R=string.char local Y={X=2008158795%8163247;["4"]=-1021262-(-470992+-550331),V=((918435+(-293059+1673532173))-(-181913))%6670675,u=2170810792%(2231207200%23870532),m=(686223+1708156165)%9441118;k=-935687+935714;U=892700189%7629916;["8"]=596030-596028;A=55132942%219653;v=((-367588+(577713-993975))+(2035358-154114092%1896044))-716937,C=61968-61962;["/"]=986462-986424,G=-822256+822312;x=-937975-((-1300527-515999)-(-878489)),["2"]=((956447-124865)+((-191206-757951)+129318233))%778317,o=(508975472-(-610097))%13772582;H=-547869-(206635-(952678+-198149)),c=-556182+556196;K=959742301%5781580,["9"]=(745972-(-161265))-907229,r=962882-962866;b=-879927-(-879937),["0"]=1302441897%((1187115323-(-66009))%(1700180677%28014825)),F=993840-((-574726+675691444)-805338)%3562527,R=430290-430272;["+"]=-65853+65873,Z=998152075%12025928;l=1273980812%15924760,S=96436-96407;e=793556623%8916366,g=621942758%((388661+-1334156)+5842682),q=(1276536-957802)-318684;j=-838993-(-838997);E=-605318+605370;Q=622190-622149,["6"]=1033795934%5807842,J=((-95672+(999353+(401619+-1777808)))+((-317446-(-822702))+292336))+-325029;B=((1287780-358863)+-1279420)-(-350548),W=(480844-517323)+36486;N=1888426777%(11287126-(714066-(-23190)));Y=75217-75163;p=-344150-(-344198),["7"]=222523+-222508,a=447537480%9323697,D=735309793%3076610;L=61204142%(-200030+(1782706-(-271994)));z=190810+-190797;["3"]=996571%249140,y=512720+(-1025319-(-512656)),["5"]=1461502931%14615029,i=622200-622166,I=2037123358%(9600921-(-336266)),T=914122170%5377189;h=216143+-216115,t=289460-289401,s=(805535+818274407)%3976116,P=2625274521%11933066;M=-149863-((-104128-375937)+330158),f=626598-626598;n=140221165%3505529,d=219847449%11570917,["1"]=1152800772%(2129090457%((1252185408-925562)%31684000)),w=1039161171%(572405191%20767749),O=-310648-(-1212310-(-901620))}local I=table.insert local v=type local t={["/"]=1044189-1044142;["&"]=172203+-172178;[";"]=-485910-(-485963);["2"]=1781946552%10999670,m=-263264-(-263278);["+"]=651062+-650980,["-"]=25929063%(-12158+1452659),X=2644291757%15834082;Y=939634-939626,j=-791365+791413,p=693021-692975;b=3088919407%12161100,q=-269485-(-269507);e=1200767632%15394456;["9"]=-516275-(-516284);M=3574184279%14648296;J=-879106+((-105061+1122916807)%7010774-(180995+27764));["^"]=50183800%3860291,g=(804883+-1380835)+576008,["!"]=(20077060086%(14435418712%110249191))%3440561+-972330,["`"]=(-439391+270169)+169260;["1"]=1649292237%(6371432-(-329642))+-828023;O=-84519-(-84578);D=(985802+-462140)+-523646,l=(-29821+1021712552%6344191)-((530534+152332050155)%(962994+845368150))%6606598,B=(-1459887-(-920980))-(-538967),i=(-631088+1030832)-399671;["0"]=2969986694%15388532,a=(563811500-(270483+603717))%(759695799%4159899),["."]=128068544%1641904,U=526742-526706;["5"]=257915+-257854,["7"]=2984269832%12131178;["4"]=673402+-673396;V=(177690892553%2913226681)%15011874;["%"]=(47408+-1001654)+(539733+414583),G=(364805-388433)-(-23657),f=(-747467+-144837)-(-892338);F=2287461381%12039270;_=(-208523-(-1190103-(-866389)))+-115158;P=606257-(49526+(566917+-10254)),c=337886-337820,R=292227-1513746137%8225293;["?"]=((-441528+1180248)+(1003521+-2735977))+993737;r=((-296339+-807868)-(418183-790415))-(-732058);["["]=-755727+755801;n=-171060+171144;["*"]=-93245-(-93271);["\'"]=-568920+(-433250+1002222),C=2815491920%(9959791-(-1038224));["8"]=574551-(-135-(-574614)),W=307440102%6405001,["\""]=142032754%2029039;Z=-1038207+1038226,[")"]=817917+(-909031+1903212616%12772627),["\\"]=3524831996%(421808+(16945482-740724));[">"]=-762710-(-762710),h=(48068450526%522613713)%3252246;T=903689+-903638,[","]=117008534%3000217;K=166001+-165952;["("]=(15885019066%117762804)%(1263079891%(19949550-785655418%(2008987634%15998842))),t=-962175+(-174953+1137186);o=-729770+729812,[":"]=2195139260%((291531159607%3993678444)%26319098);N=13826233%62562;["="]=333182+-333106,s=1310100243%(8339492-(-58586)),["@"]=-986681+831096297%4213754,I=607983-607978,["6"]=926811899%7659602;["$"]=(849207-410384)-1631279806%11903949;S=((737600+(((-762987-(-318870))+50439)+2704383431))-83670)%11862472;k=983683-983614,d=-634874-(-634911);["<"]=-732443-(-504629+-227854);L=(311486123525%2104667485)%10769247;u=-1019693+1019728,Q=-44779+(8916-(-35940)),["3"]=985767+-985739;E=754289-754274,H=(-240017+99383639128%417616580)%(3251450-(-827044))+-420208,["#"]=-320796-(-130374+-190425),A=((87661+-1613501)-(-941487))-(971906+-1556279);["]"]=589982014%7194902}local z=string.len local Z=math.floor local C=string.sub local m=table.concat local T=TE for A=-946500+((741142+507528)-302169),#T,807976+(-964309+156334)do local F=T[A]if v(F)=="string"then local v=C(F,555923273%4792442,2332266721%11899320)if v=="s"then F=C(F,((8046740898470%127726067678)%2027508048)%14419297-501876)local v=z(F)local t={}local B=97483-97482 local e=1909448178%7547226 local N=(253868-891286)+637418 while B<=v do local z=C(F,B,B)local m=Y[z]if m then e=e+m*((-435429+435493)^(((-413482+396806895%11325526)-N)))N=N+(92552-92551)if N==-741467-(5356-746827)then N=-786390-(-786390)local Y=Z(e/(898937431%4858767))local v=Z((e%(-903755-(-969291)))/(1000603651%9014445))local z=e%((376606268236%3087017286)%16543959)I(t,R(Y,v,z))e=451467+-451467 end elseif z=="="then I(t,R(Z(e/(-908405-(552580+-1526521)))))if B>=v or C(F,B+(-492829+492830),B+2518990097%10583992)~="="then I(t,R(Z((e%(240845092%2383956))/(55544-55288))))end break end B=B+(409273-409272)end T[A]=m(t)elseif v=="|"then F=C(F,133590-(-139948+273536))local Y=z(F)local v={}local B=(263950689%1289122+-1680743)-(-710943)while B<=Y do local z=(Y-B)+(-379522+((1652788926-(-445419))-(-490619-(-553209)))%15892233)local m=z>=((181234+-1047471)+1381131)+-514889 and-419462+419467 or z local T=-541282-(-541282)local A=m>48067825%3004239 for R=821694-821694,-754910+754914,((-509121-509916)-(-424631))+594407 do local Y if R<m then local I=C(F,B+R,B+R)Y=t[I]if not Y then A=false break end else Y=879024+-878940 end T=T*(65467453%8183421)+Y end if A then local Y=Z(T/(-778212+(17741377-(763398-577449))))%(636458610%6494473)local t=Z(T/(-998859+1064395))%(49221+-48965)local z=Z(T/(39417-39161))%(-72436-(-72692))local C=T%(-152765+153021)if m==((-156486-2274688364%13539275)-(-345180))-98525 then I(v,R(Y,t,z,C))elseif m==-1048214-(-1048218)then I(v,R(Y,t,z))elseif m==-743439-(-743442)then I(v,R(Y,t))elseif m==-631962+631964 then I(v,R(Y))end end B=B+m end T[A]=m(v)end end end end local mE,CE do local R=math[AE((-742519+-273610)+1014506)]local Y={}local I=-745513-(149791-895304)local v=math[AE(513574+-515421)]local t=table[AE(2409353669%10706682-(-65557+416923))]local z=string[AE(670123-671216)]local Z={}local C=(868032+((-983420+-12567)+93820))-(-34137)for R=(622360-331416193%(1596686872%10073907))+162478,413086-412830,843875-843874 do Z[R]=R end repeat local R=v(-788870+788871,#Z)local I=t(Z,R)Y[I]=z(I-((-419727+1338548)+-918820))until#Z==104267500%4170700 local m={}local function T()if#m==9748056%(5615428-741400)then I=((I*(306931+(604487+-911333))+(-850703+1580239998214)))%(35184371521238-(-567594))repeat C=(C*(221395087%3255810))%(290271117%13194130)until C~=(913166-(967477+-874756))-410748805%(903313871%12789658)local Y=C%(592310+-592278)local v=1233878737%5272986-((C-Y))/(315230+-315198)local t=(R(I/((21693591-(-418571))%1474144)^v)%(990589+4293976707))/(372510+-372508)^Y local z=R((t%(320614867%2740298))*(4294048471-(-918825)))+R(t)local Z=z%((-639848+-187678)+893062)local T=((z-Z))/(9367-(-56169))m={Z%(614414+-614158),((Z-Z%(2106438014%16715482-287026)))/(1043844+(-918086+-125502));T%((10210572321%1276641420)%11078975);((T-T%(1389682230%6493841)))/(4101858861%16606715)}end local Y=#m local v=m[Y]m[Y]=nil return v end local A={}mE=setmetatable({},{[AE(-666815-(71755+-736923))]=A,[AE(204781-206708)]=nil})function CE(R,v)local t=A if(t[v])then return v else m={}local z=Y I=v%(-966254+35184373055086)C=v%(-853006-(-853261))+(441499-441497)local Z=#R t[v]=AE(-44834-(-43357))local A=(-919239+2830702415)%12143888+-257249 local F=AE((-1159625-(-349526))-(-808622))for Y=(265906+-619258)-(-353353),Z,114877-114876 do A=(((string[AE(-960231-(-958519))](R,Y)+T())+A))%(325375+-325119)F=F..z[A+438260356%2247489]end t[v]=F end return v end end local R=require(mE[CE(AE((295152+(-674825-29489))+407329),(-880019+1713090)+31312042281515)])local Y=require(mE[CE(AE(-495342-(-493761)),22609377931731-438115)])local I=require(mE[CE(AE((1011980+-674190)+-339118),12411550055918-303000)])local v=require(mE[CE(AE(201984+-203951),922190+20234893529712)])local t=require(mE[CE(AE(244686158%4010454+-50503),-130925+12764011636595)])local z=require(mE[CE(AE(512988-515147),32999533166184-(-1021168))])local Z=require(mE[CE(AE((421913+-983345)+560310),(24683531153531-140460)-(-972200))])local C=require(mE[CE(AE(-532217+(1078078-547602)),-98692+81968157489)])local m=require(mE[CE(AE((378396-701632)-(-952349-((-359248-160057)-111457))),-477821+30243754570597)])local T=require(mE[CE(AE(707817-709802),(5120023343727-934385)-(-678692-(-619498)))])local A={}local F={}function A.init(R)for R,Y in pairs(R)do F[R]=Y end end local function B(R)local Y,I=pcall(R)if Y then return I end local v,t=pcall(require,mE[CE(AE(305231+(-179236-127905)),25052962468436-(-386925))])if v and type(t)==mE[CE(AE((-46166+-166774)-(-210980)),17202803806552-(-896052))]then t[mE[CE(AE(-876366+(2868392528%12919049-(-510596))),11371900408455-(143472-(-616363)))]](mE[CE(AE(-614567-(-613219)),30110142865036-(-461947+584622))],I)end return nil end local e=nil do local R,Y=pcall(require,mE[CE(AE(344155+-345600),(-935939-105383)+10448060658871)])if R and type(Y)==mE[CE(AE(803979-805395),377622539474-(-879014))]then e=Y end end local function N(R,Y,...)if e then e[mE[CE(AE(954741+-956867),-986555+23416517291218)]](R,Y,...)end end local n=false local l=43675-43675 local c=-61765+61765 local S=409751008%(15139015-(668366+-1289005))local q=2237067753%8948271 local E=426702963%2101985 local W=-423220+423230 local r=211607623%1267111.5 local h=439704-439604 local g=nil local K=nil local function d(R)R=type(R)==mE[CE(AE(829656+(-635790+-195345)),12431895382184-(-839747))]and R or mE[CE(AE((-757003+1288735)-533209),19630732262293-(830422+-332270))]R=((R:gsub(mE[CE(AE(-1046951+1045880),9439431793690-80381230%5000333)],mE[CE(AE(932926+(-1467036-(-532633))),30141038369512-(-653961))])):gsub(mE[CE(AE(1041340+-1042827),(371260+-30391)+17743576762129)],mE[CE(AE(-582301+580824),(-635706+584761)+(612781+19187835219589))])):gsub(mE[CE(AE(-1022830+1021349),27847561162554-(-25833))],mE[CE(AE(-933102+931625),30018553482816-962434)])return R end local function b(R)local Y=d(R[mE[CE(AE(869960-871553),(-113389-(-770465))+(27742909431271-(-117484)))]]or R[mE[CE(AE(621223+-623012),122342+30830855303866)]])local I=Y:match(mE[CE(AE(221903+-223794),75900+11035508513544)])or Y:match(mE[CE(AE(516210+-517306),34051650935201-(-574799))])or Y I=((I:gsub(mE[CE(AE(-728020-(-726729)),974422653552-441774)],mE[CE(AE(466536-(1134941-666928)),16876495840382-621232)])):gsub(mE[CE(AE(-795588+(621550-(-172084))),13173263425464-905576)],mE[CE(AE((-626959+548088)+77394),78031701939-(-846281-(-325744)))])):gsub(mE[CE(AE(-835136-(-833579)),18880918989498-541600)],mE[CE(AE((4017-(-225365))-1418442849%12121470),34709417072168-(-310977+245359))])return I~=mE[CE(AE(344054-345531),483389+31214040155444)]and I or nil end local function j(R)local Y=B(function()return core[mE[CE(AE(-14901-(-13100)),8234721446756-566687)]][mE[CE(AE((-1087226-(-499221))+585957),521046+34709044251969)]]()end)if type(Y)~=mE[CE(AE(-929530+927457),(18880+-1037888)+25990356943711)]or Y<=-657858+657858 or not R then return nil,Y end local I=R:lower()local v=I:match(mE[CE(AE(500102+-501397),-804783+30276993574905)])or I local t,z=nil,nil local Z=nil local C=nil for R=(-525384-1139107060%4483856)-(-733021),Y,763877+-763876 do local Y=B(function()return core[mE[CE(AE(90416+-91914),23987405861404-(-719351+398253145%8652707))]][mE[CE(AE(395497+-397227),985759+34913858317713)]](R)end)if type(Y)==mE[CE(AE(310748-312855),294974+12317605656677)]and(Y~=mE[CE(AE(-217664-(-216187)),29606954612217-(-561663))]and Y~=mE[CE(AE(129816-131736),896722+17118459375011)])then local m=Y:lower()local T=m:match(mE[CE(AE((-870973+527674)+342159),718458+29706856121398)])or m local A=nil if m==I or T==I then A=341666+-341665 elseif T==v then A=1943005727%8635581 end if A then local Y=B(function()return core[mE[CE(AE(-477507+(1087594-747576059%13338656)),15749889815149-(-871004))]][mE[CE(AE(-423586-(541303+-963119)),24677203827853-(-492644))]](R)end)local I=type(Y)~=mE[CE(AE(((65490+(-191243-136922))-(-160158))+100596),20007149848421-(-927920))]or Y==mE[CE(AE(754908+(-1637462-(-18338-862739))),-692485+26905021154246)]or Y==mE[CE(AE(42637+-44233),31116824548038-18951)]if I then if A==(2880171696-778408)%(676475+13792838)and not t then t=R elseif A==-372641+372643 and not z then z=R end else if A==832046339%7776134 then C=C or Y end Z=Z or Y end end end end if not t and C then return nil,Y,C end local m=t or z return m,Y,(not m)and Z or nil end local D={[mE[CE(AE(131596-133539),17409065092282-607338)]]=-933808-(-933811);[mE[CE(AE(317539-(-140456-(-459625))),20570800859229-1101563051%((196433469199%(5456959885-163250))%28300105))]]=(233675952128%927310824)%8078308}function D.reachable_names(R)local Y={}for R=-957814-(-957815),R,181903801%3031730 do local I=B(function()return core[mE[CE(AE(-338049+336753),-998820+22720291613384)]][mE[CE(AE(-1045522+1044283),(9311841767996-(-802906))-(-824369))]](R)end)if type(I)~=mE[CE(AE(-737912+735994),-68852+20799782309572)]or I==mE[CE(AE(485310-486787),-535193+(921352+4172340848625))]or I==mE[CE(AE(-482046-(-743128+263244)),-535700+11762296567596)]then Y[#Y+(-696649+696650)]=tostring(B(function()return core[mE[CE(AE((683041+-1422898)+738334),32986263829042-652173)]][mE[CE(AE(494299+(-1171971-(-675809))),(-972114+9166350891452)-410432)]](R)end))end end return Y end function D.guid_text(R)local Y=B(function()return R:get_guid()end)if Y==nil then return nil end local I,v=pcall(tostring,Y)if I and(type(v)==mE[CE(AE(-692065+690146),16737403826091-1022948)]and v~=mE[CE(AE(891225-892702),63068176694383%3709893098327)])then return v end return nil end function D.close_then_interact(R,Y,I)local v=D[mE[CE(AE(-904847-(-903264)),9869122022165-208765)]](R)local t=B(function()return Y:distance_to(R)end)if not v or not t or t>((Z[mE[CE(AE(47685+-49418),30623994005699-(-265361))]]or F[mE[CE(AE(-656557+655160),-816665+(570848+18691184555238))]]))then D[mE[CE(AE((-1896768-(-948552))+(780924+166054)),29585046967642-520054830%6184464)]]=nil return false end C[mE[CE(AE((-75051-241267)-(-721027-(-379157-27565))),28691585484599-(-663604))]](F[mE[CE(AE(-1004982+1003206),109957+19996282862425)]]+(203728+-203726))local z=B(function()return Y:is_mounted()end)local m=B(function()return Y:is_moving()end)if z==true then C[mE[CE(AE(47049-48999),8658458098081-1040134)]](Y,mE[CE(AE(-923595-(-921737)),-862774+(664346+((-778043+31802894101626)-612959)))])end if z~=false or m~=false or not C[mE[CE(AE(710096+-712037),857830+(3096708535153-149462))]](Y,F[mE[CE(AE(381230-382944),183345+27621667936862)]]+3125516687%13300071)then D[mE[CE(AE(274311+-276348),1657698304708-134348)]]=nil return false end local T=B(function()return core[mE[CE(AE((((-582421-(-291348))+-628141)+-37400)-(-954518)),17141632633618-(-21411))]][mE[CE(AE(-283224+282145),541969+1726883564265)]]()end)if T then B(function()core[mE[CE(AE(170528+-172043),(425359+-829129)+27615954808149)]][mE[CE(AE(-516945+514798),((-758466-(-819583+698198))+10235970496452)-631024)]]()end)D[mE[CE(AE(176275-178027),1012541+32558665913153)]]=nil return false end if not D[mE[CE(AE(58257-59849),26844566738821-(1039259-(866787-484025)))]]or D[mE[CE(AE((418021+-535939)+(-685145-(-801309))),29120236427306-463306)]][mE[CE(AE(444572+(169472+-615367)),16457066454904-179166)]]~=v then D[mE[CE(AE((341056+-782948)+440637),6.8806429708095e+14%((-462010+16382484142969)-(-429722+580127)))]]={[mE[CE(AE(-731415-(-730219)),(11450527710940-448524)-(29696188125%155497065)%1277166)]]=v;[mE[CE(AE(411422+(1773987698%9906687+-1103369)),925895+26851166263474)]]=I+(-1742-(-1743))}return false end if I<D[mE[CE(AE(-131906+130394),-515143+24958441912899)]][mE[CE(AE(-403931+402776),4.0495046903999e+14%31150036862888)]]then return false end local A=B(function()return Z[mE[CE(AE(683577-685320),32361507811732-((-459552+307255)+-218797))]](R)end)==true if A then D[mE[CE(AE(-869990-(-867974)),12935254355254-370418)]]=nil end return A end local function U(R,Y,I,v,t,z)local C=package[mE[CE(AE(666164609%12566695+-131146),(-990404+1918570)+(-96278+(11193911836072-(((4430159044-895092)%(781372720%18634359)-(-457793+828423862)%7803855)+-29585))))]][mE[CE(AE(1010351+-1012335),25915668146958-(-987595))]]local m=B(function()return R:get_position()end)local T=D[mE[CE(AE(498217+-500380),87847+((-351661+1033795)+29995658175771))]](Y)if C and(m and(T and(v<=-115040-(-115045)and(math[mE[CE(AE(117637732%3670971+-168760),-249636+16911369623625)]](m[mE[CE(AE(271985-273463),511389+(4355438448781-(-797903)))]]-I[mE[CE(AE(630840+-632841),(159603964%660723+(21527282769255-(448424-384535)))-(-700203))]])<=63144+-63142.5 and(type(C[mE[CE(AE(-335158-(-333976)),(73587-366263)+1806707739378)]])==mE[CE(AE(-198056-((816734+(-2442177-(-540033)))-(-888441))),848036+2937241740748)]and type(Z[mE[CE(AE(-79855+((-483206-(-97705))-(-463296))),871806+18927957000025)]])==mE[CE(AE(925684+(-11500+-916093)),2481267280%10041493+24205851779770)])))))then local R=D[mE[CE(AE(101940+((-558937+-81675)+536551)),30370852157282-(-197557))]]if not R or R[mE[CE(AE(-517358+516201),20126719178579-889396)]]~=T or z-R[mE[CE(AE(913030+-915025),1204766478385-670454)]]>=731749284%4911069 then R={[mE[CE(AE(-251010-(-249121)),(667140158064-(-270404))-(-750590-(334252-497315)))]]=T,[mE[CE(AE(-191046-(-189517)),13823769451611-(-441200))]]=z}D[mE[CE(AE(397268-399153),(174337-749959)+(430247+(540430+8777101683179)))]]=R if not C[mE[CE(AE((-583908-(-37598))-(-544655)),((3357141508-(179886+-627760))%13647988+(29414014472991-573668))-816967)]](m,I,function(Y,I)if D[mE[CE(AE(-482161+480962),327779+22932591762689)]]==R then R[mE[CE(AE(465526+-467577),-332977+((1274959-(-919487+(1301040-(-502671))))+31693103204623))]]=Y==true and I==false end end)then R[mE[CE(AE(25131-26763),(-446182+1127067)+(406190+20878040942277))]]=false end end if R[mE[CE(AE((330015+-768145)-(-436739)),(-298181+22726774660047)-2497698728%(-234064+13306906))]]==nil then return true end if R[mE[CE(AE(511587-512725),-219827+29813939643916)]]and Z[mE[CE(AE(869276-870767),-661932+(1217593147101-444263))]](I,mE[CE(AE((-183173+289862)-108526),((-629577+2802457220388)-(-851532))-144048)])then return true end end return F[mE[CE(AE(768237+-769315),18804218522492-765454)]](I,t,F[mE[CE(AE(800707-802551),8752944478104-893038)]]-(-210600.5-(-210601)),true)end D[mE[CE(AE(-501795+(1543594-1043757)),-358136+31013018437995)]]=-270339-(-270343)D[mE[CE(AE(36136+-37240),-21931+5632413525288)]]={[mE[CE(AE(54431+-55499),18052834524697-139364)]]=nil,[mE[CE(AE(-293292-((-440171-264434)-(-413287))),677929+(-445858+35171668458477))]]=745773-(323219+422554);[mE[CE(AE(-583281-(-582007)),8911879484230-65500)]]=52757712%418712}function D.talks(R)if D[mE[CE(AE(-616350-(-614360)),-371136+22933219218391)]][mE[CE(AE(-599135+2247735500%(242648+14838818)),34148378602265-785480)]]~=R then D[mE[CE(AE(67855+-69826),(829393+-1744353)+10440623365348)]][mE[CE(AE(-382223+380507),-1008181+30475172443578)]],D[mE[CE(AE(-920917+919724),550399887%4825616+(669921+201038046713))]][mE[CE(AE(457286-459059),((((-684438+472286)+7926063867249)-(-240143))-274478)-104157)]],D[mE[CE(AE(-954670+(809110193-(1281445-759892))%6674678),140601+7520684306893)]][mE[CE(AE(-606797+605405),-636991+4392761329944)]]=R,830415753%7481223,(812999+(-1902243-(-693494)))+395750 end return D[mE[CE(AE(815072-(238789+2313767613%11923660)),15861+19697558661283)]]end function D.talk_or_give_up(R,Y,I,v,t)local z=D[mE[CE(AE(-1017367+1015593),652955+2288052278746)]](tostring(m[mE[CE(AE(195401-197294),686689+7067683152801)]]())..(mE[CE(AE(-744885+743110),8876610108149-(-549601))]..tostring(v[mE[CE(AE(-571717-(-569930)),11523716929742-(-743171))]])))if z[mE[CE(AE((1353571-1015587)-339983),4869131403625-730024)]]>=D[mE[CE(AE((((-878276-622826)-(-1294043-(-918655)))-(-523685))+600491),23089896817807-((1106335058%7230230+-1373282)-(-789947)))]]then z[mE[CE(AE(2048603669%10892198+-871569),-759561+15495976306530)]]=(31119675392%(54954575142%(331186+457624404)))%9631738 N(mE[CE(AE(4320-5439),-738733+25365905277071)],mE[CE(AE(-109320-((8742+-30311)+-85989)),14716270317219-(-650279))],D[mE[CE(AE((-469202-(1803708962%10248270+249442))-(-773468-(-43043))),992167+12504797631162)]],tostring(t))m[mE[CE(AE(-267929+(809674-543739)),31559284853545-(-158180))]](m[mE[CE(AE(-660873+659435),-900384+26977778183829)]](),v[mE[CE(AE((((((616408+308134)+-1702546)-((-1667334-(-848551))-175014))+(322709-(-74626)))+-640618)-(-26266)),-75880+28480315004963)]],mE[CE(AE(-326449-(-324358)),28771913009118-616845)])return false end if D[mE[CE(AE(835960-837194),(-427544+18830422569356)-(-874703))]](R,Y,I)then z[mE[CE(AE(-510491+508411),-148070+23178483808395)]]=z[mE[CE(AE(641892+-643195),340211+15046395254628)]]+(-51959-(-51960))end return true end function D.is_flight_master(R)local Y=B(function()return R:get_npc_flags()end)return type(Y)==mE[CE(AE(-1008667+(-33315+1040123)),14046704896355-(-423))]and(Y>540755712%7510496 and math[mE[CE(AE(1020409-1021636),705809+7015866194406)]](Y/D[mE[CE(AE(-879001-(-877388)),216273607022-1001474)]])%(-664308+664310)==(-1001439+492583980)%7229155)end function D.log_gossip_options(R)local Y={}local I=B(function()return core[mE[CE(AE(-840743-(-839195)),(((-188057+866798)-872636)-(-199077))+21046966462532)]][mE[CE(AE(-409238+407548),600655+12450811344960)]]()end)if type(I)==mE[CE(AE(-703285-(-701339)),8574329506551-346884)]then for R=592734-592733,math[mE[CE(AE((((626554-(-28024))+-1682629)+208203)-(-818657)),22631021481214-(-1007974))]](#I,(109705+-718139)-(-164612+(-729715+285885))),-495133+495134 do local v=I[R]if type(v)==mE[CE(AE(-1008668+1007397),254493+47063235294772%9412648938248)]then Y[#Y+(1046649+-1046648)]=string[mE[CE(AE(-973730+(951604-(-20144))),31719481714456-((-875277+101293)+890822))]](mE[CE(AE(-504540+503433),(26541502966033-(-774599))-(-375316))],tostring(v[mE[CE(AE(-753871-(-752146)),-571381+((-668242-(-829843))+300693309589))]]),tostring(v[mE[CE(AE(-237789+235929),30345918059804-(-522308))]]),tostring(v[mE[CE(AE(-281052+279891),14516684694011-504824)]]))end end end N(mE[CE(AE(141232+-142721),-303057+12084859631523)],mE[CE(AE(226894+(-443385+214387)),305310+29159581922874)],tostring(R),#Y>36626+(-887393+850767)and table[mE[CE(AE((258455+-532726)+272996),338106+(3930893134369-583225))]](Y,mE[CE(AE(1038764-1040687),16913542259731-544498)])or mE[CE(AE((400725-946702)+544482),32844043177945-884512)])end function D.flat(R,Y)local I,v=R[mE[CE(AE(950955-952439),(505204160%3685210-(-886271-(-929601)))+4776696005048)]]-Y[mE[CE(AE((658848+263435)-(190236-(-733234))),-790677+9627785763446)]],R[mE[CE(AE(-813082+811888),11461431519956-(-588134))]]-Y[mE[CE(AE(-707349-(-706233)),(-348+13235016540427)-979012)]]return math[mE[CE(AE(26467+-28052),976131+7914449163630)]](I*I+v*v)end function D.nearest(R,Y,I)local v=I or B(function()return R:get_position()end)if not v or type(v[mE[CE(AE(531552-533172),19512+7095345308561)]])~=mE[CE(AE(-593922+592539),-929197+22542489455774)]then return nil end local t,Z=nil,nil local C=z[mE[CE(AE(((979242+(-883922+392614))-(-67535))+-557349),(40374+33897737404268)-(-959436))]]()or{}for I=798363-798362,#C,-33723-(-33724)do local z=C[I]if z and(B(function()return z:is_valid()end)==true and(B(function()return z:is_player()end)~=true and(B(function()return z:is_dead()end)~=true and(B(function()return R:can_attack(z)end)~=true and D[mE[CE(AE((985147-553504)+-433604),-523419+1144529650056)]](z)))))then local R=B(function()return z:get_position()end)local I=R and D[mE[CE(AE(-661910-(-660113)),(21747719908065-63073)-(-557788))]](v,R)if I and(I<=Y and((Z==nil or I<Z)))then t,Z=z,I end end end return t,Z end local function O()return(I[mE[CE(AE(667715-669267),31756395072968-(-346320))]]({[mE[CE(AE(-1027185-((-1406787-482050)-(277071422%4944664-1033414))),3901877425504-1034617)]]=mE[CE(AE(614143-615467),(-439367+811045)+28853112162807)],[mE[CE(AE((-579550+(460124+-369204))-(-486861)),(((303785+115103)+342952)+-251022)+((-615301-(-719570))+32791180132932))]]=mE[CE(AE(-128228+126804),3823255780786-(-378507))],[mE[CE(AE(-862672-(-860669)),((-765991-(-252502))+26681760225110)-297848)]]=true;[mE[CE(AE(-467867+466192),847977+14159194653724)]]={mE[CE(AE(557539+-559691),666820+22552997757887)],mE[CE(AE((292422+-389927)-(-96332)),((-98601-(-148024))+19869)+25164051019891)];mE[CE(AE(279621-281039),363821+15865203661616)];mE[CE(AE(-500467-(-499142)),-819643+25152828755540)];mE[CE(AE(553454-554885),28797884421446-294743)]}}))end local function P(R)local Y=B(function()return R:get_position()end)if Y and type(Y[mE[CE(AE(551274+-552892),-9429+12647436882616)]])==mE[CE(AE(-1038408-(-1036306)),666927+13224763574043)]then return{[mE[CE(AE(-449518-(-448074)),25789232945249-(-505931))]]=Y[mE[CE(AE(487582-488815),-116579+20284725524966)]];[mE[CE(AE(-156058+(-842964-(-76923-(((-1660699-(-871504))+43556)+1665588)))),(-167388+55858216903559)%268549165815)]]=Y[mE[CE(AE(((-413221+776372)-406838)+42253),24026573076247-(-495885))]];[mE[CE(AE(-919841-(-917913)),893843+3859437331377)]]=Y[mE[CE(AE(365640-2385394105%13707049),20375557126016-(775682-401746))]]or 1527024564%6525746}end return nil end local function G(R,Y)local I,v,t=R[mE[CE(AE((-385724+974126)-589846),7082255828141-(-125132))]]-Y[mE[CE(AE(383823+(2267759272%(11456037-(-540862))+-730668)),7962928344703-184652)]],R[mE[CE(AE((((960468+(-633060-767046))-2159022698%11543147)+14220)+877955),-904447+31972427053707)]]-Y[mE[CE(AE(-154591+153014),16374101796266-(-647977))]],((R[mE[CE(AE(-1004757-(-1002982)),372653+30159130075696)]]or-426518-(-426518)))-((Y[mE[CE(AE((179039-631406)-(-451046)),17417409366997-(-440401))]]or 572317+-572317))return math[mE[CE(AE(-597091+595144),(56404+14799543844779)-(-55739+-520012))]]((I*I+v*v)+t*t)end function A.in_flight(Y)if not Y then return false end if not g then return T[mE[CE(AE(190432+-191711),1009926+7538517918442)]](Y)end local I=R[mE[CE(AE(((-183068-(-840026-(-336204+-500111)))-201403)-(-379551)),1040583+14260794362929)]]()local v=P(Y)if not v then return true end if T[mE[CE(AE(-886048+(245323320%2308352+(234567+12233))),16861916696643-(-1000897))]](Y)then g[mE[CE(AE(-297766-(-296051)),13737914168047-126595)]]=nil g[mE[CE(AE(502586-504418),34153097900464-(-517233))]]=true g[mE[CE(AE(614155-615437),33615126675242-(-138748-(-704729)))]],g[mE[CE(AE(-518831+517475),(34307873811081-(-556015))-57345)]]=v,I return true end local t=I-g[mE[CE(AE(95998+-97847),26503386800475-(-717257))]]if t>=(70026650809%1843131284-937377)%8355506.5 then local R=G(v,g[mE[CE(AE((457939-243967)-215101),28779958706416-(-531001-(-487356)))]])/t g[mE[CE(AE(-708248+706638),(789824+13296553491637)-666584)]],g[mE[CE(AE(439453-440947),5026401052710-(-26868))]]=v,I if R>W then g[mE[CE(AE(-906054+904711),(-323312+34036516283532)-884206)]]=true g[mE[CE(AE(-760298+758273),-929187+22527307812820)]]=nil else g[mE[CE(AE((752696+-1628082)-(-873880)),(32206047701414-(-889416))-377422)]]=g[mE[CE(AE(-970846+969745),(27331961390174-240551)-(-203001))]]or I end end if not g[mE[CE(AE(-709226-(-708020)),122040+8715873077939)]]then if I-g[mE[CE(AE(-838004+836833),23331977376645-(-986005))]]<E then return true end if G(v,g[mE[CE(AE(897597+-898814),((4206543452450-(-387031))-568447)-(-860082))]])<h then c=c+((-50947+629472)-578524)N(mE[CE(AE(-604581-(-602874)),8797887816389-387000)],mE[CE(AE(-701273+699667),18695039891808-1004056)],tostring(g[mE[CE(AE(-670278-(-668303)),772853+24153525264813)]]),c,q)else N(mE[CE(AE(398716+-399811),30940565292292-(-457358))],mE[CE(AE((556485+(1048163+(((-1007026-(-796536))-12078)+-1967674)))+584237),-709105+18415905702619)],tostring(g[mE[CE(AE((1514331400%6130842-885332)+(-35926+(1283608-377289))),(((189645+(-1032464+24179011051196))-(-376636))-(-183844))-342033)]]))end g=nil return false end if g[mE[CE(AE(-347050-(-345936)),2487984311274-(-92651))]]and(I-g[mE[CE(AE(-853987+(278384-(-574289))),27650868486807-(((1390828-(770999+14493))+-1577782)-(-577336+538014)))]])>=r then N(mE[CE(AE(268637-269770),1016706+34201959926238)],mE[CE(AE(347086-230432631%9203354),-607710+31276415697086)],tostring(g[mE[CE(AE(-668025+666521),470542+12023601576841)]]),G(v,g[mE[CE(AE(-397226-(-395700)),((955193+-1064325)+30276501978921)-252309)]]))if g[mE[CE(AE(394674-3851653064%15848795),2.2767612862398e+15%26473968466498)]]then K=nil D[mE[CE(AE(-245605+243540),29882217800296-197384)]][mE[CE(AE(-526929+525630),(-470908+(847980-385467))+27438165184809)]]=nil elseif m[mE[CE(AE(-1029135-(-1027549)),28639636359503-(-35743))]]()==g[mE[CE(AE((-429816-(-175038))-(-253070)),880399+8807450139859)]]then pcall(m[mE[CE(AE((-1740061-(-718520))-(-1019898)),-522497+22894611404326)]],g[mE[CE(AE((-1035717+((-172683-(-25559))-(-162187)))-(-1018703)),8518006631056-(-89347))]],g[mE[CE(AE(-662737-(-661096)),(-264506-(-830726))+(-107556+24790971695747))]])end g=nil c=649656-649656 return false end return true end D[mE[CE(AE(-694111-(49688-742031)),27042985465573-(-131099))]]=469250570%1979960 D[mE[CE(AE((812410+-498391)-315239),19031755565018-(-822127))]]=355541+-355421 D[mE[CE(AE(1011528+-1013431),19249794943862-(-670863))]]=837650597%10215251 D[mE[CE(AE(-849554-(-848169)),24305481280696-(-927221))]]={[mE[CE(AE(-109333+107277),-147227+5949278987217)]]=nil,[mE[CE(AE(382834-384558),(32946332119289-(-418670))-645938)]]={}}function D.zygor_walk(R,Y,I)if D[mE[CE(AE((-1161195-(-128038))-(-1031593)),(-177437-432311)+30684957004434)]][mE[CE(AE(208947+-210496),(28923816405594-(-1017916))-(-575573))]]~=Y then D[mE[CE(AE(-543465+541604),-527293+13902382751361)]][mE[CE(AE(-75133+(666103+-592996)),(14507382681078-27499)-(20500+-148139))]],D[mE[CE(AE(54721+(926479+-983149)),12865460666446-942156)]][mE[CE(AE(255793+-257807),-985798+(700719+(143146+24946154845287)))]]=Y,{}end local t,z=pcall(require,mE[CE(AE(403649+-404878),1561344668%6668839+12554313797334)])if not t or type(z)~=mE[CE(AE(-802443+801267),6938122275078-(-807302))]or type(z[mE[CE(AE(611497-613145),461858+3482585585967)]])~=mE[CE(AE(638610+-639725),15184334154116-2041739318%8758865)]then return false end local Z,C=z[mE[CE(AE(-26679+25080),((25340497555518-((-114925-693904)-(-898691-(-20584))))-199730)-524485)]](R,D[mE[CE(AE(-155908-(-154099)),(-1116854-(-596763))+5036857414104)]][mE[CE(AE(526539+(-605823+78132)),29450682122134-(849623+-1324094))]])if not Z then return false end if C<=D[mE[CE(AE(-385285+383873),906345+4113956627063)]]then N(mE[CE(AE(-673540-(-672403)),14989027824306-(-112760))],mE[CE(AE(617220+-618956),(-425247-(-187241))+(8250385060094-(-746458)))],Z[mE[CE(AE((-538844-(-34259+-293997))-(-209244)),39333+32319857026168)]],tostring(Z[mE[CE(AE(478336-480172),140392+21283480755247)]]))D[mE[CE(AE(751910+(-630952-122106)),29990374709108-309156)]][mE[CE(AE(-675289-(-673891)),2932618153950-(-572113))]][Z[mE[CE(AE(550513-551986),(878672+-1868279)+(887906+9356508226057))]]]=true return true end F[mE[CE(AE(-1039192-(-871045-166692)),801065+22677124659430)]]({[mE[CE(AE(147147+(630675+-779322)),341691+1170285631775)]]=Z[mE[CE(AE(400225-(971199-569512)),20771301743086-553566)]];[mE[CE(AE(161732+-163249),34715657827494-(-397309))]]=Z[mE[CE(AE(-93753+92070),-388709+16668764614495)]],[mE[CE(AE(-272207-(-270473)),-16163+(-805016+15182236715053))]]=Z[mE[CE(AE((453496-405999)+(-247880-(-198913))),24103391584352-610161)]]},mE[CE(AE(-388254-(-386996)),(-328813+(4016895874217-(-1030178)))-((834614574-548235)-618937)%10280516)]..tostring(Z[mE[CE(AE(-717157+715288),-70526+28337178029107)]]))v[mE[CE(AE((-634111-(-423060))-(-490752-(-281121))),-969948+33440571570927)]](mE[CE(AE(10950+-13008),987675+4532681706107)],string[mE[CE(AE(49615+-50705),32203112582277-(-498010))]](mE[CE(AE(-17345+15649),-169718+(2288129066908-(-844525)))],C,tostring(I)))return true end D[mE[CE(AE(-949352-(-947340)),(6083094230283-(-231595))-(-217855))]]=673479569%16426329 function D.node_name_at(R,Y)local I,v=pcall(require,mE[CE(AE(1029188+-1030505),(870848838%13185061+(562113+32805908796271))-502837)])if not I or type(v)~=mE[CE(AE((-90939-(-274098))-184651),6218119394156-976852)]or type(v[mE[CE(AE(-599300+((738267+-256006)-(-1026504-(-911421)))),667061+16612075784717)]])~=mE[CE(AE(92595+-93727),13724907206000-891126)]or not R then return nil end local t=type(Y)==mE[CE(AE(-520770-(27683-(-105285-(-652316)))),3.0753598625055e+15%28214310701940)]and(Y:lower()):match(mE[CE(AE(1933973753%11439263-739394),-721053+(19133450090128-(-97218)))])or nil local z,Z,C,m=nil,nil,nil,nil for Y=((506438+-786035)-578200)-(-857798),#v[mE[CE(AE(-402915-(-401019)),24610266354064-752449)]],(130351+-1163493)-(462407+-1495550)do local I=v[mE[CE(AE((-686768-(-121933+-470278))+93391),2359526097052-(-38271))]][Y]local T=D[mE[CE(AE(319181-320606),-784746+1270957695791)]](R,I)if T<=D[mE[CE(AE(990655-992405),23479270048570-(-880291))]]then if not Z or T<Z then z,Z=I,T end local R=(I[mE[CE(AE(-864339+862626),15252511458024-350798)]]:lower()):match(mE[CE(AE(486075-(1394401-((-603179-(536176+-1241314))-(-804698)))),14356598836031-991812)])if t and(R and(((R==t or R:find(t,451406+-451405,true)or t:find(R,569977+(-767172-(-197196)),true)))and((not m or T<m))))then C,m=I,T end end end local T=C or z return T and T[mE[CE(AE(-916242-(-914397)),8.9560970624608e+14%28890635941289-769747)]]or nil end function D.take(R,Y,I,t,z,T)if B(function()return R:is_mounted()end)==true then if B(function()return C[mE[CE(AE(680796+(-84293-597972)),((708453-823880)-852385)+11804536006259)]](R,mE[CE(AE((-1484863-(165779+-735416))+913708),9480168936104-71443)],F[mE[CE(AE(-613830+611864),26939754530857-(-981867))]]+(326436+-326434))end)~=false then N(mE[CE(AE(-350843-(-349245)),23086192637492-(-354660-93060))],mE[CE(AE(698441+-700140),2988229482054-722288)],tostring(I))end return true end local A=tostring(B(function()return core[mE[CE(AE((107677-434300)-(-324920)),604622+(15337416910654-(-624094)))]][mE[CE(AE(745233+-746690),(11400934045369-(-292150))-(213585+-267721))]](Y)end))Z[mE[CE(AE(639269+-641201),-219124+21102204583689)]]()local e=type(Z[mE[CE(AE(-583098-(-581610)),224272+(6284666138110-(554187+-1077591)))]])==mE[CE(AE(100963+-102052),24696632544183-(-205400+137223))]and B(function()return Z[mE[CE(AE(237634-239654),-799577+31032542882827)]]()end)if e~=false then if not D[mE[CE(AE(648272-650096),204127+23098416687204)]]or T-D[mE[CE(AE(233557+((-537357+551143)-248605)),28380+7966197785611)]]>=(652012+935470806)%13766512 then D[mE[CE(AE(((-1045220+406160)+1343933)-706410),-432960+15147887716754)]]=T N(mE[CE(AE((579412+-943394)+362785),24826034713333-554149)],mE[CE(AE((363826+(229498-561958))+-33296),18734155262448-1057178366%9608308)],tostring(I))end return true end pcall(function()core[mE[CE(AE(455583-457271),19074797945410-320326)]][mE[CE(AE(-13433+11460),18936059442507-(-1011590))]](Y)end)local n=P(R)or{[mE[CE(AE(-483021-(256868-738441)),(31755-780646)+4580228462209)]]=(((894745-914468)-(-9677-850205))+-1850221)+1010062;[mE[CE(AE(523050+-524215),15971651162696-510019)]]=-773288-(-773288);[mE[CE(AE((895157+-1347676)+450729),202617+4444169789866)]]=2034985320%(-440848+11265238)}g={[mE[CE(AE(-739487+738182),(23005385265111-(887241-578266))-743272)]]=I;[mE[CE(AE(873238+-874911),22115423506442-164637)]]=T;[mE[CE(AE((1450964-800012)+-652457),626017+(1030692+8121825301491))]]=n;[mE[CE(AE(954444+-955744),((619776+(400108+-716077))+(3109411484723-(-198132)))-601843)]]=n,[mE[CE(AE((-54771+-476112)-(-529624)),26286686679274-(-583709))]]=T,[mE[CE(AE(758465-(44993+(1033798+-319245))),-153707+9566226581175)]]=m[mE[CE(AE((340561-(-575893))+-917880),11037572744405-(-760728))]](),[mE[CE(AE(510011-511757),-692636+13324917154735)]]=t and t[mE[CE(AE(301901+-303537),28958497582238-(-593945))]],[mE[CE(AE((-1147386-(-761218))+384584),791141+21376298221588)]]=z or nil}N(mE[CE(AE(-643205+641050),(746504-1020582)+31458706393808)],mE[CE(AE(-360148+358925),24946089685782-(-131945-(-135235)))],tostring(I),Y,A)v[mE[CE(AE(275928+-277274),12573960697973-463012059%(1995235939%23051076))]](z and mE[CE(AE((-1532996-(-1041980))-(-489541)),810496+(-633287+(((1279758843%5240674+-1938873)+((-14481+(27329429989462-(-522966)))-(-542728)))-(-430026))))]or mE[CE(AE((906043+-1107233)+199342),(43140525139212-431231)%798898611002)],mE[CE(AE(((1949549-820633)-489601110%(-651007+3908064))+-87619),33249461490951-(-565364))]..tostring(I))return true end D[mE[CE(AE(-298972+297514),11206119752474-54723)]]={[mE[CE(AE(213071-215050),-421031+935612527849)]]=nil;[mE[CE(AE(102226-104112),1028560+(32271582630835-(-321384)))]]={},[mE[CE(AE(-526294+525082),219451+16318389748879)]]=909435+(275868+-1185303),[mE[CE(AE(-641038+639172),-146006+3344596228617)]]=1090594128%5243241;[mE[CE(AE(-557772-(-556464)),(1605708653698-(-730145))-(-140127))]]=-786519-(-786819),[mE[CE(AE((-686829+-219798)+(-907315+1812189)),3.7505748456077e+14%5597873092828)]]=2071737341%12115423,[mE[CE(AE((911683-24639)-(1692505-803896)),1035257+27185101200542)]]=2092549690%13950331,[mE[CE(AE((-852280+(-1008214+2058419))-199176),25060155021186-(-316140))]]=1080077132%4576598}function D.route_taxi(R)if type(R)~=mE[CE(AE(242086+-243367),116989534%(209142+330024)+32583774781933)]or R==mE[CE(AE(-129778-(-128301)),-218984+(-969197+(936210+(3081080323817-(-582284)))))]then return nil end local Y=(d(R)):gsub(mE[CE(AE(991229-992564),(22281394531204-(964653+9062))-(-405593))],mE[CE(AE(907619-(607882-(-301572))),27650829401246-840210)])if Y:match(mE[CE(AE(1035201-(405733+1095475178%14997858)),-424405+5142117629030)])or Y:match(mE[CE(AE(569799-571141),(464101+9364858206348)-(-396149))])then return nil end local I=Y:match(mE[CE(AE(-658551+656911),11002414110433-111201)])or Y:match(mE[CE(AE(-863378+861646),(-960487-(-621783))+24758159074884)])if not I or I==mE[CE(AE((-913459+433055)+478927),5578793728659-216990)]or I==mE[CE(AE(486538+-488238),(1744961296%8346950+5675488515362)-(1219606-1014622))]or I:find(mE[CE(AE(525629-527420),4353352772687-(((((2522420120%(-541333+12723804)-515301)+-2545538)-(-297617))-((-402833-(-706710-(-918112)))-293285))-(-430756)))],-216427+216428,true)then return nil end local v=Y:match(mE[CE(AE(-907607-(-906131)),1908567760033-822870)])if v==mE[CE(AE(563001+-564478),1739154493991-(-675788))]or v==mE[CE(AE((402667+(-70411+-207944))-2233626088%10152274),-77492+19716536278131)]then v=nil end return v,I end function D.route_npc(R,Y,I)if I then local R=z[mE[CE(AE(-596008+594557),-154855+9586905027027)]]()or{}for v=3151518526%14006749,#R,-415956-(-415957)do local t=R[v]if t and(B(function()return t:is_valid()end)==true and(B(function()return t:is_dead()end)~=true and B(function()return t:get_name()end)==I))then local R=B(function()return t:get_position()end)if R and D[mE[CE(AE(-763777+(467646922%2162490-(-212930))),(91345-579570)+28616565589411)]](R,Y)<=D[mE[CE(AE(720933+-722360),(-892012+29831430914556)-3320734105%15811211)]][mE[CE(AE((642296651%9306561-(-302224))+(244454-691949)),14648950615514-(-59313))]]then return t end end end end return(D[mE[CE(AE(-1028865+1027221),(32104755624597-(-748940+699910))-851018)]](R,D[mE[CE(AE(424041+-425154),24755153887067-(-629083))]][mE[CE(AE(-958869+957296),26299820533478-(-556412))]],Y))end function A.route_flight(Y,I,t,z)if t==mE[CE(AE(-381064+379281),782265948501-595410)]or t==mE[CE(AE(636775+-638224),2050902206969-702239)]or t==mE[CE(AE(827824+(((-103477-392205)+-155199)+-178131)),-740074+(-926700+20306388697058))]or t==mE[CE(AE(-270903+269536),44810+11718813324365)]then return false end if g then return A[mE[CE(AE(-758145+756655),895534+(222440872%3080650+16490167958895))]](Y)end if B(function()return Y:is_in_combat()end)==true then return false end local C=D[mE[CE(AE(-495099-(-493423)),17900346331554-(472559-308509))]]local T,e=m[mE[CE(AE(392662+((-990830+1245395509%6378838)-925964)),(416547+(321287+-733948))+9756367970546)]]()if not T and D[mE[CE(AE(-311859-(699562+(-1362577-(197540-550303)))),919328+7683798270927)]]()then T,e=(D[mE[CE(AE(-336529+(-713326+1048149)),21818884967034-645371)]]())[mE[CE(AE(700660-701722),10146081872175-(-743985))]](Y)end local n,l=D[mE[CE(AE(440769-442791),956509+20358103201815)]](e)local S=R[mE[CE(AE(((-163549+1072771)+(-1037387+901033))-774830),30393014353502-674755)]]()if not T or not l or((C[mE[CE(AE(-917946+915831),13393507778138-(-947476))]][l]or-861276+861276))>S then C[mE[CE(AE(((((-391002+-989027)-122219)-(-469686))+1324275)+-293423),-220542+10772875898159)]]=nil return false end if C[mE[CE(AE(455190-456443),11835016563935-549692)]]~=l then C[mE[CE(AE(966397-968533),(17992317295163-12980925%11937400)-249302)]],C[mE[CE(AE((405314-658741)-(-251305)),(-471161+643527)+(24908455630155-(-327515)))]],C[mE[CE(AE(((1850749-1692297624%9448564)-860885)+13449),(32453190844134-(-395781))-(-264600-5859))]]=l,3315835890%13003278,184255+-184255 c=2151652091%(624395+14960777)+-898355 N(mE[CE(AE(-230644-(-643753-(-414773))),-14475+1269101602776)],mE[CE(AE(443590-445070),21264720375639-(-997326))],((d(e)):gsub(mE[CE(AE((244409360470%1026975301)%9320681-261974),-585577+33906889662464)],mE[CE(AE(99820279%2420202+(701981+(-1672621-(-377039)))),19021323597653-959162)])),tostring(z))end local function E(R)C[mE[CE(AE(-738027-(-736181)),234532+17798385607092)]][l],C[mE[CE(AE(-370997-(-369288)),24923415586033-(628300-52487))]]=S+C[mE[CE(AE(((765613+(-1006835-140982))-(-565289))-185208),698122878304-267672)]],nil N(mE[CE(AE(-625169-(-623715)),-233512+4905502179524)],mE[CE(AE(-701783-(-700446)),4489320923567-395820)],l,R,C[mE[CE(AE(-34588-(-32681)),-319203+12548184775944)]])pcall(function()core[mE[CE(AE(-732316+730185),8938279595619-(-886689))]][mE[CE(AE(668455+-670608),((943079+21040456393637)-997082)-(388273041%5383606+-118386))]]()end)return false end if c>=q then c=963444080%11607760 return E(mE[CE(AE((-1158592-(-689443))-(-467484)),-306784+8610777270961)])end local W,r,h=j(l)if type(r)==mE[CE(AE(-354082-(-352688)),33972813745260-328247)]and r>968287050%12910494 then if not W then return E((h==mE[CE(AE(192644-194326),22205540803896-(-407986))]and mE[CE(AE((236467+-709095)+(436503708619%1834052676)%9960619),(19402173668750-(-858603))-70344)])or(h==mE[CE(AE((-988232+1207944)+-220818),298113+24979240203985)]and mE[CE(AE(704774-706901),23265481276948-742656)])or(h==mE[CE(AE(719906+(-1550868-(-829087))),(646681+25441)+(31580464849813-(-817612)))]and mE[CE(AE(-754304-(-752757)),13940198943474-184986)])or(mE[CE(AE(-431210+(204215-(-225877))),-939605+(8813067352576-(-250906)))]..(table[mE[CE(AE(-151954+150868),7846385546148-758682)]](D[mE[CE(AE(-469942+(454996+13105)),17728003987956-(313143-(-408630)))]](r),mE[CE(AE((182031-373236)-(-968656-(-779449))),-91590+34475609358177)])..mE[CE(AE(-1032167+1030126),18226898989864-976632)])))end return D[mE[CE(AE(-292707-(-291104)),21183411171872-969747)]](Y,W,l,I,true,S)end if B(function()return core[mE[CE(AE(((-1032871-(-405287))+1344190)-718206),267477+919606707762)]][mE[CE(AE(597477-(-933363+1532956)),751211+((-587006-(-402729))+21040774819734))]]()end)==true then if S>=F[mE[CE(AE(329422+-330494),-6089+(27923929224551-247717))]]()then F[mE[CE(AE(339875-341886),517179+4120474201479)]](S+F[mE[CE(AE(-617385+14572911%1550756),11501224548597-660407)]])if not O()then C[mE[CE(AE(280492+-282120),-591983+(769906+9900867148654))]]=C[mE[CE(AE(667017-668434),-520370+23303077894370)]]+(-152921-(-152922))if C[mE[CE(AE(889010+-891095),-639801+22501747566410)]]==2453212451%(3287015245%31166659)then D[mE[CE(AE(-602418+601100),22255770594596-(-722588))]](n or mE[CE(AE(-498407+497106),-703866+(12872464603586-141683))])end if C[mE[CE(AE(-117267-(-115951)),6576611752045-868835)]]>=D[mE[CE(AE(-946316-(-944509)),-136181+25929842133065)]]then pcall(function()core[mE[CE(AE(1180126961%16155782-(((744799+81311)-473621)+403913)),5131698820214-9970)]][mE[CE(AE(-892665-(-890873)),-385168+3939294830401)]]()end)return E(mE[CE(AE(608879+-610940),(-709921+24684513150571)-554375)])end end end v[mE[CE(AE(-803863-(-802705)),11690+29474311860290)]](mE[CE(AE(927967+(-615048+-314947)),522949+(9658972335417-(842629-973878)))],mE[CE(AE(885735-(374893+511983)),7346415076664-(-522248))])return true end local K=D[mE[CE(AE(-125255+123893),29696077634517-394107)]](Y,T,n)local b=P(Y)if not K then if b and D[mE[CE(AE(-480502+479393),16745310040721-31550)]](b,T)>C[mE[CE(AE(293490-295147),7418437100426-(-528331))]]then F[mE[CE(AE(711717+(713889+(-2451589-(-1024305)))),(219143+-226441)+34917674617083)]](T,mE[CE(AE(891121-892860),3190086706588-576736)]..l)v[mE[CE(AE(747122-749282),-892656+5432280887149)]](mE[CE(AE(702983-704600),((342026+-273317)+7531212128922)-(((-422274-(-19846))+1211545)+-857956))],string[mE[CE(AE((-921512+393203)-(-1191640-(-664833))),-423803+(-85463+6876715441108))]](mE[CE(AE(424802-((-851923-46939)+1324744)),-815108+9577665351868)],D[mE[CE(AE(783564-784718),5115967249650-((-102145+-1066897)-(-1117080-((-63910-(-568562-(-515767)))-80738))))]](b,T),l))return true end return E(mE[CE(AE(-757781-(-659423+-96490)),-588919+34578199607952)])end local G=B(function()return Y:distance_to(K)end)or-425840-(-425939)if G>((Z[mE[CE(AE(-765448+764159),13165504941970-596426)]]or F[mE[CE(AE(-813864-(-812079)),16956746211970-387656)]]))then D[mE[CE(AE(-823350+821851),(-546824+(29644295798679-522396))-36285)]]=nil local R=B(function()return K:get_position()end)if not R then return E(mE[CE(AE(-705624-(-703542)),2075902792%(193665625%25437252)+27139099030079)])end U(Y,K,R,G,mE[CE(AE(-645741-(-644392)),9853482066482-(-1020051))],S)v[mE[CE(AE(-45742-(-43947)),25405635376155-(-691635))]](mE[CE(AE(-911296-(-909651)),21933216343950-(-342514))],mE[CE(AE(-232119-(-230206)),-1888+6633818943989)]..l)return true end Z[mE[CE(AE((847351+(1980516995%11247995+-1629045))-90185),19192059531112-(-260939))]]()if S>=F[mE[CE(AE(-444542-(-443273)),-701906+((773956+-1368231)+((219229+4950995212866)-851837)))]]()then if C[mE[CE(AE(832359+-833584),-993354+28386714191730)]]>=C[mE[CE(AE(-67880+66310),-444552+29223929217889)]]then return E(mE[CE(AE(503204-504773),7867618652524-(-479486))])end F[mE[CE(AE(-36115-(-35042)),-248284+(-490314+14684350112753))]](S+F[mE[CE(AE((-623073-(-222230-(-490361)))-(-889441)),(596257808-564612)%4107158+22630831370167)]])if D[mE[CE(AE(976074-978055),-384824+18975117440276)]](K,Y,S)then C[mE[CE(AE(784546-786068),374167+(38378+(10567765731250-497900)))]]=C[mE[CE(AE(418099-419951),28908594709863-(240118+((1698307881%(2437006574%((17925018-171582)-(-680166+(46643-(-144406)))))+-502017)-(-930424))))]]+(1585029318-(-225513-(-919295-(-374240))))%13780085 N(mE[CE(AE(9880-1013850238%11788819),17310369450245-(-361))],mE[CE(AE((459821+-1278423)-(-817338)),995731+((-660720+18564978499912)-(-671522)))],tostring(B(function()return K:get_name()end)),C[mE[CE(AE(-847202+845409),6260788262024-(-268513))]])end end v[mE[CE(AE(697664+(619252+-1318886)),(491971-704864)+(3285784472%13302124+3729340829936))]](mE[CE(AE((155955-(-1309039-(-612691)))+-853573),12527477303623-(-879626))],mE[CE(AE(1723968266%(3052477540%19224646)+-870811),1028284+3789440478093)]..l)return true end local function i(Y,I,z,C)local e=R[mE[CE(AE(602447-604099),-338700+23554406391938)]]()local E=(z[-774479+(848255+(7089636%1004805+-129776))]and z[-411009+411010][mE[CE(AE(((-40751+823221640)%7545274+-1308934)-(40239+(639324+-1240708))),22129810280604-956479)]])or b(I)if type(E)==mE[CE(AE(88323-90389),-218215+34053182942408)]then E=((E:match(mE[CE(AE((254754+-283837)+27346),33782113949125-(602911+-792970))])or E)):gsub(mE[CE(AE(1022596-1024582),(970181+-1664871)+13251539723087)],mE[CE(AE((835283+-1287652)+450892),659927+23684702073797)])end E=(z[680022+(-1311190-(-631169))]and(z[984706+-984705][mE[CE(AE(36835+-38317),600918+18288751505398)]]and D[mE[CE(AE(-926028-(-924456)),29817677631776-846470)]](z[(548840099-(-558115))%((6706859-(-1036178))-5034)][mE[CE(AE(-10641+9283),965276+18563197667947)]],E)))or E if z[-977418-(-977419)]and(z[-918885-(-1263181-(-187758+-156537))][mE[CE(AE((133495+-879663)-(183427-928493)),-606317+8529868766586)]]and not g)then local R=P(Y)if R and D[mE[CE(AE((-149212-(-1005746))+-857766),14731358186321-(-820732))]](R,z[((-1000985-(-170458))-(-427222))+403306][mE[CE(AE(-73109-(-71947)),206908+15627817785694)]])<=D[mE[CE(AE(-450342+449150),34761971009464-(-356794))]]then N(mE[CE(AE(853078-855202),98189929481276%16364989734707)],mE[CE(AE(484960602%(954166034%20594328)-2595469723%10858663),(896200+-1219039)+15800066576040)],tostring(E))m[mE[CE(AE(735455-737574),-831916+18061496994514)]](m[mE[CE(AE(500774-501974),(934087+17887575807308)-(-999407))]](),I[mE[CE(AE(459884-461581),-955635+31377768064044)]])return true end end if A[mE[CE(AE(-645500+643446),980070+3445930954507)]](Y)or T[mE[CE(AE(-373629+372096),-582810+(21805631837029-(-378801)))]](Y)then v[mE[CE(AE(-812164-(-811072)),26605539235469%277141095949)]](mE[CE(AE(993188+(-922268+-72883)),-880560+10087025046277)],mE[CE(AE(-216785+214833),2.1182117309779e+14%(1810436859439-(-586954)))]..tostring(E))return true end if c>=q then N(mE[CE(AE(226837578%11930733-((232724-(-1013990+(-352904+818347)))+-626435)),((372189+430303)+7241442664550)-742882)],mE[CE(AE(674685+-676511),17962107766880-(-717918))],tostring(E),c)c=403878+-403878 pcall(function()core[mE[CE(AE(-224846+223410),-549953+17409099212042)]][mE[CE(AE(803648+-805021),19645402726949-(-450443))]]()end)m[mE[CE(AE(733175-734386),-276896+17071493590222)]](m[mE[CE(AE(-761856+1869486461%8268699),263945+2602543793964)]](),I[mE[CE(AE(787716+-788930),34290532315619-(-699607-202467))]])return true end local W,r,h=j(E)local K=D[mE[CE(AE(-16403+14325),256706+12683835465730)]](tostring(m[mE[CE(AE(-830484-((((-67584+(151151+144736))+-28141)-909222)+-119311)),368335+32985990124714)]]())..(mE[CE(AE(95680+-97821),-601406+29710937786155)]..tostring(I[mE[CE(AE((954020-888818)-67348),21859886010795-(-1017205))]])))if type(r)==mE[CE(AE((((217520+-582028)+-529104)+1660760)+(888594+((-596136+(-196213+-144493))-((-733719+1204785)+249901)))),(-840181+-130298)+15093577931687)]and r>-179155+179155 then l=2766583859%(1017251+11501228)K[mE[CE(AE(345172-347171),964145+2078221968093)]],K[mE[CE(AE(((-213571-(-814559))-924048)+321318),((22201+49613)+19267826058799)-(-611570))]]=-855370-(-855370),291786-291786 if W then return D[mE[CE(AE(-988025-(-69012+-917423)),(305971+25651500385430)-303098)]](Y,W,E,I,false,e)end if h==mE[CE(AE(-663286-(-661977)),-834803+((-584487+11089745300022)-1561061412%10691904))]then N(mE[CE(AE(809726+-811490),6720916691798-(-288453))],mE[CE(AE(-658411+(396083+260720)),-510661+(16123363849416-(-915465)))],tostring(E))elseif not n then n=true local R=(h==mE[CE(AE(-22255+20391),-849900+15144202584718)]and mE[CE(AE(-167128-(-165541)),31185419549937-860283)])or(h==mE[CE(AE(-550346-(-529449+-19457)),(637604-812680)+15683450458443)]and mE[CE(AE(670841-672590),-692266+(-567630+29024443510569))])or mE[CE(AE(973251-974809),-1004153+20454848464649)]N(mE[CE(AE(-452591-(-451491)),5790230470711-638643)],mE[CE(AE(694643+(753252+-1449797)),-490116+17976303107359)],tostring(E),R,table[mE[CE(AE((-650822+601788)-(-46935)),((5083546086%(423678480-(-1020735)))%6331904+3826235239267)-(-901031))]](D[mE[CE(AE(-743883+741887),((2517+11296373667682)-(-231696))-(-410389))]](r),mE[CE(AE((-295467-314399)-(309424+-917534)),766492+(276945+31421397173388))]))end pcall(function()core[mE[CE(AE(-491765-(-489787)),21403850746555-(-917365))]][mE[CE(AE(-246068-(-244248)),((27427552038899-(-632294))-60031)-736457)]]()end)m[mE[CE(AE(783617-(-847921+1632902)),-559170+28539713473729)]](m[mE[CE(AE((-995494+672006)+(-132428-(-454111))),30719789362111-289278)]](),I[mE[CE(AE(-676355+674460),897982+35164414153468)]])return true end local d=B(function()return core[mE[CE(AE((778821+-1004684)+224067),22358440326811-161980)]][mE[CE(AE((((-636774+925201504)%(6374+9723703)-(-346469))-(-387754))+-943049),-253119+31203895889471)]]()end)==true if not d then K[mE[CE(AE((((124871+387587)-(-44723))+26145)-584734),(20968561638564-(-587749))-(-563540))]]=26985-26985 end if d then K[mE[CE(AE(-274897+(-634961-(494902+-1403476))),7191199106484-780302)]]=1610693992%(345301+10251370)if e>=F[mE[CE(AE(-471174+469393),11266197295865-401488)]]()then F[mE[CE(AE(-324007-((759340-970616)+-110593)),15771833998031-587926)]](e+F[mE[CE(AE((-27092-550573)+576002),192226+(333216+(13070751921787-(-50601))))]])if O()then K[mE[CE(AE(-978129-(-977018)),-907712+(-820915+13393065251901))]]=105732-105732 N(mE[CE(AE(-845135+(814828+28878)),-443297+22012313261128)],mE[CE(AE(897832-899284),-240271+32631493190237)])else K[mE[CE(AE(46517-(32162-(-15491))),28024880883039-(-497053))]]=K[mE[CE(AE(143548-145222),998189+5256065323715)]]+(1731282385-(-1039206))%12553055 if K[mE[CE(AE(889326-891114),28243959468113-190494)]]==521841-521840 and l==623849074%10227034 then D[mE[CE(AE(-919676-(-917544)),34172651879345-(-601067))]](mE[CE(AE(525165-527302),((-427298+319945)+((-885821-101601)+2206872814%12896281))+7554429801930)])end if K[mE[CE(AE(178882+-180600),12753597370893-(475581+568467))]]>=D[mE[CE(AE(-174835+172687),11041298060663-467212)]]then K[mE[CE(AE(-104973+103662),(-60016+764190)+14769937088771)]]=((22485065122-(295664+742238))%89610777)%16266594 l=l+(189309664-(-444777))%(-87032+3249606)N(mE[CE(AE(702084+-703795),25405727831449-331698)],mE[CE(AE(725454+(-996891+269497)),(-18812-(-722040))+32694875540137)],l,S)pcall(function()core[mE[CE(AE(-471585-(-469799)),(940831+-1965871)+24434718019186)]][mE[CE(AE(724541-725951),6070651155863-679947)]]()end)pcall(function()core[mE[CE(AE(917599-(264055+(554043338-(-45350)))%(7462202-794327)),-697398+6466570941202)]][mE[CE(AE(-341960-(-340393)),(11661366486200-(-996588))-(-584176))]]()end)pcall(t[mE[CE(AE(-410174+408323),34658606471627-(-691952))]])if l>=S then l=597333+-597333 N(mE[CE(AE(253887+-255749),16126926207798-(-562149))],mE[CE(AE(735422+-737427),716144+18800431641118)])m[mE[CE(AE((1009107+-1068516)+57981),9358700749635-(-394265))]](m[mE[CE(AE(((-517826+520660)+852861)-462749906%3981831),4044255897848-255129)]](),I[mE[CE(AE((-459730-(-777636))-319089),972096+15202023381606)]])end end end end v[mE[CE(AE((453090+-856765)-(-402402)),(22344376792311-417513)-(-865062))]](mE[CE(AE(805569+-807726),516851+206546713594)],mE[CE(AE((805152-(-133083))-(14274514866%210146391)%988605),32242735198886-834566)]..C)return true end local G=D[mE[CE(AE(-415975+(551854+-137698)),(20716437686494-999991)-442540)]](Y,D[mE[CE(AE(-189615-(-188225)),(30356816467748-724932)-1039647)]])if not G then if D[mE[CE(AE(108253-727598509%3176807),855099+((-554911+461153)+20486482557995))]](Y,tostring(m[mE[CE(AE(((828687+-130162)+-62306)-638018),517499+17115614241558)]]())..(mE[CE(AE(-395570+(235389+158806)),745645+33030363850010)]..tostring(I[mE[CE(AE(415926+-417547),-667149+14918551619026)]])),mE[CE(AE(876725+(-204856-673589)),-29555+(210257+22699075235003))]..tostring(E))then return true end v[mE[CE(AE(1034729+-1036582),588342+13011881403772)]](mE[CE(AE(-992214-(-990127)),12794891480642-704615)],mE[CE(AE(-275019+273536),849678+22976385516905)]..tostring(E))return false end local i=B(function()return Y:distance_to(G)end)or 360398+-360299 if i>((Z[mE[CE(AE(((-897219+1151925)-(-247815))+(-364938-139043)),(19301-846073)+4424138098565)]]or F[mE[CE(AE((-164097+32881965012%241826077)%14642783-997512),524960+(31702961490963-709880))]]))then D[mE[CE(AE(1008152+-1010160),639275+24409353122508)]]=nil local R=B(function()return G:get_position()end)if R then U(Y,G,R,i,C,e)return true end return false end Z[mE[CE(AE(-420591-(-842989-(-108346+-315457))),-708785+28008993397982)]]()if e>=F[mE[CE(AE(-3206-(-1305)),5.8180630476772e+14%((4.6828340919003e+14%14190406566697-528771)-763477))]]()then F[mE[CE(AE(-510143+508828),39763+(13119093586608-(-957369)))]](e+F[mE[CE(AE(-792134+790105),29999545746711-(-374931))]])if not D[mE[CE(AE(298386+(957577+-1257369)),10019815036698-(-374708))]](G,Y,e,I,C)then return true end end v[mE[CE(AE(140185-(1172545-1030976)),-645744+12195008939574)]](mE[CE(AE((119298+-989347)-(-867940)),((-249942+543915)-(-131891))+9467211235895)],mE[CE(AE(-315525-((378896+-1284251)-(873991+-1464887))),(-964276+(-91401+1119162))+24561344344160)])return true end local a=(751273-223842)+-526431 local u=.6 local s=735118597%4769942+-547499 local H=(192126046937%1157401835)%4811434 local L=-409472-(-409772)local o=nil local w={}local x=false local function Q()if o==nil then local R,Y=pcall(require,mE[CE(AE((((-794553-811456)-(-616888))+(403925+1192055))+-607986),-854554+19900955353980)])o=((R and type(Y)==mE[CE(AE((-950795+1387219)+(1002055+(-1295963-2508205031%14011514))),23389734731855-972431)]))and Y or false end return o or nil end local function p(R)local Y,I=pcall(require,mE[CE(AE(-351640-(-893723-(-544092))),274887371%1818178+29988975365109)])if Y and(type(I)==mE[CE(AE(103668+-105336),541127+10638861808789)]and type(I[mE[CE(AE(853007-854070),-185234+22883332477366)]])==mE[CE(AE(681910+-683312),(13971214588910-474973)-835066)])then local Y=I[mE[CE(AE(465368+-467245),-1020425+29472039055739)]](R)if type(Y)==mE[CE(AE(-318939+(1074203-757279)),-29348+3321608987539)]then return Y:lower()end end return nil end local function M(R,Y,I)if R[mE[CE(AE(((-56282+-1062085)-(-600155))-(-516684)),9552792881614-(-383625))]]~=Y then return false end local v=Q()if v and(type(v[mE[CE(AE(686714-688326),(22669507243466-977729)-719961)]])==mE[CE(AE((806741+(832542+-1393876))-247532),610894+(606144+6039971929184))]and not v[mE[CE(AE(362073+-363468),(6867160819931-((-396697+396099)+545410))-(-850575))]](R))then return false end if I==mE[CE(AE(-130735-(-129437)),10105147825205-(-1038490))]then return R[mE[CE(AE(713532+(-951507+236765)),512297+13759099777714)]]==true end if I==mE[CE(AE(884459-886139),-467252+8667298651750)]then return R[mE[CE(AE(439580-440890),(5075602538124-970966)-(-715821))]]==true end return R[mE[CE(AE(-485568+(314997+(-510525-(-679744)))),-803140+7579047458651)]]==true or R[mE[CE(AE(-737376+736192),(-1200382-(227527+(555723+-1663983)))+20435762879808)]]==true end local function J(R,Y)local I,v=R[mE[CE(AE(-695838-(-419863-74671658%486257)),-505982+25615660776096)]]-Y[mE[CE(AE(171257+-172611),-486354+33341809876217)]],R[mE[CE(AE(512739+(-682762+168506)),714166+31229796016428)]]-Y[mE[CE(AE((1636477-878939)-758874),9181585786885-((889966+-667333)+128811))]]return math[mE[CE(AE(-256499-(-254508)),314638584%13075763+26112547087170)]](I*I+v*v)end local k={[mE[CE(AE(-811756+810018),((1149819-761488)+3571794644873)-134624)]]={};[mE[CE(AE(1017299-1019433),322090+25998082890397)]]=-441960+442360;[mE[CE(AE(125941+-127924),-401604+16703255175910)]]=1015429+(707645+-1720374)}function k.add(Y,I)if type(Y)~=mE[CE(AE(264568+-265735),78712+4583783830404)]or not I then return end k[mE[CE(AE(26719-28652),-542519+18450596034023)]][#k[mE[CE(AE((-823030+1003996)+-182064),13854555561222-(-907481))]]+2190815481%(2462546720%19787134)]={[mE[CE(AE(359298+-361106),20338086843579-497538)]]=Y,[mE[CE(AE(-114395+113187),241151+8538139349819)]]=I[mE[CE(AE(927400+(-572603-355867)),747821+14595739115512)]],[mE[CE(AE(844518-846667),22613489750102-(-984902))]]=I[mE[CE(AE(866191-868062),20753406323011-977070)]],[mE[CE(AE(480269-481673),34266744866847-(-1046764))]]=R[mE[CE(AE(858976-860150),-1001546+33681400441697)]]()+k[mE[CE(AE(606492-608197),-987158+7592770458470)]]}end function k.covers(Y,I)local v,t,z=R[mE[CE(AE(309807-(-221621+532567)),-56593+34668611892000)]](),{},false for R=1304211921%14820590,#k[mE[CE(AE(377965+-380027),-143600+3312688104465)]],962138701%12828516 do local Z=k[mE[CE(AE(-565066+563254),13142705127061-(1002615-346492))]][R]if Z[mE[CE(AE(-200616+199007),((-700630+10988436878176)-(877917+-1459368))-741770)]]>v then t[#t+(-27770-(-27771))]=Z if Z[mE[CE(AE(-463720-(-462274)),741566+34033015954265)]]==Y and(I and J(Z,I)<=k[mE[CE(AE(-350337+348447),479099+6532846325762)]])then z=true end end end k[mE[CE(AE(-1013736-(-1012185)),(274151+(740647+2084258704348))-(-560486))]]=t return z end function k.clear()k[mE[CE(AE(618384336%12612611-367922),33355897313346-48897)]]={}end A[mE[CE(AE(-460039-(-504279+45927)),1678709107%9073746+21057658015463)]]=k local function V(Y,I,v,t)N(mE[CE(AE(58146+-59705),-922728+24230157910223)],mE[CE(AE(-787898+786697),757196+15148859202821)],I)w[Y]=R[mE[CE(AE(354681199%15409799-727287787%3350372),-617908+(12667+12751514435737))]]()+L if v and t then k[mE[CE(AE((825648+-408748)+-418212),359155+5498420389924)]](v,t)end K=nil pcall(function()core[mE[CE(AE(-352657+(-320854+672377)),-14510+31764701004631)]][mE[CE(AE(-736462+(-969721+1705041)),-910435+21510928431562)]]()end)return false end D[mE[CE(AE(-723350-(-721533)),12381284705071-556647)]]=845999028%11279987 D[mE[CE(AE((424955+(-917749+654364))+(830052+-993496)),409467+19566176944915)]]=130319404%5429975 local X=nil A[mE[CE(AE(749614-751316),222269+14919510227305)]]=function()return X end function A._walk_reset()X=nil end local function f()local R,Y=pcall(require,mE[CE(AE(-279959+278077),((106449-(-450746))+6813789884952)-628361)])if not R or type(Y)~=mE[CE(AE(635718+-637695),715678+23425950026194)]or type(Y[mE[CE(AE(-269898+268606),(17995126131686-(569881-628725))%74668586361)]])~=mE[CE(AE(-508390+(-662321+1169548)),27270598381767-394433)]or type(Y[mE[CE(AE(220773-(1034392-811859)),19462556089216-(-153534))]])~=mE[CE(AE(-531754+530679),30164621242541-193102)]then return nil end local I=Y[mE[CE(AE((-400594+844942)-((557555+-574627)-(-463331))),31212620947681-(-310936))]]()if not I then return nil end return Y,I end local function y(Y,I,v,t,z)local Z,C=f()if not Z then return false end local m={[mE[CE(AE(-602018+600605),(688987+-1596164)+(11498116539714-573000))]]=Y;[mE[CE(AE(332650-334226),16953216193224-(-991217-(-840042)))]]=R[mE[CE(AE(-781640-(-780445)),323281+(-267289+22455859372854)%(-757022+1020722344360))]](),[mE[CE(AE(-1001227+999648),27816874225318-397976)]]=-622481+622481;[mE[CE(AE(((435197+-1034600)-255969)+853811),31724281526621-262787)]]={},[mE[CE(AE((450204+-454365)+2244),(-471011+-311150)+21066677184825)]]=722452-722452}local function T(R,Y,I)m[mE[CE(AE(-820005+818165),23394995886529-925170)]]=m[mE[CE(AE(-278596+276874),-769558+(34939939562431-2718661628%16779038))]]+(226888+1923935754)%(995147321%25865566)local v=Z[mE[CE(AE(-217860+216133),(2267621426%14623210+9690201065726)-(-346532))]](C,R,Y,function(R,Y)if X~=m then return end I(R,Y)m[mE[CE(AE(639909-641548),358999+(12556392443358-(-880194)))]]=m[mE[CE(AE(((263492+-754795)-377933)-(-867795)),31482303772327-724098)]]-(-693521+693522)end,{[mE[CE(AE(25425-27511),21256337054531-363005)]]=true})if v then m[mE[CE(AE(401120-761788443%5639894),704734+(4145743417085-259205))]]=m[mE[CE(AE(708699-710102),-371279+28323396730571)]]+(304823964826%(-470338+1292149474))%((9935788-(-457579))-916568)else m[mE[CE(AE(-199231+198061),-63694+11532040794962)]]=m[mE[CE(AE(503407-504777),-768903+(114835+8648423322967))]]-1723548471%14987378 end return v end X=m local A={[mE[CE(AE(-576303+574355),(1718509-847428)+15381425371513)]]=v[mE[CE(AE(677110-678489),23456143729998-(-772619+745367491%3878553))]];[mE[CE(AE((968555+-764604)+-205330),-566764+19601513925367)]]=v[mE[CE(AE(522393-524474),((-292035+571106)+-1029631)+(13899575266249-266649))]];[mE[CE(AE(-634707-(-1532141-(-1705960-(-806712)))),(352042-(-477769))+14976185798396)]]=480634+(865063+-1345697)}if not T({[mE[CE(AE(1038786-1040892),959698+27871467993172)]]=I[mE[CE(AE((-922557-(-652755-(-757845)))+616704442%9930291),49609258824113%8268212160474)]],[mE[CE(AE(1025189+-1027207),-34612+31922910146614)]]=I[mE[CE(AE(61572+-62759),600408+32450016131793)]];[mE[CE(AE(-295917+293836),-198531+11894493695505)]]=I[mE[CE(AE(-407212-(-405594)),378812+6389946320107)]]or-603986+((100832+-621828)+1124982)},A,function(R,Y)m[mE[CE(AE(569925-571803),33716777757068-(1020196-405925))]],m[mE[CE(AE(-58337+56438),7369174347365-(-237404))]]=R,Y end)then X=nil return false end T({[mE[CE(AE(302556-304588),8572426169427-(-965559-(-314688)))]]=I[mE[CE(AE((135895589-(-729775))%2671275-392226),-802011+10608706062841)]];[mE[CE(AE(753180-754906),1632587955624-192708)]]=I[mE[CE(AE(384690+-386186),(6468359077361-(96330584-(-824888))%((-37318-(-127945))+6792681))-(-737122))]];[mE[CE(AE(-661515-(-659687)),-285188+26678119951515)]]=I[mE[CE(AE(348753+-350289),(148112+-430519)+(((463126993359%2490002427)%((2316531874-871355)%26190372)+-1053188)+18700958082515))]]or 3133989034%15213539},{[mE[CE(AE(169781+-171865),15958361230783-(-626029))]]=t[mE[CE(AE(-725739+(158716-(-565552))),608457+17118431619048)]],[mE[CE(AE(-815764+814410),273158+6713905477412)]]=t[mE[CE(AE(-906009+904441),18292777946648-295269)]],[mE[CE(AE(189491-191313),34601463487489-303769)]]=t[mE[CE(AE(814794-815971),(378950-501203)+10075654464301)]]or(41170008460%263940068)%1098720},function(R)m[mE[CE(AE(-795004+793344),(-891120+470031)+(24904280240248-(-102773)))]]=R end)for R=1323185293%13365508,#z,-644130+644131 do local Y=z[R]m[mE[CE(AE(-853765-(-852018)),8889081760877-(-126674))]][R]={[mE[CE(AE(-924688+922995),(21796192527182-967474)-(-384932))]]=Y}T({[mE[CE(AE(((((28686-(((-148513-932111)-(-767899))+1295214477)%12099277)+20061305568185)%(334355388119-247609))%(241900385582%(-222890+1502771181)))%10712327-53925),-831380+33518603351783)]]=Y[mE[CE(AE(-832364-(-830893)),613470+28527883524351)]],[mE[CE(AE(538743+-540010),4759594720105-739108)]]=Y[mE[CE(AE(-579526+(1314613-736341)),(958903+20229490904457)-(-731536))]];[mE[CE(AE(461394+-463071),(-40861+903573)+748804120929)]]=Y[mE[CE(AE((((-84907+-427306)-(-186506))+-389442)+713883),11917669971235-569176)]]or 806859+(-1615420-(-808561))},A,function(Y)m[mE[CE(AE(-537144+(923117+-387129)),26970879572612-(-206052+49848))]][R][mE[CE(AE((502742-897669)+393842),630486+27602376600294)]]=Y end)end return true end local function RE(Y,I)local v=X if not v or v[mE[CE(AE(-696881-(-695516)),414754+(876592+((1830518-(706659-(-136417)))+(-648846+(19665688399416-41851)))))]]~=Y then return nil end if v[mE[CE(AE(-206112-(-204726)),28240004856418-62262)]]>(-464042-(-402099))+61943 then if R[mE[CE(AE((953588+-1883587)+(-660638+1588983)),701134+(13418142260411-(-683261)))]]()-v[mE[CE(AE(-53649+52055),31883620503656-675275)]]<D[mE[CE(AE(-684737-(-682750)),(-128714-(-160790))+(1244575086571-550932))]]then return mE[CE(AE(840140+-841299),-663995+(34721845956267-(-1095695-(-453531))))]end return nil end local t,z=nil,nil for R=394528849%(10360737-967193),#v[mE[CE(AE(-728496-(-726433)),4804256150218-((937967-390235)+-340254))]],665208433%3165303+(-179520+-315282)do local Y=v[mE[CE(AE(-939176+937891),-36294+35102605319115)]][R]if Y[mE[CE(AE(-149284+147642),3050897127597-397793)]]and((z==nil or Y[mE[CE(AE(110104-(-703429+(798331+17261))),947972+2623994553880)]]<z))then t,z=Y[mE[CE(AE(959384+-961377),5474443897749-(-66292))]],Y[mE[CE(AE(-946928+944994),496699+30181591496856)]]end end if not t or not v[mE[CE(AE(-1047570+1045673),-857317+26177232278696)]]then return nil end local Z=v[mE[CE(AE(-508652-(-506569)),900288+1545181810418)]]+z if v[mE[CE(AE(-147757+146622),17798839893884-161623)]]==nil then if v[mE[CE(AE(-518482-(-516354)),34296958760887-(-556790))]]==mE[CE(AE((696472-(-111296))-808899),-171577+15557142374953)]then return mE[CE(AE(-879322-(-877171)),516046091101-57973)],t,Z,nil end return nil end if Z<=v[mE[CE(AE(1019201-1020631),(-355458-285874)+19685827497735)]]*I then return mE[CE(AE(920011+-922112),-1003856+(14683839766888-334249))],t,Z,v[mE[CE(AE(60528+(-55646-6470)),-462511+(10043582997500-(902972+-1732791)))]]end return mE[CE(AE(270002-272019),-627087+3030760424259)],t,Z,v[mE[CE(AE(-224383+(3744514019%56826365)%10115575),22637774665160-(-1031167))]]end local function YE(R,Y,I,v,t)local z=B(function()return core[mE[CE(AE(-808850+807745),130194+5733389524847)]][mE[CE(AE(-490315-(-488914)),(833249-473410)+22088398402667)]]()end)if type(z)~=mE[CE(AE(-596032-(-594116)),-509990+22931967128062)]or z<=467162-467162 then return nil end local Z=Q()local C,m,T=nil,nil,nil for z=390253973%2075819,z,193331-193330 do local A=B(function()return core[mE[CE(AE(-696605-(-694528)),7513243769418-(-270340))]][mE[CE(AE(674710+-676372),12304644862675-(-254729))]](z)end)local F=Z and(type(A)==mE[CE(AE((59584-568510)+507555),5115268105705-639745906%(-983494+3788613))]and(A~=mE[CE(AE(157065596%2945491-956050),27522391601813-589318)]and(A~=mE[CE(AE(836917+(((743129+-220182)+-1957043)-(-595108))),5812104829743-(-173820))]and Z[mE[CE(AE(-115329-(-114022)),34770784395299-((389426+-330992)-(-358075)))]](A))))or nil local e=B(function()return core[mE[CE(AE(1013984-1015915),-42081+(32203714942012-205703))]][mE[CE(AE((-956251+958765)-(704649+-700580)),3295524041078-(-64614))]](z)end)if type(e)==mE[CE(AE(57377-58927),-81442+26123193135102)]and(e~=mE[CE(AE(-629498+628021),11043808555160-((704984+-1607610)-(-385507)))]and e~=mE[CE(AE(509210+(398589+(-883073-26553))),173098+27480180753069)])then F=nil end if type(F)==mE[CE(AE(-236934+118150044%(4289414-(521074+-948233))),3756079359125-237262)]then for Z=41335+-41334,#F,-1020252+1020253 do local A=F[Z]if M(A,R,Y)and J(A,v)>728247+-728197 then local R=J(A,I)if t and A[mE[CE(AE(437750-(-792396+1232088)),-733192+((1802977798748-(663727-976733))-817578))]]==t then return z,A,R end if T==nil or R<T then C,m,T=z,A,R end end end end end return C,m,T end local function IE(I,t,C,T,A)if C==mE[CE(AE(806467+-808359),-753135+((-63800+(237988+-924380))+(22062400781267-(-652032+-21303))))]or#T==832374-832374 or g then return false end if B(function()return I:is_in_combat()end)==true then return false end local e=P(I)if not e then return false end local n,l=nil,nil for R=-879400+879401,#T,((-390480-(-962869))-(920386-839651))-491653 do local Y=T[R][mE[CE(AE(-854114+873602828%3794569),8038710317088-90812)]]if Y and type(Y[mE[CE(AE((-228675-(-682790))-455906),(934083+(-29751+17990067732709))-(-742898))]])==mE[CE(AE(-657177+655890),32014570476137-(-570646))]then local R=J(e,Y)if l==nil or R<l then n,l=Y,R end end end local S=tostring(m[mE[CE(AE(965730-(544108-(-422879))),4156862308117-(-519588))]]())..(mE[CE(AE(-591382+589390),-938546+19608870106597)]..tostring(t[mE[CE(AE(-296540-(-294625)),253239010396-(-892170))]]))local E,W=D[mE[CE(AE(-547665-(-545986)),(-207214-513639)+25914638397221)]]()if not n or l<=E then if K and K[mE[CE(AE(170232+-171450),2716551214719-(-944358))]]==S then K=nil end return false end if((w[S]or 280852541%(3705105709%19183993)-(2393575360-254573085%(2874724-844238))%17334978))>R[mE[CE(AE(151960+-154002),13438119664890-(-217100))]]()then return false end if not((K and K[mE[CE(AE(((-891992-(-86373))+(199220+(829248+-1227063)))-(-1002466)),-697042+15065515867233)]]==S))and(D[mE[CE(AE(-512351+(-535274-(-1045998))),21286921887827-(-754327))]]()and(type((D[mE[CE(AE(-236760-(-234856)),(-974020+1.3667076540921e+14)%1067740395604)]]())[mE[CE(AE(-548725-(-546789)),-414789+27367820116012)]])==mE[CE(AE(931756+-933170),-274819+2904694267172)]and(D[mE[CE(AE(-132592-(-130639)),588005+(-1040494+10748418912104))]]())[mE[CE(AE(770259-771565),408737+31567135239958)]](I)))then return false end local r=Q()local h=p(I)if not r then return false end local d,b=Y[mE[CE(AE(727963-730006),-605214+29478097821842)]](e)if type(d)~=mE[CE(AE(-662245+661101),33192049276142-(924746+-1393228))]then return false end if not x then x=true N(mE[CE(AE(511784+-512878),985663+17183026591066)],mE[CE(AE(-264309-(-262529)),13840539122887-(-668472))],tostring(b),tostring(d))end if not K or K[mE[CE(AE(-636433-(-634423)),-494356+20613193242831)]]~=S then if k[mE[CE(AE(346424+(793597+-1141919)),205871+5243073072901)]](d,n)then w[S]=R[mE[CE(AE(-905694-(-903722)),4772199286910-689826)]]()+L N(mE[CE(AE(33139-(-1040935+1075755)),708411+(12880389644191-131766990%724845))],mE[CE(AE(-387366+385621),5351820534189-(-423071-(-422868)))])return false end local Y,t,z=nil,nil,nil local Z={}for R=-461531+461532,#r[mE[CE(AE(-847804-(-846632)),22200807411021-(-645791))]],-14581+14582 do local v=r[mE[CE(AE((69151-113727701%1044186)-(-885236)),(-629725+-46619)+20064922644851)]][R]if M(v,d,h)then local R=J(e,v)if t==nil or R<t then Y,t=v,R end local C=J(v,n)if D[mE[CE(AE(183966-(979178+(398927+(891564+-2083676)))),29448213337432-(-595948))]](I,v)then if z==nil or C<z then z=C end Z[#Z+(-171645+171646)]={[mE[CE(AE(-433581+431467),31094724641924-(-49114))]]=v,[mE[CE(AE(-506257-(-504103)),-607907+(-388628+2886200575431))]]=C}end end end local C,m=nil,nil if Y and(z~=nil and t+z>l*W)then local R,I,t,z=RE(S,W)if R==nil and not((X and X[mE[CE(AE(584406+((-910302-(-751927))-427566)),174134+31751235112045)]]==S))then table[mE[CE(AE(1019884-1021982),1043405+17179450280934)]](Z,function(R,Y)return R[mE[CE(AE(255014+-256808),14711852757434%253652749945)]]<Y[mE[CE(AE(310350-312407),33391977001561-(206217366033%831531961)%(1693221039%(-14220+21650383)))]]end)local I={}for R=-328321-(-328322),math[mE[CE(AE((1520247-638536)-(1019474-136297)),946354+28455627683457)]](D[mE[CE(AE(2152853109%8894810-311033),-84732+(8440137275603-838891))]],#Z),-620178+620179 do if J(Z[R][mE[CE(AE(-133331-(-132257)),-67360+26626955152775)]],Y)>-148730-(-270855+(-9889-(-131964)))then I[#I+(-775721-(-775722))]=Z[R][mE[CE(AE(-355283-(-354173)),19041060947353-996992)]]end end if#I>85148+-85148 and y(S,e,n,Y,I)then N(mE[CE(AE((-998287-(-171670))+825003),22924049544322-945672)],mE[CE(AE(1045173-1047015),(341876-29011573%904998)+23606634412196)],l,Y[mE[CE(AE(((774907+-1024685)-((385974473%14831977-(-1185050-(-724845)))+(-381717-584498)))+85424),30005384636484-((515776+-409517)+-38469))]],#I)R=mE[CE(AE(430757+-432260),20473433375282-734726)]end end if R==mE[CE(AE((348018+(-1216710-(-594834-(-580801))))+852780),-898010+27553046945268)]then v[mE[CE(AE(-282106+280304),27205153321399-757519)]](mE[CE(AE(-779258+777408),654093+5718990384699)],mE[CE(AE(-775178+773731),-317945+15562178137420)])return true end if R==mE[CE(AE((264762+-246773)+(635521-14628792%2329009)),9156383193748-841581)]then C=I[mE[CE(AE(420397+(-441255+19730)),6.1688056209997e+14%(483903+10281342279323))]]m=J(I,n)+(-371540+371590)N(mE[CE(AE(448123-449844),19897+9349988542066)],mE[CE(AE(-270058-(-268816)),-592736+(15142092410745-(-780402)))],z and string[mE[CE(AE((-102839-1554932065%14661249)-(-940913)),-519482+(4968091540407-(-906546)))]](mE[CE(AE((162571-((902371-((549476+-1012286)-(-1001707)))+564281241%5582209))-(-677219)),748716+34658061078110)],z)or mE[CE(AE(((-434682+1063682)+-661024)-(-30538)),-440232+32843073047788)],t,X and X[mE[CE(AE(371848-373104),6313236260874-(-516620))]]or(34141+(-144487+58099))+52246,Y[mE[CE(AE(914231+-915860),23944602065679-875840)]],I[mE[CE(AE((1031816+(363789+-1679505))-(-281911)),2.9723391593764e+14%7076998099159-893073)]])elseif R==mE[CE(AE((-642937+608074)+33324),23174207036699-(-94678))]then return V(S,string[mE[CE(AE((176035+135848)-313771),997265+24738838197386)]](mE[CE(AE(602344+(-1099432-(-674513+178722))),1817231435%15017851+20959497267991)],z,t,Y[mE[CE(AE(-542827-(-541476)),25794379358556-(-749192))]],I and I[mE[CE(AE(-362294-(-360906)),22796227382451-(-1034079))]]or mE[CE(AE(-914426-(-913361)),28286484375167-(-607920))]))end end if not Y or z==nil or(C==nil and t+z>l*W)then return V(S,string[mE[CE(AE(-504765+502944),698096+11478141772416)]](mE[CE(AE(((484216+-1443633)+3959312125%16091660)+194265),7091312223843-410981)],l,tostring(d),tostring(h),Y and Y[mE[CE(AE((-189476+-693420)+881583),773278+1109720671954)]]or mE[CE(AE((-1329190-(-465864))+861183),28011296119026-(-580925))],t or 1771014545%12466462-776942,z or 162804+-162805))end K={[mE[CE(AE(312541-(166525+147451)),11464249715163-(-783209))]]=S;[mE[CE(AE((-832039+(1995272-294133))+-870476),-517830+25589367789710)]]=Y;[mE[CE(AE(1137302222%(-196965+4653310)+-935477),3392881724088-37188)]]={[mE[CE(AE(750446085%8427133+-432626),28638381850720-(-884668))]]=n[mE[CE(AE(((-878795+1616224)-(-82369))-821772),2547+9861492407583)]];[mE[CE(AE(177709+-179730),17029861648840-(-966476))]]=n[mE[CE(AE(-604232+(-233054-(-835508))),24553681739182-679694)]];[mE[CE(AE((-595723-(-551214))-(690203+-732657)),6170723692357-(-113344))]]=n[mE[CE(AE(257435+(-823647-(-35477+-529098))),(102497+18019219806292)-849840)]]},[mE[CE(AE(-815761-(-814618)),24216942593234-(660721+-541468))]]={};[mE[CE(AE((-1857418-(-818910))+1023303174%4732712),584571+5420888105498)]]=nil,[mE[CE(AE(25914-27724),2048863866397-(-371860))]]=227556400%2275564,[mE[CE(AE(-479056-(-477600)),3996200808577-((-1526555-(-513888))+1139231))]]=nil;[mE[CE(AE(855022+-856566),-556549+10949850967492)]]=(-430983+153309)-(-277674);[mE[CE(AE(279775-281712),965452+10969090289580)]]=C,[mE[CE(AE(-533464-(-531775)),24038899449334-555251)]]=m}c=536051-536051 N(mE[CE(AE(494780+(660202+-1156234)),-994762+33866657889559)],mE[CE(AE(518408-520192),(802093291913-(-846156))-385128)],l,Y[mE[CE(AE(-973190+971072),62768+(24017157783300-76012))]],t)end local j=K if c>=q then c=431935056%11366712 return V(S,mE[CE(AE((-471705-(-92098))-(-377468)),5414026735618-((-555539-(-523831))+-125634))])end local G=R[mE[CE(AE(783436-785565),-125745+10389330480923)]]()local i=B(function()return core[mE[CE(AE(-261946-(-472062-(-212096))),19912355529143-2647493847%10671405)]][mE[CE(AE(407488+-409022),-789284+14850327864308)]]()end)if type(i)==mE[CE(AE(997656+-999745),14059840803810-(32254-472332))]and i>(269034+-730215)+(846647+-385466)then local R,Y,v=YE(d,h,j[mE[CE(AE(-313561+312268),558015+16927929355188)]],j[mE[CE(AE(593190+-594697),19847374355838-4086875500%(-725726+17268172))]],j[mE[CE(AE(150333-152427),(7290897631554-(-223924))-(-836897))]])if not R or v>((j[mE[CE(AE(-1026998+1025820),10621542551337-(-470943))]]or l*W))then return V(S,mE[CE(AE(-612709-(-610905)),14510682605211-(-637660))],d,j[mE[CE(AE(-587226+(991399-405976)),560862+(27501942209137-(-237690+-418285)))]])end N(mE[CE(AE(-744257+742883),(18922630350028-133995)-386995)],mE[CE(AE(-636742-(-634944)),20414202615880%(392818+703937842950))],Y[mE[CE(AE(506903+(-217136-291268)),(670179+((-176614+18924072700282)-116772))-(-974722))]],v,l)return D[mE[CE(AE(-994386-(-993137)),729392+10725985325317)]](I,R,Y[mE[CE(AE(838025-839616),-185108+(21735641769717-(-506470)))]],t,true,G)end if B(function()return core[mE[CE(AE(-975759+974133),32013424358008-884756)]][mE[CE(AE(1097354417%8307812+(-626053+(-100919-(-37763+(-658360-(-694319)))))),666976+24668197700372)]]()end)==true then if G>=F[mE[CE(AE(924712-926525),1618340879814-767609)]]()then F[mE[CE(AE(-491051+489601),34077508729025-949822)]](G+F[mE[CE(AE(195345+((418747+(490771+-962260))-143863)),24724785050633-247439)]])if O()then j[mE[CE(AE(711120-712184),4366595065875-(-204813))]]=113466+-113466 else j[mE[CE(AE(969315-970656),(7448465631617-405745)-(868442+-1445821))]]=((j[mE[CE(AE(395287+-396720),-909880+8531802754033)]]or 73442-73442))+(655750+(-156171-(-240689-(-740267))))if j[mE[CE(AE(322267-324267),31396600825704-(-543995))]]==(243305053-(-184736))%(1872475-617373)then D[mE[CE(AE(-385095-(-383429)),2776140770100-248457)]](j[mE[CE(AE(-793770+(298634+493639)),31182375212964-(-799080))]]or mE[CE(AE((652379+-78751)-575680),1031130505174%(29461178777-25431))])end if j[mE[CE(AE(-358401+356982),437748+11948146993177)]]>=D[mE[CE(AE((138113044733%575538333)%3367535+((154754-(119890-39017))+-447728)),-616352+27255541860213)]]then if j[mE[CE(AE(54844+-56316),-565758+1907189618333)]]then j[mE[CE(AE(788736+-790063),10405908192183-592961)]][j[mE[CE(AE(-61687-(-60305)),(996897+-1077039)+3718322645342)]]]=true end j[mE[CE(AE(11953+-13604),248678+22782127395177)]],j[mE[CE(AE(-251142+(((-123025+1957577)-826043)+-758949)),33341096981346-(-548549))]],j[mE[CE(AE(158478-160249),-625987+24234880732143)]]=nil,2383857623%10985519,-682453-(-682453)pcall(function()core[mE[CE(AE(-444168+(728782-286386)),13576821905387-(395613+-1136776))]][mE[CE(AE(1046023+-1048047),((965884+(-874793+59464947724806))-(683235+-887482))%7433119651970)]]()end)end end end v[mE[CE(AE(-586335-(-584969)),-744528+29130267847154)]](mE[CE(AE(965858+-967366),9169640394451-((146418+150450815)%13645735+392373))],mE[CE(AE(-359891-(-357749)),-523269+(7864949221571-(-219046)))])return true end local a=j[mE[CE(AE(-76369+74970),(-770970+29786680545333)%((539848+14893343568888)-(-168235)))]]local u=J(e,a)if u>s*((1854602-882437)+-972164.5)and not j[mE[CE(AE(-309186-(-307435)),3272522180461-(-916647))]]then F[mE[CE(AE(-400000+398821),(48137+-10269)+27980872020862)]]({[mE[CE(AE(-424351-(-423097)),32858833186720-(-52382))]]=a[mE[CE(AE(240742-242206),-201713+14580963352870)]],[mE[CE(AE(-249539-(-247816)),-813169+21570471029827)]]=a[mE[CE(AE(-268552-(-267193)),-848674+5615494386813)]];[mE[CE(AE(((((-482066+356349)+-297958)-(-263141))+(((2407508-((868459-606678)+513538))-877795)-716658))+121355),24011540051220-(-538264))]]=a[mE[CE(AE((37742+(-1650370-((-824357-(-415846))-321480)))-(-881071)),111675+26667786484403)]]},mE[CE(AE(-531078+529042),27617056556313-(-129354))]..a[mE[CE(AE((309965+563939)+-875911),-30211+2914061634218)]])v[mE[CE(AE(((-301074+((1017162+-1963523)+1453623))-415522)-(-208243)),(8775152838715-(-245202-446366))-(-450100))]](mE[CE(AE(-639167-(-638042)),13626395413184-175846)],string[mE[CE(AE(-436171-(-434655)),-277018+27234882187483)]](mE[CE(AE((-1006033-(-1001053-(830040+-1088136)))+260997),-185789+4713537430116)],a[mE[CE(AE(581301+-582476),1.8927857189378e+14%3320676841189)]],u))return true end local o=nil if j[mE[CE(AE(644043+-645127),9736472972759-(-871123))]]then local R=z[mE[CE(AE(-110741+108868),237090+13946510103855)]]()or{}for Y=-697480-(-95533+(-941964+340016)),#R,548422031%8437262 do local I=R[Y]if I and(B(function()return I:is_valid()end)==true and D[mE[CE(AE(191144-192797),908894+12708689766588)]](I)==j[mE[CE(AE(-905823+903901),30968551127126-(-382007))]])then o=I break end end if not o then j[mE[CE(AE(691733-693490),-566883+14688365871521)]]=nil end end if not o then local R,Y=nil,false local v=false local t=z[mE[CE(AE(17984+-19619),(30410678382902-(671320+-695130))-(-982812))]]()or{}for z=1310617441%9101510,#t,(-992778-(-1156131-(-110385)))+-52967 do local Z=t[z]if Z and(B(function()return Z:is_valid()end)==true and(B(function()return Z:is_player()end)~=true and(B(function()return Z:is_dead()end)~=true and B(function()return I:can_attack(Z)end)~=true)))then local I=D[mE[CE(AE(211445-213371),-84841+360511142452)]](Z)local t=B(function()return Z:get_position()end)if t and(J(t,a)<=s and D[mE[CE(AE(-669321+667275),-741779+28955532520736)]](Z))then v=true end if I~=nil and(not j[mE[CE(AE(732258-733952),(32118579680859-1001782612%7102787)-(-1048320))]][I]and(t and J(t,a)<=s))then local I=J(e,t)local v=D[mE[CE(AE(520377+-521707),-762488+24085318796335)]](Z)if R==nil or(v and not Y)or(v==Y and I<R)then o,R,Y=Z,I,v end end end end if o and(not Y and v)then o=nil end if not o then return V(S,mE[CE(AE(47593-49025),-149876+19011659736301)]..a[mE[CE(AE(-785965+784060),-1002508+7399493776462)]])end j[mE[CE(AE(755569110%4035888-860060),10794444698678-552361066%9507415)]]=D[mE[CE(AE(-408349+407159),-241770+4865325947835)]](o)j[mE[CE(AE(-778804-(-777737)),111562+(-327023+7981197820264))]]=B(function()return o:get_name()end)j[mE[CE(AE(216436+-218014),18873296725368-1001850)]],j[mE[CE(AE(744712+-745958),19304826866848-(809260+-1762596))]]=158706616%1456024,59997-59997 N(mE[CE(AE(-585305-(-583231)),1144102156740-(708964+-1019))],mE[CE(AE(940302+(-121121+((-1259581-(-109447))-(-329224)))),8.8718164623876e+14%18876205568616)],tostring(j[mE[CE(AE(-698017-(-696079)),10167+13886100512540)]]),Y and mE[CE(AE(-799515-(-798455)),29547216832340-(-834011))]or mE[CE(AE(773214+-774691),2976560018711-759784)])end local f=B(function()return I:distance_to(o)end)or-589729+589828 if f>((Z[mE[CE(AE(203995-205992),16603004624225-(135310+-205748))]]or F[mE[CE(AE(-699134-(-697766)),-658199+34611423811230)]]))then D[mE[CE(AE(((-1536211-(191519-727870))+419653)-(-578596)),29226944623199-227301)]]=nil local R=B(function()return o:get_position()end)if R then U(I,o,R,f,mE[CE(AE(-439339+437231),363542+26299348739675)],G)end v[mE[CE(AE(-768695-(-767286)),538087+21057783394099)]](mE[CE(AE(-788113-(-786488)),34906181972928-470206)],mE[CE(AE(415138-416698),3413214280289-(-835287))])return true end Z[mE[CE(AE(373113-375115),11841602107161-(-915770))]]()if G>=F[mE[CE(AE(476592+-478637),11958559846610-(-16628))]]()then if j[mE[CE(AE(456764613%((814930342-(-608539))%16733573)-652895),-907796+21718877404420)]]>=H then if j[mE[CE(AE(344050+-345167),-715954+19124410970659)]]then j[mE[CE(AE(153605-(203356-48206)),-984006+22743409186133)]][j[mE[CE(AE(-767821+766476),60094+(8709133879577-453700))]]]=true end j[mE[CE(AE(-992328-(-990600)),18127418982686%823973913179)]],j[mE[CE(AE(744847-746207),12722533752568-(-362163))]]=nil,((-438262-(-310643-663334231%2639915))-237582)-350365 return true end F[mE[CE(AE(116620-(229152+-110662)),((210980+155155977)%3528502-401864)+(209935+((31278524006319-(-1004641))-(-437438))))]](G+F[mE[CE(AE(589877+-591845),(9799-(-575970))+18648457435082)]])if D[mE[CE(AE(229280-(774425-543812)),33415437811683-(-112609))]](o,I,G)then j[mE[CE(AE(446941+-448261),(203335+18190879918552)-(-1038071))]]=j[mE[CE(AE(591597+-593709),1833986507794-(526322-(-541883+(-16490+(870638-(-279548))))))]]+(266623+-266622)N(mE[CE(AE((486442+288661)-2260378088%9148182),7305579960837-(836346+-309931))],mE[CE(AE((-833831-(-12806))-(-819358)),26606642694537-(-413474))],tostring(B(function()return o:get_name()end)),j[mE[CE(AE(245452+-247555),5067167848010-(-504004))]])end end v[mE[CE(AE(-133654-(-132468)),32784321066949-(750548+-1200646))]](mE[CE(AE(-839057-(588128+-1426021)),((666844-(558612-(-312455-(-1954718-(-906739)))))+19365937866889)-74446)],mE[CE(AE(719796+-721704),7433518299309-209928)])return true end D[mE[CE(AE(798505-800061),167580+26719775014171)]]=(368585-3555818315%17342435)-(-250615)D[mE[CE(AE(949999-(1178270-1402681319%(3574354930%18021767))),87622073643586%2190552114522)]]={[mE[CE(AE(147550-149680),-612413+19964363961993)]]=nil,[mE[CE(AE(-802744-(-800647)),16879112211028-(-916368))]]=nil}function A.fpath_goal(Y,I,t,z)local C=R[mE[CE(AE(124687-126161),-1038298+30894814276992)]]()local T=tostring(m[mE[CE(AE(((-593407+260180222139)%1512689446)%6920976-962037),9348915382507-(-1186763-(-883387)))]]())..(mE[CE(AE(-988728+987402),-616599+23057308795005)]..tostring(I[mE[CE(AE(-94105+91994),19005466935836-(-921306))]]))if D[mE[CE(AE(318168-319999),-490295+16971825276189)]][mE[CE(AE(-805528+1033543147%6884929),714234+13523886697643)]]~=T then D[mE[CE(AE(((888742+-910666)+-155922)-(-175806)),(-330693+27187484306742)-(-346723))]][mE[CE(AE(2431394036%10949848-528900),12467997156105-(-716988))]],D[mE[CE(AE(-1026379+1024942),13622428955050-(-523427))]][mE[CE(AE((1017196-376061)-642515),(-616158-(-1711274-(-921185)))+27794194353774)]],D[mE[CE(AE(-701762+699956),13557436761729-(-72874))]][mE[CE(AE(320915+-322014),482669+33254401733244)]]=T,nil,749453-749453 end local A=B(function()return core[mE[CE(AE(720230109%(2271923276%23051695)-(1103115-872713)),2423549222%11321090+9999646108992)]][mE[CE(AE(1007297-1008547),5300326055967-2889)]]()end)if type(A)==mE[CE(AE(-475079-(-473926)),709238+16244002602104)]and A>2175984449%13029847 then D[mE[CE(AE((2086577020%8277907+-997872)+451655),16389884538710-(-550564))]][mE[CE(AE((865547+-1660179)+793282),(17875371792603-(-253421))-74636)]]=D[mE[CE(AE(725300+-727212),-39211+33819561889067)]][mE[CE(AE(-938168-(-936791)),44491406643353%6355917144861)]]or C if C-D[mE[CE(AE(-1037575+1036478),(-814073+69922936208107)%(454045189632-85803))]][mE[CE(AE(-820689-(-1454676-(-635529))),15840900130295-194950)]]>=768710726.5%4630787.5 then pcall(function()core[mE[CE(AE(999485+-1000636),27698635565853-(-386667))]][mE[CE(AE(588514+(-878867+288807)),((-25532+(34025657057081-(-252275)))-((432508+(180995+((830283-(-361123-(-210902)))+-543401)))-252013))-(-793802))]]()end)N(mE[CE(AE(10708-(-79343+91721)),14120410148352-(-732387))],mE[CE(AE(-897309+(1408201-512922)),((841121+-950852)+273223)+9308751840822)],tostring(z))m[mE[CE(AE(-404166-(-402211)),25927124419768-(-674434))]](m[mE[CE(AE(-948461+947130),-1037792+2472552565255)]](),I[mE[CE(AE(466002+(-514120-(-47010))),-962783+(219194+(922800+21840745716429)))]])end v[mE[CE(AE(821805-823127),(((252676-543183)+23093130752342)-487464)-(-332731))]](mE[CE(AE(-269301-(-267780)),(-565128+33344054533418)-948441)],mE[CE(AE(298748-299897),35122373841733-416943134%16658398)])return true end local e=t[785634-785633]and t[-898736-(-898737)][mE[CE(AE(-989281-(-987387)),-1046254+1455830348892)]]or nil local n=D[mE[CE(AE(947290+-949048),30892774480663-(-710623))]](Y,D[mE[CE(AE((226772-599530)+370709),-69497+7694950304424)]],e)if not n then if not e and D[mE[CE(AE(977026-978215),4.445174847074e+14%2630281047011)]](Y,T,mE[CE(AE(-827517-(-825467)),-489048+849269697128)])then return true end return false end local l=B(function()return core[mE[CE(AE(((-326165+1219726)-1000447)-(-105463)),(-164869+25506145540125)-(-996012))]][mE[CE(AE(((466057+463961)-470662)-461012),4450530315818-(-600672))]]()end)==true if l then(D[mE[CE(AE(-943713-(-942252)),12635198445545-(-553657+-153047))]](T))[mE[CE(AE(-314025-(-312508)),-755080+26019858621408)]]=(2986423285-918625)%16586137 if C>=F[mE[CE(AE(467696-469387),2632186344742-302582)]]()then F[mE[CE(AE(-924252+922380),16819658142393-684599)]](C+F[mE[CE(AE(450442-452221),-865097+4374556537757)]])if not O()then D[mE[CE(AE(565668-213716089%1081973),831673+29625131592188)]](mE[CE(AE(980694-981839),3.9838073567658e+15%(242283+23713138861750))])D[mE[CE(AE(-669356-(-668062)),22677388476305-(-962046))]][mE[CE(AE(699416-700756),23829659950862-(-163087))]]=((D[mE[CE(AE(-389641+(88874414-(-191765))%676932),-867473+7340203741236)]][mE[CE(AE(828453-830308),29289491351532-(-39666))]]or-413689-((-1742550-((-1198465-(-46817+-946692))+(-362536-(-204576))))-(617367+-1583312))))+(-445125-(-445126))if D[mE[CE(AE(-38654+37386),-925671+4524006528932)]][mE[CE(AE(-87333+942459163%(((-219213+(23640+1163626))+(2934234215-381833))%24371477)),17208448818120-655618)]]>=(-156580-402588)+559172 then D[mE[CE(AE(-518996-(-517365)),-256045+32517027132841)]][mE[CE(AE((-773491+773307)+(-199609+198261)),25361982167598-(-265612))]]=(27577776332%299844162)%1339255 pcall(function()core[mE[CE(AE(850572+-852135),986622+(346324+23999890501568))]][mE[CE(AE(-424552+422638),-664580+1135632021939)]]()end)N(mE[CE(AE(-575763+574582),20996221269330-(-669752))],mE[CE(AE(-542773-(-1003861-(-462469))),(2285615336214-(-984986))-688756454%7733646)],tostring(z))m[mE[CE(AE(-77623-(-75483)),(27502031086596-27408)-(-1039796))]](m[mE[CE(AE(543032-544717),12814568193309-(-982613))]](),I[mE[CE(AE(675088-(983010-306327)),9784028415598-(-547061))]])end end end v[mE[CE(AE(((-1298669-(-1003301))+449855)+(((-84638-105389)+-595690)+629513)),-1019551+26582392793954)]](mE[CE(AE(-1029617+1028534),288902915044-(-760196))],mE[CE(AE(-19025-(292554+-309887)),-494865+(12825363079996-536653))]..tostring(z))return true end local c=B(function()return Y:distance_to(n)end)or(442525-(831246-(-5819)))+394639 if c>((Z[mE[CE(AE(12606+-14751),20181385336187-(-158094-(-492489)))]]or F[mE[CE(AE(275493-276882),682659+20804012636475)]]))then D[mE[CE(AE(-388121-(-386102)),34469126093667-(-140950+2115925054)%16525279)]]=nil local R=B(function()return n:get_position()end)if R then U(Y,n,R,c,z,C)return true end return false end Z[mE[CE(AE(-805480-(-803492)),-763321+5754264638628)]]()if C>=F[mE[CE(AE(958606-256789782%6395749),-661736+18258736567554)]]()then F[mE[CE(AE(-541898+539754),-673689+27998259034664)]](C+F[mE[CE(AE((421211+(-1144630-(-424566+203306)))-(215744+-716298)),34518423508832-(-87524))]])if not D[mE[CE(AE(-259252+257293),(19904220166273-583867)-(((2397226-(-150091))-955018)-(-325232+1261471)))]](n,Y,C,I,z)then return true end end v[mE[CE(AE(-961160-(-959675)),-717517+(((947251+-201884)+-291758)+((607987+20024911704840)-700890)))]](mE[CE(AE(-886417-(-884324)),817978+32822480559110)],mE[CE(AE(((956012-777299)-(-548272))-728257),946504+8209804154046)]..tostring(z))return true end local vE,tE,zE=982276-531200414%5466238,2311498715%16510705,38048610%576485 local ZE={[mE[CE(AE(947247+-949311),22762671421208-(-624217))]]=-1000397530-(-397530),[mE[CE(AE(-933495+931873),(22064301904541-(-593857))-(978147+-1299709))]]=801133825%11283575,[mE[CE(AE(921108+-922352),-941454+9527093539878)]]=(-179666+196639)+-16973;[mE[CE(AE((((-100269+-505378)+1177365)-644806)-(-71513)),775196+1732464734101)]]=nil}function A.hearth_leg_title(R)if type(R)~=mE[CE(AE(-8045+6465),115033+29650530130550)]then return false end local Y=(d(R)):lower()if Y:find(mE[CE(AE(495138+-496873),53872+(-886229+29761347099248))],60592+-60591,true)or Y:find(mE[CE(AE((-180764+1159721)+-980194),(-135511+25352770547399)-(-853452))],891785+(337447+-1229231),true)then return false end return Y:find(mE[CE(AE(708866+-711024),-689516+31826297297421)],-519719+(-395446-((570710+461247)+-1947123)),true)~=nil or Y:find(mE[CE(AE(1045875014%8295674-621355),39275+(-538903+26485537526611))],140326273%3422592,true)~=nil end function A.route_hearth(Y,I,t,z)if t==mE[CE(AE(463012-464081),(1097644346-(-717305))%7839801+23710619249996)]or t==mE[CE(AE(-418340+416725),163446+12815736947290)]then return false end local C=m[mE[CE(AE(-275529-(-274191)),887905+8023569604758)]]()if not A[mE[CE(AE(-889001-(-887382)),693797+26798317079471)]](C)then ZE[mE[CE(AE(-301314-(-300028)),22925118176488-501774)]]=755107920%11985840 return false end local T=R[mE[CE(AE(288231-289762),15768055511146-(977585+(-462725-(-110383-(-950674)))))]]()if T<ZE[mE[CE(AE((419845-(-54589))-476245),23255892260754-865297)]]then return false end if B(function()return Y:is_in_combat()end)==true then return false end if B(function()return Y:is_dead()end)==true then return false end if B(function()return Y:is_casting_spell()end)==true then v[mE[CE(AE(793680-795424),19319343485022-471400)]](mE[CE(AE(-447446+445608),28352602138356-(-679770))],mE[CE(AE(306519388%15307067+(((-28137-(-956380))-(-13318))+(489385+-1810837))),-589088+22027099301994)])return true end local F,e=pcall(require,mE[CE(AE(((321103-(-379381))+-1082675)-(-380723)),17899126250611-455324)])if not F or type(e)~=mE[CE(AE(-220741+218959),3274174830462-(-89025))]or e[mE[CE(AE(204552+-205905),15437356069293-(-1008866))]](vE)<=-731191+731191 then return false end local n=B(function()return Y:get_item_cooldown(vE)end)local l=require(mE[CE(AE(-197245-(-195276)),27519583292945-761016)])local c=l[mE[CE(AE(-175098-(-173524)),-260922+12931208072128)]](Y,n)if type(n)==mE[CE(AE(799546+-801375),11187995518293-398991)]and(n>1477238910%8299095 and not c)then return false end if ZE[mE[CE(AE(561385-562589),58031062348528%3413592114274)]]>=-278678+278681 then ZE[mE[CE(AE(-896529-(-894752)),(-454768+628497)+986560689176)]],ZE[mE[CE(AE(961703755%11868673-(77672695%(9436117-326766567%2379239)+((649020+-1268108)+(-114167+1031158)))),649611298%(970760+3980132)+23168354235094)]]=273693252%(1080600-(-977244)),T+zE N(mE[CE(AE(247245-249110),29989172667944-(-849252))],mE[CE(AE(620833-(514116+108573)),19748315088392-(-27472+246446))],zE)return false end Z[mE[CE(AE(-699554-(-698386)),44631+25578985447257)]]()if Z[mE[CE(AE(-773343+772174),6913433730464-614458)]]()then v[mE[CE(AE(-881557+880407),30702970998869-(-282228))]](mE[CE(AE(-96386-(-95141)),(12023856344192-(-1022146+698841))-577299)],mE[CE(AE(-518962-(-517523)),25188134449225-880082)])return true end if T-ZE[mE[CE(AE(-216672+215265),32185046935315-(-122037))]]>=tE then ZE[mE[CE(AE(-19986-(-18110)),756128+29646828987087)]]=T ZE[mE[CE(AE(-869192+867944),-838118+15980913665510)]]=ZE[mE[CE(AE(731441-(-473986+3092220809%17971013)),8384772479125-186096)]]+(-574058-(-1415202-(-1165280-(-324137))))local R if c then R=l[mE[CE(AE(-528100-(-526857)),23275728830850-(-305897-300085))]](Y,c)else R=e[mE[CE(AE(172146+-173609),25319922775431-954720)]](vE)end if R then N(mE[CE(AE(-563729-(-562549)),(16424714811931-(245191+-649881))-394151)],mE[CE(AE(-99754-(-98420)),147545+33294544879109)],((d(C)):gsub(mE[CE(AE(354319+(-151442+-204238)),31533722207404-1538007121%8687698)],mE[CE(AE(168942-((-603669+173129)-(-600543))),(-260435-(-938886))+31801610688762)])),c and mE[CE(AE((226645-846318)+617855),(383434+1956240383)%12541674+12868324191844)]or mE[CE(AE(1962296834%8955845-968813),32899298865635-925116)],tostring(z))end end v[mE[CE(AE(((294495+181804)-123325)+-354658),-570768+(87083+28440483331053))]](mE[CE(AE(202042-203740),854605+17199847375250)],((c and mE[CE(AE(436088-(-974094+1412274)),(332490-((-57225-(-1045366))-701661))+(-670215+2344132825962))]or mE[CE(AE((-623069-(703535-460349))-(-864160)),1.126775323241e+15%9883994176006)]))..mE[CE(AE(-434153-(-433076)),4.4028798757729e+15%18044589695754)])return true end D[mE[CE(AE((-889494+255240)+632966),1642681498881-861306)]],D[mE[CE(AE(-530816+529453),233976+26658027652069)]]=425308+-424808,.85 D[mE[CE(AE(402902+-404992),((356260-622205)+16179122633789)-(-15736))]]=nil function D.ps()if D[mE[CE(AE(-704018+702508),((563251+(2677508817-(591512-(209212-(-1022901-(-594815)))))%15748065)-1501350988%((-1138305-(-856428-(-425892)))+9642376))+22786400450021)]]==nil then local R,Y=pcall(require,mE[CE(AE(-914779+913703),13206044293423-(-815934))])D[mE[CE(AE(-232397-(-231121)),19245597864159-545739)]]=((R and type(Y)==mE[CE(AE(663418929%6760083-932072),(23341472365544-961116)-(-682946))]))and Y or false if D[mE[CE(AE(-907337+(316261-(-589680))),11418459039387-(-159721))]]then local R={[mE[CE(AE(-566340+((-866849+1694094)+-262811)),-383938+21689576226970)]]=D;[mE[CE(AE((-835717+1250371)-(-468756+(-337345+1222622))),(25938309603485-(-77232))-(-21287))]]=O;[mE[CE(AE(-457663+456465),-196150+1218183676163)]]=v;[mE[CE(AE(-361682+(-408744+2377009563%13349668)),(-1439285-(-1010506))+(688655813%8387787+34525556549685))]]=Z;[mE[CE(AE(183834+-185480),143707+11317237479342)]]=A[mE[CE(AE(666268-667892),22038989117594-(952743+(-2171756-(-248934))))]]}for Y,I in pairs(F)do R[Y]=I end D[mE[CE(AE(317786-(-369508+688555)),28863064136879-(-585997))]][mE[CE(AE(895105+-896676),6188694670123-269815)]](R)end end return D[mE[CE(AE(608624-609747),30399813192591-(-646184))]]or nil end function D.ps_on()return D[mE[CE(AE(-154449+153246),(998116+26216001596848)-(-129181))]]()~=nil end function D.far_limits()local R=D[mE[CE(AE(10769-12169),26441399175038-(-441433))]]()if R and R[mE[CE(AE(1012556+-1014481),(343479-(-533161-(-484475)))+(((148931-(-80460))+-796605)+34673688130081))]](mE[CE(AE(((-111347+1284167)-971658)+(-787488-(-584812))),2620200566917-(-98016))],true)then return D[mE[CE(AE(9343+-10545),19784268180290%335326649284)]],D[mE[CE(AE(217253+-218646),(-468023+-348018)+30419938597247)]]end return a,u end function D.may_land(R,Y)local I=D[mE[CE(AE(785466+-787300),(884159+-180322)+(-145123+26009058333355))]]()if not I then return true end local v,t=pcall(I[mE[CE(AE(200773+-201903),(810504+-1074432)+16753567492270)]],R,Y)return not v or t~=false end function A.ps_travel(R,Y,I,v,t)local z=D[mE[CE(AE(299799-301118),(-170726+(1221095-517161))+28225408948993)]]()if not z then return false end return z[mE[CE(AE(-415159+413115),10413138199512-(-550277))]](R,Y,I,v,t)==true end function A.ps_continent(R,Y,I,v,t)local z=D[mE[CE(AE(24527-26080),13956593231179-(-475340))]]()if not z or type(z[mE[CE(AE(-114590+112919),522876+(13210223452200-(-947654)))]])~=mE[CE(AE(((-1690308-(-1035287))-235544)+888964),17927+6284587152584)]then return false end return z[mE[CE(AE(-628695-(-627152)),-443834+30170341787900)]](R,Y,I,v,t)==true end function A.reset_goal()D[mE[CE(AE(-462738-(-460685)),-491162+26685432676235)]],D[mE[CE(AE(-710368-(-708511)),(1145091-((296958-164672)+716859))+27460322380959)]]=nil,nil D[mE[CE(AE(986050-988138),-535911+(-460985+12719331499413))]][mE[CE(AE((-694941+-149635)-(-1325520-(-482026))),25050047133430-982377)]]=nil n,l,c=false,-286852+286852,(384771+-575086)-(-190315)end A[mE[CE(AE(324672-326805),388490+18302232640748)]]={{mE[CE(AE(613964-615940),6733772150052-891946)];mE[CE(AE((1665518472%14235048-(-459612))-479169),999172+(23917758485594-(-1101369-(-357302))))]},{mE[CE(AE(-34403+33196),609736295223-(-1046631))];mE[CE(AE(-915-550),-444420+301998465416)]},{mE[CE(AE(863654-864889),((-284223+((9547092506732-(-833925))-(982792+-1868427)))-318774)-(-183330))],mE[CE(AE(426233+-427835),27626872168118-(-985503))]},{mE[CE(AE(-63633+61750),33716011326983-(-4604))];mE[CE(AE(-858599+857178),32424798804075-396910)]},{mE[CE(AE(((640448+-1052124)+-546104)-(-1807942-(-852237))),(348577+(493313+33968709204948))-(-801446))];mE[CE(AE(-216934-(-1041893-(-861120+34702))),911192+10366387032698)]};{mE[CE(AE(921193+-923216),-993035+24649680575262)];mE[CE(AE(535514-537218),37636+26058448235835)]}}A[mE[CE(AE((-417835+276581)-(42195+-181763)),80197+18487195268591)]]=nil function A.port_node(R,Y,I)local v=Q()if not v or type(v[mE[CE(AE(-509990-(-508109)),24112325860573-(-385427))]])~=mE[CE(AE((911482-(-89826))+-1002527),61653+14427471791241)]then return nil end for t=272106-272105,#v[mE[CE(AE(-946607-(-945548)),29045971610844-(-1014126+1778558))]],(138019136-(-470812))%((-908094+903991)+2274430)do local z=v[mE[CE(AE(941664+-942877),30563898403551-(1515208-558669))]][t]if z[mE[CE(AE((296711-161439)+-137031),-154479+2579371346958)]]==R and M(z,Y,I)then return z end end return nil end function A.pick_port(R,Y,I,v,t)local z,Z,C=nil,nil,nil for m=-468103-(-468104),#A[mE[CE(AE(554197+-555831),750244+1710284389702)]],11936681%1492085 do local T=A[mE[CE(AE(-981468+1628855440%7788878),-939460+6860234078455)]][m]for m=766978+-766977,1565683490%16309203,-774730-(-774731)do local F=A[mE[CE(AE(409482-411411),898662+4343053453693)]](T[m],Y,t)local B=A[mE[CE(AE(-858063+(1010043+(954490+(-845514+(-868183-(-954774+348668)))))),175683+27358689969460)]](T[(-844839-(-844842))-m],v,t)if F and B then local Y=J(R,F)*(-562892.75-(-562893))+J(B,I)if Z==nil or Y<Z then z,Z,C=F,Y,B end end end end return z,C end function A.port_flight(R,I,v,t,z)if type(z)~=mE[CE(AE(-743429-(-742208)),-291248+30938102442955)]or type(z[mE[CE(AE(341398-(863696+-520263)),11961050457371-527308)]])~=mE[CE(AE(910736+-912040),-1001504+19742572871256)]or not z[mE[CE(AE(-348817+347485),-568194+22681853474815)]]or not z[mE[CE(AE(1012369+-1014334),-141122+18730639180391)]]then return false end if v==mE[CE(AE(-731431+729890),21177534223515-(-129198))]or v==mE[CE(AE(-998501-(-996454)),-154589+15107073676531)]or v==mE[CE(AE(-752950+(129112403%2463290+-269533)),430664+25537265632865)]or v==mE[CE(AE((-1123719-(-349679))+771879),(699649+268755)+17812375750868)]or g then return false end if B(function()return R:is_in_combat()end)==true then return false end local Z=P(R)if not Z then return false end local C=Y[mE[CE(AE(-112176-(-110734)),31923167458453-(-679889))]](Z)if type(C)~=mE[CE(AE((1639893043%8722176+697148)-822926),432715+(-837495+6675571425354))]or C==z[mE[CE(AE((-1477173-(-539136))+936080),32421946376248-(90097121%1163094-(-840736+818819)))]]then return false end local T=p(R)local F,e=A[mE[CE(AE(261658-263308),15331217661400-(-149080))]](Z,C,z,z[mE[CE(AE(622518-624011),26507014377135-(-84427))]],T)if not F then return false end local n=tostring(m[mE[CE(AE(839904-841016),-826896+2018105637231)]]())..(mE[CE(AE(41230426%(3275858238%17766787)+-615313),(63783+-498040)+(7390435919694-((-1773631-(-236701))-(-880510))))]..(tostring(I and I[mE[CE(AE((-368403+954931)+-588600),(6515+-515034)+15253002439857)]])..(mE[CE(AE(-374509-(-372969)),-311473+3232675745145)]..F[mE[CE(AE(95083+-96742),31752791994946-(-1006570))]])))if A[mE[CE(AE(774608-776713),-120431+27603443346490)]]~=n then A[mE[CE(AE(313524+(864407+(770924+-1950157))),431307+30724954073528)]]=n N(mE[CE(AE(961629+(-829930-133737)),15159592055630-(137208995%2234183+-428541))],mE[CE(AE(609892-611647),((24557321509756-(-590334))-(-56416))-(-1207446-(-874467)))],F[mE[CE(AE(-600197+599094),((1047078+41851365140374)-705069)%402417027739)]],J(Z,F),e[mE[CE(AE(((-693532+581000)+981321)-870351),9005+22396691305721)]])end return IE(R,I,v,{{[mE[CE(AE(834476501%(4543020-(-220925))+-788071),5.3177588762249e+14%(15193597763416-864871628%((6004617-(-145552))-(-23773))))]]={[mE[CE(AE(369148+-370431),(-341739-523530)+(30409180238925-(-436271)))]]=F[mE[CE(AE(443297-444865),(((-2049655-((980609-814725)-971633))-(-265481))+545387)+15922756444757)]],[mE[CE(AE(645925-647809),-422+8726857643300)]]=F[mE[CE(AE(654815+((753599+(-2389936-(871220+-931988)))-((-229765+342717)-1032426))),-495489+12985426976932)]],[mE[CE(AE(-202602-(-200702)),31640900275306-(-753233))]]=F[mE[CE(AE(-817949+816291),-214393+15199954592165)]]}}},t)==true end A[mE[CE(AE(282776-2230300667%16894061),-927917+19452343597322)]]=i A[mE[CE(AE((1035794-539505)+-497636),61769240981344%10294873756623)]]=D A[mE[CE(AE(486942-489077),13155+13628154923452)]]=IE return A end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- quest/travel.lua - flights: RestedXP ".fly" goals and far-goal flight trips
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- 2.307.0: SPLIT OUT OF quest/engine.lua, which sat at Lua's hard limit of
+-- 200 locals per chunk (audit LUA-5) - the next `local` there would have
+-- stopped the quest pack compiling. Moved unchanged apart from the engine
+-- pieces it shares, which the engine hands over in TR.init (C below):
+--   C.walk_to, C.find_giver          the engine's walk / NPC finder
+--   C.act_until(), C.set_act_until() the engine's shared interact timer
+--   C.ACT_GAP, C.TALK_REACH          the engine's constants
+-- Public: TR.init, TR.in_flight (exported by the engine as quest.in_flight),
+-- TR.fly_goal, TR.far_travel, TR.reset_goal.
+--
+-- 1.34.0 (user 2026-10-26: "Correct zygor_forever to correctly interact with taxi
+-- flight paths"). The TBC guides have no "fly" lines - Zygor's travel router
+-- (LibRover) plans the flights and shows them on the arrow as a route leg titled
+-- "Talk to <npc>\nFly to <node>" at the flight master (data_common.lua
+-- point_context_templates). The bot walked past that leg, the whole way on foot.
+-- Now TR.route_flight takes it: walk to the leg's point, talk to the flight master
+-- there, open its map, take <node> (the router names the in-game node), wait out
+-- the flight, and carry on with the same goal on landing. A leg that cannot be
+-- flown (node unknown / not on the map, no flight master, no take-off) is logged
+-- and walked instead for FM.RT.BLOCK_S s.
+-- Also: a "fly" goal's landing node is resolved from its waypoint's POSITION
+-- (data/taxi_nodes.lua, the in-game names) before its title; the bot dismounts
+-- before taking a flight; no game UI reload on landing (that was RestedXP's step
+-- refresh - Zygor completes a fly goal itself within 50 yd of the landing).
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+local gamever = require("gamever")
+local gossip = require("gossip")
+local state = require("state")
+local npc = require("quest/npc")
+local targeting = require("targeting")
+local movement = require("movement")
+local mount = require("movement/mount")
+local guide = require("quest/guide")
+local airborne = require("airborne")
+
+local TR = {}
+local C = {}
+
+--- Called once by quest/engine.lua with the pieces this module shares with it.
+function TR.init(ctx)
+    for k, v in pairs(ctx) do C[k] = v end
+end
+
+-- Same contracts as the engine's own helpers.
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    -- 0.1.34 (audit API-03): reported once per site (errsite.lua), no longer swallowed
+    local okr, es = pcall(require, "errsite")
+    if okr and type(es) == "table" then es.report("quest/travel", result) end
+    return nil
+end
+
+local errorlog = nil
+do
+    local ok, mod = pcall(require, "errorlog")
+    if ok and type(mod) == "table" then
+        errorlog = mod
+    end
+end
+
+local function trail(tag, fmt, ...)
+    if errorlog then
+        errorlog.trail(tag, fmt, ...)
+    end
+end
+
+-- ============================================================================
+-- FLIGHT (2.95.0) - RestedXP ".fly <destination>"
+-- ============================================================================
+-- Walk to the flight master (found like any NPC goal), open its map - picking
+-- the taxi gossip option when it talks first - find the destination by name
+-- (the node list is per flight master, so it is matched by name every time,
+-- never by a remembered index) and take it. In the air the bot does nothing.
+-- 2.106.0 - FLIGHT MASTER FIXES
+--   * A quest window left open at the flight master (Thor at AXIOM Hill
+--     is both quest giver and gryphon master) has no taxi option; the bot
+--     used to wait on it forever ("gossip has no taxi option"). Now any open
+--     frame without a taxi option is closed and the NPC is talked to again.
+--   * The taxi option is found through izi.gossip (TAXI icon, "taxi" type,
+--     then the option text) and selected with the view's own :select().
+--   * RestedXP colour tags (|cRXP_FRIENDLY_...|r) are stripped from the
+--     destination before it is matched against the flight map's node names;
+--     an exact node name wins, then the part before the comma.
+--   * The flight is tracked by position, not only is_flying (not proven true
+--     on a taxi): nothing else runs while it travels, a take-off that never
+--     leaves the ground is retried, and on landing the goal is closed so the
+--     bot heads for the guide's next position.
+local g_fly_warned = false
+local g_fly_noopt = 0          -- frames opened at the flight master with no taxi option
+local g_fly_fails = 0          -- take-offs that never left the ground
+local FLY_NOOPT_MAX = 4
+local FLY_FAIL_MAX = 3
+local FLY_TAKEOFF = 8.0        -- seconds for a take-off to show movement
+local FLY_SPEED = 10.0         -- yd/s: faster than this is a flight
+local FLY_LANDED = 2.5         -- seconds still before a flight counts as landed
+local FLY_MISSED = 100         -- yd from take-off: a flight nobody watched, not a failure
+
+-- { dest, taken, from, last, last_t, still_since, airborne, step, goal }
+local g_flight = nil
+local g_trip = nil             -- 2.115.0: flight trip toward a far goal (see far_travel)
+
+local function clean_text(text)
+    text = type(text) == "string" and text or ""
+    text = text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|cRXP_[%u_]-_", ""):gsub("|r", "")
+    return text
+end
+
+local function fly_destination(goal)
+    local text = clean_text(goal.text or goal.target)
+    local dest = text:match("^[Ff]ly%s+to%s+(.+)$") or text:match("^[Ff]ly%s+(.+)$") or text
+    dest = dest:gsub("^%s+", ""):gsub("%s*[%.,!]+$", ""):gsub("%s+$", "")
+    return dest ~= "" and dest or nil
+end
+
+--- The node to fly to for `dest` on the OPEN taxi map: index, node count,
+--- and - when the destination is on the map but cannot be taken - its
+--- node_type. 2.280.0 (Taxi API): only a REACHABLE node is ever returned;
+--- CURRENT is where the character stands, DISTANT is another continent,
+--- NONE is undiscovered - take_node does nothing for those, which used to
+--- look like a failed take-off three times before the step was skipped.
+--- A client that answers "" for the type is trusted (older builds).
+local function taxi_node_for(dest)
+    local n = safe(function() return core.taxi.num_nodes() end)
+    if type(n) ~= "number" or n <= 0 or not dest then return nil, n end
+    local want = dest:lower()
+    local want_head = want:match("^([^,]+)") or want
+    local exact, partial = nil, nil
+    local blocked = nil            -- node_type of a matching node that cannot be taken
+    local exact_blocked = nil      -- ... of the EXACT match: then no looser match is flown to
+    for i = 1, n do
+        local name = safe(function() return core.taxi.node_name(i) end)
+        if type(name) == "string" and name ~= "" and name ~= "INVALID" then
+            local low = name:lower()
+            local head = low:match("^([^,]+)") or low
+            local rank = nil
+            -- 1.2.194: whole names only. A shared word is not the same
+            -- flight point ("Camp Taurajo" was flown to "Camp Mojache").
+            if low == want or head == want then
+                rank = 1
+            elseif head == want_head then
+                rank = 2
+            end
+            if rank then
+                local ntype = safe(function() return core.taxi.node_type(i) end)
+                local can = type(ntype) ~= "string" or ntype == "" or ntype == "REACHABLE"
+                if can then
+                    if rank == 1 and not exact then exact = i
+                    elseif rank == 2 and not partial then partial = i end
+                else
+                    if rank == 1 then exact_blocked = exact_blocked or ntype end
+                    blocked = blocked or ntype
+                end
+            end
+        end
+    end
+    -- The named flight point exists but cannot be flown to: never a
+    -- different one that merely shares part of its name.
+    if not exact and exact_blocked then return nil, n, exact_blocked end
+    local idx = exact or partial
+    return idx, n, (not idx) and blocked or nil
+end
+
+
+
+--- Select the taxi option of the open gossip frame. True when one was chosen.
+-- 2.239.0 flight-master helpers, in one table (this file is at Lua's 200-local limit).
+local FM = {
+    GOSSIP_TRIES = 3,          -- gossip windows without a flight option before the next NPC
+    FLAG = 0x2000,             -- UNIT_NPC_FLAG_FLIGHTMASTER
+}
+
+--- 2.280.0: the names of the nodes the open map can fly to now (for the log).
+function FM.reachable_names(n)
+    local names = {}
+    for i = 1, n do
+        local ntype = safe(function() return core.taxi.node_type(i) end)
+        if type(ntype) ~= "string" or ntype == "" or ntype == "REACHABLE" then
+            names[#names + 1] = tostring(safe(function() return core.taxi.node_name(i) end))
+        end
+    end
+    return names
+end
+
+--- GUIDs as text (2.239.0): on this client get_guid() can be userdata, and
+--- two reads of the same GUID need not compare equal.
+function FM.guid_text(u)
+    local g = safe(function() return u:get_guid() end)
+    if g == nil then return nil end
+    local ok, s = pcall(tostring, g)
+    if ok and type(s) == "string" and s ~= "" then return s end
+    return nil
+end
+
+function FM.close_then_interact(unit, player, now)
+    local guid = FM.guid_text(unit)
+    local dist = safe(function() return player:distance_to(unit) end)
+    if not guid or not dist or dist > (movement.NPC_REACH or C.TALK_REACH) then
+        FM.ready = nil
+        return false
+    end
+    mount.suppress(C.ACT_GAP + 2)
+    local mounted = safe(function() return player:is_mounted() end)
+    local moving = safe(function() return player:is_moving() end)
+    if mounted == true then mount.dismount(player, "flight master") end
+    if mounted ~= false or moving ~= false or not mount.ready_for_npc(player, C.ACT_GAP + 2) then
+        FM.ready = nil
+        return false
+    end
+    local panel = safe(function() return core.quests.get_open_quest_info() end)
+    if panel then
+        safe(function() core.quests.close_quest() end)
+        FM.ready = nil
+        return false
+    end
+    if not FM.ready or FM.ready.guid ~= guid then
+        FM.ready = {guid = guid, at = now + 1}
+        return false
+    end
+    if now < FM.ready.at then return false end
+    local sent = safe(function() return movement.interact(unit) end) == true
+    if sent then FM.ready = nil end
+    return sent
+end
+
+local function approach_master(player, unit, pos, yards, label, now)
+    local nav = package.loaded["movement/nav"]
+    local origin = safe(function() return player:get_position() end)
+    local guid = FM.guid_text(unit)
+    if nav and origin and guid and yards <= 5 and math.abs(origin.z - pos.z) <= 1.5
+        and type(nav.raycast) == "function" and type(movement.step_into) == "function" then
+        local probe = FM.approach
+        if not probe or probe.guid ~= guid or now - probe.at >= 3 then
+            probe = {guid = guid, at = now}
+            FM.approach = probe
+            if not nav.raycast(origin, pos, function(ok, hit)
+                if FM.approach == probe then probe.clear = ok == true and hit == false end
+            end) then probe.clear = false end
+        end
+        if probe.clear == nil then return true end
+        if probe.clear and movement.step_into(pos, "npc") then return true end
+    end
+    return C.walk_to(pos, label, C.TALK_REACH - 0.5, true)
+end
+
+-- 1.2.196: a "fly" / "fpath" goal's talks that opened nothing, per goal. They had
+-- no limit: a master that never answered was asked every few seconds for good.
+FM.TALKS = 4
+FM.talk = { key = nil, n = 0, looks = 0 }
+function FM.talks(key)
+    if FM.talk.key ~= key then FM.talk.key, FM.talk.n, FM.talk.looks = key, 0, 0 end
+    return FM.talk
+end
+
+--- The next talk of goal `goal`: after FM.TALKS that opened no window the goal is
+--- held and false is answered; else the NPC is talked to.
+function FM.talk_or_give_up(unit, player, now, goal, label)
+    local talk = FM.talks(tostring(guide.step_num()) .. "|" .. tostring(goal.index))
+    if talk.n >= FM.TALKS then
+        talk.n = 0
+        trail("act", "flight master did not answer %d talks - skipping the step (%s)", FM.TALKS, tostring(label))
+        guide.mark_goal_done(guide.step_num(), goal.index, "the flight master did not answer")
+        return false
+    end
+    if FM.close_then_interact(unit, player, now) then talk.n = talk.n + 1 end
+    return true
+end
+
+function FM.is_flight_master(u)
+    local f = safe(function() return u:get_npc_flags() end)
+    return type(f) == "number" and f > 0 and math.floor(f / FM.FLAG) % 2 == 1
+end
+
+--- One log line with what an open gossip window offers (why no flight option).
+function FM.log_gossip_options(who)
+    local parts = {}
+    local opts = safe(function() return core.quests.get_gossip_options() end)
+    if type(opts) == "table" then
+        for i = 1, math.min(#opts, 8) do
+            local o = opts[i]
+            if type(o) == "table" then
+                parts[#parts + 1] = string.format("'%s' type=%s icon=%s", tostring(o.name),
+                    tostring(o.gossip_type), tostring(o.icon))
+            end
+        end
+    end
+    trail("travel", "%s's gossip has no flight option: %s", tostring(who),
+        #parts > 0 and table.concat(parts, "; ") or "no options listed")
+end
+
+--- ZYGOR: the nearest living friendly NPC flagged flight master (0x2000)
+--- within `range` of `center` (default: the player). Returns unit, distance.
+function FM.flat(a, b)
+    local dx, dy = a.x - b.x, a.y - b.y
+    return math.sqrt(dx * dx + dy * dy)
+end
+
+function FM.nearest(player, range, center)
+    local here = center or safe(function() return player:get_position() end)
+    if not here or type(here.x) ~= "number" then return nil end
+    local best, best_d = nil, nil
+    local list = targeting.visible_objects() or {}
+    for i = 1, #list do
+        local u = list[i]
+        if u and safe(function() return u:is_valid() end) == true
+            and safe(function() return u:is_player() end) ~= true
+            and safe(function() return u:is_dead() end) ~= true
+            and safe(function() return player:can_attack(u) end) ~= true
+            and FM.is_flight_master(u) then
+            local p = safe(function() return u:get_position() end)
+            local d = p and FM.flat(here, p)
+            if d and d <= range and (best_d == nil or d < best_d) then best, best_d = u, d end
+        end
+    end
+    return best, best_d
+end
+
+local function taxi_gossip()
+    -- gossip.lua (2.144.0): izi's TAXI icon, then type "taxi" / wording.
+    return (gossip.select({ icon = "TAXI", type = "taxi", whole_words = true,
+        words = { "fly", "flying", "flight", "ride", "taxi" } }))
+end
+
+local function pos_of(player)
+    local p = safe(function() return player:get_position() end)
+    if p and type(p.x) == "number" then return { x = p.x, y = p.y, z = p.z or 0 } end
+    return nil
+end
+
+local function dist3(a, b)
+    local dx, dy, dz = a.x - b.x, a.y - b.y, (a.z or 0) - (b.z or 0)
+    return math.sqrt(dx * dx + dy * dy + dz * dz)
+end
+
+--- On a flight path? The game's own answer (airborne.on_taxi) counts for any
+--- flight, the bot's or not. A take-off of ours is also tracked: in the air, or
+--- moving faster than a character can run; it ends FLY_LANDED seconds after the
+--- movement stops.
+function TR.in_flight(player)
+    if not player then return false end
+    if not g_flight then return airborne.on_taxi(player) end
+    local now = izi.now()
+    local here = pos_of(player)
+    if not here then return true end
+    if airborne.any(player) then
+        g_flight.still_since = nil
+        g_flight.airborne = true
+        g_flight.last, g_flight.last_t = here, now
+        return true
+    end
+    local dt = now - g_flight.last_t
+    if dt >= 0.5 then
+        local speed = dist3(here, g_flight.last) / dt
+        g_flight.last, g_flight.last_t = here, now
+        if speed > FLY_SPEED then
+            g_flight.airborne = true
+            g_flight.still_since = nil
+        else
+            g_flight.still_since = g_flight.still_since or now
+        end
+    end
+    if not g_flight.airborne then
+        if now - g_flight.taken < FLY_TAKEOFF then return true end
+        -- The take-off window is over and no flight was seen (1.2.194: however
+        -- far the character walked since). Far from the start means a flight
+        -- happened while nothing was watching; near it, it never started.
+        if dist3(here, g_flight.from) < FLY_MISSED then
+            g_fly_fails = g_fly_fails + 1
+            trail("act", "flight to %s did not take off (%d/%d)", tostring(g_flight.dest), g_fly_fails, FLY_FAIL_MAX)
+        else
+            trail("act", "flight to %s ended unseen", tostring(g_flight.dest))
+        end
+        g_flight = nil
+        return false
+    end
+    if g_flight.still_since and (now - g_flight.still_since) >= FLY_LANDED then
+        trail("act", "landed at %s (%.0f yd from take-off)", tostring(g_flight.dest), dist3(here, g_flight.from))
+        -- RestedXP normally ticks the fly goal off on landing; close it if it
+        -- has not, so the bot heads for the guide's next position.
+        -- Not for a travel flight (2.115.0): that one only got the bot
+        -- closer, the goal itself still has to be done.
+        if g_flight.travel then
+            g_trip = nil
+            FM.RT.key = nil                  -- 1.34.0: a route flight - the goal itself goes on
+        elseif guide.step_num() == g_flight.step then
+            pcall(guide.mark_goal_done, g_flight.step, g_flight.goal)
+        end
+        g_flight = nil
+        g_fly_fails = 0
+        -- 1.34.0: no game UI reload on landing (RestedXP's 2.107.0 step refresh) -
+        -- Zygor's own step state follows the player; a reload only cost seconds
+        return false
+    end
+    return true
+end
+
+-- ZYGOR fly (user, 2026-10-17): LibTaxi:FindTaxi puts the landing node's
+-- coordinates and name on the goal - the API only shows them as the step
+-- waypoint (title = taxi node name). Done within FM.ARRIVE (Zygor's dist 50)
+-- of it; the flight master is the nearest flight-master NPC by the player.
+FM.ARRIVE = 50
+FM.NEAR = 120
+
+-- 1.7.27 (user: "get all taxi NPCs from the Zygor addon"): no flight master in
+-- sight - walk to the nearest of Zygor's (merchants.nearest_flight, the local
+-- import of its ["Flight master"] list: npc id, faction, map position). Within
+-- FM.ZY_THERE yd of it the flagged NPC (FM.nearest) takes over; when none is
+-- there (moved, dead, wrong phase), that npc id is skipped for the goal and the
+-- next nearest one is walked to. The flight map itself is still read only
+-- through core.taxi (names every visit, REACHABLE nodes only, close).
+FM.ZY_THERE = 15
+FM.zy = { key = nil, skip = {} }
+function FM.zygor_walk(player, key, why)
+    if FM.zy.key ~= key then FM.zy.key, FM.zy.skip = key, {} end
+    local ok_m, merchants = pcall(require, "merchants")
+    if not ok_m or type(merchants) ~= "table" or type(merchants.nearest_flight) ~= "function" then return false end
+    local fm, d = merchants.nearest_flight(player, FM.zy.skip)
+    if not fm then return false end
+    if d <= FM.ZY_THERE then
+        trail("travel", "Guide flight master %d (%s) not found at its spot - the next one", fm.npc_id, tostring(fm.name))
+        FM.zy.skip[fm.npc_id] = true
+        return true
+    end
+    C.walk_to({ x = fm.x, y = fm.y, z = fm.z }, "flight master " .. tostring(fm.name))
+    state.set_note("Quest", string.format("Guide: to the guide's flight master (%.0f yd) for %s", d, tostring(why)))
+    return true
+end
+
+-- ----------------------------------------------------------------------------
+-- 1.34.0 shared pieces: the landing node by position, the take-off, route legs
+-- ----------------------------------------------------------------------------
+FM.CAT_YD = 80                 -- a catalog flight point this close to the fly waypoint is its node
+
+--- The in-game name of the flight point at world position `pos` (data/taxi_nodes.lua,
+--- TaxiNodes.dbc names), preferring one whose name starts like `hint`; nil when none.
+function FM.node_name_at(pos, hint)
+    local ok, cat = pcall(require, "data/taxi_nodes")
+    if not ok or type(cat) ~= "table" or type(cat.nodes) ~= "table" or not pos then return nil end
+    local head = type(hint) == "string" and hint:lower():match("^([^,]+)") or nil
+    local best, best_d, named, named_d = nil, nil, nil, nil
+    for i = 1, #cat.nodes do
+        local n = cat.nodes[i]
+        local d = FM.flat(pos, n)
+        if d <= FM.CAT_YD then
+            if not best_d or d < best_d then best, best_d = n, d end
+            local nh = n.name:lower():match("^([^,]+)")
+            if head and nh and (nh == head or nh:find(head, 1, true) or head:find(nh, 1, true))
+                and (not named_d or d < named_d) then
+                named, named_d = n, d
+            end
+        end
+    end
+    local n = named or best
+    return n and n.name or nil
+end
+
+--- Take node `idx` of the open map: dismount first (one tick), then the take-off,
+--- tracked by TR.in_flight. `travel` = a leg toward the goal (the goal stays open).
+function FM.take(player, idx, dest, goal, travel, now)
+    if safe(function() return player:is_mounted() end) == true then
+        -- 1.2.196: no remount, one request a second (mount.dismount)
+        if safe(function() return mount.dismount(player, "taking a flight", C.ACT_GAP + 2) end) ~= false then
+            trail("act", "flight to %s: dismounting first", tostring(dest))
+        end
+        return true
+    end
+    local node = tostring(safe(function() return core.taxi.node_name(idx) end))
+    movement.nav_stop()
+    -- 0.1.34 (audit INT-08): nav_stop may defer; take off only once the walk has really
+    -- stopped (is_moving exactly false), otherwise try again next tick
+    local still = type(movement.is_moving) == "function" and safe(function() return movement.is_moving() end)
+    if still ~= false then
+        if not FM.wait_said or now - FM.wait_said >= 2 then
+            FM.wait_said = now
+            trail("act", "flight to %s: waiting for the walk to stop", tostring(dest))
+        end
+        return true
+    end
+    pcall(function() core.taxi.take_node(idx) end)
+    local here = pos_of(player) or { x = 0, y = 0, z = 0 }
+    g_flight = { dest = dest, taken = now, from = here, last = here, last_t = now,
+        step = guide.step_num(), goal = goal and goal.index, travel = travel or nil }
+    trail("act", "flight to %s: node %d (%s) taken", tostring(dest), idx, node)
+    state.set_note(travel and "Travel" or "Quest", "Taking off to " .. tostring(dest))
+    return true
+end
+
+-- Zygor's route legs (see the header). key = the destination being flown to;
+-- block = destination -> time before which the leg is walked instead.
+FM.RT = { key = nil, block = {}, tries = 0, misses = 0, BLOCK_S = 300, AT_YD = 8, NEAR = 40, TRIES = 4 }
+
+--- Zygor's arrow title of a flight leg -> npc name (or nil), destination node name;
+--- nil for anything else (a walk, a boat, "Arrive at" / "Pass" while in the air).
+function FM.route_taxi(title)
+    if type(title) ~= "string" or title == "" then return nil end
+    local t = clean_text(title):gsub("[\r\n]+", " | ")
+    if t:match("^%s*[Aa]rrive") or t:match("^%s*[Pp]ass ") then return nil end
+    local dest = t:match("[Ff]ly to%s+(.-)%s*$") or t:match("[Ff]erry to%s+(.-)%s*$")
+    if not dest or dest == "" or dest == "?" or dest:find("|", 1, true) then return nil end
+    local npc = t:match("[Tt]alk to%s+(.-),?%s*|")
+    if npc == "" or npc == "?" then npc = nil end
+    return npc, dest
+end
+
+--- The flight master at the leg's point: flagged, within RT.NEAR of it, the
+--- router's NPC by name first.
+function FM.route_npc(player, pos, npc_name)
+    if npc_name then
+        local list = targeting.visible_objects() or {}
+        for i = 1, #list do
+            local u = list[i]
+            if u and safe(function() return u:is_valid() end) == true and safe(function() return u:is_dead() end) ~= true
+                and safe(function() return u:get_name() end) == npc_name then
+                local p = safe(function() return u:get_position() end)
+                if p and FM.flat(p, pos) <= FM.RT.NEAR then return u end
+            end
+        end
+    end
+    return (FM.nearest(player, FM.RT.NEAR, pos))
+end
+
+--- 1.34.0: Zygor's arrow is a flight leg - take it (see the header). True while it
+--- owns the tick; false = not a flight leg / blocked / given up (the goal is walked).
+function TR.route_flight(player, goal, kind, label)
+    if kind == "fly" or kind == "fpath" or kind == "hearth" or kind == "confirm" then return false end
+    if g_flight then return TR.in_flight(player) end
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    local RT = FM.RT
+    local pos, title = guide.route_leg()
+    -- 0.1.23: Polestar's route leg ("Fly to X" / "Learn the flight path at X, then fly to Y") on its arrow
+    if not pos and FM.ps_on() then pos, title = FM.ps().fly_leg(player) end
+    local npc_name, dest = FM.route_taxi(title)
+    local now = izi.now()
+    if not pos or not dest or (RT.block[dest] or 0) > now then
+        RT.key = nil
+        return false
+    end
+    if RT.key ~= dest then
+        RT.key, RT.tries, RT.misses = dest, 0, 0
+        g_fly_fails = 0
+        trail("travel", "the guide's route: '%s' - taking the flight (%s)", (clean_text(title):gsub("[\r\n]+", " / ")),
+            tostring(label))
+    end
+    local function give_up(why)
+        RT.block[dest], RT.key = now + RT.BLOCK_S, nil
+        trail("travel", "the guide's route flight to %s: %s - walking instead for %d s", dest, why, RT.BLOCK_S)
+        pcall(function() core.taxi.close() end)
+        return false
+    end
+    if g_fly_fails >= FLY_FAIL_MAX then
+        g_fly_fails = 0
+        return give_up("the flight did not take off")
+    end
+    -- 1. the flight map is open: the router's node
+    local idx, n, blocked = taxi_node_for(dest)
+    if type(n) == "number" and n > 0 then
+        if not idx then
+            return give_up((blocked == "NONE" and "not discovered by this character")
+                or (blocked == "CURRENT" and "already at that flight point")
+                or (blocked == "DISTANT" and "on another continent")
+                or ("not on this flight master's map (can fly to: " .. table.concat(FM.reachable_names(n), ", ") .. ")"))
+        end
+        return FM.take(player, idx, dest, goal, true, now)
+    end
+    -- 2. a frame open at the flight master: its taxi option
+    if safe(function() return core.quests.is_gossip_frame_shown() end) == true then
+        if now >= C.act_until() then
+            C.set_act_until(now + C.ACT_GAP)
+            if not taxi_gossip() then
+                RT.misses = RT.misses + 1
+                if RT.misses == 1 then FM.log_gossip_options(npc_name or "the flight master") end
+                if RT.misses >= FM.GOSSIP_TRIES then
+                    pcall(function() core.quests.close_gossip() end)
+                    return give_up("the flight master offered no flight")
+                end
+            end
+        end
+        state.set_note("Travel", "Talking to the flight master")
+        return true
+    end
+    -- 3. the flight master at the leg's point
+    local unit = FM.route_npc(player, pos, npc_name)
+    local here = pos_of(player)
+    if not unit then
+        if here and FM.flat(here, pos) > RT.AT_YD then
+            C.walk_to(pos, "Guide route: flight master for " .. dest)
+            state.set_note("Travel", string.format("Guide route: to the flight master (%.0f yd) - fly to %s",
+                FM.flat(here, pos), dest))
+            return true
+        end
+        return give_up("no flight master at the guide's route point")
+    end
+    local d = safe(function() return player:distance_to(unit) end) or 99
+    if d > (movement.NPC_REACH or C.TALK_REACH) then
+        FM.ready = nil
+        local p = safe(function() return unit:get_position() end)
+        if not p then return give_up("the flight master has no position") end
+        approach_master(player, unit, p, d, "flight master", now)
+        state.set_note("Travel", "To the flight master - fly to " .. dest)
+        return true
+    end
+    movement.nav_stop()
+    if now >= C.act_until() then
+        if RT.tries >= RT.TRIES then return give_up("the flight map never opened") end
+        C.set_act_until(now + C.ACT_GAP)
+        if FM.close_then_interact(unit, player, now) then
+            RT.tries = RT.tries + 1
+            trail("travel", "route flight: talking to %s (try %d)", tostring(safe(function() return unit:get_name() end)), RT.tries)
+        end
+    end
+    state.set_note("Travel", "Talking to the flight master - fly to " .. dest)
+    return true
+end
+
+local function fly_goal(player, goal, wps, label)
+    local now = izi.now()
+    -- the title is Zygor's English node name, a HINT: matched with ", ..." stripped
+    local dest = (wps[1] and wps[1].title) or fly_destination(goal)
+    if type(dest) == "string" then dest = (dest:match("^([^,]+)") or dest):gsub("%s+$", "") end
+    -- 1.34.0: the in-game node name at the landing waypoint wins over the title
+    dest = (wps[1] and wps[1].pos and FM.node_name_at(wps[1].pos, dest)) or dest
+    if wps[1] and wps[1].pos and not g_flight then
+        local here = pos_of(player)
+        if here and FM.flat(here, wps[1].pos) <= FM.ARRIVE then
+            trail("act", "at %s - fly goal done", tostring(dest))
+            guide.mark_goal_done(guide.step_num(), goal.index)
+            return true
+        end
+    end
+    -- In the air (or taking off): nothing to do but wait.
+    if TR.in_flight(player) or airborne.any(player) then
+        state.set_note("Quest", "Flying to " .. tostring(dest))
+        return true
+    end
+    if g_fly_fails >= FLY_FAIL_MAX then
+        trail("act", "flight to %s failed %d times - skipping the step", tostring(dest), g_fly_fails)
+        g_fly_fails = 0
+        pcall(function() core.taxi.close() end)
+        guide.mark_goal_done(guide.step_num(), goal.index)
+        return true
+    end
+    -- 1. The flight map is open: pick the destination by name.
+    local idx, n, blocked = taxi_node_for(dest)
+    local talk = FM.talks(tostring(guide.step_num()) .. "|" .. tostring(goal.index))
+    if type(n) == "number" and n > 0 then
+        g_fly_noopt = 0
+        talk.n, talk.looks = 0, 0
+        if idx then
+            return FM.take(player, idx, dest, goal, false, now)      -- 1.34.0: dismount, take, track
+        end
+        -- 2.280.0: why the destination cannot be taken, from its node_type
+        if blocked == "CURRENT" then
+            trail("act", "flight to %s: already at that flight point - step done", tostring(dest))
+        elseif not g_fly_warned then
+            g_fly_warned = true
+            local why = (blocked == "NONE" and "not discovered by this character")
+                or (blocked == "DISTANT" and "on another continent")
+                or "not on this flight master's map"
+            trail("act", "no flight to '%s' from here: %s (can fly to: %s) - skipping the step",
+                tostring(dest), why, table.concat(FM.reachable_names(n), ", "))
+        end
+        pcall(function() core.taxi.close() end)
+        guide.mark_goal_done(guide.step_num(), goal.index)
+        return true
+    end
+    -- 2. A frame is open at the flight master: take its taxi option, or - a
+    --    quest window, a gossip without one - close it and talk again.
+    local gossip_open = safe(function() return core.quests.is_gossip_frame_shown() end) == true
+    if not gossip_open then talk.looks = 0 end
+    if gossip_open then
+        talk.n = 0                                  -- the talk was answered
+        if now >= C.act_until() then
+            C.set_act_until(now + C.ACT_GAP)
+            if taxi_gossip() then
+                talk.looks = 0
+                trail("act", "flight master: taxi option selected")
+            else
+                -- 1.2.196: the options can arrive after the frame
+                talk.looks = talk.looks + 1
+                if talk.looks == 1 and g_fly_noopt == 0 then FM.log_gossip_options("the flight master") end
+                if talk.looks >= FM.GOSSIP_TRIES then
+                    talk.looks = 0
+                    g_fly_noopt = g_fly_noopt + 1
+                    trail("act", "flight master frame has no taxi option - closing it and talking again (%d/%d)",
+                        g_fly_noopt, FLY_NOOPT_MAX)
+                    pcall(function() core.quests.close_gossip() end)
+                    pcall(function() core.quests.close_quest() end)
+                    pcall(npc.close)
+                    if g_fly_noopt >= FLY_NOOPT_MAX then
+                        g_fly_noopt = 0
+                        trail("act", "flight master never offered a flight - skipping the step")
+                        guide.mark_goal_done(guide.step_num(), goal.index)
+                    end
+                end
+            end
+        end
+        state.set_note("Quest", "Guide: " .. label)
+        return true
+    end
+    -- 3. Walk to the flight master and talk (Zygor: the nearest flight master,
+    --    not one at the destination waypoint).
+    local unit = FM.nearest(player, FM.NEAR)
+    if not unit then
+        -- 1.7.27: none in sight - the nearest of Zygor's flight masters (local import)
+        if FM.zygor_walk(player, tostring(guide.step_num()) .. "|" .. tostring(goal.index), "the flight to " .. tostring(dest)) then
+            return true
+        end
+        state.set_note("Quest", "Guide: no flight master in sight for the flight to " .. tostring(dest))
+        return false
+    end
+    local d = safe(function() return player:distance_to(unit) end) or 99
+    if d > (movement.NPC_REACH or C.TALK_REACH) then
+        FM.ready = nil
+        local p = safe(function() return unit:get_position() end)
+        if p then
+            approach_master(player, unit, p, d, label, now)
+            return true
+        end
+        return false
+    end
+    movement.nav_stop()
+    if now >= C.act_until() then
+        C.set_act_until(now + C.ACT_GAP)
+        -- A quest window left over from this NPC blocks its flight map.
+        if not FM.talk_or_give_up(unit, player, now, goal, label) then return true end
+    end
+    state.set_note("Quest", "Guide: talk to the flight master")
+    return true
+end
+
+-- ============================================================================
+-- FLIGHT TRAVEL TO FAR GOALS (2.115.0)
+-- ============================================================================
+-- A guide goal thousands of yards away (the Dun Morogh turn-in from Elwynn)
+-- was walked in a straight line over mountains, fighting everything on the
+-- way. Now, when the goal is more than FAR_TRAVEL yards off and a flight
+-- would clearly shorten the trip:
+--   1. walk to the nearest flight point of the player's faction on this
+--      continent (data/taxi_nodes.lua - positions from TaxiNodes.dbc),
+--   2. talk to the friendly NPCs standing there, nearest first, until one
+--      opens a flight map (directly or through its taxi gossip option),
+--   3. of the flight points ON THAT MAP (only the ones this character knows),
+--      take the one closest to the goal - if it really is closer,
+--   4. fly (tracked by quest.in_flight, which pauses the whole bot), land,
+--      and carry on with the same goal from there.
+-- Anything that does not work out - no flight master found, no known flight
+-- point closer to the goal, three take-offs that never left the ground - is
+-- logged, and the goal is walked as before for TRAVEL_BLOCK seconds.
+local FAR_TRAVEL = 1000        -- yards to the goal before a flight is considered
+local TRAVEL_GAIN = 0.6        -- the flight must leave at most 60% of the trip to walk
+local FM_SEARCH = 30           -- yards around the flight point to look for its master
+local FM_TRIES = 2             -- interacts per NPC before trying the next one
+local TRAVEL_BLOCK = 300       -- seconds a goal is walked after a failed flight plan
+
+local taxi_nodes = nil
+-- g_trip ({ key, start, target, tried, fm_guid, fm_tries }) is declared with g_flight.
+local g_trip_block = {}        -- goal key -> time before which no flight is planned
+local g_map_logged = false
+
+local function catalog()
+    if taxi_nodes == nil then
+        local ok, m = pcall(require, "data/taxi_nodes")
+        taxi_nodes = (ok and type(m) == "table") and m or false
+    end
+    return taxi_nodes or nil
+end
+
+local function faction_key(player)
+    local ok, f = pcall(require, "data/factions")
+    if ok and type(f) == "table" and type(f.of_player) == "function" then
+        local key = f.of_player(player)
+        if type(key) == "string" then return key:lower() end
+    end
+    return nil
+end
+
+local function node_usable(n, map, fkey)
+    if n.map ~= map then return false end
+    -- Not on this game version (WoW Forever: no Outland, no TBC-added
+    -- flight points, 2.124.0).
+    local cat = catalog()
+    if cat and type(cat.in_game) == "function" and not cat.in_game(n) then return false end
+    if fkey == "alliance" then return n.alliance == true end
+    if fkey == "horde" then return n.horde == true end
+    return n.alliance == true or n.horde == true
+end
+
+local function d2(a, b)
+    local dx, dy = a.x - b.x, a.y - b.y
+    return math.sqrt(dx * dx + dy * dy)
+end
+
+-- 0.1.18 (log 2026-12-06 13:50-14:49, one hour): Auberdine's flight map had no known flight point closer to the
+-- Barrens goal; the goal was walked, and 300 s later (TRAVEL_BLOCK, per step|goal key - the next goal of the step at the
+-- same spot was not blocked at all) the planner chose Auberdine again from the catalog, which lists flight points this
+-- character never learned: 1700 yd back to the same flight master, six times. Every flight map shows the whole
+-- network this character knows, so the map's answer holds for that goal area from ANY flight master on the
+-- continent: NO_GAIN remembers it by continent and target position for NO_GAIN.SECS (a flight point learned on
+-- the way is not readable without a flight map open, so the verdict ends with the time).
+local NO_GAIN = { list = {}, RADIUS = 400, SECS = 2700 }
+function NO_GAIN.add(map, target)
+    if type(map) ~= "number" or not target then return end
+    NO_GAIN.list[#NO_GAIN.list + 1] = { map = map, x = target.x, y = target.y, ["until"] = izi.now() + NO_GAIN.SECS }
+end
+function NO_GAIN.covers(map, target)
+    local now, keep, hit = izi.now(), {}, false
+    for i = 1, #NO_GAIN.list do
+        local v = NO_GAIN.list[i]
+        if v["until"] > now then
+            keep[#keep + 1] = v
+            if v.map == map and target and d2(v, target) <= NO_GAIN.RADIUS then hit = true end
+        end
+    end
+    NO_GAIN.list = keep
+    return hit
+end
+function NO_GAIN.clear() NO_GAIN.list = {} end
+TR._no_gain = NO_GAIN                                -- tests
+
+local function trip_fail(key, why, map, target)
+    trail("travel", "no flight: %s - walking the goal instead", why)
+    g_trip_block[key] = izi.now() + TRAVEL_BLOCK
+    if map and target then NO_GAIN.add(map, target) end
+    g_trip = nil
+    pcall(function() core.taxi.close() end)
+    return false
+end
+
+-- 0.1.38 (user 2026-12-08: "find and correct polestar questing logic that has the player navigate to a waypoint
+-- instead of using the flight path/taxi"; log 15:48: in Ironforge, a Wetlands turn-in 1822 yd away in a straight line,
+-- "no flight point shortens the 1822 yd trip ... best landing 1605 yd from goal - walking", then AXIOM's own plan ran
+-- out 1672 yd short): the far-travel test compared STRAIGHT lines. Across mountains (Ironforge -> Loch Modan -> the
+-- Wetlands) the walk is far longer than the line, so a flight that wins on foot lost on paper. When the lines say no,
+-- AXIOM's find_distance (a query, nothing moves; the documented "Walk, or take the flight?" choice) measures the real
+-- walks - to the goal, to the flight master, and from the WALK_LANDINGS known landings nearest the goal to it - and the
+-- flight is taken when walk-to-flight-master + landing walk <= the walk x gain. No AXIOM answer within WALK_WAIT s
+-- (or no route server): the straight-line verdict stands, as before.
+FM.WALK_LANDINGS = 3
+FM.WALK_WAIT = 4
+local W = nil                     -- { key, t0, left, walk, walk_how, to_fm, land = { [i] = { node, yd } }, sent }
+TR._walk = function() return W end
+function TR._walk_reset() W = nil end
+
+local function nav_adapter()
+    local ok, S = pcall(require, "movement/axiom")
+    if not ok or type(S) ~= "table" or type(S.client) ~= "function" or type(S.find_distance) ~= "function" then return nil end
+    local c = S.client()
+    if not c then return nil end
+    return S, c
+end
+
+--- Ask AXIOM for the three kinds of walk once per goal key. true when the questions went out.
+local function measure_walks(key, here, target, start, landings)
+    local S, c = nav_adapter()
+    if not S then return false end
+    local w = { key = key, t0 = izi.now(), left = 0, land = {}, sent = 0 }
+    local function ask(from, to, put)
+        w.left = w.left + 1
+        local sent = S.find_distance(c, from, to, function(yd, how)
+            if W ~= w then return end
+            put(yd, how)
+            w.left = w.left - 1
+        end, { roads = true })
+        if sent then w.sent = w.sent + 1 else w.left = w.left - 1 end
+        return sent
+    end
+    W = w
+    local goal = { x = target.x, y = target.y, z = 0 }                     -- z 0: the server finds the floor (docs)
+    if not ask({ x = here.x, y = here.y, z = here.z or 0 }, goal, function(yd, how) w.walk, w.walk_how = yd, how end) then
+        W = nil
+        return false
+    end
+    ask({ x = here.x, y = here.y, z = here.z or 0 }, { x = start.x, y = start.y, z = start.z or 0 },
+        function(yd) w.to_fm = yd end)
+    for i = 1, #landings do
+        local n = landings[i]
+        w.land[i] = { node = n }
+        ask({ x = n.x, y = n.y, z = n.z or 0 }, goal, function(yd) w.land[i].yd = yd end)
+    end
+    return true
+end
+
+--- The measured verdict: "fly", node, fly_yd, walk_yd / "walk", nil, fly_yd, walk_yd / "wait" / nil (no answer).
+local function walk_verdict(key, gain)
+    local w = W
+    if not w or w.key ~= key then return nil end
+    if w.left > 0 then
+        if izi.now() - w.t0 < FM.WALK_WAIT then return "wait" end
+        return nil
+    end
+    local best, best_yd = nil, nil
+    for i = 1, #w.land do
+        local l = w.land[i]
+        if l.yd and (best_yd == nil or l.yd < best_yd) then best, best_yd = l.node, l.yd end
+    end
+    if not best or not w.to_fm then return nil end
+    local fly = w.to_fm + best_yd
+    if w.walk == nil then
+        if w.walk_how == "none" then return "fly", best, fly, nil end          -- no way on foot at all
+        return nil
+    end
+    if fly <= w.walk * gain then return "fly", best, fly, w.walk end
+    return "walk", best, fly, w.walk
+end
+
+--- The flight point on the OPEN map that lands closest to the target (0.1.38: `prefer`, the measured landing, first).
+local function best_map_node(map, fkey, target, start, prefer)
+    local n = safe(function() return core.taxi.num_nodes() end)
+    if type(n) ~= "number" or n <= 0 then return nil end
+    local cat = catalog()
+    local best_i, best_e, best_d = nil, nil, nil
+    for i = 1, n do
+        local name = safe(function() return core.taxi.node_name(i) end)
+        local list = cat and type(name) == "string" and name ~= "" and name ~= "INVALID" and cat.find(name) or nil
+        -- 2.239.0: only a node this character can fly to now (not CURRENT,
+        -- DISTANT or undiscovered). "" = the client does not say: allowed.
+        local ntype = safe(function() return core.taxi.node_type(i) end)
+        if type(ntype) == "string" and ntype ~= "" and ntype ~= "REACHABLE" then list = nil end
+        if type(list) == "table" then
+            for k = 1, #list do
+                local e = list[k]
+                if node_usable(e, map, fkey) and d2(e, start) > 50 then
+                    local d = d2(e, target)
+                    if prefer and e.name == prefer then return i, e, d end
+                    if best_d == nil or d < best_d then
+                        best_i, best_e, best_d = i, e, d
+                    end
+                end
+            end
+        end
+    end
+    return best_i, best_e, best_d
+end
+
+--- True while a flight trip toward a far goal owns the tick.
+local function far_travel(player, goal, kind, wps, label)
+    if kind == "fly" or #wps == 0 or g_flight then return false end
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    local here = pos_of(player)
+    if not here then return false end
+    -- The goal's nearest waypoint.
+    local target, dist = nil, nil
+    for i = 1, #wps do
+        local p = wps[i].pos
+        if p and type(p.x) == "number" then
+            local d = d2(here, p)
+            if dist == nil or d < dist then target, dist = p, d end
+        end
+    end
+    local key = tostring(guide.step_num()) .. "|" .. tostring(goal.index)
+    local far_yd, gain = FM.far_limits()
+    if not target or dist <= far_yd then
+        if g_trip and g_trip.key == key then g_trip = nil end
+        return false
+    end
+    if (g_trip_block[key] or 0) > izi.now() then return false end
+    -- 0.1.40: Polestar's route (get_route) plans this trip - its flight legs are taken by TR.ps_travel / route_flight;
+    -- no flight of the bot's own on top (one started before the route showed up finishes)
+    if not (g_trip and g_trip.key == key) and FM.ps_on() and type(FM.ps().route_active) == "function"
+        and FM.ps().route_active(player) then
+        return false
+    end
+    local cat = catalog()
+    local fkey = faction_key(player)
+    if not cat then return false end
+    -- CONTINENT (2.117.0). The catalog uses continent ids (0 Eastern Kingdoms,
+    -- 1 Kalimdor, 530 Outland). core.get_map_id() is only documented as "the
+    -- current map"; the 02:18 log refused a 3795 yd trip from Lakeshire with
+    -- "no flight point shortens it", which is what a non-continent id gives.
+    -- Anything else is replaced by the continent of the nearest flight point.
+    local map, raw_map = gamever.continent_of(here)
+    if type(map) ~= "number" then return false end
+    if not g_map_logged then
+        g_map_logged = true
+        trail("travel", "core.get_map_id() = %s -> continent %s", tostring(raw_map), tostring(map))
+    end
+
+    -- Plan once per goal: nearest start point, and is a flight worth it at all?
+    if not g_trip or g_trip.key ~= key then
+        -- 0.1.18: a flight map already said no known flight point lands closer to this goal area
+        if NO_GAIN.covers(map, target) then
+            g_trip_block[key] = izi.now() + TRAVEL_BLOCK
+            trail("travel", "no flight: a flight map showed no known flight point closer to this goal area - walking it")
+            return false
+        end
+        local start, sd, near_goal = nil, nil, nil
+        local landings = {}
+        for i = 1, #cat.nodes do
+            local n = cat.nodes[i]
+            if node_usable(n, map, fkey) then
+                local d = d2(here, n)
+                if sd == nil or d < sd then start, sd = n, d end
+                -- 0.1.23: a landing this character is known NOT to have is no landing
+                local g = d2(n, target)
+                if FM.may_land(player, n) then
+                    if near_goal == nil or g < near_goal then near_goal = g end
+                    landings[#landings + 1] = { n = n, g = g }
+                end
+            end
+        end
+        local prefer, land_max = nil, nil
+        if start and near_goal ~= nil and sd + near_goal > dist * gain then
+            -- 0.1.38: the straight lines say no - measure the real walks (AXIOM find_distance) before walking
+            local verdict, node, fly_yd, walk_yd = walk_verdict(key, gain)
+            if verdict == nil and not (W and W.key == key) then
+                table.sort(landings, function(a, b) return a.g < b.g end)
+                local pick = {}
+                for i = 1, math.min(FM.WALK_LANDINGS, #landings) do
+                    if d2(landings[i].n, start) > 50 then pick[#pick + 1] = landings[i].n end
+                end
+                if #pick > 0 and measure_walks(key, here, target, start, pick) then
+                    trail("travel", "goal %.0f yd away in a straight line - measuring the walk against a flight from %s"
+                        .. " (%d landing(s))", dist, start.name, #pick)
+                    verdict = "wait"
+                end
+            end
+            if verdict == "wait" then
+                state.set_note("Travel", "Measuring the walk against a flight")
+                return true
+            end
+            if verdict == "fly" then
+                prefer = node.name
+                land_max = d2(node, target) + 50
+                trail("travel", "the walk is %s, a flight %.0f yd on foot (%.0f to %s, landing at %s) - flying",
+                    walk_yd and string.format("%.0f yd", walk_yd) or "impossible (no way on foot)", fly_yd, W and W.to_fm or -1, start.name, node.name)
+            elseif verdict == "walk" then
+                return trip_fail(key, string.format("walked %.0f yd vs %.0f yd with a flight from %s (landing %s)",
+                    walk_yd, fly_yd, start.name, node and node.name or "?"))
+            end
+        end
+        if not start or near_goal == nil or (prefer == nil and sd + near_goal > dist * gain) then
+            return trip_fail(key, string.format(
+                "no flight point shortens the %.0f yd trip (continent %s, %s, nearest %s %.0f yd, best landing %.0f yd from goal)",
+                dist, tostring(map), tostring(fkey), start and start.name or "none", sd or -1, near_goal or -1))
+        end
+        g_trip = { key = key, start = start, target = { x = target.x, y = target.y, z = target.z },
+            tried = {}, fm_guid = nil, fm_tries = 0, fm_name = nil, gossip_misses = 0, prefer = prefer, land_max = land_max }
+        g_fly_fails = 0
+        trail("travel", "goal %.0f yd away - flying: walk to %s (%.0f yd)", dist, start.name, sd)
+    end
+    local trip = g_trip
+    if g_fly_fails >= FLY_FAIL_MAX then
+        g_fly_fails = 0
+        return trip_fail(key, "the flight did not take off")
+    end
+    local now = izi.now()
+
+    -- 3. Flight map open: take the known flight point closest to the goal.
+    local n_nodes = safe(function() return core.taxi.num_nodes() end)
+    if type(n_nodes) == "number" and n_nodes > 0 then
+        local idx, e, gd = best_map_node(map, fkey, trip.target, trip.start, trip.prefer)
+        if not idx or gd > (trip.land_max or dist * gain) then
+            return trip_fail(key, "no known flight point is closer to the goal", map, trip.target)
+        end
+        trail("travel", "flying to %s (lands %.0f yd from the goal, was %.0f)", e.name, gd, dist)
+        return FM.take(player, idx, e.name, goal, true, now)          -- 1.34.0
+    end
+
+    -- 2b. A gossip window: its taxi option, else this NPC is not the one.
+    if safe(function() return core.quests.is_gossip_frame_shown() end) == true then
+        if now >= C.act_until() then
+            C.set_act_until(now + C.ACT_GAP)
+            if taxi_gossip() then
+                trip.gossip_misses = 0
+            else
+                -- 2.239.0: the options can arrive after the frame; give the
+                -- window FM_GOSSIP_TRIES looks, and log what it offered.
+                trip.gossip_misses = (trip.gossip_misses or 0) + 1
+                if trip.gossip_misses == 1 then FM.log_gossip_options(trip.fm_name or "the NPC") end
+                if trip.gossip_misses >= FM.GOSSIP_TRIES then
+                    if trip.fm_guid then trip.tried[trip.fm_guid] = true end
+                    trip.fm_guid, trip.fm_tries, trip.gossip_misses = nil, 0, 0
+                    pcall(function() core.quests.close_gossip() end)
+                end
+            end
+        end
+        state.set_note("Travel", "Talking to the flight master")
+        return true
+    end
+
+    -- 1. Walk to the flight point.
+    local sp = trip.start
+    local to_start = d2(here, sp)
+    if to_start > FM_SEARCH * 0.5 and not trip.fm_guid then
+        C.walk_to({ x = sp.x, y = sp.y, z = sp.z }, "flight master at " .. sp.name)
+        state.set_note("Travel", string.format("To %s flight master  %.0fy", sp.name, to_start))
+        return true
+    end
+
+    -- 2. Find its flight master: friendly NPCs near the flight point, nearest first.
+    local unit = nil
+    if trip.fm_guid then
+        local list = targeting.visible_objects() or {}
+        for i = 1, #list do
+            local u = list[i]
+            if u and safe(function() return u:is_valid() end) == true
+                and FM.guid_text(u) == trip.fm_guid then
+                unit = u
+                break
+            end
+        end
+        if not unit then trip.fm_guid = nil end
+    end
+    if not unit then
+        -- 2.239.0: the NPC flagged FLIGHTMASTER first (guards and vendors
+        -- stand at flight points too), then the nearest friendly NPC.
+        local best_d, best_fm = nil, false
+        local any_fm = false
+        local list = targeting.visible_objects() or {}
+        for i = 1, #list do
+            local u = list[i]
+            if u and safe(function() return u:is_valid() end) == true
+                and safe(function() return u:is_player() end) ~= true
+                and safe(function() return u:is_dead() end) ~= true
+                and safe(function() return player:can_attack(u) end) ~= true then
+                local g = FM.guid_text(u)
+                local p = safe(function() return u:get_position() end)
+                if p and d2(p, sp) <= FM_SEARCH and FM.is_flight_master(u) then any_fm = true end
+                if g ~= nil and not trip.tried[g] and p and d2(p, sp) <= FM_SEARCH then
+                    local d = d2(here, p)
+                    local fm = FM.is_flight_master(u)
+                    if best_d == nil or (fm and not best_fm) or (fm == best_fm and d < best_d) then
+                        unit, best_d, best_fm = u, d, fm
+                    end
+                end
+            end
+        end
+        -- 3.0.6: other NPCs are tried only where NO NPC is flagged flight
+        -- master - the 10:32 log asked a boar, a guard and five players' pets
+        if unit and not best_fm and any_fm then unit = nil end
+        if not unit then
+            return trip_fail(key, "no flight master found at " .. sp.name)
+        end
+        trip.fm_guid = FM.guid_text(unit)
+        trip.fm_name = safe(function() return unit:get_name() end)
+        trip.fm_tries, trip.gossip_misses = 0, 0
+        trail("travel", "flight master candidate %s%s", tostring(trip.fm_name),
+            best_fm and " (flight master flag)" or "")
+    end
+    local ud = safe(function() return player:distance_to(unit) end) or 99
+    if ud > (movement.NPC_REACH or C.TALK_REACH) then
+        FM.ready = nil
+        local p = safe(function() return unit:get_position() end)
+        if p then approach_master(player, unit, p, ud, "flight master", now) end
+        state.set_note("Travel", "To the flight master")
+        return true
+    end
+    movement.nav_stop()
+    if now >= C.act_until() then
+        if trip.fm_tries >= FM_TRIES then
+            if trip.fm_guid then trip.tried[trip.fm_guid] = true end   -- audit 1.19.0: a nil guid key threw
+            trip.fm_guid, trip.fm_tries = nil, 0
+            return true
+        end
+        C.set_act_until(now + C.ACT_GAP)
+        if FM.close_then_interact(unit, player, now) then
+            trip.fm_tries = trip.fm_tries + 1
+            trail("travel", "talking to %s (try %d)", tostring(safe(function() return unit:get_name() end)), trip.fm_tries)
+        end
+    end
+    state.set_note("Travel", "Talking to the flight master")
+    return true
+end
+
+-- ZYGOR fpath / ferry (user, 2026-10-17): discover a flight path / ferry -
+-- Zygor completes it from its own taxi database once the node is known, so
+-- the bot talks to the flight master there (at the goal's waypoint when the
+-- line has one, else by the player) and opens its map, then closes it.
+FM.DISCOVER_NEAR = 60
+FM.disc = { key = nil, opened = nil }
+function TR.fpath_goal(player, goal, wps, label)
+    local now = izi.now()
+    local key = tostring(guide.step_num()) .. "|" .. tostring(goal.index)
+    if FM.disc.key ~= key then FM.disc.key, FM.disc.opened, FM.disc.misses = key, nil, 0 end
+    local n = safe(function() return core.taxi.num_nodes() end)
+    if type(n) == "number" and n > 0 then
+        FM.disc.opened = FM.disc.opened or now
+        if now - FM.disc.opened >= 1.5 then
+            pcall(function() core.taxi.close() end)
+            trail("act", "flight path discovered (taxi map opened) - %s", tostring(label))
+            guide.mark_goal_done(guide.step_num(), goal.index)
+        end
+        state.set_note("Quest", "Guide: discovering the flight path")
+        return true
+    end
+    local center = wps[1] and wps[1].pos or nil
+    local unit = FM.nearest(player, FM.DISCOVER_NEAR, center)
+    if not unit then
+        -- 1.7.27: a discover line with no waypoint - the nearest Zygor flight master
+        if not center and FM.zygor_walk(player, key, "discovering the flight path") then return true end
+        return false                                   -- walk the goal's route first
+    end
+    local gossip_open = safe(function() return core.quests.is_gossip_frame_shown() end) == true
+    if gossip_open then
+        FM.talks(key).n = 0                         -- the talk was answered
+        if now >= C.act_until() then
+            C.set_act_until(now + C.ACT_GAP)
+            if not taxi_gossip() then
+                FM.log_gossip_options("the flight master")
+                -- audit 2026-10-17: no taxi option N times - talking to the flight
+                -- master already discovers the path; close and take the next goal
+                FM.disc.misses = (FM.disc.misses or 0) + 1
+                if FM.disc.misses >= 4 then
+                    FM.disc.misses = 0
+                    pcall(function() core.quests.close_gossip() end)
+                    trail("act", "flight path step: no taxi option after 4 tries - %s marked done", tostring(label))
+                    guide.mark_goal_done(guide.step_num(), goal.index)
+                end
+            end
+        end
+        state.set_note("Quest", "Guide: " .. tostring(label))
+        return true
+    end
+    local d = safe(function() return player:distance_to(unit) end) or 99
+    if d > (movement.NPC_REACH or C.TALK_REACH) then
+        FM.ready = nil
+        local p = safe(function() return unit:get_position() end)
+        if p then approach_master(player, unit, p, d, label, now) return true end
+        return false
+    end
+    movement.nav_stop()
+    if now >= C.act_until() then
+        C.set_act_until(now + C.ACT_GAP)
+        if not FM.talk_or_give_up(unit, player, now, goal, label) then return true end
+    end
+    state.set_note("Quest", "Guide: talk to the flight master - " .. tostring(label))
+    return true
+end
+
+--- A new goal: the flight-master bookkeeping of the last one is dropped.
+-- 1.2.52 (user 2026-11-19, Zygor's pointer arrow showed the Hearthstone icon): Zygor's
+-- travel router (LibRover, data_common.lua "Hearth to {name}") put a Hearthstone leg on its
+-- arrow and the bot walked 1270 yd instead. The leg is used: item 6948 out of combat, once
+-- the walk stands still. Not carried / on cooldown / the cast did not take = walk (never a
+-- wait), and a failed use blocks the leg for HEARTH_BLOCK_S.
+local HEARTH_ID, HEARTH_GAP, HEARTH_BLOCK_S = 6948, 15, 600
+local g_hearth = { used_t = -1e9, tries = 0, block_until = 0, map = nil }
+
+function TR.hearth_leg_title(title)
+    if type(title) ~= "string" then return false end
+    local t = clean_text(title):lower()
+    if t:find("garrison", 1, true) or t:find("dalaran", 1, true) then return false end
+    return t:find("hearth to", 1, true) ~= nil or t:find("hearthstone", 1, true) ~= nil
+end
+
+--- True while the Hearthstone use owns the tick; false = not a hearth leg / cannot / given up.
+function TR.route_hearth(player, goal, kind, label)
+    if kind == "hearth" or kind == "confirm" then return false end
+    local title = guide.route_title()
+    if not TR.hearth_leg_title(title) then
+        g_hearth.tries = 0
+        return false
+    end
+    local now = izi.now()
+    if now < g_hearth.block_until then return false end
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    if safe(function() return player:is_dead() end) == true then return false end
+    if safe(function() return player:is_casting_spell() end) == true then
+        state.set_note("Travel", "Casting the Hearthstone (the guide's route)")
+        return true
+    end
+    local okb, bags = pcall(require, "bags")
+    if not okb or type(bags) ~= "table" or bags.count(HEARTH_ID) <= 0 then return false end
+    local cd = safe(function() return player:get_item_cooldown(HEARTH_ID) end)
+    local hearth = require("bindhearth")
+    local recall = hearth.recall_spell(player, cd)
+    if type(cd) == "number" and cd > 0 and not recall then return false end
+    if g_hearth.tries >= 3 then
+        g_hearth.tries, g_hearth.block_until = 0, now + HEARTH_BLOCK_S
+        trail("travel", "the guide's route hearth: the Hearthstone did not take 3 times - walking for %d s", HEARTH_BLOCK_S)
+        return false
+    end
+    movement.nav_stop()
+    if movement.is_moving() then
+        state.set_note("Travel", "Stopping to use the Hearthstone (the guide's route)")
+        return true
+    end
+    if now - g_hearth.used_t >= HEARTH_GAP then
+        g_hearth.used_t = now
+        g_hearth.tries = g_hearth.tries + 1
+        local used
+        if recall then used = hearth.cast_recall(player, recall) else used = bags.use_id(HEARTH_ID) end
+        if used then
+            trail("travel", "the guide's route: '%s' - %s used (%s)", (clean_text(title):gsub("[\r\n]+", " / ")),
+                recall and "Astral Recall" or "Hearthstone", tostring(label))
+        end
+    end
+    state.set_note("Travel", (recall and "Astral Recall" or "Hearthstone") .. " - the guide's route")
+    return true
+end
+
+-- ----------------------------------------------------------------------------
+-- 0.1.23 (user 2026-12-06): Polestar's route legs, known / nearby flight paths, mage teleports
+-- (quest/ps_travel.lua; this file sits near Lua's local limit, so the pieces live on FM)
+-- ----------------------------------------------------------------------------
+FM.ALWAYS_FAR, FM.ALWAYS_GAIN = 500, 0.85
+FM.pt = nil
+function FM.ps()
+    if FM.pt == nil then
+        local ok, m = pcall(require, "quest/ps_travel")
+        FM.pt = (ok and type(m) == "table") and m or false
+        if FM.pt then
+            local ctx = { FM = FM, taxi_gossip = taxi_gossip, state = state, movement = movement, in_flight = TR.in_flight }
+            for k, v in pairs(C) do ctx[k] = v end
+            FM.pt.init(ctx)
+        end
+    end
+    return FM.pt or nil
+end
+function FM.ps_on() return FM.ps() ~= nil end
+--- "Always Use Flight Paths" on: goals over 500 yd, a flight that leaves at most 85% of the walk.
+function FM.far_limits()
+    local pt = FM.ps()
+    if pt and pt.setting("always_fly", true) then return FM.ALWAYS_FAR, FM.ALWAYS_GAIN end
+    return FAR_TRAVEL, TRAVEL_GAIN
+end
+function FM.may_land(player, n)
+    local pt = FM.ps()
+    if not pt then return true end
+    local ok, v = pcall(pt.may_have, player, n)
+    return not ok or v ~= false
+end
+--- True while a Polestar travel leg (teleport, walk to its flight master) or a nearby flight path owns the tick.
+function TR.ps_travel(player, goal, kind, wps, label)
+    local pt = FM.ps()
+    if not pt then return false end
+    return pt.tick(player, goal, kind, wps, label) == true
+end
+
+--- 0.1.59: true while a Mage's city teleport to a goal on another continent owns the tick (before the port flight).
+function TR.ps_continent(player, goal, kind, label, dest)
+    local pt = FM.ps()
+    if not pt or type(pt.continent_tick) ~= "function" then return false end
+    return pt.continent_tick(player, goal, kind, label, dest) == true
+end
+
+function TR.reset_goal()
+    FM.ready, FM.approach = nil, nil
+    FM.talk.key = nil
+    g_fly_warned, g_fly_noopt, g_fly_fails = false, 0, 0
+end
+
+-- 0.1.31 (user 2026-12-07: "fix player not using flight paths"; log 04:11-04:19, Polestar Questing 0.1.30): a goal on the
+-- other continent (Thousand Needles from Stormwind) went straight to AXIOM's travel_to, which has no flight-taxi booking
+-- (AxiomAPI: "travel_to is not a flight-path API") - it rode the tram to Ironforge and WALKED toward the Menethil ship,
+-- through Dun Morogh, never asking for a flight. Now the bot first flies to the ship's departure flight point with the
+-- ordinary far-travel trip (walk to the flight master, best known landing) and hands the trip to travel_to only within
+-- the far-travel distance of that port; the landing continent is flown as any same-continent goal.
+-- PORTS: the ship / zeppelin routes between Eastern Kingdoms (0) and Kalimdor (1), by the flight point at each end
+-- (names as in data/taxi_nodes.lua). The route chosen: both ends usable by the faction, the least walk on the far side
+-- (arrival port -> goal), the departure distance counting a quarter (it is flown).
+TR.PORTS = {
+    { "Menethil Harbor, Wetlands", "Theramore, Dustwallow Marsh" },
+    { "Menethil Harbor, Wetlands", "Auberdine, Darkshore" },
+    { "Stormwind, Elwynn", "Auberdine, Darkshore" },
+    { "Booty Bay, Stranglethorn", "Ratchet, The Barrens" },
+    { "Undercity, Tirisfal", "Orgrimmar, Durotar" },
+    { "Grom'gol, Stranglethorn", "Orgrimmar, Durotar" },
+}
+TR.port_said = nil
+--- The node of catalog name `name` on continent `map` usable by faction `fkey`, or nil.
+function TR.port_node(name, map, fkey)
+    local cat = catalog()
+    if not cat or type(cat.nodes) ~= "table" then return nil end
+    for i = 1, #cat.nodes do
+        local n = cat.nodes[i]
+        if n.name == name and node_usable(n, map, fkey) then return n end
+    end
+    return nil
+end
+--- The departure and arrival flight points for a trip from `here` (continent hc) to `dest` (continent dc), or nil.
+function TR.pick_port(here, hc, dest, dc, fkey)
+    local best, best_s, best_arr = nil, nil, nil
+    for i = 1, #TR.PORTS do
+        local r = TR.PORTS[i]
+        for side = 1, 2 do
+            local dep = TR.port_node(r[side], hc, fkey)
+            local arr = TR.port_node(r[3 - side], dc, fkey)
+            if dep and arr then
+                local sc = d2(here, dep) * 0.25 + d2(arr, dest)
+                if best_s == nil or sc < best_s then best, best_s, best_arr = dep, sc, arr end
+            end
+        end
+    end
+    return best, best_arr
+end
+--- True while a flight toward the departure port of a cross-continent goal owns the tick. `dest` is
+--- guide.travel_destination(goal): { x, y, z, map_id = continent }.
+function TR.port_flight(player, goal, kind, label, dest)
+    if type(dest) ~= "table" or type(dest.map_id) ~= "number" or not dest.x or not dest.y then return false end
+    if kind == "fly" or kind == "hearth" or kind == "confirm" or kind == "fpath" or g_flight then return false end
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    local here = pos_of(player)
+    if not here then return false end
+    local hc = gamever.continent_of(here)
+    if type(hc) ~= "number" or hc == dest.map_id then return false end
+    local fkey = faction_key(player)
+    local dep, arr = TR.pick_port(here, hc, dest, dest.map_id, fkey)
+    if not dep then return false end
+    local key = tostring(guide.step_num()) .. "|" .. tostring(goal and goal.index) .. "|" .. dep.name
+    if TR.port_said ~= key then
+        TR.port_said = key
+        trail("travel", "goal on another continent: the ship from %s (%.0f yd) to %s - flying to the port first",
+            dep.name, d2(here, dep), arr.name)
+    end
+    return far_travel(player, goal, kind, { { pos = { x = dep.x, y = dep.y, z = dep.z } } }, label) == true
+end
+
+TR.fly_goal = fly_goal
+TR._FM = FM                                   -- the tests
+TR.far_travel = far_travel
+
+return TR

@@ -1,1 +1,2783 @@
-return(function(...)local cO={"qTS+HHpIudQ4yc/==","q8QxCk/==","qK2sJ6F00JkWI","5a]u($R70<sASIH4\\=";"56F/TW;]J)","q0DdgUY1+rtEGz4cXpT==","5\';8W";"q21gq98==";"qe8==","51O6r**R`F\\";"qGUGe";"qgyt0";"5;399Be4J\\u<*^;b","qPzvH","5EWCU","qCCD86SBPJsg0p8==";"5m^Ru*?UTKN6#(CkKp2F,";"qN/hISu/twm6HE8==","qH/jlJl==";"qyGEe";"5;/uS$l)lkeS*?d5L\'","5+*L*C","5sd:@iiR9Ng-c";"qbhQ0g/85qNnyc1+xtaA6Q/==","5kn_4+","5MTl=";"qLVOjKW3=","59!3*Q>^";"qSBOq";"5fBqOMGX","qOiaAjDX=";"5<T2Or>WJ$Yi*Uo,%3[<","5?]=\\D\'<J5IFhP.#";"5\\)IlfR@-\"m?)@Vu";"5Y!e3*:69","5Fki,A","q5mU2ou9Jlnh2eVX4URl9il==","qCzYsV3momm1Q0ZXBO6W0OFMF1Xl=","qKyZar8==";"5m?U!";"5Ank3T]W4kF\'YC-e","5_5qd/-K","51c2+C>bE;/";"5WRkZ=";"qFxlz6FbpZsTdUEs00/==";"5X\\:8ac=1I","5)T9EskuCaJ[d;qer)KYA4pu";"qaaTkXKj4ul==","5>;2!p_GWd","qLHBeCe8HsQ1=","qkp299u01A0cSzl==";"5\\$^.\"TN","52qa#1Gl","5[^@?W/?lQNBfgl6","5E\"VCpID!";"qPLr9ULFo";"q66ruZoaU","5CoAmrAK*)";"5o(jl","qC2Qi2z3=","5S@";"5A$1iX&bO+b@`";"5Nh(;dt0jP","5A4m(_","qo8==","qTqaSUzK1eT==","5#nLR_?\'\'l=JIq(H","5\\.hSbZF\\","5LN-Z","5k?#jH?X(";"5]5k`","q3QHdvFF=","51X2k\\";"q4eqt9SAwY026TX6n2T==";"qAaDXczL17j5ne8lgN/==";"5VXpi","q9ENDcv+XIjyq","5YZ?)&","5=2HG<FUa";"5bZVdFT7!ZPmoHC\\","qpnOi","5ltHBm","5iJ(mN3IsCMp5O2","5go2g5";"51[B^VY_l-";"5MC]dpjUQ","qYNKR";"5ePj>U4U","qZZTsZ8PzjyegR/==";"5#=";"qKvyFI/8=";"506#Hr";"5*.ID6WTkPaVQh)r`Qn2";"5M-HSJ78.F\'I=)G?","qk23/nbXHhbTR";"qSytB2vFgwJi=","qo083hWF5";"qFMWHffF=";"5\"#Jr6*YW/I(,@D=IRR;\'","qr1yW8dTVAhi=";"qWT==";"5l*JmZM5gi:?-H7JT@","5V01-","5-jPGU96<%";"50<Nn2@u6V`O0aqIn>$N&","qIIA8iiGXJQ579IcXRlsd","qUiJr";"qUReUO3GxnZjDwgNcT/==";"q5vuN5mm=";"qF/==";"qlPG3","5W8*EL4@=q#QWB\'OefW`\'L6,%(@PVR+I4-Z-%KlZ0b`\"&Lq/4X8B:!","5)H_gL#ec";"5lV)","qGFGL6IYJ","5,jl<";"5[Q@^","55.^qp1+$b;";"5_+^;BY@P.h>)";"5Dp5","5g:l10j^W","5Noqr,CfVXs[KM)H","5[0cV9CD,.$e>j","5uf2?0a`8Wt","5WtHI\'bEMc","5=X.t77d8P+.n.nd7G";"5b^((\"=m\\","5Y5P8Gcn`gu)\"ERO8hY+","q3X3GyJm=","5:u0-O77E=D\'8!\\\'lKkit";"5Ii$!mTD,\"-","5Fa4<","quLOS4HIn2OtbAvaF";"5.MMQfGX";"qRBbBrwQ8BPl=";"qW61p+F45M1l=";"5DY!TJ\"\\_rtrf>J","qGlbNw4ah","qmEsPV38=";"qwnQ/MuqN","5CG*^l<308*Bf4";"5A&GD";"qAT+3wh8/Vu5yS9IVMQb/E9LL","5c_G^1Vb";"57FU","5Hdfj_9[^g.gDf$","57L-5@","q92uJBo6cC/==","5K*,*A#*";"qMvq7Wc8=","5B\\t^`hBrV)$M8";"5/JE;pDl","qT+VC0F4vhl==","5bJi<h9a%Y=BbOPi","q68w3+8==","qeb8=";"5@:B>5Rp*","512DSn";"563dk=","qb+tCkWuXJ8vdLl4m3CmJsjrHzciF","5t3Yt_fD&F","qFBzw/VUAKYpKbzvKAl==";"5(kGi";"qOySDbRnTrIBv80hHazRRh/XQ1HlOg6MnxCR3S3qI6DLAfnX6mggKBTJ1","qlz2qgmoZp7dD","q4vshO/==","5D>^3C,X\"8jk=V&``EU]Ylr5";"qR5a/";"qg1eJnzJK","5NAdUU)o#iEp+fmYGjqM>gh","5W#J/P\\CD3oC)";"qadH=";"5T5Ta4o^","5IdLaAiRfG","qnS0zGcbljw3SV8==","quiIr","5\'_Lrho\'","5+t?5MA:c(.=9Z_@.7mW";"qYx2U/hSZ3YILo8==";"qIJptEePLBN3fnu8G","qWdnAM8IPHV7o";"qwiDs0s7Y7l==","5I@";"5gTZgcDC%T:aR\"><T,7kTqlIF,JF","q1LV6ZxH=","qC8==","52KEdCCZ*:<bX!","qOydBhs7z5GE+TZK53Al=","5iJ(8[a1N!";"5gC";"5Za";"5;s","5a?74Z333";"q4yDDBeFbqkW6FRT=";"5%>","qnAbjfxVy","5EM+ML";"qABM2+97+2m3eIeXYv8==","qNGIA";"q7RNun01=";"qKB1RY+wi3Dm=","5S&h";"5scK1s,WRX","5T=\'5PG#3jrs>WTD";"qClpWfA7wSJ5=";"5F?=)QqR8W^l0011","5@.<9?C:Pc[?L7";"qhC2dYi6tnl==","qJ2fPqcFKv18=","qwCKaGC5LiEvi5T==";"5FoPu_lHA.I..&rlO3=?","qqcuBoVY+","qS8wYremI6QhaM/==";"5h^\\=N%;_bp";"5iBO.+[8%EdK\'>";"qx7Z6Ym5/EZb=","qgA+N";"qnM/5aJ+ScotwwTxB","5QGN[T@eIg[3#Hp";"5Acu#)Z!EE>lc","qyuhE","5bq","5C/\\h";"qi+kXXeahBuFbwVTumlEhr/fGBB/=";"qOr2PzKxqaxIOaqA/","5tJQ$a\\t-)Lc(epHJh","qnvrKmYvd";"qe1Vsqd5=";"q2ffwrks=";"5COWe";"qxOb=";"qXbne5tFqXMB4v8==";"quGYu","qGpYCZl==";"q+TRLtC4VhoEII2bH";"5WH2GXTWqj9\'8+";"q94N5/9b+G5exQ2rZ5GRDWVsM";"5D]8Tkt:TcW";"5%(GH\"";"qrup7wkSa";"qIU2WPl==","q4pKm2I0B+rQv/gATuOOD";"qFzP+";"5ca>F","5lmPlaJj*KsGNCC\'C)e","5a!B\'";"q8iDwjuJtOrLbC/==","5(\"R%m6HS_Zjdb#","58m#V$,24Z,I$G+S","5HS6LhWA]p:%79BL";"5L:$\\Q:s","qSv/m","qpqlyToqSWXCxgXoAbYs=";"5\";J\\","qhNzM2+jBRlF=";"qOHWP";"5u?%3","5:@1r]:Y\\Fpb\"","5^PQ%Q%o";"qZDewLjwGkruZ","5;L";"qTGri1PSG7Pjxp/==","qxGd0Op9hmOF=","qi/5cQxCYM/==","qIX6/7Hnn","qjH47","qMtOZ","5LBeG","qhl==";"q3itw","q25aN4XJi";"qfyQgoECCZCX=";"5HfI!fT$Q";"5/]Ye+D+]","q21+vMdKwj8==","qCYrtxE4y/qGE4LC8";"53>Ec/,%h","5rXY-a5*^Vr8k9;";"5>)";"qoxkvJhgPi/==";"5,03Ol%o";"quMRQ","5+CC@`PUD";"q46mIgSsl","qO0akdAFEJnJSKXd2u8==","qeo3kmGAgF/==";"q+8V8yDld97VD9B42ygiG","qY31ZuLqWDCIExjF=","5PR@-(Sp^k/7DGC^R7WE";"qtb1i/ja=","qj8==";"qO/UDQkSf","57MR[\\P<D.^@fVQ6","5+/&2\'SN";"5$\"bJOC37";"qgM+Jx11RLT==","qaooDhISW";"5Gk\\0GH-@L";"5qlR#h(%<","5[r","5@)<j54^A<!6`q<8HK","5nXBeEnWoKg]t\\[6De2";"q0byb1covK8l6mUl=","5SN\'2o@6W_T";"5N?>cs=oa3o]j1t";"5VGRF","52/Q10LA","5ma5LnR$<sQ0J9#&","5_JNq6hTN3Ahe<K#$B&=58ld0<)*I8+,rW-nmT.EfDi\"","5SF;0J=TQPe";"5fA!<J>s7.C","qG+J10l==";"54S*?RcK","5jHUk_SZGo9uf)[T","q+esqaJxg6rUtuYs77gwBgC1=";"5@s+LoE)#Fd?2";"qYHfDuDoX","qezsrqJqDLQ+R+eb=";"58nto?46G@TqQ3]gX,r";"5J_+S4m_","5\'mP/!9s","qKqS+Ho/1";"5\\U&/;9qaE*","5(O","qLow21X8=";"qTYAs";"qTOHyF9j/q2B/Bwm1";"5-XT[C-K";"532";"qwyR6";"q1+zWvqSeOuX=";"5Xc";"5ufIg@jN\'K2","qPpCUHK5FiCgVdmnQ","5#_$\\jS/&p";"q9NR09yMTEba=";"5%%/A2UUJ6nf5d";"qIPQGf8==","5UQ;3sh^","5T.n:","qTpUciDADAqv3rBZgoLuW4pQw";"qAvgsuh4Z6T==";"5_r";"qPAN5yBfVYEJPgM7mmas=";"5<$\'JM/13pn;+C","5]80\'71b:OF","qi4FhAiLp68==","q8WAz6ktKtvbWa/==";"qUEvjiXww3ZfMCm6mN/n9IXjJwfXvD9o9+VniVtAvlT==","qkM/R7rbe","qOzX45oKOP/dsvEa1aBvM";"qdAuIHipUrp6+sgpQ","q41nJXz09O8==";"q5chXnsJxHrleg3D/EVRn";"54^Zk^";"5Q2U\\9NUW?OC;q[=.*3","q1/Jm0Z/ujUmE6SObwT==","5uNu,","5i&;1Y?-R","q6weh9GfykeP5/Hw=","5?;c1lMK;;h";"5OTm;/iUK5S";"qfh8n9KdvB8==";"5VFIBklc";"5+\\Z>[UC?;eb#1\\5","5*+:YT^m&","5V#L3\'hUpYf=\"","qz4SYWYKnsw/=","53r]]U";"5BsGV-3*!";"50&9AP3=1f.%Bd\'sTD[";"qPT==","qnXlwKQF3ela=";"5M,\"/";"5TJVY_","qUdYC","5YhlEL\\.M<iAaL4Q";"qhTWv";"qRWBEV8==";"5/*","5F`","5@&qG","5M[ue","qjD1Kql==","qh27ygQlx/3Nq7Vm=","53gAlU*CFQp-V+VY2`K(";"qd1l=";"qKfqgF0FP";"qWEs+JIT=";"5\"76oWu_";"5Bc_K#hJd";"5uam%?k]:E)";"qMDZ8CXNY5cDAtN5xQX29R1DNdLQH","qnOp/","5@^AX\'\\0#+","5Wj\\l\"o)";"qCVDK+l==","5tUCH36A.0@s<\\dQa`","qWzWIMuELD+w=";"5Hj(b";"qGwxq","qLGhriWi=","qah1JDTiKO9MxvjuREl==","5L5I0OmQRX#AK";"5>\'";"5=;2\'rfi","q1js+";"5RGePfTc:A";"qLT5N4D5=","56%Q3T0`o5)K@91s","5gV.]jj2l","q3O/7";"qwhLFLkey","qWkT9+y/=";"qC+v4oKs=";"qMQhP4T==","5T38c1bq","5KS`FqVr$KU","qaWceEo6IlCw424Hn","qMayBApc8V8==";"qeBSq8RwA";"qgYt7ucROxxw=";"5`72SXY%\'UuqY!JYbq","qnLPAJCiKWl==","qNv3QsivpsYH1","54T\\D/0/Nae","qIszSepuG";"q4xQTy+jH","5-3\"?5HH","5#[G7p#*";"5^bRi9[r","50.hCh<N","5*UG1]ke#.JbO8\\NHK";"5k!p0","5(\\C!m<=N";"53IM";"51cZP;","qme1=";"56A$h/nP9","qB6aeG3ldWq0ejUzk","5BA\"RM=hr(7","5b9.o\"E5MhU(<=Lso!A","5?IB-Igh";"q4kiTgoHGi8==","5oarIOC!gHGNAu%2";"5Y_(=$Y4b";"56InB";"582fsmD>+7#cW";"qfXgTyWlP1XNipa9xj2MpEJdE2aT=","5GX","5paQVD\'0]nDm%A\"u","qQvpHdEe9BV/=";"588^I?";"5,;%cuG^_DG";"qfBky0dTPkUMuSl==","5)i^J:M+8.","5^;qI","qLFQhJxo1U/qM";"5*RF>3Ck;u.MC";"qX+MqCOa=","qXYcM","qtSiSW8a=","qhWDm";"5+p!YP4(j_cJF";"qDm/=";"5:?t\"p+:KjP$1:f";"5Pt\"1fPChq","5=o*hTLA";"qdJBHeQ/5NDY+ShPiB0ED","5MY<n.a*+F";"qV23=";"q/Q01LuAh+XEZ0ZF=";"5aF?\'C_r";"qMOIPPsxngdUgRuzCIBfT";"qiF0F6B2tdgQQYidG","qni7/";"qpOm37oWoseH=","5gX\"Cq","5St/G1mmLnWVuJYIs)";"5]gdA*`c2>D4qH)u*_\"";"5f:*g<\\E";"q2agLQlW2Qh2mll==";"5J0^XTt(q$MiL><;Nq3";"5i]ncu7sVGje6N)?.MHI","qAG3Dr/IXJ7hQxVlR";"5._";"5s?E3(B_Gjc";"qvNXhl4dPaxRbcIRh","5Fk<-L9/d\"X)geN!/IQ";"5U%KPdq]!)Q,rI-Q>GDMGn%M","57b";"51H&nd`9F[U/9iW@","qpP/edxRz","qlsYkfI2AWcvi9l==";"5Y>u=lcUa";"5tZrTYTSA";"5I#PI5-Ns5+#0\"Ki\"/#";"5_d-N3p4","5IhIe:Thn";"5U\'$","5l9<O(F*","qNz29olYl","qGOL82uZ/kT==","5U\"#\"%jo","56mI@/k7!;","5U3*W";"5t;cT4c52%kL(u5U2c%","qiaXKzEjUqfm=","q+fON0Vdi8yT=","qX0QknlZFVbZTA0X1","5S>b!>h4?M%]L&m@Nk\\\\","qBv535T2giZGj1YvxWYa=";"qLGuv","qzl==","5A_bTI:O3.i+(I";"q01EA";"qNWbi","qyxGz9itORT==";"qol==";"q/XLK";"5_$rpnOi9<4S&p3qRh";"5HM(_;gllL";"qcQkU+LoP8ptqDh/Zt+uUrG9ub/lY/WdpPj0iEwPTCnpRiPKd3K7mlYpO87p72WlMrjjBPMRSg40Yqz9Ojf5ZGP8XWNmYIl==","5_S`;YAImp0=D4>Y-Ml`#";"qz7DA/IYEJT==","5:lX\'!F7;Y%SiMq%QrB=","5?>\">a*>e","q2hkUyozqSe1=","5Otf";"5C+J?";"qh8==","5EME7)(FS^POs/GCOP^q)g(G","qSl==";"5M+Qc^";"5lF;PTTa","qCyNCF8==";"5RTe(DP^/I(l5]^q","5.\'7?[I$XA8<M0@tBAU!;","qDWaCAN8Gpl==","q7k3ZldaVZ7l=";"56\"c@.n5RG@#/(SS?eb+?";"quTwxhFg0zMid+8==","qqGeAQmCB","5tpVqV5/[Q","qlXGT+f0+cT==";"5k3e0[^8GXJi*)","qyOEM";"qXxbU5paWuF+mmmKa";"q3pm=";"qH5C/W30O","qzVTtZmas";"qE/==","qvvgxUJl=","qKisl9+B++a/=","5s&isr@mG:rA8=WQ?F@","5/=","qFkKQXQYzlx1XbSiiO4ED";"5E/;^d]@";"5csEWoul.Pg>2@]","qK7UH1ZfK";"qAFXpLCZNyT==","5Z@4)TW\'Hq0m+9bp2;lRC:nL?I8o8e[5,Y9i/=aot","5`X";"5mcRq?p]Op\'@`";"5jBBW<bG:=m","5?D\"W>E#a>2Hc)";"5Rd5ef&MB-@P>[";"q42gqhJ3plaVeyl==","5AGK^Z`V5+9Dl";"qSSHBlxb=","qzYW0bo4PFb5Sd+soOqJu6OJvWbs=";"5H(Lrq5\'qQ","5Vb","5okhgit[3QRV8B!","5PU?721;X";"qTtobtf1=","5XL[$1kh","58^`HUZ`%YF\'$I(sc=^E","5(L_/:JS?293em1()60$5";"q4gLaKPfz1VLBehhz","qJ43dkDSCrjKe","qRqKaJl==";"5p8NJ]hEs&","qc0k24FSGJul=";"5\\H-";"qt28wYs/=";"5HY@(eEnRN";"5*c4eZL+el3","qx83=";"5a6u";"5p$DZb?20$eXg9%t";"5-d[t*3S;n#Ud-PBn\"_7pQOrd:,&[cTo@Z\"k";"qZITCoP79AlSTM8==";"q1eCphgmu";"qRziY+UJMb3T=";"5n)oi@)9KoO","q5lmzeFGvvg/8","qBQeZ/DErVJmJ2CHZJ/T=","qLWmb7NuPwMeJSMWB";"qsgdTiopTNT==","5;HmB8.?dJ";"5GKl<S";"qIpf+Hiwu5W3=","qiCxk";"52g7EF2^";"qESJIH8HB5odeb8==";"5h6(UjP#_epj2YiJ","5?2","5:SHZ\\WG","qMQRoFZb=","5fe&*6ur";"5[?c`0\'J\"9;S]o!:","5aT4aBJb)dk`g#D","qVGaRCN3yLWmzJdR0","5Dl";"5lK","5bb1=","qTftf6AIdU7hS38==","5tls<[Q*_\\(MTJ,]+t1.","5V9lOjKW","qtLv0";"qwbxI95tcVB2X6qjxTT==";"57EP<1pMfl6Hc";"q7xwZvgxo";"qjL1=","quQOSokRo7l==";"qVU5p+j/BbKoynBsGy8a=";"qFrmXSl8g7E5=","qZLGrwIVI1RJwNkX=";"5<>Kdc#-T";"qzT==";"5=!R\"9//-</sOd5==r";"q/xTuikEv","5im9FEG,","qkdFj";"5G\\tVd%=h+Y#.)NXrQ:Q";"qgb+GVMO0";"5D4?cW;GPgGp9jE";"q/UVFWhi4UjODfwH=","5\'EgCA\"X";"5hf","5]=17k\\Ot[G";"5h;eVD5+SiP","qAkeezGLc0xcN";"51>\'j*_*=9cVSAZ0pO","q7kGHoa8bEwBtHTqBmZuM3T==","qFNXJZIPe";"5BiI>nOMWaWKs;O@XaE5","5M+k_W","5oAsn8rGrMl*ZiET";"5-hBmR*Kds+[7=";"qVpC+oTafhz3mFT+4J7uH","q6Ym+";"55,gQ)DX";"qf0ilyhydWv62JqyDj6gpLoXGHe/Z","q78==","qMl6dkeDkeDm=","5+hYMU=ofj9Nlri";"5.\\o!H=:(V3";"qZ1I1Zjl=","5kJ*C`-]X";"qqNjI";"5//9ZX,<m";"5jk%]7P\"+g!2[/b9X\"KP";"qWsmDu2S1","qWWLJIcs=","5XJB3r5JgE>I]=OsnOq,C)sk";"qt6HSXrgH4l==","5\")>.","5\\FY?%J9oh7O#\'","qFANk","ql8==","qdedUQAX3Gp5=";"5qoP0","5@gJ-#","qhCun","qWhzO0fZtVYtC";"5?GNIK)e,_","q7sfnJ8==";"qQP0jp0wOsT==","qrWrteHYAubs=";"5>`t.I+)Ia&Ct4PKPt#";"5CiRKRh@0\\jeQL$uf*q";"58m>;";"5,LZL?N?-1T=q","qI6otEl==";"q5hWv72BDYNPxQtF=","qtwgFd0WL";"5F0M3!","5[_";"qLW+MkiSXQPrIOyt1";"q0zQgPl==";"qlp3GdAXc";"qDMZND/==","5BIZOLrS`Hl^!";"qLR9Q88==";"q5jC/";"5+8Eh8&bS","qv2xALQtb8VqcCiVJ8dT=";"5pb_n$Di:h]t-$[0Qp<";"5cI#]H-H";"qFqWMhT==","qlefCrZa=","55uVQ.";"5\"Rn";"qfl==";"5q]g%_]*9N:=+?EF","5aOt\'r:j\\","5_M\'\"!kF","qOH5Uf1C1j4zQHT==","qTJw=","qW9Uk6d4oEd+7KScJJsA0","53PZQ","5i6,L(te";"qf/u1RGs8pLi=","qwkoPeI8j","q96P0kD2sQaw=";"54C=ud-*c<F_\"";"qADeGVqwyjC3=","57EpDWicXoMG0DNg";"qjf8+","526#7<\\`sthek8","5eOF0/MMO<b,!","q8izAa0QL","qkaB08vmMDdbYN8==";"qaGGIsQbYND1=";"q3Arl//==";"q44Sr6MwO";"q+55vWu/Tq8==";"qlf57H1JgvAUY2bf9P8==","q5P8a7Jhxu/==";"5rrtXGAc";"5.i(D?Mqh";"qS0UtlFhUEZezet+Z6/s7","5W+YdcN5%:g","5t\"`e";"5`l";"qS4w/UMZq","5]V@J2r<3","qaqQX2VtRjkVOhKxOweqh";"qVuxCF+GS";"q1V8=","5l;PM?B4";"qdDZK","qFOeX0Gtk5tCJXT==";"5UZFs6o\'","5U\'6g)Bm56BeE#e1r&su";"qhLm3","5WQH^\"";"q78QDv2GyEUYa143=","qMl==","qyab38/==";"5Y<^LH2s!D.\"k$W%";"qkD73","qlOjS9+X/Ul5=","qRi/th1X=","5$^H-PSa";"qPZOjDUi=";"qhTGDIl==","5]\'6kST=A]CY;t";"5k=_dhusauJX\\P";"qbYH9","qdrLKnCbIULRg","qB5WKv6nex5MxWT==";"qiAtwV8jK";"5%K(j","qt8cBYs5pGV/=","ql35t1SZ6MFm=";"qIjeIB/==","5UpD>h^O9A%h7I<`";"5q\\J>";"56aptW.SG7u<O\'OI?F","q3rha","q8l==","5M/hc0tLoH`O=?","5f<d^ghOW5o_7<Uf","5\\#M?(rl";"qag/YiGi=","5Db)?mshdKa55@s";"qLntnSS5=","58<01Ge#C";"5@Fr9rF(3(elK";"q6kSdgfAiMl==";"5l&\"j(%,\"2fe%ioe","qMT0JvUVi/l==";"57!";"qxHi6e6PLvdw5QPyLmCeN";"55<#k";"q90k2";"5Q%j&9Kg\'QRr,";"5J9A=qX[dt9","5rd\"","5G,OdAnZ;;V<2*qJ";"qKhD8CSOogDkyLIi=","qvXYlEa3=";"5a7nRpG`J?s*\\ObSLBP5mIgpW8","q7rHw";"5VpD9";"qJItL","qZLpRVXWHltZovGRBF+tU","5QQr,S`;OPXG4uEjgFOD";"5o,pq3c#<","qVkc6JJ+quqS3g8ktbl==","5$2TQ.(/8Vf_r#^J","qShwUS04BxIK5Nl==";"qn6HedKPiMza=";"quVpGAL5=","qmCNKuhQM";"5a&0ZO*`c1kQR]RmfCaMC0]?CB=es<+V@O)j`H@ce`(=QS3iLoZgeDftr]n7qGWm/\'+DOIXAR=0h]*##t","qvp5i58==";"qbXiM8l==";"qviFd1h/=","qlZXC/8==","5chIJJ_?F\\@pak";"qy8QZHfi=";"5(N.NU=6ok?+G\\(E";"qd5kT9EDUeG1=","5J_@8/+OcoDpK.e!@*";"5.c0V])O;5gn:\"";"q4AX74AZC6s2K6X8=";"5P0nGTcOFbaEq","qw4euAu9EwmfOY3EHF/==";"qI/M/W3sHeEhsp1T=","qDmeq73qt";"5sEAatT,\"Na_r<","qjShS77lexcye7l==","5\"\'<qeKnsbds^";"5rh,LXkh";"5LBGf";"5,DcJ";"qP9H9Bl==";"qX5fliIQVf8asDfuHU5/=";"qbclXcUqX";"5?_(o!V@-2n(*$Nb","qa3MX","5;-WI","5M-=4","52j!%q\"`6cP","5pJ.)";"5s\'","qGrw6";"5V\\0ai6&,Hf<9T","qPe82WOkL2/hyp3QUbT==";"5`k*jkcnH@\'gD`c7","5OA\'s*#*","q8bAy","5Opm<]`CuQ","qQR0tGncsFT==";"5C&2q;D)(dKXumkGhf";"qFIROwb6NCFJ3ul==","qg0+Db2SrvO5HYtnk78==";"qQRwP401=","5Ic_b6GO0bL,%.QF:Pu$&^_a*!";"q1FGBal==";"5[IYHec9A";"q3oJ9","5pCR*$","5D`!\\HOkCfa\\h?";"q0aK+xzmGyxOrdkK/","5rb\"dSB2.Z<";"q91tpnwl=";"5Yh","5XG?gAmq";"qO4PtTrmbV/==";"5XK";"q6AnMm3BslnbxSHw=";"5kI?V;8,j[K","qEki26DzhXJfMg8==";"5\")>%GmNZ\'F";"qd/==";"qPglWhOdlp5G5GboTI5F=","50o!XWk`>";"qgVfT";"5WP%8","5\'Ua@","5c)l_CQc(i9\'uef4nO";"5]8.;`qm>kh";"qmTQCja++D8==";"q9b/m8A8=","qe/==";"5t\"VaX^ek";"5<Y/k";"qvYxCVIZQk3A92aJnXXS+";"qcW8bNdXeVDq8";"5=WV0olV](";"qTeAdqIAiKT==";"5-K";"qQvlKyHHfbjqds2F=","qgumK";"q4laih0KjFFs=","5PQMpPWG";"55`GaP2^";"5+n%";"qCPXOzOykRbb=","qSxpGr8==";"qhT==","q9VxNCa+N","5?Y(P4V,F#f";"qnXjwHtl=","5SlMe1lAOq0DsNl";"5/PG(LY4-$QpUVF","5=W\\0i@]TVW@/m0";"5s^M7uJjl";"5uR7F","q+4MJnXaqNM3AuJslbT==","5]<*.";"5Dd9ZgX0T";"5RN]tD$\'faAA67Z:";"qKQow5ndb/LH=","qqU4Vx2BF9Am=","q2VNJ","5\"r5<","q9qYUHPTi";"qYdhU";"5=\"";"qcyVRMGOjpUDHZ01lcU/PFFm=","qA1Gu";"5E,oX]";"5Er";"5c\"0fHfa#!";"5(K,R13bH","52Om>&[D[V";"qtkPnkXwCml==";"qho6kIQn7g8VqOlsA","5;6Bmlp4";"qJ+8JzQ7dcT==";"quLEZe9KxIncDOPNg6l==";"qIG5OBvdoJzyMAzLT//==","58t]^Em_e4Ak=_u","5.`dQ-XAq";"q98==","5%j6BN#2u,<JF";"5gKje)=YA+B","5Y2";"5$6Y;9","qTl==";"qlhFbzsm=","qHLJv8V1TT1gpENROKT==","5JGZThO;gDUj-^","5LGWa0-b8MH[_";"qfCrA";"q5T==","qxV4f8F/=";"5,Si&";"q7xRuGvX=";"qlACVikID";"q";"q4PWSV+UHNGa=","qNA+Uq2pwZDedF8==","qBVhk/yc54A40Gbc3ih2OY1g6bncm1hBfqw1kqw0o6VC+Giv6+idCvvMHa8PdqeJgpfaIAyhT2PywYyQ0Cos+Wpm=";"qS6wSLvUwdUP86EBilT==","5B!e<7lDk:_#*";"5?EDEp.F0/clL)52fN(eo3h";"qjvSL7RrQ";"5JPU5Qsu<Q*V.g";"5FI\'K3\\i+^P-]k";"qPJN3+/5mlTRKU2fliT==";"5](\\clc%#b","5r6p6nEUP,^eAe3r_5^","qbBVwovT=","qt05/ynF9","5Mss9JWU&Y+";"5G+lS7hf","5pXu9","qdJX1IX1=";"5U>[:";"5hm9Z!o#\"_b";"q7La8l8==","qqgz4mijmul13","5l4Q%9?F";"5C[G\\Lh8qIjF`";"5bDVAQKNdje";"5(4s6ruB\"oW";"qEhU83/Qc";"qLCiMoWGJKUm76/==","q535CzaW3","5hn$4";"5aM1\\.ek!\\!","5[ZBTf5E6eUGP.pcA#_S","5AH";"qn5meAJ6bUe5xwwq3peSoGDGAzAp1+UQ3dD1/T0p8wDDOtnfja0VALE60","5A)?RFZ(Qp";"5q)aJN^33";"qNqvpqfsY7r9saPX=","qAxrLqxjoKwAl7AS8uCs/";"qZuL13QRB/btH0UxGI3W5Hl==";"q+jwO","q0SGMVfU/BD/VMTscSDoCUls=";"52r[YF4@U4[7G","qUI+MEuosk/==","q/07FTygMf+m=","qUgEsINEt2UH=";"5SOQ>";"qY3jXr/==";"5g>K7GqE[lT","qGy9B";"5;Y=04<@","qUsNa";"5IVsqZAK","5^?UnNK/6#.)B?f","5##Ie$hC$;IYd6$k","5WpK*`";"5]M(DftG";"q5Uh1";"qLzzM4WHgTBp/j9m=","qt3p7s5tmJ3UZIAd1","5aRRfk","qWNAdX/rhhn68crJbiGFg";"qMITqSb5/oU/J0l==";"5e#%GZZ<?OsV8Bn@;0af$","5R[VZHG=Eh4";"5`T7uBe)PTV9rAp0:G^";"52Y5W\"UsM/r";"5@)?)nR2";"q6cCmn75IYT==";"5Y6KElIrq2Q";"q9Cwp";"5Xp04k3D0iT,A\\4";"qjL6zHPhr";"5Q0h\"";"qKn/cCT==","5/Or#km:L";"5t[399Y5]#E";"5.$B&?XgN\"a`GHZ","qXb+Z";"qz+yKyixKql==","qc+a=";"5;jZN@;L&","5Is","qa/PnIaDXJr/=","5?F";"qxN63jR4fvlLW","5tK\'Du\\%m#","5eq!=","5q3oh]D\"mnArl","50$X+d9Ho5?gHGmC5g1ia";"qMebRUX3dRyWpR6RJqpdrP9s=";"qz4qP","qs9oqVT==","5-Wddh+([(Aq5B","qg8==","qVaeqTqHvVQ9iWBhVifDU";"qEE6tMM3py94oMOTF+bBz";"qI+kFWejR","q7Q/dxl9KrV5Mal==","5$^C4","5Q)iGP4Ghms$;%h7";"qbLcUDfLCpt1TzfL3T+th";"q3TU9rh+sab7ztT==","qye/g9OwB5qfoBuBZ5T==","5Fk_&)nS4E;p\'ufA7/J1","57\'8CGK`<uo`;6YotG9E:$\"09&X3L1&0KuTN@-hYZm/j\\lTXf^uH37Hb;H-G";"qwEcxi/==";"qtX8bEIb=","q8ZYapKRIfN3=";"q021=";"qv9yT";"5i:U%Gq:2oWq$aUg";"q+piH";"qqvbj","qZl==","qQEWWXT==";"q7ykc+2A/lBi=";"qUfNd/ulPojZWgEOBBDl=";"qNmSwOPPRTcHLt/kFAyKB","57\'(f","5reS>^WjqVcn=%K","5B-MuL2Ifd;6>;Q0J2";"qngctsiTRy30YFWRCDl==";"qet3K","5+S5Pn%lqs3lt*","qfzSh05lr";"qApd/ZR8=","q8gAK45/=","5$ZM9!A^nO!;)rO","qFEs3QqmI2YXpY/==","qv/==","5>aW2","5Lb\"A-cS5ZX";"qEt/J","5([/\\ZGN61F";"5Hr!86;*6FU";"5-]ZC;Vp8J\",pV08`,","5C.Xtf","qrcYN","5<(XMA\'@o/G93RKH\'%??(7!","qDof8oum=";"qXVTwRT==";"53>imOTFcNU","5F*","qZwgUT7Uhxl==";"q+hIyrEx9","qbfILwyuOSoXncM8=";"q98+m";"qsitNsX1=","5T#`nM\'+(&";"5jnQ.";"53O\"6<","q7FQvGT8=","qUfi73OeZ","qZqN/wA5=";"qz1oj+wT+UbcnR8==","5%k`^r>N86h\\Euo","qh/==","5`(ZPM,G","5BEc@U[oC","qG0uoWd3Zf8==";"q2MruK/==";"q67iNn68Mm/==","5Y<1cYWi","5?(uj(>AG&FbMRVRs>7@Z";"5C)";"5_H=2\\[CSX";"5E`5u","50gU";"5#E","5S&0C//,e5@uVOL0";"qxqGjPJR2kQxRK4x4BI2S2/==","qQcqVp0cJ";"qO4I6hIAb+3MyhknF","58nG5cho$0[6`","qpvm814DCv4VYl8==";"52%gr`YKQ","5fl[A&ur","qV6N9","5($gL:(s\'G64N4n7-Eh%";"5@YUiMmq","qUTjB8RvQ";"5Y+0\'_<a","qmXNAE+m=";"q+gG2Fsa=";"5gh";"q+/==";"5Yoa]r","qi/==";"5`uq3n";"5`>#AY6=","5l.PoB4R.O!Er","qg/En";"5gk]kIG1/(DAW)\\";"qA3b0","5l5jq";"5+Z#be6=";"5>BF-$\\P9Mi","qBQtuzZVGiym=";"5@Ac$Na7pO]R2";"57)@`n#rVKiQV1j-","qJ6In4A5=","5+0jI^u_","qu+ws","5i\'C8O","5q8/E`^<#u=";"5\"h3kIh)","qjpey7my72II3SnX=","5gO=<","qOcAf5j8Z","5\"U+HL8b","5#&XC5kGIK";"qQh61ROm=","51,9b>QWh";"qMXmi","qzONu8MSwVKDoEl==";"qhiX2AYQQqABnAT==","5$(,I0m)8_g=5:m","5h^cb\'e!T";"5#\"X/Gkd4:";"5rDB^F./g";"54nVp\'EfZ=5l11";"5k*7US%d<\"%oY*Q(";"5Xk`0J6dkIu","5c&L#nALeDq;(^e4";"5A<q,R0E","5t,!Z?sq;ZG";"5DX","5qX\\A=+O3","5I7?D9Ac";"5AG2!n2Gk5M5#.XNq1F7.5c%";"qWcbHscKiFjF5Ileu","qwAAhQMwYMOdEGBMIjPm=","5k,(0rW!";"q78Th9h0DChV8QRXzT8==";"qLXws";"5%P^^Y7!";"qs693H/eM1xEEF0vPiiHXl/==","5D+";"qKMWklMT=";"qffgVx0HyRUErdmxeOm5=";"qSsm=","q2Z2wz2JS9EH=","qCTatjbpNG79xrfd3";"5f_Da1oNclhu\"!H\'XK,h[F%<Wig2","5FX:8(`>iAFb:s";"5\\2so)0<B";"q1sBX1C7iqqs=","qpokEt6FObEgiXT==";"qzMPKlT==","5(n,_-8UfYUkd,\'V.5kkb";"5T*=OF$TrL\\H7:6B)q6";"5eW-\\rYn5e.n(@[:9R1m","q7jBGpsYe","qe2PPN241";"5\\=gfp";"5I-=spkt]\'PPF";"5fXhfM]:Q-","5$;um";"5[`_4>8h6\"+L`c#";"58r[d";"5=CWn";"5C9)45V*)G0E_","q++jOmXnaGB+Ta8==","5`fC<","qinhp9PGDLFF=";"5>bX4B/`";"q5pBBm8==";"5sVZ9","5E4Q6oJUH","5-703lpO";"5YMY","qY8==";"5\'r]Oei9i%=9sN+YM2$(O_G+o7X?$FF?fMBpFr76+WttV3I`bfX";"q8SXsDql=";"5;>(I)E$>Nn\"gO2;","5sPd7gb$?","5Gje:%u:Ci[<N","qCsOow6zikYO7","qEQQqcxc0/QcP69eM9T==";"5T]BQ[3h";"5nZa$VPtR)ohf","5SDOFkpacn&Lkc6+Y6;1)t\']h,h^";"qIJYYodiRryy7g9Je","q18==","qiaOWUDHh","5]U]ZfubV";"qmhS4XJ8EeMKW4/==";"qe5P8GrQdWfJdyqRgTiF=","5UfsR%7!","5pH&MIG#[","qJIkCkZyRA8==","q35Fwaaeyl1b=";"5X.[tp,i","qWI2PLl==","qRf0NCuyVlyi79l==","qLgjl8rO1XlfWwQaW";"qZGJnx/==","5HL[S4QK#@";"q9JznC1H=","5+-q>X1a\\SEBXt&43h","5AC=)#b;?W-Z#Ifpu[%","562`CE","5gSMhhZ@","5I/BU\\boD";"5H51hH]1j:*ZXBMP(O","q9F/drucczT==","qnhwZRmm=";"5S?!HF8Y6biqb%IdTBXO&/#t";"5V$h<%kGl";"qRIrV1ylRv/==";"5KEp^","qiXCDrSgeQG/k1Ur2wjXB","5C9\"P=KWQ.M-$J";"qi9LHbPB6ka8VFow6S/==","qrzyuwA/ic43=","5q2>(e`*+K","qwl==";"qL4XHcxYzq1/=","5u4s8@(p3HFCH6?","5o^","5_a<";"qk2/xtG0q1Y3=","q/e7I51Yz7b3=","qOva09KXZFUX=","qLLtNueMiYKbyQMcu";"qV5lOCFbol8==";"qtvzVw/==";"q6uGFZi1=";"qeKcdLT==","5SN","qqYIH";"52\\=#VLA";"5jc<?30mO7DSJh","5Q\\N";"qZfD/gr+bS+5R0++5M/==";"5E\'o<(RKe/","5F\"`T6:!`Z","5Y(!Ei";"5%(=:XYPACPJMJ","54N7ao","qBmK5SzJo3gunRoifMFit2ip25Qdk17UGG63bJkjFFDhGBy/hp5/yx3o639yJc8HC5RwtUT==";"5i.sUS7\'J$#0Htj","qJlFU","qk4MJ","qk/==","5mq","5rjXOT;s";"qGk8losl=";"qw3HVZpiatgR/vPRiJQZvQT==","5WgqO_-dpZM","qn3RbZkP2DWsV8Pr8";"5US/fO,\":\'","qKXRm/xJI0jOCcqIRz8==";"qW/MFJ/==";"5jkM?=E7G","qGwalyq/=","q9/GpWRxe+eASFjT=";"q1BJBix8MQkums/==","qi3/=";"qWpKJP38g","5,I0Y*2^";"5?!Tgo/j>C1\"HqI&Xc","q4Z1CXW140k+R/Pzw","5^t,g-4QP9u0c*XA)91=";"q1rDzDaT=","50UH4pJ3<7e";"5/e_NS^@X","5U1CQl]99";"qD8==","5I(%","q7K1z8UwVAkiN","qZGAt";"q1/7k","5\'tYU0r&bs;`X";"5f.c96nQ-c";"53DRtK\"+";"qzUq2kVKl43XH5l==","5\"@$QN[q";"5ah^I;\'c";"qRAUFPb0xLDFYHT==";"q9RwZc8QJXL3=";"5H+?dgo&(gYLA";"5tbcNZ$&.Qf]@","5esI:IeO<S","qqR1O";"qA7tgyi5=";"5T#>n","qzWLSdnO4";"qm8T0","q54MaQT==","q8f+cZxVxfgmZkcicSPXn","qBh7C";"qjlNEMN02qx2cuT==";"5At9<4Gl";"qK7RA8l==";"qT3qT","qwyCc";"53Cc^%M7%";"5XKL[`BGB","qpI+d9G3luLw9F8==";"5o;5RK#```0)RD^*kcJ";"5/]6!O9@`M)h-/";"5\\br","5m;>\'QT?N;#";"qcYKW";"qQl==";"qUEAvN/==","5(_tXMtM>.YI2p","5Ju[mtKW";"5h79CL\'\'h2o\\>#","qAp+H4Kfmd4mffZ2xZuAX/7j4WSY8e/==";"52D.1bHh`u9\\GQTZC^";"5Z3%Ok,b","q5I1Mvmd2SkhkAms=";"qpsYT";"q5l==","qyz2ff7AsG6y28ma=","q459qKcPYe8HDPl==";"qwjUVsBZfZcoVx/Re";"5A;[nA","5n\'@3BTOsYKj&h2nLfu4";"qh7ei7/==";"5oh%\'RpO";"5r,";"qeT==","q54Nr";"q87xbRrjoPAT=";"5@8WL","qlTm9KK8SAB4P";"5f!`0TJA<o5hs\"b";"qROtcP+3=","5%\'>_UG0cgu^!";"qlY/=","qTae0PljPnxBvDnh1+G2h";"qN8m=","q/CjZLeAI7rtl","5`Yt]k","qO6VCmwF3dWEC4x4Eq95Tlaw=";"qLZfulw71NDF=";"q3cix","5Q#_=&6%b","qwxbO";"qv5Uf3xw=","5a;lP*bGtrgo6QaP6=qo9L>qCAsEjFU6I)2qnlBrTsD`)J1A$D\\-o5&-+]>j";"55K3*ggYiCtp;(79=qLI\",J<","qXFm=";"5B+;N","5oo#$I-)PltU+","qvtI0";"527f]leth";"5hihX=.#$";"qgdgjhT==";"qWMdYY68=";"qaxI7";"5gX\"qAR;AXP";"5Gece","5iZcgDbmUsu","qkQdiynkqwBi=","5ofRje%a_j*S*0","qTxQzgKb=";"qlm0QPQw=","5qqL-7aD4s","5>`UV4cDP5";"5G7E-to-_O&Q$nl@";"quSZWB9qAiCLzwWNodl==","5/V_?nr9ud7";"5Q+;,.T;*IB25;^:I%pBTme@nrt#!j$G&cHj";"q8ab082QL8RD3pIWzX/==","qDslm5Gm=";"5j84Gl\\*";"5UcD85\'a94","qMtjOxezJm21EUGGq95RI","5=]\'RfQL-","qC1J6WTzBXib3L8==","qzajK4jasUl==";"qCH9a";"qsRm=";"qKTvc1/==";"5]gVLb]]Wu.";"5\'P)lKfOb";"5C@T6=>tf","5GPPD","5BZH]X1L64a26L<$uhdT;7G";"5YW_$/[2jOSn`?1>","qrl==";"qTAVkQqws","qTW0T";"qH8chxgX=","qLHAmCbAn7o/=","qGKX4zC2n";"56M:D";"5uQQ/";"5O%6YhXW","qgJuhuNOzEliPT2l=";"5r!kl\"Nd+U&","q9WqKccum/+8=","54=k2M\"@U9.9[.^H5!","qJ3Bu","5)K","5P?As","540/4fFC6^";"5\\X`E3D<$","qEzQ4RcSP";"52\'cM","qI3i=","5\"Yks#j<,ROKhX*l","5k\\8D`Cd;";"5B[L/IKOrQ","5OW?!XkMnM<^rk2N","qxjusoi4c9Asa74Yc";"508AYPId2F,","5;E`W^e7%dGHYb+&","qhMFlfyFwBYB8QmpP","5L;i9AXW";"5Q4AUWp5hBZ82s&04*e","5]@","5MSe","qcKYlkRvwU5Ez";"5lS#N@(dQ","qIvcyfxQK","q8C9b","5P%K@TCR3K";"qMCosKhl=","qgxgVWrxU";"5B^ep0Q3nR^","5o+JA","5k]<jG","qdAPo","5:\'$H$Rb;X0?&\"W;";"5Ek)<)AX:&0NUp";"5\'XRbYpB`tC^P0._tb","qRN40ol6M91R/blM5QyT=";"qakyrpym/fPICOPpW","qL2SF53FcnT==","51d,=&T%,;","5)VRAUs2M+0","5qg8K`Oqp","qKple61+F";"q0bWki4Rs6l==";"qwnHGTP/=","5mkfa";"qQ+oLnnp6y6lhBIOZRfzimWMXyXaT6uCM36IdTRPBVBRcEq6sIO1Vvnb4tkXxjAvNWrw=";"qLk4i","qooDx";"5nfnQ=-H";"5obrV\\^h^)nso$$";"qS9o/","5$-7ZY","56SR-";"5unUWPQO";"5YCsE,e4VsG","5fQSCh","qx2Ek0/gZ";"5b04F]ptYe5W4\'&A","qam2KF8==";"qhllcKDfbL7X=","5*U%T";"51+f","5$QYY","5-F_dhWc%","qB/==";"qrkZu5sN3bZ0o","q4/==","qBl==";"qRZKWDsw6eYpwe8==","qPNfls5Vgaj4b";"5lG;ap\")Zs0>6E8kGX","5V`7U)HlN6H";"qCw4IdSpQrYkqbSYs";"qwT==","5\'#&!m$.`?";"qH82IBGuX0DeC4qSNoT==";"5u@nbH";"qHIChnlWe";"51ZXC.","5%QM^EJW;[f";"5Pclu","qYl==","5bdoQ";"5u;A/rssGj>","qWtEcnEwsy0wII8gd";"5s^";"qJNkAka6Xltl=";"q1hiw";"5U$,#V","5)6jLt$?d","5QO","qzIIdmPi=","5BT=T","qZsdUbha=","5nMBuB","5.Nfi";"qX2Y13lezsQcpnLs=";"5ItY5J","qWzchb/==","q4F9oqhZfkbfr";"qQF3JyDhmlPCU+EGi7O/=";"5._XE&","5$Ed!-A4>I!ib\\kBN)";"5b\'R7!O#o\"c$`pQ4SAC";"qLbWbiZus","qpOdJmfMwZkD4k5+Lxl==";"qyl==";"qnrST7Tm=";"qKS2WL06hOqRF6yT=","54)a<tUX";"5Ye\"(%+0HKO0;^i09@";"qHOed","qrJB11lv+mWAmUl==","5jjA?N3NU7F?43sk%qIs";"qb6zRGn2y";"qyvmzNSIRm/==";"5C\"^\\(";"qUwvVbzyVE6NKP8==";"5XA#-q_=X\',$uTgP7\"`!f","qX8fOQT==";"qZT==";"5sQm[!r7M","qEN3Gjlowmupv";"qp5Z7x6EquNBhbil=","54u!","q+967sgLPQvGXN9Ed","5%QKO","qR9WLQrIHIl==";"qQTZD/UQ5gb9DVSvMmm+w","5BrsD8HpFa!B?tIh","qp/KzkOGK4/3f","597]LB]N";"q6snb","575=C!","qj2IRGB+Z10LGk/==";"5:?sk[&bMuV-jR8pE`2!7";"5Gjo#97Ybu+9%!]VGcbAE";"5tRpj#RFe","qa+O6ESfZl/w3ULGAN9a=","5%0d8^-cKG.(DR","qj/eOrOX=";"q04poew/8pl==";"5SrcPTJTSbik+*6-","qUD8AIT==","5+H","q38==";"5nM??`J$cOo","5-8^XH:4V7JM2","5A\\t2T9j8[rO;j=!I.<n";"qcqCQDhW8Fmai6cTC";"5@1b";"qUwv+iR8nBlqBGJDmGKZJ";"5Qo";"qv0OI0a1=";"5\\&fP0u4D?Y&-cef@VN^c]Q%Q>","5<cF&7Eun<>Fedeo]@";"5FgoPl2+=ck";"5CVV","5Ib+eI5G\"j9;].V";"qkWI4ZWbE","qehYMKFF=","qul==","q9Dsz4hl=","qOf8txV3=";"5W]!;CqmbU3Fq0:CE`V","5Ri9f";"55<6c2m65EIftVU","qlVDGrl==","5]>t\\5Q>","5-AHJA_nI.=)Cp";"qGM+mDAY0","qO7bfIYaQjhGs","5jo","qTjxckC9EHmtli/==","5724e";"q9wCn4gGEShH/Nl==","5m?X5_P+d\\nRA2`GR1\\s5JT@,WON7>IPn3bGci@P=)TDO;\"4TJ\\MtRR\'ha>";"5-=J6jWh%(aGV@cV<?/e","5Xd@m<&_l_(@a[7C","q9jlBjl==","5?:Y`sQ/^$N","5;CmZ";"5\"Z^Lh=NCp";"qN3qI";"qUb9LlxcyW8zCo8==","qWCIy";"5lnEY";"qs/==","q904YfJ0HUfDOg/==","qjjhGEBhimLfn";"5s>O*","qdUTEHn5WbFQOXq+U97sopYT=";"5NphWmqX","qrbYZeZqrfO1=";"55uBX#@5aJ","qmewo+Kr+HQxV5xuZh8==","ql0xTU/isGtQrzRX9+r8=","qiBRlxTvMWiDuSGcWzBrBveubFvj6ijP7";"qYvPXaWnY";"q/BAfQr7xPAcODT==","5Rr^g?3o\\6d","qJSPnh/YjUdeIV62rcAX=","qWrSc","52Ekg\"o5l1<I@]D","5WrEc0`HC84N*D","5`K]$","5>5g%K\"IF]r";"5=\'2]hGr@","5\"=s$:`Sn","5I[,Tb3h","qOgKCyJHn6/PYBNb=";"q3xEKYl==";"q4LndZPD5","5BHbARA&,";"5.VmbPDe4HS","qJNbys7IX7Ik3p/==","qUkin3QmWDtl=";"qFl==","5@m65nicJ<RoPuOl","5u4q-^mi8hMlkZ]DJ!#PcQ#A";"5<<qDA6/Q2K","qbHi7PeEAfATvbB1SdjnX","5B%#<$Y8\"B?*odp1","5(?-!O?]2)Q1N+h\\";"qJqBBoMG+FT3UjDrq","q1zZdzvZA7HXfpfiTImla";"5\",$\\DUX","57G","q9XanY1l/Gcj5vW/h9l==";"5R2","5$\\3JMH>T=";"qGskCBvVFJ54gKLcbgi8ng5s=";"5n4";"qmUKKG3x358==","qTmCz";"qTEe3l/==";"59\"Yj%","5%O","5nK1m5^TZQe]J2L"}local function uO(w)return cO[w-(-24883+35298)]end for w,D in ipairs({{318139+-318138;1097017530%4423451},{653702+(-209474+-444227);1952733223%(3520160711%18091901)};{794988479%5598504,-1006033+1007715}})do while D[165978226%4742235]<D[-945583-(-945585)]do cO[D[(222540708-(-997699))%6574659]],cO[D[838482-838480]],D[-924041+(1505186-745924301%(5654783-214322))],D[2562545894%14812404]=cO[D[3023161542%13931620]],cO[D[1037509-1238994408%8253046]],D[1499961662%13273997]+1252038145%11178912,D[3310501804%13736522]-(793688+-793687)end end do local w=string.sub local D=cO local I=string.len local S=type local v={["1"]=1251516584%(510682279%7744708);u=1341815457%(10461948-126210556%1157342),p=998740+-998686;E=-723357-(-723370);r=(665516+(9387384-163612))%899021,v=270576-270561,U=-349279-(-349308);O=41236-41218,m=1025141148%8008915;f=-903223-(-903230),j=841743363%10521792,K=529012+-528967,J=-854748+854753;["9"]=382709-382666,k=-455687-(-455709),S=-158463+158493;Y=532763-532700,s=296598-84056939%(455023863%7081902);N=1422102384%12811733;X=1250884006%6872989;F=(-996216+(-348806+1083248))-(-261834),d=(354942+(60430-1021220))+1847260263%(11453536-54435);a=2369759584%11178111,["+"]=326032-326031,g=-749110+(-156900-(-906071)),o=(-995152+456943000)%15722338;["4"]=202773346%(949264+6042919),Z=421029-421019,y=102350-(262859-160526);["/"]=978067076%12869303;I=190456419%3122236;i=3602036937%14125635,["5"]=-254101+254125,T=-574691+574707;l=(205004+1877519871)%7602125,["0"]=1528659726%10918998;c=-586235+(-1002346+1588628),["6"]=(1119909913-(330095+-675803))%9107769,x=543401+-543399,["2"]=(-29296-(-266417))-237112,e=-472496-(-472507);Q=1796505775%15224625,G=-162412-(-951844-(-789382));D=567414076%10316619,C=-226428-(-226466);A=(1452798-561848)-890892,R=331746-331695,b=((1932407395-(-243849))%10796791+(((770082119%7936435-(-109300))-(-54078))+-214448))-222465,n=725523+(-492997+-232464),q=(-511848+1055735)-543873,M=88061527%4002795,w=((-1511942-(-890376))+-417216)-(-1038822);H=275299+-275279,P=720241+-720192;L=761005+-760964,B=-836969+(530915+306087);h=615283439%2875156;["7"]=21666-21624;t=1506919316%6638411;z=728672+-728637,W=591302-591276;["3"]=-443445-(-443501);V=303409-303350;["8"]=(53137-71654)+18549}local B={W=-731727+731753,["!"]=-404977-(180107+-585168);["$"]=525210+-525143,l=969893008%16722292;["("]=-841364+841404,["2"]=(1118-852977)+66006328%1329682;U=(523207-(-497115))-1020310,o=(-224820+843342)-(551045+(-891930-(496341784%2119296+-1385885)));u=725912-(542201+183637),["+"]=2766380622%16369116;F=-253280+253303;B=-422505+422581;["."]=212670-212623;[";"]=690605+-690598,["0"]=605385059%(702951020%21795235),["\\"]=183711+-183634;["6"]=548929+-548888,e=2548387871%16547973;["^"]=-786225+786233,n=179484874%2393131,p=-506446-(-506477);Y=43141663%(1977743374%(715256557%13504155));i=805289+-805259;O=((-1774942-(-22654-910489))-12555)+854423;["]"]=85155483%5322215;["7"]=(284652-978153)+693563;R=494273-494263;["="]=2575439558%16197733,C=369285-369261;j=-351974+352032;N=(1019670+-1017976)-(-706849+708483),I=15598379%(509343515%2994846),[")"]=-305471-(1047877+-1353411),["-"]=816630330%4103670,c=319723+(901133+-1220802),["9"]=3607456606%14202585,V=1315712122%5900054,["`"]=738482-738443;k=-643354+643427,S=37286-37234;b=-472474-(-472476);["\'"]=712360+-712324;["1"]=-30938+30960,h=-720345-(-720423),[">"]=396517+-396502,["\""]=1761966818%16164833;["["]=386954+(-673656+286767);Z=-995728+995807;_=336346630%2850395,G=427432+-427375,s=548159-548126;Q=456306-456293;["*"]=166189+-166123;P=(-62262-((-679655-64991)+276140))-406180,t=1631873347%((-355199+1988829304%(1071899551%21504918))-509907),K=-127816-(-127897),M=2428976295%16522030+-237884;H=2583130563%12184578;["8"]=3767436502%14832427,d=639958543%3104640-402620,["<"]=((-1050616-(-750146))+30996596)%15348028,["%"]=121110+-121106,g=544692+-544673,D=-179705+179708,["5"]=(-1255959-(483510+-1519387))-(-220135),["#"]=615950575%8318281+(1031540+-1429253);E=451430150%4802448,[","]=2786132750%(((-1552393-(-842305))-(-38553))+14672202);["@"]=1852463651%(((2380093693-778876)-(-543860))%10535568);T=(-578969-(857950791%5676120-449515))-(-986186),m=(437536915-252993)%9506171;f=518264+-518229,r=-1005355-(-1005430);J=-630521-(-630576),a=2269962719%10758117;X=-631411-(114297+-745753),["?"]=898710222%9875936,L=-1032803+1032809,["3"]=-470061-(-470098),q=(888276+-1758534)-(-870306);["4"]=280212+-280198,A=(16145925244%(698407+(-233993+157934456))-(-153521))%1523638,["&"]=909551029%6943137,[":"]=134697+(-44871+-89801),["/"]=46123-46073}local M=table.insert local J=math.floor local x=table.concat local a=string.char for e=(959097316-(-860821))%4752268,#D,-261106+419395835%(693873+2388000)do local h=D[e]if S(h)=="string"then local S=w(h,141585+-141584,1167171791%13571765)if S=="q"then h=w(h,813659+-813657)local S=I(h)local B={}local Y=-330032-(-330033)local b=(1895702812%11141646-853004)+(663687+-1433675)local P=(-1538882-(-604784))-(-934098)while Y<=S do local D=w(h,Y,Y)local I=v[D]if I then b=b+I*((805700+-805636)^(((-908077+908080)-P)))P=P+925980091%4409429 if P==(1160860-600844)-(585082+-25070)then P=407804+-407804 local w=J(b/(86564+(-350228-(-1225033-(-895833)))))local D=J((b%((119424814-(-122663+-503554))%1142719))/(468827+-468571))local I=b%(-704957-(-705213))M(B,a(w,D,I))b=-996341+996341 end elseif D=="="then M(B,a(J(b/(554785-(881974-392725)))))if Y>=S or w(h,Y+204485191%13632346,Y+(822788+-822787))~="="then M(B,a(J((b%(98322-32786))/(((716507+173641299860)%1378200023)%7271347))))end break end Y=Y+1003326661%7962910 end D[e]=x(B)elseif S=="5"then h=w(h,-75919+75921)local S=I(h)local v={}local Y=(2282263369%17360231)%(1351825781%17097120)while Y<=S do local D=(S-Y)+(-555105-(-555106))local I=D>=2815900405%14079502 and 1125706307%((((-905454+-64183)+1261797)+314299512343%1511074838)%16648654)or D local x=-597549+(599032-1483)local e=I>658160-658159 for D=586783-586783,757114-757110,-815122-(-815123)do local S if D<I then local I=w(h,Y+D,Y+D)S=B[I]if not S then e=false break end else S=400229878%2686106 end x=x*((-1990170-(-1043636))+946619)+S end if e then local w=J(x/(4601341456%(18237580-(-864771))))%(170235-169979)local D=J(x/(769876-704340))%(-1038499+1038755)local S=J(x/(952518+-952262))%(294120476%10892604-19912)local B=x%(-679363-(-679619))if I==2007805029%8095988 then M(v,a(w,D,S,B))elseif I==517664-517660 then M(v,a(w,D,S))elseif I==287184+-287181 then M(v,a(w,D))elseif I==1119526266%4460264 then M(v,a(w))end end Y=Y+I end D[e]=x(v)end end end end local XO,oO do local w=math[uO(-742098+753067)]local D=table[uO(523877-513426)]local I=string[uO(-127908-(-138765))]local S={}local v=(507696+492323)+-1000017 local B=1179909195%10824855 local M=math[uO(113471+-102401)]local J={}for w=559873-559872,-126620+126876,285071-285070 do J[w]=w end repeat local w=M(((124380+547127)+-907622)-(-236116),#J)local v=D(J,w)S[v]=I(v-(-187519-(-187520)))until#J==-250767+250767 local x={}local function a()if#x==67230-67230 then B=((B*(586436725%10110974)+(659496+11573423769641)))%(107749+(35184372750019-768936))repeat v=(v*(971341-971185))%(228084475%1443571)until v~=744883-744882 local D=v%(812632+-812600)local I=(143571-143558)-((v-D))/(729209+(-1571864-(-842687)))local S=(w(B/(1730864740%(12512446-(-1009132))+-102754)^I)%(4294890292-(-77004)))/(924539+-924537)^D local M=w((S%(-485824+485825))*(4295738810-771514))+w(S)local J=M%(931729-866193)local a=((M-J))/(2055685116%8390284)x={J%(-115993-(-116249));((J-J%(1856355625%7337373)))/(158462976%3961568),a%(216785+-216529);((a-a%(859914-859658)))/((-400395+-265789)-(266763-933203))}end local D=#x local I=x[D]x[D]=nil return I end local e={}oO=setmetatable({},{[uO(262214479%2450495)]=e;[uO(-53101+(40079+24430))]=nil})function XO(w,D)local I=e if(I[D])then return D else x={}local M=S B=D%((615533+((704945-444400460%3634533)+35184372140095))-384307)v=D%(772438649%(306478841%12852149))+(818110-818108)local J=#w I[D]=uO(430776+-420186)local e=(1796197-560256336%2531506)-(785352-(-217335))local h=uO(21858+-11268)for D=62315449%15578862,J,-26743+321552113%11908347 do e=(((string[uO(-364962-(-375942))](w,D)+a())+e))%(1971359016%16566040)h=h..M[e+(60580+-60579)]end I[D]=h end return D end end local w=require(oO[XO(uO(129650-118434),31776537606949-(-207991))])local D=require(oO[XO(uO(999031+-987747),21631147173862-754836)])local I=require(oO[XO(uO(-955797+967276),17006498639861-(964186+1692161378)%(2442558368%22062632))])local S=require(oO[XO(uO(((39942+-609478)+138989)-((((463440-(-336622))+-1592177)-(-695405))+(254987+-600741))),((-317532-233362)-((-442861-(-155063))-228928))+31269966377065)])local v=require(oO[XO(uO(-756904+768129),-277963+(-901540+29290998706565))])local B=require(oO[XO(uO(-330464+341722),627017+14116171835166)])local M=oO[XO(uO(980795-(1547902-579055)),(789353-440070)+(-804600+28440687295038))]local J=oO[XO(uO(-636304+647938),(((((986046+-1115866)+2607037581208)-3628966107%16570322)-335017)-828615)-(-672532))]local x=oO[XO(uO(111140390%11112979),((7933028%3808834-(54516+754672))+(496400+85025))+6603705731767)]local a=oO[XO(uO(309190961%4684544),-187497+6202773912905)]local e=oO[XO(uO(-677031+((-238471+176951389)%820993+488232)),22553363300850-461908)]local h={}local Y=I[oO[XO(uO(438254-(((-1036640+1764694)+3754151795%17218169)-(291674-(-600896)))),35015730232124-114658)]]local b=Y[oO[XO(uO((452067+((-435094-920424)-(-529642)))-(-384565)),904225+24333213053235)]][oO[XO(uO(2504582321%9899493),-262148+(((1270045-626811)+(17008450569205-(-579124)))-866672))]]local P=Y[oO[XO(uO((-587504+690993)-92755),14732259059765-(-960191-(-838852-(56264-1690168904%6953154))))]][oO[XO(uO(405286114%7496152-482221),31150896291406-33670)]]local y=Y[oO[XO(uO(44052508%483977),353561+27600903874040)]][oO[XO(uO(((90888+553615)+-1319615)+685928),-954766+7498962893642)]]local function X(D,I,S,v)return w[oO[XO(uO(730725-720025),29448542168981-((-355366-(-847914+466044))+-698723))]](D,I,S,v or(-545365+197792)-(-347828))end function h.default_theme()return{[oO[XO(uO(241059612%(932778+2369254)),(20072370403862-436199)-(-929815-25165))]]=X(491693097%((541203+122225)+(112759+6788322)),-709787-(-709798),-833503+833522,17898152%1193194),[oO[XO(uO(553382100%8646418),2715377517507-603660)]]=X(-536820-(-536845),1636058211%11205878,(76816518794%365822073)%8175125,(-593143+1912681642%10219893)+-968260),[oO[XO(uO(23901463%134217),(-313370+((-873202+611314)+-409581))+17127236450047)]]=X(817829268%10621159,-363127-(159718+(-1333421-(-810553))),383764-(293836646896%2720839619)%14095958,-785009+785257),[oO[XO(uO(223896-211957),(284918-(-520695))+6508693908383)]]=X(2077884680%(1602022623%15895802),(34220106268%185023215)%9768593,318731+-318674,(317873-(-69491))+-387119),[oO[XO(uO(401007+-389931),14212926312850%4737643865352)]]=X(-90065+90083,34436-(703963+-669543),834042+-834014,1932089001%11781029),[oO[XO(uO(126417072%859898),(23633056529411-105729)-254383)]]=X((581208+778965481)%((237869002587%2900958847)%16849952),113336843%839532,442055+(-367077-(53975+20966)),897444+-897196);[oO[XO(uO((-1047980+1785951)-726440),46111473741157%4191953146203)]]=X(2018112788%10402643,-874469-(-874507),-849305-(-849369),154226-153971),[oO[XO(uO(2376031873%11423172),796037+15255407563128)]]=X(1727947413%10600904,-316045+316092,825271014%10188530,1869804003%7509252),[oO[XO(uO(1326563415%(223583+7185400)+((264609+((-212338-(-648597))-882983))-1816122483%(-937821+8937645))),15903228010453-(-401434))]]=X(-660752-(-660768),573577+-573563,(-914342+1756316)-841950,399294-(1439828-1040789));[oO[XO(uO((919610+-1013411)-(-105443)),-862901+22691722874220)]]=X(384271+-384248,((27763-(-450436-(-187986)))-37088)-253104,232760-232726,-20156-(-20391));[oO[XO(uO(741099+-729299),29392074907890-780399)]]=X(529714+-529675,312964+-312930,(404247+-725100)-(-320910),26825-26580),[oO[XO(uO(2103918564%12674145),9526382699093-145131)]]=X(-305711+305898,74561456%12426883,-5178+5424,-726319-(-726539)),[oO[XO(uO(1088804622%(1020666+3423388)),(49016842310%236842097)%3294998+(21372475221478-(-124641)))]]=X(978591-978404,-547040-(-547198),1022397-1022151,(81815624208%(((-632952+719397)+((518720803-890621)-(-368065)))-432928))%(3539830-334223)),[oO[XO(uO(-3935+14887),477017+27712306157702)]]=X((-1009474+532793237)%2461961,-124143-(274926-399227),103365726%(370233450%(-53725+2454130)),-718801-(-718971));[oO[XO(uO(336990275%1701918),3445488143013-(817141-(-105493)))]]=X(222542-222439,-203331-(559289-762705),3401226890%13826125,309703487%5843459);[oO[XO(uO(1949951225%9798694),28952466225095-116204032%910527)]]=X(-131334-(-131584),171284+-171036,-970150+970405,404712852%(142146+6958075));[oO[XO(uO(392831+-381641),409072531155-(-1027150))]]=X(962728159%4765980,(((233176-(78723+455961))-(170130+-579512))+-301591)-(-193911),-918844-(-611242-(715584+-407769)),-984595-(-1308851-(-324001))),[oO[XO(uO(1576513373%9554562),(-927450+3.5252356471249e+14)%(3.9693807161393e+14%2775790812625))]]=X((3478996010-(-1028811))%16111225,1504099282%11224620,-574848-(-575103),15382398%((-21682+1492833034)%16049693));[oO[XO(uO((-829789-(-787130))+53805),22168415754519-1009323)]]=X((-109453-(-108102))+1511,-536282+536436,1694981366%14008109,-947577+((219450-(-209841))+641213969)%8430203);[oO[XO(uO(652513+((-257723-509241)-(-126220))),-922999+18807694420907)]]=X(-908046+908136,464479-464269,1227149709%(400281+5102632),-177416+177671);[oO[XO(uO(-87480-(-99389)),3987047985182-546608)]]=X(1767698949%(1039385375%23310961),497107-497029,(-1776021-(-747940))+1028159,-815911-(-816166)),[oO[XO(uO(-1030414-(554112+-1595557)),-70117+22507848404506)]]=X(((-1034774+177058038937)%872249094)%3579614,1714829522%13941702,106219317%((-237271+1244526488)%14240822-(-955222-(-391866))),349391-349136),[oO[XO(uO(230016-219435),4608357446642-(-1046206-(-642406)))]]=X((189735141-(-766326))%(1819166690%14180574),-119430+119632,-711056-(-711311),-986312-(-986567));[oO[XO(uO(-979322+990897),28396509127463-722679)]]=X(947207-946993,(-1094002-((451657-(-517153))+(((-281079-(-117926))-(-551819+1225166))-631523)))+594979,289513895%(6497849-930279),1499436899%10270114);[oO[XO(uO(91486+-80653),4560854268254-(-586022))]]=X(359416+-359384,856945-856827,(56690498406%250858129)%3927291,315516-315261),[oO[XO(uO(264976-253619),14582578054847-14744)]]=X(122560+-122512,1394455002%13671126,-565869+565933,4036404352%17246088-819505),[oO[XO(uO(32054547%16021641),(533430+16341867813080)-(-543357))]]=X(375393674%(-278251+5090990),(-858771+2103206871)%13053453-742049,173694+-173646,(424467+82927884)%3473004);[oO[XO(uO((-229678+(-707335+39440832))%1202874),(-1904605-(-1007455))+24460778542085)]]=X(683437+-683389,-259600+259750,-669057-(-669121),-889395+889650),[oO[XO(uO(956558752%5561319),23015552060792-487989)]]=X(935192193%5110339,580065+(-446587-133442),(1245040792-(-618181))%((918797-1009574)+151770576%27334372),3791670008%15864727);[oO[XO(uO(925979-915465),(28462702545578-(-918954))-1042491)]]=X(-477938+478128,-664531-(-664581),-398185+398235,77742+-77487),[oO[XO(uO(2061143922%10848063),15993659225288-(-447848))]]=X(-356666+356705,1783061434%7019474+-115004,1604057057%16040570,502624+-502379);[oO[XO(uO(-907174+917805),25827434631131-1025217)]]=X(-970894+970955,537731-537684,644661-644577,678472831%15778432);[oO[XO(uO(399380083%6885661),6162058120237-(385461-71575))]]=X(66997+-66917,-922161+1301708317%(8918144-((452838+-432832)-596650)),467512-467422,-548597-((-307197-732987)-(-491332)));[oO[XO(uO((-79760+439492)+-348451),14348755682880-(-465824))]]=X(1573232348%15127232,383703429%(-712056+8875955),(69622012786%362700277)%(4131508549%26720909),564832204%13776389);[oO[XO(uO(-956622+((935120+(536760+-1483665))-(-979250))),34396068700822-145718)]]=X(-910865+911075,(819911428%15450278-995037)+-51587,924579+-924509,1354799217%(((-669644-(-709045))-(-392902))+6410116));[oO[XO(uO(393393-382474),-655471+(((-200363-(-10841))+(-193383+331641))+(-578749+10507989092817)))]]=P;[oO[XO(uO(-346603+357944),20143395032934-573344)]]=b;[oO[XO(uO(-530815+542813),-807467+(13581164040599-225402))]]=y,[oO[XO(uO(439481+-428716),909125+2859974220633)]]=Y[oO[XO(uO(((2003179037666%87094839242)%439893507)%(-138084+6331541)),10144944762570-169715)]][oO[XO(uO(3254818968%(16453509-653474)),-912045+18422748370154)]]or y;[oO[XO(uO(312241+(357952-659070)),8195689665795-(-115939))]]=P,[oO[XO(uO((658492-433949)-213201),30810656017166-(-941075))]]=-607850+607878,[oO[XO(uO(647434-636361),2522996192247-(-754147))]]=705754-705736,[oO[XO(uO(((-760529+374881036049)%3317641197)%13542828),27710389350905-698711)]]=-145235+145253,[oO[XO(uO(-289320+300555),8763110030223%(((-840812+-205354)+23368715189407)%486848389693))]]=-338780-(-338796),[oO[XO(uO(-379304-(-390487)),8016515249626-(261046518319%(171126+1078536004))%11975062)]]=752639+-752618;[oO[XO(uO((18755664078%2084452284)%16640280),475468+28696295457822)]]=358562614%14342504,[oO[XO(uO(1777002457%9497649+-930973),(-454743-(-655031))+(-555428+17069982395911))]]=((429445-(-355260))+237386)+-1021959,[oO[XO(uO(808473060%13039695),(-100874+420222)+34983457276306)]]=((779535+-1813421)-(-56683))+977239;[oO[XO(uO((792422082-188097)%10156709),-782777+5985825164506)]]=769578-769540;[oO[XO(uO(-218073+229995),16466095441333%(4116526927876-(-342897)))]]=189075+-188928,[oO[XO(uO(-531213-(-940821+397560)),337909+997104547832)]]=-497784-(-497800),[oO[XO(uO(-855918-(-989434+123079)),726881+17668917255096)]]=934128-934121,[oO[XO(uO((1211566-810929)-389427),(939641+7607316820587)-1008435)]]=487737-487723;[oO[XO(uO(215662658%2914209),-412518+15199364843799)]]=1532656268%15326559;[oO[XO(uO(-328173+339475),4735026607623-(-214890))]]=-24281+24320;[oO[XO(uO(634343+-623418),(389568+(3850327765878-(-835763)))-973563814%8320245)]]=(338286+((182826-1175)+700358115))%((1300696718-(-985820))%5691365),[oO[XO(uO(1550343845%8425724),24028620129742-(-609770))]]=3074274151%14102175,[oO[XO(uO(943723-147293376%4721320),-976278+12772107002687)]]=-890809-(-890817)}end local function o(w)local D={}for w,I in pairs(w)do D[w]=I end return D end local function c(w,D)if type(D)~=oO[XO(uO(((1939374-873857)-446923)+-607877),269468+32737794579879)]then return w end for D,I in pairs(D)do w[D]=I end return w end local function u(w)local D,I=pcall(w)if D then return I end return nil end local function V(w,I)local S=u(function()return w:get_text_size(I)end)if S and type(S[oO[XO(uO(-867564+(452570+3562199454%15621812)),-81738+((-1037455-((-995805-(-668252))-(-371)))+2211180015111))]])==oO[XO(uO(105004+(-339924-(-245960))),906409+34968242349922)]then return S end return D[oO[XO(uO(712842459%(8286029-(-971522))),352593+((-547402+17494616684701)-817489))]](#tostring(I or oO[XO(uO((578434+-711758)+143914),-843431+26016020737081)])*(556467+-556460),(1007171+(17893355932%179049990-(-250363)))%14055370)end function h.cut_text(w,D)local I=#w while I>(1292268-771739)+-520529 do I=I-654436585%12119196 while I>159428-159428 do local D=w:byte(I+2029053901%11796825)if not D or D<236184-236056 or D>=-511818-(809176+-1321186)then break end I=I-((-277963+(760106+-784311))-(-149663-(15621-(-353714+216829))))end if D(w:sub(464789-464788,I)..oO[XO(uO(874163219%(2036341036%(8497555-(-374887)))-203450),21548326141379-290779)])then break end end return w:sub(143820-((35190+892238087099)%(3749646564-682150))%14583642,I)..oO[XO(uO(359223-1711152892%8597012),23620833900939-(-102439))]end local function t(w,D,I,S)if type(I)==oO[XO(uO(-998813-(-1010633)),-154216+1949578235670)]and I>(-101672+27278636)%4529494 then local v=u(function()return w:get_text_size_custom(D,I,S)end)if v and type(v[oO[XO(uO((364522+(655158+-1702283))+694442),6785966777702-(-1036892))]])==oO[XO(uO((-196678+-336902)-(-544525)),174403+(471690+84992729789793%9443637678461))]then return v end end return V(w,S)end local function G(w)if type(w)~=oO[XO(uO(-977137+987908),19965751886441-(-791129))]or w<=-578291-(-482741-95550)then return oO[XO(uO(-112932-(459759+-584603)),-371384+23730217387224)]end if w>=(-1145054-(-588430))+557621 and w<=-119220-(-120225)then return oO[XO(uO((428182+701277149)%7973795),-177568+(30096071114473-441008))]..tostring(w-(-791596-(-792592)))end if w==1538157357%8888994+-360389 then return oO[XO(uO(((24105093320-737896)%344586792)%3278562),264358+19196648728626)]end if w>=(1414933902-(-178035))%12094973 and w<=(-810002+3639739329)%(-167147+14493640)then if w==3004402896%14306680 then return oO[XO(uO(((3316517855%15140641+165527804560)%729219729)%3165294),3157188088709-109639)]end return oO[XO(uO(650471723%4196523),17324477083425-(1303702-287833))]..tostring(w-164679199%7159961)end return oO[XO(uO(958912-947562),577217+26105418287904)]..tostring(w)end local function T(w,D,I,S,v,B)if type(v)~=oO[XO(uO((2022307539-991982)%14234541),6991809896864-782604)]or v==oO[XO(uO(42022875%8402457),-1016874+31138293743636)]then return end if type(B)==oO[XO(uO(-905134+915799),-816979+8995608495104)]and B>(13228820904%(350820+60058896))%(437447-(-50281))then local M=pcall(function()w:render_text_custom_size(D,I,S,B,v)end)if M then return end end w:render_text(D,I,S,v)end local function K(w,D,I,S,v,B,M)local J=B or 330647-330643 w:render_rect_filled(D,I,S,J)if v then w:render_rect(D,I,v,J,M or(-318928+913054379)%6084903)end end local F=nil local function k(w,I)local S=F if not S then return w,I end local v,B=math[oO[XO(uO(1395080421%7665213),956450+1090707064809)]](w[oO[XO(uO(8384435%697805),-41340+12279084305860)]],S[(-416446-314693)-(-1338606-(-607466))]),math[oO[XO(uO(838264-827148),18576544279618-(-668694))]](w[oO[XO(uO(1039663480%5940874),670154409%7696846+28928436029437)]],S[3109800002%12957500])local M,J=math[oO[XO(uO((466355-(112693+-34665))+-376803),877997+(4666619918908-(-1337113-(838189496%9209828-961403))))]](I[oO[XO(uO(77252673%((((31639-(-266193))-250396)-(949739+-1079035))+10857782)),97938993144103%(8903545566564-(-722804)))]],S[1590428773%6767782]),math[oO[XO(uO(225569+-214027),471421+6737863892835)]](I[oO[XO(uO(-160722+(-426735+598031)),1994156915285-(-584585))]],S[-719569+719573])if M<=v or J<=B then return nil end return D[oO[XO(uO(84193177%2004320),((-45271-571784505%(-878441+4402006))+15313469131457)-(-1047698))]](v,B),D[oO[XO(uO(-577894+((1033411+-1419534)+1038879262)%14415343),10309776601984-900545069%5387977)]](M,J)end local function d(w,D,I)local S,v=k(D,I)return S~=nil and w:is_mouse_hovering_rect(S,v)==true end local function g(w,D,I)D,I=k(D,I)if not D then return false end if w:is_rect_clicked(D,I)then pcall(function()w:is_mouse_hovering_rect_block_movement(D,I)end)return true end return false end local function n(w,D,I)D,I=k(D,I)if not D then return end pcall(function()w:is_mouse_hovering_rect_block_movement(D,I)end)end local function r(w)if not w then return false end local D=u(function()return w:get_state()end)if type(D)==oO[XO(uO(542805+-532298),24515758493203-113694)]then return D end D=u(function()return w:get()end)return D==true end local function q(w,D)if not w then return D end local I=u(function()return w:get()end)if type(I)==oO[XO(uO(743251-731994),803086+(680223+(770091+30703000901317)))]then return I end return D end local function N(w)if not w then return oO[XO(uO(320742+-310152),28400594343484-(-94254))]end local D=u(function()return w:get_text()end)if type(D)==oO[XO(uO((67986105425%(-795503+271664864))%(562097+(563464-(-303984)))),28444768407354-49021)]then return D end D=u(function()return w:get()end)if type(D)==oO[XO(uO(1011523+-1001056),(679857+34602924555692)-(1156090-545508))]then return D end return oO[XO(uO((1901223-849204)-3045504427%15071599),6392815257145-3133291225%(((11143163437840%174112132769)%(4705651699-(-113221))-936252)%25275825))]end local function p(w,D)if not w then return end pcall(function()w:set(D==true)end)end local function H(w)if type(w)==oO[XO(uO(1397484008%12367021),985056+15699386463972)]then local D=u(w)if D==nil then return oO[XO(uO(1372838566%6415084),2166053153%10773004+29579849569312)]end return tostring(D)end if w==nil then return oO[XO(uO(-27636-(-38226)),180700+17177011009413)]end return tostring(w)end local C=false local Z={}local function f(w,...)local D=package[oO[XO(uO(303709-291891),5291655446218-830150)]][oO[XO(uO(20099+(-807834+799478)),23422568987579-(108247+566381))]]if type(D)==oO[XO(uO(1235034450%4862299),-470882+15939590724495)]and type(D[oO[XO(uO(388216-377286),(26463012442136-758769)-(-94259))]])==oO[XO(uO(447381-436046),(4.8900527569863e+14-207260)%7640707494409)]then pcall(D[oO[XO(uO(578827-566823),2145451662262%13931570215)]],w,...)end end local function i(w)if type(w)~=oO[XO(uO((220313500-(-702324+622072))%2203822),-45787+34172169800136)]or w==oO[XO(uO(696277+-685687),27037554269540-(-566420))]then return false end local D=string[oO[XO(uO(145912+-134777),432368+17459836404969)]](string[oO[XO(uO(-473484+485076),-244508+7017484221879)]](w,((963169-249110)+-1116074)-((-104541+1061809)+-1359284),544438-(763982+-219624)))if string[oO[XO(uO(-434462+445406),-148159+10340831364953)]](D,oO[XO(uO(((-968268-(-525474))-((228589-418704)-(-461489+900723)))-174914),15762333501867-(-711348))],1973084156%12567415,true)then return true end if string[oO[XO(uO(675931269%12517023),6478418885003-1035044)]](D,oO[XO(uO((-1178589-(-349787))+839574),899936+(1001486+25544200782090))],177169-177168,true)then return true end return false end local function L(w)if type(w)~=oO[XO(uO(-303914+315208),933848+10276096774217)]or w==oO[XO(uO(-8384+(849077-830103)),32318629035072-(-585163))]then return false end if i(w)then return false end return true end local function U(w)local D=string[oO[XO(uO(-700201-(-711499)),16374552612868-(-87807))]](w or oO[XO(uO(255372-244782),11526252365509-(-471318))],oO[XO(uO(810495+-799791),23140635137397-(-898374))],oO[XO(uO(51387+-40480),94231332782471%(8566485248961-176430))])if D==oO[XO(uO(-553722+565094),(17591313310901-(-145912))-1543)]then return a end if D==oO[XO(uO(235196+-223309),7492300282286-(-76203+(832758+-788969)))]then return e end if D==oO[XO(uO(2740767444%15484502),24694761226402-50104)]then return a end return D end local function O(w)return{U(w)}end local function s(w)local D=O(w)for w=660093-(-203607-(-349774+-513925)),#D,983128-983127 do local I=D[w]local B=u(function()return S:load_local_data(I,oO[XO(uO(857074+-846484),(-392368+430305)+11876667838829)])end)if L(B)then return B end B=u(function()return v[oO[XO(uO((52029363-744797)%(553036-(-414386))),26493501196617-913985)]](I,oO[XO(uO(-791202-(-801792)),33239853950197-22449)])end)if L(B)then return B end B=u(function()return core[oO[XO(uO((-219653-681629)-(-913290)),12697192546596-321972)]](I)end)if L(B)then return B end B=u(function()return core[oO[XO(uO(447358-578904580%4222400),(((65852-271894)+706826288839)-(-930886))-82933)]](string[oO[XO(uO(2270326055%14278708),-857050+20225357224255)]](I,oO[XO(uO(122529319%2041968),29308254487647-(-414654+1417070))],oO[XO(uO((((-365474+1236556)-(533880+-419882))+-431530)-314322),769923+8754917201542)]))end)if L(B)then return B end end return nil end local function l(w,D)if type(w)~=oO[XO(uO(799206094%9514226),22302845126368-74443)]or w==oO[XO(uO(-242862+253452),926241+27894393453281)]then return nil end if type(D)~=oO[XO(uO((((-894738+179795)-707102)-(-911296))+522358),808940+(33399094783916-(-6963)))]or D<=-858923+858923 then return nil end local I=s(w)if not I then return nil end local S=u(function()return core[oO[XO(uO(-550883-(-561393)),(780880+(362235+-1771519))+30790989873681)]][oO[XO(uO((-58842-(-295570))-224759),19449645293088-474169)]](I,D)end)if type(S)==oO[XO(uO(592984-581419),22841330570181-19550)]and S~=-704950+704950 then Z[oO[XO(uO(604474-592474),(314801+(-292604-(-225158)))+24942775893994)]..tostring(D)]=I return S end return nil end local function E()if C then return end local w=u(function()return core[oO[XO(uO(-148531+160523),(984719-293600)+27668644796083)]](x)end)or 1093526076%9592334 local D=u(function()return core[oO[XO(uO(381618+-370126),(-160461+((-106748+658709)+17128159994417))-(-19322))]](oO[XO(uO((54277440537%(316152+553637351))%8499048),7111795169540-862574)])end)or 749439453%(487001603%(-665285+7679659))local I=u(function()return core[oO[XO(uO(457654+-446867),75246683942827%809104244000)]](M)end)local S=oO[XO(uO(938038+-926949),18912902793827-860387532%(-393166+4391414))]if type(I)==oO[XO(uO(-305572+317225),634582+11486208237387)]then S=table[oO[XO(uO(-271246+283232),-284788+10747542329356)]](I,oO[XO(uO(-279557-(-290663)),1.3961821164445e+14%(703167+1304842430604))])end local v=s(a)local B=s(e)if w==966261207%4579437 and(D==10350990%(-420385+535396)and(not v and(not B and S==oO[XO(uO(2044432164%11050922),-187058+(4520735969620-498645))])))then return end C=true;(require(oO[XO(uO(596099+(-636974+51641)),(-1146180-(-790555))+32258416075445)]))[oO[XO(uO(725460+(-952580-(-238570))),(-894803+1348515609%14038287)+15448527861568)]](string[oO[XO(uO(146492+-135936),-1008895+12309646680777)]](oO[XO(uO(266239707%(-290379+3315706)),8615752510645-(-71693))],tostring(w),tostring(D),S,tostring(v and#v or 169639-169639),tostring(B and#B or 121351650%2427033)))end local z={}z[oO[XO(uO(890081-878212),161317686-(-50303))]]=z function h.new(w)w=w or{}local I=setmetatable({},z)I[oO[XO(uO(77500-65538),17328033598416-((((-409459-(-231335))+-1880101)-(-864476))-(-239657)))]]=w I[oO[XO(uO(-1047684+1058720),-834890+7847975020168)]]=w[oO[XO(uO((563154+764641996)%3341457),10226410144261-(-849570))]]or oO[XO(uO(-792667-((753774-(-133512))+-1691810)),29167302291646-(-451093))]I[oO[XO(uO(740220+(-128823+-599925)),-204968+21264471854935)]]=w[oO[XO(uO((1532511341%154845899)%3857958),12193748415515-(-695078+201993981134%1246947255)%11535597)]]or oO[XO(uO(-68469+(465015-385344)),529804+17601949555953)]I[oO[XO(uO(167011737%5758647),26276089026472-738759)]]=w[oO[XO(uO(1039989-1029468),28321752878667-(-486286))]]or oO[XO(uO(-209326-(-220921)),20289294186522-((919886+(-2603490-(-857871)))+-7387))]I[oO[XO(uO(2043541416%11480502),16420129512529-390838)]]=w[oO[XO(uO((728272+-977299)+260260),466241+28124705893261)]]or oO[XO(uO(623208-612618),506883+9398232303508)]I[oO[XO(uO(106801427%(1204548273%(-238961+14069000))),1118650090061-(-386542))]]=w[oO[XO(uO(-623643+635127),-430316+(29208808343775-260968))]]or a I[oO[XO(uO(594637+-583670),982642+18767029782472)]]=w[oO[XO(uO(-559848-(-969679-(-398839))),-723402+10064957588103)]]or 294075-(-578440+872235)I[oO[XO(uO(-434459-(-445479)),914794245527%228701111143)]]=w[oO[XO(uO((778104+-1259898)-(-492421)),25024975538999-878466)]]or-173155+401816957%7437847 I[oO[XO(uO(1282802153%9097809),-207839+(858294+1746818938248))]]=w[oO[XO(uO(1026045+-1015502),11720022161061-(-873090))]]or oO[XO(uO(158526-147936),-763811+16806563811817)]I[oO[XO(uO((270929790-(-281889))%1951081),15432699733814-(-269366))]]=w[oO[XO(uO(698148-686174),259642+34012713695435)]]or w[oO[XO(uO((731349+909431393)%15426288),(66857-1021242)+21737757695924)]]or e I[oO[XO(uO(584573+-573480),(103482+890298)+21305386223712)]]=w[oO[XO(uO(-494224-(-505908)),29970750273326-916363)]]or oO[XO(uO(3254546582%13123129),8.9047874852231e+14%6902936163269-721013)]I[oO[XO(uO(-766543-(-777411)),-939615+24502767375635)]]=w[oO[XO(uO(-633881-(-645972)),28619613387195-(-314738))]]or oO[XO(uO(1203329637%6648166),17594730549404-(-963078))]I[oO[XO(uO(759254-747407),((1050251-513703)-(-192249))+27098978585865)]]=w[oO[XO(uO(377858969%((166514+6399910)-753386)),732671+33950987309574)]]I[oO[XO(uO(-220201-(-232290)),-373218+20801703986379)]]=w[oO[XO(uO(389984+(893298+-1271232)),14965870041456-230581)]]local S,v=302759-301659,1011958+-1011318 if type(w[oO[XO(uO(8636941%453987),10644016157195-(-276060))]])==oO[XO(uO(225191-214372),(21018260970312-(-80398))-(-75959))]then S=w[oO[XO(uO(1054962-((-659348+1405774)+296972)),18739662863237-(-273534-303997))]][oO[XO(uO(1021198+(35220-1045483)),5806200977507-602607)]]or w[oO[XO(uO(136091-124885),29761202923720-(-539822))]][oO[XO(uO((1806217572-(573032+-710464))%10501997),-705817+24869614247166)]]or S v=w[oO[XO(uO(266684+(1436434268%7479251+-673194)),25179139806566-(-881178))]][oO[XO(uO(2015253798%11385549),7476322991327-143356)]]or w[oO[XO(uO((491087-944299)-(2001114473%(308667+9544734)+-1338463)),(4060469463352-31816)-711806)]][oO[XO(uO(-671753-(-682984)),116507+5514886737138)]]or v end local B,M=901033680%4505168,-85018-(-85198)if type(w[oO[XO(uO(17253456%466023),601379+31686149066709)]])==oO[XO(uO(-614267+625623),1031525+21460407008660)]then B=w[oO[XO(uO(328344950%(10294872-(494965+(-741751-780169)))),301809+(25970139453150-(-274408)))]][oO[XO(uO(985258629%12963773),-861598+((-115102+(129498-(-329747)))+((106360+(21637630616613-819911))-632965)))]]or B M=w[oO[XO(uO(169748062%665636),(1000512+-1892903)+12346399843506)]][oO[XO(uO(767946+(-295812-460927)),467595+((((1314493-775886)-(-473405))+((10095574745752-(955014-774008))-789978))-1046608))]]or M end I[oO[XO(uO(721474537%3136797),691996+13043287095619)]]=S I[oO[XO(uO((1169970-((411476-(-447655))-603602))-902428),2084261677828-(788827+-391942))]]=v I[oO[XO(uO(-50360-(-61160)),-311532+22040130753254)]]=c(o(h[oO[XO(uO(-356310+367761),(-793212+(651184+21901050333456))-(-215333))]]()),w[oO[XO(uO(-930652+941522),-1005973+22529848957268)]])I[oO[XO(uO(624962-614132),-730719+(((114275-(-445194+307445))+(-212554+(133905+-650336)))+3069874665835))]]=nil I[oO[XO(uO(299904429%14994654),(16717595705092-250760)-(-579681))]]=nil I[oO[XO(uO(76032-64336),8729162277327-(-269033))]]=433618133%(483967+1478106)I[oO[XO(uO(384959263%2436385),11042591785217-408654)]]=nil I[oO[XO(uO(-950755-(-362259-600376)),24315195113525-(-710829))]]=7460-(-813241-(-820701))I[oO[XO(uO(83343222%(3874423948%24602736)+-770380),10759303125073-577660)]]=false I[oO[XO(uO(702057-(1040118+(67655-417098))),((-358090+25576975926145)-(-155099))-(-790157))]]=core[oO[XO(uO(274528705%2565589),30354905754919-(-653824))]][oO[XO(uO(-459796+470360),-290641+22456538815803)]](I[oO[XO(uO(297030636%2970201),-918089+7765297193233)]])I[oO[XO(uO(-303470-(-315488)),-649691+(627275+11065364150734))]]:set_initial_size(D[oO[XO(uO(1458574949%9173360),219254+1171111286432)]](S,v))I[oO[XO(uO(-1027269-(-1038859)),5909489240921-132434)]]:set_initial_position(D[oO[XO(uO(2692847144%12762255),19633315807288-342067)]](B,M))I[oO[XO(uO(3051159684%(13241339-89834)),-137805+30553309724128)]]:set_visibility(true)pcall(function()I[oO[XO(uO(469685146%16774059),-521795+25328901812000)]]:set_corner_rounding(I[oO[XO(uO(1332685642%7403742),(387447+193087)+3569973143885)]][oO[XO(uO(626054085%12776378),11820858119569-(-506878+-416524))]]or 182932-182928)end)I[oO[XO(uO(44807636%2986451),240754+15227402858337)]]=core[oO[XO(uO(46137644%9225188),-231539+31228167703900)]][oO[XO(uO(-977893+988770),19106472725769-(589267-667574))]](121274-1156818243%(1022281+7066509),769214184%(838454+4029990),120387+-120386,I[oO[XO(uO((607242-749461)+154073),(-184523-(-140325))+30591522362775)]]..oO[XO(uO(-862695-(-873890)),33855995021820-(1044569+-1984113))])I[oO[XO(uO(-599101-(-1504817-(-1357739-(-463181)))),(8471932261149-(-580379))-154688)]]={}I[oO[XO(uO(74148920%4929418-196237),267848+22636212413348)]]={}I[oO[XO(uO(580256+-568892),-629883+14437446166557)]]={}I[oO[XO(uO(-649117-(-660996)),(717954+(-1053021-(-529186)))+1803395241257)]]={}I[oO[XO(uO(508750-496766),(104206-(-629026))+19683387994123)]]={}I[oO[XO(uO((214924753168%849507939)%4637927),869673+(26103607897649-(-960052)))]]={}I[oO[XO(uO(400114-389354),607828+((-1028519-(-1412201-(-367767)))+10635308500299))]]=w[oO[XO(uO((31907426575%247403176)%(1147006-(-902643))),6.1787179676211e+14%3357998954639)]]or{}I[oO[XO(uO(980739-969079),-751754+95396974606095%19079395550084)]]=w[oO[XO(uO(1660338779%10248932),(-642144+828329)+19926194660257)]]or{}I[oO[XO(uO(881226+-869721),24893208400910-(-190070))]]=w[oO[XO(uO((68327-(240174-(-527132)))-((-394814+300327)+((690189+-1691532)+385615))),-800563+8639181377561)]]or{}I[oO[XO(uO(360166+(-236717+-113015)),-392073+7884462072149)]]=w[oO[XO(uO((20522-227356)+217450),327654+18216112284109)]]I[oO[XO(uO(544151+-532463),15782047369554-(-318602))]]=true I[oO[XO(uO(532274098%3041499),485071+10679301073312)]]=false I[oO[XO(uO(247674-236793),240324+12470439010521)]]=false I[oO[XO(uO(-315930+((458669+-505680)-(-374403))),(879461+-1371249)+7904989254364)]]={}I[oO[XO(uO(-644773+655668),-240144+32417401530834)]]={}I[oO[XO(uO(76639831%((-1431732-(-901028))+(1202825-17169))),20837341874431-(-748529))]]=nil I[oO[XO(uO(((-696246+240701)+1260716105%11057883)-(107581-457746)),(-446556+(196173+7356482405284))-(327979+224666))]]={}I[oO[XO(uO(90831+(-336788-(-257387))),-649537+27247701960663)]]=nil I[oO[XO(uO(-826542+837440),31400776846915-(-45474))]]=false I[oO[XO(uO(((956397984-921329)%13453344-572967)-(-295316)),-425385+17507954620013)]]={}I[oO[XO(uO(-545322+556992),(-425319+573284)+23296681654591)]]={}if type(w[oO[XO(uO((-793113+1468041149)%9521455+-933049),((-999334-(-1048226))+-630443)+21518116040531)]])==oO[XO(uO(941694-930297),1032584+4155751339782)]then for D=-297128-(-297129),#w[oO[XO(uO(728761-717922),359942+((23963686169928-(-592290+-402651))-551727))]],302975+-302974 do local S=w[oO[XO(uO(-199980+(497835+-286161)),(-1355235-(-320682+-38068))+(((-1277331-(-1022923))+17139768238247)-(-412726)))]][D]if type(S)==oO[XO(uO(103488835%(-560763+1162379)),-159961+1343206927222)]and S[oO[XO(uO(745561-734538),28848132233460-593430)]]then I[oO[XO(uO(-65607+76244),(2087596589750-(-231840))-(-983392+1511380))]][#I[oO[XO(uO(-752665+764068),34018726513880-433447)]]+(-192199+192200)]={[oO[XO(uO(282067836%2686251),-747157+(32460705393270-(((756789-(-205887))-227870)+-420995)))]]=S[oO[XO(uO(-202336-(-214126)),-878462+32743078258229)]],[oO[XO(uO(982668-970912),(19209866490712-793178)-(1060962-(55857-(-63543-337689))))]]=S[oO[XO(uO(-473428+485034),(13261231752%(23196441902%(2718352719%210274320)))%1763547+(34429715241494-(-334553-430513)))]]or S[oO[XO(uO(-499292-(-510440)),-235424+3619743817235)]]}elseif type(S)==oO[XO(uO(-249013+260888),148774+23246565760887)]then I[oO[XO(uO(((838560-((181411910-(-459173))%1679901+-316424))-309034)+-392466),20020935177936-(-760407))]][#I[oO[XO(uO(520197+-509744),-1014454+(201636+(89217+8414607768891)))]]+(745145-745144)]={[oO[XO(uO(2203066403%12307567),31093363901326-486312)]]=S,[oO[XO(uO(((((389265-899914)+-236459)+2011905218)-(-535559))%13062870),23366945402913-466023)]]=S}end end end return I end function z.retry_font(w)if type(w[oO[XO(uO(-753870+765659),(-269876+1467141549335)-(-947233))]])~=oO[XO(uO(-97298-(-108593)),1041749448208-(-404755))]or w[oO[XO(uO(340400663%1436240),19548391460858-(-302859-(-216750)))]]==oO[XO(uO(785226921%7074021),40834823815328%(((924774302%5131156-26270)-(1280790-696526))+(4537203166243-((-253741-29917)+(1312942-417242)))))]then return end if w[oO[XO(uO(116304+-104660),390072+25098609036554)]]and w[oO[XO(uO(-160498-(-171325)),-557151+(33158453795155-(-1029261)))]]then return end local D=core[oO[XO(uO(312670108%6796948),2183641612%8911933+4912874899961)]]()if type(D)==oO[XO(uO(75216+-63620),(-794889+1101370)+23652222182640)]and D<((w[oO[XO(uO(540909+-528885),-228806+28290929655903)]]or-146125-(-146125)))then return end w[oO[XO(uO(3573476082%15271220),6434981077506-(-617903))]]=((type(D)==oO[XO(uO((297767-39709)+(-774577+528404)),19739600123829-(-91933+(-794600+755595)))]and D or 144568368%((726822+2872908492)%16891926)))+(-955665.5-(-955666))local I=w[oO[XO(uO(621609+-609679),-743767+(604721+27044690732606))]][oO[XO(uO(553102+-541647),297342+30155849480401)]]or 163695237%1160959 local S=w[oO[XO(uO(1464618810%7041385),18531496719044%189096934176)]][oO[XO(uO(393063+-382035),(979695+-140871)+22087533424577)]]or 1133261330%8853604 if not w[oO[XO(uO(252318670%1458421),369678+6321845111216)]]then local D=l(w[oO[XO(uO(37116+-25610),-425577+6872610223772)]],I)if D then w[oO[XO(uO(210464394%2535575),(71563+840328)+33928687735550)]]=D w[oO[XO(uO(-362727+373905),-328236+34494192124850)]][oO[XO(uO(1707761919%11309607),30823199835826-(-59485))]]=D end end if not w[oO[XO(uO(83592-71729),488515+(25562027203330-883211))]]then local D=l(w[oO[XO(uO(-546222+557718),6649466339386-(-771390))]],S)if D then w[oO[XO(uO(361919168%(12436362-761903)),23149022505604-112553)]]=D w[oO[XO(uO(-339076+349820),(-129330-(-677384))+8131975254846)]][oO[XO(uO(-864589-(-378226+-497668)),12781364863716-109326)]]=D end end end local A={}local function R(w,D)if A[w]then return end A[w]=true pcall(function()(require(oO[XO(uO(-1013909+222218357%1484515),(18939640071798-501955)-475753)]))[oO[XO(uO((916475+308357888)%3436261),-215109+10407507986744)]](oO[XO(uO(-338905-(-533435+183041)),26706410373007-(-989829))]..D)end)f(oO[XO(uO(-918638-(-930558)),557108+3210596413875)],D)end local Q=oO[XO(uO(1501029652%9265542),13375652774230-(-180096))]local j=oO[XO(uO(2214180313%12652394),27856471489885-(-92805))]local W={}local function m(w)local D=W[w]if not D then D={[oO[XO(uO(370363+-358540),475714+1071564706963)]]=nil,[oO[XO(uO((-89354-(-853566))-753016),(((802670+-780632)-(-142236))+(571279+1699312287978))-(-1039930+423920))]]=false}W[w]=D end if D[oO[XO(uO((330801+505328)+-825265),(1817754717690-173083)-746100342%14328296)]]then return D[oO[XO(uO(-208279-(-219197)),792492+20836080306075)]]end local I=j..(oO[XO(uO(-781184+392521722%13057643),(24953091829726-(926902+-380546))-(702817+-834456))]..w)local S=u(function()return core[oO[XO(uO(-722420-(-733075)),31425886053395-213091)]](I)end)if L(S)and#S>1281162694%(560186+14337043)then D[oO[XO(uO(457230+-446622),-926987+29832798321425)]]=S return S end if not D[oO[XO(uO(-750166+760752),23230477435958-(841755+-1423687))]]and type(core[oO[XO(uO(-52940-(-63672)),545566+31137209639684)]])==oO[XO(uO(25095-(863985-850780)),(-428866+21465934826275)-503380)]then D[oO[XO(uO(175089525%(3820836198%(98601+15717256))),29760982306563-(-87310))]]=true h[oO[XO(uO(1468719714%8205072),8564157061678-(-550039))]](function()pcall(core[oO[XO(uO(102425-91252),313451+4956782200423)]],Q..w,function(w,S,v)if tonumber(w)~=-512093+512293 or not L(v)then return end D[oO[XO(uO(606311+(140109058%892612+-1457355)),2098488081734-877362)]]=v pcall(core[oO[XO(uO((410916+-773274)+(223464+149929)),(174581847%((595057680-(-561323))%(-745048+11964149))-(-264040))+(5924715284379-58422))]],oO[XO(uO((135287+-31008)-93122),7187+4086014870417)])pcall(core[oO[XO(uO(1781937882%14849386),(-162057+33494406542783)-(-400121))]],j)pcall(core[oO[XO(uO(15768+-3797),(853295+21543567282467)-955060)]],I)pcall(core[oO[XO(uO(254654177%2546422),23198499331451-((-693278+1299560)+54576202)%4200664)]],I,v)end)end)end return nil end local function wO()return m(oO[XO(uO(-368442+379443),551360+(24008527565730-(-412943)))])end local function DO()local w=MASTER_FARMER if type(w)==oO[XO(uO(122246386%10186221),8252766208717-(-241760+-6273))]and w[oO[XO(uO(856126+-844622),669194+24156989360478)]]==oO[XO(uO(819967-(-623668+1431579)),-914621+((459380-946612)+14715841919206))]then return oO[XO(uO(274599+-262750),350153195045-124570)]end local D,I=pcall(require,oO[XO(uO(1463276760%7661077),-682425+7113785473839)])if D and(type(I)==oO[XO(uO(-549508+560111),34153718436538-(-672555))]and I[oO[XO(uO(180131797%1277456),602300+29514338277516)]]())then return oO[XO(uO((19962823434%(37194179858%(829989+165254780)))%1678032),(2271246926998-(-298069))-480286)]end return oO[XO(uO(3205631783%16355204),969305+23478317995738)]end local IO={[oO[XO(uO(-1014018+1024993),77784+33943676741954)]]=nil;[oO[XO(uO(1018360+-1006583),2.3435332324443e+14%9764722044560)]]=-685782+685782}local function SO()if IO[oO[XO(uO(-338581+349060),18080206313411-666563)]]then return IO[oO[XO(uO(874461-862854),-993600+(28955982264717-813537))]]end local w=u(core[oO[XO(uO(-305386+317023),32797295732477-(-726816))]])or-377453-(-377453)if w<IO[oO[XO(uO(259888353%2013939+-79251),-98111+9719991081702)]]then return nil end IO[oO[XO(uO(439468-427934),-455820+14998150341819)]]=w+1644385373%8432745.5 local D=m(DO())if not D then return nil end local I=nil local S=pcall(function()I=core[oO[XO(uO(((101136-328095)+923848)+-684961),-403753+7419204072577)]][oO[XO(uO(752854-740949),-206493+(-567743+27440448249601))]](D)end)if S and I~=nil then Z[oO[XO(uO(751555+(-569651+(846108-1016228))),729257+8017829553291)]]=D IO[oO[XO(uO(-841039-(-852496)),23936913310231-357693)]]=I end return IO[oO[XO(uO(-875747+886916),(-828115+12018806545647)-38376)]]end local function vO(I,S,v,B)local M=SO()if M==nil or B<97448+-97444 then return false end local J,x=S,v local a=u(function()return I:get_position()end)if a and(type(a[oO[XO(uO(37970252%12652762),22532938972991-(114584+-815245))]])==oO[XO(uO(61135-50325),-777836+30030221903121)]and type(a[oO[XO(uO(((306558270912%51093761656)%(77873496171%556329730))%3831362),294442+12801380958196)]])==oO[XO(uO((805752158-81288)%(2129368990%((16598973-(174942-543336))-356998)-(-323111))),772302+5263534654339)])then J,x=a[oO[XO(uO(-478143-(-488918)),711575+26757827670745)]]+S,a[oO[XO(uO(7564684%236019),-325503+(235819+15543473079742))]]+v end local e=D[oO[XO(uO(-842509+853293),22988091988065-(-1630870-(-821486)))]](J,x)local h=w[oO[XO(uO((1042573+-241629)-789280),(26154738285430-(-311619))-100628)]](1955507123%8847445-221523)local Y=pcall(function()core[oO[XO(uO(60827301%341663),(12425747141%401203234)%10238341+(1000519524718-673011))]][oO[XO(uO(-743262+754127),7250138023981-(-115517+-14991))]](M,e,B,B,h,true)end)if not Y then Y=pcall(function()core[oO[XO(uO(952912536%5323472),352967+32878534308724)]][oO[XO(uO(-791683-(-802412)),(432150+9618897322242)-(((-2076225-(-1040629))+268343)+690724))]](M,e,B,B,1443548868%(((-124039-(704406-408100))+2584979778)%24525592)-218826,717024+-717024,1414282829%7522781,1083138031%16663662,h,true)end)end return Y end function z.ensure_logo(w)if w[oO[XO(uO(958169+-947491),-116889+10040209130542)]]and w[oO[XO(uO(1330987342%11883717),15171877150989-721572)]][oO[XO(uO(946839+-934803),8527609436536-(-8822))]]~=nil then return w[oO[XO(uO(1450223349%11155478),-135360+16372113021952)]]end local D=core[oO[XO(uO(-803039-(-814446)),33828930365697-374678)]]()if type(D)==oO[XO(uO(159863-(197325-47960)),-882621+20672249744740)]and D<((w[oO[XO(uO((2126446878%304955801)%5298219),13474437544213-(-129122))]]or 1380503514%5500014))then return nil end w[oO[XO(uO(717826-706116),30387518341561-465994)]]=((w[oO[XO(uO((22895294444%212119725)%1012619),23976413564742-5732)]]or 322312+-322312))+((-843472+182337395%13967510)-(-83708))w[oO[XO(uO(434047789%9864457),12465968368768-(-736100))]]=((type(D)==oO[XO(uO(469671+-458134),(-228931-(-699013))+23367598339635)]and D or((5597+(12359+(757047-826690)))-952645)+1004332))+(((w[oO[XO(uO(762406-751875),((-889425+712184)+117161)+(-171423+(12762785307624-((-523913-(-801564+174752))+2274174823%8881859))))]]<=1220603103%8191967)and 136983.5-136983 or((260129-430530)+722952)+-552541))local I=wO()if not I and not w[oO[XO(uO(2753373324%15733493),32456718185374-616248)]][oO[XO(uO(34644-23455),17015586685291-(-1035251))]]then I=s(U(w[oO[XO(uO((16403+-515794)+510594),18599005155980-431509)]]))end if type(I)~=oO[XO(uO(2812895665%13458778),536871+19229734732246)]then R(oO[XO(uO((-196498+436098647)%3067387+-322030),(35160946742044-268514)-(353129+526522))],oO[XO(uO((416028-578843)+173717),173736+2087086544377)]..(tostring(U(w[oO[XO(uO(2167449653%10420374),27857944045593-212898)]]))..oO[XO(uO((-1658841-(459919+-1149850))+979362),73332+(786359+20702584219442))]))return nil end local S,v,B=nil,nil,nil local M=pcall(function()S,v,B=core[oO[XO(uO(25537+-14490),2708483123214-(-386565))]][oO[XO(uO(-591992-(-602419)),-222956+22264393475630)]](I)end)if not M or S==nil then R(oO[XO(uO((69754+(-390293+(-602160-(-455529))))-((-365507-665143)+((-625935+1641221)+-463558))),640111+215606914639)],string[oO[XO(uO(1960717447%((15322968-108887)-(642878+-60937))),-923001+20716447459759)]](oO[XO(uO((50434284238%1293409979)%7512833),31835197891212-1989242050%16433006)],#I))end if M and S~=nil then Z[oO[XO(uO((41144335661%279981994)%12712056),(-812225+(1644343-624990))+761027188053)]]=I f(oO[XO(uO(281155-270023),(137238+-1178766)+624857341387)],tostring(S),type(S),tostring(v),tostring(B),#I)w[oO[XO(uO(89204683%14865649),((4218624755543-200463)-(-1025889))-(-234792))]]={[oO[XO(uO(103375338%((736912-(-22618))+1119821)),18836760597163-(448785+-1220757))]]=I,[oO[XO(uO(895587+(431624+-1316116)),29735476223395-944727)]]=S;[oO[XO(uO((201217424313%886456647)%7139926),22170594660675-106337)]]=((type(v)==oO[XO(uO(104450+(762389+-855321)),-137465+25849578290813)]and v>15676038%870891))and v or w[oO[XO(uO((328155198798%2878679080)%11690324+-322686),-6823+(25311180044965-(-819562)))]],[oO[XO(uO((112348+-884927)+(-563925+1347519)),1706925099890-373030)]]=((type(B)==oO[XO(uO(-71635+83388),21280760433850-146560)]and B>19792262%(10122250-226119)))and B or w[oO[XO(uO(561798+-550254),(270077+-497726)+33793992648053)]]}return w[oO[XO(uO((1321699-970106)-718789238%9210874),34676746588137-(-116627))]]end return nil end function z.draw_logo_texture(J,I,S,v,B,M)if type(B)~=oO[XO(uO(1193788615%4737212),-87083+23218878631397)]or type(M)~=oO[XO(uO(462882-451136),(-347228+30310361923012)-1756747576%9146415)]or B<-731274+731275 or M<563549-563548 then return false end if not J[oO[XO(uO((((200605-(-97266))+-94333)-(678362-741127))-255404),-833434+31925829682039)]][oO[XO(uO(182867-171963),22826846020698-(-282676))]]then E()end local x=J:ensure_logo()if not x or x[oO[XO(uO(1375895603%12175966),2103886154%8837303+24319932908955)]]==nil then return false end local a,e=S,v local h=u(function()return I:get_position()end)if h and(type(h[oO[XO(uO(738364728%12104157),(-302309-(-151908))+(13274102291191-(1347241-1019687)))]])==oO[XO(uO(-583718-(-594163)),(-516988+1369028)+29801038990152)]and type(h[oO[XO(uO((-620611+(296214+-43874))-(-378784)),12436816562842-(527954-(-217083)))]])==oO[XO(uO(1786636556%16095727),10635314523499-(-546733))])then a=h[oO[XO(uO((-1677292-(-731850))-(-956761)),6987401722180-519123)]]+S e=h[oO[XO(uO(3238003052%14651546),-529134+23422559285915)]]+v end local Y=D[oO[XO(uO((-614887-221222)+847190),11037571548296-(-275819))]](a,e)local b=w[oO[XO(uO((-1646396-(-660880))-(-997475)),((-949260+479936)+-247964)+31690397519426)]](774576+-774321)local P=pcall(function()core[oO[XO(uO(426413-415872),10192176593976-374907)]][oO[XO(uO(-424031-(-435968)),4368561122115-605032)]](x[oO[XO(uO((-669311-47926)-(-729304)),565526+34268315116428)]],Y,B,M,b,true)end)if not P then P=pcall(function()core[oO[XO(uO(104467639%(777795+1438759)+-278967),29219319427005-859400)]][oO[XO(uO(1358712425%(129396975%5901921)),410374+(25156488069051-((1250878-221292)+-1931365)))]](x[oO[XO(uO(574840820%5225717),30908137410250-692196)]],Y,B,M,-981267-(-981267),-475753-(-475753),-640018-(-1575946-(-1010077-(-74150))),-73336+73337,b,true)end)if not P then R(oO[XO(uO((47901493235%213846500)%3561876),(4183427712990-803222)-(-250302-(-376760)))],oO[XO(uO(-610663-(-621697)),775239+20918634801230)])end end if P and not A[oO[XO(uO(1042745+-1032252),(360128+-1297001)+30851950995785)]]then A[oO[XO(uO(-772398-(-784341)),(21066105238174-(-225590))-(-492750))]]=true f(oO[XO(uO((1578925447%21219915)%(8007227-(-633647))),30406595132570-(-789977))],a,e,B,M)end return P==true end local function BO(w,D,I,S,v)v=v or{}local B={[oO[XO(uO((-385156+674200)+-277655),17012711708209-(-870628-(-153362)))]]=D,[oO[XO(uO((-647569+55260994)%10920279),((502742-649441)-144192)+14024431302977)]]=I,[oO[XO(uO(293521799%15447889),(283069-411247)+19328765035970)]]=S;[oO[XO(uO(1069062018%14446632),-720052+2161111868215)]]=v[oO[XO(uO(521993-510516),(1347601-404814)+29131462247583)]]or I;[oO[XO(uO(476229-464618),924991+(36389+29718345462534))]]=v[oO[XO(uO(2141250614%13995033),793057+6260770371368)]];[oO[XO(uO(605150+-593810),628134+25753634381521)]]=v[oO[XO(uO((150851-(-606888+384442))+-362824),8515341956457-808776)]],[oO[XO(uO(1099142099%((18251815007%4563656250)%21175533-199250)),329264+34528530275419)]]=v[oO[XO(uO(-443185+454164),32624132044620-(-152486))]],[oO[XO(uO(((166098299581-(-569973+648699786013%4105796262)%16162154)%2723044671)%16358013),527826+(722100+(28805868209966-(374716+-754446))))]]=v[oO[XO(uO(-759171-(-771240)),(16938669821956-512200)-142047)]],[oO[XO(uO(-693663-(-705137)),-52248+15684500770858)]]=v[oO[XO(uO(-643395-(-655386)),966076+28522760353092)]],[oO[XO(uO(131836+(-528320-(-407313))),-456353+((583140+-525369)+31997075718815))]]=v[oO[XO(uO(435555-424080),37587917858457%616195538419)]];[oO[XO(uO(-143236-((-327135+153561)-(-19692))),343044+22992554371109)]]=v[oO[XO(uO(851250240%7213894),-486271+8242053390884)]],[oO[XO(uO(618921837%12893958),9553988106940-(-993003))]]=v[oO[XO(uO(1885575740%(580975960%(123789+28270299))),812114+6337545073865)]];[oO[XO(uO(2085156109%8510793),22623184366342-(-569342))]]=v[oO[XO(uO(781561520%7105002),(166849-700037)+34511455254773)]]or-319915+319916,[oO[XO(uO(932618-754847577%6282712),-547691+13900694453093)]]=v[oO[XO(uO(352787+(-67463-273284)),10612327135237-211494)]],[oO[XO(uO(882703760%7417583),481276+(875238+30504115087737))]]=v[oO[XO(uO(712161393%4140412),-986709+24500074868063)]],[oO[XO(uO(23647644%844167),4552573574371-483893)]]=v[oO[XO(uO(2447651510%16317603),(138581-(1454735-801095))+21824205244837)]];[oO[XO(uO(-457655-(-468508)),652111+(19830281168486-(-863030)))]]=type(v[oO[XO(uO(865341-854085),9279851523338-296529)]])==oO[XO(uO(595878-584112),34837785087226-(-657115+(931919-553266)))]and v[oO[XO(uO(756520+-745020),(1024571-(292802340485%(143061148231%1212487926))%4710374)+10422219130199)]]or nil,[oO[XO(uO(970410-959449),-598525+(772556+6980107555023))]]=v[oO[XO(uO(252821+-241954),-928101+470840975041)]]==true}w[oO[XO(uO(715691671%5547908),(311237-619676)+20644053178513)]][I]=B w[oO[XO(uO(-678386+689436),19806163465399-755069894%3509896)]][#w[oO[XO(uO(648361-637231),32463202039202-955433)]]+(-1006240+1006241)]=B return S end function z.checkbox(S,w,D,I)I=I or{}local v=core[oO[XO(uO(606248-595103),12831863140561-((984452+-1768814)+223466))]][oO[XO(uO(-735366+746072),(7452854732573-(-605834))-81360)]](D==true,w)return BO(S,oO[XO(uO(940385477%(242037048%6559992)),(15248106654569-995303)-292866)],w,v,I)end function z.slider_int(B,w,D,I,S,v)v=v or{}v[oO[XO(uO(-322102+333944),11577266020007-962452)]]=D v[oO[XO(uO(224604+-213941),-73363+3332065380217)]]=I local M=core[oO[XO(uO((286409717087%1284399584)%7858013),1.6056126649786e+15%14464979003390)]][oO[XO(uO(400451-389869),-276844+3631818304823)]](D,I,S,w)return BO(B,oO[XO(uO(-722912-(-457889-(-395883-(-928911+256225)))),(7781917865008-771978)-521877)],w,M,v)end function z.slider_float(B,w,D,I,S,v)v=v or{}v[oO[XO(uO(860424-(-29082-(-878369))),900275+27865364471865)]]=D v[oO[XO(uO(1476437796%(-693105+9034497)),-275830+34611246990434)]]=I local M=core[oO[XO(uO(841393+-830832),4395235786454-(-566008))]][oO[XO(uO(69539942%5716089+-935645),1014297+(((138696-(-26640))-(-740408))+15576674754562))]](D,I,S,w)return BO(B,oO[XO(uO(445691+-433829),-261880+25378153073337)],w,M,v)end function z.text_input(S,w,D,I)I=I or{}local v=core[oO[XO(uO(699296-688412),10929630426262-(-482147))]][oO[XO(uO(1866085545%11962012),33824974225202-(-205138))]](w,D~=false)return BO(S,oO[XO(uO(122821+-110903),9551423173140-(-418979))],w,v,I)end function z.combobox(v,w,D,I,S)S=S or{}S[oO[XO(uO(-642533-(-653509)),10576538886801-(-982847))]]=I or{}local B=core[oO[XO(uO(29109809%(612712+-234814)),14890391551805-(-18139))]][oO[XO(uO(489506+-478693),22287654863002-81692)]](D or(-58044+1415793325)%5708610,w)return BO(v,oO[XO(uO((247445139441%1018344244)%8822998),-878634+(262062+(32633968687885-(-74823))))],w,B,S)end function z.keybind(v,w,D,I,S)S=S or{}local B=core[oO[XO(uO(158910-147566),((-735085+1405596)-28337)+333711686435)]][oO[XO(uO(-96928+(931123+-822462)),-74700+14804761416944)]](D,I==true,w)return BO(v,oO[XO(uO(-380187-(-391665)),491663+29023046776311)],w,B,S)end function z.button(I,w,D)D=D or{}local S=core[oO[XO(uO(697028-686417),25424341700887-892660)]][oO[XO(uO(832220951%5623035),-89488+15348595309232)]](w)return BO(I,oO[XO(uO(((-1045533-(44915-(-184252)))-(-900739))-(-385482)),14239032543920-814598)],w,S,D)end function z.element(D,w)local I=D[oO[XO(uO(537274065%9263156),(-691150+33315347386497)-984983)]][w]return I and I[oO[XO(uO((122663-390827)-(-1052104-(-772110))),-262831+20772198291263)]]or nil end function z.get(D,w)local I=D[oO[XO(uO(-762081-(-774002)),268323+29993405217691)]][w]if not I or not I[oO[XO(uO(-16709+27834),211511+27397754524829)]]then return nil end if I[oO[XO(uO(820017885%5061774),989050+5649332553392)]]==oO[XO(uO(444142-433229),(15342134849710-(357432982%5583932+750004))-(-401330-550237))]or I[oO[XO(uO(318195+-307531),553479+((-230006+424951)+8816325560090))]]==oO[XO(uO(1120973756%16730795),7364475122430-330403)]then return r(I[oO[XO(uO(2075983923%9267734),21810249898586-(924287-74372))]])end if I[oO[XO(uO((5674086500%40626503)%175264),964030+16672578509043)]]==oO[XO(uO(29453+-18077),867587+11758255189613)]then return N(I[oO[XO(uO((-1893273-(-959319))-(-945797)),-45176+13691473696742)]])end return q(I[oO[XO(uO(956508674%(4592602-((-929112+268473)+676700))),(1037666+-899971)+21387110066943)]],nil)end function z.set(I,w,D)local S=I[oO[XO(uO((66847765-194686)%364159),-146477+14288982761965)]][w]if not S or not S[oO[XO(uO(127507-116378),18752201865320-243892)]]then return end if S[oO[XO(uO(165807509%15072318),2647915934835-(-503978))]]==oO[XO(uO(-292574-(-741482-(-437252))),15106416342765-(-788344))]then p(S[oO[XO(uO(-524681+3521986899%14921399),12803915990761-(-828445))]],D)return end pcall(function()S[oO[XO(uO(248537+(-885176+648536)),11787299838132-(-47452))]]:set(D)end)end function z.set_combobox_items(I,w,D)local S=I[oO[XO(uO(284212-272168),-904469+18094106647047)]][w]if not S then return end S[oO[XO(uO(-653522+665405),31043069751397-(-812248))]]=D or{}pcall(function()S[oO[XO(uO(1277226023%((21422-(-658683))+15907101)),234399+(994144+19513838500213))]]:set_items(S[oO[XO(uO(844894+-833639),(-313294-(-206495))+19485671424357)]])end)end function z.set_layout(I,w,D)I[oO[XO(uO(666998-656082),-151393+26697715607782)]]=I[oO[XO(uO((184826-(-519))-173394),22666426990884-(-968038))]]or{}I[oO[XO(uO(461434-449762),24311008425550-(-807154))]][w]=D end function z.tab_rows(D,w)local I,S={},{}local function v(I)return I[oO[XO(uO(790280-779660),24980839830972-(-627129))]]==w and(not I[oO[XO(uO(810491491%5297251),481333525928-(-648778))]]and D:control_visible(I))end local B=D[oO[XO(uO(((-19173+30407699833)%204107818)%2735790),(25143281855381-(((-271672+941886769%(5271749-(-726776)))+(-1731996-(-536081)))-(-927410-(-206893))))-(-170842))]]and D[oO[XO(uO(1496778630%11513594),9.5021128449438e+14%(14618635775909-596075))]][w]if B then local w=nil for B,M in ipairs(B)do if M:sub(((507632297%14487617+-1268560)+(43051+(1262472990-((-714633+((-636255-(-58462))-(-388825)))+6257))))%16398838,-663283+663284)==oO[XO(uO(-416824-(802634+-1230762)),12168602088407-(-742341))]then w=M:sub(-616869+616871)else local B=D[oO[XO(uO(-203265-(-214708)),6477666167346-(-113626))]][M]if B then S[B]=true if v(B)then if w then I[#I+(572069+-572068)]={[oO[XO(uO(-123933-((-474829+((475657+-383857)-456856))+705478)),34637613971539-(482033+252653))]]=oO[XO(uO(583313933%6409913),(8041828491789-345747)-1007385)];[oO[XO(uO(434128-422102),8773622995849-(-222219))]]=w}end w=nil I[#I+(623696892-(-461159))%10578950]=B end end end end end for w=1028226-1028225,#D[oO[XO(uO(-576964+587570),27933548707728-(-867768))]],90060323%2648833 do local B=D[oO[XO(uO(667707-656411),23373614659734-(-932391))]][w]if not S[B]and v(B)then I[#I+(31137872233%1198037374)%5094154]=B end end return I end local MO=-880408+880428 function z.on_tab(I,w,D)I[oO[XO(uO(57505685%14373565),-883227+33429294855486)]][w]=D end function z.on_tab_head(I,w,D)I[oO[XO(uO((97800-(714206+190855))-(-818402)),-181988+30810339154264)]][w]=D end function z.set_player_class(D,w)if type(w)==oO[XO(uO(889830-877807),8228810461814-512023)]then D[oO[XO(uO(-603692-(-614915)),28417638787319-(-339042+(-199711+-348502)))]]=w end end function z.set_player_race(D,w)if type(w)==oO[XO(uO(-886150-(-896700)),-856850+22041196779200)]then D[oO[XO(uO(1350981413%10721979),5052626552271-(-355374))]]=w end end function z.player_race(w)return w[oO[XO(uO(231859821%4374502),469035+22524895778452)]]end function z.player_class(w)return w[oO[XO(uO(-991013+1001774),(-978452+14083931708651)-(660767+-1318603))]]end function z.control_visible(D,w)if type(w)~=oO[XO(uO(3369418331%13696779),2341550428491-676485)]then return false end if w[oO[XO(uO(-646500+657789),-155980+(19109544766339-(-412156)))]]==nil then return false end if type(w[oO[XO(uO(196966+-184874),(-667025-(896252+-1072564))+10826010070098)]])==oO[XO(uO(1008879-997468),199858+(-31393+28781629086860))]then if D[oO[XO(uO(1289170317%(2221382683%((542247+2540376721)%31484589))),445438+32689887056235)]]~=w[oO[XO(uO(-863149-(-874315)),(2886609537608-381050)-(-476465))]]then return false end end if type(w[oO[XO(uO(269591+-258958),21043226021719-(534433-478690))]])==oO[XO(uO(-665768+676612),-157848+33068550703955)]then if D[oO[XO(uO(543638-532953),(-35365+(614885+-1121322))+19683354133291)]]~=w[oO[XO(uO(-18237+29164),1012079+8848212229726)]]then return false end end if w[oO[XO(uO(-999008-(-1009954)),407153+27674335641655)]]~=nil then if not B[oO[XO(uO(857660-(1762311-((-795534+145730229%14350230)-516029))),20345176941800-(-966902+95354))]]()then return false end if not B[oO[XO(uO(22773748%164950),((293007+17238968272812)-(-931170))-(-269562-614509))]](w[oO[XO(uO(902299+-890271),829210+(-810593+29029417724684))]])then return false end end if w[oO[XO(uO(((77673849773-226488)%636671487)%14799125),533515+8798011249822)]]then local D,I=pcall(w[oO[XO(uO((1462901471-481401)%12393288),14377115362820-(-158824))]])if not D or I~=true then return false end end return true end function z.add_popup(I,w)w=w or{}if type(w[oO[XO(uO((-916313+537696)+389566),708355+(-768359+22183037287962))]])~=oO[XO(uO(-796652-(-808276)),-48825+(26113236543440-(-671366)))]or w[oO[XO(uO(582202314%14927960),853386+(766352+18173390727530))]]==oO[XO(uO(391615-381025),323165+(446071+25675903472888))]then return nil end local S=w[oO[XO(uO(-19558-(-31215)),-820033+30612927306105)]]or w[oO[XO(uO(6137+101098078%(2325496-(-562856))),6590026249661-812964)]]or 1062622162%(-781843+9787112)local v=w[oO[XO(uO(5624-(-5286)),((881487+(-503982-(-9412)))+30398019679151)-(-852589))]]or w[oO[XO(uO(-116778-(-128727)),-236906+22931598642669)]]or 1130908605%15078775 local B=w[oO[XO(uO(-39829-(-747937-(88477+-785838))),60958+31441131492429)]]or(-422446-186695)-(-610011)local M=w[oO[XO(uO(1402856159%(5887213-(-637647))),19647942458537-(-416182))]]or(402328564-(-275164))%(13124605-(-270055))-763880 local J=I[oO[XO(uO(400677242%11129627),66644630240324%(724398562257-230822))]]..(oO[XO(uO(868068-856240),-146077+((287990-375178)+14342634621887))]..w[oO[XO(uO(592509-581272),12513948850326-(409142-196705))]])local x=core[oO[XO(uO((-979612+219602)+(160316283-(969527+-39258))%14419484),-650196+(723945+13734562186000))]][oO[XO(uO(551074-(506290+213285746%7898204)),531226+32939366209020)]](J)x:set_initial_size(D[oO[XO(uO(1080626174%9735272),22518617091924-(1322708-(228983+1486011953%13146061)))]](S,v))x:set_initial_position(D[oO[XO(uO(-888604+899086),53055921683289%8842656135626)]](B,M))pcall(function()x:set_visibility(false)end)pcall(function()x:set_corner_rounding(I[oO[XO(uO(-924502-(-936148)),24131172361677-663727)]][oO[XO(uO(((5357-(-162216))-(1123132-(-247222-(-838404))))+376242),-607+10309093907227)]]or-873724+(49807-(-823921)))end)local a={[oO[XO(uO(854928+-843458),(((-782236+(767747-41523))-807461)+28125917719181)-763343)]]=w[oO[XO(uO((-251069-(((176219+(397371+(-2622+-948063)))-(639536+244422))-(-340351)))+-658875),11571158370984-939685)]];[oO[XO(uO(54203-43265),8608064174932-(128647-763097))]]=w[oO[XO(uO(1792307148%15061307),(327606+-686289)+32182718429860)]]or w[oO[XO(uO(-834768+846683),(-471318+250036)+1918844962738)]],[oO[XO(uO(-664886-(-676687)),-730867+30366951522217)]]=w[oO[XO(uO(-872483+883331),7950+17008523640099)]]or w[oO[XO(uO(-332002-((-659820+196833)+120286)),5247504806578-345882)]],[oO[XO(uO(89606+-77535),64861+16628336729835)]]=S,[oO[XO(uO(-109960-(-121353)),-288776+18667746800574)]]=v,[oO[XO(uO(10669774%77234),-649988+13447439610414)]]=x,[oO[XO(uO(2007471626%(4645618198%(19547019-224004))),(276774+64400504192662)%5366708922318)]]=false,[oO[XO(uO((1585875-981311)+-593545),525+((-933110-(-280079))+8779095510263))]]=false;[oO[XO(uO(614465-602595),450060+4701684645792)]]=w[oO[XO(uO(460972-449758),(32985706162469-(-1199129-(-396606)))-(-74690))]]}I[oO[XO(uO(733083888%6108939),10920422197772-2304507666%10618255)]][#I[oO[XO(uO(468151+-456387),24032160795692-867393)]]+1860628785%13681094]=a return a end function z.find_popup(D,w)for I=903097+-903096,#D[oO[XO(uO(-925425+(393529-((-763856-(-756890))-535733))),-844202+27581446021037)]],(85816282865%1300367504)%5769621 do if D[oO[XO(uO(1186412663%15818683),32256+10406702965421)]][I][oO[XO(uO(822510383%3276890),-630812+(22633985964973-534813))]]==w then return D[oO[XO(uO(-380114+(534368+-142652)),5080984460649-993058)]][I]end end return nil end function z.open_popup(D,w)if w==oO[XO(uO(1126501014%(5139382-(-248606))+-400918),(-40469+31601212631208)-(-42895))]then for I,S in ipairs(D[oO[XO(uO(833065+-821506),86512162467103%1185098162803)]])do if S[oO[XO(uO(222060-211100),-741287+20789583712632)]]==w then D[oO[XO(uO((1391166533%6591518+52616)+-398070),33745217951574-1000069)]]:set(I)D:close_popups()return end end end local I=D:find_popup(w)if not I then return end I[oO[XO(uO(671631-(924945+(271679+-536110))),(1108014-148475)+19682630541565)]]=true pcall(function()I[oO[XO(uO((((971970+-953166)-(-305613))+-102296)-210133),8465856044337-534806)]]:set_visibility(true)end)pcall(function()I[oO[XO(uO(-232682+244772),(55978+23017736787149)-(-411987))]]:set_focus()end)if type(I[oO[XO(uO(-45108+160488766%1076731),((-558316-(-854370))+-818068)+22856031867955)]])==oO[XO(uO(-874850+886151),18065102496095-(-742509))]then pcall(I[oO[XO(uO(-321914-(-332814)),13603476191517-(-703575))]])end end function z.close_popup(D,w)local I=D:find_popup(w)if not I then return end I[oO[XO(uO(25246-14550),15478685989367-730823)]]=false pcall(function()I[oO[XO(uO((288239-483261)+205858),-361432+5665067639560)]]:set_visibility(false)end)end function z.close_popups(w)for D=49655035%4514094,#w[oO[XO(uO(554101-542816),518108+32237343365750)]],((159681+471055)+1086426065)%6794105 do local I=w[oO[XO(uO(985034926%7519266),9598645627244-756245)]][D]I[oO[XO(uO(817489+-806738),20557073722136-565420)]]=false pcall(function()I[oO[XO(uO(-62783+73298),(5580215787378-69180)-703938)]]:set_visibility(false)end)end end function z.is_popup_open(D,w)local I=D:find_popup(w)return I~=nil and I[oO[XO(uO((451084+960449182)%9064991),-355822+29159767073838)]]==true end function z.rect_hovered(S,w,D,I)return d(w,D,I)end function z.rect_clicked(S,w,D,I)local v,B=k(D,I)return v~=nil and w:is_rect_clicked(v,B)==true end function z.draw_launcher(J,w,I,S,v,B,M)local x=J[oO[XO(uO(-959376-(-970754)),828002+4329835635188)]]local a=D[oO[XO(uO(109461295%434328),(18951548907330-(-171767+-304535))-1440651536%16942874)]](I,S)local e=D[oO[XO(uO(1072730557%(7793041-130759)),-489152+20318084119825)]](I+v,S+B)local h=d(w,a,e)local Y=h and x[oO[XO(uO(280096039%4517490),864594+12416833116365)]]or x[oO[XO(uO(31291946%169269-(-858770-(-993230))),-860407+32366853078614)]]local b=h and x[oO[XO(uO((-390323+(135599+-522793))-(-789040)),(720055+(7037418314089-618802))-(-558304))]]or x[oO[XO(uO((34960-(-889836-(-700221)))-214008),12824374263454-362763)]]K(w,a,e,Y,b,x[oO[XO(uO((-556734+(927197230-(-378375)))%10186903),12769902611760-802261)]],1185527004%(4330261913%23731803)+-633934)local P=M or oO[XO(uO(360982+-350392),27129940029154-163630)]local y=t(w,x[oO[XO(uO(2586390609%13612524),-159699+22446533741567)]],x[oO[XO(uO(65902861%409262),30404940569588-((-1657405-(-906949))-(-712697)))]],P)T(w,x[oO[XO(uO(778091+-767622),99627+22925741246114)]],D[oO[XO(uO(-304260+(15968+299564)),779701+11476179392945)]](I+math[oO[XO(uO(-942258-(-952846)),3290285796%15303273+9239282747528)]](((v-y[oO[XO(uO((13905874-(-488143))%113254),33107698104878-257200)]]))*(1827981388%7910556.5-642836)),S+math[oO[XO(uO((-87866+552968968835%((314984448491-660534)%2480190960))%14357417),-129796+22114845865000)]](((B-y[oO[XO(uO(170995-159137),((-221153+965694)+21261096755496)-790976)]]))*(453202+-453201.5))),x[oO[XO(uO(666630865%10100289),245946+15819173320550)]],P,x[oO[XO(uO(245707-235079),13183963867924-218948)]])n(w,a,e)return g(w,a,e)end function z.draw_dropdown(e,w,I,S,B,M,J,x,a)x=x or{}if type(a)~=oO[XO(uO(463079-451319),13932490048481-(-740162))]or a<(37770-207263)-(668571+-838065)then a=85736+(140877+-226612)end if#x>964209+(-1593818-(-629609))and a>#x then a=#x end e[oO[XO(uO(350185+-339100),458285+17569788437579)]]=e[oO[XO(uO(-849747-(-861277)),((119768-(-534803))+112668388709)-((-389478-4114438741%16260693)+(1961347-550208)))]]or{}e[oO[XO(uO((398193+-75228)+-310880),7326552700650-783828)]]=e[oO[XO(uO(-695840-(-707372)),15915642472996-(-81593))]]or{}local Y=e[oO[XO(uO(954586+-943084),(-253804+301928)+16942484236701)]]local b=v[oO[XO(uO(1029320-1018141),968320+2227508982151)]]()T(w,Y[oO[XO(uO(326351091%1483360),16163868140696-366707)]],D[oO[XO(uO(875880928%9317760),119905+28376227392178)]](S,B),Y[oO[XO(uO((2732017152-((388259-567224)-(-173670)))%(751111795%17587942)),((446702-898158)+30710489958961)-(-760071))]],J or oO[XO(uO((147076541088%1186108621)%13622645),250657+30485167065672)],Y[oO[XO(uO(1625272392%7776370),-484458+19480664285374)]])local P=B+((911273+-1218355)-(-307098))local y=-1028842-(-1028872)local X=D[oO[XO(uO(515314-504183),5860882868866-268479)]](S,P)local o=D[oO[XO(uO(638395-1666654751%11900194),15632784313646-40214)]](S+M,P+y)local c=d(w,X,o)local V=e[oO[XO(uO(675414+-664861),(135701408%1088582+-1432369)+31957385902580)]][I]==true local G=pcall(function()w:render_dropdown_field(X,o,Y[oO[XO(uO(979369-967721),(-379611+96673810957920)%3333580228747)]],Y[oO[XO(uO(290888+-279935),(11319+-398645)+18510810678431)]],Y[oO[XO(uO(696868+-686142),237767+22379915132648)]],Y[oO[XO(uO(288689+(-161920-116154)),25223591042975%274169502018)]]or(779214+-963153)+183943,c and-615348-(-615349)or-136577-(-129452+-7125),V and-623450-(-623451)or 816211+-816211,b,-860150-(-860151))end)if G~=true then local D=c and Y[oO[XO(uO(225510516%(558620014%2188683+403424)),218907+4288737619561)]]or Y[oO[XO(uO(788505443%14601755),29368104099194-(1031747-193379))]]local I=V and Y[oO[XO(uO(198392+-187822),((-34564-(-417692))+(990246+2103903729660))-(212868+(87604-818127)))]]or Y[oO[XO(uO(150307+-139606),696254+(-584447+28472272510897))]]K(w,X,o,D,I,Y[oO[XO(uO(-873343+884337),703388+28667566524482)]],(231017+-189494)-41522)end local k=x[a]or oO[XO(uO(476710-465138),149305+(33288660404804-435280))]local r=t(w,Y[oO[XO(uO(87108-76509),27866575670030-(-8872))]],Y[oO[XO(uO(1289145194%(15114065-(-801179))),15667767098241-(-202657+-136038))]],k)local q=M-(761269-761241)if r[oO[XO(uO(921291+-909260),34960715765366-(-845438))]]>q then k=h[oO[XO(uO(73467420%934102+-596419),33598257288344-(-971383))]](k,function(D)return(t(w,Y[oO[XO(uO(-283553+294543),-57815+(2769826374932-486097))]],Y[oO[XO(uO(111979896%3199092),8818213957591-(60770+957711))]],D))[oO[XO(uO(-239062+249997),33536239130206-((-1097692-(-937719))+683443))]]<=q end)end T(w,Y[oO[XO(uO((52705+(391023-755775))-(-324042)),(500887+4442197843004)-(1729505940-(-494561))%12534734)]],D[oO[XO(uO(-335286-(-347127)),(180270+28059891618820)-3414480355%15171637)]](S+(-189864+189874),P+math[oO[XO(uO(3599+257247578%2826807),24253881159759-(-182394))]](((y-r[oO[XO(uO(-547497-(-1517801-(-958289))),850991+7049887634310)]]))*(559587300%9484530.5))),Y[oO[XO(uO(692818+(531691+-1213600)),11933316752719-960356)]],k,Y[oO[XO(uO(-243980+255288),23577782846386-(-908003))]])local N=V and oO[XO(uO(-980919-(-2016187-(-1023619))),-987628+16284025464856)]or oO[XO(uO(1112526297%5247716),974469+28309923257210)]local p=t(w,Y[oO[XO(uO(92045-80774),28579809947063-(-1041000))]],Y[oO[XO(uO(587005650%13337028+-165892),(-983914-(-538085))+31927345714432)]],N)T(w,Y[oO[XO(uO(-641303+652779),28958333095731-(-713371))]],D[oO[XO(uO(-241445+251886),605781+10796611350313)]](((S+M)-p[oO[XO(uO(85939760%2148226),-86084+31874346249201)]])-(600143-600133),P+math[oO[XO(uO(-777295-(-226465+-562690)),237524+(14215890082283-(-636878)))]](((y-p[oO[XO(uO(421897+-410808),15611178766335-900690)]]))*(198250.5-494570730%4414040))),Y[oO[XO(uO(-939220+950545),(102570+-377032)+28231699994898)]],N,Y[oO[XO(uO(-877055-(-888508)),30809145657991-773858)]])n(w,X,o)if g(w,X,o)then if V then e[oO[XO(uO(-543362-(-555195)),695355+(25099+1212521101481))]][I]=false else for w,D in pairs(e[oO[XO(uO((124279936%9527649+-1424088)+1014668),27657370079112-(-412747))]])do e[oO[XO(uO(1700976871%(12918298-(-76352+668816))),12980967199929-(-942469))]][w]=false end e[oO[XO(uO(556834+(308107-853312)),732002+((-1022275+1907883)+12038766829600))]][I]=true e[oO[XO(uO((16637145245%792252821)%6439655),45896144523517%2699774179159)]][I]=(-821032+321396)+499636 end V=e[oO[XO(uO(59961835%3746940),((1047916-445352)-(-238724))+17722040661086)]][I]==true end if e[oO[XO(uO(-230614-(-241740)),7371879726403%1842972070644)]][I]==true then local v=263821+-263803 if v>#x then v=#x end if v<(115354826054%623604127)%9708995 then v=(2569160104%10114644+470843425)%(718549330%(19956963-643657))end local B=174710600%10919411 local J=v*B+81070008%16214000 local h=D[oO[XO(uO(((-1001962+3684841618)-(494679-132945))%16085008),3783012048244-241902)]](S,(P+y)+(-165056-(-165058)))local b=F local X=w:begin_popup(Y[oO[XO(uO(-395874+407030),(448518+2997363396938)-714028)]],Y[oO[XO(uO(-691376-(-701895)),4072862843361-(614404+-1104649))]],D[oO[XO(uO(-645649+656081),(873304+-1118875)+15642343607522)]](M,J),h,false,false,function()F=nil if#x==471184349%4169773 then T(w,Y[oO[XO(uO(-686695+1363178437%10899839),229895+(221674+1610554231868))]],D[oO[XO(uO(-873607+884718),210804+21643983878078)]]((-302926+33699)+269235,-672576-(-672584)),Y[oO[XO(uO(971118-959548),(-93319+28799170175312)-(-1065471-(-223658)))]],oO[XO(uO(((-624702-(-197811))+381684606)%4765571),40463525593503%941012254821)],Y[oO[XO(uO(1480837604%13095861+-994617),(525412-492297)+23507031053115)]])return end local S=e[oO[XO(uO((39499489661%229657594)%1070560),126774+9824021394846)]][I]or 24894+-24894 if S<-368904-(-368904)then S=((((-800830+57117)+-140981)+830918)-(-548538))-494762 end local J=#x-v if J<-570160-(-570160)then J=2021294214%11820434 end local h=u(function()return core[oO[XO(uO(-842417-(-811979-1862295418%8276680)),(((608450-1017593)+-462180)+33718599126499)-328992)]]()end)if type(h)==oO[XO(uO(440947+-429850),(15698016551214-(249015-(-667686)))-125280)]and h~=-649422+651969337%(297666336%6253223)then local w=h if math[oO[XO(uO(1504613816%11661327+-292046),-4257+18583089418779)]](w)>=-413362+413372 then w=w/(343100+-342980)end S=S-math[oO[XO(uO(-926242-(-937068)),((416576-(-248664))+3134462982174)-(-482089))]](w)end if S<653999-(-997655+1651654)then S=(-562513+931628)-369115 end if S>J then S=J end e[oO[XO(uO(920330311%(-256568+12366030)),(-226436-(-984296))+22264947329492)]][I]=S local b=-313792-(-313796)local P=S+v if P>#x then P=#x end for D=S+(1008256+-1008255),P,560672-560671 do local S=x[D]or oO[XO(uO(71940-(-526794+588144)),21558240917295-(-373421))]if e:draw_launcher(w,60739+-60735,b,M-2454590988%((-419386+-37709)+10902163),B-(822247+-822245),S)then a=D e[oO[XO(uO(1591644200%10682097),-771872+19930937914528)]][I]=false end b=b+B end end)if X~=true then e[oO[XO(uO(-255991-(-267803)),(855089+(14443826657628-(-819172)))-220932856%5959791)]][I]=false end F=b end return a,(P+y)+((94958815668-8011)%2374388701)%16720910 end function z.draw_panel_picker_popup(S,w,I)if S[oO[XO(uO((-518754+97241)-(-432333)),505136+23561214728840)]]~=true then return end local v=S[oO[XO(uO(506757-495508),7826745840912-(-940185))]]local B=D[oO[XO(uO(-727980-(-465455+-274284)),-460514+27676305205335)]]((-1445410-(-675094))-(-770566),489721242%9068908)local M=I or D[oO[XO(uO(-79535-(-90013)),(427484+-1393881)+22562114439147)]](3189558892%15045089,(737097-424481)-312526)local J=w:begin_popup(v[oO[XO(uO(288188+-276282),(16777942455419-(-633920))-(-911546))]],v[oO[XO(uO(1786983867%12760047-565972),3608415213277-446595)]],B,M,false,false,function()local I=oO[XO(uO(151136+(-22242-(-244679+361680))),-387917+19751367441640)]local B=u(function()return w:get_text_centered_x_pos(I)end)or-887212-((448270+-1074311)+(329251+-590492))pcall(function()w:add_menu_element_pos_offset(D[oO[XO(uO(-520832-(249017-781395)),21441801634111-(-829347))]](B,-736691-(-736699)))w:add_text_on_dynamic_pos(v[oO[XO(uO(322147+-310517),3374340678254-110150)]],I)w:add_separator(-946940-(-946946),-514845+514851,68194734%((636332+-822840)+1810192),(86747613548%628663570)%6269742,v[oO[XO(uO(233264+-222102),-1538+8220314325928)]])end)local M={{[oO[XO(uO((987312+-1643084)+666207),(33815242715430-(-113074-679429))-396771)]]=oO[XO(uO(2302804296%14761491),(-371847+11892579492901)-143290)],[oO[XO(uO(-24652-(-35574)),1047759+8846455832391)]]=oO[XO(uO(491979692%11181089),29792413925296-705347)]};{[oO[XO(uO(((-62830-672855)-(-60169))+686541),5722493189782-436548)]]=oO[XO(uO(-744428+755862),211494+26258003442537)];[oO[XO(uO(1519359641%11171682),34412262676475-(-723103))]]=oO[XO(uO(148097591%(((71112953125-267709)%781489755)%25542230)),(-195541-(-1148107-(-871028)))+11132691189025)]};{[oO[XO(uO(1350843897%((515243186-(929498-342766))%11447138)),25040681903988-(-251968))]]=oO[XO(uO(986706098%10609626),542122+7542721235826)];[oO[XO(uO(67898585%983881),20329690910935-500094)]]=oO[XO(uO(825849+-813997),-132591+(1678618915371-((-566494+776996)+806987)))]},{[oO[XO(uO(2685070940%11523863),21170433223587-878617)]]=oO[XO(uO(625890-614643),33363942458481-622407)];[oO[XO(uO(794334+-782715),14507288440246-223305)]]=oO[XO(uO((-255591-(-445285))+-177973),(24595670564994-1014554)-(-827706))]}}local J=-78158-(-78202)for D=1675224662%8015429,#M,-253613-(-253614)do if S:draw_launcher(w,593682+-593666,J,(-907742-(-874005))+33955,899800+-899768,M[D][oO[XO(uO(263427+(112806+-364479)),21315761458151-(-210317))]])then S:open_popup(M[D][oO[XO(uO(((-500072+896041)+-135841)-(585345+((371273+((-27034+((59816312%(-540945+3139166)-(-772268))-244595))+(-859589-357784)))+-48512))),(-506314-437704)+7491946497327)]])S[oO[XO(uO(575614+-563948),-541427+(30209999513774-963388))]]=false end J=J+(18351988430%218618094)%3757938 end end)if J~=true then S[oO[XO(uO(522502-((870320-1008507)-(-648874))),375006+26050431134078)]]=false end end function z.set_status(D,w)D[oO[XO(uO(-779365-(-791042)),(31297977468147-(-765141+-274324))-727256)]]=w or{}end function z.set_actions(D,w)D[oO[XO(uO(1727830575%7229373),33164062559531-191554)]]=w or{}end function z.set_tabs(D,w)D[oO[XO(uO(397108232%1557244),816607+24080093749503)]]={}if type(w)~=oO[XO(uO((1271051726-(-263693))%(9524930-(-477308))+-1020451),28891702228820-(-377116))]then return end for I=454814-454813,#w,1786900051%(14335102-589717)do local S=w[I]if type(S)==oO[XO(uO(-944018+954476),8605991014909-(-738475))]and S[oO[XO(uO(851416-149175680%2089228),13073755399966-(608425927%3973825+-1427101))]]then D[oO[XO(uO(1790703611%15707821),31739606573444-627554)]][#D[oO[XO(uO(53337-42692),593862+25682030507952)]]+(625280-625279)]={[oO[XO(uO(48985-37071),-1012193+19474327996926)]]=S[oO[XO(uO(88415921%460438),213812+35147471274689)]];[oO[XO(uO(-772875-(-783649)),668399+34076165923747)]]=S[oO[XO(uO(-900672+729498246%4553669),533003+9007099137858)]]or S[oO[XO(uO(23401212%125750),126330+7140652828588)]]}end end end function z.active_tab(w)local D=q(w[oO[XO(uO(-229185-(-239797)),22307579277119-(-921148))]],-75832-(-75833))if D<-723346+723347 then D=181190-181189 end if D>#w[oO[XO(uO(555382-544055),8.6477455601755e+14%24707844551756)]]and#w[oO[XO(uO(931049-(-518578+1439049)),(-1060221-(-968564))+18641971027356)]]>(-559298-430201)-(-989499)then D=#w[oO[XO(uO(1019134617%4829968),21207034627129-(-391331))]]end local I=w[oO[XO(uO(3454022896%15558611),33217348094303-493016)]][D]return I and I[oO[XO(uO(433411949%8177362),3181878747767-(-331935))]]or nil,D end function z.set_active_tab(D,w)for I=-128745-(-980788+852042),#D[oO[XO(uO(298452844%1787077),(550871+20149209808084)-(-437415))]],259682-259681 do if D[oO[XO(uO(1132316096%14705258),-17764+19910381925924)]][I][oO[XO(uO(734158+-722602),21688479480256-(-124436))]]==w then pcall(function()D[oO[XO(uO(712243118%(5702748828%32496694)),683137+21888783645034)]]:set(I)end)return end end end function z.layout_metrics(D,w)local I=D[oO[XO(uO(841677-829890),-478941+21231267506151)]]local S=u(function()return w:get_size()end)local v=(S and S[oO[XO(uO(1132284662%6116063+(757626+(1023159+-2582796))),27910650613093-161374)]])or D[oO[XO(uO((-632739+545307)+(195526888-(33947+-870222))%(3956765911%16752324)),5088750485901-(-806637))]]local B=(S and S[oO[XO(uO((1536800707-(-27584))%9605103),35125986432642-1029359)]])or D[oO[XO(uO((742259651-(-461145))%(7072234249%((1188774637-(-83910))%28318959))),-761800+6830531501523)]]local M=I[oO[XO(uO((1165441-955419)-198503),4.0353582560782e+14%(((766990-870981)+17545036597284)-(-163549-(-644855))))]]local J=I[oO[XO(uO(1039319999%12830976),-216930+19130733582135)]]local x=I[oO[XO(uO((557795+16730259)%909347),6696913072918-573493)]]local a=I[oO[XO(uO(-599066-(-609718)),243198+8125704166931)]]local e=I[oO[XO(uO(167352599%1203890),24289336407499-982654)]]local h=D[oO[XO(uO(211052481%(7834193-17854)),-387574+(29359933933655-1035904))]]~=oO[XO(uO(253956857%4979316),218844+(292668+6147898842896))]local Y=M local b=J+((h and(a+3502693219%14067041)or-454354+454364))if not h then Y=(M+e)+I[oO[XO(uO(445844452%3910820),2838642300952-702934)]]end local P=(v-Y)-M local y=((B-b)-x)-(978659+-978651)return{[oO[XO(uO(735734+(-1636891-(-913154))),21191038872973-517571)]]=v;[oO[XO(uO(418216060%6745238),14486771077779-(-972591))]]=B,[oO[XO(uO(((-592252+-130179)+1551423)+-817807),-92490+2.0632118292659e+14%2292457705780)]]=M;[oO[XO(uO((-669338+-52693)-(-733865)),(-373074+21924362466050)-549903)]]=J,[oO[XO(uO((126164+604959)+-719452),(537409+(-396416-(-8980)))+(767112+17535078010353))]]=x,[oO[XO(uO(1057598-1046246),-254035+14428604406497)]]=a,[oO[XO(uO((-281418+425011)-132353),2463086063556-(791009+-1324725))]]=e;[oO[XO(uO(642105029%4013084),95995907839540%6399728218022)]]=h,[oO[XO(uO((-425446-259755)-(-697211)),((-214161-(-898898))+81927316487560)%531995593900)]]=Y,[oO[XO(uO(216527+(193814+(((-929648+380296)+335667)+-185073))),11732042536271-(-458890))]]=b,[oO[XO(uO(-349015-(-360560)),-751979+(33483445199578-(-896645-(-469399))))]]=P,[oO[XO(uO(2399440261%12432275),(148490+20449540941228)-(-983975))]]=y}end function z.draw_header(S,w,I)local v=S[oO[XO(uO(1013661+-1002764),13229037490988-838788)]]local B=D[oO[XO(uO((27577914640%766372246)%((421957941952%(-168477+2293449578))%10182754-(-557887))),79177691%2723942+(16550866183140-(-210880)))]](1677834324%9642726,-841019-(-841019))local M=D[oO[XO(uO(705523-693955),6771657425398-(-17199))]](I[oO[XO(uO(-820517+831765),8012493588632-(-407673))]],I[oO[XO(uO((-300358-(-29927))+281738),418118+13783663821709)]])K(w,B,M,v[oO[XO(uO(618430970%2631570),27772414684264-709634)]],v[oO[XO(uO(840780+-829449),225505+(14756151160921-143196))]],385199+-385199,v[oO[XO(uO(314464981%11230492),814025+17784852011966)]])if S[oO[XO(uO(1197278348%16400908),27736197143639-560862)]][oO[XO(uO(2642752984%14600780),937358+(23598715297489-655586))]]then local B,M=1013160044%15830621,1521079803%7419901 S:draw_logo_texture(w,math[oO[XO(uO(1809728382%((749424+(-891228+158205))+2862620549%20482273)),(-379983+109860)+(12436523013482-695076))]](((I[oO[XO(uO(-1000472+1012412),804547+23660349182335)]]-B))/(-565766-(-565768))),358963710%4985607,B,M)T(w,v[oO[XO(uO(-99651+111670),12605651639291-320579)]],D[oO[XO(uO(895868-885321),3496697626%(-678457+16568300)+30640068746015)]](v[oO[XO(uO((858794+-937684)-(-89739)),690088+(-975211+(-1003053+6914061987872)))]],2696807444%10534404),v[oO[XO(uO(45233+-33988),27535754702797-(-1036462-(-685168)))]],oO[XO(uO(330554+-320108),3524960909238-221039)],(9674830082%122637299)%1581460)T(w,v[oO[XO(uO(94096634%1844814),(23499-298692)+4584157217225)]],D[oO[XO(uO(1259302055%13255695),34290311461021-357405)]](v[oO[XO(uO(224801-213173),28318389487640-(-476887))]],-839584+839633),v[oO[XO(uO(-727424-(-739256)),(861156+(238550393%5168955+((7214168602918-(-1531851-(((823895+-1628765)-(-515504))+-549660)))-(-800225-(-49243)))))-(-471464))]],oO[XO(uO(807659445%5313473),-515692+33030153089508)]..S[oO[XO(uO((805563+-1105070)-(-310183)),23649041094425-61887)]],28922-28906)local J=S[oO[XO(uO(-1015820-(-1027823)),19588588963406-(-323211))]]or S[oO[XO(uO(783394158%5054079),31277900602461-832803)]]local x=t(w,v[oO[XO(uO(894158884%7269491),-75973+35063606346332)]],652530338%16313258,J)T(w,v[oO[XO(uO(759000-676360568%3612904),(184257-(805570-536505))+733735435806)]],D[oO[XO(uO(5976+4542),4577229602025-(-86150))]](((I[oO[XO(uO(3100462318%13598469),10948676803806-(-783189))]]-x[oO[XO(uO(255419+(492859+-737693)),7376776168011-(-110493))]]))/(329768134%3362099-282430),-782422+(164146-(-618384))),v[oO[XO(uO(767342-756545),-418129+19167200311073)]],J,-752949+752967)for S,B in ipairs(S[oO[XO(uO(6829377%189401),387811086%2454454+10212987588430)]])do T(w,v[oO[XO(uO(139443+((-1183852-(-625809))-(628815+((-1981896-(-355325))-(-568671))))),88446580%8816480+27499198887700)]],D[oO[XO(uO(-577955+589122),-576079+17416095305857)]](I[oO[XO(uO(1733812448%14211480),27863404018320-(-370991))]]-(-703088-(-703368)),((-1027436-(-33577))+993873)+((S-14566305%14566304))*((291965+-1138343)+846401)),v[oO[XO(uO(-1032616+1043323),17165143865571-322166)]],B[oO[XO(uO(5525743%367665),98097+19858311511917)]]..(oO[XO(uO(654299-((-838887-(-740423))+740967)),28576429905657-106295)]..B[oO[XO(uO(3349730087%14133834),18242+10762255186340)]]),70682991%2718576)end return end local J=v[oO[XO(uO((103039498004%1515319751)%6754751),23029154886207-((-90221+143437)+375668))]]local x=S[oO[XO(uO(2327988101%15729573),-903133+((1226288-188990)+24502202871959))]]if type(x)~=oO[XO(uO(112581712%(11544707-(-963201))),-27105+19162609779402)]or x==oO[XO(uO((-701323+1728542)-1016629),515405+(-382556+21350001444349))]or x==oO[XO(uO((-639574+520179)-(-130219)),1669031795279-446953)]then x=S[oO[XO(uO(-119570+130090),29826596896125-452161)]]end if type(x)~=oO[XO(uO(2583143376%10805715+-565433),(-105559-(483688805-766519)%12707024)+1774793768914)]or x==oO[XO(uO((547871421-68499)%(3268728453%19439373)),3620134148250-(-953369))]then x=S[oO[XO(uO(-503280+736902542%(2109515873%(11724951%5604743+19350184))),-801580+23288923834865)]]end if x==oO[XO(uO(-427926-(-155843-(137672-(-144897)))),(210584+8379025566464)-(-764295-((-487984-(-275428))-617842)))]then x=S[oO[XO(uO(362714-352123),-68926+8924153132009)]]~=oO[XO(uO(-979914+990504),(870508+29668852045407)-(-282429))]and S[oO[XO(uO(1017617-1006324),16970506856032-646575)]]or oO[XO(uO(1046241+-1035651),581446+7918915654585)]end if x~=oO[XO(uO(-901640-(-912230)),-963541+17368482105693)]then T(w,v[oO[XO(uO(957529602%6060248),20261820624299-175193)]],D[oO[XO(uO(597807884%7970620),(-818921+163560)+14402890778600)]](J,488729364%11636413),v[oO[XO(uO(1011775-999961),731+21166002025968)]],x,v[oO[XO(uO(360297553%8188336),((69624146943298-850058)-3868)%23208052608458-324771)]])end local a=oO[XO(uO(-1032594+1043086),32690302616595-(-208533-(-327636)))]local e=v[oO[XO(uO(86541785%404352),(635339+3903065825700)-(-155414))]]or v[oO[XO(uO(1017019-1006516),18765875097382-72786)]]local h=v[oO[XO(uO(225947+-214725),33729779852782-471177)]]local Y=t(w,e,h,a)local b=math[oO[XO(uO(-266611+277654),16648246944359-1010787)]](((I[oO[XO(uO(-704945+715959),15815756910480-(-602869))]]-Y[oO[XO(uO(634091+-622158),20328824691062-(-434902))]]))*(37352972%221023.5))local P=math[oO[XO(uO(856312412%13173854),944922568194-912113)]](((I[oO[XO(uO(34581+(((-168162-(-71445))+-60611)+(-772720-(-907064)))),-620110+14242772468990)]]-Y[oO[XO(uO((-552828+480650)+83695),2376639401364-((-246307+378372)+-194244))]]))*(((654591+819565503.5)-134240)%(174939+3693390.5)))T(w,e,D[oO[XO(uO((-102953+916276)-802235),(9816331895752-(-826507))-(193800+88673))]](b,P),v[oO[XO(uO(785305-284669223%6924265),(-750351-(-632936-(-298124)))+7437179359410)]],a,h)end function z.draw_nav(S,w,I)local v=S[oO[XO(uO(-730584+742462),27186711981568-42150)]]local B=S:active_tab()local M=I[oO[XO(uO(-400114+412156),20141958771171-(-411711))]]+(111888+-111882)local J=v[oO[XO(uO(181256191%5330722),(19459705144699-(-751202))-839182)]]local x=-687259-(-393793+-293474)local a=math[oO[XO(uO(((-180944+22594990076)%729289476)%3870887),(-420558-33485)+(541894+22139013713569))]](655125+-655119,#S[oO[XO(uO(240571+-229173),940763+28331888250253)]])local e=(I[oO[XO(uO(586569-(-4806-(-579771))),-544053+(6429889019599-212434))]]-(v[oO[XO(uO(((162177-(-688851))+1336809668)%9486873),16997585099069-122569)]]*(679393-201853743%1780304)))-(((a-52890571%(((759305+219932)-1003414)-(-1003632))))*x)local h=math[oO[XO(uO(-608032-(755522+-1374196)),-144665+(896059+(28414911678314-(-1004886+1027968))))]](e/a)if h<614655+-614607 then h=-202144+202192 end for I=201711+-201710,a,587972369%6391004 do local a=S[oO[XO(uO(619860639%(-181180+7833649)),652179+16275646105448)]][I]local e=D[oO[XO(uO(390593+-379890),935193+24769767944582)]](J,M)local Y=D[oO[XO(uO(-377188-(-388765)),28110546310889-((1163749-560567)+-871915))]](J+h,M+v[oO[XO(uO(153983+-142692),(360453+-436189)+11591867781907)]])local b=v[oO[XO(uO(306827029%8292324),14090448310175-673554)]]local P=v[oO[XO(uO(1207374691%7452863),51812+32016311002996)]]local y=v[oO[XO(uO(7710+3168),15621553540956-(880995+-353848))]]local X=oO[XO(uO(915350814%5260576),16021982801274%(57516411608961%410831592431))]if a then X=a[oO[XO(uO(1216143699%14307437),-126776+30313066736016)]]or oO[XO(uO(472463370%4631890),(195181-(-571348))+4989295721673)]local D=a[oO[XO(uO(869434+-858603),5923995077810-693155)]]==B local M=d(w,e,Y)if D then b=v[oO[XO(uO(3035578332%(14554425-(-683446+135549))),(202253+32609930118223)-(-909475))]]P=v[oO[XO(uO(54999-44041),211511+27739777111022)]]y=v[oO[XO(uO(987502+-975901),23296808384846-(-426079))]]elseif M then b=v[oO[XO(uO(-247080-(905907+-1163464)),20145408809587-(-303931))]]y=v[oO[XO(uO(-244268+((1026584-152249)-(717877-98913))),113864889847-349674)]]end n(w,e,Y)if g(w,e,Y)then pcall(function()S[oO[XO(uO(-998793-(-1010027)),12730089685191-925158)]]:set(I)end)end end K(w,e,Y,b,P,v[oO[XO(uO(640755450%3482303),28336038086643-422872)]],819581+-819580)if X~=oO[XO(uO(771585+(-1232272-(-471277))),-337037+5483929784009)]then local I=t(w,v[oO[XO(uO(-427755+439769),291260+30691959164293)]],v[oO[XO(uO(24051107%4006738),28309601457401-405809)]],X)local S=J+math[oO[XO(uO(226893949%1772516),769292+33887503175350)]](((h-I[oO[XO(uO((-668599-(634454+-949275))+365403),4265720976973-53788)]]))*(1025251+-1025250.5))local B=M+math[oO[XO(uO(3589279752%15811755),-879382+34612307001425)]](((v[oO[XO(uO(1148218976%9041000),(289290536216%(917979+2807850690))%13442848+946368617504)]]-I[oO[XO(uO(672606102%(211021724%4630527)),988965+(13574362648926-42929))]]))*(-115771+115771.5))T(w,v[oO[XO(uO(((-245730+-559667)+1836124)+-1019380),17851105598137-(-106274))]],D[oO[XO(uO(397876-385916),4912817094754-(-677140))]](S,B),y,X,v[oO[XO(uO(341257-(1027582+-697687)),(6946688769389-((2318261892%15049676+-764737)-371889))-(-320562))]])end J=(J+h)+x end end function z.draw_panel(J,w,I,S,v,B,M)local x=J[oO[XO(uO(((1273528-1541342346%6909573)+750166452)%(3497654-115124)),(-990587+34899297437040%(11633103290149-(-337913)))-(-758474))]]local a=D[oO[XO(uO(-278180-(-289545)),-1027335+(602590538441-506327))]](I,S)local e=D[oO[XO(uO(-694805+(800281+-93475)),2231574611654-483751)]](I+v,S+B)K(w,a,e,x[oO[XO(uO(-642791-(-654842)),3558848003303-253804)]],x[oO[XO(uO(718132+-707030),-224378+30013438600090)]],x[oO[XO(uO(593224+-582712),634462686075-823579)]],-964178+964179)if M and M~=oO[XO(uO(236463-225873),(1578884606-915237)%13254218+2931526715259)]then local B=502497+(-369589-132880)local J=D[oO[XO(uO(894678-884153),-294251+34906953659247)]](I+v,S+B)pcall(function()w:render_section_header(a,J,x[oO[XO(uO((-1683413-(-1023436))-(-670621)),17889594991335-40073)]],x[oO[XO(uO(501036+-489378),11558296335405-(-335487))]],x[oO[XO(uO(975286573%(2365291818%(243993+9199442))),(-382840+39554)+11819406943683)]],1434225251%5736901,x[oO[XO(uO((2743533588-((-525228+1284474)-946117))%(15936259-972900647%(928575+6848409))),298651+14887886363705)]],530517780%13603020,14448295%2889659,core[oO[XO(uO(-826357+838434),24382264545003-(-1005960))]](),253030-253029)end)local e=t(w,x[oO[XO(uO(770204+-758172),495566+13090700419503)]],x[oO[XO(uO(-246518+257198),(264244+26565667096896)-171205)]],M)local h=S+math[oO[XO(uO(-610442-(-621636)),8906542067041-738185)]](((B-e[oO[XO(uO(299513-287997),-471708+4454899219220)]]))*((-270729.5-316746)-(-587476)))T(w,x[oO[XO(uO(-717799-(-729731)),3582+12673378259116)]],D[oO[XO(uO(-264243+275220),4084979818166-(581131+-74900))]](I+(-40145+40155),h),x[oO[XO(uO(275042-263079),-156398+7327656451603)]],M,x[oO[XO(uO(103209380%7371293),2357555121590-(176449-(448090+16855)))]])w:render_line(D[oO[XO(uO(891001-879749),(24015183294251-359868)-(-375216-(-71329)))]](I+(440268+(2487348422%((-486895+1482544)+(8544607-(-953354+-88718)))+(711320+-1652922))),S+B),D[oO[XO(uO(654403+-642821),-454966+17668414986946)]]((I+v)-(912709-912701),S+B),x[oO[XO(uO(1013039148%9556865),-883198+21124080273498)]],49634-49633)return(S+B)+(-447667+2013580059)%9868296 end return S+(566030+-566020)end local JO=oO[XO(uO(1000133+-989409),-28794+16917340538008)]function z.draw_status(J,w,I,S,v,B,M)local x=J:draw_panel(w,I,S,v,B,M or oO[XO(uO(1048130986%6129359),18239869708122-434212)])local a=J[oO[XO(uO((-667616-(-728319))+(-305875+(558851-303256))),21982092833810-97721)]]local e=253139-253117 local h=-1005526-(-1005534)local Y=x+(-224338-(-224344))local b=(((S+B))-Y)-(947889+(-390569+-557314))local P=(v-h)-148877590%8270977 local y=944322-944322 local X={}for w=266399-266398,#J[oO[XO(uO(104156-92985),-412253+(-1029972+26988359838055))]],-436222-(-436223)do local D=J[oO[XO(uO(820173%(-474192+346101907%10141724)),1027521+((-746369+165986)+22421303168145))]][w]if type(D)==oO[XO(uO((-231773+352227213)%7821859),1005482+23255273424966)]and((type(D[oO[XO(uO(482982+-472244),28591827719149-((-1730818-(-821690))+76464))]])~=oO[XO(uO((-675662+(1717599697-933467))%10724870),(-392892+(-616352+14877398825316))-117435)]or u(D[oO[XO(uO(-76531-(-87884)),28473927303516-(-331162))]])~=false))then X[#X+(-486877-(-486878))]=D y=y+(3373677948%15059171+383122916)%3723753 end end local o=math[oO[XO(uO(489659+(-2454-475773)),16577846519454-(-572561))]](-782755-(-782755),(y*e)-b)local c=J[oO[XO(uO(835931+-823993),28867534078640-(-653022))]][JO]or-590272-(-590272)local V=D[oO[XO(uO(-932970+943386),422430+(3288826589932-(-1014852)))]](I,Y)local G=D[oO[XO(uO(351307974%4446784),84757486194641%856136356472)]](I+v,Y+b)n(w,V,G)if d(w,V,G)and J[oO[XO(uO((-547299+698340)-140490),989471+2330983890780)]]~=JO then local w=u(function()return core[oO[XO(uO(696343342%3784411),-902779+23797764743955)]]()end)if type(w)==oO[XO(uO(217157+-206339),-495923+34538604145069)]and w~=-626994+626994 then local D=w if math[oO[XO(uO(-709506-(-720704)),796181+17509738402378)]](D)>=-611410-(-611420)then D=D/((387624+(-1374024-(-854503)))+1126151486%4751137)end c=c-(D*(722571408%9764478))end end if c<244495-244495 then c=-904824-(-904824)end if c>o then c=o end if o>400086-400086 then c=J:draw_scroll_thumb(w,(I+v)-h,Y,h,b,c,o,JO)or c if c<-690005+690005 then c=-697217-(-622765+-74452)end if c>o then c=o end end J[oO[XO(uO(((-268873-800501338%(4582189749%18881326))+(-653428+445851))+(1063843-424528)),25439177846919-(-172416+128388))]][JO]=c local K=pcall(function()w:push_clip_rect(D[oO[XO(uO(-464337+475930),-405040+8455425953377)]](I,Y),D[oO[XO(uO(30779+-19148),7080259727390-515306)]](I+P,Y+b),true)end)local F=Y-c for S=3295797495%15769366,#X,(-690258+371721451)%1717737 do local v=X[S]do local S=tostring(v[oO[XO(uO(708525+-697512),4473020940788-644438)]]or v[oO[XO(uO(-119278-(-130006)),18165238103158-(-654705))]]or oO[XO(uO(2953072542%15380531),32019598198465-(-486045))])local B=H(v[oO[XO(uO(-113864+125362),(-238996+15565703481635)-(-118588))]])local M=v[oO[XO(uO(481641429%2589409),(-201828+-452723)+47345217300055%(-747399+438382526333))]]if type(M)==oO[XO(uO(45327986%906327),711111+20685095376746)]then M=u(M)end if not M then M=a[oO[XO(uO(-985215-(-995634)),31153229937251-(-698270))]]end local J=t(w,a[oO[XO(uO((295634-(946429+-813689))-1002236025%5792395),34081207713966-(-985530))]],a[oO[XO(uO(204452+-192616),377370+33783643757599)]],S)local x=t(w,a[oO[XO(uO(-482130+493356),7128234830289-899619242%3716768)]],a[oO[XO(uO(812276329%3223271),25820058995286-431010631%3143741)]],B)local h,y=B,(((P-(698704-698698))-(1044228-1044216))-J[oO[XO(uO(-519375-(-530547)),-911574+11023163372444)]])-(-752761+752773)if x[oO[XO(uO(-206430-(-217945)),343216+21652345863718)]]>y then local D=B repeat D=D:gsub(oO[XO(uO(269473049%1166501),17929730865057-(-109417))],oO[XO(uO(220711+-210121),-638334+28059387104334)])B=D..oO[XO(uO(192023+-181469),22365400278076-523265)]x=t(w,a[oO[XO(uO(524195+-513384),28819399739220-(-2072925-(2449780769%16007434+-1682628)))]],a[oO[XO(uO(-556833-(-567814)),19690918158606-168520)]],B)until x[oO[XO(uO(((85182-547140)+-107552)-(-580585)),(30421696264348-314092)-286125)]]<=y or D==oO[XO(uO(-215277-(-225867)),-1030988+8668066161106)]end local X=F+math[oO[XO(uO(834602336%4796499),(12849778881040-(-849159))-212595)]](((e-J[oO[XO(uO(1945747031%15691423),-984478+34547610698421)]]))*((-828565+445234)+(-382710+766041.5)))if B~=h and(F>=Y and(F+e<=Y+b and d(w,D[oO[XO(uO(196287-185205),15777160936291-111983)]](I,F),D[oO[XO(uO(155492657%789243),30452391218429-(391082-(83421+1526653180%9785635)))]](I+P,F+e))))then pcall(function()w:render_tooltip_text_only(h,a[oO[XO(uO(-520246+531556),-271168+2001864303034)]])end)end T(w,a[oO[XO(uO((1963066804%(((-732246-(-935496))+981024873)-(-980214)))%13436261),20807865069243-645117)]],D[oO[XO(uO((513362+((-898209-(-964249))-(874484+-1334710)))+-1028127),-767190+17066226917805)]](I+(-594877-(50519+-645408)),X),a[oO[XO(uO((1030591+((567039-((-915661-(-468822))+1289319323%7038842))+-1100437))+278310),278764+30937539952374)]],S,a[oO[XO(uO(872100-861478),26340529664487-140477)]])T(w,a[oO[XO(uO(1988756581%11495641),570998+31362970016847)]],D[oO[XO(uO((135679+-184869)-(-61035)),18208286337621-655429844%(2257273-(-1019710)))]](((I+P)-(3268598087%(1162544610%13357877+13153132)-49318))-x[oO[XO(uO((-975731+2100428529)%16662239),26623882949383-(-80801-310415))]],X),M,B,a[oO[XO(uO(246480-234769),8623323924174-58051)]])F=F+e end end if K then pcall(function()w:pop_clip_rect()end)end end local xO={}function z.defer(D,w)if type(w)==oO[XO(uO(396174316%4401814),(15339695140395-(360716+((-632666+106648)-678296)))-(-746701))]and#xO<(-917759+372314)+545477 then xO[#xO+1888597859%(2146532243%20927246)]=w end end function h.defer(w)z[oO[XO(uO(-802724-(-813516)),-1014884+25623039456146)]](nil,w)end function z.run_deferred(w)if#xO==430684+-430684 then return end local D=xO xO={}for w=939776+(-1810994-(-871219)),#D,489816367%1967134 do pcall(D[w])end end function z.draw_action(J,w,I,S,v,B,M)local x=J[oO[XO(uO(8093718%4041615),32915391292427-(-525150))]]local a=I[oO[XO(uO(6721581%6709775),90184+2132849752618)]]or oO[XO(uO(3807603553%14990522),2876995711%16532199+32756405710285)]local e=D[oO[XO(uO(299403685%6653156),21395+16051137644490)]](S,v)local h=D[oO[XO(uO((-568849+474042)+106213),18707375239698-(-326056+-477331))]](S+B,v+M)local Y=d(w,e,h)local b=x[oO[XO(uO(119640314%(893737-420895)),21937204588076-533022)]]local P=x[oO[XO(uO(-353548-(-365188)),8371712378936-162953)]]local y=x[oO[XO(uO(-319353-(-329789)),-879968+12870019550499)]]if a==oO[XO(uO(650405+-639450),10427038160193-(-881873))]or a==oO[XO(uO(-60089+71031),(26416830119457-737711)-(-978704+795034))]then b=x[oO[XO(uO(326278+-315488),4485764202086-798409)]]P=x[oO[XO(uO(123628167%(-643343+1261426)),(((511708+683800)-516182)+-1434594)+(-882213+14828726684450))]]y=x[oO[XO(uO(353768-342644),23945936869398-135490)]]elseif a==oO[XO(uO(758367-747416),1037839+(-96064+28478128340836))]or a==oO[XO(uO(((1489535187751%19096669732)%141530424)%1437843),(1268829-782609)+18999879029829)]then b=x[oO[XO(uO(35024-23008),17943157924381-849870)]]P=x[oO[XO(uO(245616139%3032156),-525162+35010022363188)]]y=x[oO[XO(uO((-342597+50711820)%364914),679029+(5170151667445-(686452+-1690058)))]]elseif a==oO[XO(uO(1505213368%(13718929-(-616324))),29762209566605-(-694292))]or a==oO[XO(uO(518280-3665296823%14718031),-384744+24173776782881)]then b=x[oO[XO(uO(45708-33633),671811+14796321057355)]]P=x[oO[XO(uO(-575017-(-585492)),-911726+((399390+(33470126709708-406285))-64950))]]y=x[oO[XO(uO(569166+-557701),600945+29950991379627)]]end local X=Y and P or b local o=pcall(function()w:render_button_face(e,h,b,P,y,x[oO[XO(uO((308040+455007)+-751598),15665223187163-618082)]],Y and 194299+-194298 or-890865+890865,1508070421%10545947,core[oO[XO(uO(388987+(13818-392026)),11391116608138-(641985+-1172203))]](),1187488185%15031496,1010388202%5521247)end)if not o then K(w,e,h,X,y,x[oO[XO(uO(305256443%11305365),22971201514577-(-973751))]],-136070+136071)end local c=I[oO[XO(uO(-867260-(-878714)),28735232077806-(-95472))]]or oO[XO(uO(-53359+64967),-939694+34007324171493)]local u=t(w,x[oO[XO(uO(948706458%(2902622167%19251992)),3476767446995-(-183627))]],x[oO[XO(uO(910347-898275),-418085+(762671+(3230758047553-(-939149))))]],c)T(w,x[oO[XO(uO(797149+-786220),-285850+1837813379955)]],D[oO[XO(uO(-99687+698234859%((-720832+(935530+13171632))-919821)),28471057110041-711907)]](S+math[oO[XO(uO(-385598-(-397366)),(294353-425252)+(14887352382763-(-887369)))]](((B-u[oO[XO(uO(571114+-560491),30456077731965-177856)]]))*(925277.5-925277)),v+math[oO[XO(uO(235271232%(1218965-(-791808))),347279+20114483957040)]](((M-u[oO[XO(uO(299316155%3150576),21011241586312-(((2750976-811193)-3723192258%15774190)-(475397+-56827)))]]))*(1600586601%16157599+-984299.5))),x[oO[XO(uO(-520346-(-293905-238357)),34957+33255995877084)]],c,x[oO[XO(uO((57651567851%(-522032+887470157))%15290980),-259660+11759247539552)]])n(w,e,h)if g(w,e,h)then if type(I[oO[XO(uO(141663+-130751),(-39900+213042)+8481815990203)]])==oO[XO(uO(911863-900583),19814649172948-(-861211))]then J:defer(I[oO[XO(uO((784197278-(-560117))%15091271),(-198976+29789535715463)-908853)]])end return true end return false end function z.draw_actions(v,w,D,I,S)if type(v[oO[XO(uO(699891544%4401766),14590025227433-79408)]])~=oO[XO(uO((414717+25382398)%2865177),663069+14626841723016)]or#v[oO[XO(uO(336660-326234),16551555387868-(698115-875049))]]==804795232%(4614106-(-293182))then v[oO[XO(uO(-222198+232950),22199733123421-(-756124-3982))]]={{[oO[XO(uO(-464596+475679),-99630+(8496244071798-489177))]]=oO[XO(uO(1497400417%7268877),4188635557%17233653+(11814451651920-826110))],[oO[XO(uO(-229010-(-240009)),((687676554%3243540-877123)+1755987)+25396632025912)]]=oO[XO(uO(-634363-(-8204-636982)),20642581343064-17873)]},{[oO[XO(uO((-683407-(-345916))-(-1097623-(-749352))),24412148207452-502022)]]=oO[XO(uO(-666967-(-913867-(-235849))),611458+27947905572322)],[oO[XO(uO(484075-(-398522-(-871484))),34294913568501-557759)]]=oO[XO(uO(-892103-(-903834)),(34212681736486-393997)-(-218093))]};{[oO[XO(uO((31369271441%((612134+241543876)-827330))%5060878),-580211+18176686659731)]]=oO[XO(uO(2378157474%15342884),866327+15783546278296)];[oO[XO(uO(-312801+323941),25719084810830-1390933457%7639735)]]=oO[XO(uO(84385+-73644),31674814604019-(-796442))]}}end local B=v[oO[XO(uO(1043882-1033080),-128361+31450966167545)]]local M=335368+-335358 local J=#v[oO[XO(uO(3361505370%14551922),16440971447661-(-677095))]]local x=math[oO[XO(uO(503033644%3810782),-490936+26362472373213)]](((S-(((J-1489443918%9863867))*M)))/J)local a=B[oO[XO(uO(((-1691489-(859097-987171))-(-794277))-(-688933+-90917)),-250244+(22683091140922-288606))]]or-534223-(-534257)local e=D for D=1954011301%10284270,J,1023022533%8596828 do v:draw_action(w,v[oO[XO(uO(1371766918%8313669),890607+12871492511472)]][D],e,I,x,a)e=(e+x)+M end return(I+a)+(953395+3325864931)%(16077093-(-640587))end function z.draw_footer(S,w,I)local v=S[oO[XO(uO(-449912-(-460492)),492999+(-612831+25214429473047))]]local B=I[oO[XO(uO(2006370474%12861274),25342351401888-920102)]]-I[oO[XO(uO(736695+-724615),(27443531093880-3327779493%15546004)-(-980520))]]local M=D[oO[XO(uO((-639626-573415004%12458835)-(-959648)),21429859448667-1047544)]](395754-395754,B)local J=D[oO[XO(uO(13007728%97722),(566830+16251870863422)-(-674443))]](I[oO[XO(uO(448199-436883),-34373+8723351150227)]],I[oO[XO(uO(665755821%(3284072-(-276059))),155745+13709611526501)]])K(w,M,J,v[oO[XO(uO(-436843-(-448737)),-144985+11326981084726)]],v[oO[XO(uO(762186+-751475),-424676+7893241235788)]],1015789+-1015789,v[oO[XO(uO(80375-68509),867400+30463645382468)]])local x=S[oO[XO(uO((-119363+1096319)-965534),836376+(507783+(923668+(19964131097669-(-192250-(-945692))))))]]if x==oO[XO(uO(-779528+790118),-438456+27162958296949)]then x=S[oO[XO(uO(1054933961%13524648),10358800758412-359087)]]..(oO[XO(uO(202313+-190981),30055144870872-56305)]..tostring(S[oO[XO(uO((-502616-(-437289))+76948),1933647188711%(46891200106695%483414459093)-(-469503))]]))end local a=t(w,v[oO[XO(uO(1839511987%12263336),-510545+32438114933225)]],v[oO[XO(uO(741761-729772),9135705405318-(-70011))]],x)local e=math[oO[XO(uO(714745+-703885),3106243076%16879372+((-160454+115879)+19295947220394))]](((I[oO[XO(uO(1420110996%11270630),(-337158+143740)+15496245415249)]]-a[oO[XO(uO(-396590+408365),296916+30796898505031)]]))*(2244982163%15271987.5))if e<v[oO[XO(uO(-429012-(-439722)),1244032029%(10333242-(-975357))+23766966063344)]]then e=v[oO[XO(uO(-167514+178058),692087+33302461098180)]]end local h=B+math[oO[XO(uO(-319064+331103),(18821-(-434542+277742))+24763086514481)]](((I[oO[XO(uO(114625-102532),27020722876278-(-107414))]]-a[oO[XO(uO(3250578648%14910860),11657668196152-18470)]]))*((45209689.5-(-17045))%538413.5))T(w,v[oO[XO(uO((3096010933-(-186664))%16736141),35054081184446-(-304448))]],D[oO[XO(uO(891100897%(4414930-(-108365))),1704459038792-497732)]](e,h),v[oO[XO(uO(579663370%14862855),((((8676013769627-(-248266))-(-160646))-833372)-(-859419))-315042)]],x,v[oO[XO(uO(3112399397%14750653),-215973+((36833+18136120000228)-458273))]])end local aO=-141268+(2073382582-(-315584))%8429093 local function eO(w)local D=q(w[oO[XO(uO(110214-99645),1037440+(26374659902274-313130))]],nil)if type(D)~=oO[XO(uO(416155+(747444+-1151908)),(133419+34134291337727)-(-543382))]then D=tonumber(w[oO[XO(uO(218023+-205936),-653005+1800730608165)]])or 1418191904%14041504 end return D end local function hO(w,D)local I,S=tonumber(w[oO[XO(uO(293018034%(7495069-(-424052))),(236043+(-484224-(-106739)))+3642031386013)]])or 355662-355662,tonumber(w[oO[XO(uO((-139677-(112839+-767321))+-502732),-859176+(22854227453951-964212))]])or 1202354002%5644854 if D<I then D=I end if D>S then D=S end if w[oO[XO(uO(826300458%(2776219-(-681061))),((2275901-889451)-844052)+33782881843613)]]==oO[XO(uO(2223973224%(-609410+11841541)),23688252064900-(-930796+228467))]then D=math[oO[XO(uO(226386422%887747),7280390557651-(-806185))]](D+(-242464+48890837%(1448748.5-700312)))end pcall(function()w[oO[XO(uO(-43537-(245070-300600)),33557246088821-388790)]]:set(D)end)end function z.draw_slider_row(M,w,I,S,v,B)local J=M[oO[XO(uO(-338211+349090),(8801073132525-314460)-252587)]]local x=-600645-(-600685)local a,e=tonumber(I[oO[XO(uO(298263+-286475),22575641128938-(-1015586))]])or((-341761-(-908429))+836140522)%9843614,tonumber(I[oO[XO(uO(-200955-(-212964)),27067419374838-(226302+-948375))]])or 17089222%(2487588854%9831512)if e<=a then e=a+(1619061235-11575177%(9971216-(-903296)))%13157403 end local h=eO(I)local Y=I[oO[XO(uO((39405374938%234601811-453357)%1397580),((30400429680669-(-332449))-307194)-(397783-(-79118+(504365+(771880+-1254105)))))]]==oO[XO(uO(-305892-(-316900)),14512193393317-536535)]local b=D[oO[XO(uO(625961308%6659040),13660750306910-301756)]](S,v)local P=D[oO[XO(uO(198563834%11030712),-857753+31630811615715)]](S+B,v+x)local y=d(w,b,P)K(w,b,P,y and J[oO[XO(uO(874707+-864248),1038452+31429677001954)]]or J[oO[XO(uO(-359300-(-370288)),436191+10036145306458)]],J[oO[XO(uO((539347-(-274865))+-802377),12703979069518-(-210393))]],-914147+914150,(-256926+1120745)+-863818)local X=Y and tostring(math[oO[XO(uO(706104+-694681),29195986235866-(-487990))]](h+(1890539668%18506722)%(-216258.5-(-270108))))or string[oO[XO(uO(35682829%3567184),6031974701947-100172)]](oO[XO(uO(916346-(1177953-272384)),769167+8457325316830)],h)local o=t(w,J[oO[XO(uO((-523960-242347)-(76204+((((185841-180732)-279788)+227859)+-806966))),368246+13735944317391)]],J[oO[XO(uO((893184+-1422642)-(-541431)),30078834945334-41857)]],I[oO[XO(uO(184914-173601),(18114725408099-(-487374))-417288)]])local c=t(w,J[oO[XO(uO(125243814%494992),-344486+10767916375724)]],J[oO[XO(uO(561345382%10206074),421740+11633228052733)]],X)T(w,J[oO[XO(uO(599886+-589418),20337635221407-54885)]],D[oO[XO(uO(-881611+3447434230%16730783),14391655752760-1041935)]](S+(445649-445639),v+1137041875%(7057331-81614)),J[oO[XO(uO(-881583+893558),19763355410022-498654)]],I[oO[XO(uO(-737880+748901),-650618+10732228494977)]],J[oO[XO(uO(2859955894%12710862),12892253373460-(-638470+574336))]])T(w,J[oO[XO(uO((313343+(-1023690-281708))-(-1002890)),16345005118084-1493442497%9160074)]],D[oO[XO(uO(3236033865%16680531),1.8167874975265e+14%11354922664800)]](((S+B)-c[oO[XO(uO(((-590304+567386)+163741693)%2728467),13348452453330-(-507284-((-239481+157453)+-823259)))]])-(-582443-(-582453)),v+(-383026+383030)),J[oO[XO(uO((-37417-617770)-(333459+-1000019)),(((-764821-(-375813))+(-154203-(-211169)))+(17382873642811-851248))-(-290058))]],X,J[oO[XO(uO(550152-538191),240967+17341613988360)]])local u=(70839+3022018786)%13082639 local V=((v+x)-u)-375203240%6821877 local G,F=D[oO[XO(uO(470402041%7020762),(11424875959541-(-659439))-497419)]](S+(667843-667835),V),D[oO[XO(uO(607962574%2678199),17267270667145-935876280%10510401)]]((S+(((1943051462844%52514977664)%338853085)%1338276+-1014222))+u,V+u)local k,r=D[oO[XO(uO(259201285%6171180),(1065935649375-600746)-997770)]](((S+B)-1537917758%8268375)-u,V),D[oO[XO(uO((25088038808%176734992)%2892891+(398373-1004482)),24415879361210-320436)]]((S+B)-(187457010%8138406+-273664),V+u)local q,N=((S+(989332-989324))+u)+3521485601%14858589,(((S+B)-(704974-704966))-u)-(294619+11191229)%574292 local p,H=V+2289554876%9868771,(V+u)-(538964+(-1334062-(-795102)))if N<=q then N=q+(253013-253012)end K(w,G,F,J[oO[XO(uO(460055359%5542691),-138786+99956171851378%19991236407521)]],J[oO[XO(uO((393065696-(-304945))%14048536),-726992+3748179757167)]],-866107-(-450464-415645),3887252266%16541499)K(w,k,r,J[oO[XO(uO(-501910+512576),-784146+(-425617+9544954435132))]],J[oO[XO(uO(-785210-(-797023)),20558867799902-295550)]],379760534%9262452,-845013-(-845014))T(w,J[oO[XO(uO(20393+-8945),(18184070375303-(-49733))-(-880505))]],D[oO[XO(uO(374326125%3402509+-38206),28410777841006-(-367045))]](G[oO[XO(uO((-887904+362383035)%1912613),-792984+28353359686479)]]+(257107+(-923610+666508)),V+(705994+-705993)),J[oO[XO(uO(-722283+733649),21311434777947-(-1010716))]],oO[XO(uO(718618+-706964),21771852359426-881703)],J[oO[XO(uO((348006-(3011170162%27208463)%349628)-277548),(-926144+(357813+3139867536572))-137193)]])T(w,J[oO[XO(uO(503195+-492272),1.2573195411457e+14%2857544776326)]],D[oO[XO(uO(974404585%(-375054+15841602)),445539178%7815424+23972288793819)]](k[oO[XO(uO((58692-73932)-(-26630)),479170+(23220269506630-(-247464)))]]+1710908632%7672236,V+(-761968+(296847+465122))),J[oO[XO(uO(3764281827%15117552),414013+26550172252494)]],oO[XO(uO(1227137991%(-816579+14301493)),-1026607+(-123098+(6433486648738-(-211882+696879))))],J[oO[XO(uO(-25889+37307),675516+21706259709158)]])K(w,D[oO[XO(uO(288139187%1385229),1745644546593-(-82379))]](q,p),D[oO[XO(uO(586533+-574975),-429061+17391444967659)]](N,H),J[oO[XO(uO(-413922+424581),-809471+13779213400076)]],J[oO[XO(uO(410171-398860),-149800+((-137588+6910)+(591131+15509347533714)))]],706068+-706065,1630027941%7087078)local C=((h-a))/((e-a))if C<-767149-(-767149)then C=16054+-16054 end if C>-132584-(-132585)then C=-952746+952747 end local Z=q+((N-q))*C if Z>q+(291443+-291442)then pcall(function()w:render_rect_filled(D[oO[XO(uO(510330296%3925530),11815163823931-805871)]](q,p),D[oO[XO(uO(-308688+319481),-641676+(-700412+(-745538+(74212+(772143+25500327783973)))))]](Z,H),J[oO[XO(uO(1346810412%6942266),5881735553032-815258)]],289389075%1722554)end)end pcall(function()w:render_rect_filled(D[oO[XO(uO(169805207%7074757),17285417649365-84340)]](Z-((2129-517014)-(48245+-563133)),V+((-532714-(-583832))-51117)),D[oO[XO(uO(((-797208+-124841)+697075)-(-235506)),10157514080821-(-939707))]](Z+(441729+-441726),(V+u)-((-1021881+1323040)-301158)),J[oO[XO(uO(66657861%490050),1628788838%(15031744-(-628036))+34894687360993)]],-211062+211064)end)if I[oO[XO(uO(219548579%12196553),(-523168+33622663886676)-(-166963))]]and y then pcall(function()w:render_tooltip_text_only(I[oO[XO(uO(364843120%13512313),19403487244376-(-925082))]],J[oO[XO(uO(1222464882%7546011),15735662994279-(-1041056))]])end)end n(w,b,P)local f=Y and math[oO[XO(uO(149175905%6215216),26325673762125-261717)]](1359476425%(789131+6848377),math[oO[XO(uO(607861+-596032),-253727+19654369541596)]](((e-a))/(763591-763541)+(-56850.5-((-1285727-(-369164+(246463-770540)))-(-335635)))))or((e-a))/(1831813154%13469214)if g(w,G,F)then hO(I,h-f)elseif g(w,k,r)then hO(I,h+f)else local S=((N-q))/aO for v=-875493+875494,aO,524247-524246 do local B=q+S*((v-2620514381%11911429))if g(w,D[oO[XO(uO(-277196-(-288767)),757741+((1126488-2994244250%(16809617-83191))+8501735106933))]](B,V),D[oO[XO(uO(931582+-920003),-21287+(-420827+1112872706105))]](B+S,V+u))then hO(I,a+(((e-a))*((v-(797706-1194688546%8348887))))/((aO-(316002+-316001))))break end end end return(v+x)+J[oO[XO(uO(1650318949%11226578),-930067+334065720655)]]end function z.draw_checkbox_row(M,w,I,S,v,B)local J=M[oO[XO(uO(-527640+539574),979709+2456156041982)]]local x=r(I[oO[XO(uO(611376955%7838021),3.348625164148e+15%26789001336280)]])local a=J[oO[XO(uO((-1235814-(598407+-966555))+879597),(-328799-(-577555))+2939241742320)]]or(157880275457%(46352287194%((17790773508-112638)%809110125)))%3689938 local e=D[oO[XO(uO(-755227+(90889070902%(((683733418-929720)-(-499760))-(-845747+732022)))%5092005),7404+22081699080556)]](S,v)local h=D[oO[XO(uO(760663199%3236820),14036765328923-1006766)]](S+B,v+a)local Y=d(w,e,h)local b=J[oO[XO(uO(-497014+507880),29948536945459-290775)]]local P=J[oO[XO(uO((-1479151-(-577416+64269))-(-977058)),30688688735948-(-613456))]]local y=J[oO[XO(uO(-976653+987754),-981753+24675041947005)]]if x then b=J[oO[XO(uO(220143+-209088),(-130948-5619)+15931324849912)]]P=J[oO[XO(uO(1601647652%13346964),(-318910+919835)+3177368136808)]]y=J[oO[XO(uO(117843093%1491548),19071282223251-752164)]]end if Y then b=x and J[oO[XO(uO(607409-596051),15329252190411-(-546181))]]or J[oO[XO(uO(1049134778%15204691),16611438443576-856811)]]end K(w,e,h,b,P,-415995-(-415998),-459470+459471)local X=x and J[oO[XO(uO((-342917+(((184494644-764355)%1057872+-2170755)-(897785+(-1580730-137084))))+986738),10057414965753-((883255+8174)-(1356764-777616)))]]or J[oO[XO(uO(525021784%7500159),834533528954-828962)]]w:render_rect_filled(D[oO[XO(uO((-341511+-594074)+947027),-1018218+24896789644522)]](S,v),D[oO[XO(uO(1010529+-999268),22326730524441-(-290876))]](S+499863639%9256734,v+a),X,792654546%10563024+(-1008001+580256))local o=(244193502253%1545610753)%(791221+8277501)local c=S+((-1145403-(-926526))+218887)local u=v+math[oO[XO(uO(197432872%2903267),444840+(25398541696672-(((-9495+105591)+-245268)-624650)))]](((a-o))*(1037767+-1037766.5))K(w,D[oO[XO(uO((24426+(806308-653207))+-166259),4449917123883-469827)]](c,u),D[oO[XO(uO((987017925-440846)%9307223),13755407875506-(605680+-743419))]](c+o,u+o),x and J[oO[XO(uO(924207-913136),24861153849644-953248)]]or J[oO[XO(uO(833158628%7934737),20990862808966-132523)]],P,210115-210113,1483500349%10023651)if x then w:render_line(D[oO[XO(uO((67230904686%622632244)%(-467451+3301143)),((33382-(-558185))+25920139501647)-(-1240385-(-1029856)))]](c+((486919-763846)+22785650)%(1854333094%((-276387+1670510696)%(14190364-(-215029)))),u+(494613-620860401%11705015)),D[oO[XO(uO(952294985%9619023),(-35155+3031720940%12029762)+2574358571901)]](c+(-12421+12427),u+(-290368+(-842290+1132669))),J[oO[XO(uO(-22488-(-34140)),-429453+33912257659727)]],(-56752+180908571)%(2502936607%17252786))w:render_line(D[oO[XO(uO(1739539362%10605597+-209987),27848103010003-(-25581))]](c+96664506%9666450,u+3706598324%14885937),D[oO[XO(uO(-95669+106802),-423260+(-987679+30845717469106))]](c+(-698909-(615803+-1314723)),u+(31948-31945)),J[oO[XO(uO(149846200%587586),206035+(18883320127553-(-527532)))]],1051702482%(828468+12317813))end local V=t(w,J[oO[XO(uO((116283926093%(2235962990-(-522190)))%14070701),971748+((-811839+13563621908992)-(75166+-1038588)))]],J[oO[XO(uO(2063177079%8560666+-45922),-118465+8088900374112)]],I[oO[XO(uO(451103+-439346),12202688112611-(-814392))]])local G=x and oO[XO(uO(-1012347-(-1024108)),30878734705931-617482)]or oO[XO(uO(99026802%(579063563%5043362)-128864),5952820341883-930373)]local F=t(w,J[oO[XO(uO(422040803%3607094),263295519731-907033)]],J[oO[XO(uO(491710549%(-926117+4568340)),(675000+3611231091861)-(-636949))]],G)local k=v+math[oO[XO(uO(((132132164074%(1109706825-(-736703))-982895)-(-210704))%((9644+(243398+-345428))+11307126)),24580579189523-(-872126))]](((a-V[oO[XO(uO(-1012928-(-1024242)),29736197632315-5092)]]))*(773822+-773821.5))T(w,J[oO[XO(uO(1028879-1018417),-95011+(7083942260193-(-2361)))]],D[oO[XO(uO(791674-779675),23620768767562-(-11864))]]((c+o)+(-584289-(-584299)),k),x and J[oO[XO(uO(-586627+597441),8566749807005-(-888806))]]or J[oO[XO(uO((154014458-(-1020521))%6459337),735880+22256676846578)]],I[oO[XO(uO(476209+-464991),473317+27529879791143)]],J[oO[XO(uO(((((253026+1393085)-825735)-(1334425-461166))-(-841269))+-777148),-486958+4154575020096)]])T(w,J[oO[XO(uO(1110008004%4784466),20269220012837-(-226353-416554))]],D[oO[XO(uO(-124585-(-136572)),23171440306403-220268)]](((S+B)-F[oO[XO(uO(-229118+(-53007+(-588582+881246))),(862757+25224164851674)-(-395305))]])-((947051-446017)+(-394115+(-561647+454738))),k),y,G,J[oO[XO(uO(-213368+224632),8403968044004-(-710508))]])if I[oO[XO(uO(591125-580597),25679657979393-841554)]]and Y then pcall(function()w:render_tooltip_text_only(I[oO[XO(uO((145786243%929224-609255)+-207235),14971194143059-68732)]],J[oO[XO(uO(-218146-(-228648)),24475497967987-116211)]])end)end n(w,e,h)if g(w,e,h)then p(I[oO[XO(uO(842505042%8868350),-438697+14125969135588)]],not x)end return(v+a)+J[oO[XO(uO(582436+-571970),(-771541+24578094496302)%2234373536588)]]end function z.draw_choice_row(M,w,I,S,v,B)local J=M[oO[XO(uO(874940+(-1622557-(-759331))),-554518+16532438437503)]]local x=593993+-593953 local a=I[oO[XO(uO(1718820374%12546048),115023+10823685152852)]]or{}local e=#a local h=math[oO[XO(uO(225909139%16135511),31228+24450850836292)]](q(I[oO[XO(uO(2020081246%14028263),-797842+33133078559625)]],2567483686%13166583)or 2211885901%11956140)if h<426496+-426495 or h>e then h=-224791-(-224792)end local Y,b=D[oO[XO(uO(((157936+(162867927802%1962362784-553596))%7691432+(1832370191%13671132+37743))-625900),(8694130861980-253983)-867301)]](S,v),D[oO[XO(uO(513208+-502423),(681190+21987)+5379790622446)]](S+B,v+x)local P=d(w,Y,b)K(w,Y,b,P and J[oO[XO(uO(2047332251%14520006),9236854138766-(-702500))]]or J[oO[XO(uO(592956-581561),27538894136315-(-474685))]],J[oO[XO(uO(545548-533909),-780473+(27448455300265-(-1000392)))]],141559+-141556,167218969%(3530080195%15959702))T(w,J[oO[XO(uO((-522372+894923)+-360711),-599919+542105947191)]],D[oO[XO(uO(284519728%7487067),-892706+32806317871763)]](S+((-849131-(-195930))+1191209645)%7583162,v+(-994021-(-994025))),J[oO[XO(uO(2472577010%13736474),(4080334314%(39270068-(-882616))-796214)%3873592+5303800463067)]],I[oO[XO(uO(128947-(-815801-((-700121+-347719)+113705))),-47258+4456979754325)]],J[oO[XO(uO(322955-(2549561462%12311477-774577)),-419704+20939503961208)]])local y=-53260-(-554230-(-500954))local X=((v+x)-y)-(-641362-(-709606+68239))local o,c=D[oO[XO(uO(958003-947486),691954+1934479261785)]](S+((45708458875800%220813821234)%(240034705643%(1061745029-(-357686))))%14345738,X),D[oO[XO(uO(197687+-186837),92108979836589%6140598812910)]]((S+(-1044004-((-1023345+-723167)-(-267665+-434835))))+y,X+y)local u,V=D[oO[XO(uO(547305-(165374+370362)),-145785+15671192678109)]](((S+B)-924583688%7223310)-y,X),D[oO[XO(uO(2451005881%9923058),17748477735415-784489)]]((S+B)-(-75871+75879),X+y)K(w,o,c,J[oO[XO(uO(2252656933%(3502733990%27049034)),(329935+1802185851462)-(1589373-848242))]],J[oO[XO(uO(-608579-(-619066)),((267984+(-433634+(660728-(-184119))))+5133957813025)-589319)]],((550867+-744266)-(-1605319-(-1399944-(-599936))))-611910,1632733795%15403149)K(w,u,V,J[oO[XO(uO(3689289956%16040341),-561618+16944457998473)]],J[oO[XO(uO(-952778+963787),20688178597103-50916)]],2220985670%11160732,15497-15496)T(w,J[oO[XO(uO(563430-551611),-100602+21933676048825)]],D[oO[XO(uO(465223363%5815146),4537027712650-129707)]](o[oO[XO(uO(562193354%13711750),521933+19195205004116)]]+(-897975+31764394%(12865097%10807336)),X+((-286287-643907)+930195)),J[oO[XO(uO((-100559-541152)+653261),(1305933974897-(434743+613299))-879959)]],oO[XO(uO(-946761+958823),-136078+2513697257661)],J[oO[XO(uO((-179648+34545453)%3435374),-472946+23559537165418)]])T(w,J[oO[XO(uO(-14929-(-25877)),8.4696096445406e+14%(29205551051425-289966))]],D[oO[XO(uO(332782471%1577116),(-327262+28863233032481)-(-937156))]](u[oO[XO(uO(907149364%7687606),(652990+35076660400179)-949882)]]+(215014968224%1295313368)%12882625,X+4062099573%15992518),J[oO[XO(uO(770368204%5706347),(25627813941208-250198)-704833)]],oO[XO(uO(1890593109%9898332),2739918745209-215161)],J[oO[XO(uO(120767202%1006303),22982196708398-(-86505))]])local G=tostring(a[h]or oO[XO(uO(-688735-(-699243)),686228+22403411613192)])local F=t(w,J[oO[XO(uO(-783887+795213),24891620790341-490141)]],J[oO[XO(uO((636273+-1156828)+531509),56836217%542742+27548932515142)]],G)T(w,J[oO[XO(uO(-872251-(-883786)),(-537977+1061850)+22434954170580)]],D[oO[XO(uO(805307-794671),13958037135051-(-926143))]](S+math[oO[XO(uO(639022-628129),1012681506902-(-1020905))]](((B-F[oO[XO(uO(-454504+(-202124+667782)),807511426501-492766)]]))*(2609515133%15083902.5)),X+((738288+(-1360539-(-954114)))-(789329-457467))),J[oO[XO(uO(-151572-(-162468)),9333087148043-(-637216))]],G,J[oO[XO(uO(1453163719%6487287),30082635502880-263575)]])if I[oO[XO(uO((1843589922%7400312+978760811)%9330109),466901+25653102690156)]]and P then pcall(function()w:render_tooltip_text_only(I[oO[XO(uO(931021-919301),(-33231-(-928054))+9918249338296)]],J[oO[XO(uO((543095968-(-220948))%(-744714+6989597)),-617897+(25225626606773-500840))]])end)end n(w,Y,b)if e>1471872600%12265605 then local D=(g(w,o,c)and 473397+-473398)or(g(w,u,V)and-67200+(-456667+523868))or 162206-162206 if D~=355019+(618147-973166)then pcall(function()I[oO[XO(uO(-796093+(1048174+-240300)),(20787390053097-518375)-1036195)]]:set((((h-(-935338-(133194+-1068533)))+D))%e+552523947%(-1027853+4524840))end)end end return(v+x)+J[oO[XO(uO((955694+-1079290)-(433792-568392)),(164612-(-558927))+1170538359454)]]end local function YO(w)if not w then return false end local D=u(function()return w:get_toggle_state()end)if type(D)==oO[XO(uO(54775189%452591),24409705549124-285715)]then return D end return r(w)end function z.draw_keybind_row(M,w,I,S,v,B)local J=M[oO[XO(uO(-781578+793543),-641443+11042314495430)]]local x=I[oO[XO(uO(372831-362265),6747408366586-337711)]]local a=YO(x)local e=(-643740+238224815)%9503243 if x then local w=u(function()return x:get_key_code()end)if type(w)==oO[XO(uO(866955-855036),(20185341123887-(-130069))%1552719161694)]then e=w end end local h=J[oO[XO(uO(671239-659577),-947423+16934716743880)]]or 852986055%11373147 local Y=D[oO[XO(uO(-998666-(-1010644)),7112601696633-320031)]](S,v)local b=D[oO[XO(uO(1534724970%6760857),(-487843+531399)+25052551646182)]](S+B,v+h)local P=d(w,Y,b)local y=J[oO[XO(uO(-709943-(-720562)),-343485+(10407066774893-(-839590)))]]local X=J[oO[XO(uO(811246384%4635629),-295995+5450732966608)]]local o=J[oO[XO(uO(-952569-(-963401)),649236+31969450737604)]]if a then y=J[oO[XO(uO(519758+-509065),(5617516546031-703420)-(-111062))]]X=J[oO[XO(uO(987554-975521),28815827359402-775184)]]o=J[oO[XO(uO((-730706-(-654868))+86950),24230388077971-(451946+-373355))]]end if P then y=a and J[oO[XO(uO(1114427317%10925651),22341273614661-549375)]]or J[oO[XO(uO(-681632+692395),-245168+16661071446266)]]end K(w,Y,b,y,X,678981828%15790275,129341818%1306483)local c=a and J[oO[XO(uO(-138618+150104),15347424570849-(-952479))]]or J[oO[XO(uO(524138381%(162716529%11095318)),-936882+21786377312881)]]w:render_rect_filled(D[oO[XO(uO((1019194+((-741351+495202)-420405))+-341654),9136752477773-(-281953))]](S,v),D[oO[XO(uO(784800827%15374412+-694778),5325262670522-314362)]](S+(299117-299114),v+h),c,-653293+988956946%6138532)local V=G(e)local F=a and oO[XO(uO(643967-632723),6798392299316-(-192342))]or oO[XO(uO(-527110+538072),66867566727483%13373514119485)]local k=t(w,J[oO[XO(uO((-176607+(-579466+1253519))+((101862+-615418)+26558)),23207578989342-957305)]],J[oO[XO(uO(222803-211009),582126+20449269900194)]],I[oO[XO(uO(959952-948848),663548+34055826130913)]])local r=t(w,J[oO[XO(uO(669748-143001342%11861851),-1048548+16515325952474)]],J[oO[XO(uO(-383515-(-395127)),-941963+25365175312761)]],F)local q=t(w,J[oO[XO(uO(-964225+975786),2818117120%11316459+(28325453567190-(-267354)))]],J[oO[XO(uO((((859784+-251614)-700271)-791648)+894457),(-376386+27814248250616)-51271)]],V)local N=v+math[oO[XO(uO(810124300%3447289),(1049046-632582)+(125553+16650035042960))]](((h-k[oO[XO(uO(-22387-(66846-100248)),-419024+25568428188114)]]))*(632509+-632508.5))T(w,J[oO[XO(uO(-314403+325117),338418+9118855681433)]],D[oO[XO(uO((1379455240%9319590+-757880)-(-613134)),712881+15346105633409)]](S+(527015-(832919-305916)),N),a and J[oO[XO(uO(-894360+906125),23838713599536-892589)]]or J[oO[XO(uO(80011-(-617833-(-686657))),259910+22332474627873)]],I[oO[XO(uO(1460662471%5796238),3367310747421-(-898665))]],J[oO[XO(uO((492686293887%2346205029)%9787530),160604+20823721084427)]])local p=h-(-291958-(-291968))local H=math[oO[XO(uO(219369300%(1089942225%(10258392-488090972%(14275987-(-52207))))),(-531947+(575161-508089))+(311224+(6613651514057-442050)))]](251947-251859,q[oO[XO(uO(-630430+642328),34190891605526-930585)]]+323972178%(-24754+5424290))local C=(((S+B)-r[oO[XO(uO((-817343+1604073)+-775810),17703321779802-(-978676))]])-(-1016478-(-1016496)))-H local Z=v+math[oO[XO(uO(-215540+227178),16317394304954-(-286765))]](((h-p))*((-553256-(-392687))+160569.5))local f=D[oO[XO(uO(669233-658451),596056+(26580623763398-(-19980)))]](C,Z)local i=D[oO[XO(uO(825695212%4974001),-339506+(-15483+8549153015063))]](C+H,Z+p)local L=pcall(function()w:render_keybind_pill(f,i,J[oO[XO(uO(428525+-417069),29141909542378-(-558448))]],J[oO[XO(uO(-601957+614035),-555554+18848098759620)]],a and J[oO[XO(uO(687586+-676837),760591+13943377165888)]]or J[oO[XO(uO(393138-381265),-131598+(((181537+1142178)-(1244388-572273))+21995874061181))]],2215889428%8793212,P and 465601+((-919237+35861)+417776)or-189390+189390,206692-206692,core[oO[XO(uO(30188884%3299696+(693937+(1017966+-2192513))),14232749086-(-278873))]](),-50088+50089)end)if not L then K(w,f,i,J[oO[XO(uO((2769180069-(-81386))%11936425),5.6180408174496e+14%(-883764+(31211339936726-556430)))]],a and J[oO[XO(uO(354487+-343870),-587466+8739352835669)]]or J[oO[XO(uO(-860020+870710),7750611911977-361367)]],2441174700%9610924,628140+-628139)end local U=Z+math[oO[XO(uO((653895+139814819)%1596103),493693+14847440672641)]](((p-q[oO[XO(uO(-548181-(-559353)),540517+2287488733967)]]))*(898758305.5%12145382.5))T(w,J[oO[XO(uO(802018136%9011319),28468672157430-731370)]],D[oO[XO(uO(353856+-341834),-681911+7042282424193)]](C+math[oO[XO(uO(474408-3406810635%15343910),(2331649565873-(299978+((-798915-(-380854))-(-160581-((628675-((-121751+146032)+878715))+-560561)))))-(-289744-(-92028)))]](((H-q[oO[XO(uO(((724128+-51070)-389606)+-272913),(-960347-(-457041))+10809364875961)]]))*(1468950053%13990000.5)),U),J[oO[XO(uO(-468882-(285987-766398)),29686519224454-(-488921))]],V,J[oO[XO(uO(-118142+128833),-252300+16187446708736)]])T(w,J[oO[XO(uO(51370647%442758),3244870826869-158939)]],D[oO[XO(uO((1073996427%11416406+-1425581)+582436),14976342016430-(-945413))]](((S+B)-r[oO[XO(uO(270158+-258127),82094+15983193948394)]])-(-601977+601987),N),o,F,J[oO[XO(uO(200235-189211),-1003401+9182685268931)]])local O=I[oO[XO(uO(3735362843%15694754),28019610344911-(-139539))]]if type(O)~=oO[XO(uO(124162-113268),-482512+12029609019761)]or O==oO[XO(uO(-618533-(-629123)),(-940268+16615632771873)-(23697+12584))]then O=oO[XO(uO((-999497+1303552725)%16080765),(376943+78377995827205)%647752155586)]end if P then pcall(function()w:render_tooltip_text_only(O,J[oO[XO(uO(352966-(428199-86054)),34885405429995-(-280543))]])end)end n(w,Y,b)if g(w,Y,b)and x then pcall(function()x:set_toggle_state(not a)end)end return(v+h)+J[oO[XO(uO(1879213407%(16473471-(777370+121995372%2388821))),3340702940513-(-691046))]]end function z.render_native_at(M,w,I,S,v,B)local J=I[oO[XO(uO(619743+(((-280449+-1181121)-(-723969))+128923)),695465+(12352181514596-59089))]]if not J then return v+13535374%1230486 end local x=-687466+687494 local a=(365685+-731474)+365837 if I[oO[XO(uO(-750451-(-762525)),349208+28101586956035)]]==oO[XO(uO((7151475608%(138486+297988079))%4091022),782398+19201771887372)]then x=585815+-585783 a=1314619640%13146194 end local e=pcall(function()w:push_clip_rect(D[oO[XO(uO(624182+-612601),18027045533282-587853)]](S,v),D[oO[XO(uO(-828071-(-838678)),3546628724835-(-611736))]](S+B,v+a),true)end)pcall(function()w:begin_window_sub_context(D[oO[XO(uO(642468+-631908),974350+30496247030334)]](S,v),true,function()pcall(function()w:set_next_widget_width(B or M[oO[XO(uO(179527208%3989249),(31117434596920-(-40954-281868))-511272444%6549663)]][oO[XO(uO((82739534-(-800814))%(2390185284%13340970-941096)),30656288622129%1459823529719)]])end)if I[oO[XO(uO(-540782-(-552876)),27009413918817-(-248962))]]==oO[XO(uO(-754250-(-765593)),(576804+-512871)+(25170444858897-293940))]or I[oO[XO(uO(650040-638019),-239367+(5821589073666-(-507906)))]]==oO[XO(uO((((3868403472%(3407188793%31117249)+712222479)-(-1032452))-((-692245+-650941)-(-976423)))%5670177),7113235665008-(-302020))]then J:render(I[oO[XO(uO(1367036142%9427757),-541504+12124430876139)]],I[oO[XO(uO((605546+346160202)%11957051),(-94059+30699254506740)-559472)]])return end if I[oO[XO(uO((205578731592%1868960293-698252)%13201059),30905151265089-(-481876+1528625))]]==oO[XO(uO((238922618046%959535850)%16232475),130943+34202241503039)]then J:render(I[oO[XO(uO(862167-850440),-957323+2539951224150)]],I[oO[XO(uO(290044-(-469245-(-748191))),((900609+20374338784658)-(-500666))-(-586520))]])return end if I[oO[XO(uO(2554672565%16067053),((-853619-(-514441))+241739)+2800359543077)]]==oO[XO(uO(265231+(3146092392%(-1003162+13790611)+-634444)),(402521+((2286731282%13066565+19887015267773)-(-1013169)))-(-382064))]then J:render(I[oO[XO(uO((-302958+313043921)%2627974),24446241831847-(-187810))]],I[oO[XO(uO(-24851+35618),423386+18125200947009)]]or{},I[oO[XO(uO(806040+-794812),19162778169243-1007617)]])return end if I[oO[XO(uO(-716168+727890),494715+27359207535062)]]==oO[XO(uO(416632287%2933946),(-7101+((-799138+938335)+13136839986562))-129610)]then local w=J:render(I[oO[XO(uO(683363+-672828),11655233830075-914254)]],I[oO[XO(uO(276840616%1203603),816101+4371596182451)]])if w and type(I[oO[XO(uO(1056339-(1379176-333374)),30085363807688-913457)]])==oO[XO(uO(426397-415311),978192+9738455337896)]then M:defer(I[oO[XO(uO((496665-777599)-(-292685)),714008+30479811539853)]])end end end)end)if e then pcall(function()w:pop_clip_rect()end)end return(v+x)+M[oO[XO(uO(((2044789426-176540)-679710)%(9060912-1056459780%5278878)),422302357%14073555+1444289239252)]][oO[XO(uO(1039175-1028243),24321450%5873230+16844845143928)]]end function z.tab_content_height(D,w)local I=D[oO[XO(uO(811661-799578),24189032601019-(-126137))]]local S=I[oO[XO(uO((-946447+492903614)%2673621),454855+3069635116057)]]or 192918678%7419948 local v=I[oO[XO(uO((-941693+1779273)-825626),15625659145549-(-743580))]]or 12705+(-598150-(-585452))local B=905326+(-853906+-51400)local M=D:tab_rows(w)for w=87261729%5751866+-983738,#M,726220+((-298810-(-94675))-522084)do local D=M[w][oO[XO(uO(2254846482%(746556+13258634)),(-393023+6946886909075)%(1389378637010-(-914517)))]]if D==oO[XO(uO(563482+-551596),-408369+(14959985092076-(-801069)))]then B=(B+MO)+v elseif D==oO[XO(uO(989508+-977968),562832+31576435336964)]or D==oO[XO(uO((3475608774-(-188992))%14072009),356278+(5468812527772-532923))]or D==oO[XO(uO(2253487507%(6562+((12595099-621197)-(-679519)))),1160476265287-(-894908))]then B=(B+(-490512+35236894%5791057))+v else B=(B+S)+v end end B=B+(((D[oO[XO(uO(-620506-(-631252)),32288952057548-(-617900))]]and D[oO[XO(uO(17459527%(4750850-388664)),15436899985234-655292)]][w])or 286298+-286298))local J=D[oO[XO(uO((-87908+-295503)-(-394962)),-821122+18889605446751)]]and D[oO[XO(uO(665815773%3893593),14358006568558-894488)]][w]if type(J)==oO[XO(uO(-912989+924705),(955812+30785981424093)-210856)]then B=(B+J)+310039314%(1233140139%12434363)elseif D[oO[XO(uO(-801452+812062),497948528%13437954+16261326743316)]][w]then B=(B+(((S+v))*(62131-62123)))+731753754%(1039894829%(-156404+19521382))end return B end function z.draw_scroll_thumb(a,w,I,S,v,B,M,J,x)if B<-410245-(-410253)then return M end local e=a[oO[XO(uO(1172620450%11496167),659851+1722803852665)]]local h=D[oO[XO(uO((581126+-1060834)-(-490192)),(14955322945427-(-310584))-(-781055))]](I,S)local Y=D[oO[XO(uO((-463340-(-446422))-(-28860)),(-963093+520682)+(-613761+34524146063742))]](I+v,S+B)K(w,h,Y,e[oO[XO(uO(888886-(1274530-397330)),13357304749607-(-179506))]],e[oO[XO(uO(261446+-250302),((-119862+-566265)+14950237438312)-81570)]],(-1448775-(-604337))-(-844441),935004+-935003)local b=J>=-715244+715245 if not b then J=-738335+(-514754+1253090)M=342582236%4507661 end local P=math[oO[XO(uO((10822150413%270852232)%(1043356594%(11458964-56731))),7441619464777-(733970-806762))]](B*((B/((B+J)))))if not b then P=B end if P<298874-298852 then P=160213622%3204272 end if P>B then P=B end local y=B-P local X=S if y>-1018201-(-1018201)then X=S+math[oO[XO(uO(1035101+-1024245),23130769253105-(-455706))]](y*((M/J)))end local o=D[oO[XO(uO(86084+-75595),6001230041641-419955)]](I,X)local c=D[oO[XO(uO((766363+-894206)+138887),7354712458574-(893272-(-8344)))]](I+v,X+P)local V=d(w,o,c)or d(w,h,Y)K(w,o,c,V and e[oO[XO(uO(800472-789134),819139+20480003976984)]]or e[oO[XO(uO(-671414+682854),16758935489385-277135)]],e[oO[XO(uO(-649498+661455),1620837069214-408988)]],(-632977+-51853)+684833,((237903176743-(-132172))%1279060801)%(-684185+12619332))local t=u(function()return w:is_mouse_button_pressed((((996622+-611554)-(-870609))-1039725)+-215952)end)==true if not t then if a[oO[XO(uO(1989624467%7802403),-595440+14674842590765)]]==x then a[oO[XO(uO(16703-5607),(100479+419490)+6447959025537)]]=nil end n(w,h,Y)return M end local G=d(w,h,Y)or a[oO[XO(uO((3448157833%14546326+-432941)-233585),41095230669964%(675822+13698413752644))]]==x if G then a[oO[XO(uO((-886294+355442)+542299),3116543042181-(-821913))]]=x local D=u(function()return w:get_mouse_pos_local()end)if D and(type(D[oO[XO(uO(-249871-(-260649)),(-201345-(-853865))+25842905063856)]])==oO[XO(uO(((329461956-176697)-(-798403+339737))%1767580+-962169),(34932937543239-529492)-888214)]and y>-827153+827153)then local w=(((D[oO[XO(uO((47272734478%193746260)%1589940),3199394844664-238544)]]-S)-(P*(74377286%10625326.5))))/y if w<-106790-(-106790)then w=(-626687+1211254)-584567 end if w>18329215%9164607 then w=(65321243165%(437903003-(-510224)))%(3291804-1020525)end M=w*J end end n(w,h,Y)return M end function z.draw_tab_scroll_area(J,w,I,S,v,B,M)local x=J:tab_content_height(I)local a=89587028%1493117 local e=(B-a)-(153125+-153121)local h=math[oO[XO(uO(274184-262346),(402439818%2137866+32749026000334)-(773131+((-226809-962725)-(-525521))))]](-880861-(-880861),x-M)local Y=J[oO[XO(uO(((-1002665+2275169)-327039)-(-857803+1792132)),27354712595330-(-720353))]][I]or-13263-(-13263)local b=D[oO[XO(uO(956720+-946204),-393210+25860969271642)]](S,v)local P=D[oO[XO(uO(645436-634747),13151347892616-(-274954))]](S+B,v+M)n(w,b,P)if d(w,b,P)and J[oO[XO(uO(357165308%5176136),13414458428057-(92701+(-439883+-335780)))]]~=I then local w=u(function()return core[oO[XO(uO(1005213-993728),3571163427424-663763)]]()end)if type(w)==oO[XO(uO(-474744+486366),24028755856534-1025926)]and w~=1173177876%10291034 then local D=w if math[oO[XO(uO(980194-(33450-(-934698))),53862426600908%10772487414030)]](D)>=-628928+628938 then D=D/((-713227-309304)-(-1022651))end Y=Y-(D*(-211445-(-211481)))end end if Y<886280-734061380%5818850 then Y=-1047131-(-1047131)end if Y>h then Y=h end Y=J:draw_scroll_thumb(w,(S+B)-a,v,a,M,Y,h,I)or Y if Y<(26319510380%(975395867-(-21288)))%13695205 then Y=449348364%12481899 end if Y>h then Y=h end J[oO[XO(uO(904658+-894236),22561761358115-(-223776))]][I]=Y local y=false if I~=oO[XO(uO(-1025904+1037313),287741+23999210940212)]and I~=oO[XO(uO(1596946970%9284511),20944924170009-440719)]then y=pcall(function()w:push_clip_rect(D[oO[XO(uO(353542671%4842890),(5394857245734-653614)-244153)]](S,v),D[oO[XO(uO((233612336738%2920310062)%13524793),6458668565084-(-794576))]](S+e,v+M),true)end)end local X=S+432555701%7864649 local o=(v+(-101627-(-101633)))-Y local c=e-703929814%3484801 F={S;v;S+e,v+M}local V,t=pcall(J[oO[XO(uO(92458+(-347188+265570)),(444656-134957)+9218704689071)]],J,w,I,X,o,c,M)F=nil if y then pcall(function()w:pop_clip_rect()end)end if not V then error(t,512922+-512922)end end function z.draw_tab_content(M,w,D,I,S,v,B)local J=468593+-468593 if M[oO[XO(uO(890433116%10004746),(57099-(-96699))+33674382634422)]][D]then local J,x=pcall(M[oO[XO(uO(739840-728147),(20221572905552-701430)-404462)]][D],w,I,S,v,B,M)if J and(type(x)==oO[XO(uO(26730088%6679588),596400+34855216127156)]and x>=(14903113788%2129236782)%(10855959-1005528))then M[oO[XO(uO(525221244%2854398),-284017+25211939223674)]][D]=x S=S+x end end if D==oO[XO(uO(994520-982998),-602082+25871492786284)]and M[oO[XO(uO(1721915918%(-833189+(-18312+774134274%18058066))),28165522133166-(-732663))]][D]then J=-927670+928050 pcall(M[oO[XO(uO(606688563%8089037),(-245385+((-83429+19809703390389)-(-47428-(-65664))))-(-184790))]][D],w,I,S,v,J,M)end if D==oO[XO(uO(1547218115%13692100),31767407226174-2807)]and M[oO[XO(uO(434796+-424244),252167+4469518012390)]][D]then J=1112557514%5734831 pcall(M[oO[XO(uO(-591879+603254),34595325685098-(-555987))]][D],w,I,S,v,J,M)end local x=M:render_tab_controls(w,D,I,S+J,v)if D~=oO[XO(uO((275354-946737)+682451),1033664+33698336652289)]and(D~=oO[XO(uO((897602+-1710956)+824127),15946841273496-822144)]and M[oO[XO(uO(312078850%(964717855%18481663)),33330497559076-(-533220))]][D])then local S,J=pcall(M[oO[XO(uO(-304184-(-315253)),402766+34598674539680)]][D],w,I,x,v,B,M)if S and(type(J)==oO[XO(uO(409982330%(1815118695%(3888199710%(17708198-(-941157))))),7379875972839-(-155660))]and J>=165667+-165667)then M[oO[XO(uO(1812567978%7487461+-591087),549646+33240693408417)]][D]=J end end end function z.render_tab_controls(M,w,I,S,v,B)local J=M[oO[XO(uO(-383893+394364),522784+7331262110226)]]local x=v local a=M:tab_rows(I)for I=-74936+74937,#a,275885-275884 do local v=a[I]if v[oO[XO(uO(378163-366111),174071+(-924934+22333275327938))]]==oO[XO(uO((-778725+355617)+433955),33421675196294-(-990911))]then T(w,J[oO[XO(uO(-71363+82427),45665+(((509881+-1585222)-(-727271))+(-502278+15856042514919)))]],D[oO[XO(uO(1845178186%8237356),(228074+-1135295)+((879075-(1706473631-952065)%9021497)+(23529151059761-(-241541))))]](S+(297578-297576),x+(-918511+1181556712)%8086563),J[oO[XO(uO(230981-219974),113474+29676661718565)]],v[oO[XO(uO(48234509%16074191),(-97405-126991)+18599514605331)]],J[oO[XO(uO(1589569165%8068826),-621327+34153825039780)]])w:render_line(D[oO[XO(uO(777654+-765799),493198+34321175320728)]](S+(354553-(95435-(-259116))),x+MO),D[oO[XO(uO(440240+-428514),20308912418966-823976)]]((S+B)-(314376942%13075026-576316),x+MO),J[oO[XO(uO(-850312-(-862056)),-585669+2754245030800)]],151691+-151690)x=(x+MO)+J[oO[XO(uO(255370962%2342755),6388769534494-((649824+(872143+-2498244))+642052))]]elseif v[oO[XO(uO(-440359-((1449908-940013)+-961520)),5.1842809470872e+14%3550877472695)]]==oO[XO(uO((268173+(1495584007%14516489+-622685))-20668),31360561299548-190955)]then x=M:draw_checkbox_row(w,v,S,x,B)elseif v[oO[XO(uO(646225+-635431),8551089490700-(((-583523+(1754929-302083))-886984)+-823765))]]==oO[XO(uO(53067720%13264100),26968730999456-(-276747))]then x=M:draw_keybind_row(w,v,S,x,B)elseif v[oO[XO(uO(960358484%9415171),139590+7222170185847)]]==oO[XO(uO(-212514+223514),28927961506515%3615997174571)]or v[oO[XO(uO(2964637455%11858507),-757921+15710776933213)]]==oO[XO(uO(639735+-628175),(478200+28092091433950)-585499)]then x=M:draw_slider_row(w,v,S,x,B)elseif v[oO[XO(uO((54870521549%((190955-1045373)+262169120))%((5203830-152674)-50832726%12493499)),(-883205+22675537718124)-(-526190))]]==oO[XO(uO(16667966%3331285),903075+33425648041183)]then x=M:draw_choice_row(w,v,S,x,B)else x=M:render_native_at(w,v,S,x,B)end end return x end function z.draw_popup_window(I,w)if type(w)~=oO[XO(uO((-868236+1807821)%928032),(-441550-(-259051))+(20398772142713-380544))]or w[oO[XO(uO(-906287+918146),1038948+17802601252672)]]~=true or not w[oO[XO(uO(110969-(-589513-(-689354))),(-874935+22931707640816)-83451)]]then return end local S=w[oO[XO(uO(-995835+1007216),13297043387663-(158544-(693888-(1543953334-(415816+-1208316))%9139114)))]]local v=I[oO[XO(uO(-844669+855119),54681+31851429354735)]]pcall(function()S:set_next_window_padding(D[oO[XO(uO(3289900831%12901530),((-296196+375514)+33193192957703)%(((791627+(540309+245411084)%14466986)-787163863%(1423665119%11932961))+16596599320314))]](1981014216%14566281,1339082928%6199458))end)pcall(function()S:set_next_window_items_spacing(D[oO[XO(uO((-888583-(-512400))-(-387199)),24486604009733-(1105314-(-674677+1304262340)%5109532))]](661113-661109,131227717%725015))end)pcall(function()S:set_corner_rounding(v[oO[XO(uO((-84660-728264)+824094),34152126348372-(((719275-915666)+1014716381%16345961)-(-663274-(-992297))))]]or 2117981038%13073957)end)local B=S:begin(Y[oO[XO(uO(-441866-(-453375)),3843690781447-((89796+-7998)+((-2177776-(-900400+(587622-691830)))-(-434262))))]][oO[XO(uO((-108898-15569)+(-353795-(-490209))),256618+17165948405825)]],not I[oO[XO(uO(-840802-(-851391)),21046097854568%3507685699167)]][oO[XO(uO(-469962-(-481389)),34997577872283-(-695040))]],v[oO[XO(uO(924068+-912851),324711+5374725703005)]],v[oO[XO(uO(-74869-(-86269)),11841495658292%5920748308563)]],I[oO[XO(uO(119221579%2649115),3097712991511-510895)]][oO[XO(uO(-366758+(985307-(-862655+1469922))),24512140954982-915092)]]and Y[oO[XO(uO(797283-(289794+497050)),365180+34988711531187)]][oO[XO(uO(1895008811%(-634670+8594109)-650869),20594492951800-(-638019))]]or Y[oO[XO(uO(305833-(549564825-(-386118))%8865413),(394502+12340722577075)-429394)]][oO[XO(uO(872323-860766),(-148883+15185423847174)-((-992298-((641636297001%2877316990)%17296509-813026))+297124))]],function()local B,M=pcall(function()if I[oO[XO(uO(874044-(-532260+1395005)),34812733321784-(-206664))]][oO[XO(uO(116634+(334541+-440306)),155994+34237124867496)]]and I:draw_title_button(S,false)then w[oO[XO(uO(-455173-(-466496)),6997792627835-(-667376))]]=false S:set_visibility(false)return end local B=not I[oO[XO(uO(-32811+43687),468272+11227932360877)]][oO[XO(uO((-13583-644225)-(-146227+-522175)),20174026120904-(-496006))]]and u(function()return S:get_close_cross_bounds()end)if type(B)==oO[XO(uO(803505+-793084),683091+28181560343125)]and(B[oO[XO(uO(1267433960%7201270),573818+16546077975000)]]and B[oO[XO(uO(-752012+762933),854352+10453716189481)]])then n(S,B[oO[XO(uO(19457+(-124640+115920)),(796625-8)+30138233550517)]],B[oO[XO(uO(-13373+25024),1189086970%12639661+4145039561500)]])if g(S,B[oO[XO(uO(463208024%15439889),361184+27081811603034)]],B[oO[XO(uO(1407430350%13798233),-16585+7279977979331)]])then w[oO[XO(uO(537531+(-907830-(-381026))),29830712278808-(-624502))]]=false pcall(function()S:set_visibility(false)end)return end end local M=u(function()return S:get_size()end)local J=(M and M[oO[XO(uO(76645605%10947884),20789393203782-(-297493))]])or w[oO[XO(uO(961126-(-809807+1759191)),2976378226%14037051+(26775959111210-(-1008585)))]]local x=(M and M[oO[XO(uO(1349492196%7581355),30908709840087%(12363501276683%6181758601189))]])or w[oO[XO(uO(504215343%(153355167%11541387)),25171987210742-(-1773411-(-1000344)))]]local a=1011648-1011604 local e=I[oO[XO(uO(-879085+890732),-695599+3713654366345)]][oO[XO(uO(-195847-(-207902)),9750323527900-166249)]]and 2546797927%15527847+-230967 or 999460054%16657667 local h=u(function()return S:get_close_cross_bounds()end)if type(h)==oO[XO(uO(-835563+847195),-883754+19605905955383)]and(h[oO[XO(uO(-699912+2471572382%12479098),29379271101753-52989)]]and h[oO[XO(uO((-1284235-(-877550))+418764),-996001+32153108821378)]])then local w=(J-h[oO[XO(uO(11658074%2329387),501191+33545024942519)]][oO[XO(uO(-704456+716412),(-219968+26144945828435)-(-979679+554796))]])+(258311249%1651123+-736055)if type(w)==oO[XO(uO(5467402%682080),5935064357976-840106)]and w>e then e=w end end K(S,D[oO[XO(uO(483044+(-1408327-(-203130+(660448+-1393248)))),(-609320+274305)+17349280253567)]](831221+-831221,504038+-504038),D[oO[XO(uO(-162714-(-173374)),(((18760854992818-519100)-(-708283))-(-404929))-1047692)]](J-e,a),v[oO[XO(uO(1007682-997107),135519+20206053705135)]],v[oO[XO(uO((-124006+1106267126)%6866164-(325741+354510)),((-105692+-651800)+14428379232904)-699500)]],285371240%4076732,v[oO[XO(uO(539896803%2884899+-409936),20253901961553-(23575900%(12258684-585067)+505447))]])local Y=w[oO[XO(uO(1017279-1823124936%15441689),-227693+33131632301825)]]or oO[XO(uO((627017+-938361)+321934),-226000+5453943504560)]local b=t(S,v[oO[XO(uO(304220452%6472549),5814483568204-(-769684+1645051))]],v[oO[XO(uO(1375900391%14332176),13977797063255-(-127735))]],Y)local P=math[oO[XO(uO(52607406%(-179506+(180944+((275293-287318)+2932637)))),17267273022699-(-194983))]](((((J-e))-b[oO[XO(uO(-231812+243437),18983874314309-(-149458))]]))*((-1003920+40490.5)-(-963430)))if P<v[oO[XO(uO(339195753%1833428),190537+31757344428039)]]then P=v[oO[XO(uO(511358561%9129839+-76324),-168996+24752655365848)]]end T(S,v[oO[XO(uO(801286-790400),546586+(((-887384-(-90876))+(34415649511327-(-216362)))-783877))]],D[oO[XO(uO(-302952+313593),28559381418699-636646)]](P,((-950676+1859914)+(163115+(-599268+-1029060)))-(-555987)),v[oO[XO(uO(791383-((941257+-1888432)+((1020525-(-162332))-(-544965)))),-187996+14837941536844)]],Y,v[oO[XO(uO(-486921-(-497517)),((2117309-516680)-(690040-(-239957)))+18323302839013)]])pcall(function()S:add_separator(2235375468%11890295,-324696+324704,600942672%(867931+(3140680-942577)),-625150-(-625150),v[oO[XO(uO(1653547223%13334973),(12051979347292-(-700100))-521450)]])end)local y=a+(((-786628-((-554432-251716)+138092))-(-178802+1081635))-(-1021413))local X=(x-y)-2449743652%9644660 if X<-507815+507855 then X=189483+-189443 end local o=I:draw_panel(S,876258-876248,y,J-((-391624+-385714)+777358),X,nil)I:draw_tab_scroll_area(S,w[oO[XO(uO(-775226+786360),-176673+26982225686522)]],468547+-468531,o,J-(698477+-698445),(((y+X))-o)-1238682455%7243757)end)if not B then(require(oO[XO(uO(-720828-(-732523)),26480653230187-6303)]))[oO[XO(uO(557783-(104648147%(1580161-163641)-696152)),1109891811737-(-878795))]](oO[XO(uO(-108140-(-119577)),-316532+(626987+11911044998983))]..(tostring(w[oO[XO(uO(990409079%6039010),13960774314434-242864)]])..(oO[XO(uO(316145+-305078),(14795600267114-(-87217))-104427)]..tostring(M))))end end)if B==true then w[oO[XO(uO(-87870+99360),696999+33770331408798)]]=true return end if B==false then w[oO[XO(uO(3541845183%14054898),25073901383865-(-107450))]]=false pcall(function()S:set_visibility(false)end)end end function z.draw_popups(w)for D=2557672271%13461433,#w[oO[XO(uO(-697554+709000),-396924+(18008229543425-(973249+-1570272)))]],(2243806979%12820384+-954476)-(-282020+-432678)do local I=w[oO[XO(uO(-873526+885347),14223842101681-(-526361))]][D]if I[oO[XO(uO(-266821+21691648%1189672),34598009619924-(-282586))]]==true then pcall(function()I[oO[XO(uO(2013180118%14078104),25764318885836-(-465005))]]:set_visibility(true)end)w:draw_popup_window(I)end end end function z.set_visible(D,w)D[oO[XO(uO((107153377-780919)%15194510),(712549-(-245009))+6753695370003)]]=w==true local I=D[oO[XO(uO(768410-(-46306-(-802852))),12049932535076-(-537612))]]and not D[oO[XO(uO(272377402%1815775),18506446271374-(-52077+291479485)%4410240)]]if I then D[oO[XO(uO(-643505-(-655128)),-568668+27912041583256)]]=false for w=(-817241+688878)+128364,#D[oO[XO(uO(445435190%4949156),34806193951413-131528)]],82784703%1075126 do local I=D[oO[XO(uO(1369364505%(1625400403%23363851)),-35482+12495537783652)]][w]if I[oO[XO(uO(((171344+121557)-632559)-(426019-776133)),-454646+28562352672410)]]==true then pcall(function()I[oO[XO(uO(-664978-(-676653)),(748613+-1136657)+17685765806190)]]:set_visibility(true)end)end end else for w=911435-911434,#D[oO[XO(uO(195466677%3007009),897847+18381256796005)]],847520769%(-748592+9754714)+((616134+-1478357)-83077)do pcall(function()D[oO[XO(uO(180362+-168404),960557+734177428280)]][w][oO[XO(uO((-161448-(-967109))-2401740593%15795701),324813+9757338129512)]]:set_visibility(false)end)end end pcall(function()D[oO[XO(uO(671570-659832),-314709+29740558269950)]]:set_visibility(I)if D[oO[XO(uO((-618182-(-140125))+489308),8856012037303-794073)]]then D[oO[XO(uO(-733642-(-745409)),524600+20846936868007)]]:set_visibility(D[oO[XO(uO(77029492%12729883+-639704),(-346127+20296)+32755145679428)]]and D[oO[XO(uO(255140016%1589188+-858972),287528790136-((778422+-434666)+(-151315-902096)))]])end end)end function z.is_closed(w)return w[oO[XO(uO(853460625%4376660),25376676438075-(-1017947))]]==true end function z.mark_closed(w)w[oO[XO(uO(-573243-(-583806)),2650912098508-(-414865))]]=false w[oO[XO(uO(667243929%(8604219-158241)),-62420+32411299301882)]]=true w:close_popups()pcall(function()w[oO[XO(uO(27185+-16207),(25521436120330-(-830656))-(-529509))]]:set_visibility(false)end)if type(w[oO[XO(uO(932863+-921202),714388+5376536505742)]])==oO[XO(uO(((398691550760-(-923818))%1907690121)%14021617),(251828+5325345805434)-354397)]then w:defer(w[oO[XO(uO(-116450+127871),9616981882032-585422)]])end end function z.draw_title_button(S,w,I)local v=((w:get_size())[oO[XO(uO(539855+-529270),13180082533623-158390550%771979)]]-(-507356+507366))-((I and 1210325442%12103254 or-54508+54508))local B,M=D[oO[XO(uO(-633464-(-644187)),142759+(26025887950882-720480103%3747474))]](v-(-901608+901644),-287680+287688),D[oO[XO(uO(785706-774743),52336456951076%(17445489289211-(-1045441)))]](v,2164283448%10875796)local J=d(w,B,M)local x=S[oO[XO(uO(-16712-(-28451)),-596143+8340650075530)]]K(w,B,M,J and x[oO[XO(uO(934590523%6675567),5306810736658-174724)]]or x[oO[XO(uO(-691442-(-703239)),10886135130792-(-973489))]],x[oO[XO(uO(-182963+194253),27829038349387-(-687990))]],750099695%15623089-(-412125-(-603541)),-390819.5-(-122745+-268076))if I then w:render_line(D[oO[XO(uO(472486156%10052665),(659817-333887)+32091377657675)]](B[oO[XO(uO(-748073+((-820035-(-815442))+763149)),(20666053892350-(420122-(-322521)))-(-844807))]]+(736917-736907),B[oO[XO(uO(-499489+510425),11577533158805-(-37394))]]+(537687+(-102391+-435274))),D[oO[XO(uO(391635192%4122357),-638636+16236532186579)]](M[oO[XO(uO(2301504871%16677485),-382031+10844781893192)]]-1223524620%11542685,B[oO[XO(uO(169795+-158635),14903412032855-(-442120+-258431))]]+(355169-355147)),x[oO[XO(uO(-74460-(-86034)),-294015+21746439479496)]],((120583-((-782453+(((-134597-151377)+147930)+(1520007810-((539669-748168)-(-449647)))))%10534885-(1562558-674295)))+1590219.5)-(951542991%4765168)%2498221)else w:render_line(D[oO[XO(uO(-1001963-(-1013695)),28261864284523-(-450083))]](B[oO[XO(uO(1058-(-9465)),33942157939598-(-837000))]]+(258967+-258956),B[oO[XO(uO((-948771+34376)-(-925128)),27196167162637-(-168334))]]+(722843+-722832)),D[oO[XO(uO(((283246-450392)+2191223530)%15110653),52856+7191798646243)]](M[oO[XO(uO(814483+-804054),(28254541548561-434078643%(8173213-(-4769)))-(-981683))]]-(293472-293461),M[oO[XO(uO(662220+(40799-692145)),8438416617543-(-654086))]]-416962755%4848404),x[oO[XO(uO(849668-838509),1500278776335-(-45737+-621319))]],562341458%2222693.5)w:render_line(D[oO[XO(uO(1291310305%(323850+6581492)),34297842174056-115250)]](B[oO[XO(uO(-47236+58662),20880358726255-198538)]]+(-733638-(-733649)),M[oO[XO(uO(319098+-307905),989275+2621994564598)]]-(850126+-850115)),D[oO[XO(uO(187294-176814),16934270199486-971908)]](M[oO[XO(uO(79352+-67805),15014256602139%7507131088439)]]-((-1494939-(-695339))+(451626821%12505360-634250)),B[oO[XO(uO(418500515%13499651),889277+30861096636511)]]+116040554%1681747),x[oO[XO(uO((-395337+318517)+(556029388623%(30132961885%3014148043))%14120153),8014081082840-(-577588))]],444697.5-444695)end local a=I and(oO[XO(uO(-442511-(-454554)),28211246028894-(-218278))]..S[oO[XO(uO(1279544120%13328476),467696+31667712993695)]][oO[XO(uO(46910340%7816575),22972631093859-(-889797-(-294046+164413)))]])or S[oO[XO(uO(460657-448757),-76303+16514848626768)]][oO[XO(uO(787724+((661675-(-428555-(-75092)))+-1791139)),(245050-134886)+16531532199262)]]if J and(w==S[oO[XO(uO(698387+-687007),(7224-(745616-((2673979870%11186258+-366647)-149449)))+((-169853-458035)+23876572615142))]]and a)then w:render_tooltip_text_only(a,x[oO[XO(uO(1020550+-1008740),4010943609943-(-312762))]])end n(w,B,M)return g(w,B,M)end function z.set_minimized(D,w)if w then D[oO[XO(uO(262344541%((-430813+4177637247)%16375595-(-738330))),-285776+19070739981149)]]=D[oO[XO(uO(462577249%4973824),(1003079+9865636263927)-2521400791%10867264)]]:get_position()elseif D[oO[XO(uO(-458898-(-470020)),-538937+91715020012251%4585751349528)]]then D[oO[XO(uO(-564960+576243),-617+20889294929472)]]:stop_forcing_position()end D[oO[XO(uO(-47206+57801),26066959026798-(-1059301-(-861388)))]]=w D:set_visible(D[oO[XO(uO((-767199-(-342970))+(-165294+600853)),19543551706334-(-94620))]])end function z.draw_minimized(w)local I=D[oO[XO(uO(((889457-(-254924))-1006787)+-126964),3991704373070-(-693053+(1472886-125218)))]](782803-782647,1143487438%11434874)if not w[oO[XO(uO(184077-172564),(43410+-784112)+17856710160597)]]then w[oO[XO(uO(-485199+496190),192563+25706508918222)]]=core[oO[XO(uO(392244+-380337),-264633+243403686033)]][oO[XO(uO(-649579+660688),12930693614984-(-856312))]](w[oO[XO(uO((183400+-1037631)-(-865338)),20027436049433-(-750308))]]..oO[XO(uO(814744-(1181970-(-547265-(-924940)))),-485022+15504975287790)])w[oO[XO(uO(238851+-228010),-481952+11806561856297)]]:set_initial_size(I)w[oO[XO(uO(664571+(-907634+255070)),(-984034+-49304)+33509990788054)]]:set_corner_rounding(w[oO[XO(uO(-663297-(-675232)),4510112622686-(-649785))]][oO[XO(uO(611780+-599827),1.038931277152e+15%29683751132965)]])w[oO[XO(uO((-635041-(-155948))+490898),952217+28928015808010)]]:set_visibility(true)end local S=w[oO[XO(uO(725225+-713302),29171062560857-502753)]]local v=core[oO[XO(uO(-1000801-(-1011457)),140758+20560700435723)]][oO[XO(uO(((-1385833-(-558144))+(-479414+348896))+969743),(-251170+(19857008913331-((322792+-205079)+-523957)))-255569)]]()local B=w[oO[XO(uO(-338174-(-348996)),895102+428850438701)]]if B and v then S:force_next_begin_window_pos(D[oO[XO(uO(-95762-(-107054)),27147283343461-(-909882))]](math[oO[XO(uO(-698371+709864),33888195394043-587283)]](3937015000%15748060,math[oO[XO(uO((2258191540%(902688120%5156733+13422694)+-1330015)+768019),-641026+(((-666397+1707047)+6529877625288)-101226))]](B[oO[XO(uO(-432375-(-443334)),866762773%6878261+30338587431609)]],v[oO[XO(uO(943360+-931849),-146289+(111289+20461688039491))]]-I[oO[XO(uO((-609576+101792)-(-518790)),173908+34098639952438)]])),math[oO[XO(uO(1769199224%7759596),14957830612601-2546)]](-614509-(-614509),math[oO[XO(uO(-771365-(-172226+-610846)),(-137397-423143)+17479446851178)]](B[oO[XO(uO(201304649%5591463),16134533644492-(-1002600+504288))]],v[oO[XO(uO((613469159-(-931379))%6898020+-465250),3667881313911-(-747139))]]-I[oO[XO(uO(2006529161%13934149),21524958814052-203127)]]))))end S:force_window_size(I)S:set_next_window_padding(D[oO[XO(uO(1695430609%6948441),((-1040504-(-505629))+9036401272940)-993289)]](386138992%3668270+-970642,1198962715%(949375644%(10020070-(-473356))-(-134665))))local M=false S:begin(Y[oO[XO(uO(((15351439070987%260194115833)%1941755697)%7615311-160455),-567195+12147097497711)]][oO[XO(uO(-309834+320259),(432906+((23721925828490-54123)-(-560558-208695)))-(-999232))]],false,w[oO[XO(uO(-579448-(-590088)),699638+20488517630077)]][oO[XO(uO((154532+670757)-(1042110-227291)),525842+16309391736591)]],w[oO[XO(uO(694636+-683167),-197487+28413028629116)]][oO[XO(uO(160245483%3560765),-916897+29140150533545)]],Y[oO[XO(uO(227655-(569200+-353441)),25133456271542-(-641656))]][oO[XO(uO(652853-(397595+244353)),(776245-177934)+23447915581032)]],function()local D=S:get_size()M=w:draw_launcher(S,-641851-(-641851),14405840%1800730,D[oO[XO(uO(502368469%4925078),-768457+(12684995946851-686560))]],D[oO[XO(uO(-164598+176304),3070287879750-(-512237))]],w[oO[XO(uO((-126694-(-665672))+-527814),(1263769-374028)+(-993450+2481047011785))]][oO[XO(uO((-636451-(774824-549715))+873242),(21445931980737-(-763506))-300767)]])end)if M then w:set_minimized(false)end end function z.handle_close_cross(D,w)local I=u(function()return w:get_close_cross_bounds()end)if type(I)~=oO[XO(uO(392141+-380557),1021347+(-995363+13696516163570))]or not I[oO[XO(uO(199200+-188460),17349250594735-525145)]]or not I[oO[XO(uO((-894675+(2224699-((482696-(-758486))-(807155-(-267627-(-535249))))))-617698),17902776598247-(-507445))]]then return false end n(w,I[oO[XO(uO(-148773+159920),(220204+449095)+14549229716392)]],I[oO[XO(uO((-577055+968882)-380614),-827828+(-589829+25552958955671))]])if g(w,I[oO[XO(uO((971708+73353)+-1033967),-728172+10290232413270)]],I[oO[XO(uO(930412-918418),10983755490513-(-2456))]])then D:mark_closed()return true end return false end local bO=nil local function PO()if bO==nil then local w,D=pcall(require,oO[XO(uO(-557766+569771),8752829301951-(-392238))])bO=((w and type(D)==oO[XO(uO(646924-635348),-322052+8789789339104)]))and D or false end return bO or nil end local yO={[oO[XO(uO(-291914-(-303499)),18924835373965-(-330544))]]=T,[oO[XO(uO(-559432+570015),9225614127225-(-962392))]]=t,[oO[XO(uO(-225955-(-263310-(-25606))),2577433489896-348880)]]=d,[oO[XO(uO(1991199341%13826972+(-208025-(-103558))),25428819581698-706193)]]=g,[oO[XO(uO(272291-260244),-1027884+18239962686849)]]=n,[oO[XO(uO(253463028%(141781472%(-187786+14099141))),1025468+(22818980765075-37041))]]=H}function z.set_tab_groups(D,w)D[oO[XO(uO(603142929%5433621),26063360027997-(-116953))]]=w end function z.fit_to_screen(I,w)local S=u(function()return core[oO[XO(uO((383338-(-204388))+(-1446455-(-870697))),1025016+11914326095912)]][oO[XO(uO(((-1316107-(-951976))+395524)-(-683763+703253)),(1229279992%8190661+26133614593344)-(-379723))]]()end)if not S or type(S[oO[XO(uO(-150493-(-1026448-(-864540))),795569+(34500914227246-(-121926)))]])~=oO[XO(uO(773837+-762613),148355+6888469700609)]or S[oO[XO(uO(14190209%80111),(12270167212508-774952)-602600)]]<434349-434149 or S[oO[XO(uO(724544-(-112220+825902)),(883304+808929465)%(1803161910%(1478732826%(30336048-(1176406-693668))))+17044580724761)]]<-418345-(-418545)then return end I[oO[XO(uO(320418-308350),24198590917481-965888)]]=math[oO[XO(uO(736226586%5042565),((283267+-917629)+16694714232611)-(-274679))]](I[oO[XO(uO((-910156+1845361)+(-169403+-755016)),298818+14989244481612)]],S[oO[XO(uO((650051+-1176063)+(-401193-(-937879))),-89315+(5030549266198-(-154994)))]]-(19060-19044))I[oO[XO(uO(-976573-(-987235)),(20178876037222-(-737077))-323792)]]=math[oO[XO(uO(-748809+(1756216-995635)),20322892233639-(-707415))]](I[oO[XO(uO(-93003-(-103746)),558217+19905181771892)]],S[oO[XO(uO(-973208-(-985047)),-838036+17101017351559)]]-72288490%2492706)if I[oO[XO(uO(100167+-89449),12286536031695-(-255497))]]then w:stop_forcing_position()I[oO[XO(uO(39609-(292510+-263410)),-843879+28856333415884)]]=false end if not I[oO[XO(uO((54215590-(-875780))%2898988),(132084+10292119228528)-(-1017216-(-89644)))]]or(I[oO[XO(uO(2037301620%8632588),500184+17967984911600)]]==S[oO[XO(uO(780997177%4291132),626063+15889222947906)]]and I[oO[XO(uO((513573329-(-218263))%9514455),-234015+3339995224591)]]==S[oO[XO(uO(-351455+363123),(202141869%1936367+-1193452)+(24757264506136-((2102941897-(-40555))%14206317+-1338742)))]])then return end local v=u(function()return w:get_position()end)if not v or type(v[oO[XO(uO(574283-563106),-622675+3039341817691)]])~=oO[XO(uO(-31126+42253),-582432+31792137010114)]then return end I[oO[XO(uO(385106-374342),(34294354418501-(-618518))-1026377)]],I[oO[XO(uO((-1907716-(-1043978))-(-875467)),((322936+(-1210144-(-410599-(-118380))))+(109396-545433))+18501977467071)]]=S[oO[XO(uO((-861868+1483672392)%8058694),-261557+6232223174559)]],S[oO[XO(uO((1345315839%12011154+144414369)%1570331),((-228155+-153748)+31660455395403)-978930)]]if v[oO[XO(uO(-68532-(-80409)),(723951+15666760838666)-9478)]]+I[oO[XO(uO(-646675-(-658200)),3981212016331-(-576290))]]<947668-947636 or v[oO[XO(uO(1007706-997129),34527974890979-116169)]]>S[oO[XO(uO(579258+(311395+-880148)),((18721540908218-446154)-(-157412+129342551803%904569248)%13327624)-(-450592))]]-9660924%2415223 or v[oO[XO(uO(31949764%183558),(354046-230209)+22818889399674)]]+I[oO[XO(uO(-356194-(-368173)),15259540740809-(-74572))]][oO[XO(uO(957279+-945551),((218175+(-989716-(-206006)))+19412590294744)-(-910233))]]<((826808179622%4374665936)%208225667)%(1799602766%16020613)or v[oO[XO(uO(829457+-817751),31690372506637-(-986479))]]>S[oO[XO(uO((839105+-900893)+24721898%12324133),7980927103564-577898)]]-(372320+-372296)then local B=math[oO[XO(uO(-186581-(-198577)),807947+5699850972658)]](80208632%(451713245%2244712+9499946),math[oO[XO(uO(150205784%2208734),262131+22558033987747)]](v[oO[XO(uO((25134731591%119125968)%(267055653%9401450)),(199823-((781199-(-213927))+-58300))+1638788086601)]],S[oO[XO(uO((-812802+-17623)+719523639%(692712978%7638095)),-409079+13245953170687)]]-I[oO[XO(uO(417432-406153),837979682910-953744)]]))local M=math[oO[XO(uO(989980+-978908),15814534506250-((806557512%9374751+562090)+((79853+(-1802440-19240))-(-316690))))]](925456710%5443863,math[oO[XO(uO((-449270+136009075)%1613673),13854449037925-1015935)]](v[oO[XO(uO(575437-(1442314-877653)),-159893+24388407840538)]],S[oO[XO(uO(-488358+499944),322177+(26324536132285-95328))]]-I[oO[XO(uO(-820301+831753),954369+34381876669459)]]))w:force_next_begin_window_pos(D[oO[XO(uO(-253539-(-831861-(560834+-1128331))),(5168808036876-944166)-(-811093))]](B,M))I[oO[XO(uO((239128729352%980054929)%10718363),436950+3396237162022)]]=true end end function z.draw(w)local I=w[oO[XO(uO(3415660938%(14805780-(-175141))),75822+7783867464478)]]if w[oO[XO(uO(2109116037%(3757712619%27550711)),(14734658843102-(-1013329+1457291294%9642676))-(((945198+-1415388)-1520564881%6974796)-(-737283)))]]==false then pcall(function()I:set_visibility(false)end)return end if w[oO[XO(uO(484186099%10086988),(29454539066141-(-835560))-(-660219))]]then w:draw_minimized()return end pcall(function()w:retry_font()end)local S=not w[oO[XO(uO(275385+-263344),(-831063+227013)+13413092909401)]][oO[XO(uO(692922-(666538-(787660-802847))),(26862935009466-774987)-540148)]]and PO()or nil if S then pcall(S[oO[XO(uO(-325016+(330197-(-5753))),-1025055+(34125080932760-(-413942-(-270899))))]],w)end if S and type(S[oO[XO(uO(((-1400053-(-734722))+-107270)+784072),169670+(5624352069527-((-1113340-(-740426))+1344213)))]])==oO[XO(uO(480279+-468555),571747+289626684239)]then pcall(S[oO[XO(uO(761453724%5287790),294080+27258814452149)]],w)end local v=S~=nil and S[oO[XO(uO(1016060-(-973553+1978433)),5969618164944-558390)]](w)==true if w[oO[XO(uO(760558-749095),731289+13383962181029)]][oO[XO(uO(960516282%5457415),33936919322093-(-264176))]]then w:fit_to_screen(I)end pcall(function()I:force_window_size(D[oO[XO(uO(889544-877598),(32918214979261-298432)-253628)]](w[oO[XO(uO(3792063779%((887397+(619481+-1315344))+16295650)),480227+29320003072225)]],w[oO[XO(uO((979347-364526)-602953),7268057806699-636134673%14129020)]]))end)pcall(function()I:set_next_window_padding(D[oO[XO(uO(-732010+742943),-265991+11164779980274)]](-681778-(-681778),519512-519512))end)pcall(function()I:set_next_window_items_spacing(D[oO[XO(uO(316237+(-743197-(-438354))),-122900+13170526251136)]](903182684%5074060,-504635+504637))end)local B=w[oO[XO(uO(609580-597499),-1003858+26728117355170)]]local M=I:begin(Y[oO[XO(uO(3713052204%15601014),-959225+30640335255993)]][oO[XO(uO((-159483+3300650503)%13694936),30156260175212-116242)]],not v and not w[oO[XO(uO(3051823166%14672171),(1610985-625708)+31806656217646)]][oO[XO(uO((912175-1669924010%11132546)-859517),(803898+-488496)+6603642527409)]],B[oO[XO(uO((((-1015376+2050781)+10029851210)%(175606126-(-468177)))%3793667),15146505089903-234120)]],B[oO[XO(uO(808869-797523),28388309017265-2539745453%13086533)]],w[oO[XO(uO(-649753+661580),7048117168327-1000100)]][oO[XO(uO(2885342754%(15863789-516283)),-160439+25589809319996)]]and Y[oO[XO(uO((84527+(-159378+1616486473))%6791596),5409415506517-427048)]][oO[XO(uO(376443+-365805),986765+2465119753329)]]or Y[oO[XO(uO(1691252280%11053863),19071970201650-(-735171))]][oO[XO(uO(1603705457%9838613),437692+6713021510855)]],function()local M,J=pcall(function()if v then S[oO[XO(uO(378574421%3943369),34741876362359-((-947350+266730)+-79917))]](w,I,yO)w:draw_popups()if w[oO[XO(uO(428271054%15294991),28809215070336-390818)]]==true then w:draw_panel_picker_popup(I,D[oO[XO(uO(83727+-72024),((515713+-942532)-(-1029672))+12814472956070)]](-982145+982169,1041741-1879273587%(11322502-142550)))end return end if not w[oO[XO(uO(952879712%(3410045496%17606134)),30044781372524-1038365)]][oO[XO(uO(610370793%((-757908+2993894)-(-698434))),(-1810750-(-777654))+34635065634117)]]and w:handle_close_cross(I)then return end local M=w:layout_metrics(I)w:draw_header(I,M)if w[oO[XO(uO(232978+(108172-330275)),(-65259+27754758620779)-129945)]][oO[XO(uO(1598064997%(10282344-936999)),22931027280677-148059)]]then if w:draw_title_button(I,false)then w:mark_closed()return end if w[oO[XO(uO(920969-909370),-520316+(28490712752648-788573))]][oO[XO(uO(568928-557841),(7144330897297-(-178095))-(-524823))]]and w:draw_title_button(I,true)then w:set_minimized(true)return end end w:draw_nav(I,M)local J=w:active_tab()local x=nil for D=(974140+-806465)-167674,#w[oO[XO(uO((4703448537%124150549)%7847664),24566930090067-(336827+144415))]],-407303-(-407304)do if w[oO[XO(uO(413144+-401981),-321084+10636622022380)]][D][oO[XO(uO(-966217-(-977428)),23222836056431-(-567164))]]==J then x=w[oO[XO(uO(-829396-(-841425)),374322+(32281637920480-(-471843)))]][D][oO[XO(uO(-661005+671989),-727017+3399384155834)]]break end end local a=B[oO[XO(uO(-359235-(-370261)),(31799866493679-163954)-733297)]]local e=math[oO[XO(uO(490133-479476),22341049428495-(-567072))]](((M[oO[XO(uO(659759-648786),32106381455036-((530678+(-927275+-371660))+1683008))]]-a))*(((-679819+-284776)+1832485)+-867889.5))local h=(M[oO[XO(uO(746286+-735440),32305842359600-(-253838))]]-a)-e local Y=M[oO[XO(uO(797084-2821173354%12370124),-631728+7058531820267)]]local b=M[oO[XO(uO(811608266%13304882),20457325411847-(243345+-143153))]]local P=M[oO[XO(uO(-685765-(-697167)),(19749304506710-(-17855))-(-456693))]]-((((B[oO[XO(uO(30312231%2525062),(996804+23997653702647)-231719)]]or 449848-449816))+(-358771-(-358787))))local y=w:draw_panel(I,Y,b,e,P,x)w:draw_tab_scroll_area(I,J,Y+((1199625-773776)-425841),y+91710128%2084321,e-(87878-87862),(((b+P))-y)-(455730+-455720))local X=type(w[oO[XO(uO(271006818%4234300),24697242001778-(524970+-1159714))]])==oO[XO(uO(219717+-207772),33005625068735-567891)]and#w[oO[XO(uO(-903089-(326088+-1240596)),-939368+33550535923545)]]>481418-481418 if X then w:draw_status(I,(Y+e)+a,b,h,P,oO[XO(uO(871129+((708611+-2147353)-(-578186))),5971816909189-(-521361))])else w:draw_panel(I,(Y+e)+a,b,h,P,nil)end w:draw_actions(I,Y,(b+P)+(677949+-677941),M[oO[XO(uO(512988-502374),537122+33414584916598)]])w:draw_footer(I,M)w:draw_popups()if w[oO[XO(uO((1915743873-434757)%16231336),671813+33707212231489)]]==true then w:draw_panel_picker_popup(I,D[oO[XO(uO(-7247-(-18683)),(304041+(-717767-(-42118)))+16897620032135)]](1029048+-1029024,(-1000837+26682)-(255309+-1229554)))end end)if not M then(require(oO[XO(uO(741376+(-625603-104572)),31590512480768-(-190177))]))[oO[XO(uO(710765-699366),(-850949-(607198+-1038204))+24043266491952)]](oO[XO(uO(156445-145750),(1474578-814492)+12634351243759)]..tostring(J))end end)if M==true then w[oO[XO(uO((29284090494%2663070074-(-490643))%16281402),-74274+17200927730997)]]=true return end if M==false and(w[oO[XO(uO(463881-(236424+215991)),7687734191786-(-940805))]]==true and not w[oO[XO(uO(976167+-964475),24282305505723-(-91452))]])then w:mark_closed()end end h[oO[XO(uO(410626-399484),33715687630092-(-284028))]]=z return h end)(...)
+-- ============================================================================
+-- Reusable Sylvanas Menu UI
+-- ============================================================================
+-- Configuration-driven window framework for Project Sylvanas plugins.
+-- Uses only verified core.menu.window / core.menu.* / assets_helper APIs.
+-- Consuming projects supply name, logo, tabs, controls, and theme overrides.
+-- Authors: BLIZZ - Anthonyk
+-- Version: 4.0.0
+-- Folder: Polestar_Questing
+-- ============================================================================
+
+---@type color
+local color = require("common/color")
+
+---@type vec2
+local vec2 = require("common/geometry/vector_2")
+
+---@type enums
+local enums = require("common/enums")
+
+---@type assets_helper
+local assets_helper = require("common/utility/assets_helper")
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+local spellbook = require("spellbook")
+
+-- Shared BLIZZ pack. Register once at file scope — never inside a render callback.
+-- The PS zip stores files under an inner mf_assets/ folder:
+--   mf_assets/logo.png
+--   mf_assets/ManlineSlabs-pgPVy.otf
+-- Virtual path is pack folder + zip entry. mf_assets\logo.png is NOT an entry
+-- and assets_helper logs ERR "missing entry in zip pack" if we request it.
+local ASSETS_FOLDER = "mf_assets"
+local ASSETS_URL = "ps/1789782531580V1HQ-mf_assets.zip"
+local ASSETS_ZIP_FILE = "mf_assets.zip"
+local LOGO_VIRTUAL = "mf_assets\\mf_assets\\logo.png"
+local FONT_VIRTUAL = "mf_assets\\mf_assets\\ManlineSlabs-pgPVy.otf"
+
+-- Native Master Farmer theme uses only the banner image and built-in fonts.
+
+local ui = {}
+
+local WE = enums.window_enums
+local FONT_SMALL = WE.font_id.FONT_SMALL
+local FONT_NORMAL = WE.font_id.FONT_NORMAL
+local FONT_BIG = WE.font_id.FONT_BIG
+
+-- ---------------------------------------------------------------------------
+-- Theme
+-- ---------------------------------------------------------------------------
+
+local function col(r, g, b, a)
+    return color.new(r, g, b, a or 255)
+end
+
+function ui.default_theme()
+    return {
+        bg_window        = col(12,11,19,242),
+        bg_header        = col(25,23,37,248),
+        bg_panel         = col(25,23,37,248),
+        bg_panel_alt     = col(39,34,57,245),
+        bg_nav           = col(18,16,28,245),
+        bg_tab           = col(25,23,37,248),
+        bg_tab_hover     = col(46,38,64,255),
+        bg_tab_active    = col(61,47,84,255),
+        bg_input         = col(16,14,24,255),
+        bg_row           = col(23,21,34,235),
+        bg_row_hover     = col(39,34,57,245),
+
+        border_window    = col(187,158,246,220),
+        border_panel     = col(187,158,246,140),
+        border_header    = col(187,158,246,170),
+        border_tab       = col(103,85,140,160),
+
+        text_primary     = col(250,248,255,255),
+        text_secondary   = col(199,194,213,255),
+        text_header      = col(221,202,255,255),
+        text_dim         = col(160,154,177,255),
+        text_on          = col(90, 210, 110, 255),
+        text_off         = col(210, 78, 78, 255),
+
+        accent           = col(201,176,255,255),
+        accent_active    = col(221,202,255,255),
+        accent_hover     = col(214,190,255,255),
+
+        button_start     = col(32, 118, 48, 255),
+        button_start_hi  = col(48, 150, 64, 255),
+        button_pause     = col(32, 118, 48, 255),
+        button_pause_hi  = col(48, 150, 64, 255),
+        button_stop      = col(156, 36, 36, 255),
+        button_stop_hi   = col(190, 50, 50, 255),
+        button_neutral   = col(39,34,57,245),
+        button_neutral_hi = col(61,47,84,255),
+
+        success          = col(80, 200, 90, 255),
+        warning          = col(220, 176, 56, 255),
+        danger           = col(210, 70, 70, 255),
+
+        font             = FONT_NORMAL,
+        font_small       = FONT_SMALL,
+        font_big         = FONT_BIG,
+        font_title       = WE.font_id.FONT_SEMI_BIG or FONT_BIG,
+        font_section     = FONT_NORMAL,
+
+        header_font_size = 28,
+        section_font_size = 18,
+        normal_font_size = 18,
+        small_font_size  = 16,
+
+        left_margin      = 21,
+        top_margin       = 14,
+        header_height    = 132,
+        footer_height    = 36,
+        nav_height       = 38,
+        nav_width        = 147,
+        panel_gap        = 16,
+        control_gap      = 7,
+        section_gap      = 14,
+        control_width    = 368,
+        row_height       = 39,
+        button_height    = 38,
+        border_thickness = 1.0,
+        rounding         = 8.0,
+    }
+end
+
+local function copy_theme(src)
+    local out = {}
+    for k, v in pairs(src) do
+        out[k] = v
+    end
+    return out
+end
+
+local function apply_theme_overrides(base, overrides)
+    if type(overrides) ~= "table" then
+        return base
+    end
+    for k, v in pairs(overrides) do
+        base[k] = v
+    end
+    return base
+end
+
+-- ---------------------------------------------------------------------------
+-- Helpers
+-- ---------------------------------------------------------------------------
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function size_of(win, text)
+    local sz = safe(function()
+        return win:get_text_size(text)
+    end)
+    if sz and type(sz.x) == "number" then
+        return sz
+    end
+    return vec2.new(#tostring(text or "") * 7, 16)
+end
+
+--- Polestar Questing 0.1.34 (audit API-09): text cut to fit, on whole UTF-8 characters
+--- (a byte cut could split an accented or CJK name), with "..." appended; fits(s) says
+--- whether s is narrow enough. No 8-byte floor: only "..." is left when nothing fits.
+function ui.cut_text(text, fits)
+    local cut = #text
+    while cut > 0 do
+        cut = cut - 1
+        while cut > 0 do
+            local b = text:byte(cut + 1)
+            if not b or b < 128 or b >= 192 then break end
+            cut = cut - 1
+        end
+        if fits(text:sub(1, cut) .. "...") then break end
+    end
+    return text:sub(1, cut) .. "..."
+end
+
+local function size_of_font(win, font, font_size, text)
+    if type(font_size) == "number" and font_size > 0 then
+        local sz = safe(function()
+            return win:get_text_size_custom(font, font_size, text)
+        end)
+        if sz and type(sz.x) == "number" then
+            return sz
+        end
+    end
+    return size_of(win, text)
+end
+
+local function key_display_name(code)
+    if type(code) ~= "number" or code <= 0 then
+        return "Unbound"
+    end
+    if code >= 997 and code <= 1005 then
+        return "Numpad " .. tostring(code - 996)
+    end
+    if code == 1006 then
+        return "Numpad 0"
+    end
+    if code >= 96 and code <= 105 then
+        if code == 96 then
+            return "Numpad 0"
+        end
+        return "Numpad " .. tostring(code - 96)
+    end
+    return "Key " .. tostring(code)
+end
+
+local function draw_text(win, font, pos, colr, text, font_size)
+    if type(text) ~= "string" or text == "" then
+        return
+    end
+    if type(font_size) == "number" and font_size > 0 then
+        local ok = pcall(function()
+            win:render_text_custom_size(font, pos, colr, font_size, text)
+        end)
+        if ok then
+            return
+        end
+    end
+    win:render_text(font, pos, colr, text)
+end
+
+local function draw_rect(win, pmin, pmax, fill, border, rounding, thickness)
+    local r = rounding or 4.0
+    win:render_rect_filled(pmin, pmax, fill, r)
+    if border then
+        win:render_rect(pmin, pmax, border, r, thickness or 1.0)
+    end
+end
+
+-- 1.2.194: a clip rect hides a scrolled-out row but does not stop its clicks
+-- (a row under the Start / Stop buttons was toggled with them). While a scroll
+-- area is drawn, every hit test is cut to the part of the rect that shows.
+local hit_clip = nil            -- { x0, y0, x1, y1 } or nil (no scroll area)
+
+local function visible_rect(pmin, pmax)
+    local c = hit_clip
+    if not c then return pmin, pmax end
+    local x0, y0 = math.max(pmin.x, c[1]), math.max(pmin.y, c[2])
+    local x1, y1 = math.min(pmax.x, c[3]), math.min(pmax.y, c[4])
+    if x1 <= x0 or y1 <= y0 then return nil end
+    return vec2.new(x0, y0), vec2.new(x1, y1)
+end
+
+local function hovered(win, pmin, pmax)
+    local a, b = visible_rect(pmin, pmax)
+    return a ~= nil and win:is_mouse_hovering_rect(a, b) == true
+end
+
+local function clicked(win, pmin, pmax)
+    pmin, pmax = visible_rect(pmin, pmax)
+    if not pmin then return false end
+    if win:is_rect_clicked(pmin, pmax) then
+        pcall(function()
+            win:is_mouse_hovering_rect_block_movement(pmin, pmax)
+        end)
+        return true
+    end
+    return false
+end
+
+local function block_drag(win, pmin, pmax)
+    pmin, pmax = visible_rect(pmin, pmax)
+    if not pmin then return end
+    pcall(function()
+        win:is_mouse_hovering_rect_block_movement(pmin, pmax)
+    end)
+end
+
+local function resolve_bool(elem)
+    if not elem then
+        return false
+    end
+    local state = safe(function()
+        return elem:get_state()
+    end)
+    if type(state) == "boolean" then
+        return state
+    end
+    state = safe(function()
+        return elem:get()
+    end)
+    return state == true
+end
+
+local function resolve_number(elem, fallback)
+    if not elem then
+        return fallback
+    end
+    local value = safe(function()
+        return elem:get()
+    end)
+    if type(value) == "number" then
+        return value
+    end
+    return fallback
+end
+
+local function resolve_text(elem)
+    if not elem then
+        return ""
+    end
+    local text = safe(function()
+        return elem:get_text()
+    end)
+    if type(text) == "string" then
+        return text
+    end
+    text = safe(function()
+        return elem:get()
+    end)
+    if type(text) == "string" then
+        return text
+    end
+    return ""
+end
+
+local function set_bool(elem, value)
+    if not elem then
+        return
+    end
+    pcall(function()
+        elem:set(value == true)
+    end)
+end
+
+local function call_value(value)
+    if type(value) == "function" then
+        local result = safe(value)
+        if result == nil then
+            return ""
+        end
+        return tostring(result)
+    end
+    if value == nil then
+        return ""
+    end
+    return tostring(value)
+end
+
+-- ---------------------------------------------------------------------------
+-- Custom font / logo from mf_assets ZIP (assets_helper auto-download).
+-- Logo: load_local_data -> load_texture -> core.graphics.draw_texture(..., true)
+-- inside window:begin. Screen-space top_left = window:get_position() + header offset.
+-- Do not use draw_local_texture here — that helper draws the background layer, so
+-- logo.png lands on the game screen instead of the GUI window.
+-- Font: load_local_data -> core.graphics.load_font. Never cache a failed load.
+-- Empty data means the ZIP is still landing — retry next frame.
+-- ---------------------------------------------------------------------------
+
+local _assets_logged = false
+
+-- 2.61.0: strings handed to the native texture / font loaders are KEPT.
+-- Since 2.21.0 main.lua runs a garbage-collector step every frame; the logo
+-- is uploaded from the Lua string's memory, and once that string had been
+-- collected the logo came out blank.
+local _asset_keep = {}
+
+-- Logo steps also go to the MASTER_FARMER_ERRORS session log, so a missing
+-- logo says why in a file we can read.
+local function elog(fmt, ...)
+    local el = package.loaded["errorlog"]
+    if type(el) == "table" and type(el.info) == "function" then
+        pcall(el.info, fmt, ...)
+    end
+end
+
+local function looks_like_html(data)
+    if type(data) ~= "string" or data == "" then
+        return false
+    end
+    local prefix = string.lower(string.sub(data, 1, 80))
+    if string.find(prefix, "<!doctype", 1, true) then
+        return true
+    end
+    if string.find(prefix, "<html", 1, true) then
+        return true
+    end
+    return false
+end
+
+local function usable_bytes(data)
+    if type(data) ~= "string" or data == "" then
+        return false
+    end
+    if looks_like_html(data) then
+        return false
+    end
+    return true
+end
+
+local function resolve_pack_path(path)
+    local normalized = string.gsub(path or "", "/", "\\")
+    if normalized == "mf_assets\\logo.png" then
+        return LOGO_VIRTUAL
+    end
+    if normalized == "mf_assets\\ManlineSlabs-pgPVy.otf" then
+        return FONT_VIRTUAL
+    end
+    if normalized == "" then
+        return LOGO_VIRTUAL
+    end
+    return normalized
+end
+
+local function pack_path_list(path)
+    return { resolve_pack_path(path) }
+end
+
+local function load_pack_bytes(path)
+    local list = pack_path_list(path)
+    for i = 1, #list do
+        local candidate = list[i]
+        local data = safe(function()
+            return assets_helper:load_local_data(candidate, "")
+        end)
+        if usable_bytes(data) then
+            return data
+        end
+        data = safe(function()
+            return izi.load_local_data(candidate, "")
+        end)
+        if usable_bytes(data) then
+            return data
+        end
+        data = safe(function()
+            return core.read_data_file(candidate)
+        end)
+        if usable_bytes(data) then
+            return data
+        end
+        data = safe(function()
+            return core.read_data_file(string.gsub(candidate, "\\", "/"))
+        end)
+        if usable_bytes(data) then
+            return data
+        end
+    end
+    return nil
+end
+
+local function load_custom_font(path, size)
+    if type(path) ~= "string" or path == "" then
+        return nil
+    end
+    if type(size) ~= "number" or size <= 0 then
+        return nil
+    end
+    local data = load_pack_bytes(path)
+    if not data then
+        return nil
+    end
+    local font_id = safe(function()
+        return core.graphics.load_font(data, size)
+    end)
+    if type(font_id) == "number" and font_id ~= 0 then
+        _asset_keep["font" .. tostring(size)] = data
+        return font_id
+    end
+    return nil
+end
+
+local function log_assets_once()
+    if _assets_logged then
+        return
+    end
+    local zip_size = safe(function()
+        return core.get_data_file_size(ASSETS_ZIP_FILE)
+    end) or 0
+    local hashed_size = safe(function()
+        return core.get_data_file_size("1789782531580V1HQ-mf_assets.zip")
+    end) or 0
+    local listing = safe(function()
+        return core.read_dir(ASSETS_FOLDER)
+    end)
+    local listed = "-"
+    if type(listing) == "table" then
+        listed = table.concat(listing, ",")
+    end
+    local logo = load_pack_bytes(LOGO_VIRTUAL)
+    local font = load_pack_bytes(FONT_VIRTUAL)
+    if zip_size == 0 and hashed_size == 0 and not logo and not font and listed == "-" then
+        return
+    end
+    _assets_logged = true
+    require("actlog").console(string.format(
+        "[MFG] assets zip=%s hashed=%s dir=%s logo=%s font=%s",
+        tostring(zip_size),
+        tostring(hashed_size),
+        listed,
+        tostring(logo and #logo or 0),
+        tostring(font and #font or 0)
+    ))
+end
+
+-- ---------------------------------------------------------------------------
+-- Instance
+-- ---------------------------------------------------------------------------
+
+local Menu = {}
+Menu.__index = Menu
+
+function ui.new(config)
+    config = config or {}
+    local self = setmetatable({}, Menu)
+
+    self.config = config
+    self.id = config.id or "sylvanas_ui_window"
+    self.name = config.name or "Project"
+    self.version = config.version or "1.0"
+    self.subtitle = config.subtitle or ""
+    self.logo = config.logo or LOGO_VIRTUAL
+    self.logo_width = config.logo_width or 280
+    self.logo_height = config.logo_height or 64
+    self.header_text = config.header_text or ""
+    self.font_path = config.font or config.font_path or FONT_VIRTUAL
+    self.footer = config.footer or ""
+    self.nav_style = config.nav or "top"
+    self.product = config.product           -- PRODUCT SKIN: name in the header
+    self.tab_groups = config.tab_groups     -- PRODUCT SKIN: tabs shown as one
+
+    local size_w, size_h = 1100, 640
+    if type(config.size) == "table" then
+        size_w = config.size.w or config.size.x or size_w
+        size_h = config.size.h or config.size.y or size_h
+    end
+    local pos_x, pos_y = 80, 180
+    if type(config.position) == "table" then
+        pos_x = config.position.x or pos_x
+        pos_y = config.position.y or pos_y
+    end
+
+    self.width = size_w
+    self.height = size_h
+
+    self.theme = apply_theme_overrides(copy_theme(ui.default_theme()), config.theme)
+    self._font_title_id = nil
+    self._font_section_id = nil
+    self._next_font_try = 0
+    self._logo_tex = nil
+    self._next_logo_try = 0
+    self._ever_open = false
+
+    self.window = core.menu.window(self.id)
+    self.window:set_initial_size(vec2.new(size_w, size_h))
+    self.window:set_initial_position(vec2.new(pos_x, pos_y))
+    self.window:set_visibility(true)
+    pcall(function()
+        self.window:set_corner_rounding(self.theme.rounding or 4.0)
+    end)
+
+    self.tab_store = core.menu.slider_int(1, 32, 1, self.id .. "_active_tab")
+    self.elements = {}
+    self.order = {}
+    self.tabs = {}
+    self.tab_draw = {}
+    self.tab_head = {}              -- 1.75.0: drawn ABOVE a tab's controls (fixed-position buttons)
+    self._tab_head_h = {}
+    self.status_items = config.status or {}
+    self.actions = config.actions or {}
+    self.header_hints = config.header_hints or {}
+    self.on_close = config.on_close
+    self.visible = true
+    self.minimized = false
+    self._closed = false
+    self._tab_scroll = {}
+    self._tab_custom_h = {}
+    self._scroll_drag = nil
+    self.popups = {}
+    self._player_class_id = nil
+    self.tools_popup_active = false
+    self._dd_open = {}
+    self._dd_scroll = {}
+
+    if type(config.tabs) == "table" then
+        for i = 1, #config.tabs do
+            local tab = config.tabs[i]
+            if type(tab) == "table" and tab.id then
+                self.tabs[#self.tabs + 1] = {
+                    id = tab.id,
+                    label = tab.label or tab.id,
+                }
+            elseif type(tab) == "string" then
+                self.tabs[#self.tabs + 1] = { id = tab, label = tab }
+            end
+        end
+    end
+
+    return self
+end
+
+function Menu:retry_font()
+    if type(self.font_path) ~= "string" or self.font_path == "" then
+        return
+    end
+    if self._font_title_id and self._font_section_id then
+        return
+    end
+    local now = core.time()
+    if type(now) == "number" and now < (self._next_font_try or 0) then
+        return
+    end
+    self._next_font_try = (type(now) == "number" and now or 0) + 0.50
+
+    local title_size = self.theme.header_font_size or 18
+    local section_size = self.theme.section_font_size or 18
+    if not self._font_title_id then
+        local loaded_title = load_custom_font(self.font_path, title_size)
+        if loaded_title then
+            self._font_title_id = loaded_title
+            self.theme.font_title = loaded_title
+        end
+    end
+    if not self._font_section_id then
+        local loaded_section = load_custom_font(self.font_path, section_size)
+        if loaded_section then
+            self._font_section_id = loaded_section
+            self.theme.font_section = loaded_section
+        end
+    end
+end
+
+---Cache a GPU texture from ZIP / scripts_data bytes. Failures are not sticky.
+-- LOGO (2.60.0). The texture id was only kept when type(id) == "number";
+-- whatever else the native hands back was thrown away every half second and
+-- the logo never drew. Any non-nil id is kept now (as FB_Fury does), and a
+-- load that fails says why, once.
+local _logo_warned = {}
+local function logo_warn(key, text)
+    if _logo_warned[key] then return end
+    _logo_warned[key] = true
+    pcall(function() require("actlog").console_warn("[Master Farmer - Polestar Questing] Logo: " .. text) end)
+    elog("logo: %s", text)
+end
+
+-- ---------------------------------------------------------------------------
+-- MASTER FARMER BANNER (header logo). Downloaded once from the Master Farmer
+-- artwork repo (the launcher's own source) and cached in scripts_data next to
+-- the launcher's artwork; the mf_assets zip logo is only the fallback.
+-- ---------------------------------------------------------------------------
+-- The game emblem (left of the banner) comes the same way: icon_forever.png
+-- on WoW Forever, icon_retail.png on every other client.
+local ART_URL = "https://raw.githubusercontent.com/L333T/master-farmer-assets/main/gui/"
+local BANNER_DIR = "master_farmer/gui_v3"
+local remote_art = {}      -- file name -> { bytes, asked }
+
+local function art_bytes(name)
+    local r = remote_art[name]
+    if not r then
+        r = { bytes = nil, asked = false }
+        remote_art[name] = r
+    end
+    if r.bytes then return r.bytes end
+    local path = BANNER_DIR .. "/" .. name
+    local cached = safe(function() return core.read_data_file(path) end)
+    if usable_bytes(cached) and #cached > 1000 then
+        r.bytes = cached
+        return cached
+    end
+    if not r.asked and type(core.http_get) == "function" then
+        r.asked = true
+        -- audit F5: the download (and the file write in its callback) is queued
+        -- for the update tick, never sent from the render pass
+        ui.defer(function()
+            pcall(core.http_get, ART_URL .. name, function(code, _, data)
+                if tonumber(code) ~= 200 or not usable_bytes(data) then return end
+                r.bytes = data
+                pcall(core.create_data_folder, "master_farmer")
+                pcall(core.create_data_folder, BANNER_DIR)
+                pcall(core.create_data_file, path)
+                pcall(core.write_data_file, path, data)
+            end)
+        end)
+    end
+    return nil
+end
+
+local function banner_bytes()
+    return art_bytes("logo_master_farmer.png")
+end
+
+--- The emblem for this client: Forever, else retail.
+local function game_icon_name()
+    local mf = MASTER_FARMER     -- the launcher puts it in the plugin environment
+    if type(mf) == "table" and mf.version_id == "forever" then return "icon_forever.png" end
+    -- audit V2: gamever.lua is the only version reader (is_forever also knows the beta)
+    local okg, gamever = pcall(require, "gamever")
+    if okg and type(gamever) == "table" and gamever.is_forever() then return "icon_forever.png" end
+    return "icon_retail.png"
+end
+
+--- The game emblem as a texture (cached once it decodes).
+local game_icon = { tex = nil, next_try = 0 }
+local function game_icon_tex()
+    if game_icon.tex then return game_icon.tex end
+    local now = safe(core.time) or 0
+    if now < game_icon.next_try then return nil end
+    game_icon.next_try = now + 0.5
+    local bytes = art_bytes(game_icon_name())
+    if not bytes then return nil end
+    local id = nil
+    local ok = pcall(function() id = core.graphics.load_texture(bytes) end)
+    if ok and id ~= nil then
+        _asset_keep.game_icon = bytes
+        game_icon.tex = id
+    end
+    return game_icon.tex
+end
+
+--- Draw the game emblem at window-local (x, y), `size` square.
+local function draw_game_icon(win, x, y, size)
+    local id = game_icon_tex()
+    if id == nil or size < 4 then return false end
+    local sx, sy = x, y
+    local origin = safe(function() return win:get_position() end)
+    if origin and type(origin.x) == "number" and type(origin.y) == "number" then
+        sx, sy = origin.x + x, origin.y + y
+    end
+    local pos = vec2.new(sx, sy)
+    local tint = color.white(255)
+    local ok = pcall(function() core.graphics.draw_texture(id, pos, size, size, tint, true) end)
+    if not ok then
+        ok = pcall(function() core.graphics.draw_texture_rect(id, pos, size, size, 0, 0, 1, 1, tint, true) end)
+    end
+    return ok
+end
+
+function Menu:ensure_logo()
+    if self._logo_tex and self._logo_tex.id ~= nil then
+        return self._logo_tex
+    end
+    local now = core.time()
+    if type(now) == "number" and now < (self._next_logo_try or 0) then
+        return nil
+    end
+    -- 3.0.0: back off - 0.5 s for the first 20 tries, then every 10 s
+    self._logo_tries = (self._logo_tries or 0) + 1
+    self._next_logo_try = (type(now) == "number" and now or 0) + ((self._logo_tries <= 20) and 0.50 or 10)
+
+    local bytes = banner_bytes()
+    if not bytes and not self.config.native_chrome then bytes=load_pack_bytes(resolve_pack_path(self.logo)) end
+    if type(bytes) ~= "string" then
+        logo_warn("read", "could not read " .. tostring(resolve_pack_path(self.logo))
+            .. " from scripts_data (assets pack not downloaded yet?) - retrying.")
+        return nil
+    end
+
+    local tex_id, w, h = nil, nil, nil
+    local ok = pcall(function()
+        tex_id, w, h = core.graphics.load_texture(bytes)
+    end)
+    if not ok or tex_id == nil then
+        logo_warn("decode", string.format("core.graphics.load_texture rejected the %d-byte image - retrying.", #bytes))
+    end
+    if ok and tex_id ~= nil then
+        _asset_keep.logo = bytes
+        elog("logo: texture loaded - id %s (%s), %sx%s, %d bytes",
+            tostring(tex_id), type(tex_id), tostring(w), tostring(h), #bytes)
+        self._logo_tex = {
+            bytes = bytes,
+            id = tex_id,
+            w = (type(w) == "number" and w > 0) and w or self.logo_width,
+            h = (type(h) == "number" and h > 0) and h or self.logo_height,
+        }
+        return self._logo_tex
+    end
+    return nil
+end
+
+---Draw logo.png on the current window draw list, not the screen background.
+---core.graphics.draw_texture always takes a screen-space top_left; is_for_window
+---true only selects the window draw list. Header lx/ly are window-local, so they
+---must be offset by win:get_position() or the PNG appears on the game screen.
+function Menu:draw_logo_texture(win, lx, ly, dw, dh)
+    if type(dw) ~= "number" or type(dh) ~= "number" or dw < 1 or dh < 1 then
+        return false
+    end
+    if not self.config.native_chrome then log_assets_once() end
+
+    local logo = self:ensure_logo()
+    if not logo or logo.id == nil then
+        return false
+    end
+
+    local sx, sy = lx, ly
+    local origin = safe(function()
+        return win:get_position()
+    end)
+    if origin and type(origin.x) == "number" and type(origin.y) == "number" then
+        sx = origin.x + lx
+        sy = origin.y + ly
+    end
+
+    local pos = vec2.new(sx, sy)
+    local tint = color.white(255)
+    local ok = pcall(function()
+        core.graphics.draw_texture(logo.id, pos, dw, dh, tint, true)
+    end)
+    if not ok then
+        -- The call FB_Fury draws its window logo with.
+        ok = pcall(function()
+            core.graphics.draw_texture_rect(logo.id, pos, dw, dh, 0, 0, 1, 1, tint, true)
+        end)
+        if not ok then
+            logo_warn("draw", "draw_texture and draw_texture_rect both failed.")
+        end
+    end
+    if ok and not _logo_warned.first_draw then
+        _logo_warned.first_draw = true
+        elog("logo: first draw at %.0f,%.0f size %dx%d", sx, sy, dw, dh)
+    end
+    return ok == true
+end
+
+local function store_element(self, kind, id, element, opts)
+    opts = opts or {}
+    local record = {
+        kind = kind,
+        id = id,
+        element = element,
+        label = opts.label or id,
+        tooltip = opts.tooltip,
+        tab = opts.tab,
+        min = opts.min,
+        max = opts.max,
+        items = opts.items,
+        width = opts.width,
+        style = opts.style,
+        on_click = opts.on_click,
+        column = opts.column or 1,
+        class_id = opts.class_id,
+        race_id = opts.race_id,
+        spell = opts.spell,
+        -- A function: the control is only shown while it returns true
+        -- (e.g. the Eat / Drink sliders only while Eat / Drink is ticked).
+        visible_if = type(opts.visible_if) == "function" and opts.visible_if or nil,
+        skip_draw = opts.skip_draw == true,
+    }
+    self.elements[id] = record
+    self.order[#self.order + 1] = record
+    return element
+end
+
+function Menu:checkbox(id, default_value, opts)
+    opts = opts or {}
+    local element = core.menu.checkbox(default_value == true, id)
+    return store_element(self, "checkbox", id, element, opts)
+end
+
+function Menu:slider_int(id, min_value, max_value, default_value, opts)
+    opts = opts or {}
+    opts.min = min_value
+    opts.max = max_value
+    local element = core.menu.slider_int(min_value, max_value, default_value, id)
+    return store_element(self, "slider_int", id, element, opts)
+end
+
+function Menu:slider_float(id, min_value, max_value, default_value, opts)
+    opts = opts or {}
+    opts.min = min_value
+    opts.max = max_value
+    local element = core.menu.slider_float(min_value, max_value, default_value, id)
+    return store_element(self, "slider_float", id, element, opts)
+end
+
+function Menu:text_input(id, save_input, opts)
+    opts = opts or {}
+    local element = core.menu.text_input(id, save_input ~= false)
+    return store_element(self, "text_input", id, element, opts)
+end
+
+function Menu:combobox(id, default_index, items, opts)
+    opts = opts or {}
+    opts.items = items or {}
+    local element = core.menu.combobox(default_index or 1, id)
+    return store_element(self, "combobox", id, element, opts)
+end
+
+function Menu:keybind(id, default_key, initial_toggle, opts)
+    opts = opts or {}
+    local element = core.menu.keybind(default_key, initial_toggle == true, id)
+    return store_element(self, "keybind", id, element, opts)
+end
+
+function Menu:button(id, opts)
+    opts = opts or {}
+    local element = core.menu.button(id)
+    return store_element(self, "button", id, element, opts)
+end
+
+function Menu:element(id)
+    local record = self.elements[id]
+    return record and record.element or nil
+end
+
+function Menu:get(id)
+    local record = self.elements[id]
+    if not record or not record.element then
+        return nil
+    end
+    if record.kind == "checkbox" or record.kind == "keybind" then
+        return resolve_bool(record.element)
+    end
+    if record.kind == "text_input" then
+        return resolve_text(record.element)
+    end
+    return resolve_number(record.element, nil)
+end
+
+function Menu:set(id, value)
+    local record = self.elements[id]
+    if not record or not record.element then
+        return
+    end
+    if record.kind == "checkbox" then
+        set_bool(record.element, value)
+        return
+    end
+    pcall(function()
+        record.element:set(value)
+    end)
+end
+
+function Menu:set_combobox_items(id, items)
+    local record = self.elements[id]
+    if not record then
+        return
+    end
+    record.items = items or {}
+    pcall(function()
+        record.element:set_items(record.items)
+    end)
+end
+
+--- The order of a tab's rows: control ids, with "#Text" for a heading.
+function Menu:set_layout(tab_id, entries)
+    self.layouts = self.layouts or {}
+    self.layouts[tab_id] = entries
+end
+
+--- The rows a tab draws, in order: control records and { kind = "heading" }.
+function Menu:tab_rows(tab_id)
+    local rows, placed = {}, {}
+    local function visible(record)
+        return record.tab == tab_id and not record.skip_draw and self:control_visible(record)
+    end
+    local layout = self.layouts and self.layouts[tab_id]
+    if layout then
+        local heading = nil
+        for _, entry in ipairs(layout) do
+            if entry:sub(1, 1) == "#" then
+                heading = entry:sub(2)
+            else
+                local record = self.elements[entry]
+                if record then
+                    placed[record] = true
+                    if visible(record) then
+                        if heading then rows[#rows + 1] = { kind = "heading", label = heading } end
+                        heading = nil
+                        rows[#rows + 1] = record
+                    end
+                end
+            end
+        end
+    end
+    for i = 1, #self.order do
+        local record = self.order[i]
+        if not placed[record] and visible(record) then rows[#rows + 1] = record end
+    end
+    return rows
+end
+
+local HEADING_H = 20
+
+function Menu:on_tab(tab_id, fn)
+    self.tab_draw[tab_id] = fn
+end
+
+--- 1.75.0: a block drawn at the TOP of a tab, before its controls. fn(win, x, y, w, h, menu) returns the
+--- height it used. The Questing tab's buttons (Skip Goal, Vendor ...) used to be drawn after the tab's
+--- controls, so they sat below the visible part of the panel (user: "the Vendor button isn't shown").
+function Menu:on_tab_head(tab_id, fn)
+    self.tab_head[tab_id] = fn
+end
+
+function Menu:set_player_class(class_id)
+    if type(class_id) == "number" then
+        self._player_class_id = class_id
+    end
+end
+
+--- Racials are per race, so a racial control carries race_id the same way a
+--- class spell carries class_id. Without this every race's racials would show
+--- on every character.
+function Menu:set_player_race(race_id)
+    if type(race_id) == "number" then
+        self._player_race_id = race_id
+    end
+end
+
+function Menu:player_race()
+    return self._player_race_id
+end
+
+function Menu:player_class()
+    return self._player_class_id
+end
+
+function Menu:control_visible(record)
+    if type(record) ~= "table" then
+        return false
+    end
+    if record.tab == nil then
+        return false
+    end
+    if type(record.class_id) == "number" then
+        if self._player_class_id ~= record.class_id then
+            return false
+        end
+    end
+    if type(record.race_id) == "number" then
+        if self._player_race_id ~= record.race_id then
+            return false
+        end
+    end
+    if record.spell ~= nil then
+        if not spellbook.ready() then
+            return false
+        end
+        if not spellbook.spell_known(record.spell) then
+            return false
+        end
+    end
+    if record.visible_if then
+        local ok, show = pcall(record.visible_if)
+        if not ok or show ~= true then
+            return false
+        end
+    end
+    return true
+end
+
+---Themed child window (Barney popup-window pattern). Unique id per plugin version.
+function Menu:add_popup(spec)
+    spec = spec or {}
+    if type(spec.id) ~= "string" or spec.id == "" then
+        return nil
+    end
+    local width = spec.w or spec.width or 420
+    local height = spec.h or spec.height or 480
+    local px = spec.x or 870
+    local py = spec.y or 48
+    local win_id = self.id .. "_popup_" .. spec.id
+    local win = core.menu.window(win_id)
+    win:set_initial_size(vec2.new(width, height))
+    -- Sub-window position is relative to the parent window.
+    win:set_initial_position(vec2.new(px, py))
+    pcall(function()
+        win:set_visibility(false)
+    end)
+    pcall(function()
+        win:set_corner_rounding(self.theme.rounding or 4.0)
+    end)
+    local popup = {
+        id = spec.id,
+        title = spec.title or spec.id,
+        tab = spec.tab or spec.id,
+        width = width,
+        height = height,
+        window = win,
+        open = false,
+        ever_open = false,
+        on_open = spec.on_open,
+    }
+    self.popups[#self.popups + 1] = popup
+    return popup
+end
+
+function Menu:find_popup(id)
+    for i = 1, #self.popups do
+        if self.popups[i].id == id then
+            return self.popups[i]
+        end
+    end
+    return nil
+end
+
+function Menu:open_popup(id)
+    -- Existing Vendor shortcuts now select its main tab, preserving callers.
+    if id=="vendor" then
+        for index,tab in ipairs(self.tabs) do
+            if tab.id==id then
+                self.tab_store:set(index)
+                self:close_popups()
+                return
+            end
+        end
+    end
+    local popup = self:find_popup(id)
+    if not popup then
+        return
+    end
+    popup.open = true
+    pcall(function()
+        popup.window:set_visibility(true)
+    end)
+    pcall(function()
+        popup.window:set_focus()
+    end)
+    if type(popup.on_open) == "function" then
+        pcall(popup.on_open)
+    end
+end
+
+function Menu:close_popup(id)
+    local popup = self:find_popup(id)
+    if not popup then
+        return
+    end
+    popup.open = false
+    pcall(function()
+        popup.window:set_visibility(false)
+    end)
+end
+
+function Menu:close_popups()
+    for i = 1, #self.popups do
+        local popup = self.popups[i]
+        popup.open = false
+        pcall(function()
+            popup.window:set_visibility(false)
+        end)
+    end
+end
+
+function Menu:is_popup_open(id)
+    local popup = self:find_popup(id)
+    return popup ~= nil and popup.open == true
+end
+
+--- Hit tests for rows a tab draws itself: they respect the scroll area.
+function Menu:rect_hovered(win, pmin, pmax)
+    return hovered(win, pmin, pmax)
+end
+
+function Menu:rect_clicked(win, pmin, pmax)
+    local a, b = visible_rect(pmin, pmax)
+    return a ~= nil and win:is_rect_clicked(a, b) == true
+end
+
+---Example-style hover/click rect, painted with the BLIZZ gold theme.
+function Menu:draw_launcher(win, x, y, w, h, label)
+    local t = self.theme
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + w, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    local fill = is_hover and t.bg_tab_hover or t.bg_tab
+    local border = is_hover and t.border_header or t.border_panel
+    draw_rect(win, pmin, pmax, fill, border, t.rounding, 1.0)
+    local text = label or ""
+    local sz = size_of_font(win, t.font_small, t.small_font_size, text)
+    draw_text(
+        win,
+        t.font_small,
+        vec2.new(x + math.floor((w - sz.x) * 0.5), y + math.floor((h - sz.y) * 0.5)),
+        t.text_header,
+        text,
+        t.small_font_size
+    )
+    block_drag(win, pmin, pmax)
+    return clicked(win, pmin, pmax)
+end
+
+---Themed dropdown (custom window; core.menu.combobox does not paint inside these popups).
+function Menu:draw_dropdown(win, id, x, y, width, label, items, index)
+    items = items or {}
+    if type(index) ~= "number" or index < 1 then
+        index = 1
+    end
+    if #items > 0 and index > #items then
+        index = #items
+    end
+    self._dd_open = self._dd_open or {}
+    self._dd_scroll = self._dd_scroll or {}
+    local t = self.theme
+    local now = izi.now()
+    draw_text(win, t.font_small, vec2.new(x, y), t.text_secondary, label or "", t.small_font_size)
+    local fy = y + 16
+    local fh = 30
+    local pmin = vec2.new(x, fy)
+    local pmax = vec2.new(x + width, fy + fh)
+    local is_hover = hovered(win, pmin, pmax)
+    local is_open = self._dd_open[id] == true
+    local painted = pcall(function()
+        win:render_dropdown_field(
+            pmin,
+            pmax,
+            t.bg_input,
+            t.bg_tab_hover,
+            t.border_header,
+            t.rounding or 4.0,
+            is_hover and 1.0 or 0.0,
+            is_open and 1.0 or 0.0,
+            now,
+            1.0
+        )
+    end)
+    if painted ~= true then
+        local fill = is_hover and t.bg_tab_hover or t.bg_input
+        local border = is_open and t.border_header or t.border_panel
+        draw_rect(win, pmin, pmax, fill, border, t.rounding, 1.0)
+    end
+    local shown = items[index] or "(no paths)"
+    local text_sz = size_of_font(win, t.font_small, t.small_font_size, shown)
+    local max_text_w = width - 28
+    if text_sz.x > max_text_w then
+        shown = ui.cut_text(shown, function(s)
+            return size_of_font(win, t.font_small, t.small_font_size, s).x <= max_text_w
+        end)
+    end
+    draw_text(
+        win,
+        t.font_small,
+        vec2.new(x + 10, fy + math.floor((fh - text_sz.y) * 0.5)),
+        t.text_header,
+        shown,
+        t.small_font_size
+    )
+    local chev = is_open and "^" or "v"
+    local chev_sz = size_of_font(win, t.font_small, t.small_font_size, chev)
+    draw_text(
+        win,
+        t.font_small,
+        vec2.new(x + width - chev_sz.x - 10, fy + math.floor((fh - chev_sz.y) * 0.5)),
+        t.text_header,
+        chev,
+        t.small_font_size
+    )
+    block_drag(win, pmin, pmax)
+    if clicked(win, pmin, pmax) then
+        if is_open then
+            self._dd_open[id] = false
+        else
+            for key, _ in pairs(self._dd_open) do
+                self._dd_open[key] = false
+            end
+            self._dd_open[id] = true
+            self._dd_scroll[id] = 0
+        end
+        is_open = self._dd_open[id] == true
+    end
+    if self._dd_open[id] == true then
+        local vis = 18
+        if vis > #items then
+            vis = #items
+        end
+        if vis < 1 then
+            vis = 1
+        end
+        local row_h = 24
+        local list_h = vis * row_h + 8
+        local pop_pos = vec2.new(x, fy + fh + 2)
+        local outer_clip = hit_clip
+        local still = win:begin_popup(
+            t.bg_window,
+            t.border_window,
+            vec2.new(width, list_h),
+            pop_pos,
+            false,
+            false,
+            function()
+                hit_clip = nil
+                if #items == 0 then
+                    draw_text(win, t.font_small, vec2.new(8, 8), t.text_secondary, "(no paths)", t.small_font_size)
+                    return
+                end
+                local scroll = self._dd_scroll[id] or 0
+                if scroll < 0 then
+                    scroll = 0
+                end
+                local max_scroll = #items - vis
+                if max_scroll < 0 then
+                    max_scroll = 0
+                end
+                local wheel = safe(function()
+                    return core.get_mouse_wheel_delta()
+                end)
+                if type(wheel) == "number" and wheel ~= 0 then
+                    local step = wheel
+                    if math.abs(step) >= 10 then
+                        step = step / 120
+                    end
+                    scroll = scroll - math.floor(step)
+                end
+                if scroll < 0 then
+                    scroll = 0
+                end
+                if scroll > max_scroll then
+                    scroll = max_scroll
+                end
+                self._dd_scroll[id] = scroll
+                local row_y = 4
+                local last = scroll + vis
+                if last > #items then
+                    last = #items
+                end
+                for i = scroll + 1, last do
+                    local name = items[i] or ""
+                    if self:draw_launcher(win, 4, row_y, width - 8, row_h - 2, name) then
+                        index = i
+                        self._dd_open[id] = false
+                    end
+                    row_y = row_y + row_h
+                end
+            end
+        )
+        if still ~= true then
+            self._dd_open[id] = false
+        end
+        hit_clip = outer_clip
+    end
+    return index, fy + fh + 8
+end
+
+---Inline begin_popup (closes on outside click). Used from Mode as a panel picker.
+function Menu:draw_panel_picker_popup(win, pos)
+    if self.tools_popup_active ~= true then
+        return
+    end
+    local t = self.theme
+    local size = vec2.new(250, 210)
+    local start = pos or vec2.new(24, 90)
+    local still_open = win:begin_popup(
+        t.bg_window,
+        t.border_window,
+        size,
+        start,
+        false,
+        false,
+        function()
+            local title = "Open Panel"
+            local title_x = safe(function()
+                return win:get_text_centered_x_pos(title)
+            end) or 70
+            pcall(function()
+                win:add_menu_element_pos_offset(vec2.new(title_x, 8))
+                win:add_text_on_dynamic_pos(t.text_header, title)
+                win:add_separator(6.0, 6.0, 6.0, 0.0, t.border_window)
+            end)
+            local items = {
+                { id = "path", label = "Load Profile" },
+                { id = "quest", label = "Quests" },
+                { id = "vendor", label = "Vendor" },
+                { id = "grind", label = "Grind" },
+            }
+            local row_y = 44
+            for i = 1, #items do
+                if self:draw_launcher(win, 16, row_y, 218, 32, items[i].label) then
+                    self:open_popup(items[i].id)
+                    self.tools_popup_active = false
+                end
+                row_y = row_y + 38
+            end
+        end
+    )
+    if still_open ~= true then
+        self.tools_popup_active = false
+    end
+end
+
+function Menu:set_status(items)
+    self.status_items = items or {}
+end
+
+function Menu:set_actions(items)
+    self.actions = items or {}
+end
+
+function Menu:set_tabs(tabs)
+    self.tabs = {}
+    if type(tabs) ~= "table" then
+        return
+    end
+    for i = 1, #tabs do
+        local tab = tabs[i]
+        if type(tab) == "table" and tab.id then
+            self.tabs[#self.tabs + 1] = {
+                id = tab.id,
+                label = tab.label or tab.id,
+            }
+        end
+    end
+end
+
+function Menu:active_tab()
+    local index = resolve_number(self.tab_store, 1)
+    if index < 1 then
+        index = 1
+    end
+    if index > #self.tabs and #self.tabs > 0 then
+        index = #self.tabs
+    end
+    local tab = self.tabs[index]
+    return tab and tab.id or nil, index
+end
+
+function Menu:set_active_tab(tab_id)
+    for i = 1, #self.tabs do
+        if self.tabs[i].id == tab_id then
+            pcall(function()
+                self.tab_store:set(i)
+            end)
+            return
+        end
+    end
+end
+
+-- ---------------------------------------------------------------------------
+-- Layout
+-- ---------------------------------------------------------------------------
+
+function Menu:layout_metrics(win)
+    local t = self.theme
+    local size = safe(function()
+        return win:get_size()
+    end)
+    local w = (size and size.x) or self.width
+    local h = (size and size.y) or self.height
+    local left = t.left_margin
+    local header_h = t.header_height
+    local footer_h = t.footer_height
+    local nav_h = t.nav_height
+    local nav_w = t.nav_width
+    local top_nav = self.nav_style ~= "left"
+    local content_x = left
+    local content_y = header_h + (top_nav and (nav_h + 10) or 10)
+    if not top_nav then
+        content_x = left + nav_w + t.panel_gap
+    end
+    local content_w = w - content_x - left
+    local content_h = h - content_y - footer_h - 8
+    return {
+        w = w,
+        h = h,
+        left = left,
+        header_h = header_h,
+        footer_h = footer_h,
+        nav_h = nav_h,
+        nav_w = nav_w,
+        top_nav = top_nav,
+        content_x = content_x,
+        content_y = content_y,
+        content_w = content_w,
+        content_h = content_h,
+    }
+end
+
+-- ---------------------------------------------------------------------------
+-- Chrome
+-- ---------------------------------------------------------------------------
+
+function Menu:draw_header(win, m)
+    local t = self.theme
+    local pmin = vec2.new(0, 0)
+    local pmax = vec2.new(m.w, m.header_h)
+    draw_rect(win, pmin, pmax, t.bg_header, t.border_header, 0.0, t.border_thickness)
+
+    if self.config.native_chrome then
+        local logo_w,logo_h=300,98
+        self:draw_logo_texture(win,math.floor((m.w-logo_w)/2),6,logo_w,logo_h)
+        draw_text(win,t.font,vec2.new(t.left_margin,20),t.text_header,"MASTER FARMER",20)
+        draw_text(win,t.font_small,vec2.new(t.left_margin,49),t.text_secondary,"Polestar Questing / "..self.version,16)
+        local name=self.product or self.subtitle
+        local title_size=size_of_font(win,t.font,18,name)
+        draw_text(win,t.font,vec2.new((m.w-title_size.x)/2,108),t.text_header,name,18)
+        for i,hint in ipairs(self.header_hints) do
+            draw_text(win,t.font_small,vec2.new(m.w-280,14+(i-1)*23),t.text_secondary,hint.key.."  "..hint.command,15)
+        end
+        return
+    end
+    local pad = t.left_margin
+    local tag = self.header_text
+    if type(tag) ~= "string" or tag == "" or tag == "MASTER FARMER" then
+        tag = self.subtitle
+    end
+    if type(tag) ~= "string" or tag == "" then
+        tag = self.name
+    end
+    if tag == "MASTER FARMER" then
+        tag = self.subtitle ~= "" and self.subtitle or ""
+    end
+    if tag ~= "" then
+        draw_text(win, t.font_small, vec2.new(pad, 18), t.text_secondary, tag, t.small_font_size)
+    end
+
+    local title = "MASTER FARMER"
+    local title_font = t.font_title or t.font_big
+    local title_size = t.header_font_size
+    local title_sz = size_of_font(win, title_font, title_size, title)
+    local tx = math.floor((m.w - title_sz.x) * 0.5)
+    local ty = math.floor((m.header_h - title_sz.y) * 0.5)
+    draw_text(win, title_font, vec2.new(tx, ty), t.text_header, title, title_size)
+end
+
+function Menu:draw_nav(win, m)
+    local t = self.theme
+    local active_id = self:active_tab()
+    local y = m.header_h + 6
+    local x = t.left_margin
+    local gap = 8
+    local slots = math.max(6, #self.tabs)
+    local avail = m.w - (t.left_margin * 2) - ((slots - 1) * gap)
+    local tab_w = math.floor(avail / slots)
+    if tab_w < 48 then
+        tab_w = 48
+    end
+    for i = 1, slots do
+        local tab = self.tabs[i]
+        local pmin = vec2.new(x, y)
+        local pmax = vec2.new(x + tab_w, y + t.nav_height)
+        local fill = t.bg_tab
+        local border = t.border_tab
+        local text_col = t.text_secondary
+        local label = ""
+        if tab then
+            label = tab.label or ""
+            local is_active = tab.id == active_id
+            local is_hover = hovered(win, pmin, pmax)
+            if is_active then
+                fill = t.bg_tab_active
+                border = t.accent
+                text_col = t.text_primary
+            elseif is_hover then
+                fill = t.bg_tab_hover
+                text_col = t.text_primary
+            end
+            block_drag(win, pmin, pmax)
+            if clicked(win, pmin, pmax) then
+                pcall(function()
+                    self.tab_store:set(i)
+                end)
+            end
+        end
+        draw_rect(win, pmin, pmax, fill, border, t.rounding, 1.0)
+        if label ~= "" then
+            local sz = size_of_font(win, t.font, t.normal_font_size, label)
+            local tx = x + math.floor((tab_w - sz.x) * 0.5)
+            local ty = y + math.floor((t.nav_height - sz.y) * 0.5)
+            draw_text(win, t.font, vec2.new(tx, ty), text_col, label, t.normal_font_size)
+        end
+        x = x + tab_w + gap
+    end
+end
+
+function Menu:draw_panel(win, x, y, w, h, title)
+    local t = self.theme
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + w, y + h)
+    draw_rect(win, pmin, pmax, t.bg_panel, t.border_panel, t.rounding, 1.0)
+
+    if title and title ~= "" then
+        local head_h = 28
+        local head_max = vec2.new(x + w, y + head_h)
+        pcall(function()
+            win:render_section_header(
+                pmin,
+                head_max,
+                t.bg_panel_alt,
+                t.bg_panel,
+                t.text_header,
+                1.0,
+                t.rounding,
+                0.0,
+                0.0,
+                core.time(),
+                1.0
+            )
+        end)
+        local sz = size_of_font(win, t.font_section, t.section_font_size, title)
+        local ty = y + math.floor((head_h - sz.y) * 0.5)
+        draw_text(win, t.font_section, vec2.new(x + 10, ty), t.text_header, title, t.section_font_size)
+        win:render_line(vec2.new(x + 8, y + head_h), vec2.new(x + w - 8, y + head_h), t.border_panel, 1.0)
+        return y + head_h + 8
+    end
+    return y + 10
+end
+
+-- 2026-10-28 (user: "GUI options not showing, GUI window size is too small to
+-- show all settings" -> "Scroll both panels"): the window is pinned to the
+-- artwork (mf_skin.fit + force_window_size, NO_RESIZE: 1260 x 703 at 1080p), so
+-- a panel cannot grow to fit its content. The left panel has always scrolled
+-- (draw_tab_scroll_area); this one drew its rows from inner_y downwards with no
+-- clamp and no scroll, so anything past the panel height was drawn outside it.
+-- Same machinery as the left panel now - wheel, thumb, clip - under its own key.
+local STATUS_SCROLL = "__status"
+
+function Menu:draw_status(win, x, y, w, h, title)
+    local inner_y = self:draw_panel(win, x, y, w, h, title or "Status")
+    local t = self.theme
+    local row_h = 22
+    local bar_w = 8
+    local view_y = inner_y + 6
+    local view_h = (y + h) - view_y - 6
+    local view_w = w - bar_w - 4
+    local rows = 0
+    local shown = {}
+    for i = 1, #self.status_items do
+        local item = self.status_items[i]
+        if type(item) == "table" and (type(item.shown) ~= "function" or safe(item.shown) ~= false) then
+            shown[#shown + 1] = item
+            rows = rows + 1
+        end
+    end
+    local max_scroll = math.max(0, (rows * row_h) - view_h)
+    local scroll = self._tab_scroll[STATUS_SCROLL] or 0
+
+    local pmin = vec2.new(x, view_y)
+    local pmax = vec2.new(x + w, view_y + view_h)
+    block_drag(win, pmin, pmax)
+    if hovered(win, pmin, pmax) and self._scroll_drag ~= STATUS_SCROLL then
+        local wheel = safe(function()
+            return core.get_mouse_wheel_delta()
+        end)
+        if type(wheel) == "number" and wheel ~= 0 then
+            local step = wheel
+            if math.abs(step) >= 10 then
+                step = step / 120
+            end
+            scroll = scroll - (step * 36)
+        end
+    end
+    if scroll < 0 then scroll = 0 end
+    if scroll > max_scroll then scroll = max_scroll end
+    if max_scroll > 0 then
+        scroll = self:draw_scroll_thumb(win, x + w - bar_w, view_y, bar_w, view_h, scroll, max_scroll, STATUS_SCROLL)
+            or scroll
+        if scroll < 0 then scroll = 0 end
+        if scroll > max_scroll then scroll = max_scroll end
+    end
+    self._tab_scroll[STATUS_SCROLL] = scroll
+
+    local clipped = pcall(function()
+        win:push_clip_rect(vec2.new(x, view_y), vec2.new(x + view_w, view_y + view_h), true)
+    end)
+    local row_y = view_y - scroll
+    for i = 1, #shown do
+        local item = shown[i]
+        do
+            local label = tostring(item.label or item.key or "")
+            local value = call_value(item.value)
+            local value_color = item.color
+            if type(value_color) == "function" then
+                value_color = safe(value_color)
+            end
+            if not value_color then
+                value_color = t.text_primary
+            end
+            local label_sz = size_of_font(win, t.font_small, t.small_font_size, label)
+            local value_sz = size_of_font(win, t.font_small, t.small_font_size, value)
+            -- 1.2.198: a long value ran left over its label
+            local full, room = value, view_w - 6 - 12 - label_sz.x - 12
+            if value_sz.x > room then
+                local cut = value
+                repeat
+                    cut = cut:gsub("[%z\1-\127\194-\244][\128-\191]*$", "")
+                    value = cut .. "..."
+                    value_sz = size_of_font(win, t.font_small, t.small_font_size, value)
+                until value_sz.x <= room or cut == ""
+            end
+            local ty = row_y + math.floor((row_h - label_sz.y) * 0.5)
+            if value ~= full and row_y >= view_y and row_y + row_h <= view_y + view_h
+                and hovered(win, vec2.new(x, row_y), vec2.new(x + view_w, row_y + row_h)) then
+                pcall(function() win:render_tooltip_text_only(full, t.text_primary) end)
+            end
+            draw_text(win, t.font_small, vec2.new(x + 12, ty), t.text_secondary, label, t.small_font_size)
+            draw_text(win, t.font_small, vec2.new(x + view_w - 6 - value_sz.x, ty), value_color, value, t.small_font_size)
+            row_y = row_y + row_h
+        end
+    end
+    if clipped then
+        pcall(function()
+            win:pop_clip_rect()
+        end)
+    end
+end
+
+-- ============================================================================
+-- DEFERRED CLICKS (3.0.0)
+-- ============================================================================
+-- Every click handler runs on the UPDATE tick, never inside the render pass:
+-- a game call made while drawing can take WoW Forever down (Sentinel docs),
+-- and Start / Stop / Save / toggles all reach the game. A click is queued here
+-- and Menu:run_deferred() (called first thing on each update) carries it out.
+local deferred = {}
+
+--- Queue `fn` for the next update tick (render-safe).
+function Menu:defer(fn)
+    if type(fn) == "function" and #deferred < 32 then deferred[#deferred + 1] = fn end
+end
+
+--- audit F5: the same queue for work a render-pass lookup must not do itself
+--- (an http_get, a data-file write) - run on the next update tick.
+function ui.defer(fn)
+    Menu.defer(nil, fn)
+end
+
+--- Run the queued clicks (update callback only).
+function Menu:run_deferred()
+    if #deferred == 0 then return end
+    local list = deferred
+    deferred = {}
+    for i = 1, #list do pcall(list[i]) end
+end
+
+function Menu:draw_action(win, spec, x, y, w, h)
+    local t = self.theme
+    local style = spec.style or "neutral"
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + w, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    local base = t.button_neutral
+    local elev = t.button_neutral_hi
+    local accent = t.border_panel
+    if style == "start" or style == "primary" then
+        base = t.button_start
+        elev = t.button_start_hi
+        accent = t.success
+    elseif style == "pause" or style == "secondary" then
+        base = t.button_pause
+        elev = t.button_pause_hi
+        accent = t.warning
+    elseif style == "stop" or style == "danger" then
+        base = t.button_stop
+        elev = t.button_stop_hi
+        accent = t.danger
+    end
+    local fill = is_hover and elev or base
+    local painted = pcall(function()
+        win:render_button_face(
+            pmin,
+            pmax,
+            base,
+            elev,
+            accent,
+            t.rounding,
+            is_hover and 1.0 or 0.0,
+            0.0,
+            core.time(),
+            1.0,
+            1.0
+        )
+    end)
+    if not painted then
+        draw_rect(win, pmin, pmax, fill, accent, t.rounding, 1.0)
+    end
+    local label = spec.label or "Action"
+    local sz = size_of_font(win, t.font_small, t.small_font_size, label)
+    draw_text(win, t.font_small, vec2.new(x + math.floor((w - sz.x) * 0.5), y + math.floor((h - sz.y) * 0.5)), t.text_primary, label, t.small_font_size)
+    block_drag(win, pmin, pmax)
+    if clicked(win, pmin, pmax) then
+        if type(spec.on_click) == "function" then
+            self:defer(spec.on_click)
+        end
+        return true
+    end
+    return false
+end
+
+function Menu:draw_actions(win, x, y, w)
+    if type(self.actions) ~= "table" or #self.actions == 0 then
+        self.actions = {
+            { label = "Start", style = "start" },
+            { label = "Pause", style = "pause" },
+            { label = "Stop", style = "stop" },
+        }
+    end
+    local t = self.theme
+    local gap = 10
+    local count = #self.actions
+    local btn_w = math.floor((w - ((count - 1) * gap)) / count)
+    local btn_h = t.button_height or 34
+    local ax = x
+    for i = 1, count do
+        self:draw_action(win, self.actions[i], ax, y, btn_w, btn_h)
+        ax = ax + btn_w + gap
+    end
+    return y + btn_h + 6
+end
+
+function Menu:draw_footer(win, m)
+    local t = self.theme
+    local y = m.h - m.footer_h
+    local pmin = vec2.new(0, y)
+    local pmax = vec2.new(m.w, m.h)
+    draw_rect(win, pmin, pmax, t.bg_header, t.border_header, 0.0, t.border_thickness)
+    local text = self.footer
+    if text == "" then
+        text = self.name .. "  v" .. tostring(self.version)
+    end
+    local sz = size_of_font(win, t.font_small, t.small_font_size, text)
+    local tx = math.floor((m.w - sz.x) * 0.5)
+    if tx < t.left_margin then
+        tx = t.left_margin
+    end
+    local ty = y + math.floor((m.footer_h - sz.y) * 0.5)
+    draw_text(win, t.font_small, vec2.new(tx, ty), t.text_secondary, text, t.small_font_size)
+end
+
+-- ---------------------------------------------------------------------------
+-- Controls
+-- ---------------------------------------------------------------------------
+
+-- ----------------------------------------------------------------------------
+-- SLIDER ROW (2.58.0)
+-- ----------------------------------------------------------------------------
+-- Native slider widgets never appeared. They draw at the window's dynamic
+-- cursor (add_menu_element_pos_offset / begin_group, per the SDK's own UI
+-- example), and this menu lays every control out by absolute coordinates,
+-- rendering natives inside begin_window_sub_context under pcall - which
+-- failed silently. Sliders are drawn here instead, with the same primitives
+-- as the checkbox rows that do show, and write through the native element's
+-- set() so the value is still persisted and gui.slider() still reads it.
+--
+-- There is no mouse-position read in this API, so the bar is SLIDER_ZONES
+-- click zones: clicking anywhere on it jumps to that value. The - / + boxes
+-- step finely.
+local SLIDER_ZONES = 20
+
+local function slider_value(record)
+    local v = resolve_number(record.element, nil)
+    if type(v) ~= "number" then
+        v = tonumber(record.min) or 0
+    end
+    return v
+end
+
+local function slider_set(record, v)
+    local lo, hi = tonumber(record.min) or 0, tonumber(record.max) or 100
+    if v < lo then v = lo end
+    if v > hi then v = hi end
+    if record.kind == "slider_int" then
+        v = math.floor(v + 0.5)
+    end
+    pcall(function() record.element:set(v) end)
+end
+
+function Menu:draw_slider_row(win, record, x, y, width)
+    local t = self.theme
+    local h = 40
+    local lo, hi = tonumber(record.min) or 0, tonumber(record.max) or 100
+    if hi <= lo then hi = lo + 1 end
+    local v = slider_value(record)
+    local is_int = record.kind == "slider_int"
+
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + width, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    draw_rect(win, pmin, pmax, is_hover and t.bg_row_hover or t.bg_row, t.border_panel, 3.0, 1.0)
+
+    -- label and value
+    local value_text = is_int and tostring(math.floor(v + 0.5)) or string.format("%.2f", v)
+    local label_sz = size_of_font(win, t.font_small, t.small_font_size, record.label)
+    local value_sz = size_of_font(win, t.font_small, t.small_font_size, value_text)
+    draw_text(win, t.font_small, vec2.new(x + 10, y + 4), t.text_primary, record.label, t.small_font_size)
+    draw_text(win, t.font_small, vec2.new(x + width - value_sz.x - 10, y + 4), t.text_on, value_text, t.small_font_size)
+
+    -- - / + boxes and the bar between them
+    local box = 16
+    local by = y + h - box - 5
+    local minus_min, minus_max = vec2.new(x + 8, by), vec2.new(x + 8 + box, by + box)
+    local plus_min, plus_max = vec2.new(x + width - 8 - box, by), vec2.new(x + width - 8, by + box)
+    local bar_x0, bar_x1 = x + 8 + box + 8, x + width - 8 - box - 8
+    local bar_y0, bar_y1 = by + 4, by + box - 4
+    if bar_x1 <= bar_x0 then bar_x1 = bar_x0 + 1 end
+
+    draw_rect(win, minus_min, minus_max, t.bg_input, t.border_panel, 2.0, 1.0)
+    draw_rect(win, plus_min, plus_max, t.bg_input, t.border_panel, 2.0, 1.0)
+    draw_text(win, t.font_small, vec2.new(minus_min.x + 5, by + 1), t.text_primary, "-", t.small_font_size)
+    draw_text(win, t.font_small, vec2.new(plus_min.x + 4, by + 1), t.text_primary, "+", t.small_font_size)
+
+    draw_rect(win, vec2.new(bar_x0, bar_y0), vec2.new(bar_x1, bar_y1), t.bg_input, t.border_panel, 3.0, 1.0)
+    local frac = (v - lo) / (hi - lo)
+    if frac < 0 then frac = 0 end
+    if frac > 1 then frac = 1 end
+    local fill_x = bar_x0 + (bar_x1 - bar_x0) * frac
+    if fill_x > bar_x0 + 1 then
+        pcall(function()
+            win:render_rect_filled(vec2.new(bar_x0, bar_y0), vec2.new(fill_x, bar_y1), t.accent, 3.0)
+        end)
+    end
+    -- the knob
+    pcall(function()
+        win:render_rect_filled(vec2.new(fill_x - 3, by + 1), vec2.new(fill_x + 3, by + box - 1), t.text_on, 2.0)
+    end)
+
+    if record.tooltip and is_hover then
+        pcall(function()
+            win:render_tooltip_text_only(record.tooltip, t.text_primary)
+        end)
+    end
+    block_drag(win, pmin, pmax)
+
+    -- clicks
+    local step = is_int and math.max(1, math.floor((hi - lo) / 50 + 0.5)) or (hi - lo) / 50
+    if clicked(win, minus_min, minus_max) then
+        slider_set(record, v - step)
+    elseif clicked(win, plus_min, plus_max) then
+        slider_set(record, v + step)
+    else
+        local zone_w = (bar_x1 - bar_x0) / SLIDER_ZONES
+        for k = 1, SLIDER_ZONES do
+            local z0 = bar_x0 + zone_w * (k - 1)
+            if clicked(win, vec2.new(z0, by), vec2.new(z0 + zone_w, by + box)) then
+                slider_set(record, lo + (hi - lo) * (k - 1) / (SLIDER_ZONES - 1))
+                break
+            end
+        end
+    end
+    return y + h + t.control_gap
+end
+
+function Menu:draw_checkbox_row(win, record, x, y, width)
+    local t = self.theme
+    local on = resolve_bool(record.element)
+    local h = t.row_height or 30
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + width, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    local fill = t.bg_row
+    local border = t.border_panel
+    local text_col = t.text_off
+    if on then
+        fill = t.bg_tab_active
+        border = t.accent
+        text_col = t.text_on
+    end
+    if is_hover then
+        fill = on and t.bg_tab_hover or t.bg_row_hover
+    end
+    draw_rect(win, pmin, pmax, fill, border, 3.0, 1.0)
+
+    local stripe = on and t.text_on or t.text_off
+    win:render_rect_filled(vec2.new(x, y), vec2.new(x + 3, y + h), stripe, 1.0)
+
+    local box = 14
+    local bx = x + 10
+    local by = y + math.floor((h - box) * 0.5)
+    draw_rect(win, vec2.new(bx, by), vec2.new(bx + box, by + box), on and t.accent or t.bg_input, border, 2.0, 1.0)
+    if on then
+        win:render_line(vec2.new(bx + 3, by + 7), vec2.new(bx + 6, by + 11), t.text_primary, 2.0)
+        win:render_line(vec2.new(bx + 6, by + 11), vec2.new(bx + 11, by + 3), t.text_primary, 2.0)
+    end
+
+    local label_sz = size_of_font(win, t.font_small, t.small_font_size, record.label)
+    local status = on and "ON" or "OFF"
+    local status_sz = size_of_font(win, t.font_small, t.small_font_size, status)
+    local ty = y + math.floor((h - label_sz.y) * 0.5)
+    draw_text(win, t.font_small, vec2.new(bx + box + 10, ty), on and t.text_primary or t.text_secondary, record.label, t.small_font_size)
+    draw_text(win, t.font_small, vec2.new(x + width - status_sz.x - 10, ty), text_col, status, t.small_font_size)
+
+    if record.tooltip and is_hover then
+        pcall(function()
+            win:render_tooltip_text_only(record.tooltip, t.text_primary)
+        end)
+    end
+    block_drag(win, pmin, pmax)
+    if clicked(win, pmin, pmax) then
+        set_bool(record.element, not on)
+    end
+    return y + h + t.control_gap
+end
+
+-- 1.2.195: a combobox as a "<  choice  >" row. The native widget does not
+-- paint at this window's coordinates (see the slider rows), and a pop-up list
+-- would lie over the rows below it.
+function Menu:draw_choice_row(win, record, x, y, width)
+    local t = self.theme
+    local h = 40
+    local items = record.items or {}
+    local count = #items
+    local index = math.floor(resolve_number(record.element, 1) or 1)
+    if index < 1 or index > count then index = 1 end
+
+    local pmin, pmax = vec2.new(x, y), vec2.new(x + width, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    draw_rect(win, pmin, pmax, is_hover and t.bg_row_hover or t.bg_row, t.border_panel, 3.0, 1.0)
+    draw_text(win, t.font_small, vec2.new(x + 10, y + 4), t.text_primary, record.label, t.small_font_size)
+
+    local box = 16
+    local by = y + h - box - 5
+    local prev_min, prev_max = vec2.new(x + 8, by), vec2.new(x + 8 + box, by + box)
+    local next_min, next_max = vec2.new(x + width - 8 - box, by), vec2.new(x + width - 8, by + box)
+    draw_rect(win, prev_min, prev_max, t.bg_input, t.border_panel, 2.0, 1.0)
+    draw_rect(win, next_min, next_max, t.bg_input, t.border_panel, 2.0, 1.0)
+    draw_text(win, t.font_small, vec2.new(prev_min.x + 4, by + 1), t.text_primary, "<", t.small_font_size)
+    draw_text(win, t.font_small, vec2.new(next_min.x + 4, by + 1), t.text_primary, ">", t.small_font_size)
+    local value = tostring(items[index] or "-")
+    local size = size_of_font(win, t.font_small, t.small_font_size, value)
+    draw_text(win, t.font_small, vec2.new(x + math.floor((width - size.x) * 0.5), by + 1), t.text_on, value,
+        t.small_font_size)
+
+    if record.tooltip and is_hover then
+        pcall(function() win:render_tooltip_text_only(record.tooltip, t.text_primary) end)
+    end
+    block_drag(win, pmin, pmax)
+    if count > 0 then
+        local step = (clicked(win, prev_min, prev_max) and -1) or (clicked(win, next_min, next_max) and 1) or 0
+        if step ~= 0 then
+            pcall(function() record.element:set((index - 1 + step) % count + 1) end)
+        end
+    end
+    return y + h + t.control_gap
+end
+
+local function resolve_keybind_bool(elem)
+    if not elem then
+        return false
+    end
+    local state = safe(function()
+        return elem:get_toggle_state()
+    end)
+    if type(state) == "boolean" then
+        return state
+    end
+    return resolve_bool(elem)
+end
+
+function Menu:draw_keybind_row(win, record, x, y, width)
+    local t = self.theme
+    local elem = record.element
+    local on = resolve_keybind_bool(elem)
+    local code = 0
+    if elem then
+        local got = safe(function()
+            return elem:get_key_code()
+        end)
+        if type(got) == "number" then
+            code = got
+        end
+    end
+    local h = t.row_height or 30
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + width, y + h)
+    local is_hover = hovered(win, pmin, pmax)
+    local fill = t.bg_row
+    local border = t.border_panel
+    local text_col = t.text_off
+    if on then
+        fill = t.bg_tab_active
+        border = t.accent
+        text_col = t.text_on
+    end
+    if is_hover then
+        fill = on and t.bg_tab_hover or t.bg_row_hover
+    end
+    draw_rect(win, pmin, pmax, fill, border, 3.0, 1.0)
+
+    local stripe = on and t.text_on or t.text_off
+    win:render_rect_filled(vec2.new(x, y), vec2.new(x + 3, y + h), stripe, 1.0)
+
+    local key_name = key_display_name(code)
+    local status = on and "ON" or "OFF"
+    local label_sz = size_of_font(win, t.font_small, t.small_font_size, record.label)
+    local status_sz = size_of_font(win, t.font_small, t.small_font_size, status)
+    local key_sz = size_of_font(win, t.font_small, t.small_font_size, key_name)
+    local ty = y + math.floor((h - label_sz.y) * 0.5)
+    draw_text(win, t.font_small, vec2.new(x + 12, ty), on and t.text_primary or t.text_secondary, record.label, t.small_font_size)
+
+    local pill_h = h - 10
+    local pill_w = math.max(88, key_sz.x + 18)
+    local pill_x = x + width - status_sz.x - 18 - pill_w
+    local pill_y = y + math.floor((h - pill_h) * 0.5)
+    local pill_min = vec2.new(pill_x, pill_y)
+    local pill_max = vec2.new(pill_x + pill_w, pill_y + pill_h)
+    local pill_ok = pcall(function()
+        win:render_keybind_pill(
+            pill_min,
+            pill_max,
+            t.bg_input,
+            t.bg_tab_hover,
+            on and t.accent or t.border_panel,
+            4.0,
+            is_hover and 1.0 or 0.0,
+            0.0,
+            core.time(),
+            1.0
+        )
+    end)
+    if not pill_ok then
+        draw_rect(win, pill_min, pill_max, t.bg_input, on and t.accent or t.border_panel, 4.0, 1.0)
+    end
+    local key_ty = pill_y + math.floor((pill_h - key_sz.y) * 0.5)
+    draw_text(win, t.font_small, vec2.new(pill_x + math.floor((pill_w - key_sz.x) * 0.5), key_ty), t.text_primary, key_name, t.small_font_size)
+    draw_text(win, t.font_small, vec2.new(x + width - status_sz.x - 10, ty), text_col, status, t.small_font_size)
+
+    local tip = record.tooltip
+    if type(tip) ~= "string" or tip == "" then
+        tip = "Click to toggle. Numpad keys also toggle this."
+    end
+    if is_hover then
+        pcall(function()
+            win:render_tooltip_text_only(tip, t.text_primary)
+        end)
+    end
+    block_drag(win, pmin, pmax)
+    if clicked(win, pmin, pmax) and elem then
+        pcall(function()
+            elem:set_toggle_state(not on)
+        end)
+    end
+    return y + h + t.control_gap
+end
+
+function Menu:render_native_at(win, record, x, y, width)
+    local element = record.element
+    if not element then
+        return y + 28
+    end
+    local row_h = 28
+    local clip_h = 48
+    if record.kind == "combobox" then
+        row_h = 32
+        clip_h = 240
+    end
+    local clipped = pcall(function()
+        win:push_clip_rect(vec2.new(x, y), vec2.new(x + width, y + clip_h), true)
+    end)
+    pcall(function()
+        win:begin_window_sub_context(vec2.new(x, y), true, function()
+            pcall(function()
+                win:set_next_widget_width(width or self.theme.control_width)
+            end)
+            if record.kind == "slider_int" or record.kind == "slider_float" then
+                element:render(record.label, record.tooltip)
+                return
+            end
+            if record.kind == "text_input" then
+                element:render(record.label, record.tooltip)
+                return
+            end
+            if record.kind == "combobox" then
+                element:render(record.label, record.items or {}, record.tooltip)
+                return
+            end
+            if record.kind == "button" then
+                local pressed = element:render(record.label, record.tooltip)
+                if pressed and type(record.on_click) == "function" then
+                    self:defer(record.on_click)
+                end
+            end
+        end)
+    end)
+    if clipped then
+        pcall(function()
+            win:pop_clip_rect()
+        end)
+    end
+    return y + row_h + self.theme.control_gap
+end
+
+function Menu:tab_content_height(tab_id)
+    local t = self.theme
+    local row = t.row_height or 30
+    local gap = t.control_gap or 7
+    local h = 20
+    local rows = self:tab_rows(tab_id)
+    for i = 1, #rows do
+        local kind = rows[i].kind
+        if kind == "heading" then
+            h = h + HEADING_H + gap
+        elseif kind == "slider_int" or kind == "slider_float" or kind == "combobox" then
+            h = h + 40 + gap
+        else
+            h = h + row + gap
+        end
+    end
+    h = h + ((self._tab_head_h and self._tab_head_h[tab_id]) or 0)
+    local custom = self._tab_custom_h and self._tab_custom_h[tab_id]
+    if type(custom) == "number" then
+        h = h + custom + 24
+    elseif self.tab_draw[tab_id] then
+        h = h + ((row + gap) * 8) + 24
+    end
+    return h
+end
+
+function Menu:draw_scroll_thumb(win, tx, ty, tw, th, scroll, max_scroll, tab_id)
+    if th < 8 then
+        return scroll
+    end
+    local t = self.theme
+    local track_min = vec2.new(tx, ty)
+    local track_max = vec2.new(tx + tw, ty + th)
+    draw_rect(win, track_min, track_max, t.bg_input, t.border_panel, 3.0, 1.0)
+
+    local can_scroll = max_scroll >= 1
+    if not can_scroll then
+        max_scroll = 1
+        scroll = 0
+    end
+
+    local thumb_h = math.floor(th * (th / (th + max_scroll)))
+    if not can_scroll then
+        thumb_h = th
+    end
+    if thumb_h < 22 then
+        thumb_h = 22
+    end
+    if thumb_h > th then
+        thumb_h = th
+    end
+    local travel = th - thumb_h
+    local thumb_y = ty
+    if travel > 0 then
+        thumb_y = ty + math.floor(travel * (scroll / max_scroll))
+    end
+    local thumb_min = vec2.new(tx, thumb_y)
+    local thumb_max = vec2.new(tx + tw, thumb_y + thumb_h)
+    local is_hover = hovered(win, thumb_min, thumb_max) or hovered(win, track_min, track_max)
+    draw_rect(win, thumb_min, thumb_max, is_hover and t.accent_hover or t.accent, t.border_header, 3.0, 1.0)
+
+    local pressed = safe(function()
+        return win:is_mouse_button_pressed(0)
+    end) == true
+    if not pressed then
+        if self._scroll_drag == tab_id then
+            self._scroll_drag = nil
+        end
+        block_drag(win, track_min, track_max)
+        return scroll
+    end
+
+    local over = hovered(win, track_min, track_max) or self._scroll_drag == tab_id
+    if over then
+        self._scroll_drag = tab_id
+        local mouse = safe(function()
+            return win:get_mouse_pos_local()
+        end)
+        if mouse and type(mouse.y) == "number" and travel > 0 then
+            local rel = (mouse.y - ty - (thumb_h * 0.5)) / travel
+            if rel < 0 then
+                rel = 0
+            end
+            if rel > 1 then
+                rel = 1
+            end
+            scroll = rel * max_scroll
+        end
+    end
+    block_drag(win, track_min, track_max)
+    return scroll
+end
+
+function Menu:draw_tab_scroll_area(win, tab_id, x, y, w, h)
+    local content_h = self:tab_content_height(tab_id)
+    local bar_w = 8
+    local view_w = w - bar_w - 4
+    local max_scroll = math.max(0, content_h - h)
+    local scroll = self._tab_scroll[tab_id] or 0
+
+    local pmin = vec2.new(x, y)
+    local pmax = vec2.new(x + w, y + h)
+    block_drag(win, pmin, pmax)
+
+    if hovered(win, pmin, pmax) and self._scroll_drag ~= tab_id then
+        local wheel = safe(function()
+            return core.get_mouse_wheel_delta()
+        end)
+        if type(wheel) == "number" and wheel ~= 0 then
+            local step = wheel
+            if math.abs(step) >= 10 then
+                step = step / 120
+            end
+            scroll = scroll - (step * 36)
+        end
+    end
+
+    if scroll < 0 then
+        scroll = 0
+    end
+    if scroll > max_scroll then
+        scroll = max_scroll
+    end
+
+    scroll = self:draw_scroll_thumb(win, x + w - bar_w, y, bar_w, h, scroll, max_scroll, tab_id) or scroll
+    if scroll < 0 then
+        scroll = 0
+    end
+    if scroll > max_scroll then
+        scroll = max_scroll
+    end
+    self._tab_scroll[tab_id] = scroll
+
+    local clipped = false
+    if tab_id ~= "path" and tab_id ~= "quest" then
+        clipped = pcall(function()
+            win:push_clip_rect(vec2.new(x, y), vec2.new(x + view_w, y + h), true)
+        end)
+    end
+    local start_x = x + 6
+    local start_y = y + 6 - scroll
+    local inner_w = view_w - 12
+    hit_clip = { x, y, x + view_w, y + h }
+    local drawn, draw_err = pcall(self.draw_tab_content, self, win, tab_id, start_x, start_y, inner_w, h)
+    hit_clip = nil
+    if clipped then
+        pcall(function()
+            win:pop_clip_rect()
+        end)
+    end
+    if not drawn then error(draw_err, 0) end
+end
+
+--- What the scroll area holds: the tab head, its controls and its own drawing.
+function Menu:draw_tab_content(win, tab_id, start_x, start_y, inner_w, h)
+    local extra_top = 0
+    if self.tab_head[tab_id] then
+        local ok_h, used_h = pcall(self.tab_head[tab_id], win, start_x, start_y, inner_w, h, self)
+        if ok_h and type(used_h) == "number" and used_h >= 0 then
+            self._tab_head_h[tab_id] = used_h
+            start_y = start_y + used_h
+        end
+    end
+    if tab_id == "path" and self.tab_draw[tab_id] then
+        extra_top = 380
+        pcall(self.tab_draw[tab_id], win, start_x, start_y, inner_w, extra_top, self)
+    end
+    if tab_id == "quest" and self.tab_draw[tab_id] then
+        extra_top = 300
+        pcall(self.tab_draw[tab_id], win, start_x, start_y, inner_w, extra_top, self)
+    end
+    local cy = self:render_tab_controls(win, tab_id, start_x, start_y + extra_top, inner_w)
+    if tab_id ~= "path" and tab_id ~= "quest" and self.tab_draw[tab_id] then
+        -- A tab draw may return the height it used (the Spells tab's list,
+        -- 2.64.0), so the scroll area fits it instead of a fixed guess.
+        local ok_d, used = pcall(self.tab_draw[tab_id], win, start_x, cy, inner_w, h, self)
+        if ok_d and type(used) == "number" and used >= 0 then
+            self._tab_custom_h[tab_id] = used
+        end
+    end
+end
+
+function Menu:render_tab_controls(win, tab_id, x, y, width)
+    local t = self.theme
+    local cy = y
+    local rows = self:tab_rows(tab_id)
+    for i = 1, #rows do
+        local record = rows[i]
+        if record.kind == "heading" then
+            draw_text(win, t.font_small, vec2.new(x + 2, cy + 3), t.text_header, record.label, t.small_font_size)
+            win:render_line(vec2.new(x + 2, cy + HEADING_H), vec2.new(x + width - 2, cy + HEADING_H), t.border_panel, 1.0)
+            cy = cy + HEADING_H + t.control_gap
+        elseif record.kind == "checkbox" then
+            cy = self:draw_checkbox_row(win, record, x, cy, width)
+        elseif record.kind == "keybind" then
+            cy = self:draw_keybind_row(win, record, x, cy, width)
+        elseif record.kind == "slider_int" or record.kind == "slider_float" then
+            cy = self:draw_slider_row(win, record, x, cy, width)
+        elseif record.kind == "combobox" then
+            cy = self:draw_choice_row(win, record, x, cy, width)
+        else
+            cy = self:render_native_at(win, record, x, cy, width)
+        end
+    end
+    return cy
+end
+
+-- ---------------------------------------------------------------------------
+-- Draw
+-- ---------------------------------------------------------------------------
+
+function Menu:draw_popup_window(popup)
+    if type(popup) ~= "table" or popup.open ~= true or not popup.window then
+        return
+    end
+    local win = popup.window
+    local t = self.theme
+    pcall(function()
+        win:set_next_window_padding(vec2.new(0, 0))
+    end)
+    pcall(function()
+        win:set_next_window_items_spacing(vec2.new(4, 2))
+    end)
+    pcall(function()
+        win:set_corner_rounding(t.rounding or 4.0)
+    end)
+
+    local open = win:begin(
+        WE.window_resizing_flags.RESIZE_HEIGHT,
+        not self.config.native_chrome,
+        t.bg_window,
+        t.border_window,
+        self.config.native_chrome and WE.window_cross_visuals.NO_CROSS or WE.window_cross_visuals.BLUE_THEME,
+        function()
+            local ok, err = pcall(function()
+                if self.config.native_chrome and self:draw_title_button(win, false) then
+                    popup.open=false
+                    win:set_visibility(false)
+                    return
+                end
+                local bounds = not self.config.native_chrome and safe(function()
+                    return win:get_close_cross_bounds()
+                end)
+                if type(bounds) == "table" and bounds.min and bounds.max then
+                    block_drag(win, bounds.min, bounds.max)
+                    if clicked(win, bounds.min, bounds.max) then
+                        popup.open = false
+                        pcall(function()
+                            win:set_visibility(false)
+                        end)
+                        return
+                    end
+                end
+
+                local size = safe(function()
+                    return win:get_size()
+                end)
+                local w = (size and size.x) or popup.width
+                local h = (size and size.y) or popup.height
+                local header_h = 44
+
+                -- Stop short of the close cross. The core draws the cross in
+                -- the top-right BEFORE this callback runs, so a header bar
+                -- spanning the full width painted straight over it and the
+                -- popup looked as though it had no way to close.
+                local cross_w = self.config.native_chrome and 52 or 34
+                local bounds = safe(function()
+                    return win:get_close_cross_bounds()
+                end)
+                if type(bounds) == "table" and bounds.min and bounds.max then
+                    local want = w - bounds.min.x + 6
+                    if type(want) == "number" and want > cross_w then
+                        cross_w = want
+                    end
+                end
+                draw_rect(win, vec2.new(0, 0), vec2.new(w - cross_w, header_h),
+                    t.bg_header, t.border_header, 0.0, t.border_thickness)
+
+                local title = popup.title or ""
+                local sz = size_of_font(win, t.font_section, t.section_font_size, title)
+                -- Centred in the space the header actually occupies, so a long
+                -- title cannot drift under the close cross.
+                local title_x = math.floor(((w - cross_w) - sz.x) * 0.5)
+                if title_x < t.left_margin then
+                    title_x = t.left_margin
+                end
+                draw_text(
+                    win,
+                    t.font_section,
+                    vec2.new(title_x, 12),
+                    t.text_header,
+                    title,
+                    t.section_font_size
+                )
+                pcall(function()
+                    win:add_separator(8.0, 8.0, 8.0, 0.0, t.border_window)
+                end)
+
+                local content_y = header_h + 8
+                local content_h = h - content_y - 12
+                if content_h < 40 then
+                    content_h = 40
+                end
+                local inner_y = self:draw_panel(win, 10, content_y, w - 20, content_h, nil)
+                self:draw_tab_scroll_area(win, popup.tab, 16, inner_y, w - 32, (content_y + content_h) - inner_y - 8)
+            end)
+            if not ok then
+                require("actlog").console_error("[Master Farmer - Polestar Questing] popup " .. tostring(popup.id) .. ": " .. tostring(err))
+            end
+        end
+    )
+    if open == true then
+        popup.ever_open = true
+        return
+    end
+    if open == false then
+        popup.open = false
+        pcall(function()
+            win:set_visibility(false)
+        end)
+    end
+end
+
+function Menu:draw_popups()
+    for i = 1, #self.popups do
+        local popup = self.popups[i]
+        if popup.open == true then
+            pcall(function()
+                popup.window:set_visibility(true)
+            end)
+            self:draw_popup_window(popup)
+        end
+    end
+end
+
+function Menu:set_visible(on)
+    self.visible = on == true
+    local main_visible = self.visible and not self.minimized
+    if main_visible then
+        self._closed = false
+        for i = 1, #self.popups do
+            local popup = self.popups[i]
+            if popup.open == true then
+                pcall(function()
+                    popup.window:set_visibility(true)
+                end)
+            end
+        end
+    else
+        for i = 1, #self.popups do
+            pcall(function()
+                self.popups[i].window:set_visibility(false)
+            end)
+        end
+    end
+    pcall(function()
+        self.window:set_visibility(main_visible)
+        if self.restore_window then
+            self.restore_window:set_visibility(self.visible and self.minimized)
+        end
+    end)
+end
+
+function Menu:is_closed()
+    return self._closed == true
+end
+
+function Menu:mark_closed()
+    self.visible = false
+    self._closed = true
+    self:close_popups()
+    pcall(function()
+        self.window:set_visibility(false)
+    end)
+    if type(self.on_close) == "function" then
+        self:defer(self.on_close)
+    end
+end
+
+-- Both title-bar controls use the same dimensions, palette and hit boxes.
+function Menu:draw_title_button(win, minimize)
+    local right = win:get_size().x - 10 - (minimize and 42 or 0)
+    local a, b = vec2.new(right - 36, 8), vec2.new(right, 44)
+    local over = hovered(win, a, b)
+    local t = self.theme
+    draw_rect(win, a, b, over and t.danger or t.button_stop, t.text_header, 7, 1.5)
+    if minimize then
+        win:render_line(vec2.new(a.x + 10, a.y + 22), vec2.new(b.x - 10, a.y + 22), t.text_primary, 2.5)
+    else
+        win:render_line(vec2.new(a.x + 11, a.y + 11), vec2.new(b.x - 11, b.y - 11), t.text_primary, 2.5)
+        win:render_line(vec2.new(a.x + 11, b.y - 11), vec2.new(b.x - 11, a.y + 11), t.text_primary, 2.5)
+    end
+    local tip = minimize and ("Minimize " .. self.config.restore_label) or self.config.close_tooltip
+    if over and win == self.window and tip then win:render_tooltip_text_only(tip, t.text_primary) end
+    block_drag(win, a, b)
+    return clicked(win, a, b)
+end
+
+function Menu:set_minimized(on)
+    if on then
+        self.restore_anchor = self.window:get_position()
+    elseif self.restore_window then
+        self.restore_window:stop_forcing_position()
+    end
+    self.minimized = on
+    self:set_visible(self.visible)
+end
+
+function Menu:draw_minimized()
+    local size = vec2.new(156, 38)
+    if not self.restore_window then
+        self.restore_window = core.menu.window(self.id .. "_restore")
+        self.restore_window:set_initial_size(size)
+        self.restore_window:set_corner_rounding(self.theme.rounding)
+        self.restore_window:set_visibility(true)
+    end
+    local win = self.restore_window
+    local screen = core.graphics.get_screen_size()
+    local pos = self.restore_anchor
+    if pos and screen then
+        win:force_next_begin_window_pos(vec2.new(
+            math.max(0, math.min(pos.x, screen.x - size.x)),
+            math.max(0, math.min(pos.y, screen.y - size.y))))
+    end
+    win:force_window_size(size)
+    win:set_next_window_padding(vec2.new(0, 0))
+    local restore = false
+    win:begin(WE.window_resizing_flags.NO_RESIZE, false, self.theme.bg_window, self.theme.border_window,
+        WE.window_cross_visuals.NO_CROSS, function()
+            local bounds = win:get_size()
+            restore = self:draw_launcher(win, 0, 0, bounds.x, bounds.y, self.config.restore_label)
+        end)
+    if restore then self:set_minimized(false) end
+end
+
+function Menu:handle_close_cross(win)
+    local bounds = safe(function()
+        return win:get_close_cross_bounds()
+    end)
+    if type(bounds) ~= "table" or not bounds.min or not bounds.max then
+        return false
+    end
+    block_drag(win, bounds.min, bounds.max)
+    if clicked(win, bounds.min, bounds.max) then
+        self:mark_closed()
+        return true
+    end
+    return false
+end
+
+-- ---------------------------------------------------------------------------
+-- PRODUCT SKIN: the Master Farmer mockup artwork (mf_skin.lua, copied from
+-- _MASTER-FARMER_/tools/product_skin by tools/sync_product_skin.py)
+-- ---------------------------------------------------------------------------
+local skin_mod = nil
+local function product_skin()
+    if skin_mod == nil then
+        local ok, m = pcall(require, "mf_skin")
+        skin_mod = (ok and type(m) == "table") and m or false
+    end
+    return skin_mod or nil
+end
+local SKIN_H = { draw_text = draw_text, text_size = size_of_font, hovered = hovered, clicked = clicked,
+    block_drag = block_drag, value = call_value }
+
+--- Tabs shown together: { { label = "Grinding", tabs = { "grinding", "gathering" } }, ... }
+function Menu:set_tab_groups(groups)
+    self.tab_groups = groups
+end
+
+-- Recover an unreachable title bar on load or a display change. During normal
+-- dragging, Sylvanas owns the position, including positions beyond the edges.
+function Menu:fit_to_screen(win)
+    local screen = safe(function() return core.graphics.get_screen_size() end)
+    if not screen or type(screen.x) ~= "number" or screen.x < 200 or screen.y < 200 then return end
+    self.width = math.min(self.width, screen.x - 16)
+    self.height = math.min(self.height, screen.y - 16)
+    if self._pos_forced then
+        win:stop_forcing_position()
+        self._pos_forced = false
+    end
+    if not self._ever_open or (self._screen_w == screen.x and self._screen_h == screen.y) then return end
+    local pos = safe(function() return win:get_position() end)
+    if not pos or type(pos.x) ~= "number" then return end
+    self._screen_w, self._screen_h = screen.x, screen.y
+    if pos.x + self.width < 32 or pos.x > screen.x - 32
+        or pos.y + self.theme.header_height < 24 or pos.y > screen.y - 24 then
+        local x = math.max(0, math.min(pos.x, screen.x - self.width))
+        local y = math.max(0, math.min(pos.y, screen.y - self.height))
+        win:force_next_begin_window_pos(vec2.new(x, y))
+        self._pos_forced = true
+    end
+end
+
+function Menu:draw()
+    local win = self.window
+    if self.visible == false then
+        pcall(function()
+            win:set_visibility(false)
+        end)
+        return
+    end
+    if self.minimized then
+        self:draw_minimized()
+        return
+    end
+
+    pcall(function()
+        self:retry_font()
+    end)
+
+    -- PRODUCT SKIN: the window size of the screen's artwork set; the textured
+    -- window once its art is loaded (the drawn chrome until then)
+    local SK = not self.config.native_chrome and product_skin() or nil
+    if SK then pcall(SK.fit, self) end
+    -- PIXEL SCALE: the theme's control metrics at WoW's UI scale (mf_skin)
+    if SK and type(SK.theme_scale) == "function" then pcall(SK.theme_scale, self) end
+    local skinned = SK ~= nil and SK.ready(self) == true
+
+    if self.config.fit_to_screen then self:fit_to_screen(win) end
+    pcall(function()
+        win:force_window_size(vec2.new(self.width, self.height))
+    end)
+    pcall(function()
+        win:set_next_window_padding(vec2.new(0, 0))
+    end)
+    pcall(function()
+        win:set_next_window_items_spacing(vec2.new(4, 2))
+    end)
+
+    local t = self.theme
+    local open = win:begin(
+        WE.window_resizing_flags.NO_RESIZE,
+        not skinned and not self.config.native_chrome,
+        t.bg_window,
+        t.border_window,
+        self.config.native_chrome and WE.window_cross_visuals.NO_CROSS or WE.window_cross_visuals.BLUE_THEME,
+        function()
+            local ok, err = pcall(function()
+                if skinned then
+                    SK.draw(self, win, SKIN_H)
+                    self:draw_popups()
+                    if self.tools_popup_active == true then
+                        self:draw_panel_picker_popup(win, vec2.new(24, 90))
+                    end
+                    return
+                end
+                if not self.config.native_chrome and self:handle_close_cross(win) then
+                    return
+                end
+                local m = self:layout_metrics(win)
+                self:draw_header(win, m)
+                if self.config.native_chrome then
+                    if self:draw_title_button(win, false) then
+                        self:mark_closed()
+                        return
+                    end
+                    if self.config.restore_label and self:draw_title_button(win, true) then
+                        self:set_minimized(true)
+                        return
+                    end
+                end
+                self:draw_nav(win, m)
+
+                local active_id = self:active_tab()
+                local tab_title = nil
+                for i = 1, #self.tabs do
+                    if self.tabs[i].id == active_id then
+                        tab_title = self.tabs[i].label
+                        break
+                    end
+                end
+
+                local gap = t.panel_gap
+                local left_w = math.floor((m.content_w - gap) * 0.5)
+                local right_w = m.content_w - gap - left_w
+                local left_x = m.content_x
+                local left_y = m.content_y
+                local panel_h = m.content_h - ((t.button_height or 32) + 16)
+
+                local inner_y = self:draw_panel(win, left_x, left_y, left_w, panel_h, tab_title)
+                self:draw_tab_scroll_area(win, active_id, left_x + 8, inner_y + 4, left_w - 16, (left_y + panel_h) - inner_y - 10)
+
+                local has_status = type(self.status_items) == "table" and #self.status_items > 0
+                if has_status then
+                    self:draw_status(win, left_x + left_w + gap, left_y, right_w, panel_h, "Status")
+                else
+                    self:draw_panel(win, left_x + left_w + gap, left_y, right_w, panel_h, nil)
+                end
+
+                self:draw_actions(win, left_x, left_y + panel_h + 8, m.content_w)
+
+                self:draw_footer(win, m)
+                self:draw_popups()
+                if self.tools_popup_active == true then
+                    self:draw_panel_picker_popup(win, vec2.new(24, 90))
+                end
+            end)
+            if not ok then
+                require("actlog").console_error("[Master Farmer - Polestar Questing] UI chrome: " .. tostring(err))
+            end
+        end
+    )
+    if open == true then
+        self._ever_open = true
+        return
+    end
+    if open == false and self._ever_open == true and not self.minimized then
+        self:mark_closed()
+    end
+end
+
+ui.Menu = Menu
+
+return ui

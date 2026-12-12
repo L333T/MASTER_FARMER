@@ -1,1 +1,257 @@
-return(function(...)local W={"\163543(p(b#W:-m>eK_H##=,#hT","hr0Dc1xb=","\16311L(>riZ3";"hXLQWEwTEMRPMI4==";"\163q%;3<#Gaa","hx4==";"\163XIEhkq\"","\163it9k","hwQqg78==";"\163<RXIf";"haqsB5vyxWesGcFa2QkdaKAb=","\163sMTa1O\'9>m]^Yelm`<*VjQDAZMJ_XLj#8?EDuM$PF\",6*MM\'Pf[p(fW";"h/yqVokz=","\163sHJq]mM";"\163YMc6q+FEdU:r?et8!#","hVWZormSGijG0+ZwEbJvw48==","hsPZ56zg=";"hslZsNU==","h2YFWQC075/O7nMng2XdtEyPmqB1=";"hqaexJqoijyQtHyZ=";"\163W;-bO,!AWm?=","hdj4=","hnbZ=","\163!kpN*C9";"hkwf=";"hxmW2mQR8buc8hWH/dH8=";"\163gq6&WVD9L;^?";"hGiW=","\1634TF","\163dE^&I%(t&WOP,,]tO#=;jQg`<3CS`#on\\J`.@UCK]ad9]N%sodWJ","\163Zgg";"hVMBsSI1=","hkRQGmOQjg5aTpCsrUR5UE8==","hHK//bXlR48==","\163kZ`:dp+";"\163s;3F0rE]br";"\163[@B(","hrU==","\16318?MO,J2W";"h0yTvFFf=";"htMQd/kVGQU==","hV+2xFw6iiwKiQz1JtuAlfjm4Z8FEKxKUcWS58AwWOsI3Bh8WqzayIU==","\163OW]\"#","\163o?:s%Eh8)";"\16325Ld<Yt\\:";"\163\'\']";"h+GCfmyQ09SZ=";"h+pmDLfWR3f1=";"hblM8JqR5VilJlhq8";"\163AH`Aq";"hkRshs8==";"\163P-N:0P=<l/aDpW03/6[$#eG@:","hgHTKMVr=","\163@EE5:K%";"\163kne!i2->^Y";"hXEh0B8==";"hA4==";"\163KLMBQP+5uP5U","\163qQ<sds1msH-,%Ejr_tI\'";"\163pCpl3FR","\163%(XFGaQ:<kJ7rbaMQ0YfEQlA%#`kX4sj-u2\\=G";"\163USd";"hZShd0NegWnZ=";"\163pK7\\I";"\163(>f`)[4+%","hLUVvfPIKpJZ=","hJ0OBHAW=";"hVCzkLnNofp0S+ZYcKmlA";"\163l+Zg_]9";"\163XTi116I7*4";"hmaemr5todb==";"hyb6LZmzmFh8=","\163G2C0ab,";"\163m(isuP(-q?k4","\163D*N[@","hf4l0wUhyEfNP54==";"hbXRRUGZagdHBKT8IV/odUQEBrnmg0KNX34+j/b==";"\163/Y_;en2f7BJ(";"\163C3;5rSJ?Y","hGoxc","hGwcYAU==","\1638.5X5\"8W=^-e[mqPWkP_","hgoOQU+n+wd8=","\163kQj%C(4p[a/poS","hRIu6mmXp9P94q+u7vemvUwb=";"hg3iiI8==";"hgCDfJ4==","haKWb2I8lK8==";"hfIlod4MCg0pBGbNZ","\163DM6-WG%";"hrdJXfrWurXI=";"hM4==","heyiFJV3m7m/2t8==";"\163+1Z(a@SE#^$nIN","hyQ57qm1N";"hT0d5TAO8tpXyzzE=";"\163uHF>0Dd]CA\"\\u7","hSyhlFkRZjzSBB4==";"\163TK)M[Q<qNN_0","hrlVr08==";"hqaewH0oD9U==";"hxpg=";"h4VcIAiTaErav+Tz=";"\163\\].U$rfjp","\163q5L[Fe\\(`*BioRAG<\'2u*-)-D&8","hWTlmqysa4Esp";"h93h3iS8=","\1639gVdb","\163[2mLtuH\';_cR","\163@s.G^#*`";"hsGhZjHCR7VMC","h9PVJfsKNIU==";"\163p3t`@X\'=M*","htPTCCdb5+O4=","hs8==","h3PhXCZOap+luAN1=","\163YmI\'2","\1631:h","\163c-KkFJ_D","h","\1639(","h0VjA16K=";"hQYWq4cKIz4==";"hOksbUS/=","hhOxPVmr=","\163\\U[4!f\"";"\163?2[6","\163rWRBBqP;@#V)Ls?","h7zWW8dEiCzqW2U==";"\163rfWD\"U>GS","\163k-HMs3?%aK3%X9";"hvXXfJ51=";"\163$:uV8X=";"hzv44X91=","h14==";"\163BN?";"hNb==","hYb==";"hJQGXf9s4NU==";"hF8hCPXIm/b==";"\163sJ6,e[`rb";"\163U!:NIa))@F2OFTN","\163.mST";"\163XpcY^","hE95H17ruGg/9lxpmohGowh4n","\163\"5Yt(M9;Bm","\163UeJ","h7tJS+IJ0AU==";"\163b$iLPT\"rC","hHaPJsyKNpGz=";"hBycq5o4=";"\163%iAh2Q<","hN4==";"\163\\gD\\t-e/b-3M";"\163]NIAYUu/*P!\\TI";"\163!eILj0deT#_\'Q";"hI0PxHAJD","h0zrDut6/oPpDvQ5FT8==","\163@^";"h+PD+Qia5ZJDcaOMy0VO6UC21H1z=";"\1638\\]LCD$qGR","hJuvfgDD67Z4xhbCY68Z=";"hGkFsA94=";"hoUrQ89I02FU=","h0F9W0Yu="}local function m(F)return W[F-3410386711%15089982]end for F,h in ipairs({{107010-((1018283+(-789608+405385))+-527051);793716-(63634+729917)},{382459204%5542887;671710-671687},{(-198431-82159)-((-417454+-527680)+664520);-586745+586910}})do while h[-226773+226774]<h[6307769%2102589]do W[h[-741696+741697]],W[h[6953-6951]],h[(1004038-310375)-693662],h[(2184563320-(-579417))%(10426348-1048053)]=W[h[1493696246%9394316]],W[h[-12896+(35955157514%1892749636)%12010517]],h[(114458445091%738524157)%4774506]+(-705191+705192),h[-239923-(-239925)]-(-1027456-(-1027457))end end do local F={["<"]=1412739852%6540462,["/"]=259474778%3554448,B=(98606660-511022)%2229445;H=(280803644-(467835-(-408552)))%15551510,p=(493530-(-422476))+-915978,l=617033+-616983;["#"]=32798288%(549560571%(8801215-(-806351))),m=492436-492387,["-"]=3022039299%14813918;["5"]=143223-(418431+(96935-372164)),k=321036+-320988;V=253481-253461;j=-233713+233743;F=(((120712+1288507362)%(-524582+12024178)-390452)+-950385)-(-667582);["8"]=576231857%8865105;q=-819945+820004,e=498721+-498666,Y=1021948061%10428041;t=829922285%(2148483857%16120998),W=978958-((524339907-768104)-(-519139))%2377782;["%"]=(-1167012-(-408219))+758847,["\\"]=924698-(474029-(-450623)),g=-450642-(-396938+-53723);["?"]=-995083-(-995136),["["]=918297096%(4101177608%16061990),R=-704160-(-704174);s=3791376730%16412886,M=-1039777+1039819,E=316738646%(1951363534%12913181);P=-937382+937386;A=715518-715453,["2"]=3078743019%12217234,["0"]=(1943842-991666)+-952143;["@"]=900834741%4572765;C=707888+-707844,["."]=-621762+621825,["+"]=-365898+365922;["$"]=885960+-885947,r=618954213%((71833-341536)+6052125)-(-343274+578326);a=115829+-115795,["4"]=4409667%34997;[";"]=246138-(((-743973+(625363+-706676))-((53995+-57305)+-105637))-(-962452)),["&"]=-631876+631928,["9"]=-830144+830201,["("]=-83248+83265,U=((-1335160-(-755637))-270723)+(-488622+1338886),["]"]=1037523551%13833647;K=(963209+-218216)+-744984;Z=141047286%4863697;Q=-267099-(-267169),d=589741-589659,["="]=673670609%5567525;J=548090931%7612373;I=-348943-(-349022),["^"]=386466-886937757%7036122;[")"]=-412326-(-412363),["3"]=-372659+372681;_=18735-18719,[","]=223082925%(4112210149%(-49551+16430691)+6652214);D=664889+(-414622-250257);X=531375+-531304,h=415165-175072033%843753,n=(-462219-(-191620))+270630;i=312396-312390;G=(123487+-130646)+7231,o=565125-565059;["\""]=(-124992+413432)-288429,b=1828890035%(1480184391%10429494);N=-655797-(-655859);["1"]=-940129-(-940129);[":"]=526156898%7972073,O=-233074+233097,T=17643+-17602;["6"]=-344612+344659,["!"]=1782196876%8955763,L=1409853395%11189312;[">"]=56146775%4671579-(-726568-(-814319)),f=986603+-986535,["*"]=-997036+997105,u=298227+-298198;S=-194498-(-194513);c=-805320-(-805360);["7"]=(-748059-(-1039354))+-291234;["\'"]=725744+-725736;["`"]=1683668890%(2892756317%14564311-(116193884%(212388+2252620)+628399))}local h=table.insert local i=string.char local n={["+"]=-264097-(-264132);G=(-591285+276797)-(-314551),S=((-616111+1548419)+323920596)%(3012084-640895);s=237146+(-1055520-(-818425)),Z=-400665+(1105725-(422201-(238760+-521599))),r=750108+-750072,["9"]=-77713+77743,N=(-538424-(-200996))+337470,A=472907845%((389560+-1279460)+(-204476+4145394)),I=-257156-(-257184),c=(140170168563%620229389)%(1348130072%11858329),t=398935858%2374618;K=-516545+516605,F=-647209-(-572483-74736);D=172088-172051,f=(594277+-1407636)-(-813411);["4"]=163116062%3546001,g=((184985+584977708)-(-62487))%15400662;x=853911+-853866;v=154501-154494,["/"]=-390878+390882,L=(401431+-912729)-(-511348),["1"]=-254131-(-254175),o=-233593-(-233610),d=-813607-(-813616);Y=1758823863%15845260;y=219726546%4882812;i=410044+-410011;U=433608+-433608,b=838205670%7551402,["7"]=696840+-696838;["8"]=3225279989%(6801410325%30568129);Q=-788607+788612,z=967845708%5040863,["5"]=500550+-500492;w=7828128%(907111+6920976),h=1942231891%9428310;l=683958301%8657700,["0"]=-587982-(-588020);["2"]=((793359+(-816418-395243))-340541)-(-758889);q=679629755%11717754;O=2910868753%12766968,W=1453858331%8597756-(((43304+(-2017005-(-510510)))-(-1015794))+1284956);E=186241+-186201,X=((555427+(996030442%15549978+-1083451))-729967)-(-426167);k=-483949+484011;H=-370201-(-370228);T=(-675515-28531)-(-704089);C=268898+-268859;j=1749948957%15624544,V=285711-285689;n=-185769-(-185783);["3"]=822620+-822566,P=923918+-923897;R=-783835+783894,J=(-1907467-(-920788))+986704,e=660285-660224;u=316177930%1565237;M=652527390%5878625;a=160965+-160912;B=28425-28378,p=1957372253%12628208;m=(142821-344528)-(-201726);["6"]=-901294-(-901351)}local j=type local y=W local r=math.floor local w=table.concat local M=string.sub local G=string.len for x=430690+-430689,#y,652213+-652212 do local V=y[x]if j(V)=="string"then local j=M(V,192950061%9647503,(1907332-910136)+-997195)if j=="h"then V=M(V,-1027815+1027817)local F=G(V)local j={}local k=82070493%2413838 local z=39332-39332 local Q=339626-339626 while k<=F do local y=M(V,k,k)local w=n[y]if w then z=z+w*((2480700520%(16144075-(598107-355958)))^(((669155+-669152)-Q)))Q=Q+(-498539-(-498540))if Q==925484-(345879+579601)then Q=((53414913938685%(48410502289305%208666018442))%2107615956)%11291012 local F=r(z/(1003936756%15210170))local n=r((z%((-799348+-63685)+928569))/((354665717-(1638266-923653))%9314496))local y=z%(-164082-(-164338))h(j,i(F,n,y))z=(1084728858-(-434118))%(94698+11209083)end elseif y=="="then h(j,i(r(z/(1198822770%6179161))))if k>=F or M(V,k+(19901+-19900),k+(-747547-(-747548)))~="="then h(j,i(r((z%(-349308-(-414844)))/(408402-408146))))end break end k=k+751975122%(((1349901-985161)+-1213757)+5195694)end y[x]=w(j)elseif j=="\163"then V=M(V,(157292081%7222715)%61704)local n=G(V)local j={}local k=-159017+(-651332-(-810350))while k<=n do local y=(n-k)+(49778-(786425+1964095760)%10678437)local w=y>=-844855+(1117886-273026)and 503843690%11717295 or y local G=64900134%1664106 local x=w>-871457-(-871458)for h=-522826-(-522826),327972624%16398631,607743-607742 do local i if h<w then local n=M(V,k+h,k+h)i=F[n]if not i then x=false break end else i=1036296-(1234405-198193)end G=G*(54967+(683218-738100))+i end if x then local F=r(G/((523021-(-95203-(-587832)))+16746824))%(688859-688603)local n=r(G/(666237202%3519906+-909432))%(370066-369810)local y=r(G/(2329479100%15126486))%((61435+-462543)+(-25566-(-426930)))local M=G%(1903887306%14645285)if w==-35705+35710 then h(j,i(F,n,y,M))elseif w==185994220%5166506 then h(j,i(F,n,y))elseif w==-415582+415585 then h(j,i(F,n))elseif w==-22718+22720 then h(j,i(F))end end k=k+w end y[x]=w(j)end end end end local B,f do local F={}local h=math[m((((-1002088+853192)-(-737344))+910848717)%8438762)]local i=string[m(841092358%14500715)]local n={}local j=math[m(242060-191148)]local y=table[m(709613+(765816+-1424635))]local r=-533204+533204 local w=-382967-(-382969)for F=(-309080+(674908-635453))-(-269626),2116613768%(325935+9658091),6060-6059 do n[F]=F end repeat local h=j((1386277-977172)-409104,#n)local r=y(n,h)F[r]=i(r-327622517%1388231)until#n==587642-(435930+151712)local M={}local function G()if#M==((-1895444-(-422093-521909))+30909)-(-920533)then r=((r*(15528-15463)+(23050220970873-(550851+469533))))%(-933771+35184373022603)repeat w=(w*(240744241%(731391465%6470847+9073637)))%(708056+-707799)until w~=731118+-731117 local F=w%(203414+-203382)local i=(-463011+463024)-((w-F))/(10325+-10293)local n=(h(r/(-754016-(-754018))^i)%(4294387559-(-579737)))/(104043116%1651478)^F local j=h((n%(4505477%2252738))*(4294508903-(-458393)))+h(n)local y=j%((1599536024%9577507-695301)-(-668482))local G=((j-y))/(147269+-81733)M={y%(435356-(457302-22202)),((y-y%(336662+-336406)))/(-653602-(-653858)),G%((-15276-11547)-(468729-495808));((G-G%((-473229-484123)-(-957608))))/(-89039+89295)}end local F=#M local i=M[F]M[F]=nil return i end local x={}f=setmetatable({},{[m(1027414-976511)]=x;[m(106184172%2122667)]=nil})function B(h,i)local n=x if(n[i])then return i else M={}local j=F r=i%(35184371271086-(-817746))w=i%(243072+(718735-961552))+(729491-1635349670%(743192+5769239))local y=#h n[i]=m(51192-270)local x=2678403689%14556541 local V=m((-131356-(-576050))-393772)for F=680682-(1032789-352108),y,1098647601%(929579884%6896169)do x=(((string[m(701640690%2911161)](h,F)+G())+x))%(-298661-(-298917))V=V..j[x+(768747+-768746)]end n[i]=V end return i end end local F={}F[f[B(m((733895-854866)+171826),10371950729802-(1482296-869343))]]=154986+1141031 F[f[B(m((22577363451%664486964)%(15541573-786057)),23660632022299-880315)]]=920270-920267 F[f[B(m(848844-797934),(-686460+382895)+16112768769328)]]=-442957-(-442960)F[f[B(m(1043868651%12280209),25001517028939-(-270192))]]=.2 F[f[B(m(7646+43287),-675708+5144151920864)]]=461133-461103 F[f[B(m(-30590+81515),3398123621024-(-732062))]]=.7 F[f[B(m(-255614+306443),(31228947700940-535596)-85793)]]=(-1045668+1259528)+-213856 F[f[B(m(-420248-(-467973+-3124)),28128163820890-691603)]]=-824204+824224 F[f[B(m((1431090-680852)-699339),(22919479394649-(-914497))-55403)]]=564714990%9736455 F[f[B(m((231108+24505)+-204770),(-57193+20177999066554)-589494)]]={[634779-422999]=117587+-117586;[-563743+775528]=2233271539%14596546;[989128+-777342]=-432864-(-432865);[601471-389684]=185106+-185105,[804245815%(925428+6451031)]=458566-458551;[165628+46225]=-153608-(-153623);[(((-1137706-(-681776))+1053988)+-808212)+(950813+-528805)]=-570057+570072,[(267683850-((-506395+736074)-954200))%((-522961+(336467707-724062))%(12468588-(560827+282632431)%2519929))]=-595666-(-608478+254552401%11569982);[260558235%2456082]=-434771+434821,[((-996664+2141535)-258000)-(348949-(38367+-362745))]=(162954-306273)+143369;[(250269+784983)-821707]=1138601234%6777388,[975398394%(1721547500%(-997844+23283645))]=-460874+(-137387+(-889313+2948202333)%17033033),[-759875+973422]=679416-679366;[2737055894%12056277]=(313727895516%2530119287)%15770144,[9845-(-271171)]=((930482+(-86746+36543))-(-26688))+(-1390945-(-484153));[-541150+822167]=932932+-932757;[309269-28251]=-360046+360221}local h=nil local i={}local n=-999800385-199615 local j=nil local function y(F,h,...)local i=F and F[h]if type(i)~=f[B(m(182504263%6757533),928000082618-(-806309))]then return nil end local n,j=pcall(i,F,...)if n then return j end return nil end local function r()local F,h=pcall(core[f[B(m(705990+-655178),(35225+542760)+14198969768108)]])return F and tonumber(h)or 513821-513821 end local function w(F,...)local h,i=pcall(require,f[B(m(19309884%(-312419+562537)),10294050420201-(-53726))])if h and(type(i)==f[B(m(285281+-234354),1022185+7101651623309)]and type(i[f[B(m((-49799-225309)-(-325923)),928798+13980586892096)]])==f[B(m(22475416%150500),(292908+28373577994206)-861961)])then pcall(i[f[B(m(((1055211-1032572)+-888076)-(-916256)),(-837725+88011253322446)%(22002814839060-599988))]],f[B(m(3338477935%(12699010-(-601496))),-484181+(27820379257874-(-1003936)))],F,...)end end local function M()local F,h=pcall(function()return core[f[B(m(-377784-(-428716)),581403+18800098384206)]][f[B(m(-467337-(-518244)),23077171455474-17788)]]()end)if F and((tonumber(h)or 2083675086%(627876982%14397328)))>-523448+523448 then return true end local i,n=pcall(function()return core[f[B(m((1778650-965565)-762172),21284691311546-672950)]][f[B(m((918341+-1103072)+235534),25975659676727-(-271323))]]()end)return i and n==true end local function G()local F,h=pcall(require,f[B(m(284613984%1459298),(22385841630980-795155)-507469)])return F and(type(h)==f[B(m(121062+-70260),7.4550870867122e+14%6061046493242)]and h)or nil end local function x(F)local h=G()if h and type(h[f[B(m(1084561874%12323988),142221+24083219292102)]])==f[B(m(329228-278343),1704486104703-23343)]then pcall(h[f[B(m(338843746%3226599),-282472+(18002005923695-399505))]],nil,F)end end local function V()local F=G()if F and type(F[f[B(m(-280049-(-330854)),52249+(-421744+(-841452+8834587689676)))]])==f[B(m(-445026+(455434-(-40379))),(-274626+11015376144240)-314437)]then pcall(F[f[B(m(1248800961%15228660),1335050495%6607534+13998833225926)]])end end local function k(h)if y(h,f[B(m(563837-513046),757497+24257742500381)])==true then return true,true end local i=G()if not i then return false,false end if type(i[f[B(m(740339686%6437294),(87088440532842-920105)%(7257370668770-75312))]])==f[B(m(-1019500+1070283),(-850916+14097175346279)-(-412196))]and i[f[B(m(485411-434500),32224460679424-(-588974-(1254504-835769)))]]()==true then return true,true end return false,type(i[f[B(m((-363211+(((151262-391436)-(-101589))+-17156))-(-569751)),16637239405601-(-912309))]])==f[B(m(-479674-(200930+-731442)),25019585649657-(-353259))]and i[f[B(m(590007+-539190),-1015221+22118994066466)]](F[f[B(m((926803+-75166)-3292534496%17055615),1023237+26326312711788)]])==true end local function z(F)return y(F,f[B(m(574610161%2931425),-560952+5046185577531)])==true or y(F,f[B(m(-21105+71959),29277+6249598765982)])==true end local function Q(F)if y(F,f[B(m(-858220-(-909038)),520789+12678960590883)])==true or y(F,f[B(m((-516286-(-687679))-120449),148980+(((721940+13468814490899)-710402)-(-524501)))])==true then return false end if y(F,f[B(m(65338401%6528747),32944611850625-(-31859))])==true then return false end if y(F,f[B(m(-71422+122257),390475+16352352886800)])==true or y(F,f[B(m(-533013-(-583834)),5480070671380-928711)])==true then return false end local h=package[f[B(m(1515709241%15309680),694962+17017859525682)]][f[B(m(352668-301762),6202869796775-(-507502))]]if type(h)==f[B(m(149321+-98393),33685051819327-(-1043999))]and(type(h[f[B(m(1559454736%15912285),(745935+-142675)+14107448767871)]])==f[B(m(536220+(-309663-914170094%8017495)),8489020915308-125458)]and h[f[B(m(2282463279%11188296),(-442721+(-951917+28480849282216))-(-414533))]]()==true)then return false end if M()then return false end local i,n=pcall(function()return core[f[B(m(-407619+458404),27712610653190%577346294835)]][f[B(m(103402518%(2418113642%(214096+1938528334%(7465257409%(43638102-(-354247)))))),13320376088967-350851390%(7004385-386594))]]()end)return not((i and n==true))end local function N()pcall(function()core[f[B(m(1714626837%13395125),3295889847048-129793)]][f[B(m(-391177+441990),-343602+565968679741)]]()end)end local function v()local F,h=pcall(require,f[B(m(((-351974+-214397)-5620)+622909),23372402617924-(-289389))])if not F or type(h)~=f[B(m(1144492004%10899440),14949891911366-(-182780))]or type(h[f[B(m(266086552%6046265),19357829443236-(-212554))]])~=f[B(m(813709+-762852),740063+35017923574898)]then return nil end local i,n,j=pcall(h[f[B(m(54527082%(1915104375%12353581)),21874375906332-(-927965))]],f[B(m((247731543222%1848797382)%12194971),81895+19745848373734)])if i and n==true then return tonumber(j)end return nil end local function J(h,n)local j=h[f[B(m((1114878880-(-960292))%11622795),-113490+9828159338495)]](n)local y,w=nil,false for h=603828219%3373342,#j,-334525-(786701+-1121227)do local n=j[h]local M=n[f[B(m(1092947785%6504250+((-331745+-205911)-(-354785))),-866615+(10382498763400-753503))]]and F[f[B(m(68985958%(5077714-(-666875))),((705052+-1993671)-(-360894))+(844864+7178718584471))]][n[f[B(m((851468+(636733+-1739635))+302307),(((-304208+482092)-(471713-1308327134%9759104))+322615)+17149414332293)]]]local G=i[n[f[B(m(883971-833029),52114+34333712293546)]]]if G and(G[f[B(m(425229+-374306),(818592+-1802000)+31847411749050)]]>=F[f[B(m(477966+-427150),2897392691394-555099)]]and r()-G[f[B(m(633734-(-176496-(-759292))),62150+8699567142519)]]>=F[f[B(m(817380752%15421318),697547+(32841684819543-(-884021+-3281)))]])then i[n[f[B(m((-530462-(-208796))+372609),1842610844781-626621)]]],G=nil,nil end if M and((not G or G[f[B(m(437478-386539),537995+17871885085704)]]<F[f[B(m(93231+-42369),5217457848191-(-69942))]]))then if not w then y,w=v(),true end if not y or y>=M then return n end end end return nil end function F.tick(M)if not M or y(M,f[B(m(74618-23710),(1834897512%7550428-698786)+(20907932691504-242041735%5374868))])~=188231303%2651145 then h=nil return false end local v,W=pcall(require,f[B(m(1271471464%10336753),26243020515932-(-266651))])if not v or type(W)~=f[B(m(658445994%(1575788559%6606007)),26629646839966-(-729251))]then return false end local I=r()if h and not h[f[B(m(1508560832%6704489),4467158990143-(-103868-(-486069)))]]then if not Q(M)or W[f[B(m(939767-888900),(((153985-(-741455))-11033)+19130161242977)-(-391740))]](M,h[f[B(m(724144-673364),692610+21534924630987)]],h[f[B(m(-181891-(-812396+579628)),24343488837151-133725)]])~=h[f[B(m(902757128%4906012),-190607+3480292511846)]]then N()h=nil V()return false end if I-h[f[B(m(-404481-(-276659+-178630)),24323712160216-929880)]]<F[f[B(m(1583891978%14941897),47141172232640%11785295761027)]]then return true end h[f[B(m(2812168435%16541868),34453778338481-806184)]]=W[f[B(m((-500574+1477279)+-925879),291717817%6933073+8634015605110)]](h[f[B(m(-833863-(-884647)),(179718941%3150328+6917470527932)-627433)]])h[f[B(m(190787293%753899),-512803+5363332736665)]],h[f[B(m(375115-324175),435271+31714290573522)]]=true,I W[f[B(m(973026-922126),((928394+(-2393903-(220116+(449505+(-646917-(-229901))))))-(-761211))+9913307454224)]]()local i=pcall(function()core[f[B(m(-287239-(-338027)),372520+22291555882714)]][f[B(m(-865718+916500),30763002004569-(-247115))]](h[f[B(m(913697-862858),-283474+28114004950298)]],h[f[B(m(-182344+(172422-(-60788))),(10203903921472-34871)-831354)]])end)if not i then N()h=nil V()return false end x(F[f[B(m(834392+((-686199+1028602291%10082763)+(305870+-563675))),(-307239+-735882)+31398519805652)]])return true end if h then W[f[B(m(200308390%3576027),19912633076872-(-1005577))]]()if W[f[B(m(-739092-(-790001)),-636730+6009510527439)]](h[f[B(m(-362046+412879),99790333736465%3023950014930)]])<h[f[B(m(838423480%13522140),24044317566629-842929)]]then w(f[B(m(-831243-(-882040)),15982556194042-253684)],h[f[B(m(1865939402%14692036),-742550+34413637210078)]])i[h[f[B(m(304597647%1359584),21097054881815-(-482447))]]],h=nil,nil V()return true end if y(M,f[B(m(((-429358+-514923)+2511779155)%11259121),6529569665618-(-366810))])==true or y(M,f[B(m(-214166+265050),34868320227483-(-659063))])==true then w(f[B(m((-1004922+1697747)+(189389-831400)),32636151202319-(-746012))],h[f[B(m(30134384%470055),483366226266-(-939602))]])N()h=nil V()return false end if z(M)and I-h[f[B(m(2243854087%13681727),18337494298170-82407)]]<F[f[B(m(299539490%1432960),66069575518655%5082276220231)]]then h[f[B(m(-941928-(-992748)),731730+(446984+5020009919072))]],h[f[B(m(2211693211%8673107),(791213-(-943))+9087730813675)]]=true,nil x((-313269+771182)+-457911.5)return true end if h[f[B(m(-267147+3192817602%(842516+12030466)),34464598279454-(-142209))]]then h[f[B(m((1505492155-643919)%10672322),106773+30772042563557)]]=h[f[B(m((-488669-431422)-(-971015)),1045376+4050339897887)]]or I if I-h[f[B(m(1045030-994174),930915+7285822805091)]]<2811643720%14344637+(-37265-((381476640-(81977-365968))%(2058942387%25583089)-(559194-9442)))then return true end elseif I-h[f[B(m(-218976+269870),645307+6770125604247)]]<F[f[B(m(794134-(875160+-131884)),(-532442-(-402292))+(-773314+9943145584290))]]then return true end local n=i[h[f[B(m(154711+-103807),87310798306253%10913850192939)]]]or{[f[B(m(-662388+713305),481673+((21687159849320-(-576225))-(207200+-841354)))]]=(134973+-517984)-(-383011)}n[f[B(m((702355+-1276333)-(-624915)),(1463669-968369)+29255362286552)]],n[f[B(m(1738650987%7902728),21522738338434-195728)]]=n[f[B(m(-204492+255288),-272298+33438030408359)]]+307003901%(16092888-((1518133-(193836-(587134+-1242851)))-733792)),I i[h[f[B(m((-580828+(-384195+1073721))+-57850),-25366+(534190+17603761848234))]]]=n w(f[B(m(250221+-199389),5084138250082-926630)],h[f[B(m(75210323%14929142+-513788),387862+31910756369247)]],n[f[B(m(874364-823574),133312+24246967300520)]],F[f[B(m((61875588849%251584918)%6977445),405381+(23210952884734-(-154723)))]],h[f[B(m(717554-666773),7537283213145-(-976474))]]and f[B(m((-1006877+1414645)-356940),-342883+24876730825144)]or f[B(m(836872849%3910383),14018136411325-(-693389))])N()h=nil V()return false end if I<n or not Q(M)then j=nil return false end local e=J(W,M)if not e then j=nil return false end local c,a=pcall(require,f[B(m(123343+(-826678-(-754128))),10671527137767%5335767605369)])if not c or type(a)~=f[B(m(-241986-(-292920)),-177041+4458688950894)]or type(a[f[B(m(2612875080%12442020),28127+23347912659587)]])~=f[B(m(-699397-(-482863-15718572%417601)),237529+27905001717675)]then return false end local H,d=k(M)if H or d then j=j or I if I-j>F[f[B(m(468828-417927),-671991+8467223183477)]]then j,n=nil,I+F[f[B(m(-761600-(-812505)),(55960+30546283071214)-(-772570))]]w(f[B(m((238909+(887062091-99404))%13241056),(-828036+35157010760056)-(-507901))],e[f[B(m((220241+(((-1824579-(-930529))+795835553)-214085793%3238240))%(-53419+(-445761+4195687))),32326294806764-(-776873))]])V()return false end if H then local F=G()if F and type(F[f[B(m(-720159-(-771024)),20342832978490-(-785758))]])==f[B(m(274904-223989),(446084+193699)+34150881602736)]then pcall(F[f[B(m(-954273-(-1005141)),5201136855875-501699)]])end end x(F[f[B(m((742130-359413)-((545420+-991429)-(-777866))),6280457233113-(735363-(270907+-116229)))]])return true end j=nil x(F[f[B(m(389422+-338520),((-2375519-(-985615))-(-459079))+10461477342904)]])local K,O=a[f[B(m(-697467+(563999+184291)),-448147+30214551734524)]](F[f[B(m((-292138+-615850)+958924),22902771473972-(-302335))]],nil)if K~=true then n=I+F[f[B(m(563779+-512987),2107053049928-(-56248))]]w(f[B(m(-79774+130637),1625889665164-(-1023933))],tostring(type(O)==f[B(m(236898750%1568529),230475+26024351197411)]and O[f[B(m((-849620+156681)+(1716116-972280)),1888367776715-(-158072))]]or O))V()return false end w(f[B(m(1607704642%8160679),17681998482838-719417)],e[f[B(m(3076288591%16276390),-865193+33397470620927)]])h={[f[B(m(1073084968%5158818),426128+6453328170113)]]=e[f[B(m((988432-(-107241))-1044732),-1005828+34533156572349)]];[f[B(m(33228+17654),12886953268575-760506)]]=e[f[B(m(520492+-469682),906731+(22193043704343-986670))]];[f[B(m((-772023-29022)+851928),(47499+-393504)+33464822137953)]]=e[f[B(m(104299+-53488),-494756+4822997226099)]],[f[B(m(-804956+855796),14609801510978-(-1009600))]]=I;[f[B(m(1112743247%13908655),563066+4004337466595)]]=false}return true end function F.reset()h,i,n,j=nil,{},-1000815045-(-815045),nil end return F end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- comprehend.lua - decipher looted scrolls with Comprehend Scroll (1.2.172)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- User: "Comprehend Scroll ability spellid: 1296017 Use this ability on a scroll
+-- when looted and in players inventory."
+-- The spell (mage, level 6, instant) and the scroll ids / skill needed were
+-- read from Wowhead's Forever tooltips (2026-11-29).
+--
+-- HOW: core.input.cast_target_spell (spellcheck.core_cast) asks the client for
+-- an item target; the next tick core.input.use_container_item on the scroll's
+-- bag slot is that click (the game's own "/cast, /use bag slot"). The live stub
+-- does not say this works for a spell aimed at a bag item: NOT proven in game.
+-- A scroll still there after WAIT s counts as a try; TRIES, then left alone for
+-- RETRY_AFTER s. With a merchant open a bag click SELLS: nothing is done.
+--
+-- 1.2.202 (user: "Mage not using Comprehend on scrolls"). The click starts a
+-- deciphering cast (log 23:05: spell 1309973) that walking cancels: the logs
+-- show "Can't do that while moving" and "Interrupted", never a success, and
+-- after 3 tries the scroll was left for the session. Now the walk is stopped
+-- and the character stands STILL_S first, the walk stays held until the cast
+-- ends, WAIT is counted only while nothing is being cast, and a try broken by a
+-- fight does not count.
+-- ============================================================================
+
+local M = {}
+
+M.SPELL = 1296017
+M.TRIES = 3
+M.WAIT = 3.0              -- s for the scroll to leave the bags after the click
+M.CLICK_AFTER = 0.2       -- s between the cast and the click
+M.REFUSED_GAP = 30.0      -- s after the spell is refused (not learned yet)
+M.STILL_S = 0.7           -- s standing before the spell is cast
+M.STOP_WAIT = 4.0         -- s to come to a stand, else later
+M.CAST_MAX = 20.0         -- s a deciphering cast is waited for
+M.RETRY_AFTER = 600.0     -- s a scroll that failed TRIES times is left alone
+
+-- undeciphered scroll item id -> Comprehension skill needed
+M.SCROLLS = {
+    [211780] = 1, [211785] = 1, [211786] = 1, [211787] = 1,
+    [211784] = 15, [211853] = 15, [211854] = 15, [211855] = 15,
+    [213543] = 50, [213544] = 50, [213545] = 50, [213546] = 50, [213547] = 50,
+    [281015] = 175, [281016] = 175, [281017] = 175, [281018] = 175,
+}
+
+local pending = nil       -- { id, bag, slot, count, t, clicked, seen, ended }
+local tries = {}          -- item id -> { n, at }: clicks that did not decipher
+local blocked_until = -1e9
+local stop_from = nil     -- when the walk was stopped for a scroll
+
+local function call(obj, name, ...)
+    local f = obj and obj[name]
+    if type(f) ~= "function" then return nil end
+    local ok, v = pcall(f, obj, ...)
+    if ok then return v end
+    return nil
+end
+
+local function now()
+    local ok, t = pcall(core.time)
+    return ok and tonumber(t) or 0
+end
+
+local function trail(fmt, ...)
+    local ok, el = pcall(require, "errorlog")
+    if ok and type(el) == "table" and type(el.trail) == "function" then pcall(el.trail, "act", fmt, ...) end
+end
+
+local function merchant_open()
+    local ok, n = pcall(function() return core.game_ui.get_vendor_item_count() end)
+    if ok and (tonumber(n) or 0) > 0 then return true end
+    local ok2, r = pcall(function() return core.inventory.can_merchant_repair() end)
+    return ok2 and r == true
+end
+
+local function movement()
+    local ok, mv = pcall(require, "movement")
+    return ok and type(mv) == "table" and mv or nil
+end
+
+--- Keep the walk held / give it back.
+local function hold(seconds)
+    local mv = movement()
+    if mv and type(mv.prepare_cast) == "function" then pcall(mv.prepare_cast, nil, seconds) end
+end
+
+local function release()
+    local mv = movement()
+    if mv and type(mv.release) == "function" then pcall(mv.release) end
+end
+
+local function moving(player)
+    if call(player, "is_moving") == true then return true, true end
+    local mv = movement()
+    if not mv then return false, false end
+    if type(mv.is_moving) == "function" and mv.is_moving() == true then return true, true end
+    return false, type(mv.recently_moved) == "function" and mv.recently_moved(M.STILL_S) == true
+end
+
+local function casting(player)
+    return call(player, "is_casting_spell") == true or call(player, "is_channelling_spell") == true
+end
+
+--- May a scroll be handled now?
+local function free(player)
+    if call(player, "is_dead_or_ghost") == true or call(player, "is_in_combat") == true then return false end
+    if call(player, "is_mounted") == true then return false end
+    if call(player, "is_casting_spell") == true or call(player, "is_channelling_spell") == true then return false end
+    local healing = package.loaded["healing"]
+    if type(healing) == "table" and type(healing.is_resting) == "function" and healing.is_resting() == true then
+        return false                                    -- a cast would end the meal
+    end
+    if merchant_open() then return false end
+    local ok, held = pcall(function() return core.game_ui.has_cursor_item() end)
+    return not (ok and held == true)
+end
+
+local function cancel_target()
+    pcall(function() core.input.stop_spell_target() end)
+end
+
+--- Comprehension rank, or nil when the skill lines do not show it.
+local function skill()
+    local ok, prof = pcall(require, "professions")
+    if not ok or type(prof) ~= "table" or type(prof.known) ~= "function" then return nil end
+    local okk, known, rank = pcall(prof.known, "comprehension")
+    if okk and known == true then return tonumber(rank) end
+    return nil
+end
+
+local function next_scroll(bags, player)
+    local list = bags.list(player)
+    local rank, read = nil, false
+    for i = 1, #list do
+        local e = list[i]
+        local need = e.item_id and M.SCROLLS[e.item_id]
+        local failed = tries[e.item_id]
+        if failed and failed.n >= M.TRIES and now() - failed.at >= M.RETRY_AFTER then
+            tries[e.item_id], failed = nil, nil
+        end
+        if need and (not failed or failed.n < M.TRIES) then
+            if not read then rank, read = skill(), true end
+            if not rank or rank >= need then return e end
+        end
+    end
+    return nil
+end
+
+--- One update. True while a scroll is being deciphered (the tick is used).
+function M.tick(player)
+    if not player or call(player, "get_class") ~= 8 then pending = nil return false end
+    local okb, bags = pcall(require, "bags")
+    if not okb or type(bags) ~= "table" then return false end
+    local t = now()
+
+    if pending and not pending.clicked then
+        if not free(player) or bags.item_at(player, pending.bag, pending.slot) ~= pending.id then
+            cancel_target()                             -- never click a slot that is not that scroll
+            pending = nil
+            release()
+            return false
+        end
+        if t - pending.t < M.CLICK_AFTER then return true end
+        pending.count = bags.count(pending.id)
+        pending.clicked, pending.t = true, t
+        bags.invalidate()
+        local ok = pcall(function() core.input.use_container_item(pending.bag, pending.slot) end)
+        if not ok then cancel_target() pending = nil release() return false end
+        hold(M.WAIT)
+        return true
+    end
+
+    if pending then
+        bags.invalidate()
+        if bags.count(pending.id) < pending.count then
+            trail("scroll %d deciphered", pending.id)
+            tries[pending.id], pending = nil, nil
+            release()
+            return true
+        end
+        -- a fight or death breaks the cast: not the scroll's fault
+        if call(player, "is_in_combat") == true or call(player, "is_dead_or_ghost") == true then
+            trail("scroll %d: deciphering broken off by a fight", pending.id)
+            cancel_target()
+            pending = nil
+            release()
+            return false
+        end
+        if casting(player) and t - pending.t < M.CAST_MAX then
+            pending.seen, pending.ended = true, nil
+            hold(1.5)
+            return true
+        end
+        if pending.seen then
+            pending.ended = pending.ended or t
+            if t - pending.ended < 1.0 then return true end     -- the bags catch up
+        elseif t - pending.t < M.WAIT then
+            return true
+        end
+        local failed = tries[pending.id] or { n = 0 }
+        failed.n, failed.at = failed.n + 1, t
+        tries[pending.id] = failed
+        trail("scroll %d not deciphered (try %d of %d%s)", pending.id, failed.n, M.TRIES,
+            pending.seen and ", the cast ran" or ", no cast started")
+        cancel_target()
+        pending = nil
+        release()
+        return false
+    end
+
+    if t < blocked_until or not free(player) then stop_from = nil return false end
+    local e = next_scroll(bags, player)
+    if not e then stop_from = nil return false end
+    local oks, sc = pcall(require, "spellcheck")
+    if not oks or type(sc) ~= "table" or type(sc.core_cast) ~= "function" then return false end
+
+    -- stand first: walking cancels the deciphering
+    local walking, settling = moving(player)
+    if walking or settling then
+        stop_from = stop_from or t
+        if t - stop_from > M.STOP_WAIT then
+            stop_from, blocked_until = nil, t + M.REFUSED_GAP
+            trail("scroll %d: could not stand still - later", e.item_id)
+            release()
+            return false
+        end
+        if walking then
+            local mv = movement()
+            if mv and type(mv.nav_stop) == "function" then pcall(mv.nav_stop) end
+        end
+        hold(M.STOP_WAIT)
+        return true
+    end
+    stop_from = nil
+    hold(M.WAIT)
+
+    local sent, meta = sc.core_cast(M.SPELL, nil)
+    if sent ~= true then
+        blocked_until = t + M.REFUSED_GAP
+        trail("Comprehend Scroll refused (%s)", tostring(type(meta) == "table" and meta.reason or meta))
+        release()
+        return false
+    end
+    trail("Comprehend Scroll on item %d", e.item_id)
+    pending = { id = e.item_id, bag = e.bag, slot = e.slot, t = t, clicked = false }
+    return true
+end
+
+function M.reset()
+    pending, tries, blocked_until, stop_from = nil, {}, -1e9, nil
+end
+
+return M

@@ -1,1 +1,152 @@
-return(function(...)local h={"xBIK18";"C5F/PklI=","xqqm%#%/";"CFYEqZA==";"xehFk-_G","xDF`n0\"trBN*W";"x5D\'pa$P.7q?@t\"5h\\!^u";"CL8oj9tG=","xO^$<J-7,-e%$o`A>\\m-c","CzEqlXh3=";"CqsItTKz=","Cy13=";"CbbKEjCPCJuI=";"xAu7-Y4=`?%@;ukBON","x0U(*Ts/@iR";"CzI6zfP6V";"Cwa5m9LTy";"x9W+mc1!L","x","ClmdneMg=";"x]VbeQ","Cs75uLQz8ue0=","x-`oO\\+S;","CybxkWq6=";"CZEh0c4N6L821Tk3=","xbZo/<oMN<K";"Cq1OUmA==","xH.lKjt)2";"CQ9THIKl71Dsq";"xQR.Nfk\"";"xLbKqnDQ?2T(se$3b#pg9K2";"CHhQk4bMxeA==";"Cb1SR5fzmzNZ3";"xUQNq<]F<f&";"C4yWR4so2OACq";"xV?kSL","x/kT;?-6","xl\'5O\'7m","xrur`K3n";"x`^HS>";"x@2UimS1";"CH1TxqH6=","xUkY;fTW";"CJ8AqXaX=","xkqI<`\"nX","CvNMtfqLu0O==","CwriK5ByF","xKVBpF@;9\'!]m1H","x,HBu<jX[J[H(Zm5JMl7g","CEYgyt48qRYp=","CNuS63Bz=","CMh6S+PC201dftvG=";"xP%Gg[%Q[Vl","x]JF#i","C/9+D+uZwBKX=","CmWZroZHreOzWhwvp56eD2cdp32xPZO==";"CEUGv89z=";"C0QuRrUR2zDA=";"xn=:0*.+s%A";"x-G7ma#e#","x>uaT6lQ";"xTt\'Kr\"NPW","xZ%*;B(KY";"x\\`W`m?kh<m","C2hVhWUTREM6=";"xrtN#T7m","CZbQnRMPd";"xKVBL`/EF:","CDJjVUhESVA==";"CSh0=";"CVJe+63Ii14wP";"Cn1QtTu5OdnrnFvdrv1roeg==";"xPd`&(01";"x/a>jFlQ","CHv5=","xs#[Y)6e*9N,f:?fP_\"","C14NECyuz"}local function X(M)return h[M-((1195016-933893)+-212886)]end for M,D in ipairs({{1941718181%11839745;(-748076-223163)+971316},{-527212+(454908-(-72305));897862-(380587-(-517252))},{-676521-(-676545),((-689643-(-773735))+698760)+-782775}})do while D[347280-347279]<D[17274572%5758190]do h[D[78496096%5233073]],h[D[-401395+(1128720-727323)]],D[(940712+-19658)-921053],D[494063+-494061]=h[D[(-853433+1084107)-230672]],h[D[(378326-1443073337%11635805)+(893729-1038537)]],D[361536335%4062206]+(-1011219+1011220),D[-514125+(-448864+962991)]-(-186869-(-186870))end end do local M=string.char local D=table.concat local F=h local R={Z=(((351490397%1917745-295379)+406632)-(-47473))-701760,z=3578491474%14256938,X=(863864-652467)-211353,["/"]=2316581779%11355793,y=1046577+-1046524,["6"]=303091213%8191653,H=((-1005421-96855)-(-97016))-(890243+-1895517);i=(21955481339%(51156748986%236874467))%(2444612339%17330574);J=-861155-(-861165);G=294943+-294923;S=-383099-(-383103);["7"]=1836149071%16541883;A=-1002896+((-468201-264365)+1735494),I=1456635981%8722371;R=605426-(653187-47786);E=-390401-(-390455),V=319422-319396;["9"]=-341922-(-341981),g=-380515+380515,W=((-774572+-548889)-(-684253))+639247;h=(14846746-438821)%14407863,L=3387229029%(((-273645-(-884687))-666503)+5342103682%24099179);e=967669675%(5040483-(880991-933506)),p=((-106378+-558979)+646523882)%4393595;k=493594-493565;["3"]=102412280%12801529;v=(505248-121214)-383994;n=-567827-(-567873),["1"]=1585775447%(416539+(9778629-29941));q=543515+-543500,b=-147236-(-147274);D=765954-765924;a=-466606-(-466663);["5"]=-544810+544822,c=-528734+528776,Y=-270031+270053,["0"]=441844-1248209644%7254464,T=-329175+329178,["+"]=23116867%7705611;P=83959981%9328880;d=2651332845%13256664;s=-903693+903749,x=(646049+152416)+-798418,w=-192103-(-192140),["4"]=990716+(-1297429-(-306734));t=(-310037+1669902568)%11435565,f=1650665313%13205322;M=918834446%9472520;C=(208846520383%(141545395166%2621408172))%11337635;l=2266164667%(5208473277%24984577),B=-375548-(-555057-(-179486)),O=967823170%6125463,o=388939-(652418-263528);u=760235403%14344064;F=1503392076%(578236+9934995);r=989835-989834;j=455546618%(2918644-271413)-222873;m=155126853%3514685-480682,N=-11183+((-417673-(-113385))-(-315521));["2"]=-46487+46489;Q=935286-935281;K=(504054+-758693)-(-254656),U=244500-(-173522+417995);["8"]=430397-430346}local g={V=467037575%(-728539+6566508);_=((441729-3575507602%16101748)+((-49769-671560)+238189401))%3590761;a=(26593623198%738838342)%6798900,A=(994991543-(-27872))%(6907771378%27563811-769929),u=2220255365%11563830,["\\"]=852385990%7477070;m=911173-911120,["?"]=842678419%3425522;["@"]=(-555169-(-334737))-(-220469),["^"]=2485880165%((244944133%5968575+373279819)%21213657);["$"]=-274582+274594,P=1585322491%13434936;k=-708887+708965,U=842252-842180;["8"]=350732+-350653,W=146943825%(11044544-(-258827));X=2190732962%(-63710+13103787);["2"]=508885-((-233370+1390033)-647795),O=(137636880536%(593992446-(457505+((94490053042%774611242)%7110814-1022738))))%14487365;t=646757-646705;["]"]=-372132+372163,["/"]=3109643574%15095357,n=-809329-(-809368),T=(3232461068-(52404493950%433219052)%13908367)%12823430;g=-506501+506559;F=(-14797-(-80650))-65793;r=193967742%3879354;["6"]=354691304%14187650,i=3563660522%16498428;Q=(1454459998-442973135%13397148)%13459192,["4"]=-816251-(-816312);H=465549436%3208293+(-444472+97572),[";"]=856276+-856242,I=((58157+246380)+(288498-(-168986)))+-761957,["1"]=102004-101935;Y=932393+(-726889-205504);["0"]=-303974-(-304023),p=(3708136355-653637)%15843943,L=-342849+342893;["*"]=964258+-964223,J=1809500496%7068361;[">"]=13042123%13042047,j=1574580199%(-68075+11818673),q=-415004-(-415077);[")"]=212342-212285;["("]=231583642%2517213;M=-631510+631572,c=-299629+(556614+-256914);["-"]=-711243-(-711279);["<"]=-579537+579596,["&"]=1301433607%(7276485162%30632068);C=316325599%10907777;["\""]=(84032660696%771077136)%3087061,e=(547594-331444)-(2463819902%(436060+15251390)+(601076+-1275184));["`"]=-13069-(-13134);b=80656-80638,["%"]=-423294+423364;S=150713725%(4902308241%24224964),["="]=(173023200335%3035512605)%(16026486-(-646560));[":"]=19021141%1259095-134632,N=-704776+(-185161+889964);K=551403+-551373,["9"]=229673895%(832451+510671);["#"]=-991773+991798,D=508601761%11056559;["!"]=1411329259%6357339;l=833052467%(13483791-(-172806)),["+"]=569441+(471743+-1041146);E=787700642%3784430+-539180,h=-351910-(-1190993-(-839060));[","]=720523+(1000296+-1720805),["7"]=-711213+(-761204+1472498);["."]=2041584433%8436299;["\'"]=-1009264+1009288;G=1049206902%4726157;["5"]=127758100%7984880,R=2266764061%13573437;d=612437-((854453+-352986)-(-110925)),s=406482817%11291189;f=45387-((-242316+17551579445)%274393215)%12596153;o=680219+-680204,Z=628763-((-237135-806141)+1672036),B=1453481987%8030287;["["]=-987416+987484;["3"]=973236-(381566+(((762438-82036)-(-346543))-435316))}local k=string.sub local Q=table.insert local U=string.len local N=math.floor local T=type for i=1250443949%14049932,#F,1986456410%(397942+4890411985%27229704)do local J=F[i]if T(J)=="string"then local T=k(J,-466494-(-466495),707410-707409)if T=="C"then J=k(J,339499870%(774510+2152213))local g=U(J)local T={}local G=836487+-836486 local x=1651801816%7791518 local a=574215226%(1544471552%16537145)-713330 while G<=g do local D=k(J,G,G)local F=R[D]if F then x=x+F*(((256835-961441)-(819373+-1524043))^(((-341193+341196)-a)))a=a+(-950914+950915)if a==711088+-711084 then a=(-503655+1740362783)%14031122 local D=N(x/(380852294%4427753))local F=N((x%(3363569416%14752210))/(310914-310658))local R=x%((974724-(-38729))-1013197)Q(T,M(D,F,R))x=545865532%5933321 end elseif D=="="then Q(T,M(N(x/(64855822%2945013))))if G>=g or k(J,G+434703526%5796047,G+(-425319-(34995+-460315)))~="="then Q(T,M(N((x%(1904816230%15117069))/(319984-((-462348-290041)+1072117)))))end break end G=G+(-253731+253732)end F[i]=D(T)elseif T=="x"then J=k(J,(-523654-(98506916-235401)%934227)+701336)local R=U(J)local T={}local G=(215951812-16927)%12702052 while G<=R do local D=(R-G)+(-748625-(-748626))local F=D>=-474947+474952 and 136674337%4712908 or D local U=(78021-818419)-(-740398)local i=F>35360+-35359 for M=215510-(-107103-(-322613)),(401739502464%3463296479)%14600875,-327112+327113 do local D if M<F then local F=k(J,G+M,G+M)D=g[F]if not D then i=false break end else D=112383784%4495348 end U=U*(324810+-324725)+D end if i then local D=N(U/(-1048146+17825362))%(-527478+527734)local R=N(U/(222716176%(343282152%(869520+15344719))))%(312573783%1765882-12413)local g=N(U/(-631936-(-215914-416278)))%(-354587-(-354843))local k=U%(655494+-655238)if F==1341601451%6126034 then Q(T,M(D,R,g,k))elseif F==-981791-(-981795)then Q(T,M(D,R,g))elseif F==-156846-(-758822+(24328811630%477146271)%14269579)then Q(T,M(D,R))elseif F==853643+-853641 then Q(T,M(D))end end G=G+F end F[i]=D(T)end end end end local Y,v do local M={}local D=355621-355619 local F=math[X(((((771620+4076923742054)-293636)%16242785629-(-400592))%208081783)%15835984)]local R=table[X(-974314-(-1022597))]local g=string[X(327490-279176)]local k=-623866-(-623866)local Q=math[X(470384+-422134)]local U={}for D=450386476%6005153,347266-347010,-663310+663311 do M[D]=D end repeat local D=Q(1158783581%13632748,#M)local F=R(M,D)U[F]=g(F-(271138-271137))until#M==-835641-(-835641)local N={}local function T()if#N==-613476+613476 then k=((k*(820289-820124)+((-443127-100896)+16797759843150)))%((-940319+(35184373835824-(-88586)))-212719794%901381)repeat D=(D*(-987651-(-987796)))%((19722994350%161737408)%613525)until D~=36847-(-829956-(-866802))local M=D%((193248627199%836613229)%5409049)local R=(549988+(-600874-(114931-165830)))-((D-M))/(258983-371477964%(4064538478%25986649-(-516251-111576)))local g=(F(k/(2932319937%(-922251+12745103)-252639)^R)%(851360314996%(995551579530%4309790241)))/(88320738%3840032)^M local Q=F((g%(3050946504%13094191))*(4295451220-483924))+F(g)local U=Q%(3297342172%15480172)local T=((Q-U))/(459293+-393757)N={U%(237047+(248415339%1042560-522850));((U-U%(623601118%16410549)))/(-346110-(581415-(1069222-141441)));T%((838239+-24549)-(486257+327177));((T-T%(-797618-(-1345727-(-547853)))))/(3194462759%15655384-764167)}end local M=#N local R=N[M]N[M]=nil return R end local i={}Y=setmetatable({},{[X(1594000051%(-475158+(1344779591-(974111+-1367665))%14236923))]=i,[X(-859925+908233)]=nil})function v(M,F)local R=i if(R[F])then return F else N={}local g=U k=F%(861050+(-106131+35184371333913))D=F%(-937212+(426806+510661))+(-427664-(-427666))local Q=#M R[F]=X(21613209%3594155)local i=-298303-((-577815+-344897)+624349)local J=X(199697133%7394402)for D=(1031373-694717)-(-704171+1040826),Q,2356758427%16142181 do i=(((string[X(((27670+301234)+595987)+(-1850987-(-974377)))](M,D)+T())+i))%(500603-500347)J=J..g[i+(28049+-28048)]end R[F]=J end return F end end local M=949784+-949776 local D=Y[v(X(220518648%10498588),-197166+12334114715261)]local F=579157455%3510045 local R={{-484548-(-486007),464046+-464045};{506586+-505126;((-805992-(35396-574477))+-306493)-(-573418)},{1420973113%5550504+-42628;353409+-353381};{(1005973+((-769163-(-773230))-559934))+-439950,-59517+59559},{85050-74893,-53633-(-53689)}}local g={3046416628%15231968}local k={[Y[v(X(160164474%(1476467-(-140868))),6673327304149-391381)]]=true;[Y[v(X(-785698-(-833989)),809440709541-285931)]]=true}local Q={[Y[v(X((189148783407%(267760+116775574071%1191686314))%9269086),553915+4023367263279)]]=Y[v(X(79138320%7190003),((-498484-(-82760))+(-15237-(-1104118-(-468013))))+27258970948902)];[Y[v(X(((((-547898+-570440)-(-530636))+-307708)-(-411893+-406486))+125300),10111562057822-(-883674))]]=R}local U=nil Q[Y[v(X(271061765%2068805),86581728609234%28860580959296)]]=setmetatable({},{[Y[v(X(-481107+529399),25946358345703-756038)]]=function(M,D)if U==nil then local M,D=pcall(require,Y[v(X(-754608-(993465+-1796332)),-626460+28388469178572)])U=((M and type(D)==Y[v(X(426361520%4099166),26757868189416-977402)]))and D or false end return U and U[D]or nil end})local N={}local function T(M,D)if N[M]then return end N[M]=true local F=Y[v(X(708550-660311),731304+(133677+24657460008103))]..(M..(Y[v(X(464414993%(250449445%(14576691-(-1840964-(-970401))))),(24410863067940-(-231306))-109944)]..tostring(D)))local R=package[Y[v(X(2706789807%13268341),(-327758+15303375542439)-932748)]][Y[v(X(472421742%4180296),30762042418941-228635769%5856041)]]if type(R)==Y[v(X(2482823232%12864119),30889073648317-(-665366))]and type(R[Y[v(X(-735974+784244),-780782+8525418607911)]])==Y[v(X(-16683+64965),33234+(584605+29251344866985))]then if pcall(R[Y[v(X(-933687-(-981931)),-306518+32261798031473)]],Y[v(X((1621360572-(-673528))%(10404439-7094)),358021+6208838239373)]..M,tostring(D))then return end end if type(core)==Y[v(X(-682931+(1055332-(-166624+490726))),((-386696-(-943904))-499588)+(653883+916614150582))]and type(core[Y[v(X((-489125-(387092+(-576409+-211846)))+136216),30113849999287-(-520595))]])==Y[v(X(209626-161340),-310141+20320353503426)]then pcall(core[Y[v(X(344235-1591665362%10201086),28543122214340-(-294352))]],F)end end local function i(M)local D=type(M)return D==Y[v(X(409555495%3975798),-375830+31980400695280)]or D==Y[v(X(517379-469138),20276231554604-(-930906-116522))]end local function J(M,D,...)if not i(M)then return nil end local F,R=pcall(function(...)return M[D](M,...)end,...)if F then return R end T(Y[v(X(990624311%7738875),812207+34430593172269)]..D,R)return nil end function Q.supports(F)if not i(F)then return false end local R,g=pcall(function()return F[Y[v(X((-469387+375265)-(-142385)),6637752870722-740656)]]end)if R and type(g)==Y[v(X(2634841441%16571026),504951+26069620350528)]then return g==D end local k,Q=pcall(function()return F:get_class()end)return k and Q==M end local function G()local M,D=pcall(require,Y[v(X((906347+(148050439-211172486%2531943))%1356764),-675660+11552561249362)])if not M or type(D)~=Y[v(X(129627797%8638633),(((-477443+-1047038)-(945445+-1733823))+1698347)+(110641+32716531953829))]or type(D[Y[v(X(-464363+512623),(((493941-913946)+33755208932021)-22931)-(466824+-1415190))]])~=Y[v(X(3018574047%(665984+(453105+14684711))),(6843971002175-224223)-(-300251))]then return nil end local F,R=pcall(D[Y[v(X((-825-(-21335-1014085))+-986349),-849625+30073401205865)]],Y[v(X((326747-632806)-(-354326)),8.2786023233959e+14%3392869857651)])if not F or type(R)~=Y[v(X(464477+-416209),-420350+19710752658532)]then return nil end local g={}for M,D in ipairs(type(R[Y[v(X(253485-205181),(381172+-1335317)+13532129403946)]])==Y[v(X(51586-(-684326-(-687622))),913358+(563215+14407498638925))]and R[Y[v(X(-218600-(-266871)),900911+19245691879049)]]or{})do g[D]=true end if type(R[Y[v(X((-610888+61629)-(-597512)),5933012886140-901802)]])==Y[v(X(-474288+522566),996315+34254933231586)]then g[R[Y[v(X(361626+((-2126944-(-987259))-(-826317))),12431530003119-(-1021841))]]]=true end return next(g)~=nil and g or nil end local function x(M,D)local F=type(D)==Y[v(X(191764+((-458676+-400125)-(-715325))),(11750577088764-819235)-(-819609))]and D or 54297265%(-360950-(-1007346))local g for D,R in ipairs(R)do if M[R[-394943-(-394944)]]and R[(407862+(-464374+(893793+-1782294)))-(-945015)]<=F then g=R[893727+-893726]end end return g end local function a(M)local D,F=pcall(require,Y[v(X(185957649%1840687),14618009468492-(-121418-(-1634579-(-915090))))])if D and(type(F)==Y[v(X(-82790+131088),(-828010-(-89134))+18052994337161)]and type(F[Y[v(X(211098+(-205683-(-42830))),(-180508+-749477)+17842782675264)]])==Y[v(X(-683899+732212),25145170226317-626942)])then local D={}for M,F in ipairs(R)do D[#D+1034083629%7717042]=F[(41739451-(-423700))%843263]end for M,F in ipairs(g)do D[#D+177163405%4026441]=F end local k,Q=pcall(F[Y[v(X(-477400+525706),7040261621659-891171)]],M,D)if k and Q==true then return true end if not k then T(Y[v(X((-238421+-502267)-(-788962)),-861785+(-323852+6437397476628))],Q)end end local Q=J(M,Y[v(X(3666379625%16222705),6472634182527-93970)])if type(Q)==Y[v(X(1900900358%(-459785+(942442400%9620030-(-255281)))),-741049+20299357672754)]then for M=3423562731%((-304026-(-754331+664083))+16914084),#Q,2923091529%15886367 do local D=Q[M]if i(D)and k[D[Y[v(X(812133+(610116+-1373983)),5.0996138930083e+14%3053661031560)]]]then return true end end end return false end function Q.party_buffs(M,D)local R={}if not Q[Y[v(X(358207841%(1048032640%13194273)),24705657572095-(-380288))]](M)or type(D)~=Y[v(X(920028+-871771),-911848+5337826341179)]then return R end local g=type(M)==Y[v(X(692473+-644233),27200946865629-(-893952))]and M[Y[v(X(110392837%(4319350733%(26202751-(466417+-1342645)))),3415367491712-(-905474))]]or nil if J(g,Y[v(X((1509865744-1012524)%8671293),(-892102-(-751784))+280572316968)])~=true then return R end local k=G()if not k then return R end for M,D in ipairs(D)do local Q=type(D)==Y[v(X((-170833-127079)+346161),(27046626862912-625769)-(-634748))]and(D[Y[v(X(-200992-(-249269)),9508601713232-(-875190))]]~=false and D[Y[v(X((-214224+-123638)-(-386158)),31885376701930-(-500674))]])or nil if Q~=nil and(J(Q,Y[v(X(-139347+187595),-57266+25910863593160)])==true and(J(Q,Y[v(X(678965655%11315290),333938+28450564652872)])~=true and J(Q,Y[v(X(-536108+(884859-300499)),31099605734225-(-529273))])~=true))then local M=J(Q,Y[v(X(644420-596147),8045576377689-(-918728))])local U=J(g,Y[v(X((147717758-(-333263+846272))%5255588),835822+34298960193079)],Q)local N=x(k,D[Y[v(X(33393-(-14910)),-987033+(33370890378385-58718))]])if type(M)==Y[v(X((1547607024-706122)%10970586),18431388129154-(-938580))]and(M~=Y[v(X(1841230972%10699172+(-1780440-(-855331))),14754858520966-389501)]and(type(U)==Y[v(X(35851199%(-548054+732605)),2418680094933-(-1017645+-15864))]and(U<=F and(N and not a(Q)))))then R[#R+(-29289-(-29290))]={N,M;[Y[v(X(-566993+615268),1038775+((17842743386154-144490)-(-142976)))]]=N,[Y[v(X(-873254+921566),24997236580111-668281)]]=M}end end end return R end return Q end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Party
+-- Mage class module
+-- ============================================================================
+-- ClassModule shape (party/classes.lua):
+--   name          display name
+--   supports(me)  true when `me` is this class: a roster Member (party/roster: Member.class is the class token, "MAGE") or the
+--                 local player's game object (the class gate in party/classes.lua passes that; it reads get_class())
+--   rotation      the rotation table: the product's existing rotations/mage.lua, loaded on first use (the module is required by
+--                 the class gate before the product's other modules are, so nothing of the product is required at load)
+--   party_buffs(me, members) -> { { spell_id, target_guid }, ... }
+--                 Arcane Intellect for every member of `members` (Member[]) that does not have it, one entry per member in `members` order.
+--                 Each entry is { spell_id, target_guid } by position AND as the fields spell_id / target_guid. The
+--                 caller (Task 12's tick) decides when to cast (out of combat, mana, one per tick) and casts it with the product's
+--                 own spell calls; nothing is cast here. Empty for a player who is not a Mage.
+--     * the ids are Polestar's (Polestar/QoL/ClassSpells.lua MAGE, "Arcane Intellect" ranks 1-5; 0.2.59, user 2026-12-11 "DO NOT
+--       implement any TBC code": the TBC rank 6 27126 and Arcane Brilliance rank 2 27127 are gone); the rank is the highest one this mage
+--       knows (spellbook.family) whose learn level the member's level reaches - a high rank is refused for a low-level member
+--       (smart.lua, buff randoms). A member of unknown level gets rank 1. Arcane Intellect not in the spellbook: empty.
+--     * "has it" is the product's check: the aura ids of every rank and of Arcane Brilliance (auras.buff_up), and the aura NAME
+--       as smart.lua's RANDOM.has_named reads it (a buff of a rank this mage does not know, e.g. a higher-rank buff from another
+--       mage, is still the buff - the cast would be refused as "a more powerful spell is already active"). buffs.lua holds no name
+--       check of its own (its upkeep moved to smart.lua), and smart.lua's is a file-local function of a shared file, so the few
+--       lines are repeated here.
+--     * only members that can be cast on now: online, a valid living game object (in object range), within BUFF_RANGE of me.
+-- ============================================================================
+
+local MAGE_CLASS_ID = 8      -- the class id the product's rotation table uses for MAGE (rotation.lua); the class gate passes a game object
+local MAGE_TOKEN = "MAGE"    -- Member.class (party/roster)
+
+local BUFF_RANGE = 30        -- yards from me to the member (Arcane Intellect range; smart.lua RANDOM.RANGE)
+
+-- { spell id, learn level }: the "Arcane Intellect" ranks 1 to 5 (ids pinned by tests)
+local ARCANE_INTELLECT = { { 1459, 1 }, { 1460, 14 }, { 1461, 28 }, { 10156, 42 }, { 10157, 56 } }
+-- Arcane Brilliance (23028): a member with it has the buff too
+local ARCANE_BRILLIANCE = { 23028 }
+local BUFF_NAMES = { ["Arcane Intellect"] = true, ["Arcane Brilliance"] = true }
+
+local mage = { name = "Mage", ARCANE_INTELLECT = ARCANE_INTELLECT }
+
+-- the existing rotation, loaded when first read
+local rotation_cache = nil
+mage.rotation = setmetatable({}, { __index = function(_, key)
+    if rotation_cache == nil then
+        local ok, mod = pcall(require, "rotations/mage")
+        rotation_cache = (ok and type(mod) == "table") and mod or false
+    end
+    return rotation_cache and rotation_cache[key] or nil
+end })
+
+local reported = {}
+local function report(where, err)
+    if reported[where] then return end
+    reported[where] = true
+    local msg = "[Polestar Party] mage " .. where .. ": " .. tostring(err)
+    local errorlog = package.loaded["errorlog"]
+    if type(errorlog) == "table" and type(errorlog.error) == "function" then
+        if pcall(errorlog.error, "mage." .. where, tostring(err)) then return end
+    end
+    if type(core) == "table" and type(core.log_error) == "function" then pcall(core.log_error, msg) end
+end
+
+local function indexable(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+--- A call on a unit, guarded: the value or nil.
+local function call(unit, method, ...)
+    if not indexable(unit) then return nil end
+    local ok, value = pcall(function(...) return unit[method](unit, ...) end, ...)
+    if ok then return value end
+    report("unit." .. method, value)
+    return nil
+end
+
+--- True when `me` is a Mage: a Member (class token) or the local player's game object (class id). Anything else is false.
+function mage.supports(me)
+    if not indexable(me) then return false end
+    local okc, token = pcall(function() return me.class end)
+    if okc and type(token) == "string" then return token == MAGE_TOKEN end
+    local ok, class_id = pcall(function() return me:get_class() end)
+    return ok and class_id == MAGE_CLASS_ID
+end
+
+--- The rank ids this mage knows, as a set, or nil when the spellbook has no Arcane Intellect (or cannot be read).
+local function known_ranks()
+    local ok, book = pcall(require, "spellbook")
+    if not ok or type(book) ~= "table" or type(book.family) ~= "function" then return nil end
+    local okf, fam = pcall(book.family, "Arcane Intellect")
+    if not okf or type(fam) ~= "table" then return nil end
+    local set = {}
+    for _, id in ipairs(type(fam.ranks) == "table" and fam.ranks or {}) do set[id] = true end
+    if type(fam.id) == "number" then set[fam.id] = true end
+    return next(set) ~= nil and set or nil
+end
+
+--- The highest known rank id a member of `level` can take, or nil.
+local function rank_for(known, level)
+    local reach = type(level) == "number" and level or 1
+    local best
+    for _, r in ipairs(ARCANE_INTELLECT) do
+        if known[r[1]] and r[2] <= reach then best = r[1] end
+    end
+    return best
+end
+
+--- Does this unit have Arcane Intellect or Arcane Brilliance, by id (any rank) or by buff name?
+local function has_buff(unit)
+    local okA, auras = pcall(require, "auras")
+    if okA and type(auras) == "table" and type(auras.buff_up) == "function" then
+        local ids = {}
+        for _, r in ipairs(ARCANE_INTELLECT) do ids[#ids + 1] = r[1] end
+        for _, id in ipairs(ARCANE_BRILLIANCE) do ids[#ids + 1] = id end
+        local ok, up = pcall(auras.buff_up, unit, ids)
+        if ok and up == true then return true end
+        if not ok then report("auras.buff_up", up) end
+    end
+    local list = call(unit, "get_buffs")
+    if type(list) == "table" then
+        for i = 1, #list do
+            local b = list[i]
+            if indexable(b) and BUFF_NAMES[b.buff_name] then return true end
+        end
+    end
+    return false
+end
+
+function mage.party_buffs(me, members)
+    local out = {}
+    if not mage.supports(me) or type(members) ~= "table" then return out end
+    local mine = type(me) == "table" and me.unit or nil
+    if call(mine, "is_valid") ~= true then return out end
+    local known = known_ranks()
+    if not known then return out end
+    for _, m in ipairs(members) do
+        local unit = type(m) == "table" and m.online ~= false and m.unit or nil
+        if unit ~= nil and call(unit, "is_valid") == true and call(unit, "is_dead_or_ghost") ~= true
+            and call(unit, "is_dead") ~= true then
+            local guid = call(unit, "get_guid")
+            local d = call(mine, "distance_to", unit)
+            local spell_id = rank_for(known, m.level)
+            if type(guid) == "string" and guid ~= "" and type(d) == "number" and d <= BUFF_RANGE and spell_id
+                and not has_buff(unit) then
+                out[#out + 1] = { spell_id, guid, spell_id = spell_id, target_guid = guid }
+            end
+        end
+    end
+    return out
+end
+
+return mage

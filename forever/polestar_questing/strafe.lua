@@ -1,1 +1,229 @@
-return(function(...)local i={"WJ\'7`Fl^?PZl;\"kB,QM\"V","!HYOOfA==";"!evZxVswUYe/=";"W:ts=B6,.O";"!4456qVr=","!oI0AeFHcxZLy";"!v9Tlkq8OVQ/=","!fkeST+96";"WZYkj6uJ","!55BL","!DoSja0PKOw5osbA=","!Ol1HMcE56SbVb4WtfnRmpz/=","!5CLzsrE=";"!TkwtzGx=","!wxMTtpYb","WS)[(?OrJh$";"W0Y>-\\[jXN>\\8W9Ktu[65";"WDaXB-6H";"WEm`Ah>>";"!dZgqZq2=";"!ub/RJA==","!R8jRcnpZQCpSA8JvoDVCEh4=";"Wc^@]5P0","WcT+.sH;f","!Q83x+urh";"W%<,hlK]";"!16dGCE==";"!PN96TPaOg+edz+/=","WKVH(!8fNna6$","!Efs1+lv=","!mbRevCDU7Fiv31Zmqvt7mJ83","W/tF9EkE;\'S\'f?E";"W(`c`+[Ch=<","!rN6DdtMLJ51=";"W\'3bYR^Fs4agRQ;H7i","!0l1VAoEk2PIMbNV1IxFJfx2/","!US6qKyZNNRmOQq7yMPioJDE=";"!w4jaME==","!jlcNxT/=";"!fkp6zGTq";"!bCQpln3OpnBFBklo","!","!90GGfFCE";"!yJvI625JJWZrof4S","!M2vrXjv=";"!H3qsTE==";"WpFqM4Z\\Ji";"!JrdFw1xqT87SWv02xc9BEN/=","W#6*U^FU:<scPiJjnq63SR.aF\'(6","WNc`I*oS)T-s/>6Jk0S\"_13>";"!qaz/peu0R2W=","!6YkUaXv=","!p5sISlXwPIG2x8H1btHHuJs=";"W>AFk`pL,";"!bdsyZDnFfUUXb3Nx";"WtpdP1(*","WS$Y0?866@N*:MnO\'e8;c;Am","W.IYLpVU","!pdL/WaEi9GH=","!Hv1ijHhiRvgo","!XEs=","WQb<fJRsc?cES+S.\\q,`P;2N";"W:uWf;Yn";"!qNLCogf=","!pr8ZGiAX";"!5E78vNZtRlhqKA==","!w4dyVgUCQiOp6eTdO2v=";"WOFT2/P3_hl<\\0$\"t<","WoKS81kf"}local function v(I)return i[I+(834935-775353)]end for I,l in ipairs({{-58140-(-58141);102210+-102141},{825753-825752;322413-322357};{274487585%2565304;-396609+396678}})do while l[-937569-(-937570)]<l[1718673677%7847825]do i[l[-775125-(-1733131-(-958005))]],i[l[-7561-(-7563)]],l[1022946+((732343+-491751)+-1263537)],l[(1192206144-(-956514))%5326619]=i[l[3568312906%14048476]],i[l[(-248718-270425)+519144]],l[507886094%4746599]+(733390+(232842-966231)),l[3543222008%14702166]-(-58642-(-58643))end end do local I=i local l=table.concat local L=string.len local U=type local C=table.insert local A={k=((17342525835436%377011449717)%1639192628)%13189406,["."]=1120506248%4914501;c=474452-474385;d=(-108433-464249)-(-572753);["4"]=(1182208-846274)+-335869,m=1101726576%6557896,I=(-707507-(-731090-803388186%14091789))-179747,K=477589+-477576;L=-79664+79678;["["]=(-403064-(-316317-566498))+-479724;[">"]=-460894-(-460948);["&"]=762707+-762625,["$"]=389730-389664;G=-161443-(-161506);[";"]=-1045727+1045755;q=-858255-(-858295),["9"]=-806764-(-806781);j=(572576+(866656+-1817994))+378809;h=((-548901-(1184811-723318))+2050175773)%9027160;["("]=98265796%430990,[")"]=-876427+876448,["@"]=126249894%9673243+(-1243090-(-745373));e=(-1159108-(-702245))-(-931902-(-475039)),U=296932474%2183327,s=223387+-223310,P=2270105592%(2421627645%27668602);[","]=2388172304%9550185+-625998,R=(48407+2404852673)%(-878844+1038683228%22298249),Q=656443+(-790764-((-656213-297763)+819593));t=(-1380331-(-372138))+1008199,["*"]=((-147690-(-90312))-(80869882682%800825265)%5919190)-(-161359),n=(792756+-1155518)+(1874508676%11155133+((785715-1005564)+136354));A=483448-483410;_=(443636+189081)+-632634;["#"]=857737+-857686;["7"]=655139-655059,["+"]=973563190%4445494,S=-679787-(669215+-1349031);u=75699170%9462392;["]"]=-62541+(-88229+150812);Z=447812+-447780;l=721600+-721588;J=(((-923583-90559)+744531)+-371343)-(-641014),["%"]=(-246587+1406689967%11619557)+-476959;["8"]=419209753%2395484,["="]=(645751+((65550322046%(1286127443-559763))%8148649+28425654))%(705859827%17034263),["`"]=376414-376353,["^"]=-106378+106397;b=787193+(181248275%8209990+-1415624);[":"]=24723405%338676,a=-771769+771837,N=854465-854458;["0"]=630063-630037;Y=888348+-888274,["5"]=142574-142528,i=533905556%14050144,["\'"]=(-793690+448394)+345366,["1"]=487335-((-58668+(-102897-41325))-(-690146));["\\"]=306870+-306848;B=-801911+801950;g=1596870463%8189079,V=-132020-(-132055);X=-1022347+(-984012+2006382);H=(-431129+46673074)%2433786;["3"]=925761304%6050727;["-"]=-644436-(-644452);["<"]=898238-898229;["?"]=(-504502-(-208278))+296229,["!"]=899893+-899815,E=(815977-(-654641))%245097;["6"]=-73826+73867,C=-873094+873144;f=248250-248242;F=2185748059%10714451,O=-169450-(-169475),["2"]=908935344%3606886;W=1509862264%(10230098-(189829-667974)),p=(513289+-1108500)+(-782992+1378233);M=401989+-401945;D=1743+-1700,T=239566+-239485;["\""]=3097970537%(-780748+13172630),r=-126046+126098,["/"]=3814773%953685,o=105397779%1197702}local G=math.floor local F={D=(53641+94112760749%1045738961)%(344240386%10246865),j=-859948-(-860005);F=774314-(1226502481%6965291+162987),s=128853+-128801;["9"]=3581330738%16575899-936493,x=77304578%15460914,C=45873+-45862;S=132217-(543545-411374),Q=309769-309766,c=742039-742020,["1"]=372970+-372966;M=246482-246419;n=-759093-(-1615406-(-856278));O=594704715%(-702871+15951709);v=330235-330187,U=153500-153470;B=-718495-(-718502);z=-370364-(417759+-788150),d=-717253-(-1003006-(-285719)),m=-400916+400918,["2"]=941761192%3797424,N=220534877%3869032,y=-913904-(-913962);e=(167208+2829711771)%16744846;H=-746524-(-746548);Y=396367-(-214615+610928),b=-371596-(-371639),u=502927724%3618185;W=1988612028%8877732;P=-1012183+1012206,q=(-211645-481469)+(370732-(-322419)),T=556515495%2451610;A=478348-478316;["8"]=1607813389%10306496,f=730215+-730187,w=-1035268-(-1035317),p=1839287520%11715207;["7"]=646708871%(4666590-1599123213%8982678);["6"]=((64980042-(-723479-((737750+(1017402+-1865356))-412329)))-979239)%2292918;["4"]=669781-669781;Z=3549293402%14140611;g=294886-294857,X=808884+-808862,G=-788704-(-788759),["3"]=-92919+92958;["0"]=-581022+581040;i=112932775%613765;E=584954467%2949194-1014039,r=14433-14397;a=74092-74075,["5"]=-531280+531290,I=2938898397%(-156086+14777471),["/"]=(819234-(-206485))-1025699;V=225127540%1036361-237189,["+"]=2168571526%13990784;L=533172930%(4931656146%22147954),R=(-645997+492185480)%12935248,k=-597935-(-597973);K=851820-851764;J=-719205+719256;t=807398-807351;h=-159071+159115,o=(-647661-292913)+940575,l=(594102+-959867)+365796}local P=string.sub local N=string.char for T=185946645%1100276,#I,3565202271%((-326965+(4296791911%16784228+1211339))+13637929)do local c=I[T]if U(c)=="string"then local U=P(c,-500455-(-500456),-580622-(-580623))if U=="!"then c=P(c,766726742%12778779)local U=L(c)local A={}local Z=395508+-395507 local s=-996515-(-996515)local h=-833267+(266536970%(1600135-(-410227))-335919)while Z<=U do local I=P(c,Z,Z)local l=F[I]if l then s=s+l*((-582017+582081)^(((498184+-498181)-h)))h=h+1715505749%8016382 if h==531921-(1257693-725776)then h=145616796%(105272+3939639)local I=G(s/(316961-251425))local l=G((s%(677197768%(-562614+(3385578602-(-374369))%13858032)))/(-786919+787175))local L=s%(659638+-659382)C(A,N(I,l,L))s=-460254+460254 end elseif I=="="then C(A,N(G(s/(2368633516%14620790))))if Z>=U or P(c,Z+((-358665+(-648613-(-81710)))+925569),Z+(126808276091%(992445+2587228079))%(16409103-(-35920-(-459365))))~="="then C(A,N(G((s%((((-344216+-821864)-(300078+-722714))-(151420-1038693742%(9010420-(276683+-1059571))))-(-357306)))/(-740773-(-741029)))))end break end Z=Z+(43711+-43710)end I[T]=l(A)elseif U=="W"then c=P(c,2404586%23121)local U=L(c)local F={}local Z=1054725165%4413076 while Z<=U do local I=(U-Z)+1375685671%((-350195-(-91069))+(2032953444%8139586-(-461134)))local l=I>=479048061%(((-1328564-(-386424))+228277756)%18750845)and-886386-(-886391)or I local L=(-484730+651240992)%8343029 local T=l>-39141-(-908269+869127)for I=605400-605400,616977556%3545848,510109-510108 do local U if I<l then local l=P(c,Z+I,Z+I)U=A[l]if not U then T=false break end else U=((3357170976-617887)-351325)%16135585 end L=L*(21416460%856655)+U end if T then local I=G(L/((-560960+824050)+(-290281+16804407)))%(1032850+-1032594)local U=G(L/(608863-(361479-(-181848))))%(((1783414268%14376212+24107405)-(-190465-35136))%2509673)local A=G(L/(6219134%270386))%((634194+-188949)-444989)local P=L%(732383348%5766796)if l==2810597505%11242390 then C(F,N(I,U,A,P))elseif l==552164491%(-1030374+4786595)then C(F,N(I,U,A))elseif l==123135-((-419555+(1050175-969259))+((609949-532290)+(770366+(1866837719-(-836463))))%15438516)then C(F,N(I,U))elseif l==-751317-(-556936+(((-1755939-(-484569))-(-98493))-(-978494)))then C(F,N(I))end end Z=Z+l end I[T]=l(F)end end end end local D,O do local I=string[v(-724937+665413)]local l=(10194468046%43035101)%748710 local L=math[v(-861514+801996)]local U={}local C=table[v((-808086-(-14884))-(-733647))]local A=913279+-913277 local G=math[v(764458+-824039)]local F={}for I=278152+-278151,-711881+712137,(318739978310%(151214933282%((8776044298394%265940785068)%2234875207)))%10980877+(-1260739-(-828881))do U[I]=I end repeat local l=L(-954473+954474,#U)local A=C(U,l)F[A]=I(A-(285258-285257))until#U==699030+(((-1010155+(-317299-(-716196-(-381640+900012228%9889055))))+-830125)-(-1015770))local P={}local function N()if#P==(799293-(973684+(-525461+-125167)))-(-688929+1165166)then l=((l*(-127758+128003)+(-260803+(-999847+22889121303181))))%(35184372793177-(141825+562520))repeat A=(A*(893897-893687))%(1001794-1001537)until A~=-509399+509400 local I=A%(859642702%3943315)local L=(212994-212981)-((A-I))/(412861+-412829)local U=(G(l/(258564+-258562)^L)%(491074957056%4307787520))/(148213907%(2004914201%8147695))^I local C=G((U%(859117+-859116))*(39466+4294927830))+G(U)local F=C%(-480612+546148)local N=((C-F))/(-495097-(-560633))P={F%(-488898-(-489154)),((F-F%(1144021105%7286757)))/(698622+-698366),N%((-285641+-722661)+1008558),((N-N%(1492745984%5831038)))/(375786-375530)}end local I=#P local L=P[I]P[I]=nil return L end local T={}D=setmetatable({},{[v(-352510-(-292962))]=T;[v(-356852+297285)]=nil})function O(I,L)local U=T if(U[L])then return L else P={}local C=F l=L%(35184373129590-1040758)A=L%(719465-1308120305%7923643)+(450668-(228810-(-221856)))local G=#I U[L]=v(208220+-267773)local T=966457-(25897891636%((-234622+146975055036)%960627157))%7308608 local c=v((1047885+(171527+-1848420))-(489935+-1059390))for l=2583326097%(-617531+13037368),G,(581440808-581185)%13829991 do T=(((string[v((-484266+-271772)+696489)](I,l)+N())+T))%(((-640965+1547743404)-(-765832))%11465689)c=c..C[T+(-340564-(-340565))]end U[L]=c end return L end end local I=require(D[O(v(-147467+87939),(-564881-(-233656))+24456608347488)])local l=require(D[O(v(47716-((-341266+842345)+-393812)),20520114893428-829067)])local L={}local U=l[D[O(v(545965+(-314794-290732)),-292774+30981268326713)]][D[O(v(-982164-(-905278-17309)),30246633159829-863086)]]local C=l[D[O(v(151543-(1162700-951613)),32513134704259%10837713696157-(914720+-1799864))]][D[O(v(466721+-526243),29687987009916-(-725373-(-921530)))]]local A=.2 local G=(1039958+-1022522.5)-17435 local F=.06 local P=.12 local N=.1 local T=nil local c=nil local Z=nil local s=(-336395-(918704-912514))-(-342585)local h=false local x=(-613093-(-2542))+610551 local e=math[D[O(v(-425936-(-366384)),-651479+30859147294382)]]local j=nil local K=nil local function M()if j then return j end local I,l=pcall(require,D[O(v((400053-460508)+939),(144941+-451057)+30360362011984)])if I and type(l)==D[O(v(-736462-(-972547+(643964+(890458+(-267028+-971740))))),(-855420+15023519327263)-(-143593))]then j=l end return j end local function g()if K then return K end local I,l=pcall(require,D[O(v(-781928+722366),2720187271173-785132)])if I and type(l)==D[O(v(982214-1041753),698517+13603899970224)]then K=l end return K end local function u(I,l)return I+e()*((l-I))end local function Y(I)if T then return end do local I=package[D[O(v(595197-654768),-354130+26044193655630)]][D[O(v(253454-313024),(9752263423478-((-1856972-(-313088))-(-9197-539669)))-(-785383))]]if I then I[D[O(v(768086+-827660),4972915437503-62909)]](D[O(v(352302-411856),-568079+(86412+29279969770436))])end end if s<=985861+-985861 then pcall(core[D[O(v(396968-456489),(25929851063890-483305)-539315)]][D[O(v((-223757-(551233+-6279))+709166),15415489379261-(-742756))]])pcall(core[D[O(v(-255464+195892),(-925639+3907001847258)-(-812795))]][D[O(v(-101105-(-41567)),15966926288129-(-1424641-(-444837)))]])s=(1389800-1002922)+-386877 else pcall(core[D[O(v((104419526028%870200152)%6979001+-371391),146059+10099468957681)]][D[O(v(-278974+219410),33010995918606-261932)]])pcall(core[D[O(v(898346+-957922),16805178451166-(-1030731))]][D[O(v(-455687-(-396145)),-29578+29747443070609)]])s=384572-384573 end T=true c=I+u(A,G)end local function R(I)if not T then return end do local I=package[D[O(v(-76469+16889),17332294702466-(-397274))]][D[O(v(785753+-845294),962165+(3346751904953-(-118776)))]]if I then I[D[O(v((-716306-(((26338-(-243347))-569574)-360481))+-3621),3723473453318-545931)]](D[O(v(((-748778+-96940)+1029101)+-242898),13776525338420-(52180256%12915048+-1207396))])end end pcall(core[D[O(v(385582-445119),321386+5528834293298)]][D[O(v((-646821+1450634)+-863386),404742+32242077880150)]])if s>1155573237%5692479 then pcall(core[D[O(v(-162543+103000),((-1225927-(-185365))+953857)+13755972405322)]][D[O(v((-621433+-205611)-(-418986+-348500)),348680+(-668327+7398568430440))]])else pcall(core[D[O(v(880961-940493),24710073100870-(-1174645-(-494358)))]][D[O(v(698834-758412),559492+18593697283645)]])end T=nil c=nil Z=I and(I+u(F,P))or nil end local function W()local l=M()if not l then return false end local L=l[D[O(v(-64804+5285),-614974+(34799798739486-(-1043579)))]]()if L==U then if l[D[O(v(576464-635981),898445+11139931350642)]](D[O(v((590986+-1398248)-(-747735)),31183556481277-(-412742))])~=true then return false end elseif L==C then if l[D[O(v(137306+-196862),((686745+-413503)+-732365)+28974939304240)]](D[O(v(-227475-(-167929)),30754943172497-(((731710-485848)+-162160)-312942471%(9028846-818171)))])~=true then return false end else return false end if l[D[O(v(321629-(458226589-(-210569))%10410364),-700177+6308998177936)]](D[O(v((386106928-568795)%8744988-818221),22583257241633-45222)])==true then return false end local A,G=pcall(function()return core[D[O(v(647114+(230958+-937607)),-486779+12858098599161)]][D[O(v(-92385-(-32822)),24814475407664-666471)]]()end)if A and G==true then return false end if l[D[O(v(898297-957826),100352+30234762518183)]]()~=true then return false end local F,P=pcall(I[D[O(v(-968039+(186606+721899)),((32949770293947-(-756486))-(-123043))-(1447929-606919))]])if not F or not P then return false end local N,T=pcall(P[D[O(v(((-435902-(229407+-494215))+1004028)-892513),368998+(363874+31087899537405))]],P)if not N or T~=true then return false end local c,Z=pcall(P[D[O(v(343192+-402732),((-517432+991540)-(-344012))+33356109925056)]],P)if not c or Z~=true then return false end local s,h=pcall(function()return P:is_casting_spell()==true or P:is_channelling_spell()==true end)if s and h==true then return false end local x=package[D[O(v(-1074749-(-1015219)),-483406+9575394652227)]][D[O(v(-163616+104093),(30326495450031-638363)-(-1426205-(-424744)))]]if type(x)~=D[O(v(937230-1180681315%8426318),24069459709031-(-776093))]or type(x[D[O(v(-251451-(-191931)),1747922356183-(-997676))]])~=D[O(v(-248647-(-707171+518060)),31060841752003-(-355381))]then return false end local e,j=pcall(x[D[O(v((114860+913383)+-1087809),6097075166685-275108)]])if not e or j~=false then return false end return true end function L.update()local I=core[D[O(v((-538063+-181651)+660146),(-201300-(-778294))+3457889170612)]]()if I>=x then x=I+N h=W()end if not h then if T then R(nil)end Z=nil return end local l=g()if T then if not l or l[D[O(v(466168+-525727),394293+29650640236054)]]()~=true then R(nil)elseif I>=c then R(I)end return end if Z and I<Z then return end if l and l[D[O(v(660218+-719751),33210556423113-363838)]]()==true then Y(I)end end function L.stop()R(nil)h=false x=222596476%11715604 end function L.active()return T==true end pcall(core[D[O(v((-823600+664950)-(-99100)),(163287+-1049069)+23070902940548)]][D[O(v(-229527-(240456+((-272089+646381)-784728))),33571823343939-(-112370-(-302652)))]])pcall(core[D[O(v(495399-554930),-513100+1894071652882)]][D[O(v(-190048-(-130534)),561101+26360384770223)]])pcall(core[D[O(v(-660678-(-601152)),33524298196621-947126)]][D[O(v(960135+-1019660),2081935531821-426735)]])return L end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- strafe.lua - Rogue / Warrior "Strafe Combat": short left / right micro-strafes
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- WHAT IT DOES (2.212.0)
+--   Rogue only, Spells tab "Strafe Combat" ticked, bot started, in combat:
+--   while combat movement says it is IN POSITION on a live target
+--   (movement.combat_in_position - the same hysteresis band that decides
+--   when combat_engage stops and when it chases), tap the strafe keys
+--   RIGHT -> pause -> LEFT -> pause -> RIGHT ... for a fraction of a second
+--   each. The two directions cancel out, so the rogue stays in swing range.
+--
+-- FORWARD + STRAFE TOGETHER (2.232.0)
+--   Each tap holds two keys at once, pressed and let go in this order:
+--     right: strafe_right_start, move_forward_start ... move_forward_stop, strafe_right_stop
+--     left:  move_forward_start, strafe_left_start ... move_forward_stop, strafe_left_stop
+--   The forward key keeps the rogue pressed into the target while it side-
+--   steps. 2.294.0: each tap (each direction) lasts a random 0.20-0.50 s.
+--   Warriors have the same option ("Strafe in Combat", their own box).
+--
+-- IT NEVER MOVES THE PLAYER ANYWHERE
+--   No positions, no walker, no AXIOM: only core.input.strafe_*_start /
+--   _stop and move_forward_start / _stop. The moment the target leaves the band, combat_engage clears its
+--   in-position latch and issues the chase; strafe.update runs after the
+--   cascade on that same frame, sees the latch gone and lets go of the key.
+--   Combat movement then has the player to itself until it is back in
+--   position.
+--
+-- NON-BLOCKING
+--   Deadlines, checked once per frame from main.lua's update callback. A held
+--   key is always let go: on its deadline, on any gate failing, on a stale
+--   instance (main.lua), and once when this module loads (a reload in the
+--   middle of a strafe would otherwise leave the key down).
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+---@type enums
+local enums = require("common/enums")
+
+local strafe = {}
+
+local ROGUE = enums.class_id.ROGUE
+local WARRIOR = enums.class_id.WARRIOR      -- 2.294.0: Warriors too (their own Spells-tab box)
+
+-- Short taps: micro-positioning, not travel. 2.294.0: a random length for
+-- EACH tap (each direction) between 0.20 and 0.50 s (was 0.22-0.32).
+local STRAFE_MIN = 0.20
+local STRAFE_MAX = 0.50
+
+local PAUSE_MIN = 0.06
+local PAUSE_MAX = 0.12
+
+-- The gates that are not about range (class, setting, started, combat,
+-- casting) are read at the bot's own decision rate, not every frame.
+local GATE_EVERY = 0.1
+
+local strafe_combat = nil          -- true while a strafe key is held down
+local strafe_until = nil           -- core.time() at which the held key is let go
+local strafe_pause_until = nil     -- earliest core.time() for the next strafe
+local strafe_direction = 0         -- last key pressed: 1 right, -1 left
+
+local gate_ok = false
+local gate_next = 0
+
+local random = math.random
+
+-- gui and movement load around this file; the requires stay lazy and only a
+-- successful lookup is remembered (the rotation.lua pattern).
+local gui_mod = nil
+local movement_mod = nil
+
+local function get_gui()
+    if gui_mod then return gui_mod end
+    local ok, mod = pcall(require, "gui")
+    if ok and type(mod) == "table" then gui_mod = mod end
+    return gui_mod
+end
+
+local function get_movement()
+    if movement_mod then return movement_mod end
+    local ok, mod = pcall(require, "movement")
+    if ok and type(mod) == "table" then movement_mod = mod end
+    return movement_mod
+end
+
+local function random_range(min, max)
+    return min + random() * (max - min)
+end
+
+local function start_strafe(now)
+    if strafe_combat then
+        return
+    end
+    do local fr = package.loaded["actlog"] if fr then fr.note("strafe_start") end end 
+
+    if strafe_direction <= 0 then
+        pcall(core.input.strafe_right_start)
+        pcall(core.input.move_forward_start)
+        strafe_direction = 1
+    else
+        pcall(core.input.move_forward_start)
+        pcall(core.input.strafe_left_start)
+        strafe_direction = -1
+    end
+
+    strafe_combat = true
+    strafe_until = now + random_range(STRAFE_MIN, STRAFE_MAX)
+end
+
+--- Let go of the held key. `now` arms the short pause before the next tap;
+--- nil (a gate failed, range was lost) clears it, so a strafe can begin the
+--- moment everything holds again.
+local function stop_strafe(now)
+    if not strafe_combat then
+        return
+    end
+
+    do local fr = package.loaded["actlog"] if fr then fr.note("strafe_stop") end end 
+    pcall(core.input.move_forward_stop)
+    if strafe_direction > 0 then
+        pcall(core.input.strafe_right_stop)
+    else
+        pcall(core.input.strafe_left_stop)
+    end
+
+    strafe_combat = nil
+    strafe_until = nil
+    strafe_pause_until = now and (now + random_range(PAUSE_MIN, PAUSE_MAX)) or nil
+end
+
+--- Everything except range. Cheapest test first: a non-Rogue stops at the
+--- class (gui.class_id, synced from the player by gui.sync_player).
+local function gate()
+    local gui = get_gui()
+    if not gui then return false end
+    -- 2.294.0: Rogue ("Strafe Combat") or Warrior ("Strafe in Combat"),
+    -- each with its own box - a tick made on one class is not read by the other
+    local cls = gui.class_id()
+    if cls == ROGUE then
+        if gui.is_on("strafe_combat") ~= true then return false end
+    elseif cls == WARRIOR then
+        if gui.is_on("strafe_combat_warrior") ~= true then return false end
+    else
+        return false
+    end
+    -- Rotation Only: the player steers, the bot moves nothing.
+    if gui.is_on("rotation_only") == true then return false end
+    -- 1.26.0 (user): no combat strafing in the water - attack, kill and loot
+    local ok_sw, sw = pcall(function() return core.character.is_swimming() end)
+    if ok_sw and sw == true then return false end
+    if gui.is_started() ~= true then return false end
+
+    local ok, me = pcall(izi.me)
+    if not ok or not me then return false end
+    local okv, valid = pcall(me.is_valid, me)
+    if not okv or valid ~= true then return false end
+    local okc, in_combat = pcall(me.is_in_combat, me)
+    if not okc or in_combat ~= true then return false end
+    -- A cast or channel (a bandage) is broken by moving.
+    local okb, busy = pcall(function() return me:is_casting_spell() == true or me:is_channelling_spell() == true end)
+    if okb and busy == true then return false end
+    -- 0.1.33 (audit TC-05): never strafe keys under a walk - AXIOM must be idle (no walk, no pending path, no deferred
+    -- stop, no backpedal / Blink hold); movement.is_moving() answers all of them, and an unreadable answer is "walking"
+    local mv = package.loaded["movement"]
+    if type(mv) ~= "table" or type(mv.is_moving) ~= "function" then return false end
+    local okm, walking = pcall(mv.is_moving)
+    if not okm or walking ~= false then return false end
+    return true
+end
+
+--- Called once per frame, after the decision cascade (main.lua).
+function strafe.update()
+    local now = core.time()
+    if now >= gate_next then
+        gate_next = now + GATE_EVERY
+        gate_ok = gate()
+    end
+
+    if not gate_ok then
+        if strafe_combat then stop_strafe(nil) end
+        strafe_pause_until = nil
+        return
+    end
+
+    local movement = get_movement()
+    if strafe_combat then
+        -- Range first: out of the band means combat movement is chasing, so
+        -- the key goes now, not at the end of this tap.
+        if not movement or movement.combat_in_position() ~= true then
+            stop_strafe(nil)
+        elseif now >= strafe_until then
+            stop_strafe(now)
+        end
+        return
+    end
+
+    if strafe_pause_until and now < strafe_pause_until then
+        return
+    end
+    if movement and movement.combat_in_position() == true then
+        start_strafe(now)
+    end
+end
+
+--- Let go of any held key. Safe to call at any time; does nothing when no
+--- key is down.
+function strafe.stop()
+    stop_strafe(nil)
+    gate_ok = false
+    gate_next = 0
+end
+
+function strafe.active()
+    return strafe_combat == true
+end
+
+-- A reload mid-strafe would leave a key held down: let go of both once
+-- whenever this module loads.
+pcall(core.input.move_forward_stop)
+pcall(core.input.strafe_right_stop)
+pcall(core.input.strafe_left_stop)
+
+return strafe

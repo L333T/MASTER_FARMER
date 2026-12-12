@@ -1,1 +1,152 @@
-return(function(...)local t={"%\\0kV1k(P";"?59alpklX","?Jl2wk6lt";"?HdPO3CVtAWBtlkc=";"%dL#s(Nd1?MRXi","?lOJGccFw9B==";"?I2jaEtsg6w/MmRi=";"%o84usuL","%4R\'J/o;B<";"?ATk+nAPK";"?cAU5bVj9qneJhMi=";"?ntozYcpu","%`@Mu$ep-";"?L/OubcT1qkAk","%8EHap_&","%jG.c=#RO4B";"?vh2hoNHw22p=","%L-^Cj","%tTR+n","%\"%HB6^_","%giWT_l@*XLRt%n";"%!e`2co.s:Z","?2lst/JuRvSF=","?/Ajjtr/H3AbxF8mqRn7Ds8p=";"?encm45JpmfjhNqE=";"?ndfTRm2IF7/kNi==";"?bSy6nRWQ";"%Tg!\\VN4V","%g!aZM89,";"?NcbIXXa2","%(COI(mYYDM=\\I0p","%dT%&d#bQZj=0mD","?p0CzqEDlvri=","?RdHoLoyAaBTu","%=\\^\"sr>*Rd","%q4CT%jKeEOI(=&fp)9[f","?DDd5lZp7","?y+Nv8fE=","?/N1CAR3i/bw5ctfGbW0=";"?LOQt/zy=";"%aRK&3","?4dp+K3c=","%,TUh4\'0","%\"N7WnB1";"?";"?2HhWtJjg4vNX8mOB24F=","?TqliEBDUP7+3";"?pZDm1z==";"?XDM3z40JFz==","?zSoSro0WR4Z8","%I*RH";"%.EWFdkQNM(";"%5%Xs*fr2UH2E1","%l/(]baQL";"%J:?4\"GFR-";"%G&\"tBu:OnL!a2Btq<j>r","?Px9S8OukP4uI","?aCfg7RcTpiA6";"%DGVAj\"mMq5FOM33","%2J6_!)[.";"%G3`CUlX","?moZ5XraY/Ji=","?vUpc1zJfF4Mizi==","%F4Ma\"+m";"?03tKPADQ";"?+eu6dg1Fwy==","%2Zj!%tK#+0T+T\"","?S6jBZBc=";"%7TTm*h4T97";"?BeyAfdibFJQ6";"?UiHkGhR=";"?xWTe7+lbwR3Q";"?XVFNIp4A2qw=";"?ZgtgIhw+n9WL";"?C72PfG1D";"?HTUJrmVf","?+8KulKtfpZXOuSRK";"?ua5+","%&pA42Q.aTfn9VYp=3","%XfkO";"?FXHbeSB3XTc1";"%J:?eR$CDHVtqQj","?eQxZSMX8oLI3UzA1ZI24LrBGMf0=";"%pE5!+n]o.";"%=ube,/T$","?YOeJ","%ncRI\'Y>N\'[3`","?wjfpxjbX";"%Dc\'V%";"?86/miFE=";"%DP#QAB7Ksr";"?weXTZtKQzVMIxB=="}for M,r in ipairs({{3453269776%(119572385%26219405);865883045%5063643};{(105321134981%1316628995)%8435125;1483464077%16668135};{(-330414-669722)+1000199,-428107+428199}})do while r[-962839-(-1662354-(-699514))]<r[-782380+782382]do t[r[146221759%2397078]],t[r[685729-685727]],r[521452-521451],r[562343+-562341]=t[r[(363544+(-81347+-202513))+-79682]],t[r[-1046259-(-1046260)]],r[-2521+2522]+(1510088396%6160141-853850),r[(-750528-(886927793%4326193+-528332))+280426]-((-768223+1459151)-690927)end end local function e(M)return t[M+(841513+(-662754+-159083))]end do local M=t local r=math.floor local O=string.char local C=table.insert local J=type local H=string.sub local V=table.concat local e={W=276073388%2580125,v=((1794369161%16614174-(1867485-1020945))+915629638)%(504400+10258205),J=1586342369%12017745;D=575581+-575544,y=(-374305+193173)-(-181180);["0"]=961938524%6588620,R=882182196%(2001129128%15934744),E=-198281+198293;["9"]=292735+-292689,P=158710179%745118,w=995384+(663259+-1658583),["2"]=(-478050+763956)-285885;u=360703+-360686,S=83902978%6991912;x=214911+((-749382+40476)+494003),C=1530050002%13784234;Y=1815797119%((491105323704%2395667169)%25060381);["8"]=(231077+859272118%((17258817-(-427220-(-305536)))-207859))+-871093,p=(-969554+407770765%1708982)-63471;e=1695284275%9913943;h=1822436108%10912791;r=-19415-(-19476);Q=2144303436%12840140;Z=621704724%5920997;g=679222-679168,q=(1163431936%12114481+176449997)%846372;m=778968+-778916,V=((332847+-646368)+(32919-231338))-(-511980),K=521400543%6517506;b=17377+-17371;G=-898716+898771;["6"]=187962519%1402705,c=-641070-(-641114);t=600695+-600672,o=(607126-784490589%8077346)+380959,["7"]=(283983+34660147)%160294,F=-348729-(-348749),k=-423370-(-423385),l=(846120+-1691695)+845610,L=-760706+760725;["1"]=58299181%2159228;s=93757-93706,H=147430601%1474306,i=-255686+(670068-414350),U=-737951-(-737954);d=-609464+(-221151+3479678273)%((171096263-((897396-750197)-(-380509)))%19503940-(857253+((-57067+-718622)-1006074))),f=550326-550299;z=276671278%6587411,T=375350736%2302765,M=1115463372%15073829,["+"]=45600613%7600101;j=217656+-217603;I=1153750959%(12241008-703499);["/"]=420141647%11056359,A=33268+(-621001-(-587743));X=(309446124-646109)%(715190-(-604468));["5"]=2328225940%9202474;n=(-303325-458100)-(-761475);O=232049755%1296367,a=-193912+193943;N=142705580%10977350,B=(9025+-170719)-(-161694);["4"]=(827616+(815218+-1154957))+-487863,["3"]=267414779%2285596}local B={["\'"]=-789962-(-789982);R=715445084%3193951,Y=(286701+-489339)+202715,["\\"]=-91546-(-91614);["]"]=(859499+-1466860)+607433,U=736340-736333;X=-737378+(1353852-616420);["!"]=393486107%11242459,["2"]=826699124%8985860;e=(187413-(-63538))+(711323+-962218),L=-915175-(-915177),[")"]=(-16950+(-863494+1166392))+-285878,[";"]=(523497+1315399922)%(14683781-(-981973));m=126776536%6672449,Q=(-404816-442698)+847583,["?"]=-8327-(-8367);p=1514541230%7929535;b=275377-275296;["<"]=(1164983890-(-1330601-(131970+-570968)))%7877537;W=1660004122%14954992,["4"]=767164-767120;["^"]=811153+(-1384750-(-573655));i=-418199+418225,["1"]=1189806813%6295274;["/"]=-939047-(-939111),K=((12439+(-1089654-(-140258)))+172533)+764476,[":"]=(663544+-1029633)-(394124-760268),I=135439+-135377;q=631104+-631051,E=1715037385%10029458;G=328743-(819515+-490804),f=440417734%4441312-727808,["["]=-526926+526949;h=185358319%1716280,["\""]=1538051671%8450833;_=-910940-(-910954),j=1513638101%14146150;["%"]=19367102%6455684;M=1043264-1043223,u=-313204-(-313275);["9"]=436866-436817;Z=-1039041-(-1039056),d=1031093+(-1241787-(-210760));k=576300260%4058452;[","]=(283854+822608811)%8837548-(385028+615664);o=-416631+(82308-(-334335)),A=434427379%(82797148%5549017),P=-253595+253606,C=2394600814%16745460;[">"]=-523725-(-523807);s=(-1010541+468936)-(-91877-449776);O=(502731+(923197+-1335148))+-90764,["&"]=921194-921155,["7"]=-407920-(-407963),["8"]=229563-(163113+66377);["0"]=1580209160%(996764+6711573),["+"]=-290578+290603,l=317636-(-835966+1153566);J=684617+-684587;["6"]=3641246869%14682447,H=(9411722542%105887546)%851077,["="]=1764010936%15610716;S=616680557%4933444,["3"]=1642299165%16260387;r=-742367-(-742388),c=-614667+614673;F=-334029+334051,["@"]=555268+(-1247290-(-692081)),g=-549014+549075;V=-42684-(-42685);["*"]=213329612%1748603,["-"]=((9703578355108%(43908662591-(3454609346-178395)%15014915))%330118707)%4227012;a=-1026977+1027012;D=1762973313%7345722;["5"]=((-428317+(181486+159458315436)%2847529784)-(-58353))%13478620,["."]=1977789679%9418046,T=144682082%2836902,["`"]=893641992%6981578;["#"]=1082124217%5056655,B=19977183%2219687;t=(-401745-76313)-(-478089),N=124837+-124834,["$"]=-363713-(-363750),["("]=386698+((931670+-1551864)+1336760793%6583878),n=207726+-207652}local l=string.len for t=898263-898262,#M,(298626-1078434019%15397277)-(-326004)do local u=M[t]if J(u)=="string"then local J=H(u,1379624005%(155208+13780388),-688647+688648)if J=="?"then u=H(u,665405+-665403)local J=l(u)local B={}local W=2887389541%(11221923-(-235972))local R=-724318-(-724318)local o=974551420%12823045 while W<=J do local M=H(u,W,W)local V=e[M]if V then R=R+V*((-662854-(-662918))^((116194278%1683975-o)))o=o+(-964735-(-964736))if o==788642+-788638 then o=(-911243+1114189)+-202946 local M=r(R/((-351072+-566190)-(-982798)))local J=r((R%(-467045-(602353+-1134934)))/(3255876376%13854792))local H=R%(787528158%16071998)C(B,O(M,J,H))R=-414242+1545145494%9419093 end elseif M=="="then C(B,O(r(R/(-297447-(-362983)))))if W>=J or H(u,W+(-1032400+(-374600+1407001)),W+(-596234-(-596235)))~="="then C(B,O(r((R%(537722+(-270810-201376)))/(-1730-(-1986)))))end break end W=W+(1009898-1009897)end M[t]=V(B)elseif J=="%"then u=H(u,-957430-(-957432))local J=l(u)local e={}local W=-605846-(-328039-277808)while W<=J do local M=(J-W)+(-266100+266101)local V=M>=1017296-1017291 and-332314-(-1020959+688640)or M local t=(-993171-(-641264+99593))+451500 local l=V>(729739812-526817)%4766098 for M=317593-92477271%7089206,1439977808%14845132,1130545986%13300541 do local r if M<V then local O=H(u,W+M,W+M)r=B[O]if not r then l=false break end else r=1433023084%((2609641198-(-209997))%17207861)end t=t*(505962-(-297472+803349))+r end if l then local M=r(t/(4439052484%27813052))%(100506+(771017+(-899154+27887)))local J=r(t/(508598313%2917321+-918923))%(898302+(-719899+-178147))local H=r(t/(456311506%9708750))%(1047555556%5135075)local B=t%(-866226-(-866482))if V==(-561724-(-481752-(-157776)))-(-237753)then C(e,O(M,J,H,B))elseif V==-324385+324389 then C(e,O(M,J,H))elseif V==148379523%1545620 then C(e,O(M,J))elseif V==-75254+75256 then C(e,O(M))end end W=W+V end M[t]=V(e)end end end end local V,H do local M={}local r=table[e(-389467+1365072812%((440084-452311)+6573299))]local O=math[e(-867909+848257)]local C=math[e(538205+-557850)]local J=((-873049-(-996291))-(-165563))+-288805 local t={}local B=string[e(-241846-(-222251))]local l=531255095%(2678659441%21012880)for r=1171006420%9677739,2100685768%8436488,(1007927+-1108721)+(780592+-679797)do M[r]=r end repeat local C=O(1011075+-1011074,#M)local J=r(M,C)t[J]=B(J-617323267%2982238)until#M==(225571+166096)-391667 local u={}local function W()if#u==(-795759+388143)-(-461839+(516914-462691))then J=((J*(221645907%1245201)+(391283+(28936409262708-(-319140)))))%(35184372294479-205647)repeat l=(l*(648302-648197))%(-1006079-(-1006336))until l~=-104772-(-104773)local M=l%(196508-196476)local r=2937446770%13536621-((l-M))/(-395850-(-395882))local O=(C(J/(243269960%1307903)^r)%(624562+4294342734))/(757107-757105)^M local H=C((O%(-278044+278045))*(842298304636%4297453012))+C(O)local V=H%(2344431104%((9232676-44878)-30120))local t=((H-V))/(1997533404%(8826149-(-507813)))u={V%(198747931%4416615);((V-V%((544033-(-226038))+-769815)))/(825665-825409),t%(-503309-(-503565)),((t-t%(688418-688162)))/(14065894%13744805-320833)}end local M=#u local r=u[M]u[M]=nil return r end local R={}V=setmetatable({},{[e(58138-77789)]=R;[e(-654486-(-634862))]=nil})function H(M,r)local O=R if(O[r])then return r else u={}local C=t J=r%((35184372501572-(-524800))-937540)l=r%(-199665+199920)+170376117%4867889 local H=#M O[r]=e(127349+-147010)local V=(754752-(-8902+(-1074326-(-960736))))-877064 local B=e((694405+-587710)-126356)for r=-830965-(-830966),H,-603738+603739 do V=(((string[e(134879-154537)](M,r)+W())+V))%(-37664-(-37920))B=B..C[V+(-602714-(-38491+-564224))]end O[r]=B end return r end end local M={}M[V[H(e(905566-788763565%8381259),931227+30206184897227)]]={((-423385-113201)-(317174-390620))-(-475634);1042377-(358333+683922),16524177%317756;296193+(399944-690006);-406153-(267855-(998503+-314265))}M[V[H(e(84671999%652829-476645),2855658221480%356957591202)]]=(148367548285%(110436766761%1127022798))%11365722 M[V[H(e(614220+-633874),291831+11311740380415)]]=V[H(e(23923-43593),-644837+(627009+30971541921558))]M[V[H(e(-491608+(-731093+1203107)),-196746+22338493601934)]]=(596067-(-305839))-901876 M[V[H(e(-264260+244617),1789185855207-966479)]]=2158455427%(7778769-(-719087))M[V[H(e(-801571+781900),273499+20016190112198)]]=78959-78951 local function r(M,...)if type(M)~=V[H(e(-924367-(-904769)),-496243+9920964475572)]then return nil end local r,O=pcall(M,...)if r then return O end return nil end local function O(M,r,...)if not M then return nil end local O=M[r]if type(O)~=V[H(e(-620724+601133),330758+(20603642395777-(-1037538)))]then return nil end local C,J=pcall(O,M,...)if C then return J end return nil end function M.fof(O)local C,J=pcall(require,V[H(e(405956+(-863697-(-1185850-((-1010465-(-882160))-619403)))),3392923268664-305037)])local t=((C and(type(J)==V[H(e(-543876-(-524210)),41070164%5776160+27131364255363)]and type(J[V[H(e(((-228108-668807)+495752)-(-381507)),(7261093142044-(-503683))-486065)]])==V[H(e(-179212-(-159620)),204930+(-14088+7315050241071))])))and J[V[H(e(-199052-(-179452)),786169+25441123770281)]](O)or nil if type(t)~=V[H(e(742599+-762215),756431+4320432325113)]then return-6060-(-6060),nil end for O=-12199+12200,#t,434553883%(((-496397-(876345-341374))+559358)+10818531)do local C=t[O]if type(C)==V[H(e(-814776-(-1053337-(-258196))),299763+19919966880726)]and((C[V[H(e(746854+-766494),374807+17825452964389)]]==M[V[H(e(-739782+720113),22684679254287-(-235972))]]or C[V[H(e((75304-(-216619))-(860157-(-150987+294228485%2158301))),497225+12113147430831)]]==M[V[H(e(((-424562-(-91467))+1012061)+-698581),(6694636%(-128432+1289286)+-1711897)+10448012164265)]]))then local M=tonumber(C[V[H(e(288648+-308312),-826601+25676004934293)]])or 1274035262%10796909 if M<865673+(((-164789-749587)-((-581124+383397)-458030))-607053)then M=955708+-955707 end local O=nil local J=r(function()return core[V[H(e(612732+-632381),(-635294+11789044060926)-247849)]]()end)if type(C[V[H(e((313005+-403781)+71187),-834876+32853927918917)]])==V[H(e(914383+-934001),192375+(-899500+34827194894278))]and(C[V[H(e(-611089-(-591450)),217443+(-258740+32976850420319))]]>331173+-331173 and type(J)==V[H(e(-910573+862070075%(-896109+7897565)),34798834182698-(-920773))])then O=((C[V[H(e((-414130-112408)-(-1209364-(-702433))),20978328142609-(-336150))]]-J))/((761690-(-713309-(-473469)))+(652615+-1653145))if O<-1009321-(-1009321)then O=733810-733810 end end return M,O end end return 54164+-54164,nil end function M.busy(M)return O(M,V[H(e(((557837+982291)-885407)-674371),8.5499474306066e+14%9606682679192)])==true or O(M,V[H(e(870818-890441),15387981922341-547664)])==true end function M.target_ok(r,C,J)if not C or not J then return false end if O(J,V[H(e(-516071-(104796+-601270)),31229713085578-(-793279))])~=true then return false end if O(J,V[H(e((-685508-(486455+-808590))+343768),19464135706233-(-892491+681381))])==true then return false end if O(C,V[H(e(-154584+134996),-871044+30767178964800)],J)~=true and O(J,V[H(e(-776341+((-958156+929417)+785453)),354885+29425497476748)],C)~=true then return false end return((tonumber(r[V[H(e((-472485-(66038-451848))+67058),(-853317+31006989573208)-2507949894%10996420)]]())or 1373098413%6327642))<=M[V[H(e(-235567+215905),52764346697887%(359536+1099257023926))]]end function M.in_use(M)return M[V[H(e(202651+(-503907-(-281588))),-1008024+4084239062329)]](V[H(e(369250-388869),21832503725505-600530)])and M[V[H(e((-1348139-(-401303))+927224),299689682979-(-678301))]](V[H(e(-75878+56230),24953851945945-(-657941))],true)end local function C(r)return r[V[H(e(425187+-444861),(-975657+675934)+21957439165628)]](M[V[H(e(-100595+80986),24007620511843-(-1040510))]])==true end local function J(M)return M[V[H(e(809635+-829273),20325852026163-(-713288))]](V[H(e(380182+-399818),-293619+(14262047214603-(-489382)))])and(M[V[H(e(-132521-(-112880)),15440532802001-(-426410))]](V[H(e((1329121-527460)-(399147-(-422146))),21319449296961-(-482068))],true)and(M[V[H(e(745804-765426),8.5135378701824e+14%31531622088953)]](V[H(e(-632786-(-613161)),894001+11943526571874)])==-34132+34132 and not M[V[H(e(-416685+397100),33393744008550-470034)]]()))end function M.eligible(r)if not M[V[H(e(573203-592833),3374488612774-850405)]](r)then return nil end local O,J=r[V[H(e(5311-(-400768+425663)),35736+15446742693900)]](),r[V[H(e(-445876+(((178596-(-269715))-876534)+2175817729)%16353107),((203676-(-466382))+-661015)+26332064391862)]]()if M[V[H(e(165622-399284792%11402843),1044316+5580078998419)]](O)then return nil end if not M[V[H(e((16000846671%262387869)%(764965+13515418)-547296),12885297888141-(-1376667-(-793017)))]](r,O,J)then return nil end if r[V[H(e((-613469-(-271956))+321905),105556+19419503116654)]](V[H(e(-755374-(-735740)),-108745+17703081511796)])>1210548993%(475806+(-869901+8410274))+-105964 then return nil end if C(r)then return V[H(e(-431022-(-411418)),35094625339471-994307)]end local t,B=M[V[H(e(-802631-(-783003)),-165898+(-899014+(1742316509%9363243+((27096077333539-1042185)-(-184060-(90402+-627251))))))]](O)if t>1740797016%(8250743-409315)then return V[H(e(-896521-(-876895)),23475717130656-((365541+166245)+-465150))],t,B end return nil end function M.should_cast(r)local O,C,t=M[V[H(e(-1043679+1024046),687788+((205356+-1225713)+34840966129587))]](r)if not O then return false end if O==V[H(e((-199592-603866)+783838),19256398290864-(164608-(872422-(45785-(-13855+181656)))))]and(C>=(-9492-2773)+12267 and(((t==nil or t>=M[V[H(e(-1048065+1028451),16271943319966-407664)]]))and J(r)))then return false end return true end function M.kiting_melee(O)local C=package[V[H(e(-689269+669658),247024+5225094656559)]][V[H(e(-394414-(-659126-(-284379))),25003018145552-780889)]]if type(C)==V[H(e(-396213-(-376550)),6116736862166-(-680570))]and(type(C[V[H(e(702015-721690),-365337+(3216883540569-(-887267+1565793)))]])==V[H(e(291796-2798478189%11659028),8837191130521-583664)]and r(C[V[H(e(982737-1002384),13632287043936-(-817248))]])==true)then return true end return O[V[H(e(-276488-(-256886)),-970514+(-342257+16865294012466))]]()and O[V[H(e(-800589-(-780993)),22815167996002-327066)]](M[V[H(e(63007+-82644),207595+17372296695130)]])>=3335948227%13728182 end function M.grouped(M)local O=package[V[H(e((587575-483011)-124185),-505087+2758465265018)]][V[H(e(964199-(558654+425191)),832105+24190186773212)]]if type(O)==V[H(e(949859-969465),605615+6578201746345)]and(type(O[V[H(e(238441-258034),((631526+-570902)+-333863)+(((-631578+375772)+478137)+4292914843453))]])==V[H(e((-539732+58957)-(-461131)),32805291795687-495390)]and r(O[V[H(e(-370130+350527),33917385099059-(-842883))]])==true)then return true end local C=r(function()return core[V[H(e(852301-1877818911%16610150),4011277969391-472052)]][V[H(e(979580-999170),24841394702165-(-669126))]]()end)return type(C)==V[H(e(-122385+102743),-648133+13293076868902)]and#C>(1945648867-(-930803-(-872550)))%11581590 end function M.nova_waits(r)if not M[V[H(e(993590+-1013247),20268851331300-90974)]](r)or M[V[H(e(552798-572427),-400140+32925008898241)]](r)then return false end local O=M[V[H(e(((-192564-376790)+(-603561+1169673135%(10180930-354189)))-(-862304)),274321+9225881463243)]](r[V[H(e((-615997+(930255+16920))-350791),21123636570182-(-350776))]]())if O<-437445-(-617827+((-381379+86720)-(-475040)))then return false end return M[V[H(e((371681-(-565185))-956476),33986421772419-(125458-(-470030)))]](r)end return M end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- ice_lance.lua - when the Frost Mage casts Ice Lance (0.1.49)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- 0.1.49 (user 2026-12-08, Frost Mage Ice Lance rules). data/class_spells.lua's "Ice Lance" (role proc) and
+-- "Frost Nova" (role control) entries ask this module; smart.lua's rotation casts through its own helpers (the
+-- spellbook's highest learned rank, spellcheck / izi castability, the queue). IL.should_cast(c) is true only when
+-- the rotation should cast Ice Lance NOW:
+--   1. Frost Mage, "Ice Lance" ticked in the Spells tab, a rank known (the spellbook always casts the highest one).
+--      Forever's Ice Lance rank 1 (1312002) is a Frost talent and ranks 2-6 need it, so knowing Ice Lance is the
+--      Frost check: unit:get_specialization_id's Mage index is not in the selected stubs (docs/API_REQUESTS.md).
+--   2. A living hostile target within 30 yd; the learned rank's cooldown read from the client
+--      (core.spell_book.get_spell_cooldown through smart's c.cd_left: a cooldown another spell started counts).
+--   3. Shatter: the target carries a freeze (Frostbite 12494, Frost Nova 122 / 865 / 6131 / 10230), or the player
+--      has Fingers of Frost (400669; also matched by name - Wowhead Forever lists 400669 and 400670 under that name).
+--   4. Never while a cast or channel is in progress (Frostbolt is let finish): false now, and the next rotation tick
+--      after the cast ends re-reads target, range, cooldown and auras - eligible then, it is cast at once.
+--   5. Fingers of Frost alone (target not frozen) with 2+ stacks and 3+ s left: Ice Lance stays eligible but a
+--      castable Frostbolt goes first (both spells use the charges); 1 stack or under 3 s left: Ice Lance first.
+--   6. Group or dungeon: with Fingers of Frost up and Ice Lance castable now, Frost Nova waits (IL.nova_waits) -
+--      unless the mage is kiting a melee enemy (walking back / Blink, or moving with an enemy within 8 yd).
+-- All ids checked 2026-12-08 against nether.wowhead.com/forever tooltips (Forever 1.60.1).
+-- ============================================================================
+
+local IL = {}
+
+IL.FREEZE_IDS = { 12494, 122, 865, 6131, 10230 }
+IL.FOF_ID = 400669
+IL.FOF_NAME = "Fingers of Frost"
+IL.RANGE = 30
+IL.EXPIRING_S = 3
+IL.MELEE_YD = 8
+
+local function safe(fn, ...)
+    if type(fn) ~= "function" then return nil end
+    local ok, v = pcall(fn, ...)
+    if ok then return v end
+    return nil
+end
+
+local function call(u, name, ...)
+    if not u then return nil end
+    local f = u[name]
+    if type(f) ~= "function" then return nil end
+    local ok, v = pcall(f, u, ...)
+    if ok then return v end
+    return nil
+end
+
+--- Fingers of Frost on the player: stacks (0 when absent) and seconds left (nil when the client gives no expiry).
+--- game_object:get_buffs() -> buff { buff_name, buff_id, count, expire_time } with expire_time in core.game_time()
+--- milliseconds (live stub core.lua: "the core.game_time() milliseconds that game_object:get_buffs() uses").
+function IL.fof(player)
+    -- 0.1.61 (R9): aura rows through auras.buff_rows / debuff_rows (the IZI buff_manager cache)
+    local oka, AU = pcall(require, "auras")
+    local list = (oka and type(AU) == "table" and type(AU.buff_rows) == "function") and AU.buff_rows(player) or nil
+    if type(list) ~= "table" then return 0, nil end
+    for i = 1, #list do
+        local b = list[i]
+        if type(b) == "table" and (b.buff_id == IL.FOF_ID or b.buff_name == IL.FOF_NAME) then
+            local n = tonumber(b.count) or 0
+            if n < 1 then n = 1 end
+            local left = nil
+            local now_ms = safe(function() return core.game_time() end)
+            if type(b.expire_time) == "number" and b.expire_time > 0 and type(now_ms) == "number" then
+                left = (b.expire_time - now_ms) / 1000
+                if left < 0 then left = 0 end
+            end
+            return n, left
+        end
+    end
+    return 0, nil
+end
+
+--- A cast or channel in progress on the player.
+function IL.busy(player)
+    return call(player, "is_casting_spell") == true or call(player, "is_channelling_spell") == true
+end
+
+--- The target is alive, hostile to the player and within 30 yd.
+function IL.target_ok(c, player, target)
+    if not player or not target then return false end
+    if call(target, "is_valid") ~= true then return false end
+    if call(target, "is_dead") == true then return false end
+    if call(player, "can_attack", target) ~= true and call(target, "is_enemy_with", player) ~= true then return false end
+    return (tonumber(c.dist()) or 99) <= IL.RANGE
+end
+
+function IL.in_use(c)
+    return c.known("Ice Lance") and c.ticked("Ice Lance", true)
+end
+
+local function frozen(c)
+    return c.tdebuff_any(IL.FREEZE_IDS) == true
+end
+
+--- Frostbolt can be started now (ticked, known, off cooldown, standing still).
+local function frostbolt_now(c)
+    return c.known("Frostbolt") and c.ticked("Frostbolt", true) and c.cd_left("Frostbolt") == 0 and not c.moving()
+end
+
+--- Ice Lance may be cast (rules 1-4), and whether the shatter came from a freeze; nil when not eligible.
+function IL.eligible(c)
+    if not IL.in_use(c) then return nil end
+    local player, target = c.player(), c.target()
+    if IL.busy(player) then return nil end
+    if not IL.target_ok(c, player, target) then return nil end
+    if c.cd_left("Ice Lance") > 0 then return nil end
+    if frozen(c) then return "frozen" end
+    local stacks, left = IL.fof(player)
+    if stacks > 0 then return "fof", stacks, left end
+    return nil
+end
+
+--- The decision: true only when the rotation should cast Ice Lance now.
+function IL.should_cast(c)
+    local why, stacks, left = IL.eligible(c)
+    if not why then return false end
+    if why == "fof" and stacks >= 2 and (left == nil or left >= IL.EXPIRING_S) and frostbolt_now(c) then
+        return false          -- rule 5: plenty of charge left - Frostbolt first, Ice Lance after it lands
+    end
+    return true
+end
+
+--- The mage is walking away from a melee enemy (Frost Nova walk-back / Blink, or moving with one within 8 yd).
+function IL.kiting_melee(c)
+    local lk = package.loaded["movement/locks"]
+    if type(lk) == "table" and type(lk.backpedaling) == "function" and safe(lk.backpedaling) == true then return true end
+    return c.moving() and c.near(IL.MELEE_YD) >= 1
+end
+
+--- In a party (core.object_manager.get_party_members: the roster without the local player) or a dungeon
+--- (combat.in_instance: core.get_instance_type() is not the open world).
+function IL.grouped(c)
+    local cb = package.loaded["combat"]
+    if type(cb) == "table" and type(cb.in_instance) == "function" and safe(cb.in_instance) == true then return true end
+    local mates = safe(function() return core.object_manager.get_party_members() end)
+    return type(mates) == "table" and #mates > 0
+end
+
+--- Rule 6: Frost Nova waits while a Fingers of Frost charge can go into Ice Lance now (group / dungeon, not kiting).
+function IL.nova_waits(c)
+    if not IL.grouped(c) or IL.kiting_melee(c) then return false end
+    local stacks = IL.fof(c.player())
+    if stacks < 1 then return false end
+    return IL.should_cast(c)
+end
+
+return IL

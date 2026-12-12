@@ -1,1 +1,156 @@
-return(function(...)local H={"hiX/j8XMEF^Mg\"K6C=u8!","hkNm#g";"h4<c$=l[n,&WEr2udb`REVJBW/","hf`XC-Z\\F","h^._hmKf";"kNvDna+cdgv==";"kXigdlTSu","h#V%1(LFl";"k8Xr2UFe=";"hgUXTbMtO,3","h!+:gB;(u";"h8P\\f.,=a7hX-99?P)EWEI>VG","hF$-\"R%Z";"h\"1>Vlf]G","kW6nNyNaF","h(=TWNb/*","h6J8q\'";"k9Pz2J8==","kJjlCLv==","kR40hRr5D61==";"kd6WQ73H4hv==";"k2+ZXxqj=","hi!&Rl";"hPNGodn5","h#\'2#.Fq";"h#:-S>","ho!Yij","kTpMvop28/P8qk80=";"hq3e^2I_DO@U&i?";"kHl04lkrHocj=","h@Tb/LWf";"h/Rca9","kHvW73Sv=";"h&$#I:","h]25+Q","kihJMeC7EE56rvg3Jbrs=";"kyiK4crzX","hVm0(.ZN!","h/\"0.#";"k2HZ9u6z=","kwwuzE/IFuv==";"kk7NkvJQyfBz=";"hQLKMP\'5";"hlV\'ab*oT","hAAS?\'*!#O","kR4BfKdfh";"hi<VGW";"hi+s\\/h$Rt\'ob\'D";"hR`_BW(/+-";"kP3i/7ry4","hId`UB%q!ZqsF\'8!TOfh&Pm&";"hi5@$h*hk","kPvh5N1v=";"k6UJub5XBBJt68iuS";"k","kioSw1c1=";"k+v==","h/XYt?","k1hDPC1==","kWA0vLgl=","ky+K0ToT+","hs5X!-71";"h\\!8\'jR37","kNJUu96fW","hngE1hOfJ","h_8>`^+?";"h<orpcd:iO_C)(1Hc4QC[&:`p";"hIuA1(","hRu)!^)J";"kDJiwD8==";"hffO_X\\0aB4","kCLjRy2T+coe=","hm8pP*";"kVngSXP/L","hj!2e&kEDD(";"hnCQ@NP^","hEYa(l","hg:6J/od-";"hL%F1%Tm","h:mWi4","kvx6ttUGz";"kMyLP";"h;)Ee:U5";"hq0X9I";"k3VPyH8==","kDKGIP2va";"kbC0+umygAnmJgFkaxmlcC67aBF1b";"kd6W/ydHUOBSL7Ba=";"kbUoOcDjUaKj="}local function C(e)return H[e-(379129+-328613)]end for e,z in ipairs({{536806106%9760111,89371121%14895172};{(-973195+843792740)%(10260412-(-649335+(780293+95888))),69391802%559611};{-371446-(-695045-(-323560)),37523-37434}})do while z[2965218861%11674090]<z[(2592425366-(-311139))%(12664576-(1258298882%5904698+-1094731))]do H[z[1193288337%5907368]],H[z[2311314818%12038098]],z[610195297%12712402],z[865019138%4505308]=H[z[196821+-196819]],H[z[-100900+100901]],z[-571011+571012]+(418175-418174),z[-232216+232218]-(-105188+105189)end end do local e=math.floor local z={E=3017237164%14299702;M=890789822%7066450+-417111,["9"]=814467027%3379531;H=276646984%16273351,T=-420353+420368,D=139344451%1255355;["5"]=-582722+1494368681%10983720,s=208363+-208323;u=1443259212%(2095616677%8695383+5630466);K=20307936%282054,U=1925700513%11670912;m=-911670+911689,P=-584514-(-584542),f=67480990%2326929,b=587059067%(324168+2883805),Y=1615794852%7550443,["6"]=-444299-(-444352),["0"]=802738-802702,q=192010+-192001,["3"]=497845-497807,Z=-1034290+1034348,I=-507387+507438,x=(-39457-(-30699))+(-299357-(-308172));S=697507+-697502;c=(-905399-(-846385-(-25761)))+84797;d=905213-905190;e=179032+-179028,Q=-585032-(-585073);t=(5459975089%94298491)%2708367+-1001711,z=347060612%(522601066%19230798),W=-299776-(-299837);V=959662932%(5822565-(-1793413-(-997613))),i=(134824+1281665477)%8112660,["2"]=490475-490449;R=-754719-(634861+-1389611);a=370243+(971168+-1341391);N=765295905%5001934;["4"]=294757342%(549472960%6396393),h=-307029+307059,["8"]=(-830395-216952)-(-1047363),L=1146436070%4756996,["+"]=167510+-167463,p=174771-174769,G=73488+-73434;F=(-955616-(-462229))+493449;j=-739484-(-739528),r=(1114014-716775)+-397184;g=1007325859%5789229,w=(-1073566-(-628256))-(-445370);A=(691115+((912841-(181636489%7875510+-506386))+2030285200))%9111640;y=-838991-(-839016),["/"]=-706974+(1616410-(38356+871035));["7"]=-215827-(-215854),["1"]=-399893-(-399925),J=-305028+305087,B=2165494726%13534342,o=((-190753-(-266703))+(409575+1590104996))%13254921,n=-940822-(-940857),X=-386213+(((-525078+1547230)+-1105060)+469131);l=524796-524772,O=(((795702+-189811)-(3318004742-(-334992))%15575153)+50407036%4114020)+-812513,C=((371756104%2524694+278038)-(-285348-(-338052)))+-851402,v=(3514527692-(-599825-(-527947)))%(((816050-(-634722+1433296))+142275)+16497119);k=-420133-(-420176)}local M={Y=-285897+285974,["\""]=266636011%6503316,E=-556481-(-556544),_=2205373775%(15150468-(-271726));K=-642602-(853199+-1495868);["@"]=-774739-(-928420+153631),T=-487970-(-487993);Z=572741-572711;r=963400+-963372,s=316166-316166,I=(889584+(-282461-635345))-(-28262);n=-616829-(-616865);u=609964137%5545128;M=74231+(233017-227192503%3386348);["2"]=386737+-386667;["."]=-901974+901980,["^"]=-185945-(-186011);["6"]=674594+-674565;["4"]=1476784992%(-586409+9172368);["]"]=-978697-(-1252363-(-273614));["\'"]=-494804+494849,S=(1717532694-312275)%8586102;[";"]=-435964+1547123522%9666797,D=491665-491603;[","]=-168783-(-285471-(-116673));L=178379719%2702723;[":"]=563420-563361;d=969696367%16161606;["="]=2218411063%15845793,q=-720484+720559,["1"]=883385-(1755126-871813),["9"]=232559536%2836091;U=-39244-(-39271),["!"]=-287345-(-287349);C=(423175-408560)-14594,["7"]=1367807792%5385070,W=7420+(54044+-61451),G=927117428%4500570;l=416843598%(1152070326%7918192),["\\"]=1974909653%11969149,["("]=-320403+320419,H=1907204985%10479148;["-"]=1278952863%14370256,p=-226144+226220,i=-764071-(1036069+(-953567-846614));["&"]=-1019956+1020009;V=-888185+888190;g=-249552+249616;J=301408+-301406;N=-365825+365903;A=(-38386+-190108)-(-228559);F=-381011-(-381058),["$"]=((1926684410-551063)-433121)%(3783671997%25487902),o=3099381989%13653665,k=-948511+948521;["5"]=-136047-(-136101);R=(-480110-(-807714))-327524,["0"]=((1368344-538153)-71241)-758932;["3"]=469889109%2716122;["8"]=-687288+687312,["/"]=1392870211%(288695+7240333),["*"]=(199617+-1246623)-(-1047048),["%"]=-407063+407080;["<"]=643249-643229,["["]=278225+-278203,O=182181471%7920932;["#"]=421892+-421881,[")"]=404929-404858;b=-49909-(-680002-(112126+-742146));Q=110122-(810064-699993);j=(279958-(-500237))-780139;c=(12385860798%1549561259)%((4718959704-(526074-(-345252+795076032)%8363666))%20047273),["+"]=(-343360+906471)+-563085,f=-567936+568005,t=161282926%1832760;B=-537657+537671,m=((437787-316434)-(-404945-558234162%14303830))-911051;P=((93927980-807158)-(-747338))%5214896;["`"]=(674167-753171)-(-79087);e=-1008762-(-1008771);["?"]=1070995086%((654577798265%(5501407385-727066))%22962870),[">"]=(1426296806-(-303383))%(653150+13333126),X=762579+-762531,a=-169053+169078;h=156715-1725362690%(6441397-(-994836))}local O=string.sub local Q=string.len local X=table.concat local U=string.char local Y=type local C=H local P=table.insert for H=878995-878994,#C,-237095-(-237096)do local W=C[H]if Y(W)=="string"then local Y=O(W,365129901%14605196,71063049%5075932)if Y=="k"then W=O(W,-25341-(-25343))local M=Q(W)local Y={}local y=3249329341%15928085 local m=-104556-(-104556)local d=1346890752%5261292 while y<=M do local Q=O(W,y,y)local X=z[Q]if X then m=m+X*((-209571-(-374033+164398))^((((682961+-489848)-((1528269-1822710880%7821356)-1000227))-d)))d=d+(-146664+146665)if d==277005904%4616765 then d=2620264890%11802995 local z=e(m/(828477+-762941))local M=e((m%(-645578+(479676237%4642358-802249)))/(398689+-398433))local O=m%(824961+-824705)P(Y,U(z,M,O))m=1083089072%7125586 end elseif Q=="="then P(Y,U(e(m/(-873071+938607))))if y>=M or O(W,y+2483590561%15052064,y+(602808-602807))~="="then P(Y,U(e((m%(3577812730%((1591555373%6522354+15711382)-(-748047))+-695178))/(-220011+220267))))end break end y=y+(-80195-(-80196))end C[H]=X(Y)elseif Y=="h"then W=O(W,42642+-42640)local z=Q(W)local Y={}local y=1106826536%11520102-896743 while y<=z do local Q=(z-y)+(-822986-(-822987))local X=Q>=105981042%6620873-47069 and 233584425%1374026 or Q local H=42463+-42463 local C=X>-371281-(-371282)for e=-829923+829923,8619-8615,(-1079060-(-621101))-(-457960)do local z if e<X then local Q=O(W,y+e,y+e)z=M[Q]if not z then C=false break end else z=(511477+(-497962+-814258))-(-800827)end H=H*(588552-588467)+z end if C then local z=e(H/(17730995-953779))%(2451799303%13397809)local M=e(H/(703083130%4040331))%(1515881151%13181573)local O=e(H/(276930345%1961575-348014))%(-310941-(975957+(946251+-2233405)))local Q=H%(453878-453622)if X==-606885-(-205225-401665)then P(Y,U(z,M,O,Q))elseif X==-212062+212066 then P(Y,U(z,M,O))elseif X==-141842-(-141845)then P(Y,U(z,M))elseif X==598234+-598232 then P(Y,U(z))end end y=y+X end C[H]=X(Y)end end end end local Y,U do local e=863150-863148 local z={}local M=string[C(3037952556%14819034)]local O=1167465712%8911952 local Q=table[C(1995167626%14888933)]local X=math[C(-234833-(-163685+-121678))]local H={}local P=math[C(1045347-994769)]for e=-17260-(-17261),(909558+-1203519)-(-294217),746206+-746205 do z[e]=e end repeat local e=X(775066-775065,#z)local O=Q(z,e)H[O]=M(O-((346536970465%1759078734)%7261076-358208))until#z==-234853+234853 local W={}local function y()if#W==2465014812%15801377 then O=((O*(86206+-86049)+(29878194073070-1027007)))%(-83242+35184372172074)repeat e=(e*((1633671822-89291047%860766)%10018647))%(122152049%(6931214796%29181206))until e~=895424-3776528443%15998445 local z=e%(630036-630004)local M=((1500512-955616)+-544883)-((e-z))/(-240005+240037)local Q=(P(O/(-649668-(-649670))^M)%(((400721-(-543795))+4293851116)-(-171664)))/(-822748-((-934428-221735)-(-333413)))^z local X=P((Q%(1061673598%9564627))*(1072850244032%4308690632))+P(Q)local U=X%(740376583%(-48672+11799641))local Y=((X-U))/(66995532%471338)W={U%((378143+2164199558)%8488539);((U-U%(-876587-((-1318353-(-1018871))+-577361))))/(-434904-(-435160));Y%(567446+-567190);((Y-Y%(2447371592%15489692)))/(564103558%2778834)}end local z=#W local M=W[z]W[z]=nil return M end local m={}Y=setmetatable({},{[C(167574+-116999)]=m;[C(149654+-99101)]=nil})function U(z,M)local Q=m if(Q[M])then return M else W={}local X=H O=M%(35184371296220-(-792612))e=M%(((-653786+12771706199)%1278675984)%13435833)+(-744034-(-744036))local U=#z Q[M]=C(1688+48832)local Y=373236+(-86920+-286204)local P=C(299221-248701)for e=(-462902+1385012)-922109,U,(124334748-(-109349))%3888878 do Y=(((string[C((10964481%(1074363336%15894296)-(345271+476743))-(1589752117%10115674-944929))](z,e)+y())+Y))%(-503809-(-504065))P=P..X[Y+1459014256%5859495]end Q[M]=P end return M end end local e=require(Y[U(C(-489078-(-1038694-(-499026))),(-11818+27665585041800)-(-489182))])local z={}local function M(e)local z,M=pcall(e)if z then return M end return nil end function z.is_open()local z=e[Y[U(C(-546836+597401),-431666+7304265476594)]]if type(z)==Y[U(C(167379397%5577629),29566647584733-433345)]and type(z[Y[U(C(908190-857616),-781199+23767215427458)]])==Y[U(C(-188753-(-239307)),7343219584711-(-1038882))]then if M(function()return z[Y[U(C(402789+-352229),593978+27549131969800)]]()end)==true then return true end end return M(function()return core[Y[U(C(759063-708537),34856805606021-(-611883))]][Y[U(C(953776872%(12886149-964570)),635425+29314154090243)]]()end)==true end function z.close()local z=e[Y[U(C(-355106-(-405667)),-345743+(810240+21645290084952))]]if type(z)==Y[U(C(374535435%1741790),794338+8721242606832)]and type(z[Y[U(C(75135623%3951844),4955334099770-(-740508+((-1764336-(-900980))-(-563756))))]])==Y[U(C(631921952%14360714),23605819049906-381751)]then pcall(function()z[Y[U(C(324856-(291071095%1156724+-459059)),344101+26020768349128)]]()end)end pcall(function()core[Y[U(C(36705342%3332250),(-172305-(727879+-503466))+6603919749674)]][Y[U(C((-659031+1587951)+(741063+-1619464)),29879592707647-(-472561+-70054))]]()end)end local function O(e,z,M)if type(z)~=Y[U(C((1452867772-(-570409))%11010512),641554+7582203602043)]or type(e)~=Y[U(C(782730449%(1618712161%(-325543+13660774))),-37852+24869474881949)]then return false end local O=string[Y[U(C(970988241%14711177),62275+14046177200591)]](e)if M then local e={}for z in O:gmatch(Y[U(C((141417-1004336)-(-913466)),390943+34313887828893)])do e[z]=true end for M=115453-115452,#z,-856867+856868 do if e[z[M]]or e[z[M]..Y[U(C(529562+(-1031503-(-552463))),(90058241023177-(-814479))%30019418485399)]]then return true end end return false end for e=(-816197+252261)+563937,#z,((-258013+(-1445710-(-997508)))+329609)+376607 do if O:find(z[e],-385941+385942,true)then return true end end return false end local Q={[Y[U(C(394523-343988),40983+9872566797944)]]=1425675407%9256775,[Y[U(C((-42048+((320765-(-387451))+148614127))%(1370306-355138)),((960442-715375619%15881588)-(-638729+633381))+4104852869800)]]=((-1032516+872895057)%12253744-965076)+(-1172385-(-422802));[Y[U(C((-98383-287173)-(-436154)),25229335725867-899158)]]=-34854+166914}local function X(z)local M=e[Y[U(C(2127385653%12226064),10032733192049-(-1000688))]]if type(z[Y[U(C(-710805+761355),(793157-1009935)+881855160043)]])==Y[U(C(662257162%3123616),8501359105094-831883)]and(type(M)==Y[U(C((1094569862-797865)%8544699),234704+367328572408)]and(type(M[Y[U(C(455472033%3348687),(165723-503390)+(19646972368131-(-1014867)))]])==Y[U(C(142360009%813197),-892051+(10974326108715-(-342836+-372762)))]and type(M[Y[U(C(-146972+197560),-559522+(28531349232815-841868))]][z[Y[U(C((1576294912-807763)%(2124751888%13048684)),144470+30035975879008)]]])==Y[U(C(736629338%((235446761701%1825241400)%11765461)),(((-528763+239468)+26712)-1264082721%16631021)+21376598496547)]))then return M[Y[U(C(56767377%(1319764667%5234715)),28830060181606-426888)]][z[Y[U(C(-404697-(969541+-1424818)),(5142495308483-541475)-(-270944+-636462))]]]end return z[Y[U(C(-591198-(-641738)),688894+(227543+28768077045122))]]end function z.find(z)if type(z)~=Y[U(C(553314-502720),3859973058425-(-215566))]then return nil end local H=e[Y[U(C(764609600%7495677),449607+24560021911320)]]local P=X(z)if P and(type(H)==Y[U(C(1433555145%14627598),10861027066773-657791)]and type(H[Y[U(C(420195-369663),-235750+9149375675161)]])==Y[U(C((-319597-586778)-(-956971)),-467770+(5222800074638-(-316064)))])then local e=M(function()return H[Y[U(C(943335-892769),31917507274536-(-508304))]](P)end)if type(e)==Y[U(C((655286-((-833274+1395712)-(-478516)))-(-436247)),23901091097735-(-579832))]and type(e[Y[U(C(-771226+1496551088%16083111),117235+27709838993482)]])==Y[U(C((26637+-895445)-(-919372)),330739+8244901848595)]then return function()e:select()end,tostring(e[Y[U(C(-658992-(-709548)),3922424725046-(-1032828))]]or z[Y[U(C(-459177-(-509758)),-576436+9709545170815)]]or Y[U(C(225322110%2619437),-840243+16696661880440)])end end local function W(e)local M=type(e[Y[U(C(528420+((-851038-(-653400))-280200)),5954586076851-(-789147))]])==Y[U(C(-20521-(-71090)),14403515563791-(-214498))]and string[Y[U(C(-851896-(-882359-20113)),28733301533634-(-499036))]](e[Y[U(C(-43936+94538),579341+759451405402)]])or Y[U(C(((5381956196-(-750626))%599114444)%13105350),(-987544-(-769730+99864))+7161305545726)]local O=type(z[Y[U(C(-583963-(-634508)),34492315357213-525962)]])==Y[U(C(-551674-(-602236)),3207909022127-(-764325))]and Q[z[Y[U(C(144308-(((-100932+-128181)+612813)-289964)),3.3626610756923e+14%6725322280707)]]]or nil return(z[Y[U(C(-947756-(-998279)),841905+17092190638987)]]and M==z[Y[U(C(-756822-(-807399)),22993140986890-(-973936))]])or(P and(e[Y[U(C(1788412462%11177262),-29171+7202084902183)]]==P and P~=420370240%6568285))or(O~=nil and e[Y[U(C(529261-(466331+12359)),30785696790361-(-109310))]]==O)end local function y(e)return O(e[Y[U(C(3480906613%(14047424-(-956266))),((385017+152400)+(647981+57145144528744))%549472629915)]],z[Y[U(C(2237673079%15216007+-869502),16021868378027-(-1028074))]],z[Y[U(C(608876-(457521+100772)),18063521837707-(628188+-744051))]])end local m=type(H)==Y[U(C(-57244-(-107807)),(336610377-(-1028571-(-296207)))%1828383+34708816534310)]and(type(H[Y[U(C(1325943021%6436371),86692088676685%(78492394476842%585764188486))]])==Y[U(C(-302683+353267),17272653430804-(562875-44014))]and M(H[Y[U(C(3513018439%16570603),(21972115884953-1027241)-1008065)]]))or nil local d=M(function()return core[Y[U(C(-39183-(-89751)),-249935+24784389986586)]][Y[U(C(612557+-561952),300736+17877902527961)]]()end)for e,z in ipairs({W,y})do if type(m)==Y[U(C(430948401%3077842),(-1033208+(248900+951286))+16245263527443)]then for e=(2406338518%14321403+(-519542-(-55034)))+121695,#m,783253+-783252 do local M=m[e]if type(M)==Y[U(C(715473003%5146924),28690285982670-(-195185))]and(type(M[Y[U(C(872880+(797197+-1619486)),(-90672+1072573)+(23573001008966-(-620559-((-327055+-514035)-(-412156)))))]])==Y[U(C(959903+(-261434-647932)),-1034572+20451204598956)]and z(M))then return function()M:select()end,tostring(M[Y[U(C(80252632%(-547526+493803527%(5454339069%32752780))),-581707+33444115648898)]]or Y[U(C(-827876-(-878434)),5588066322560-(-901956+434836))])end end end if type(d)==Y[U(C(719620618%4797134),24388702544235-497305)]then for e=865381273%(438073789%13118870),#d,338339296%3222279 do local M=d[e]if type(M)==Y[U(C(-120241-(-170772)),24467589098107-(-26113))]and z(M)then local z=M[Y[U(C(532182863%6735852),7486076824100-383769)]]if type(z)~=Y[U(C(6318+(-745082+789364)),(-846506+23481955110081)-(-58110))]or z==2847724432%(808889774%(-714649+((-268642-(101037+434467))+(-453188+20876274))))then z=e end return function()core[Y[U(C((647828+335157)-(484149+448285)),27541639059813-(-233139))]][Y[U(C(1528994223%7683134),752193+5906235946064)]](z)end,tostring(M[Y[U(C(222956-172418),1387232048884-(-784090))]])end end end end return nil end function z.select(e)local M,O=z[Y[U(C(977433+-926844),30725654472157-(-734403+-57610))]](e)if not M then return false end local Q=pcall(M)return Q,O end return z end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Gossip options - find and select an NPC's option by icon, type or wording
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- ONE WAY TO PICK A GOSSIP OPTION (2.144.0). Four modules each found and
+-- selected options their own way, and two of them (trainer before 2.125.0,
+-- vendor until now) read `gossip_option_id` from izi's option VIEW - a field a
+-- view does not have - so izi's icon match was always thrown away and only
+-- the raw gossip_type test was left, which Blizzard's Classic clients do not
+-- always fill in.
+--
+-- Order, per the API docs (izi.gossip normalises retail and the private-server
+-- clients; see quests "GOSSIP DIFFERS BY GAME VERSION"):
+--   1. izi.gossip.find_option_by_icon(izi.gossip.ICON[spec.icon]) - selected
+--      with the view's own :select();
+--   2. the raw core.quests.get_gossip_options() rows, matched by gossip_type,
+--      icon number or wording, selected by gossip_option_id (a real id on
+--      Blizzard clients, the 1-based row on the private-server ones). The id
+--      is used straight away and never stored.
+--
+-- spec = {
+--   icon     = "TRAINER" | "VENDOR" | "TAXI" | "BINDER" | ...  (izi.gossip.ICON key)
+--   icon_num = number     raw icon to accept when izi has no ICON table
+--   type     = "trainer"  raw gossip_type to accept
+--   words    = { ... }    lower-case words the option text may contain
+--   whole_words = true    a word must stand alone (or with a plural "s")
+-- }
+-- 1.2.196: an option matched by type or icon is chosen over any matched only by
+-- its wording, whatever their order in the frame.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local gossip = {}
+
+local function safe(fn)
+    local ok, r = pcall(fn)
+    if ok then return r end
+    return nil
+end
+
+--- Is a gossip frame open?
+function gossip.is_open()
+    local g = izi.gossip
+    if type(g) == "table" and type(g.is_open) == "function" then
+        if safe(function() return g.is_open() end) == true then
+            return true
+        end
+    end
+    return safe(function() return core.quests.is_gossip_frame_shown() end) == true
+end
+
+--- Close the gossip frame.
+function gossip.close()
+    local g = izi.gossip
+    if type(g) == "table" and type(g.close) == "function" then
+        pcall(function() g.close() end)
+    end
+    pcall(function() core.quests.close_gossip() end)
+end
+
+local function wording_matches(name, words, whole)
+    if type(words) ~= "table" or type(name) ~= "string" then return false end
+    local text = string.lower(name)
+    if whole then
+        local found = {}
+        for w in text:gmatch("%a+") do found[w] = true end
+        for i = 1, #words do
+            if found[words[i]] or found[words[i] .. "s"] then return true end
+        end
+        return false
+    end
+    for i = 1, #words do
+        if text:find(words[i], 1, true) then return true end
+    end
+    return false
+end
+
+-- 3.0.6: this client reports gossip icons as texture file ids with an
+-- empty type ("'I need a ride.' type= icon=132057", 10:31 log) - the taxi,
+-- trainer and vendor gossip icons are matched by those ids too.
+local FILE_ICON = { TAXI = 132057, TRAINER = 132058, VENDOR = 132060 }
+
+local function izi_icon(spec)
+    local g = izi.gossip
+    if type(spec.icon) == "string" and type(g) == "table" and type(g.ICON) == "table"
+        and type(g.ICON[spec.icon]) == "number" then
+        return g.ICON[spec.icon]
+    end
+    return spec.icon_num
+end
+
+--- The open frame's option matching `spec`, as (select_function, label), or nil.
+function gossip.find(spec)
+    if type(spec) ~= "table" then return nil end
+    local g = izi.gossip
+    local icon = izi_icon(spec)
+    -- 1. izi's normalised view, by icon.
+    if icon and type(g) == "table" and type(g.find_option_by_icon) == "function" then
+        local view = safe(function() return g.find_option_by_icon(icon) end)
+        if type(view) == "table" and type(view.select) == "function" then
+            return function() view:select() end, tostring(view.name or spec.icon or "option")
+        end
+    end
+    local function marked(opt)
+        local gtype = type(opt.gossip_type) == "string" and string.lower(opt.gossip_type) or ""
+        local file_icon = type(spec.icon) == "string" and FILE_ICON[spec.icon] or nil
+        return (spec.type and gtype == spec.type)
+            or (icon and opt.icon == icon and icon ~= 0)
+            or (file_icon ~= nil and opt.icon == file_icon)
+    end
+    local function worded(opt)
+        return wording_matches(opt.name, spec.words, spec.whole_words)
+    end
+    local views = type(g) == "table" and type(g.options) == "function" and safe(g.options) or nil
+    local options = safe(function() return core.quests.get_gossip_options() end)
+    -- Type and icon over every row first, the wording second.
+    for _, wanted in ipairs({ marked, worded }) do
+        -- 1b. izi's views, still selected by the view.
+        if type(views) == "table" then
+            for i = 1, #views do
+                local v = views[i]
+                if type(v) == "table" and type(v.select) == "function" and wanted(v) then
+                    return function() v:select() end, tostring(v.name or "option")
+                end
+            end
+        end
+        -- 2. The raw rows.
+        if type(options) == "table" then
+            for i = 1, #options do
+                local opt = options[i]
+                if type(opt) == "table" and wanted(opt) then
+                    local id = opt.gossip_option_id
+                    if type(id) ~= "number" or id == 0 then id = i end
+                    return function() core.quests.select_gossip_option(id) end, tostring(opt.name)
+                end
+            end
+        end
+    end
+    return nil
+end
+
+--- Select the option matching `spec`. Returns true, label when one was sent.
+function gossip.select(spec)
+    local fn, label = gossip.find(spec)
+    if not fn then return false end
+    local ok = pcall(fn)                      -- audit Q5: the send's own result
+    return ok, label
+end
+
+return gossip

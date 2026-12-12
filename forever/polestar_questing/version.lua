@@ -1,1 +1,464 @@
-return(function(...)local o={"h3aPbh9ei","ZV-o";"hBLMS2XE9CP==";"ZEO(uJ";"hy9NHLyDl0Mh+sMI=","hSWJyl+tqjP==","Z7,@;:YfK";"ZFgpKR7*";"Zqfd@(","Z%L\"P$TRUDU<3jh";"Z/*BQLrTRs:TUTq=1F%XI";"ZETk[]";"hglKHrbWn9Jv5APOKjmkiyP==";"h52An/gl6eTrEAQ+J4UlHDiI=","Zr\'=_U%(A","hS4KN+nLNka5b1IoGoDiQe4Z=";"Z5TNr,Fe(!","Z]>BBmjR?R<l9";"Z","Z.$g4PAcU";"hQtHlKXO58tvt2OHonhbxPHI9UZVWxv6xnZopwGVgcXfErPGUrpQ2YnHFEzelZ8Bf3a1ad0HviCpw4g51fFtk8Sw93VoQT0B7xf==";"hX1hbLMNH"}for x,X in ipairs({{(-997900-(-303961))-(-693940),-893876-(-893898)},{-714820-(-714821);988862-988861};{654948128%11490318;2902432982%(13729646-772356)}})do while X[-420045-(-420046)]<X[-730380+730382]do o[X[95403028%633684+(-128661-221766)]],o[X[170544047%8121145]],X[2983573303%((190005+(802935+(-1944-791963)))+(14819671-607382))+-429648],X[1624669230%8926754]=o[X[670178+-670176]],o[X[482455135%3829009]],X[140181780%8245987]+(-655938-(-655939)),X[70593+(-10681+-59910)]-(292039563%13265459+-199464)end end local function i(x)return o[x-1697875292%15435163]end do local x=string.char local X=type local i=string.len local L=math.floor local R={T=981018295%4087576,L=(74439320197%1908950666)%16659604;C=1638350153%10435351,B=(((787456-151773)+-1269565)+959)+632980,U=139954+-139896,F=59839792%((7235922634%3620135262)%15856454);[">"]=350477361%11682577;["3"]=-10487+10554,P=-547806+547807,J=63739477%9105629;R=-540141-(-540148);["("]=572123324%(109629028%7010621),N=803520+((299448+-2062680)-(-959752));["/"]=737639-737602,h=1941440872%9424470,a=66479+-66398,f=-94667-(-94671),["*"]=364057+-364003,[";"]=(-716837+1139666)+((-1700325-(-798556-2241650756%9917953))-(-285571)),["#"]=-479289-(-479292);["0"]=1370221412%(3343572410%17111216)-48623,M=(-179298+(((-1644317-(-655971))+1378178)-(-489413)))+(-1643549-(-943664));["?"]=-428238-(-428281);Y=315203+-315165,["<"]=-172774-(-172779),G=-763700+763700;O=-112200+112280;[")"]=-451430-((-1018577-(-890341))+-323247);u=621054+(94614-715643),o=807891+((19440-635673)-(-275512-(-467087)));["`"]=(-529014+(430332-(-1018428)))-919675;["4"]=541386384%(-745772+(650788+3220445099)%(558094964%20093510));c=3192177910%12717840,m=156052+-156011,["."]=173664971%1135065,k=(2609561799-(-111081))%(14387415-(-191763));["$"]=2672830499%(2826397170%17255769),["@"]=(505143-(1047099+(-108365+((785834+67217)+-986950))))+299707;K=(-788952-135924)-(-924910);["^"]=(235500+(-311957+(-1179712-(-276648))))-(-1642845-(-663305)),["6"]=524564-524505;D=646228731%7089998-1038900;["-"]=985906+-985882,s=(61044859684%744477425)%11077436,Q=(200662223-(-837199))%982924,X=(163824+906014103)%(1776077324%20526622);S=672909312%3912263,["!"]=-298171-(-298255),e=2051795421%13588049;i=532578739%2172625+-285579,q=955036-(1909515-954547),["\\"]=(20159785098%610983307)%3899482;n=1141843259%8334622;V=810947-810926;p=746853+-746845;["+"]=-144213+144241;["9"]=106248+-106185,A=3230496717%14818792;[":"]=232285690%(-483492+5762712);["\""]=547181-547104,l=-886985+887054,j=402926+-402876,d=409420245%12403422-(-49649-(-156948)),["2"]=-191686+191750;["5"]=6360186%2120052,["&"]=(1408496-864847)-543574,r=-971490-(-971534);_=2241934976%12455194;["\'"]=-906928-(-907000),["["]=851076+(128823-979893),[","]=7015940%44125;t=(878284+1199596295)%14463549,["]"]=147782-(-48467-(-196238)),g=(((4542694598955-200323)%162239636859)%(-811815+933178987))%5604137;H=225578+-225549;I=258532+-258505,b=211964-211915,["8"]=-109223+109289;["1"]=(1936243308-(105095+-63707))%12332496;["%"]=((-488537-((-682933-(-40833))+-14684))-(776475+-434553))-(-29220+-144478),W=344973-344957,E=-711680-(-989638-(-277927));["7"]=627225-627189;Z=-223849-(-223866),["="]=-887195+887268}local g=table.concat local y=table.insert local D={B=-113064-(-113101),["9"]=960625-960572,k=-866678-(-866719),Y=(30991511079%1240270114)%14759377;H=-1006871-(-1006916),F=109204+-109144,["6"]=(1002904+-1389278)-(-386404);D=(43086-828246)-(-785177);L=(251454748087%1783443749)%(13216820-(-111174));["4"]=310407705%4703147,x=3333975812%14950564,P=253966316%12698315;A=425217-425178,O=(267816836-(-266228))%(317403+11868190),["7"]=-546268-(-546312);T=-994861+(628903+(2168775052-547843)%11846236),n=1582314116%9767371,t=-352733-(-352764);C=-126682+126744;R=912551-912504;["3"]=1857643088%13966921+-42538;["2"]=-563954+(1381659-817650),f=219138-219106;e=-31313-(-31356);["8"]=-533603+533614,r=-999840-(-458847+(-462147+-78888));W=205813545%2100138;s=(520362-(-14665))+-535000;v=-810517+810541,I=-351996+352016,Z=2583510174%11637433,m=((621228480-124247)%(6023274779%28205421)+2425160023)%12374796,["+"]=314486694%((830116+-1162999)+2342253)+-1024940,i=-459026-(-459039),K=-291908+(206533-(-633990+548611)),["0"]=773178-773149;w=1099624198%6624242;S=852903130%(11352035-((-249685+531839)+408592));q=-198517-(-198552),["5"]=-467710-(-793184-(-325423));z=-729590-(-729602);o=-433115+433122,E=83510728%(35674235%2282293);M=449276-449270;h=-659485+659490,["/"]=729269-729219;d=-377257+255239650%2089036;b=(15390982736%((1283746315-402504)-(-290155)))%((-890440+5091457986)%24772421),p=-335242+335261;c=684521370%8450881;V=35172018%205684;J=(697719+(-980579+-587805))+870721,u=-154301+154316;l=782605451%(1010939143%11384535),a=-756461+756519,U=(1358549044-(-627498-405560))%(5576116867%25993089),X=-16849-(-16877);N=-606302+606363;["1"]=(9949471005%(332438+(611258+291762453)))%11606722;Q=838310+-838261,j=(475018176-(-174497))%(522996+10773042)+(-798331+39276),g=138243008%10634073,y=(220972255-(-38479))%7621059,G=314410033%1315523}local Y=o local T=string.sub for o=(840671+-1336539)-(-495869),#Y,(1026062-(((-799684+2267)-(-620776))+110762096)%6853043)-89294 do local d=Y[o]if X(d)=="string"then local X=T(d,-825770-(-825771),751436+(-1674501-(-923066)))if X=="h"then d=T(d,-535221-(-535223))local X=i(d)local R={}local r=(-65364-416519)-(138873+(-284350+(878611+-1215018)))local Q=2902410615%14884157 local U=174043-174043 while r<=X do local o=T(d,r,r)local i=D[o]if i then Q=Q+i*((-1002821+1002885)^((((629668+-1241747)-(-612082))-U)))U=U+((-479702+810178)+-330475)if U==-982140+982144 then U=791905-791905 local X=L(Q/(170243-1803368227%(-943587+12284867)))local o=L((Q%(-883406+(1005550-(23391-(-33217)))))/(1881593617%9089823))local i=Q%(((-345964-570631)+579332)+337519)y(R,x(X,o,i))Q=337479-337479 end elseif o=="="then y(R,x(L(Q/(895104010%5700882))))if r>=X or T(d,r+((597921-960367)-(-362447)),r+(153351281-(-516035))%2522415)~="="then y(R,x(L((Q%(601953+(-823846+287429)))/((-676385+194585625)%(3495654016%15500331)))))end break end r=r+((776562+-318191)+1824101100)%14366610 end Y[o]=g(R)elseif X=="Z"then d=T(d,-434230-(-434232))local X=i(d)local D={}local r=378129-378128 while r<=X do local o=(X-r)+138265898%12569627 local i=o>=194453+-194448 and 376911-376906 or o local g=128531+(-773067-(-644536))local Y=i>804574721%12571480 for x=983112+((328343-430197)+-881258),729481-729477,-923990+923991 do local X if x<i then local o=T(d,r+x,r+x)X=R[o]if not X then Y=false break end else X=-245634-(-245718)end g=g*((899804442112%4053218457)%(795967+15977685)+-712898)+X end if Y then local X=L(g/(17010692-233476))%(1158841741%4768895)local o=L(g/(-280764-(-346300)))%(192581104%5349468)local R=L(g/((83168164948%519820180)%5066236))%(-36732+36988)local Y=g%(1206044656%8040296)if i==-424889-(-424894)then y(D,x(X,o,R,Y))elseif i==188655654%(((-1081267-(-548313))+2858708976)%16143693-(-60429))then y(D,x(X,o,R))elseif i==-497542-(-1450867-(-953322))then y(D,x(X,o))elseif i==-853339-(-853341)then y(D,x(X))end end r=r+i end Y[o]=g(D)end end end end local X,x do local o=math[i(-650594-(-657957))]local L=table[i(956382+-949012)]local R=-673030+(-845024+1518054)local g={}local y={}local D=string[i(742987+-735620)]local Y=math[i((-518340-(-380130))-(-145581))]local T=264717314%1034052 for x=607189+(-664861-(-57673)),-149769+150025,921967-921966 do g[x]=x end repeat local x=o(-585059+585060,#g)local X=L(g,x)y[X]=D(X-(-203768+203769))until#g==(3402748567-(-1399921-(-388692)))%13560796 local d={}local function r()if#d==255640+-255640 then R=((R*(68348916%7594315)+(27338210767925-(-896611-(966049+-1575928)))))%(504617+(213106884%11815319+35184371153073))repeat T=(T*((((430774-((-174795+110131988)-281021)%8376735)+-266051)-(-235964))-(-378062)))%(1033540431%(2277817124%19423717)+-819879)until T~=578357-578356 local x=T%(-685367-((-548632+(((191199554-(-23719))-(52511899%735917-733818))%1784658-286067185%2265464))+(-92941+(-452141-(-290143)))))local X=338408605%((-316368+7402355)-35808)-((T-x))/(3600343922%15386085)local o=(Y(R/(-788917+(533037+255882))^X)%(421066+4294546230))/(3464611698%15676976)^x local i=Y((o%(336962+-336961))*(4295378365-(661666-250597)))+Y(o)local L=i%(992933-(178864+748533))local g=((i-L))/(275641+-210105)d={L%((-1261505-(-506395))+755366),((L-L%(-275029-(772748-(1321633-273600)))))/(704474185%3338739),g%((250302895-(-815774+((448942-(-922366))-508061)))%5324578);((g-g%(-349994+350250)))/(1926931524%(((18679074841%72683932-1000732)-(-669647))%21164067))}end local x=#d local o=d[x]d[x]=nil return o end local Q={}X=setmetatable({},{[i(-669381-(-676761))]=Q;[i(250581-243213)]=nil})function x(X,o)local L=Q if(L[o])then return o else d={}local x=y R=o%(542649+35184371546183)T=o%(((-753631-(-309946))+962125860)%16028032)+(634813+-634811)local g=#X L[o]=i(1015322582%4512512)local D=3374960576%14802458 local Y=i(287022539%(11198225-568034))for o=365976-365975,g,1191425971%5811834 do D=(((string[i(-64250-(((-359933+-116142)+-478295)-(-882745)))](X,o)+r())+D))%(913229+-912973)Y=Y..x[D+(157682-157681)]end L[o]=Y end return o end end return{[X[x(i(3937164477%16070029),6057807301350-(-130568))]]=X[x(i(682650-675271),31142896818967-(-759919))];[X[x(i(129580783%3085081),1106040638%4705742+12999210940451)]]=X[x(i(692066212%11345227),307208+13524250972867)];[X[x(i(927203933%7726638),141332743654-(-786536))]]=X[x(i(-39912+47296),25756297478270-(-41530))],[X[x(i(1849759468%11633661),((49929+24217282428522)-913151)-(-596164+(937840-771292)))]]=X[x(i(223719118%7714198),14607261121659-531479)],[X[x(i(524613-((520557052%10197454-(-275022))-244690)),(-606073+12447843285951)-(-377354))]]=X[x(i((-961990-(-772661))+196703),19439039010434-(-297347))];[X[x(i(-1011437-(-1018803)),(1838250217%14582047+(792885+-1142544))+10143119377004)]]=X[x(i(34191827%269169),32937600776628-94959)],[X[x(i(-179984-(-187362)),21475449083151-(-340276))]]=X[x(i(-646802+654179),23677769551563-(-163981))]}end)(...)
+-- 0.1.62 (2026-12-09, API audit refactor R2, R4, R10): line of sight is AXIOM's has_line_of_sight answer, the find_path
+-- probe only answers reach (movement/sight Sg.combine); a guide trip (guide.travel_destination, trip = true) goes through
+-- movement.nav_to -> N.trip_to -> travel_to like every walk; quest/engine.lua, quest/guide.lua and movement/nav.lua are
+-- split into parts (quest/engine_buy, engine_trainer, engine_use, guide_world, guide_learn, movement/nav_holds, nav_replan,
+-- nav_reach; P.install(E)) with shared state in ES / GS / NS. tests/test_polestar_questing_refactor_0162.lua.
+-- 0.1.61 (2026-12-09, API audit refactor R1-R9): AXIOM mount handshake on travel move_to walks ({ mount = true }, cast at
+-- get_mount_here; follow_path walks keep the foot rule); ranged chases out of sight walk to a sight spot (move_to_sight) and
+-- has_line_of_sight is asked at eye height; General tab 'Jump Low Fences' (jump_fences, off by default); missing
+-- AXIOM features named once; facing only through movement_handler; quest/zygor_tbc.lua renamed quest/goal_actions.lua;
+-- one clock (izi.now) per file; aura rows through buff_manager. tests/test_polestar_questing_refactor_0161.lua.
+-- 0.1.60 (2026-12-09, API audit against the uxDQ5Ysexa stub, docs/POLESTAR_QUESTING_API_AUDIT_2026-12-09.md): every
+-- client:follow_path walk (precomputed guide plan, route walk, detour) now passes the product's avoid_ring with avoid_mobs
+-- (AXIOM documents both for follow_path; the ring was dropped, so elite guards got only the built-in ring); the far-goal leg
+-- planner is gated on client:find_path (the call it makes) instead of client.plan_route, which AXIOM lists as removed.
+-- 0.1.59 (2026-12-09, user: "Mage not casting teleport"): a goal on another continent first casts a learned city teleport
+-- landing on that continent (Teleport: Stormwind / Ironforge / Darnassus ..., nearest the goal, rune in the bags) before the
+-- ship trip (TR.port_flight); the 16:48 log flew a Stonetalon Mage to the Auberdine ship for an Elwynn goal.
+-- 0.1.58 (2026-12-09, user: "Not clicking crystals on ground"): an open along (sticky) goal is worked before the live
+--   step's goals when Polestar's arrow leads to it or the live step turns in its quest (Draenethyst Crystals waited behind
+--   a blocked 'Accept Noboru the Cudgel' and four step skips). tests/test_polestar_questing_along_first.lua.
+-- 0.1.57 (2026-12-09, user): General tab option Grind while Questing (on by default) - mobs on the path from 3 below
+--   to 3 above the character are killed, 4+ above walked round; unticked, nothing is pulled off the path.
+--   tests/test_polestar_questing_grind_questing.lua.
+-- 0.1.56 (2026-12-09, user: ground quest items never picked up, unit_helper.lua:380, higher-level fights):
+--   * guide.find_object: a collect goal takes the ground object nearest the PLAYER and stays on the one being
+--     walked to (it hopped between crystals ~190 yd away, ranked from a moving waypoint, and never reached one)
+--   * main.lua error context: a remembered target that left view is not read ("Invalid game object!")
+--   * level rules: no pre-empt on a mob 3+ above, path pulls only to +2 (+3 walked round), flee at once from an
+--     attacker 5+ levels above
+--   * movement/nav: two walks in a row ending max_stuck_exceeded at one spot ask AXIOM's leave_patch (off the
+--     ledge to the nearest floor; the Redridge ledge at (-9478, -3530, 169) failed every 12 s for 50 minutes)
+-- 0.1.55 (2026-12-09, 2-hour debug logs on 0.1.54): longstuck.lua also counts standing within 8 yd of one spot for 5 min
+-- while walks are asked for (a mage stood 50 min on a Redridge slope, every vendor a new destination); the Hearthstone
+-- waits for the player to stand and is judged 20 s after its cast ended (a working hearth was called failed). flee.lua:
+-- attackers unhurt for 10 s while health falls = flee at 90% (Tideress at 100% through 100 s of Frostbolts); a run that
+-- does not move takes another heading. avoidance.lua: a guard 5+ levels above marks a guard post, an enemy town for the
+-- session (4 deaths to Barrens Guards at Mor'shan Rampart). tests/test_polestar_questing_stuck_still.lua,
+-- tests/test_polestar_questing_unhurt_posts.lua.
+-- 0.1.54 (2026-12-08, debug log: a guide walk from Ratchet went through Crossroads again on 0.1.53): the precomputed
+-- plan (find_path + follow_path, no avoid_zones) is audited - a path into an enemy / hostile town the walk neither starts
+-- nor ends in is not walked, the goal goes to Axiom's move_to with the town zones (movement/nav N.town_crossing); a flee
+-- still inside an enemy town runs on past 20 s, up to 60 s, instead of fighting its guards.
+-- tests/test_polestar_questing_town_route.lua.
+-- 0.1.53 (2026-12-08, user): Flee decides on health % and incoming damage only (flee.lua F.decide: emergency, panic
+-- and doomed rules; the "Flee: Minimum Attackers" slider and the attacker-count fall-off are removed). New kite.lua:
+-- a Mage steps back (escape.nova_walk, checked ground) while the attacker in reach is frozen or slowed, spells first
+-- otherwise, a 1.2 s cast window between steps; called from rotations/mage.escape before Blink Away.
+-- tests/test_polestar_questing_flee_kite.lua.
+-- 0.1.52 (2026-12-08, user: "In World of Warcraft: Forever, Counterspell does not restrict you to a hardcoded list - it
+-- interrupts any spell with a cast bar or active channel (that isn't flagged immune to interrupts)"): counterspell.lua
+-- interrupts any interruptible cast or channel; the heal / damage table (data/interrupt_spells.lua), the tooltip
+-- classifier and tools/import_interrupt_spells.py are removed.
+-- 0.1.51 (2026-12-08, debug log: 4 deaths to the Crossroads guards): attacked inside an enemy / hostile town
+-- (avoidance.inside_town) the character flees at once, one attacker is enough, by headings that leave the town; a body
+-- inside such a town is retrieved 32 yd out from it, away from the town's middle (death.lua); the Mage's escape survey
+-- is refreshed on every combat update (smart.combat_reaction), not only when the rotation ticks.
+-- tests/test_polestar_questing_town_guards.lua.
+-- 0.1.50 (2026-12-08, user: Counterspell refactor): new counterspell.lua, first in smart.combat_reaction for a Mage of
+-- any spec; the generic interrupt paths leave Counterspell to it. Ready = a valid Mage, Counterspell ticked, the
+-- rotation's spell object (mage.counterspell) learned and cooldown_up. Casters = targeting._all_enemy_units + the target:
+-- valid, alive, hostile, attackable, is_visible, core.graphics.is_line_of_sight, is_castable_to_unit. The spell:
+-- get_active_cast_or_channel_id (not 0), remaining ms > 0, is_active_spell_interruptable. Heal / damage only:
+-- data/interrupt_spells.lua (tools/import_interrupt_spells.py, Wowhead Forever tooltips), else the client tooltip with
+-- the same rules; utility / unclassified skipped and logged as gaps. Least time left first; rechecked before
+-- cast_safe(unit, "Counterspell") (target unchanged); a queued cast instance is not asked for again; fast_queue_busy =
+-- next update. Kept from 0.1.30: the mage's own cast is stopped once for an enemy cast. tests/test_polestar_questing_counterspell.lua
+-- (the 0.1.30 test kept for zygor_forever as tests/test_zygor_forever_counterspell_irq.lua).
+-- 0.1.49 (2026-12-08, user: Frost Mage Ice Lance rules): new ice_lance.lua, asked by data/class_spells.lua's Ice Lance
+-- (proc) and Frost Nova (control) entries; smart.lua's helpers still cast (highest learned rank, castability, queue).
+-- Ice Lance only for a mage who knows it (Forever's rank 1 is a Frost talent) with it ticked, a living hostile target
+-- within 30 yd and its client cooldown clear; a freeze on the target (12494, 122, 865, 6131, 10230) or Fingers of
+-- Frost (400669, or by name). Never while a cast / channel is in progress: re-read at the next tick after it lands.
+-- Fingers of Frost alone with 2+ charges and 3+ s left: a castable Frostbolt first; 1 charge or under 3 s: Ice Lance
+-- first. In a group / dungeon Frost Nova waits while a charge can go into Ice Lance, unless kiting a melee enemy.
+-- Ids checked against Wowhead Forever tooltips. smart.lua: c.player() / c.target(). tests/test_polestar_questing_ice_lance.lua.
+-- 0.1.48 (2026-12-08, user: replace the game play / error logging with an intelligent method that gives Claude better
+-- information; remove the other logging logic and GUI elements; one GUI option "Debug Logging"): actlog.lua rewritten.
+-- One box, mfz_debug_logging (Settings tab, off by default; off = no file, a Lua error still goes to the console once).
+-- On: scripts_log/mfz_debug/session_<date>_<time>.jsonl with a header (env + every GUI setting), events, INCIDENTS
+-- (errors, warnings, stuck, failed walks, deaths, stalls) carrying ctx, stages and the detail trail of the seconds
+-- before them (debug gate lines, native calls, per-tick stage beats, rotation decisions - kept in memory, written only
+-- with an incident), state lines only when the context changes (changed keys named) or every 60 s, setting changes,
+-- and a _summary.json at unload / switch-off (incidents with line numbers, distinct errors, seconds per status).
+-- Removed: Action Log, Action Log: Verbose and Record Spell Sequence boxes, flightrec.lua (its notes feed the trail),
+-- priority.lua's spell_sequence.txt. tests/test_polestar_questing_debug_logging.lua.
+-- 0.1.47 (2026-12-08, user: avoid flagged enemy players, wider aggro ring for elite guards, enemy-faction towns, neutral
+-- towns at Hostile or worse): new avoidance.lua + data/polestar_towns.lua (tools/import_polestar_towns.py: 106 one-side towns
+-- from QuestieDB sides + LibForeverData spawns, Booty Bay / Gadgetzan / Ratchet / Everlook from their Bruisers, 64 elite
+-- guard ids). AXIOM avoid_zones on the guide / move / gather / route / npc / indoor walks: flagged living enemy players
+-- within 100 yd (40 yd, cost 300), the other side's towns on this continent and Steamwheedle towns at standing <= 2
+-- (keep_away, cost 200, nearest 6 within 2500 yd). avoid_ring: elite guards built-in + 10 yd (max 58). The side comes from
+-- home-city reputation (core.reputation), else the race; standings re-read on UPDATE_FACTION. A new / gone enemy player
+-- re-routes the running walk (at most every 3 s). tests/test_polestar_questing_avoidance.lua.
+-- 0.1.46 (2026-12-08, user: "ensure the player is not moving toward other enemy targets or ... off of a cliff or towards a
+-- steep terrain ... and the enemy targets will be in spell casting range after the movement"): new escape.lua. In a fight one
+-- AXIOM check_spots query (16 headings x 6/11/16/20 yd, other mobs' aggro circles as rings) is kept fresh; the Frost Nova
+-- walk-back now goes backward to a checked place (the player turns its back to it) and Blink Away faces a checked landing.
+-- Refused: no floor / not walkable, a fall over 4 yd or rise over 3 yd between checks, a blocked straight line, another mob's
+-- circle, closer to an attacker, the target beyond casting range. Nothing fits: no walk-back / no Blink Away. Flee Blink also
+-- refuses a cliff / steep / blocked line. tests/test_polestar_questing_escape.lua.
+-- 0.1.45 (2026-12-08, user: "watch the breath meter ... without dying"): movement/swim.lua reads swimming from
+-- core.character.is_swimming (the unit's is_swimming, then AXIOM get_water().swimming only when it cannot answer) and breath from
+-- core.character.get_breath (AXIOM breath_ms / max_ms when that read fails). New: the open sea's fatigue timer
+-- (core.character.get_fatigue) stops the walk and swims on the surface (move_to swim = "surface") back to the last place it did not
+-- run; a swim_up refused under a dock or hull ("blocked" / "timeout") swims on the surface to the last place with air instead of
+-- trying straight up again. tests/test_polestar_questing_breath_fatigue.lua.
+-- 0.1.44 (2026-12-08, user: "Correct the low-value items (finding 6)"): (a) General tab "Do Optional Goals Nearby" (off by default):
+-- an optional Polestar goal within 150 yd when its step comes up is done like any other goal (quest/polestar.lua); (b) a route's
+-- hearth leg keeps where it lands (quest/ps_travel.lua): bindhearth logs a landing far from the learned bind once, and with no
+-- bind learned uses it as an unsaved hint for its own hearth choice; (c) a finished guide (get_guide().is_complete) stops the
+-- run cleanly with "guide complete - load the next guide" instead of the stalled-step skip. tests/test_polestar_questing_finding6.lua.
+-- 0.1.43 (2026-12-08, user: "Correct the to_world z height issue"): quest/guide.lua to_world kept Polestar's x / y but dropped
+-- its height (polestar_goal_info.position.z) and measured the floor from 1000 yd up (a roof, a canopy, the hill over a cave) or,
+-- near the player, from the player's own floor (another level). With Polestar's height the floor is now measured just under it
+-- (core.get_height_for_position, probe_up 4); a miss, a floor more than 15 yd below it or a surface above it keeps Polestar's
+-- height. No Polestar height: the old measure. tests/test_polestar_questing_guide_height.lua.
+-- 0.1.42 (2026-12-08, user: "Correct the guide's is_current goal selection"): quest/guide.lua now works the goal Polestar's window
+-- marks and its arrow leads to (polestar_goal_info.is_current) first, instead of always the step's first open goal; the rest keep
+-- their order. A marked goal that is done, passed over or held falls back to the next open goal as before.
+-- tests/test_polestar_questing_marked_goal.lua.
+-- 0.1.41 (2026-12-08, user: "Trainer look-ahead"): the bot's own trainer walk (every 3 levels) now waits while Polestar's
+-- guide has an open "train" goal on the live step or one of the next 15 (quest/polestar.lua M.train_ahead, through get_guide and
+-- get_step); the guide's visit does the check. At most 2 levels of waiting (a train step the bot cannot finish). Logged once per
+-- step. tests/test_polestar_questing_train_ahead.lua.
+-- Also (user 2026-12-08, "Bag and supply trips ignore the guide"): a routine bag trip (Vendor at Free Slots), repair trip or
+-- food / water run (vendor.needs_trip, supplies.trip_wanted) waits while the guide stops at a seller on the live step or one
+-- of the next 7 (a vendor / buy / sethome goal, or a goal within 80 yd of a known seller, repairer or food / water seller:
+-- quest/polestar.lua M.town_ahead); within 150 yd of that stop the trip goes. Full bags (no free slot), a requested trip and a
+-- broken item never wait; at most 600 s per reason. tests/test_polestar_questing_guide_stops.lua.
+-- 0.1.40 (2026-12-08, user: "Correct the Polestar Route issue when the player should use Flight Master/Taxi or Cast
+-- teleport ect.. Ensure the polestar questing logic correctly follows the Polestar Addon guides", with the Sylvanas
+-- Polestar page): get_current_waypoint().label is the goal's line (80 logs: one travel label), so Polestar's legs were
+-- almost never seen. core.addons.polestar.get_route() (core 2.306; documented, not in the selected stub - read only when
+-- present, docs/API_REQUESTS.md) now gives the current leg: walk to the flight master (its catalog height), the flight
+-- (first stop = departure), Cast <spell> by the route's spell_id, the Hearthstone by its item_id, an NPC teleport at the
+-- walk before it; boats / trams / portals stay with AXIOM. While Polestar's route plans the trip the bot plans no flight
+-- of its own. Without get_route: the arrow's text as before. The log says once which source runs. Shared
+-- quest/travel.lua synced to Polestar Party. Mock-tested only.
+-- 0.1.39 (2026-12-08, user: "Remove the GUI options and logic behind the checkboxes: Off-mesh Path Fallback, Minimap
+-- Click to Walk (while stopped), Attack Any Level"): the three boxes are gone with their code. movement/astar.lua (the
+-- local raycast path search when AXIOM ends short or "unreachable") and its hooks in movement/nav.lua and movement.lua are
+-- removed: such a walk keeps its recorded outcome. mapwalk.lua is removed: stopped, the bot always halts its movement.
+-- targeting.lua always applies the built-in level rules (0.1.36). Polestar Party keeps all three (nav.lua and movement.lua
+-- now differ on purpose, listed in the fork-sync test). Mock-tested only.
+-- 0.1.38 (2026-12-08, user: "find and correct polestar questing logic that has the player navigate to a waypoint instead
+-- of using the flight path/taxi"; log 15:48: in Ironforge, a Wetlands turn-in 1822 yd away in a straight line was walked,
+-- "no flight point shortens the 1822 yd trip ... best landing 1605 yd from goal"): the far-travel test compared straight
+-- lines, which cross the mountains the walk goes around. When the lines say no, AXIOM's find_distance (a query, nothing
+-- moves) now measures the real walk to the goal, to the flight master and from the 3 known landings nearest the goal;
+-- the flight is taken when it leaves at most 85% (60% with Always Use Flight Paths off) of the walk, and the measured
+-- landing is chosen on the flight map. No answer in 4 s or no route server: the straight-line verdict, as before.
+-- Shared quest/travel.lua and movement/axiom.lua synced to Polestar Party. Mock-tested only.
+-- 0.1.37 (2026-12-08, user: "locate the correct API that will preform the actions suggested by the Polestar Addon. Example:
+-- Cast Teleport, Use Hearthstone and any other Polestar Addon suggestions"): the route arrow's legs (the same leg the
+-- minimap hearth button offers) are acted on. "Cast <spell>": any spell this character knows (spellbook.family over
+-- core.spell_book.get_spells; a mage's Teleport: <city> keeps its id and rune check), cast with spellcheck.cast_safe.
+-- "Hearth to <place>": the Hearthstone (item 6948, bags.use_id; Astral Recall when bindhearth has it) once its cooldown
+-- (unit:get_item_cooldown) is 0. "Ask <npc> to teleport you to <place>": talk to the named NPC near the arrow and pick
+-- the gossip option naming the place (core.quests.get_gossip_options / select_gossip_option). Boats, zeppelins, trams
+-- and portals stay with AXIOM travel_to. Out of combat, dismounted, standing still, 3 tries; a position jump ends it.
+-- The "Mage Teleports" box is now "Teleports & Hearth" (same id). Mock-tested only.
+-- 0.1.36 (2026-12-08, user: "remove the GUI options and logic for: Attack within 5 levels and Attack within 3 levels ...
+-- implement hardcoded intelligent logic for attacking enemy targets"): the two boxes, their one-of-three sync and the
+-- level band are gone. targeting.level_fit picks by level on its own: no grey (no XP, Classic grey table) or trivial mob
+-- unless a quest wants it (the step's npc ids or unit:is_quest_unit()), anything up to the player's level, up to 2 above,
+-- 3 above only at 70%+ health with nothing attacking, a quest's mob up to 3 above, never an unknown (skull) level.
+-- Attack Any Level stays and skips these rules; elites, LEVEL_CAP, taps, death zones and reach still apply.
+-- Mock-tested only.
+-- 0.1.35 (2026-12-08, user: "implement P3 optimizations to polestar questing"; docs/polestar_audit P3):
+-- the main update path passes methods to safe() instead of building closures every frame (PERF-01, main.lua only);
+-- the collector steps every 0.25 s or after 1 MB of new garbage, with the skipped frames' work (PERF-02); stopped, the
+-- Polestar guide is translated every 0.5 s with the window open and every 5 s with it closed, not on every update
+-- (PERF-03); only PARTY_KILL combat-log events reach run_stats (PERF-04); the known flight paths file is read once and
+-- the other characters' lines are written back from memory (PERF-05); the trainer trip plans only the 2 nearest
+-- trainers by straight distance (was 6, NAV-06). Mock-tested only.
+-- 0.1.34 (2026-12-08, user: "fix the P2 findings for 0.1.34"; docs/polestar_audit/RECOMMENDED_IMPROVEMENTS.md P2):
+-- the safe() helpers of main, engine, npc, guide, travel, ps_travel, polestar and smart report the first error per site
+-- through errsite.lua instead of swallowing it (API-03, decision path only); a failing game-event handler is reported
+-- once per event name (API-04); spellcheck's clock falls back to core.time(), no os.clock (API-05); the two missing
+-- modules left the reload list (API-06); dropdown text is cut on whole UTF-8 characters, shared ui.lua synced to Zygor
+-- Forever, Polestar Party and Auto Dungeon (API-09); the local AXIOM acceptance log is emptied per session and capped at
+-- 256 KB (API-10); a refused AXIOM listener registration is retried every 5 s (NAV-02); a goto goal arrives within
+-- Polestar's waypoint radius, 15 yd at most (NAV-07); the kite / flee requests AXIOM never answers are off
+-- (movement/combat C.RETREAT_QUERY, NAV-09 / TC-06; Flee When Overwhelmed unchanged); a flight is taken only once
+-- movement.is_moving() is false (INT-08); the reward click re-reads the panel first and README asks to turn Polestar's
+-- own automation off (IN-04); TBC / WotLK city teleports removed (QL-05). Mock-tested only.
+-- 0.1.33 (2026-12-07, user: "fix the P1 findings for 0.1.33"; docs/polestar_audit/RECOMMENDED_IMPROVEMENTS.md P1):
+-- AXIOM adapter records only a still-running walk's ticket (NAV-03); planned ends checked in 3D, trainer routes too
+-- (NAV-04); no forced A* move_direct legs for guide / NPC walks, legs obey start_blocked (NAV-05); mount, Ghost Wolf and
+-- teleport casts wait for AXIOM idle and a still unit (NAV-08 stillness part, INT-07); a Navigation trip whose walk went
+-- idle or was replaced hands the tick back after 3 s (INT-04); no blanket key release on unload, Blink turns through
+-- movement_handler (INT-06); strafe only while movement.is_moving() is false (TC-05); no interrupt turn in Rotation
+-- Only (TC-02); Blizzard holds the ground first and casts once still, { stand = true } (TC-03); Druid melee range only
+-- in Cat / Bear form, the Shaman opener obeys the ranged slider (TC-04); a kill goal keeps only its live npc_id from
+-- the source row (QL-04, code part); unconfirmed flight paths are not marked known (IN-02); no object name for an NPC in
+-- LibForeverData (IN-03); every data file replace goes through datafile.replace (API-02); the Do Not Sell list reads on
+-- the update tick (API-08). Not done: QL-03 (task auto-tick, owner decision), API-07 (shared ui.lua), the QL-04 importer,
+-- AXIOM's mount = true handshake, the IN-03 depth_at map filter (map id space unverified). Mock-tested only.
+-- 0.1.32 (2026-12-07, user: "fix the P0 findings for 0.1.32"; docs/polestar_audit/RECOMMENDED_IMPROVEMENTS.md P0):
+-- settings follow a character swap (old changes flushed under the old GUID, new file read) and a refused create or a
+-- wrong-size file is a failed save, flushed on unload (ST-01, API-01, ST-02); every AXIOM walk command checks
+-- is_server_available() first (NAV-01); stop() is not sent when get_destination() shows another walker's walk (INT-01);
+-- an unreadable AXIOM motion state defers turns and casts (INT-02); death and an on-foot fight no longer wait out a
+-- travel_to trip (INT-03); no Blink Away in Rotation Only (TC-01); a party no longer holds the quest tick (QL-01); the
+-- stall watchdog counts XP / level / money / Polestar progress and leaves wait/buff/learn/spec/craft steps to the player
+-- (QL-02); another quest's accept / turn-in event no longer confirms the pending one (IN-01). Mock-tested only.
+-- 0.1.31 (2026-12-07, user: "fix player not using flight paths"): a goal on the other continent went straight to AXIOM's
+-- travel_to, which books no flights (tram + a walk through Dun Morogh toward Menethil); now the ship's departure flight point
+-- is flown to first (quest/travel TR.port_flight, ports by faction) and travel_to rides the ship from there.
+-- 0.1.30 (2026-12-06, user: "ensure Mage rotation uses Counterspell spellid: 2139 to interrupt enemy target spells anytime
+-- they are casting a interruptible spell"): smart.IRQ - a Mage's interrupt pass always carries Counterspell as spell 2139
+-- (learned + ticked), and an interrupt refused only for facing turns the player to the caster (own cast stopped first).
+-- 0.1.29 (2026-12-06, user: "Player still not attacking targets at max spell range"): ranged classes stop closing 2 yd
+-- inside the spell's maximum range (movement/combat pull_band 1, set by main.lua) instead of 4 yd inside it.
+-- 0.1.28 (Forever mage plan 2026-12-06): the Mage spell list is WoW Forever's - Molten Armor, Icy Veins, Summon Water
+-- Elemental and Dragon's Breath (TBC, not on Forever) are gone, the Water Elemental hook too; Frostfire Bolt is added. Ice
+-- Lance fires on a frozen target or Fingers of Frost and Arcane Missiles on Missile Barrage (or 3 Arcane Blast stacks) - a new
+-- "proc" step ahead of cooldowns and damage; the proc buffs are read by name and their ids logged once. Fireball waits for the
+-- Frostbolt / Frostfire Bolt slow (casters at once), Fire Blast holds in a shatter window, Frost Nova skips a target already
+-- frozen or nearly dead, Ice Block (ticked) at 15% with an enemy close. The spellbook casts Ice Lance's best rank (rank 1 is
+-- the largest id on Forever, so it used to win). Polymorph takes the healthiest strong mob; the out-of-mana Evocation is not
+-- started for a nearly dead target or with a second attacker.
+-- 0.1.27 (targeting review 2026-12-06, "attack enemies before they attack the player"): targeting.incoming reads the early
+-- signals - a mob targeting or casting at the player / pet, the player on its threat list, a mob in combat running at us
+-- with no target yet, an idle hostile (same level band and exclusions as the travel path check) whose aggro circle the player
+-- or its patrol reaches within 2.5 s. The quest fight attacks the first one arriving within 3 s (never while the current kill
+-- is engaged), looting stops for it, and the rotation's enemy count includes mobs on the pet. Not mounted for the idle branch.
+-- 0.1.26 (log 2026-12-06 21:09-21:14, 0.1.22, "Buy Soothing Spices"): a buy goal the bot gave up (on WoW Forever the vendor's
+-- items cannot be read) was held without a reason, so once the step's other goals were done it was run again every tick -
+-- 5 minutes standing still, the skip logged ~1000 times a minute, until the step watchdog. The hold now says "blocked: buy
+-- <item> - <why>": the bot waits with that note (buy it yourself, or skip it in the Polestar window) and skips the step after
+-- 2 minutes. Same fix in Zygor Forever and Polestar Party (source).
+-- 0.1.25 (log 2026-12-06 20:43-21:34, 0.1.22, mage fighting at 4 yd): during a repair trip the quest step is held, and a fight
+-- on the way got no answer - vendor.tick steps aside in combat and main.lua then returned on the held trip, so the mage stood
+-- 30 s next to a Torn Fin Oracle casting nothing. A held trip now fights back first (quest.defend, the quest walk's fight_back).
+-- A swing refused for facing no longer asks a new look-at every 0.25 s at the angle already held while a cast runs (four look-at
+-- requests a second through each Frostbolt). Same fixes in Zygor Forever and Polestar Party (source).
+-- 0.1.24 (log 2026-12-06 21:32-21:33, 0.1.22, Wetlands, the vendor trip to Robert Aebischer): a mob whose threat range lay on a
+-- VENDOR walk was engaged and never attacked - the engage stopped the walk, the next tick the vendor trip walked on and the path
+-- check engaged it again (45 s, one buff a round). That target is now fought until it dies (quest.path_pull, as the quest walk's
+-- fight_back does; 30 s out of combat at most). A ticked "other" spell that deals no damage (Fire Ward, Frost Ward) no longer takes
+-- the pull's cast while the mob is idle: it waits for the fight. Same fixes in Zygor Forever and Polestar Party (source).
+-- 0.1.23 (user 2026-12-06, flight paths and mage teleports; quest/ps_travel.lua): Polestar's own route legs on its arrow are
+-- followed - "Walk / Ride to the flight master" walks to the flight master it chose, "Fly to X" and "Learn the flight path at X,
+-- then fly to Y" talk to it, open the map and take X / Y (the engine's route-flight code; it only ever read Zygor's legs). Every
+-- open flight map is read: the flight paths this character has are saved (mfpq/known_flight_paths.txt), and a far goal is flown
+-- toward only over a landing it has. "Always Use Flight Paths" (on): a flight is tried for goals over 500 yd (was 1000) when it
+-- leaves at most 85% of the walk (was 60%). "Learn Nearby Flight Paths" (on): out of combat, a flight point of the player's faction
+-- within 150 yd that is not known is visited once and its flight master talked to. "Mage Teleports" (on): a mage casts Teleport:
+-- <city> when Polestar's route says "Cast Teleport: ..." or the step has an open Teleport goal and the next goal is over 1000 yd
+-- away (spell learned, Rune of Teleportation carried, out of combat, dismounted and standing still; 3 tries, then 10 min walking).
+-- 0.1.22 (AXIOM short steps 2026-12-06): AXIOM move_direct is used only for the last yard or two, as AXIOM documents it: a step farther than 3.5 yd is refused (boat / lift deck steps excepted); a long final step walks with move_to to 1.5 yd short first; A* legs are cut into steps of 2 yd at most; gathering steps toward its reach spot, not into the node; ships and lifts go to AXIOM's travel_to where the client supports it.
+-- 0.1.21 (AXIOM travel height 2026-12-06): an AXIOM trip (travel_to) to a place with no height (the Deeprun Tram, a goal on another continent) gets the floor AXIOM reports there - before the trip on the same map, or once the trip walks on the destination map (it was sent at z = 0, which AXIOM documents for questions only); a goal on another continent uses the guide's own height when it has one.
+-- 0.1.20 (AXIOM fresh route 2026-12-06): a stuck re-plan of the same goal now gets a new route: AXIOM ignores a same-place, same-options move_to while walking, so our own walk is stopped first and the goal sent again (the re-plan never did anything before).
+-- 0.1.19 (AXIOM contract review 2026-12-06): a move_to repeated to the same place with the same options keeps the running walk
+-- and its end reaches the latest callback (it was lost: AXIOM ignores the repeat); a repeated travel_to calls the latest done;
+-- find_path from the player's own spot sends nil; floor queries without a height ask z = 0.
+-- 0.1.18 (log 2026-12-06 13:50-14:49): a buff counts as up when any rank of it, or its group version (Arcane Brilliance, Prayer of
+-- Fortitude, Gift of the Wild, Greater Blessings), is on the player by name - Arcane Intellect rank 2 was cast every second under a
+-- higher rank given by someone else (917 x "A more powerful spell is already active"); such a refusal also holds that buff 10 min.
+-- A flight map that shows no known flight point closer to the goal is remembered for that goal area (45 min) - the bot walked back
+-- to Auberdine's flight master six times in an hour. A far walk whose path first leads away from the goal is no stall.
+-- 0.1.17 (user 2026-12-05, object and item API): a bag item that begins a quest has no use spell, so it is right-clicked in its bag
+-- slot with core.input.use_container_item (the inventory_helper bag / slot pair, never at an open merchant) instead of use_item;
+-- items with a use spell keep use_item. geometry.interact uses use_object for world objects and interact_with_object only for
+-- units; a quest object the game refuses to use is logged as refused.
+-- 0.1.16 (user 2026-12-05, Flee When Overwhelmed): the run never heads into another mob's threat range - patrols are judged where
+-- they walk to and the whole planned run is checked. While fleeing, flee_guard.lua casts defensives, one instant spell at a time:
+-- Mage Frost Nova (attacker in reach), Blink (facing the run, landing clear of other mobs), Ice Barrier / Mana Shield, Ice / Frost
+-- Armor; Power Word: Shield; Divine Shield / Protection; Sprint, Evasion; Barkskin.
+-- 0.1.15 (user 2026-12-05, aggro_ahead.lua): enemies a walk will pull are found earlier. Travel looks 6 s ahead at the player's
+-- own speed (40-70 yd); a patrolling mob is also judged where it walks to; and while the bot walks up to a quest target, an idle
+-- mob nearer than the target whose aggro range lies on that walk or covers the spot the pull is cast from is pulled first.
+-- 0.1.14 (izi_spell audit 2026-12-05): the casts go out through the core API, so izi cast_safe's immunity check never ran -
+-- now asked by the product: no spell into a mob the combat log saw IMMUNE (pve_immunity), no physical spell into a physically
+-- immune target, no pure-magic spell into a magic-immune one. Defensive cooldowns: one at a time (1.5 s apart), and they also go
+-- up when the health forecast 1.5 s ahead (incoming damage) is under the threshold, not only after the hit.
+-- 0.1.13 (user 2026-12-05, spellguard.lua): an enemy casting at the player is interrupted when a ticked interrupt can go out;
+-- otherwise the protection for the spell's school goes up (Fire / Frost Ward, Shadow Ward, Shadow Protection, Paladin Fire / Frost /
+-- Shadow Resistance Aura - the ticked aura comes back after the cast). One answer per cast, every class.
+-- 0.1.12 (user 2026-12-05, Mage AoE): Blizzard (WoW Forever 10) is centred on the enemy that puts the most enemies under it
+-- (every enemy within range tried as the centre); Cone of Cold (120 / 8492 / 10159 / 10160 / 10161) counts the enemies within 10 yd in
+-- the 90 degree arc in front of the player. Each casts the highest rank the spellbook scan found, at the Area of effect slider's
+-- count (3 by default), Blizzard first; Cone of Cold has no single-target rule any more.
+-- 0.1.11 (logs 2026-12-05 19:55-20:53, Redridge, step 39 for the whole hour): Polestar moves a search goal's point from spot to
+-- spot by itself, and the hunt route started at that point, so every move re-ordered the route - the bot paced between two spots
+-- (690 arrow flips, 23 minutes without a kill on Great Goretusk Snout). A kill / collect goal with data spots now walks those spots
+-- only, in a fixed order from the busiest one.
+-- 0.1.10 (audit 2026-12-05, docs/superpowers/plans/2026-12-05-polestar-questing-audit-fixes.md): Polestar task goals are ticked only by
+-- the running quest engine, never from a read, and a refused toggle is retried 3 times 5 s apart; the Questing tab shows Polestar's own
+-- guide line, step title, note, goal text and progress counts (cut to the window width); Polestar's world position and continent ride
+-- with each waypoint; an AXIOM trip ends on combat or death; a gone sheep / pet target never raises; module errors reach the error log
+-- (guarded) instead of a silent pcall; user text names Polestar, not Zygor; 8 more collect goals got sources from Polestar_QuestDB.
+-- 0.1.9 (logs 2026-12-04 17:46-18:08, three stalls): (1) every point of a goal in a loaded death zone left the bot standing 9 minutes where it
+-- started - it now walks to the zone's edge and holds the goal after 120 s; (2) a Polestar turn-in / accept with no NPC or click goal
+-- (Lifting the Curse: a strongbox on the sea floor) finds its giver through LibForeverData's quest record (NPC by id, object by name), and a
+-- swimmer dives to a target 3+ yd below; (3) a merchant recorded at a made-up height (z -1, real 8.6) failed 'wrong_floor' 45 times - the
+-- merchant's own position leads once it is in sight.
+-- 0.1.8 (swimming): the surfacing threshold follows AXIOM's own rule (breath < up_ms * 1.5 + 6 s, at least 25 %, at most 90 % of the
+-- bar); a dive to a deep target first checks the air for the trip down and back (surfaces to breathe first; a target deeper than one bar
+-- is dived at anyway); a swimmer ON the surface now dives to a target below it (swim_down); a goal point without a believable depth
+-- takes the height of the goal NPC's spawn from LibForeverData (lfd.spawns / depth_at, read from Spawns.lua on demand).
+-- 0.1.7 (LibForeverData): lfd.lua reads the addon's Npcs.lua with core.read_file (lazy, one record at a time, nil when the addon is
+-- absent). A trainer goal whose NPC is not found by id or name now uses a visible trainer with the same role line within 45 yd
+-- (Bink 5144 / Dink 7312, both Mage Trainer). Nothing is bundled.
+-- 0.1.6 (log 2026-12-04, Ironforge, trainer Bink): a trainer that was never found came back every 90 s for 6 minutes (a held goal is
+-- walked again) with a walk-restart storm each time. The trainer is now also looked up by NAME, what stands within 40 yd is logged
+-- once when nobody is found, and a give-up with nothing learned skips the step at once.
+-- 0.1.5 (log review, two bots, 2026-12-04 15:43-16:43): the Cozy Sleeping Bag has about a 1 hour cooldown and 28 sessions started
+-- and held the bot while it was on it - a bag on cooldown is now never started or held for, and a session ended by a fight waits 10 s.
+-- Buff Randoms read a stranger's Arcane Intellect / Brilliance by NAME (32 refusals "A more powerful spell is already active") and
+-- pause while a gossip / trainer / merchant window is open.
+-- 0.1.4: Cozy bag placed on the player's own x, y, z (core.input.use_item_position). Once the Resting aura (1331671) is on, no action
+-- of any kind for 3 minutes so Well-Rested builds up in full, then the bot resumes (a fight or enemy ends the hold early; no
+-- Well-Rested afterwards = the bag waits until the player is 40 yd away).
+-- 0.1.3 Cozy bag corrected: a bag session now holds EVERY update (loot, rest, walk, quest steps) until Well-Rested is up; it starts
+-- only out of a town / rest area, outdoors; a bag that cannot be placed (5 refused uses, 90 s, or a town entered) lets the questing go
+-- on and is tried again only out of town and 40 yd from where it failed. A fight or an enemy ends the session; it is retried after.
+-- 0.1.3: Hearthstone and inn bind audit. A Polestar "use" goal for item 6948 is the Hearthstone goal; that goal waits out a fight,
+-- dismounts, stops and uses the stone, and SKIPS the step with no Hearthstone in the bags or a cooldown over 5 min (it paused the
+-- route for good). The innkeeper's "home" goal finds the bind option by its wording ("Make this inn your home") when the
+-- client reports neither gossip type nor icon, instead of closing the frame with the old inn still bound.
+-- 0.1.2: "Use Cozy Bag" (Settings tab, on by default; sleepbag.lua). With the Cozy Sleeping Bag (item 211527) in the bags and no
+-- Well-Rested aura (429959), out of combat with no enemy within 40 yd, the bag is used again and again until Well-Rested is up.
+-- 0.1.1 (in-game log 2026-12-04, user: NPCs and quest objects not interacted with correctly): Polestar merges an item and its source
+-- into one line ("Collect Handful of Oats from Sack of Oats"); the whole line was matched as one object name, so no Sack of Oats was ever
+-- found. The item and its source are split, and data/polestar_sources.lua (tools/import_polestar_sources.py, from the installed guide
+-- data) supplies each collect / kill goal's source mobs and objects, each interact goal's object, and the goal's spawn spots (walked
+-- as the goal's route instead of a ring round one point). Every Polestar verb is mapped (enter / explore walk to the place; abandon,
+-- destroy and deposit are handled; money, skill, rep, learn... wait for Polestar), so none pauses as "not handled yet" (step 65 'enter').
+-- goal_num is the engine's goal position (Polestar's own index can differ). 'complete' walks to its place and waits for the quest.
+-- 0.1.0: first release. WoW Forever only. A fork of Zygor Forever 1.2.203 whose guide source is Polestar Guides, read through
+-- core.addons.polestar (core 2.196+) by quest/polestar.lua. Polestar goals are translated to the engine's goal shape, the live
+-- step (never the step the window shows) drives the route, optional / na / skipped goals never hold a step, task goals are ticked
+-- once the rest of the step is done, and skip_current_step is the last rung. Movement, combat, loot, death, vendor and trainer
+-- come from Zygor Forever and drive the shared Axiom Navigation client through movement/axiom.lua only.
+-- 0.1.63 (2026-12-09, debug logs 18:31 on two mages; user: "not fighting back after kiting or fleeing", "not looting all killed
+-- targets", "Blizzard not casting", "cast at max range"): flee judges "dealing no damage" over the whole fight and the player's
+-- target (a healer that dropped its target left an idle second mob as "every attacker"), gives up after 2 pins (rooted), and its
+-- end restarts the chase clock (attackers were "marked unreachable" for the run's seconds and never fought); kite takes one
+-- slowed step per landed cast and its cast window starts when the backpedal ends; own kills: a flickering loot flag needs 3 s off
+-- before "already looted", "empty" never before one try while the game flags it lootable, 100 yd walk within 120 s of the kill;
+-- Blizzard waits out the cast gate's still-time after its hold instead of giving up, and logs why it is not cast; wards
+-- ("Absorbs ... damage") are no longer DPS spells cast as the pull. tests/test_polestar_questing_fightback_0163.lua.
+-- 0.1.64 (2026-12-09, user: "Use Polymorph spell on enemy target with highest health if 2 enemy targets, kill the lowest health
+-- enemy target before attacking the Polymorphed target"): mage.crowd_control - exactly two enemies in combat: Polymorph the one
+-- with the most health (any level), the kill moves to the other first when the healthier was the target. 3+ keep the old rule.
+-- Polestar Party keeps its own party Polymorph rules. tests/test_polestar_questing_two_enemy_poly.lua.
+-- 0.1.65 (2026-12-09, user: "ALWAYS Avoid targets being attacked by other players not in party"): targeting.claimed_by_other - a
+-- mob another (non-party) player tagged or fights is never picked and a kill taken while walking to it is dropped (quest
+-- engine); no option: the "Skip Tapped Mobs" / "Avoid Other Players' Targets" boxes are gone. A mob on us / our pet is always
+-- fought; a wounded untapped one is ours. tests/test_polestar_questing_other_players.lua.
+-- 0.1.67 (2026-12-10, user, shared with Polestar Party 0.2.43): no "Ranged attack distance (yd)" slider (casters engage at
+-- the spell's own maximum range); no "Defensives below %" slider - Spells tab "Defensive Spell Cast %" with a Health / Mana %
+-- per known defensive spell (castpct.lua), Mana Shield on by default; out of mana: Evocation at its Mana % behind a
+-- Polymorphed / frozen target, Polymorph a target in melee first (rotations/mage.lua mage.oom_plan).
+-- 0.1.66 (2026-12-09, user: "Check logs after 2 hours ... correct ALL issues"; logs 19:53-21:53, two mages, 10 deaths):
+--   rest in the water swims to the last dry spot (movement/swim last_dry) instead of pulling the next mob at 19 % / 1 %;
+--   hostiles at the body: revive 30 yd out on the side away from them (death.camp_heading); no "in range" 2 s after a release;
+--   the full rest after a resurrect comes before a far corpse walk (loot.needs_rest);
+--   corpse runs keep the body's height (N.too_high mode, walk_at_floor) - no 110 yd mountain-top target; flee keeps its layer;
+--   flee swaps its way at most every 2.5 s and gives up boxed in after 5 swaps (fights instead of pulling the camp);
+--   no casts while stunned (loss of control, the client's refusal) or with a walk of ours pending (sight walk Frostbolts);
+--   idle guard: an open kill / collect goal standing idle 75 s takes the next waypoint, 150 s holds the goal (10 min stand);
+--   vendor stuck clock held over gaps, failed-plan vendor spots repicked after 25 s; a quest giver that gives nothing 3 rounds
+--   holds its goal; Forever "vendor items cannot be read" skips at once; a teleport cast gets 6 s to land before a re-cast;
+--   the two-enemy Polymorph is cast only when the core would take it. tests/test_polestar_questing_log_fixes_0166.lua.
+-- 0.1.68 (2026-12-10, log fixes shared with Polestar Party 0.2.44): stuck-step watchdog paused (not restarted) by fights,
+-- steps with only held goals skipped after 90 s, held-goal lines said once (22-min Bug Catching Net loop); a turn-in no
+-- longer reads an old "Inventory is full" as full bags; death.lua no longer indexes a nil town after a camp revive spot;
+-- mana gem "nothing to conjure" once per answer; the debug log header names the product.
+-- 0.1.69 (2026-12-10, with Polestar Party 0.2.45, docs/POLESTAR_PARTY_AUDIT_2026-12-10.md G2/G3): sleepbag.lua accepts any
+-- indexable position (a failed bag spot is remembered where it really was) and has sleepbag.interrupt for an outside stop.
+-- 0.1.70 (2026-12-11, user: refactor and fix from the 12-10 / 12-11 logs of both clients): izi.me() nil is guarded in every
+-- closure (the "safe quest/guide" index error after a ship / at load); the player's continent in the Eastern Kingdoms is read
+-- from the UI map table / map id 0 (a Wetlands step PAUSED "on another continent" 9 min) and the status verdict clears; a
+-- failed 1000 yd leg halves the next leg for that goal; a goal given up for steep ground is held 45 s at that spot (no
+-- re-plan every 5 s); casts at a unit wait 0.6 s after a facing refusal; no pre-empt pull of an un-aggroed mob under 40 %
+-- health; "Stop and Turn on Sharp Turns" and movement/pivot.lua removed (no effect since audit L4); quest.party_tick moved to
+-- quest/party_assist.lua. tests/test_polestar_questing_log_fixes_0170.lua.
+-- 0.1.71 (2026-12-11, logs 2026-12-11 05:34 / 05:43: both ghosts logged out): a ghost gives up a camp revive spot (30 yd away
+-- from the mobs at the body) that it has not got 2 yd closer to in 20 s and revives at the body instead (death.lua, shared
+-- byte-identical with Polestar Party 0.2.49; tests/test_polestar_party_0249.lua section 4).
+-- 0.1.72 (2026-12-11, user): Mage mana gems (managems.lua, shared with Polestar Party 0.2.50): all four ranks (Agate 759 / 5514,
+-- Jade 3552 / 5513, Citrine 10053 / 8007, Ruby 10054 / 8008); out of combat the best learned Conjure Mana spell is cast when no
+-- mana gem of any rank is in the bags; in combat the best gem in the bags (cooldown up) is used when my mana is 40% or less and
+-- my enemy target still has 50% health or more. The old Citrine 50% / Ruby 35% rule is replaced.
+-- 0.1.73 (2026-12-11, two-client logs 13:45-14:38, shared with Polestar Party 0.2.51): mana gems wait USE_GAP s after a use
+-- and BAG_SETTLE s after a conjure (no "item was not found" / "too many of that item"); escape asks AXIOM from 30 yd, takes a
+-- heading anyway at <= 35% health and logs a refusal once per 5 s; target trinkets (Cold Basilisk Eye) go on the target in
+-- range; loot leaves an own kill never flagged lootable in 5 s; 0.3 s after a Blink before the next cast; "moving away to rest"
+-- once; packs count mobs down to 3 levels below; a far unlearned flight point is not walked to; a teleport's jump is not the
+-- Hearthstone's; no bag / equip / vendor work while casting.
+-- 0.1.74 (user 2026-12-11, shared with Polestar Party 0.2.53): a Mage with 1 or no Rune of Teleportation casts Teleport:
+-- Ironforge (with the last rune) or walks to the nearest reagent vendor, buys 20 and goes back to the guide (runes.lua);
+-- "Delete Grey Items When Bags Are Full" deletes only with no free slot, never a quest item or a class reagent, greys
+-- first, then outclassed low-level food / water; the class's own reagents are never sold or deleted; a completed quest
+-- whose turn-in (a later guide step) is within 100 yd is handed in first (quest/near_turnin.lua).
+-- 0.1.75 (user 2026-12-11, shared with Polestar Party 0.2.54): the Mage reagent vendors the user listed are in the NPC
+-- data the Rune of Teleportation run asks (data/reagent_vendors.lua, merged by npcdb.lua): Marla Bell (Riverglades) is
+-- now a reagent vendor; Kyra / Keldric Boucher, Owen Vaughn, Khur Hornstriker, Kurdrum Barleybeard and the Stormpike
+-- Quartermaster were there already and are pinned.
+-- 0.1.76 (user 2026-12-11, shared with Polestar Party 0.2.55): after a start (Start pressed, or a load that comes up
+-- started) nothing acts for 0.5 s, so the first actions are not all sent at once (main.lua start_held).
+-- 0.1.77 (plan 2026-12-11 "Polestar combat decisions on WoW Forever"): combatcheck.immune_for judges immunity for the
+-- PROPOSED action (damage by its school mask, crowd control by is_cc_immune of its category, snares by is_slow_immune,
+-- interrupts never) instead of one unmasked is_damage_immune; a spell the combat log saw IMMUNE is skipped only against
+-- that GUID for 15 s (a hit clears it); untouchable / immune adds leave AoE counts and the attacker list. Player control
+-- (movement flag 0x400, loss of control, IZI is_cc(0, mask)): a rooted caster fights in range, no chase / flee / walk /
+-- stuck accounting while immobilized, casts held while stunned (breaks pass), silence and school locks per spell school.
+-- Interrupts and spellguard share one cast identity (GUID, spell, cast / channel, start), re-read before acting; wards
+-- only for a cast known to be aimed at the player; Counterspell "landed" only on the player's SPELL_INTERRUPT.
+-- 0.1.78 (2026-12-11 object scan): the Sylvanas object-manager page marks get_visible_objects "Not currently implemented".
+-- targeting.visible_objects falls back to get_all_objects when the visible list is missing, throws or is empty, and
+-- avoidance.lua reads that shared scan. Untested in game.
+-- 0.1.79 (2026-12-11, user: "DO NOT implement any TBC code. Remove RestedXP API and related data, use Polestar Addon's and
+-- LibForeverData addon for all data sources"): new psdata.lua reads the installed Polestar addon files with core.read_file
+-- (class spells, talent builds, flight points, Polestar_Codex NPCs and item vendors). npcdb.lua is built on the Codex
+-- (vendor / repair / food / water<level> / reagent / poison / ammo / flight / class / profession trainer rows, heights kept;
+-- data/reagent_vendors.lua still merged); trainer trips use the Codex class trainers; merchants.lua no longer reads the
+-- local Zygor import files; spellbook asks Polestar's trainer spells; Auto Talents follow Polestar's builds (node / entry
+-- from the data); data/taxi_nodes.lua is Polestar's flight list with LibForeverData flight master heights; quest names and
+-- the quest diagnostic come from LibForeverData. Removed: QuestieDB (questiedb.lua + data/questiedb_*), the
+-- RestedXP / Zygor data (data/forever_spells, trainer_locations, world_import, zygor_npcs, zygor_talents), the guide-file
+-- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
+-- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
+-- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.81 (2026-12-11, user: "Finish correcting and coding the: combat_engage, combat.lua, locks.lua, starting with their
+-- requires and the movement/core fields they read. When all corrections have been made push the update"): the Mage Blink
+-- Away no-walk-back (movement/locks.lua Lk.after_blink, AFTER_BLINK_S 6 s; movement/combat.lua combat_engage stops the
+-- combat walk, faces and returns true) is released for certain - 0.1.80's encoded build could not be shown to hold it.
+-- Audit: every movement/core, nav (nav_holds / nav_reach), range, front, swim and facing member that combat.lua and
+-- locks.lua read is defined, and their call shapes match; tests/test_polestar_movement_members_0180.lua pins it. Untested
+-- in game.
+-- 0.1.80 (2026-12-11, user: "Fix player class Mage mana gem logic, Ensure the mage uses the conjured mana gems when mana drops
+-- below 40%", Mana Agate 5514): managems.lua uses the best gem in the bags at 40% mana or less, in or out of combat (not while
+-- eating / drinking or casting); the enemy-target >= 50% health condition is gone. use_self_safe gets { skip_moving,
+-- skip_gcd } (a gem is used on the move and off the global cooldown); a refusal is logged with the cooldown left. Logs of
+-- 2026-12-11 showed Mages fighting at 20-36% mana with a Mana Agate in the bags and no use. Untested in game.
+-- Also (user 2026-12-11, auto_attack_helper review): targeting.start_auto_attack no longer re-sends
+-- auto_attack:start_attack(WAND 5019 / RANGED 75) every 0.5 s - it asks core.spell_book.is_auto_repeat_spell first (on:
+-- nothing sent; no answer: a start already sent at this target is kept), as smart.lua's wand latch does. A second Shoot while
+-- the wand fires toggles it off. Melee keeps auto_attack:is_auto_attacking. Untested in game.
+-- Also (user 2026-12-11: "When the player blinks away from a enemy target DO NOT run back toward the enemy target, immediately
+-- resume DPS"): after the Mage's Blink Away sequence ends, movement/locks.lua opens a 6 s window (Lk.AFTER_BLINK_S) in which
+-- movement/combat.lua sends no combat walk toward any target, stops a running one, faces the target and lets the rotation
+-- cast at once (log 2026-12-11 19:16:47: "move_to (combat) ... 31 yd" 0.09 s after the Blink). Untested in game.
+-- Also (spell-selection review 2026-12-11, data/class_spells.lua, smart.lua, rotations/shaman.lua): Hunter Wing Clip is cast at
+-- the enemy (enemy = true; Frost Nova stays a self cast); Whirlwind's single-target entry carries the 8 yd area checks
+-- (def.area: no crowd-controlled or unengaged enemy within 8 yd of the player); Fire Nova counts and checks its area at the
+-- Fire totem (shaman.fire_totem_pos: our drop, still in slot 1, its age matching) and waits when that position is unknown;
+-- "Use My Rotation Order" tries every catalog entry of a spell at its one row (Earth Shock interrupt + damage, Whirlwind
+-- aoe + damage); pet rows stay with the pet maintenance (out of combat, pets.maintain); Fireball waits only for a slowing
+-- bolt that can cast now (c.can_cast: cooldown, school lock, silence, power); Cold Snap honours the Ice Barrier / Ice Block
+-- boxes; Cure Poison / Cure Disease / Purge are listed under a Utility section. Untested in game.
+return {
+    name = "Polestar Questing",
+    short_tag = "PQ",
+    description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
+    authors = "BLIZZ - Anthonyk",
+    author = "BLIZZ - Anthonyk",
+    version = "0.1.81",
+    folder = "Polestar_Questing",
+}

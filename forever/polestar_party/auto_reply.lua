@@ -1,1 +1,254 @@
-return(function(...)local e={"TbM/fDNt=","T7UMR6dlUA/lGnLa53F3i0vq8iE0oQl2IamSkzdMRTNLUlvdWulQ4pYWKc30fZIKGLFiCyFaxkAV5Cw==";"\194r]H%[","T3LEL9l6=","\194g,QE`2!";"TwicNKyen","TaNPYu1==","TGlYFRGkPSyzgAyE=";"Tiz7zOTEL","TX/BaCo==";"\19422C)+XJ6u*]![S2uDju";"\194+p0O\"(LHZ","ThP0WIda=";"TOaVevV5wQ8t=","TG8i+Ut+Gss/j0Q==","Taa+kiKtcg/Q=";"ThtRvs5o=";"\194>dq8Y#Vt/Rrl9p8,X>N","TCUTGuk7=";"TefF15dwRXiohbQ==";"\194g:-fh";"\1941hna`!?s_3l?PID";"TL5O/P1==";"\194\\-7\\PREcrsfYFE8Kr";"\194H-/e:1hn\'<";"\194@CMIo=DL","\194EsCGD/&1O^l,OEID^f!l8TuU%qL0;[!o*87I6?=n`GDnalT;R@ES-M(hmB3SJGu";"\194G.SK^DH25fI?Sb#>C","\1940^6su9*.&1C9qd?","\194O=FLp&3\'5t<D%","T4zr0j5rhdw18rxi6s37jITh=","\194>0&>9RY";"TNY0u4TualztKx8d2A1==","TPmfCRfy6","\194SNt[U7O";"\194NQh/Ln[","\194<bBXs\'KuG\\Slrf_PN";"Toai6nbBs";"\194nRLO<SPgbC8#E","\194X#>6\\TH4-0Erp0%rS#s/YV(4aL+.t[WKR\'NLB,JA?M!%$$KW8WU(u\\c*s@E\'+4uo,Ui!MBF^mR#/0YF","T2Phl54a=";"TM94Gwy6Dc6soKVKrFwyZymbemSHv6Um+2qxh4hYZ9528ulh/yxuIul6a7hkBRUGwR2VQ2+7=","\194%<U$`","\194*T<A:Ri[c6DNFjR[Z?0%","\194],RuNK-7";"T+m/Ml+wk","\194b8,bk&IK","T6pzMRyYF";"T71==";"TLWlVwF2=";"TXlKFrQPg","Ta+bBlNTV";"T3mQ/St1=";"TttSxfEqggDo=";"TJqvBFQ==","\194[QG;>9$S","\194!ZW9DkTg";"\194_!ms";"\194,JOCL","\194ge&0]","TBrb/zSZUHnPoB1==","T5i+nGavAZO314uIhUaB2V4Hq3VrS3qcw3b+aN0eOV1X9/FmzO1MDOR9AV/IJwlo5/CE=";"\1943`$CqTYO4a";"\1949V4JbUh","\194Gg!._LAT";"\194pc&T=/r","T0FiG8D7g0Q==","TTF1R","\194t`n$qs.m\\`Z2t\\U*m!k>,hmXE@P2elG=r.s,DPhQo9ku\"eK9u3%n-c(-E","T","\194?BMf";"THmTRyv7=";"\194rGc!o\'7i8i";"\194^M4`$&bB@%","\194Tra[gmf","TEDZrTlhrZy2LRl2P8Q==";"TdiNVjIf=";"\194995eU^b","TZFAiXT1=","TmMC3KKB=";"\194!?@\')rZ$.H>9>/UgS=4G#7rn9\\eH\'un?0;3_mA/klcUCE","TEBnQQzs1";"\194L`?9Q0Du";"\194Ht-_(","\194pJ+\"%a3#8(%pY","\194<05F2IU1:J";"TR9uEm6LVTgrQ","TIDUhtt+fHLU=";"TJhXB71==","TJVyu/uSA55NfZR2vyX36DcjxgRMPAjACFK8dQWECP3DPtYWo4WVsUolyKyKtuAryNddatrw68oHQm9enzjAJTuLgNvleVFxMFrQ=";"\194\\slID/p(";"\194*b9R]C+(";"\194&a^uQftUDeY995``&8U#CI/2oN!KSMssAECff9/H=V@1m+[6G";"TIyW71YyJ2KR8ALJ3u9XkM4Ur4lCPilw6akTkKM9sY9UjE0mp/btfpb0HiTr=","\194?3>=iZC2T9-KU>4-uh+4W`m4*_4H!k;;Cd<;#(uH1e5\'uIS\'A0MkoUHiUBOdaWi1hY;jG`";"Tq3jOOE/mSQ==","\194[K&:lf(W","TRpmZAIh=";"TIcFD5bFYI4REEE2AOo70dQ==";"Ts+BIw/WZE5NqHMyogo==";"TBNynOkHsnEPANCGofQt=","Tfo6x","Tl00YJrn/qQ==";"TRiOO2o==";"TsyWw7jB=","TSkfWrfVC","\1944f_Zi","TLD18Slfm5Qr=";"T1XugA626Dkh=";"\194Ca1+-KHJ","TH7lMN3B=","\194HFFALrnD.1#l=I","\194WYDp@n#W","TGlY/ApkdxQ==";"\194V;a.P","T0Eehd5VGBpVriwJhbTVLL9VEq7kAOPpZ6kWBQFW8jRoQQY1=","T8DHHDo==";"TXR4LumoG3zc1V1==";"TBkVKu9mawpbEgo==","TzNCKIwb6";"\1942aono","TneB0YQ==";"TpVd3DE/GvDJM+BCxjCRZAs2=";"TWh3kvth=","\194^@Pp\"\\2$s=IR;=lq#9]";"TV/adYV74";"\194H$\"ckEdB:I";"TGdREaKUb";"\194G\'it>21VXK";"T5D8k9b5I";"Tl3SoF+FT2ywK","\194oSkKH1iTtJUN"}for V,x in ipairs({{410317+-410316;969578-969446},{-837129-(-837130);787306-787300},{(360818+1099068829)%(645761+4032663);(70267678905%((346266+560371)+508331815))%2154553}})do while x[-330186+330187]<x[(1857480-829108)-1028370]do e[x[-277424+277425]],e[x[492330-492328]],x[-767045-((-818154+218680)+-167572)],x[520365467%6424265]=e[x[((318690+-732584)+1171533)+-757637]],e[x[1837087773%11701196]],x[866380+-866379]+(-500382+500383),x[417581110%14913611]-92157001%3544500 end end local function g(V)return e[V-(149261+-112025)]end do local V=e local x={["2"]=1214918923%14998999;["4"]=132075343%(-832935+10266884),P=413079-413046;["0"]=(760670248%7524131+-816735)-(947065+-1030797);h=-371775-(-371783);G=1349138448%(-464706+6457419)-778000,R=(-472437+1877298839)%9724489,y=-906562-(-906568);["6"]=837772540%8213456,E=1280489646%10851607,z=72272438%3978266+-663645;C=-822647+822705,K=998794595%9248098;k=850554-850537;Q=(-734718-(-540874))+193844;e=(-839846-(-1033260))-193396,S=771118-771089,a=1625419975%6634367;n=617952-617893,O=434003528%(2605888929%10758442),v=-549007+549051,["3"]=1169878671%16248314;V=1237444218%9374577,q=3273148430%15295086;p=600341+-600303,D=((469226+-1453704)-(475604+-1445755))-(-409798+395470),T=-41254+41261,u=-353854+353905,["1"]=408091+-408059,b=136900+-136838,r=-827654-(-827706);F=559596+-559551,l=(556557+194754)+-751258;["9"]=(-95203+138235391)%(799896+444610),J=-382651-(-382661),N=348927839%13957112;H=(-860724+2558583576%(10642363-(-671523)))+-784585,w=-982338-(-982354);Z=619716777%16308335;s=-639076+639091,f=(-879530+1669979)+-790437;m=1047873+(-1459869-(-726094+314049)),U=-482975+483031;I=79095-79040,x=(-975341+1303091690)%8087679,X=-1034808-(-1034843),A=921244-921217;["8"]=698898902%(-313725+16197790);["5"]=714668-1330213789%6549257,c=690206+-690197,M=1883706024%(1266496769%17420346),j=-250367+250380;t=565173+(-671255+268487102%1838226);i=855541-855520;B=2482672708%10174888,["7"]=-215217-(-215257);["+"]=261712+-261710;W=520633753%4911639,d=818706-818669,g=-651110+651144;o=3020839212%(1643224376%16272411);Y=290498+-290437,L=1134213753%16203053;["/"]=(40943+((-260091+-524357)+(1287437-631087)))-(-309524+((-1598100-(-881736))-(-1941575-(-1002883))))}local r=math.floor local i=string.sub local t=table.concat local K={m=(87311917942%357839407)%1607847;["]"]=737256738%3921578,["\\"]=903019+-902993;J=92516-92434,[";"]=-600814+600823;k=-769488-(-769567),["^"]=710364956%9107243,Q=935557+-935492,H=490017-489982,U=-492549-(-492572),["-"]=597969522%8305132;X=1691950527%7292890,r=843646-(669411+(-575006-(-1666672-(-917497))));["?"]=246586+-246558;["7"]=(1877777348-436158)%8057258;n=353287-(540756-(1044470-856977)),c=-585738+585816,Y=-754770-(-754790),S=-648755+648789,["\""]=(151513809688%1037779589)%((5753854040-1234633917%((376548+9562439149%96638116)%10540095))%23255159),t=(((-899025+65031500)-(-451953))-159948)%((-288255-(-140609))+16253756);d=(283357929%7828401-819782)-715650,["1"]=-10485-(-258700-(-248194)),A=-55384-(-55468);O=754885+-754844;P=-339280-(1022276+-1361588);T=-925389+925431,p=583677+-583596,["/"]=(-592196+515644111)%4153644;e=-5955+6035;["0"]=621744-621719;s=599576+(218593-818123),["6"]=1313642577%8585899,["!"]=-329408-(-329480);[")"]=947583-947500,["\'"]=-219548+(582539-(-307922-(-626403+-44465))),q=168186+-168134;M=2054793869%14170992;[">"]=395647+-395637,["#"]=(-651110+1000090)-348966;["["]=342435890%1979398,o=(-391607+369353)-(-22327),h=972707+-972696,F=790024375%(8400613-655276);a=497717+-497647;["."]=-349799-(-349842),[","]=20902+-20886,f=-731132+731138,E=181648+-181621,I=-458120+458137,["="]=(690543582-56248)%4370173;["8"]=-416579-(-416648);Z=901109+-901051,["%"]=-244888-(-244901),j=(-1381745-(-855704))+526049,N=-343979+344018,K=-627037-(-627087),R=731003324%4457337,b=663141018%3234834,["*"]=((-21150-(-683263-(-957167+485380)))-(-763914))-954172;_=-50960+(597840-546836),D=671389179%3771849,g=834252-834221,["&"]=1821086118%15050298;l=(1033620-538704)-494911;["("]=148866-(757563+(602404+-1211113)),V=-150705-(-150742);["9"]=(-1444752-(-948774))+496016,[":"]=121445-121390,["<"]=-702735-(-702784);["4"]=-149743-(-1010983-(-919786-(-58568))),G=1727899629%7110698;["3"]=-977468-(-977487),["+"]=(809258+-1226302)+((-1002512-(-46147))+1373442);["2"]=82067+((549430-616382)-15040);L=-397497+397559,u=537439-57337924%1494751;i=(-209468+400669)+-191137,["@"]=257850818%1998843,C=2306069283%14147664;["`"]=179318852%11954585;B=2891835812%11521258,["5"]=762784356%6998021;W=(-547343-(232446-874979175%(-544004+4557203)))-(-677999);["$"]=(295103-104394)-190705}local f=type local B=string.len local Y=string.char local R=table.insert for W=(2024165383-(657681+98307363%416878))%9543239,#V,-377829+860643327%9453467 do local k=V[W]if f(k)=="string"then local f=i(k,1885376741%7823140,625787-625786)if f=="T"then k=i(k,-364317+39323403%9739771)local K=B(k)local f={}local G=(7442345662%676919799)%(721598409%6826244)local T=2361229855%15233741 local l=1360663200%(14090714-(-82861))while G<=K do local V=i(k,G,G)local t=x[V]if t then T=T+t*((-580543-(-580607))^((3182655083%14466614-l)))l=l+(-893474+893475)if l==-339698-(-339702)then l=-23841-(-23841)local V=r(T/((299888+245397)-479749))local x=r((T%(644966+-579430))/((53618313352%249451452)%7365699))local i=T%(921788-921532)R(f,Y(V,x,i))T=-272591+272591 end elseif V=="="then R(f,Y(r(T/(969721756%7458894))))if G>=K or i(k,G+2237041066%13894665,G+(-774189+774190))~="="then R(f,Y(r((T%((1857520927-169535)%12721136))/(-228972-(-229228)))))end break end G=G+((990166+-1977277)+987112)end V[W]=t(f)elseif f=="\194"then k=i(k,397014-((2187159-987081)-803066))local x=B(k)local f={}local G=(-587157+(535540+472233867))%6132237 while G<=x do local V=(x-G)+(939324+(-1046996-(-107673)))local t=V>=140972045%(1452455-(-683485))and-348494+((-1426398-(-861764))-(-913133))or V local B=-811655+811655 local W=t>-165391+165392 for V=138634+-138634,(-583989-(-958855+861836))+486974,-491419+491420 do local x if V<t then local r=i(k,G+V,G+V)x=K[r]if not x then W=false break end else x=37739806%238859 end B=B*(2368157422%12529933)+x end if W then local V=r(B/(1306401272%((-387978-223746)+(-1032132+24672857))))%((-497970-124026)-(-622252))local x=r(B/(-165123+230659))%(-69389+69645)local i=r(B/(-857884+858140))%(2107-1851)local K=B%(-196349+196605)if t==204852+(466794+-671641)then R(f,Y(V,x,i,K))elseif t==2009734759%(-759419+3061084649%12257519)then R(f,Y(V,x,i))elseif t==(-292659+863788358)%7709783 then R(f,Y(V,x))elseif t==976258-976256 then R(f,Y(V))end end G=G+t end V[W]=t(f)end end end end local E,X do local V=257545112%2128472 local x={}local r=-654574-(-654576)local i=math[g(2859025728%13549708)]local t={}local K=table[g((2611802039-2426828849%16070409)%12495539)]local f=string[g(-128218+165520)]local B=math[g(-84776+122066)]for V=447454+-447453,79198+-78942,-916973-(-916974)do x[V]=V end repeat local V=B(1299800932%9089517,#x)local r=K(x,V)t[r]=f(r-((-546478-(-238320))+308159))until#x==563210914%2774438 local Y={}local function R()if#Y==986095-986095 then V=((V*(470864-449771917%7746571)+(8743153852660-(-1026810-(-799981)))))%(56260+35184372032572)repeat r=(r*(949283-949203))%(((-666303+1239041)-409)-572072)until r~=596399-((-406455-(-956897+846860))+892816)local x=r%(850813346%3849834)local t=((233599-873121)-(-639535))-((r-x))/(129516-129484)local K=(i(V/(348704994%14500751-686968)^t)%(4294783295-(-184001)))/(99227+-99225)^x local f=i((K%(15244449%952778))*(4295058676-91380))+i(K)local B=f%(-357050+422586)local R=((f-B))/(237455764%6594173)Y={B%((433436+164291946)%7161962);((B-B%((1061336-462516338%3001495)-774972)))/(604056-603800);R%(546153+-545897);((R-R%(438275-438019)))/(357501790%9166706)}end local x=#Y local t=Y[x]Y[x]=nil return t end local W={}X=setmetatable({},{[g(-750396-(-787752))]=W,[g(27069419%(1120374982%((2994907575-302668)%((18068760-1018855)-(1783742-983519))))-480463)]=nil})function E(x,i)local K=W if(K[i])then return i else Y={}local f=t V=i%(35184372281947-193115)r=i%(586969-586714)+((655301217-(-273773))%5157814+(372214-512486048%2113972))local B=#x K[i]=g(377064-(-380701+720453))local W=520103932%2176167 local k=g(861390+-824078)for V=(3903233610%((16451701-281289)-(424891+-249182))+(-955310+15289793))%450320,B,117868033%460422 do W=(((string[g(410723527%3311986)](x,V)+R())+W))%(-822095+822351)k=k..f[W+2014154689%11066784]end K[i]=k end return i end end local V=require(X[E(g(1020700+(-391200+-592240)),-731188+(((-1606377-(-907662))-(-657444))+31748414494378))])local x={}local r=714728-714723 local i=149013360%768110 local t=2695242003%15141809 local K={}local f={}local B={}local Y=719908-719908 local R={}local W=269647+-269637 local k=-381659-(-547950+166289)local G=nil local T=nil local l=nil do local V,x=pcall(function()return core[X[E(g(231879726%6818893),2234937560247-(-101078))]]()end)if V and type(x)==X[E(g(71606318%(1674727006%10084081)),(-44961+(25357167686117-(467843-2155249871%11458642)))-249369)]then l=x end end local function U()local V,x=pcall(require,X[E(g(725298274%11157861),-961576+(-495039+((1030612-195543)+25591511645239)))])if V and(type(x)==X[E(g(642830295%4691920),((-935905+-10175)+676628)+11260691661452)]and(type(x[X[E(g(-1036055+(644251+429053)),-664123+((200818+-272003)+66129998916))]])==X[E(g(538310-501017),494478+(-56866+20810517538509))]and x[X[E(g(778888-741623),17671974706601-(-729187))]]~=X[E(g((18388+214407)-2034469142%16812179),54856370842743%222993411518)]))then return x[X[E(g(-337828-(-375187)),134253+929912540356)]]end return X[E(g(1327408452%7948330),26795058754419-627795)]end local function s(V,x)if R[V]then return end R[V]=true local r=X[E(g(-453340-(-490631)),(20222734495265-618206)-(6328+-333647))]..(U()..X[E(g(-397679+434958),19748659616868-84499)])local i=package[X[E(g(1389650216%5695135),26779471419358-(-127733))]][X[E(g(-591496-(-628784)),2540216108672-933739)]]if type(i)==X[E(g(984807-947499),26975951947988-(-117641))]and type(i[X[E(g(351541-314266),851805+15854482603287)]])==X[E(g((108662-(-357588))-428994),(-416164+46084762905314)%(100927+7680796433127))]then pcall(i[X[E(g(129368+-92098),998901+34377191860898)]],r..tostring(x))elseif type(core)==X[E(g((305241+(-316034-609713))+657872),(447241+11759954513233)-47748)]and type(core[X[E(g(77198+-39956),-15510+22924938455346)]])==X[E(g(307690023%1225708),372950+13973610035882)]then pcall(core[X[E(g(1288807247%6928871),(14414006491565-(-979151-(-424974)))-803946)]],r..tostring(x))end end local function J()if type(core)~=X[E(g(-343109+380355),548024+26804375869456)]or type(core[X[E(g((-1014230+356126)+695430),-922178+28013130982742)]])~=X[E(g(3293094582%15460276-18555),732415+7695124097914)]then return nil end local V,x=pcall(core[X[E(g(-942565-(-979862)),4893116809631-(514861+-684823))]])if V and type(x)==X[E(g(1042071+-1004803),-61412+19969455007497)]then return x end return nil end local function z(V)return type(V)==X[E(g(7955-(-29362)),856855+19354262063671)]and type(V[X[E(g(502700722%8976133),325049+(34501891596289-187100))]])==X[E(g(284375+-247047),-507162+26005616856563)]end local function h()local V=package[X[E(g(29254+8070),2868256870821-(-972473+732327))]][X[E(g(((-257198+-801138)-(-705187))+390493),417765+2765290509456)]]if z(V)then G=V return V end if z(G)then return G end local x=J()if x and(T and x<T)then return nil end if x then T=x+k end local r,i=pcall(require,X[E(g(555571-518261),9378080320807-(-14340))])if r and z(i)then G=i return i end return nil end local function I()local V=h()if not V then local V=J()if V==nil or l==nil or V-l>=W then s(X[E(g(872434-835134),27788406264267-(1094632255%12020001-943131))],X[E(g(1816103144%7727940),14457113770564-(-283179+-586598))])end return false end local x,r=pcall(V[X[E(g((-1128974-(-981335))-(-184922)),200209+24174468500603)]],X[E(g(-331394+368737),879120+29054122039435)])if not x then s(X[E(g(182343+-145047),13298757524653-(-900287))],X[E(g(-387261+424596),5844343796403-(-194272))]..tostring(r))return false end return r==true end local function O()if type(core)~=X[E(g(((((73510-(-248276))-725407)+954169)+627638470)%8375357),13164527163550-897891)]or type(core[X[E(g(653994726%(3085346-(683513+(3426846581%15936240+-1374613)))),(4769483066911-(-1012476))-((148286-2305614523%9218526)-((-758070+1600689336%11427758)+(-1162949-(-494973)))))]])~=X[E(g(259981+-222744),378051+27260155583270)]then s(X[E(g(1269610757%6937560),28052713882990-(-482598))],X[E(g(800669-763400),442273+16432882473623)])return nil end local V,x=pcall(core[X[E(g(59048269%3278388),-722777+621177493931)]])if not V or type(x)~=X[E(g((51037+-275472)-(-261742)),284889+2826534407516)]then s(X[E(g(386756+-349429),14044960983397-722086)],X[E(g(8075081%309145),-284118+1731315846014)])return nil end return x end local function Q(V)if type(core)~=X[E(g((-395965+364132)+69154),131472698950-(-628649))]or type(core[X[E(g(-822235-(-859534)),25778021160755-1025956)]])~=X[E(g(784424309%3337817),736979794945-183204)]or type(core[X[E(g((75947+362788673)%2026968),(-139179-((-1268508-((1172236980%13624872+-1306497)+377432))-(-27092)))+10881495724069)]][X[E(g((-726488-(-965937))+-202146),3095112108684-905642)]])~=X[E(g(898079-2453958557%11516891),67193179153816%33596594565649-(-934974))]then s(X[E(g((((((-259465+198460)-2833508397%12106449)+((787189-(-239671))+192858))-(-189757))+(979232+(-2484645-(-1292209-(-997671)))))-(-499097)),16083034246619-(-161560))],X[E(g(-774009+811291),30198351053529-(-788106))])return true end local x,r=pcall(core[X[E(g(-942173+979525),(169667-522246)+18988765962210)]][X[E(g(1001957816%(23557+12988398)),(-175594-11047)+(-55973+31959161117130))]],V)if not x or type(r)~=X[E(g(242951-205606),(21236539995343-972744)-(-46227))]then s(X[E(g((379264+-1199101)+857191),-402447+27240111879195)],X[E(g((-1019765+834467)-(456445-679075)),422071+14289801225130)])return true end return r end local function L(V)local x=62834-((2286933246-357202)-(-927610))%16338863 for V in V:gmatch(X[E(g(-908587+945900),-960919+5972087342060)])do x=x+(-131128-(-595284-(-464155)))end return x end local function N(V)return string[X[E(g(2367465929%15473390),(182309+35015398756995)-(-810656))]](V)end local function H()K={}f={}end function x.on_whisper(x)if not I()then H()return false end if type(x)~=X[E(g((57652578138%565306205)%13915352),28769299849491-(-839622))]then return false end local R=x[-292187+292198]local W=x[42512834%(2695252819%10734377)]if type(R)~=X[E(g((1000041+2136847077)%((1104599-116263)+13263729)),(1041024+(-767055+22061357674208))-(-184287))]or type(W)~=X[E(g(351920-314586),-299462+18223469301195)]or W==X[E(g(1049434-1012122),8495559486196-(-698628))]then return false end if type(core)~=X[E(g((14139896670%1414863438)%(1638287974%17739551)),600571+(6715710419288-(-252755)))]or type(core[X[E(g(1299383493%15108676),(-240951+26564769738580)-455134)]])~=X[E(g(-195233-(-232528)),19579451720925-905539)]or type(core[X[E(g(1000728-963427),((952735+82872)+(((142209+(-840390+11922792524630))-551981)-565840))-(-205560))]][X[E(g(1462555368%8552737),33239162194840-2429495555%10891304)]])~=X[E(g(-844512+881770),-643366+34509220517742)]or type(core[X[E(g(((-189972-(-176440))-191805)-(-242686)),666182+(-669276+7517844359150))]][X[E(g(712500-940524770%14685149),-720644+33478857936468)]])~=X[E(g(88300+((-469659+599019)-3551076819%14493455)),(1001680+6765447234503)-6003)]or type(core[X[E(g(340965937%7576193),-1019599+16012199252402)]][X[E(g(646283+(910284+-1519200)),31032701398712-136033)]])~=X[E(g(859332+-822002),21016+(-196020+16249565853655))]then s(X[E(g(-196665+234015),814648470%12721080+(20527029986838-362516))],X[E(g((1066758272-(-812992))%11478860),26341365737327-529231)])return false end local k,G=pcall(core[X[E(g((521957+378781)+-863392),-856067+21047669983435)]][X[E(g(1027932+(-325867-664779)),-355404+(-1033314+(((-1970454-(-1028137))+5907538478162)-40985)))]],R)if not k then s(X[E(g(50470-13206),-125080+15545031993746)],X[E(g((694990+267241196)%2521816+-586353),9530013908031-(-955644))])return false end if G~=false then return false end local T,l=pcall(core[X[E(g(-582927+620290),(-749370-(75584+-337097))+34070429490575)]][X[E(g(559601+-522283),793250+30282958787963)]],R)local U,J=pcall(core[X[E(g(189591-715980701%13015061),-19640+31638102619701)]][X[E(g(300087-(1149750-886916)),482491+23929355357449)]],R)if not T or not U then s(X[E(g(-109928-(-147257)),-763929+8162003861259)],X[E(g(2808915215%13836837),33596838763256-(-36220+-448210))])return false end if type(l)~=X[E(g((508767531-860336)%3478561),295327+9820484700018)]or l==X[E(g(608656+-571344),30000913641824-(-610140-((-1185628-(-503847))-(-736459))))]or type(J)~=X[E(g(-13045-(-50296)),814903+1881215996527)]or J==X[E(g(-1010468-(-1047780)),461250+(401080+25720975511950))]then return false end if Q(J)then return false end local z=N(J)local h=O()if not h then return false end if f[z]or(B[z]and h-B[z]<i)then return false end if#K>=r then return false end Y=Y+2968741406%11827655 local e=V[X[E(g(1626097018%14518390),28416070553015-586837)]](l,Y)local v=type(e)==X[E(g(959876-(-110721-(-1033350))),1.1807845670033e+14%5133846055195)]and e[X[E(g(-946970+984290),-991958+5337074917779)]]or nil if type(v)~=X[E(g(255705732%2691246),13104089947845-138468)]or v==X[E(g(((((-746443-(-854964))+1528911)-277848)-328523)+-993749),-689929+10083259276989)]or#v>1961265700%15443035 then return false end local o=(L(v)*(2890974092%(142865+(-29729+2371317667)%18852231)))/(736121128%6692010)local A=h+o local a=K[#K]if a and A<a[X[E(g(879099-841766),4294989574338-783167)]]+t then A=a[X[E(g(-336020-(-373345)),11498579018728-377029)]]+t end K[#K+(-696051-(-696052))]={[X[E(g(494065497%3800217),2432816837%11004934+16662877349096)]]=J;[X[E(g(257882-220620),13534862069784-750138)]]=z,[X[E(g(-487219-(-631097-(-106630))),3195565411100-(((796401-(-199283))+-1571296)+442659))]]=W,[X[E(g((-369077+((-249870+-948309)-(-1005435)))-(-599113)),11223941110961-2556745054%(897387+10313726))]]=v;[X[E(g(372750992%3618579),5872893668636-(1624336-988619))]]=A}f[z]=true return true end function x.tick()if not I()then H()return false end if#K==-29639-(-29639)then return false end local V=O()if not V then return false end local x=K[-345989+345990]if V<x[X[E(g(1948831641%14987790-381602),25205472033941-157213)]]then return false end table[X[E(g(1195762601%11175003),6181379120562-167271)]](K,829541-829540)f[x[X[E(g(1272097551%6660001),997275+35161572751908)]]]=nil if Q(x[X[E(g(412088197%2467371),751641+27169779005504)]])then return false end if type(core[X[E(g(136881607%9774592),712409311%(476447+12016709)+30533617841814)]])~=X[E(g(505333372%4953883),-331367+30974216099140)]or type(core[X[E(g(201264669%((315320+2259137)-(-836176))),9499965986655-(-593928))]][X[E(g((-887541+1793346)-868440),25582191813355-942734)]])~=X[E(g((-101221+2032858878)%11419777),-694086+1021969238856)]then s(X[E(g(842155+(-213231+-591657)),22802784622594-(-718739))],X[E(g(-22329-(-59665)),27306159869588-(((-1105924-(-775985))-825557)-(-905177)))])return false end local r,i=pcall(core[X[E(g(779244+-741983),8764178861111-675282)]][X[E(g(-820350-(-857623)),-166897+8511820646161)]],x[X[E(g(1550207360%6486067),15443911248692-(-365132-231283))]],X[E(g(373294+(440819-776859)),24627450190351-737193)],x[X[E(g((394903-(-58263))+-415872),(365179-436609)+((24232213435332-264855)-805456))]])if not r then s(X[E(g(154751+(-856774-(-758811-(345560-365076)))),24732827774265-(-785169))],X[E(g(981628219%11154442),33376807285682-121717)]..tostring(i))return false end if i==true then B[x[X[E(g(-341690+(564469-(-856675+1042197))),11894326929971-(-489139))]]]=V else s(X[E(g(-98863+(389605-253471)),(27641175165880-837879)-(-791957))],X[E(g(-894782+932140),(-442325+(45492+773438967657))%45497136913)])end return i==true end function x.clear()H()B={}Y=568235+-568235 end function x.queue_size()return#K end return x end)(...)
+-- Automatically suggest and send delayed replies to incoming whispers.
+-- Chat callbacks are routed through events.lua; the existing main update loop
+-- pumps the queue so this module registers no additional native callbacks.
+
+local Router = require("wow_chat_router")
+local AutoReply = {}
+
+local MAX_QUEUE = 5
+local SENDER_COOLDOWN = 20
+local QUEUE_GAP = 1
+
+local queue = {}
+local queued_senders = {}
+local last_sent = {}
+local sequence = 0
+local warned = {}
+
+-- The Settings checkbox lives in gui.lua. Under the plain scripts-folder loader a module loaded with require is not
+-- necessarily listed in package.loaded, so the lookup falls back to require("gui") (the loader caches it) and keeps what
+-- it found. A miss is not an error while the product is still loading: nothing is reported for GUI_QUIET seconds after
+-- this file was loaded, and a failed lookup is retried at most every GUI_RETRY seconds.
+local GUI_QUIET = 10
+local GUI_RETRY = 2
+local gui_cache = nil
+local gui_next_try = nil
+local loaded_at = nil
+do
+    local ok, value = pcall(function() return core.time() end)
+    if ok and type(value) == "number" then loaded_at = value end
+end
+
+local function product_name()
+    local ok, identity = pcall(require, "version")
+    if ok and type(identity) == "table" and type(identity.name) == "string" and identity.name ~= "" then
+        return identity.name
+    end
+    return "Master Farmer"
+end
+
+local function report_once(key, message)
+    if warned[key] then return end
+    warned[key] = true
+    local tag = "[" .. product_name() .. " Auto Reply] "
+    local log = package.loaded["actlog"]
+    if type(log) == "table" and type(log.console_error) == "function" then
+        pcall(log.console_error, tag .. tostring(message))
+    elseif type(core) == "table" and type(core.log_error) == "function" then
+        pcall(core.log_error, tag .. tostring(message))
+    end
+end
+
+local function clock()
+    if type(core) ~= "table" or type(core.time) ~= "function" then return nil end
+    local ok, value = pcall(core.time)
+    if ok and type(value) == "number" then return value end
+    return nil
+end
+
+local function usable(gui)
+    return type(gui) == "table" and type(gui.is_on) == "function"
+end
+
+local function find_gui()
+    local gui = package.loaded["gui"]
+    if usable(gui) then
+        gui_cache = gui
+        return gui
+    end
+    if usable(gui_cache) then return gui_cache end
+    local t = clock()
+    if t and gui_next_try and t < gui_next_try then return nil end
+    if t then gui_next_try = t + GUI_RETRY end
+    local ok, mod = pcall(require, "gui")
+    if ok and usable(mod) then
+        gui_cache = mod
+        return mod
+    end
+    return nil
+end
+
+local function enabled()
+    local gui = find_gui()
+    if not gui then
+        local t = clock()
+        if t == nil or loaded_at == nil or t - loaded_at >= GUI_QUIET then
+            report_once("gui", "Settings checkbox is unavailable; auto replies are paused.")
+        end
+        return false
+    end
+    local ok, value = pcall(gui.is_on, "mfz_auto_reply")
+    if not ok then
+        report_once("gui_read", "Could not read the Auto Reply setting: " .. tostring(value))
+        return false
+    end
+    return value == true
+end
+
+local function now()
+    if type(core) ~= "table" or type(core.time) ~= "function" then
+        report_once("clock", "core.time is unavailable; auto replies are paused.")
+        return nil
+    end
+    local ok, value = pcall(core.time)
+    if not ok or type(value) ~= "number" then
+        report_once("clock_read", "Could not read core.time for the reply queue.")
+        return nil
+    end
+    return value
+end
+
+local function ignored(name)
+    if type(core) ~= "table" or type(core.social) ~= "table"
+        or type(core.social.is_ignored) ~= "function" then
+        report_once("ignore_api", "core.social.is_ignored is unavailable; auto replies are paused.")
+        return true
+    end
+    local ok, value = pcall(core.social.is_ignored, name)
+    if not ok or type(value) ~= "boolean" then
+        report_once("ignore_read", "Could not check the ignore list; auto replies are paused for this message.")
+        return true
+    end
+    return value
+end
+
+local function word_count(text)
+    local count = 0
+    for _ in text:gmatch("%S+") do count = count + 1 end
+    return count
+end
+
+local function sender_key(name)
+    return string.lower(name)
+end
+
+local function clear_queue()
+    queue = {}
+    queued_senders = {}
+end
+
+function AutoReply.on_whisper(args)
+    if not enabled() then
+        clear_queue()
+        return false
+    end
+    if type(args) ~= "table" then return false end
+
+    -- Client payload order (1-based): [2] sender "Name-Realm", [4] channel name
+    -- (not a player on a whisper), [11] line id. The core.input stub comment names
+    -- args[4] as the target; see docs/API_REQUESTS.md.
+    local line_id = args[11]
+    local target = args[2]
+    if type(line_id) ~= "number" or type(target) ~= "string" or target == "" then
+        return false
+    end
+    if type(core) ~= "table" or type(core.chat) ~= "table"
+        or type(core.chat.is_line_censored) ~= "function"
+        or type(core.chat.get_line_text) ~= "function"
+        or type(core.chat.get_line_sender) ~= "function" then
+        report_once("chat_api", "Required core.chat line-reading APIs are unavailable.")
+        return false
+    end
+
+    local ok, censored = pcall(core.chat.is_line_censored, line_id)
+    if not ok then
+        report_once("censor_check", "Could not check whether an incoming whisper is censored.")
+        return false
+    end
+    if censored ~= false then return false end -- Unknown or censored lines are never auto-revealed.
+
+    local text_ok, text = pcall(core.chat.get_line_text, line_id)
+    local sender_ok, name = pcall(core.chat.get_line_sender, line_id)
+    if not text_ok or not sender_ok then
+        report_once("chat_read", "Could not read an incoming whisper line or sender.")
+        return false
+    end
+    if type(text) ~= "string" or text == "" or type(name) ~= "string" or name == "" then
+        return false
+    end
+    if ignored(name) then return false end
+
+    local key = sender_key(name)
+    local current_time = now()
+    if not current_time then return false end
+    if queued_senders[key] or (last_sent[key] and current_time - last_sent[key] < SENDER_COOLDOWN) then
+        return false
+    end
+    if #queue >= MAX_QUEUE then return false end
+
+    sequence = sequence + 1
+    local suggestion = Router.suggest(text, sequence)
+    local reply = type(suggestion) == "table" and suggestion.reply or nil
+    if type(reply) ~= "string" or reply == "" or #reply > 255 then return false end
+
+    local delay = word_count(reply) * 60 / 28
+    local due = current_time + delay
+    local tail = queue[#queue]
+    if tail and due < tail.due_at + QUEUE_GAP then
+        due = tail.due_at + QUEUE_GAP
+    end
+    queue[#queue + 1] = {
+        sender = name,
+        sender_key = key,
+        target = target,
+        reply = reply,
+        due_at = due,
+    }
+    queued_senders[key] = true
+    return true
+end
+
+function AutoReply.tick()
+    if not enabled() then
+        clear_queue()
+        return false
+    end
+    if #queue == 0 then return false end
+
+    local current_time = now()
+    if not current_time then return false end
+    local item = queue[1]
+    if current_time < item.due_at then return false end
+
+    table.remove(queue, 1)
+    queued_senders[item.sender_key] = nil
+    if ignored(item.sender) then return false end
+
+    if type(core.input) ~= "table" or type(core.input.send_chat_message) ~= "function" then
+        report_once("send_api", "core.input.send_chat_message is unavailable.")
+        return false
+    end
+    local ok, reached = pcall(core.input.send_chat_message, item.reply, "WHISPER", item.target)
+    if not ok then
+        report_once("send_error", "The chat send call raised an error: " .. tostring(reached))
+        return false
+    end
+    if reached == true then
+        last_sent[item.sender_key] = current_time
+    else
+        report_once("send_refused", "The chat send call was not reached.")
+    end
+    return reached == true
+end
+
+function AutoReply.clear()
+    clear_queue()
+    last_sent = {}
+    sequence = 0
+end
+
+function AutoReply.queue_size()
+    return #queue
+end
+
+return AutoReply

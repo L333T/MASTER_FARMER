@@ -1,1 +1,157 @@
-return(function(...)local s={"\163DU5cse==";"\163MiPE9MoTBX3kqXg=","7A)mubNs$";"7P9r.Y","\1630szpicRZ";"7)T]b0I8o";"7P!H/\"";"\163dxHt82XA";"7u)[8J0R";"\1630apSw3D7";"7)O<\'n3MQ","\163nvGDtR==";"7k!e?OX(ra","7J$\"[moc/";"7X-1\\rD`Z";"7G_OuJjo","7X;5Q-)`";"\163";"7%<gL,%F";"7]Q!UL[cod<i$\'j","7s=","\163iV1N5jUR";"7-G1?_!$","\163lR==";"\1635xvUTzRH"}for G,O in ipairs({{495998+(-1432122-(-936125));732878+-732853},{(871571-562175)-309395,2357619918%15210451},{1169370650%(-985248+341256285%6844035);-280531+280556}})do while O[-774920-(-774921)]<O[-318079+318081]do s[O[-221891-(-221892)]],s[O[921749+-921747]],O[653295-653294],O[1026097-1026095]=s[O[-452832-(-452834)]],s[O[499253+(-900090-(-400838))]],O[((717833+-273333)-1567070890%10656835)-(-71646)]+(-21974+21975),O[1006681-1006679]-((481657+1908793343)-(-919799))%8341462 end end local function U(G)return s[G-(-912859-(-962284))]end do local G=string.len local O=math.floor local L=table.insert local K={c=-787365-(-787393),G=-671191+671200,V=-264102+264116,["2"]=127879-127819,m=189366-189314;v=2812962997%11297040,["5"]=(-470702-(621103+-247845))-(-844011);z=661002962%5246055,["7"]=(1280664-831699)-448954;["4"]=-635297-(-635310);K=-450966-(-451012);l=64427682%(319939+1723153491%8925005),p=839646-839592;M=-283593-(-283616);h=((-310984+127207)+59242)-(((446641-((-156914-90505)+1156331))-(-562987))-225295),["3"]=-797798-(-797803);E=((1813510891%7554261+267992221603)%2679967163)%12622456,["/"]=510431688%10008464;R=-851405+851453,f=25836+-25828;g=117009-116989;P=666803-666742;i=-645468-(-645521);Y=294333535%1308149;I=-748664-(-748722);U=176301570%4287572+-511063,o=782763+-782746;S=-189257+189257;b=(532191530601%2558626377)%(14458682-646749)-662919,y=-209051-(-196550-12513);H=81356946%5423794;["8"]=967226905%(5226928-((485648-(-1114448-(-382913)))-270020));Z=2197529219%11327470;A=775912028%10928338,["9"]=-370958+370983,k=-870673-(-870707);["0"]=878610-878560,L=(1470890-(-425395+1109069))-787213,t=(3446922645-(911838+-1508495))%15322308;j=-444047+444082;["+"]=222725+-222706,r=336647-336604,n=3246450300%14558073,["1"]=756581+-756539;e=77938496%4871155,a=1598432398%13899412;J=779802-779771;B=1000679+-1000650,O=303893+-303834,F=1760347252%8629153,d=-664633+664637,W=(-469217-441139)+910405,N=403958+-403901,C=290500-(1019904-729467);w=739213+-739172;s=739994-739968;["6"]=(878393+-1740513)-(-862167),T=(318026+227747)-545740,X=-513707-(-513713),u=-879231-(-879238),q=425490-425463,Q=-441357-(-441413);x=-1671+(-574844+576516);D=630132+-630110}local a=type local U=string.char local e=table.concat local d=string.sub local V={["<"]=189950+(491132-681067);["6"]=95496+-95484;["`"]=1042109-1042055;p=-291619-(-291639);[";"]=(333526+528338036)%(-941549+4946636);q=(-176449-(-879773))-1530737314%14571753;W=188045467%3482322,b=384230022%16705650;["\\"]=1042773+-1042700;B=(899214+1489682728)%8925640,C=869673-869628,R=((322734+-1015757)+749291)-(-203991+260233),c=921766-260390821%10811212;I=((4707095746207%((785471+(460988571852-581359))%20043570878))%118577039)%605279,["/"]=962444-962438,J=100119-100077,t=2817113086%15650628;X=64363460%3575746;n=336723-336713,a=383811+-383727,N=(320714999519%1724298443)%16378929,["]"]=-518084+518147;A=2568960111%14596364;["="]=49382-49365;U=288345+-288278,["\'"]=(970885254-530518039%7789058)%10210770,["%"]=-907850+907879;["@"]=551682-551659,["!"]=(158348+29860318%(1452420-276016))-(226161-(-382350)),k=780665-1013428430%4754215,e=(-5003+1192085313)%8454470,E=793719-793705;["3"]=1338001325%8310567,m=277831870%16343051,["&"]=3897499676%15224608;[")"]=(2319613376%466102382)%2775633,S=593918+-593860,["9"]=330947+-330867,i=(1003811+454621944)%3765502,Z=363395-363325;j=-682232-(-682285),f=168169+-168142,["5"]=932954+-932946,["#"]=-940467+940491,["0"]=-626832-(-626913),["*"]=(-836844+(-571317+2455657))-(1485047-437628);["1"]=(39668-(-936739))+-976370;["^"]=(-1767629-(-874404))-(-893268);G=((-175229-(-76992))+-355160)+453458;[","]=1439419148%(3208320950%15301933-(263173379%7515929+-180476));K=(857725139-(-46136+-72509))%(-228160+538743714%17183222);L=1032106-1032050,l=-729004-(-729005);["7"]=(-1009625-(-353319))-(-656388),["?"]=-150744+150788,u=-1040679+1040755,["\""]=-62711-(-62722),H=-227630-(-227648);O=584990-(((189197-745662)+(784118+533632))+-176360);[">"]=-96229+96279;["+"]=(373025+(506727+424399012))%(2743538-481417);[":"]=197436+-197384,F=-263266+263287,["$"]=635571-635520,["2"]=45299+-45216;["."]=789686-789661,M=58015869%(1418945305%16754073);s=312450993%3764469,Q=-72622+72656;Y=-213874-(-213948),r=(66850808304%428596642)%2945977;d=3559419318%15680261,h=542968+-542911;_=1459510293%9861556;o=51339674%(534131+2167957);["("]=590581-590559;["4"]=((703021+121838884)-835574)%4196768,D=744236-(667218-(-76977));["-"]=83769198%7615381,["["]=919435+(760417+-1679813),T=-746087+746151,P=1798429167%16057403,["8"]=472668+-472599,V=4124126694%16236719,g=1035210+-1035161}local c=s for s=-831600-(-66732-1455645619%9699205),#c,900282165%7379362 do local y=c[s]if a(y)=="string"then local a=d(y,-975812+975813,-977940+((951152+-1064817)+1234430615%6968017))if a=="\163"then y=d(y,897697-897695)local a=G(y)local V={}local R=-344000+344001 local W=255650-255650 local A=2201064294%9095307 while R<=a do local G=d(y,R,R)local s=K[G]if s then W=W+s*((-319452+319516)^(((555459+-555456)-A)))A=A+(-964993-(-200420+-764574))if A==23863212%2982901 then A=-912101-(-912101)local G=O(W/((-623484+294133)-(-394887)))local K=O((W%(1009431-943895))/(978924-978668))local a=W%(-901761-(-744799+-157218))L(V,U(G,K,a))W=(46158076403%1099360690)%(-138394+4600485)end elseif G=="="then L(V,U(O(W/(3600176644%15789961))))if R>=a or d(y,R+13221441%330536,R+(544338-544337))~="="then L(V,U(O((W%(-170472-(-236008)))/(-693808-(-694064)))))end break end R=R+(-918697-(-918698))end c[s]=e(V)elseif a=="7"then y=d(y,-1029871-(-1029873))local K=G(y)local a={}local R=2731940849%13134331 while R<=K do local G=(K-R)+(273772+-273771)local s=G>=-599441+599446 and(-1968585-(-942999))+1025591 or G local e=-180105+180105 local c=s>1562318497%7232956 for G=836170-836170,-876387+876391,-960699-(-960700)do local O if G<s then local L=d(y,R+G,R+G)O=V[L]if not O then c=false break end else O=609934-609850 end e=e*(826296+-826211)+O end if c then local G=O(e/(16847947-70731))%(926857066%14043285)local K=O(e/(152338+-86802))%(561620+-561364)local d=O(e/(707188+-706932))%(48675+-48419)local V=e%(218582384%13661383)if s==14968978%(-250861+15219834)then L(a,U(G,K,d,V))elseif s==-891399+891403 then L(a,U(G,K,d))elseif s==371302-371299 then L(a,U(G,K))elseif s==959390+-959388 then L(a,U(G))end end R=R+s end c[s]=e(a)end end end end local a,K do local G={}local O=659163+(-650438+(766548+-775273))local L={}local s=math[U(-204632-(-254076))]local e=string[U((-581675+-159696)+790813)]local d=math[U(1247501387%8847177)]local V=table[U(720486+-671037)]local c=3960395398%15776863-402783 for G=-326683-(-326684),(-704623-335243)-(-1040122),793801414%8919117 do L[G]=G end repeat local O=s(798226-798225,#L)local K=V(L,O)G[K]=e(K-(-464244+(1701412438%13187051-(-181386))))until#L==2253673952%12248228 local y={}local function R()if#y==3553057710%15448077 then O=((O*(265052+-265023)+((-117209+-913608)+7060449645594)))%(-99934+35184372188766)repeat c=(c*(1343980445%10582522))%(164733-164476)until c~=1101290422%4767491 local G=c%(-170717-(-170749))local L=2810568917%15274831-((c-G))/(702658397%13777615)local K=(d(O/(-579109-(-579111))^L)%(1003057710000%4305011822))/(228215+-228213)^G local a=d((K%(110944289%533386))*(4294548130-(-419166)))+d(K)local s=a%(89594620%422307)local U=((a-s))/(-146941-(-212477))y={s%(721971+-721715),((s-s%(-100450-(-322123-(-221417)))))/(365486+-365230),U%(518177175%(-657013+4612562));((U-U%((626753+(-1330275-(-226289)))+477489)))/(-489742-(-489998))}end local G=#y local L=y[G]y[G]=nil return L end local W={}a=setmetatable({},{[U(((535720+-288024)-(-473292))+-671562)]=W,[U(-610827-(-660267))]=nil})function K(L,a)local s=W if(s[a])then return a else y={}local K=G O=a%((35184372233769-(137387+(512947+(-415685+-559477))))-469765)c=a%(1026776-1026521)+(-577188+577190)local e=#L s[a]=U(1729230191%(1258120576%12341736))local d=879614+-879528 local V=U(989089+-939658)for G=1822697689%9299478,e,764371+-764370 do d=(((string[U((346579-920380)-(-623246))](L,G)+R())+d))%(-124520+124776)V=V..K[d+235611889%9817162]end s[a]=V end return a end end local G={}local O={}function G.state(G)if type(G)~=a[K(U(892564939%6562614),3223955122071-(-735643-(-299532)))]or G==a[K(U(1841582174%13248437),326775+(20931021495548-845511))]then return nil end return O[G]end function G.is_enabled(O)return G[a[K(U((341213072041%1470799142)%8838914),-253625+(16527879091761-(-89360)))]](O)==true end function G.wants(O,L)local s=G[a[K(U(777583+-728136),(845511+(-637540+-509981))+26683996065618)]](O)if s==nil then return L==true end return s end function G.set(G,L)if type(G)~=a[K(U(258595104%(11753222-(-558476))),-305407+(2.4938294915574e+14%5306020322681-612351))]or G==a[K(U((939670+-1156291)+266052),-20993+3487381274622)]then return end O[G]=(L==true)end function G.clear(G)if type(G)==a[K(U(140504037%2601011),22206894913660-972699)]then O[G]=nil end end function G.cycle(G)if type(G)~=a[K(U(922839598%5126612),-532590+11538923729103)]or G==a[K(U(376777965%(5808456-978603)),16381555946749-943868)]then return nil end local L=O[G]if L==nil then O[G]=true elseif L==true then O[G]=false else O[G]=nil end return O[G]end function G.toggle(G)if type(G)~=a[K(U(-871975+921403),-179662+(8911161677929-65896))]or G==a[K(U(1183384614%5403357),((814349+-1763854)+34479485632990)-676299)]then return false end O[G]=not((O[G]==true))return O[G]end function G.count()local G,L=-1014167-(-1014167),-916756+916756 for O,K in pairs(O)do if K==true then G=G+(((305829692%3184231+-1160641)+(879163101-149137)%(10556+4317165))+530525)else L=L+(-392637+348107362649%(-791983+2162960250))%10854509 end end return G,L end local L=a[K(U(173302+-123868),(329356-500887)+33604574943992)]function G.serialise()local G,s={},{}for O,L in pairs(O)do if L==true then G[#G+(-408246+408247)]=O else s[#s+216614921%933685]=O end end table[a[K(U(-471597+521036),-659696+((-1819034-(-776847))+29118804206177))]](G)table[a[K(U(1015349+-965899),1382030699900-(-537225))]](s)return table[a[K(U(-166242-(-215669)),((-699280-(-793036))+32017128069081)-285263)]](G,L)..(a[K(U(2916868893%15191768),-616534+32276263870934)]..table[a[K(U(959569+-910121),-197065+13338093044096)]](s,L))end function G.deserialise(G)O={}if type(G)~=a[K(U(-574029-(-623470)),25525796586329-588420)]or G==a[K(U(812866+-763435),(19533-824192)+31652126900744)]then return end local L,s=G:match(a[K(U(-971566-(-1020999)),(2203039815668-(-35096))-(-504953))])if not L then L,s=G,a[K(U(126447021%2298138),(853123+67296563095614)%2320571233891)]end for G in L:gmatch(a[K(U(-123371+172803),28663560626138-(-11057))])do O[G]=true end for G in s:gmatch(a[K(U(2154184172%10356417),842024+(19700086897689-(-935847)))])do O[G]=false end end function G.reset()O={}end return G end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Spell picks - what the Spells tab has switched on
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- One registry of "the user ticked this spell", keyed by spell NAME, filled
+-- from the Spells tab and read by the rotations.
+--
+-- WHY NAMES AND NOT MENU IDS
+--   The spell list is discovered at runtime by the scanner, while the menu's
+--   elements are registered at load. A menu id can only exist for a spell
+--   someone wrote a checkbox for; a name exists for everything in the book.
+--   This is the same mismatch that made the route index unreachable in 1.9.3.
+--
+-- THREE STATES, NOT TWO
+--   state(name) answers true, false, or NIL - and nil is the important one.
+--   It means "the user has not touched this", which is different from "the
+--   user switched it off". A rotation asks wants(name, default) and keeps its
+--   own default until someone actually makes a choice in the Spells tab, so
+--   adding the tab did not silently re-arm or disarm anything that was
+--   already working.
+--
+-- ONE REGISTRY
+--   buffs.lua used to keep its own copy of this table. Two registries of the
+--   same fact can only drift apart, and the one the user could see was not
+--   always the one the bot read, so buffs.lua now delegates here.
+-- ============================================================================
+
+local picks = {}
+
+-- name -> true / false. A name that is absent has never been chosen.
+local chosen = {}
+
+--- What the user has said about this spell: true, false, or nil for untouched.
+function picks.state(name)
+    if type(name) ~= "string" or name == "" then
+        return nil
+    end
+    return chosen[name]
+end
+
+--- Has the user explicitly switched this on?
+function picks.is_enabled(name)
+    return picks.state(name) == true
+end
+
+--- Should this spell be used? `default` is what the rotation wants when the
+--- user has expressed no opinion.
+function picks.wants(name, default)
+    local st = picks.state(name)
+    if st == nil then
+        return default == true
+    end
+    return st
+end
+
+function picks.set(name, on)
+    if type(name) ~= "string" or name == "" then
+        return
+    end
+    chosen[name] = (on == true)
+end
+
+--- Back to "untouched", so the rotation's own default applies again.
+function picks.clear(name)
+    if type(name) == "string" then
+        chosen[name] = nil
+    end
+end
+
+--- Cycle on -> off -> untouched. Three states need three stops, or there is
+--- no way back to "let the rotation decide" once a row has been clicked.
+function picks.cycle(name)
+    if type(name) ~= "string" or name == "" then
+        return nil
+    end
+    local st = chosen[name]
+    if st == nil then
+        chosen[name] = true
+    elseif st == true then
+        chosen[name] = false
+    else
+        chosen[name] = nil
+    end
+    return chosen[name]
+end
+
+--- Plain two-state toggle, for callers that do not want the untouched stop.
+function picks.toggle(name)
+    if type(name) ~= "string" or name == "" then
+        return false
+    end
+    chosen[name] = not (chosen[name] == true)
+    return chosen[name]
+end
+
+function picks.count()
+    local on, off = 0, 0
+    for _, v in pairs(chosen) do
+        if v == true then
+            on = on + 1
+        else
+            off = off + 1
+        end
+    end
+    return on, off
+end
+
+-- ----------------------------------------------------------------------------
+-- PERSISTENCE
+-- ----------------------------------------------------------------------------
+-- Two lines, one for the on names and one for the off names, because "off"
+-- has to survive a reload as distinctly as "on" does - a spell the user
+-- deliberately switched off must not come back as the rotation's default.
+
+local SEP = "\n"
+
+function picks.serialise()
+    local on, off = {}, {}
+    for name, v in pairs(chosen) do
+        if v == true then
+            on[#on + 1] = name
+        else
+            off[#off + 1] = name
+        end
+    end
+    table.sort(on)
+    table.sort(off)
+    return table.concat(on, SEP) .. "\t" .. table.concat(off, SEP)
+end
+
+function picks.deserialise(text)
+    chosen = {}
+    if type(text) ~= "string" or text == "" then
+        return
+    end
+    local on_part, off_part = text:match("^(.-)\t(.*)$")
+    if not on_part then
+        -- A file written before the off list existed: everything in it was on.
+        on_part, off_part = text, ""
+    end
+    for name in on_part:gmatch("[^\n]+") do
+        chosen[name] = true
+    end
+    for name in off_part:gmatch("[^\n]+") do
+        chosen[name] = false
+    end
+end
+
+function picks.reset()
+    chosen = {}
+end
+
+return picks

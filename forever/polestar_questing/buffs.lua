@@ -1,1 +1,273 @@
-return(function(...)local E={";Z\"lUr";";Z(ZqUG[fORJ:^","uhNEWQzFprwm=";";D\\C%N";"ug90Wwt+kJZ==";"uh4OuStORQO5B/Z==","usS9pFfRNqWr0xqddcge=";"umRNorZ==",";KEBPpZDcXi","ueDyAxznXIQ8gu+y=";"uoEn2ao3=","u0zpPQF3=","uO957g3LKOgLG";";KtmFrHiRc[flB^9=\\M","uHQpjfdzB73==",";RN0>1";"uNni+sfk6QnnOkFexfD9Wgfd+Qr2n";";l5uRbs*BN;_`I";"uZIRA5H7997C0s3==";";_`M3W=u#?a-i",";R!;ue$[_";";\'`0=irG_#W",";n<!;4f=\"3K%WW";";hkM)_1oJ;U+Es";"uUOCa7Z==";";]r;.i=L";";\'X:eP1t","udWOc","u0O/wErSXWE53Be==","u7jij7eMuYkZGR9DYwA==";"usYEeNQkz","u6Om+b357Y1FfrqHkJodeG3==",";k:6:.O!=1s",";d8K_4ai?PU`=";"uRbCD";"uoFLSuUTTTCSsH9CZve==";"uCVSdq3==";"uh7Tw60BlrW7tf3==";"uPlZ=",";ltlu","uqtibwhc=";"uLQk/q3==","uCoRE2bL=","u60FKbWttCLS=";";M\"kH\"HK2n`";"urt75qK0Y";"udK/MWBe=";";6^9aatE","uu/2l6qS0P/A=";";YYj<T`djO@EkBH1g\"(";";a3pdGuE";";>YI^;t%Ye5";"uQ1E86xNOM3==";";;/)k.R+>";"uRayzdZc=";"ug90Yqg+vHK72wKn=",";t5plI,P#ON#`/",";9Ttqp%l";";\\j`15+n%\\CnT5T\\Gh","uGORxO/yAdV3=";"u";"ulDNFE3vHXAS=","uUampddZNUBFvre==";"uUu/=";";Lg+W1\"7E^OWIE";";\\q?","urjUI/cZ=";";[t>c171";";OiAoaHi";"u2lYrFqw+Le==";"ui8lMznUcQSty0aNAGZ=="}local function H(i)return E[i-422894174%6310964]end for i,F in ipairs({{(-476011+251536)-(-224476),188005-187934},{-365432+365433,-825236-(-825274)};{(130713+-992042)-(-861368),57645046%4375668+-761291}})do while F[-814135+814136]<F[471534282%(8403576-(-16679))]do E[F[((14669248558-(738850+109981))%70206806)%1421393]],E[F[1042316642%9651080]],F[-678694+678695],F[179286+-179284]=E[F[-961890+961892]],E[F[4279431%2139715]],F[609363394%2860861]+(-538832-(-892704-(-353871))),F[(-615142-(-84033))-(-531111)]-((547967-805872)+257906)end end do local i=table.concat local F=string.len local o=type local w={["@"]=958534612%6656490;["\""]=998305-998225;V=-568085-(-568086);["#"]=(1370814-1001744)+-369058;[","]=-409081-(-409081);m=(33421+-401781)+(-666252-(-1034675)),["4"]=-82583+82600,u=6627571%179122,["$"]=-173869-(-173889);I=(15225399162%60455561)%7196880-675119;X=-357833+2244457881%11508205;K=(48781+681401)+-730111,j=554477+-554474,["("]=1630365048%12166903;S=140255+-140194;W=-714376-(-714392);k=201637734%13442515,N=(776666102467%3209369959)%14581556;Z=647287777%15787506,[";"]=(476416799112%2603415336)%(-599444+16619246),["1"]=409077+((546167+-607157)-348073),f=(58148-(-112294-293483))+-463848;["/"]=932480-932415,[")"]=819336520%(710296+8928957);J=-48558-(562419+-611045);n=(6439150132%495746424)%4759155,T=19905522%398110,["?"]=(643699-(-77793))-721438,e=-522317-(-522352);c=(521153-1018168)+497077;C=742020+-741936,Y=-388736-(-1408901-(362725+(683919+-2066758)));_=3389500842%14997791,[">"]=726956+-726922,p=-298213-(-298261);l=-768335-(-51756-716639);["6"]=742695-(1100316-357634),["+"]=1408035688%6579606,F=1514605474%11650811;H=-392528+392551,o=1873857437%10586765,d=2157792765%8771515;["-"]=(808775883%(6295620883%28676131)-(-301596))+-571341;["2"]=252135-252114;B=414407-1952369322%16266291,h=1969289670%14167551,[":"]=799719+-799637;["\\"]=-503774+503823,["8"]=-132798+132809;M=502634+-502556,["["]=-404587-(-404628),G=-762592+762610;A=836894163%((3990752335-(946694-238388))%21083669);i=(-662761-353830)+1016657,r=299559674%1331376;b=853726691%9701439,["3"]=-105567+105625,U=486283185%11051890,["^"]=-906235-(-906265);["]"]=1954521492%11168694,R=-826449+826487;t=1965042856%(581121449%22832059-(-1038655)),["7"]=205640-205573;s=-825032-(489601+-1314662);["!"]=-543649+543682;E=1026774-1026729,a=3880414126%15774041;P=-941893+941912,Q=122694002%689292;q=1333322715%10498604,["*"]=(756501+-842815)-(-86338),L=-1007397-(-1007399);["."]=(338837143-((1473698-1024676)-(-349879)))%6036397;D=489939310%(348412+2404056);["<"]=680394-680367,["\'"]=836443-(705285030-(-542618))%2925275,g=458138-458074;["="]=1213184498%11554138,["5"]=268559748%(1470882-79381);O=894004093%6976661+-991448;["`"]=1077452651%10164647,["&"]=666903+-666850,["%"]=928558-928515;["0"]=(346916+246569364)%((((-216711-91776)+-161067)+4798848)-899902);["9"]=257900423%(1386792-(-875492))}local Z={u=-237041+(327916613554%1389517261)%(1322567773%7001379-(-326859+862074));V=731326+-731323;f=1471877751%11775022,h=(-884912-23422)+908389;H=146115378%3563789,t=443787526%6250528;y=262447225%3696439,j=-536764-((822217+(-238645+-732193))-388186);x=-128508+128527,o=124279811%3452216;s=-205114-(-205116);G=1443032841%15031592;W=-72949-(-72990);U=-140578-(-140628),D=2937070176%15217980;q=1933454855%14985975+-264055;["9"]=-349591-((-1447977-(-525562))+572771);v=348274+-348241,g=1502495327%9449656;["0"]=-499713-(-499774),Z=75195456%335694;l=((-5695+-787578)+1722709)+-929374,["4"]=(-399291+229975799846%1839919355)%8411984,N=859891873%12834207;e=1005415-1005383,S=-358019+358059,b=523313+-523266;["3"]=-1045600+(478424-(-567192));k=826167372%(7947572-(-476720))-586719,E=((((24176-36529)+(-162506+(23001+-598194)))+((75684146-(-946739+1249094))-(-604341)))-(-76511))%15062514;K=-404103-(-404109),Y=-171430+171475,w=1594318311%9433836,J=1855243695%11243901;M=1008412-1008354,["/"]=553984-670178160%5314478,X=17514873%79613,T=3426819725%13652668;B=(-328491+281688)+46818,Q=-931089-(-931128),F=-856977-((1569191-1019537)+-1406690),z=(6107-(1281126-679909))+595161;P=414911-414900,p=556893+-556833;R=-1028030+(1101629-73585),r=(230269044918%1918981942)%9183624,c=-966029-(-966037);L=-361768-(-361792),a=3415595978%13941208;["2"]=-265958-(-265992);n=-235415-(-235435),["5"]=-834027+834073,d=(1017310-580876)-((-135526+1698881637%11794867)+151140);["6"]=296273920%6046406;i=-359721+(((-759758-(-1035411))-(-209758))-125641),I=-592198+592240;m=(354229+-1344407)-(-990190);["7"]=778937-778932,C=124717302%1539719,O=131744110%8782940;["8"]=(78428936640%318855534)%4910012,["1"]=-462808-(-462830);["+"]=299039-(883719+1105248255)%5850968,A=(2258004659%11456804+-453207)+(1450789032%12292099-882366)}local c=E local l=string.char local K=table.insert local R=math.floor local B=string.sub for y=1041816+-1041815,#c,1518370566%(-476046+8343251)do local x=c[y]if o(x)=="string"then local o=B(x,-635673-(-32526-603148),-6878+6879)if o=="u"then x=B(x,(-649698-(-154094))-(-495606))local o=F(x)local w={}local h=1997663745%13497728 local z=761058300%13351900 local b=929541603%(237726933%5200524)while h<=o do local i=B(x,h,h)local F=Z[i]if F then z=z+F*((87332-87268)^(((-798406+798409)-b)))b=b+(181970+-181969)if b==((340904-904242)+165944)-(-397398)then b=283338+-283338 local i=R(z/(985901979%(2124444910%15475062)+-156427))local F=R((z%(554732-489196))/(2399563108%(212757+14240195)-((3479267958%17654713-616997)+-299680)))local o=z%(1374798936%6673780)K(w,l(i,F,o))z=538716-(1005389+-466673)end elseif i=="="then K(w,l(R(z/(49033021%1399071))))if h>=o or B(x,h+(((513353+-1481311)+1705462363)%17036298-864604),h+(((((-604966-(-626248+(38086+1428142)))-(-1032417))+-323747)-(-130872))-(-605405)))~="="then K(w,l(R((z%(1598617140%6551441))/(19942417%(367119817%1853736)))))end break end h=h+(-518356-(-518357))end c[y]=i(w)elseif o==";"then x=B(x,1468043026%(3452329948%(635953+(693903+20481294))))local o=F(x)local Z={}local h=242045-327150747%7973383 while h<=o do local i=(o-h)+(-795258+795259)local F=i>=(-1474518-(20614-674926))-(-1641533-(-821322))and-910037-(-910042)or i local c=306362+-306362 local y=F>550591-550590 for i=(-548341-(-483465))+(-670379-(-735255)),1539963188%7817072,711923+-711922 do local o if i<F then local F=B(x,h+i,h+i)o=w[F]if not o then y=false break end else o=-424783+424867 end c=c*(-666405-(-1154734-(207885+-696129)))+o end if y then local i=R(c/(17300761-523545))%(477278756%(2393249-(156999+(-1046059+261559))))local o=R(c/((559323+40670896383%387415447)%3727291))%(-154336+154592)local w=R(c/(995470+-995214))%(2735106864%12780872)local B=c%(-365137-(-365393))if F==695118-(460024+235089)then K(Z,l(i,o,w,B))elseif F==1419918374%((42181018234%1205597496)%10956910)then K(Z,l(i,o,w))elseif F==772372-(734506-(-37863))then K(Z,l(i,o))elseif F==239162-239160 then K(Z,l(i))end end h=h+F end c[y]=i(Z)end end end end local L,v do local i=math[H(628129999%3140352)]local F=-579578+(-30638+610216)local o=-897547+897549 local w=string[H(45648987%3256383)]local Z=table[H(497634+-438027)]local c=math[H(492593+-432999)]local l={}local K={}for i=396476+(-270328-126147),742705+-742449,633822+-633821 do l[i]=i end repeat local F=i((353832-266232)+-87599,#l)local o=Z(l,F)K[o]=w(o-(156196-156195))until#l==913349+-913349 local R={}local function B()if#R==-10821-(-10821)then F=((F*((1352422495-(2999909897%13096933+-1142209))%10248164-94607)+(245151+19682708984352)))%(-27055+35184372115887)repeat o=(o*(452649+-452559))%((-388971-(513802-(393264-(-8090))))-(-501676))until o~=-1019659-(-1019660)local i=o%(758309-20205272%3889399)local w=(795971-795958)-((o-i))/((125381530023%1027794859)%5852598)local Z=(c(F/(((-245456+-1290212)-(-923858))-(-611812))^w)%(-300235+672292837231%4309661740))/(-1043564+1043566)^i local l=c((Z%(965491-965490))*(-386177+4295353473))+c(Z)local K=l%(-601315-(338568-1005419))local B=((l-K))/((-212351-(-217326))-(-202206-(-141645)))R={K%(10154-(-639430-(-649328)));((K-K%((668241202%11310594+28104330)%326070)))/(621683+-621427),B%(-120993+121249);((B-B%(2184162786%9025465)))/(8877406%98635)}end local i=#R local w=R[i]R[i]=nil return w end local y={}L=setmetatable({},{[H((33152+-12537)+39014)]=y,[H(-684577-(-995790-(-251604)))]=nil})function v(i,w)local Z=y if(Z[w])then return w else R={}local c=K F=w%(35184371045320-(-1043512))o=w%(3255417615%((368607+-387468)+16713309))+(228093-228091)local l=#i Z[w]=H(-734828+794442)local y=(362930376816%(307440503455%(919747+2984037635)))%15567892 local x=H(1491828142%9382192)for F=(-575316+697615)+-122298,l,436931451%1933325 do y=(((string[H(1089297395%7780270)](i,F)+B())+y))%(-1710-(-1966))x=x..c[y+3181708405%15370572]end Z[w]=x end return w end end local i=require(L[v(H(3306380752%16614679),(858818+-545921)+31305729175853)])local F=require(L[v(H(619898-560255),32284136967700-320869)])local o=require(L[v(H(1619475702%(8713233-(-540573))),10938085229545-(-765653))])local w=require(L[v(H(932596024%4163109),9296471796470-434030)])local Z=require(L[v(H(837209-777609),(-929250+5833654738876)-(493609-(-323006)))])local c=require(L[v(H(-71887+49523940%4490219),29001308975207-(-526769))])local l=require(L[v(H((-180080-72114)+311844),573219+21765634748019)])local K={}local R=1.2 local B=(-1539309-(-1395537-((378189+-1690330)-(-667498))))+788421 local y=-888255+888255 local x=-1000395281-(-395281)local h={}local function z(i)local F,o=pcall(i)if F then return o end return nil end function K.is_enabled(i)return Z[L[v(H(-378153-(-437795)),9260449555518-(-501723))]](i)end local function b()local i,F=pcall(require,L[v(H(750284-690682),(25650137466676-(-499805))-(-331509))])if i and(F and type(F[L[v(H(792479-((-725447+66636321595)%385188433)%1951290),9084477553401-688079)]])==L[v(H(579649+-520044),88034+6643529605513)])then F[L[v(H((910314-(-121622))-972310),1232248254904-(-43152))]]()end end function K.set_enabled(i,F)if type(i)~=L[v(H(72918269%1969152),34210410531100-(-180346-(-1766)))]then return end Z[L[v(H(-612179-(547998+-1219770)),-709975+(17686988477822-915605))]](i,F)h[i]=nil b()end function K.toggle(i)K[L[v(H(3346751022%14678471),942769+6943754934197)]](i,not K[L[v(H(127400053%2894100),25996629062804-(-59839))]](i))return K[L[v(H(-101330+565172558%((105851658108%1275488304)%6554297)),((-673970+-297287)+6679763912502)-(-780383))]](i)end function K.enabled_count()local i=Z[L[v(H(894128-(49581950396%226436824)%13618016),(710963+5825439667946)-(-523732))]]()return i end local function X()if o[L[v(H(-94714+154349),16040216099818-41770)]](L[v(H((166853+-223968)+116769),25193066928930-(-213212))])then return true end if type(o[L[v(H(-5100+64718),-624703+13528321684115)]])==L[v(H(794027-734429),-324738+(-794152+14317517377262))]and o[L[v(H(116549756%9707509),29373993702190-151479)]]()then return true end return false end local function W()local F,o=pcall(require,L[v(H(537423+-477784),85861+10203403905643)])if F and(o and type(o[L[v(H((-900833+(50122730719-443352)%1253196261)%11536101-773817),(-873670+4116813963546)-907000)]])==L[v(H(14662228%310693),-146750+8590028932417)])then if o[L[v(H(-383613+443204),20345500194692-536416)]]()==true then return true end end local Z,c=pcall(require,L[v(H(54196+725708430%14229470),13738660930080-(-236512))])if not Z or type(c)~=L[v(H(777117108%3682737),300220+(6802787997824-161004))]then return false end local l=z(function()return i[L[v(H(-828812+888429),13404801899996-(-318641))]]()end)if not l then return false end if type(c[L[v(H(832038-772426),(14779308167473-(519296-(-686914+356131)))-546162)]])==L[v(H(((726454-589680)+(192986026588%(807694356-213787))%(1323281167%10465720))+((62351+-1394807)-(-682377))),811447+27634087049408)]and w[L[v(H((4869+-696526)+2096078756%10582462),12891150542683-(-797452))]](l,c[L[v(H(634349-574760),355213+32087990211315)]])then return true end if type(c[L[v(H(90191645%2731274),1640603765528-429704)]])==L[v(H(7536+(-117514+169574)),(-636355+((-4120-(-52611))+(-290479-(124776-(798497-(980695+-842079))))))+33897415693628)]and w[L[v(H((209817+(44753658707%((-259369-604006)+1317164986)-68755))%13157870),8651102029308-43389)]](l,c[L[v(H(140943292%1514878),734709+8984011659218)]])then return true end return false end local function k(i,F)local o=F[L[v(H(988084-928462),(11700-897136)+13138778566512)]]if type(o)~=L[v(H(984352+-924748),12417043640551-(-214787))]or#o==436778+-436778 then o={F[L[v(H((1248328170-317439)%6208712),(936794+-1319231)+33214066530607)]]}end return w[L[v(H(787927+-728303),14302686539239-50719)]](i,o,y)end function K.tick(o)do return false end if not o then return false end if not X()then return false end if W()then return false end if z(function()return o:is_mounted()end)==true then return false end local w=i[L[v(H(429794+-370206),2274140549652-591666)]]()if(w-x)<R then return false end if type(c[L[v(H(251942388%3402668-(69972+15333)),519680+(349680+33159040491210))]])==L[v(H((123219+288798)-352420),2364219795%13509349+30889956915067)]and c[L[v(H(566075345%15722659),2480488830881-814510)]]()~=true then return false end local K,y=pcall(require,L[v(H(138616794%2827697),25106316106360-27934)])local b=(K and(y and y[L[v(H(1969796192%7785520),(-2580-(-142665))+6435199635376)]]))or L[v(H(-169410+(324335-95285)),18983923287463-(-142289))]local E=(type(c[L[v(H(2673061397%13232682),(-855345+1523819)+34813436175065)]])==L[v(H(872249-812622),(92780854423128-(-318098))%7731738608664)])and c[L[v(H(396643795%1625345),17171484749341-(-642446))]](b)or{}for c=3152673946%15684945,#E,-405117-(-405118)do local K=E[c]local R=K[L[v(H(237270850%1824702),11350343034293-(1022514-((39127388-883989)%(2232736724%(480978630%11220128))-(-212244))))]]local y=type(R)==L[v(H(789661434%(3501729-(508828+-1468126))),13520104048880-697938)]and R:find(L[v(H((-365238+1056079)+-631254),2814631337322-1037276)])~=nil if not y and Z[L[v(H(403279434%3537016),(-637518+(-811489+638792))+32558011645557)]](R)then local Z=h[R]or 903248-903248 if w>=Z and k(o,K)then local Z=z(function()return i[L[v(H(-810822+870433),8489101448264-809949)]](K[L[v(H(698717-639125),(80368498878963-1006174)%8036851261746)]])end)local c=false if Z then c=z(function()return F[L[v(H(112839+-53202),-811029+6125284134926)]](Z,o,R)end)==true if not c then c=z(function()return F[L[v(H(1073442-1013814),-600700+3084421150060)]](Z,o,R)end)==true end end x=w if c then l[L[v(H(877437280%5553023),(-13926+(9014551202927-951191))-433777)]](L[v(H((-86741+-617952)-(-764342)),-90494+2230905504320)],L[v(H(513209073%8552491),4585075794399-483366)]..tostring(R))else h[R]=w+B end return c end end end return false end function K.reset()h={}end return K end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Self-buff upkeep
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- WHEN A BUFF IS MAINTAINED
+--   The bot must be doing something - rotation only, a grind profile, or a
+--   quest profile - and it must not be resting. Those are the conditions the
+--   request names, and each one is checked rather than assumed:
+--
+--     doing something   gui.is_on("rotation_only") or gui.is_started()
+--     not resting       healing.is_resting() is false
+--
+--   Resting matters because eating and drinking break on any cast. A buff
+--   refreshed mid-drink costs the whole drink, which is a worse trade than
+--   the buff being a few seconds late.
+--
+-- WHICH BUFFS
+--   Whatever is ticked in the Spells tab, which lists everything the scanner
+--   filed as a buff. Nothing is hardcoded here: a Mage with Mana Shield ticked
+--   gets Mana Shield kept up, and the same code keeps a Shaman's Lightning
+--   Shield up, because both arrive as a buff family from the same scan.
+--
+-- HOW "EXPIRED" IS DECIDED
+--   By asking the game, not by timing the cast. A timer of our own drifts,
+--   is wrong after a dispel it never hears about, and has to guess a duration
+--   per rank.
+--
+--   The question now includes how long is left, via auras.lua, so a buff is
+--   refreshed just BEFORE it runs out rather than just after. Waiting for it
+--   to drop meant it was genuinely missing for a tick or two, and the moment
+--   a buff is most likely to lapse is mid fight - the moment it was wanted.
+--   On a build that cannot report the time left this degrades to exactly the
+--   old behaviour.
+--
+-- ONE AT A TIME
+--   One buff per tick, with a gap between. A global cooldown is shared, so
+--   firing five buffs in one frame just means four refusals, and the refusals
+--   are silent.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+local spellcheck = require("spellcheck")   -- 2.246.0: spell_helper gate on every cast
+
+local gui = require("gui")
+local auras = require("auras")
+local picks = require("picks")
+local spellbook = require("spellbook")
+local state = require("state")
+
+local buffs = {}
+
+local ACT_GAP = 1.2          -- seconds between buff casts
+local RETRY_GAP = 6.0        -- how long before re-trying one that did not land
+
+-- How early to refresh a buff, in seconds before it runs out.
+--
+-- Zero: recast when the player does NOT have the buff, and not before. An
+-- early refresh throws away the tail of a buff that is still working, and on
+-- a long self buff that is a cast and a global spent for nothing every cycle.
+--
+-- The anti-spam that matters is elsewhere and does not depend on this: the
+-- aura check says the buff is up, ACT_GAP holds a second between any two buff
+-- casts, and RETRY_GAP backs off one that would not land. Those three are why
+-- a buff is cast once and then left alone.
+local REFRESH_LEAD = 0
+
+local last_act = -1e9
+local failed_until = {}      -- name -> time before which we do not retry
+
+-- Which buffs are switched on lives in picks.lua, shared with the Spells tab
+-- and the rotations. Only the back-off timers are local to this file.
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- TOGGLE STATE
+-- ----------------------------------------------------------------------------
+-- Delegated to picks.lua. This used to be a second copy of the same table,
+-- and two registries of one fact can only drift: the set the Spells tab drew
+-- was not always the set this file read.
+--
+-- A buff is kept up only when it was explicitly switched ON. Unlike a
+-- rotation spell there is no sensible default here - buffing everything in
+-- the book on sight would be worse than buffing nothing - so untouched
+-- counts as off.
+function buffs.is_enabled(name)
+    return picks.is_enabled(name)
+end
+
+local function mark_dirty()
+    local ok, settings = pcall(require, "settings")
+    if ok and settings and type(settings.mark_dirty) == "function" then
+        settings.mark_dirty()
+    end
+end
+
+function buffs.set_enabled(name, on)
+    if type(name) ~= "string" then
+        return
+    end
+    picks.set(name, on)
+    failed_until[name] = nil
+    mark_dirty()
+end
+
+function buffs.toggle(name)
+    buffs.set_enabled(name, not buffs.is_enabled(name))
+    return buffs.is_enabled(name)
+end
+
+--- How many buffs are switched on, for the tab's status line.
+function buffs.enabled_count()
+    local on = picks.count()
+    return on
+end
+
+-- ----------------------------------------------------------------------------
+-- CONDITIONS
+-- ----------------------------------------------------------------------------
+--- Is the bot doing something that justifies keeping buffs up?
+local function bot_is_working()
+    if gui.is_on("rotation_only") then
+        return true
+    end
+    if type(gui.is_started) == "function" and gui.is_started() then
+        return true
+    end
+    return false
+end
+
+--- Is the character eating or drinking, by anyone's doing?
+---
+--- healing.is_resting reports the BOT's own rest flag, which is only set when
+--- the bot sat the character down itself. In Rotation Only the bot never
+--- rests - the player drives - so that flag is always false, and a buff that
+--- happened to drop while the player was eating would be cast straight into
+--- the meal and cancel it.
+---
+--- The food and drink auras are the real answer and cost nothing extra: the
+--- aura layer is cached.
+local function is_resting()
+    local ok, healing = pcall(require, "healing")
+    if ok and healing and type(healing.is_resting) == "function" then
+        if healing.is_resting() == true then
+            return true
+        end
+    end
+
+    local ok_c, cons = pcall(require, "data/consumables")
+    if not ok_c or type(cons) ~= "table" then
+        return false
+    end
+    local player = safe(function() return izi.me() end)
+    if not player then
+        return false
+    end
+    if type(cons.FOOD_AURA_IDS) == "table"
+        and auras.buff_up(player, cons.FOOD_AURA_IDS) then
+        return true
+    end
+    if type(cons.DRINK_AURA_IDS) == "table"
+        and auras.buff_up(player, cons.DRINK_AURA_IDS) then
+        return true
+    end
+    return false
+end
+
+--- Does this buff need casting - missing, or nearly out?
+--- Every rank is offered, because a lower rank's aura is still the buff.
+local function needs_cast(player, fam)
+    local ids = fam.ranks
+    if type(ids) ~= "table" or #ids == 0 then
+        ids = { fam.id }
+    end
+    return auras.aura_expiring(player, ids, REFRESH_LEAD)
+end
+
+-- ----------------------------------------------------------------------------
+-- TICK
+-- ----------------------------------------------------------------------------
+--- Keep the enabled buffs up. Returns true when it cast something, so the
+--- caller can hold the rest of its tick.
+--- Buff upkeep moved to smart.upkeep (2.64.0), which keeps every buff
+--- ticked in the Spells tab up in and out of combat, with one-at-a-time
+--- groups (aura, armor, seal...) this generic pass could not know about.
+--- Left as a no-op so older callers stay harmless.
+function buffs.tick(player)
+    do
+        return false
+    end
+    if not player then
+        return false
+    end
+    if not bot_is_working() then
+        return false
+    end
+    if is_resting() then
+        return false
+    end
+
+    -- Mounted or already casting: a buff now would either not go off or would
+    -- cancel what is going off.
+    if safe(function() return player:is_mounted() end) == true then
+        return false
+    end
+
+    local now = izi.now()
+    if (now - last_act) < ACT_GAP then
+        return false
+    end
+
+    if type(spellbook.ready) == "function" and spellbook.ready() ~= true then
+        return false
+    end
+
+    local ok_cat, cats = pcall(require, "data/spell_categories")
+    local buff_key = (ok_cat and cats and cats.BUFF) or "buff"
+    local list = (type(spellbook.category) == "function") and spellbook.category(buff_key) or {}
+
+    for i = 1, #list do
+        local fam = list[i]
+        local name = fam.name
+        -- Seals are not self-buffs (2.54.0): Seal of Righteousness / of the
+        -- Crusader / ... were cast out of combat here as "buffs". Seals
+        -- belong to combat - the paladin rotation casts its seal only while
+        -- actively attacking an enemy.
+        local is_seal = type(name) == "string" and name:find("^Seal of ") ~= nil
+        if not is_seal and picks.is_enabled(name) then
+            local hold = failed_until[name] or 0
+            if now >= hold and needs_cast(player, fam) then
+                local spell = safe(function() return izi.spell(fam.id) end)
+                local cast = false
+                if spell then
+                    cast = safe(function() return spellcheck.cast_safe(spell, player, name) end) == true
+                    if not cast then
+                        cast = safe(function() return spellcheck.cast(spell, player, name) end) == true
+                    end
+                end
+
+                last_act = now
+                if cast then
+                    state.set_note("Buff", "Casting " .. tostring(name))
+                else
+                    -- Out of mana, on cooldown, or not castable here. Back off
+                    -- rather than retrying every tick and burning the gap on a
+                    -- spell that will not go.
+                    failed_until[name] = now + RETRY_GAP
+                end
+                return cast
+            end
+        end
+    end
+
+    return false
+end
+
+--- Forget the back-off timers. Called when the bot stops.
+function buffs.reset()
+    failed_until = {}
+end
+
+return buffs

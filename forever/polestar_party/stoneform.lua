@@ -1,1 +1,129 @@
-return(function(...)local r={"vQcW5exE7","@\')+#t*(]:\'?nhZiKB","@=DYD#Rt9`dQK";"vU7QD8DsPb7E8","v3ke2";"vZlOKdme1","vF3woqqpA";"vt3==","@gcU1m0>MYNHTQ3$%Ws,9","vQ0/LPu+EAQtIWc==","vXYrm9ClJLhJmpVf=","@YQ4a>PL!","@\\)s^IP=q","@jLNB%10","v5A7eqaQecSmm1vA6VNhzac==";"vIldejSMaudSAHNRZvHHk";"vhOeHjuoYkYQzeC==","@>VqOP5`&k\'PI=","v1RtODvRysAC=","@JL)5sRcRq@olle1YSWbkAK","@LY!L\"#0:";"@Y8","@2D,^GbT?","@/]*bL9Ot>Q)m","@(6lmd;$","vLUpbYI/TsVE/dGwKfoA5he==";"@:XU/HF/6","vc2XRXDhP6UUpfDsQ","vHH0GWbud";"vgqyFvghEn3==","@Y\'cVFCNA2D%0l^D=<D[\"Nb+T:n#","@8hOOi","vi89km+AP","voKga";"@&mB/9q0";"@t:H#?&fKh";"@#093\\ob]";"@","vGfk/9t2wO9XqjMucTb8X";"@I3Y5?";"@]gl45QNrS1\">*";"@q?J7FLp/";"@0u6la","vD6h4lYC=","v+TyMt88GfC==","vLh3wHowhGQG=";"@C1ck\\M5n_EA0q","v+E+iMu+mEhSMerYvDbX573==","virBsN4zWDh6M";"vx3qwVyL2EMpgr3==","vX8EmxGtobP9C","@q0","@`X+fmQT[";"vw0osX3v1XB6Hg82z";"vvPFiT16n";"vlt9tP/BbEc==","vs8GHuemal27ZC6c=","@Q.>+\\Pk>67[U8","@>34BBVt.","@C0sSDZ8!s","@LlkFis[;","vV6/z7c==";"@j^`d#Ob]5Z","v4YjORLW1","@N9jBu>K4i";"vtSPP4c==","vaTd8OcfzR3lJjc==","vuuGxXCn=","vzdOv";"vE1P/n5J9CITk";"vg8nL","@KGc))`C+T1";"vg14wbYuu";"@WCO1s`Dq`!Y`:TGg9u9.Ac)R,";"v9cSW","@k:=\'B","vLGJOIbwfF0TF8+J=","v8jL5j10ofY7LIa7LLGl=","vQ2oDykd3","@pG/C.8JbRVTVqc,";"vJ873yqWP","vOCc6IbdJ","v3cRTrtCl","ve+b+sk2c","@r<<#&tM*shR5>\"";"@)Js>&FM";"@Upnd4&9k)W9F4pG^_DH$","vWFKfo9OMnV4wO37=";"v82DBZ35gYC==";"vwaDceAW3cB1Nz98oG643jZ5fIl/uwDAtTYttQJyapxNoFWUR+9/+VhqbOWEh","v1xwWDX7=";"@T52oU1X\'","@5A,b7DqVsIsns[^eIR%4Ou:F8","vqWh4uHVqSe==";"@$ITlXk1ob<D?2,?L\\&^&E`ELa+m<+9Mpe0_-5O[%@IuXkI3i6>[?p","@$QE3OKl3#W4J5O","vfqEHgC==","vVpW1RVzPhLjDyLG=","vh6aCLYtn","v1m+YpWuRsPyJfRf8LqWXp2Nu5NkLYu6JXnXbZ+IglEPHZme=","vtMg+R3==","@C_=B\\","vt4rfrqsFOlBwOhYt";"@CqB:PIIFNV@j";"@k3[Re(I"}for d,B in ipairs({{40595+(962840-1003434),-227162-(-769136-(-541869))};{(583190+-962132)+(628378+-249435);184507841%10853399},{964291391%5184362;196695+-196590}})do while B[-276728+276729]<B[(1989516607-(-710809))%15671082]do r[B[860502757%10005846]],r[B[-44669+(-306057-(-350728))]],B[-533955-(-533956)],B[-207807+207809]=r[B[39960776%(302121-634349159%(5255166320%20984859-435327934%7004925))]],r[B[-1036185+(-521293+1557479)]],B[181669372%4909983]+(-452654+452655),B[-11436-(-11438)]-(-297017+297018)end end local function l(d)return r[d-96193344%3316327]end do local d=table.insert local B=type local L={R=2320873543%(9316670-108628)+(-628808-(-181874)),K=(70297571679%((261891+108941)+544584891))%2771628,J=8819529%979941;s=102031+-102016,B=(248007+1107685543)%(5717315-921066),["7"]=-123992-(-124032);Y=992509078%(17054822-784182),u=-889036-(-889044);N=652275+-652262,A=-434768+434811;["/"]=-1012581+1012632;G=181140+-181120;x=(-926446-(-1046414))+(163088-283038);o=-719217-(-939210-(-219943)),p=-563073-(-563126),y=852842-852815;e=-823371+32519679%(10579519-(-797913-(-120839-3308421900%14571501)));M=-584102+584141,["5"]=278043739%13902184,["+"]=414173+-414121,l=-347345+347349,L=53415-53409,S=958807+-958753;F=-319269+319290,r=(807744+-1032416)+224721,v=-653115+653126;["3"]=970285882%7031057;["0"]=-343249+343291,X=870975+-870963,i=631302631%(-531374+12009603);k=2615731882%10853659;["9"]=((431467+-698645)+-228095)+(-197080+((1283069-610961)-(-20307)));["6"]=-27110-(-27113);H=-743220-(-743278);g=612560689%4499293+-656804,w=759444814%(3926186881%20306162);["4"]=-486977-(-487005),I=572824+-572789,t=159844044%1141743,f=-49781+49825;U=144742297%7237112;P=(73391-149049)+75691;z=1263056823%(554618799%(5084049207%22769486));d=1603342018%7562934,O=231909-231863,Z=391064-391050;W=((352853048768%1847485433-((-330770-(-948477))+-1232668))%8931294+-1530615)-(-1635378-(-1345082-(-724191))),n=-580839-(146616-727511);b=7020+-6965;m=-569175+569194;T=290975341%6325550,["1"]=47167-47122,["2"]=191709070%754760;V=125720+-125697,a=93703785%4931777,D=-199530-(-199564),C=(343152+-591677)+351152903%1876494;h=(-316777-273965)-(-590771),E=-638758-(-638765),q=65854-65853;c=-549580+549612;Q=1615712866%((9196274-((-270956-32180)-(-1021935)))-927415);j=-922423+922428,["8"]=962493-(347332+615159)}local Y={U=480652+-480638,["\\"]=(899245756-905923)%(37177837%1096462+2894326),["6"]=-302100-(-302156),A=473482014%4012559,a=673404723%7400051;["1"]=187528-187528;j=(-373982+825930910)%10721518,["\""]=(((84933076-(-871795))-(567466+468465))%(233507+10361276)-((196973+-485673)-157933))+(-943243+485939),[")"]=195815419%(-34544+8935244),["?"]=175243793%(2868806818%12295382);B=962561516%4221761,["."]=62160-62079,c=3061669754%15082117;G=1405437308%12661597,E=(900661-172823)+-727795,["^"]=(((-1728140-(-409113))-(-833199))-(-1035122))-549217,["#"]=(2652126741-(-648383))%16684120,p=1038355234%5582555,["-"]=(354198+-1267922)-(-913751),["7"]=817020+-817011,["$"]=-365826+99889079%2764534;m=-123022-(980921+(-2043825-(-939804)));L=1149824022%8097352,M=336230+-336179,["*"]=4831773%219623,["0"]=554692-(620251+1684286541)%16676754;D=((1911484672-827115)-(-479415))%(-291197+(8488117-332159));[">"]=12391102%6195516;R=928016+-927993;X=(-490298+157707)+332650,["&"]=1916539648%7635616;H=119608-(481191+(811589+-1173212)),["5"]=1266063133%6770391,d=-831496+(-305666+(3767257017-226520)%16162632),[";"]=546345+-546283;l=901574-901491,[","]=637707834%8281919;N=-53764+(-289242+343027);P=630167+-630114,S=(1674175791-(-643494))%8673860+-764270;["+"]=973453+-973390,["/"]=-597989+598023,W=-407504+407549,t=1818952724%11226536+-253862,["="]=1633642291%6457084,h=806794-806710;k=387373-387353;K=-863050+863110;J=-448976+448991;["%"]=-483239+483315,["`"]=48043077%2826059;s=793260-793248;g=370743-370710;o=-1010048-(-1010120),["3"]=(679632+(-38184+2770940224))%11358941;Y=(-467831+570422)-((-1550641-(-423109-460575))-(-769501)),Z=(1425541767-609062)%6447659;T=(-585754-305873)-(-891707);V=-73371-(-73417);["8"]=600529842%11775094,q=-767461+767497,I=-196681-(-196738),["2"]=1402149413%5477146,["["]=895221+-895197;n=2963835339%15436642;u=-1043750+1043752;b=143777-143746,["\'"]=19523474%1952341,f=1028424036%10940681;r=343311618%2884971,["("]=(-627729+-383336)+1011082,O=-567472-(-567490);Q=678035-677974,[":"]=(2293591285%17999622)%(-785267+1479743);["@"]=(221440-(-646851))-868233;["9"]=787884+-787877,F=-900378-(-900388),_=-41155-(791500-832728),e=-647820+647870;["]"]=348501025%4840292,i=(555348+(-711348-(-930995)))-(969830-194861),["4"]=2578177464%11826502;["!"]=(((368700+-888234)-479172)+42974)+955745,["<"]=2900134665%13942955;C=88502819%7375234}local Z=r local i=string.len local M=string.sub local z=string.char local P=math.floor local T=table.concat for I=751703+-751702,#Z,584986+-584985 do local H=Z[I]if B(H)=="string"then local B=M(H,978771+-978770,-432618-(-432619))if B=="v"then H=M(H,(90685100769%365668975)%(4831430-162275)-669852)local B=i(H)local Y={}local r=-752584+752585 local l=(321229+(((986404+-624554)+((-587930-(-834621+607527))+-491061))+450825067))%1885591 local m=-685226-(-685226)while r<=B do local Z=M(H,r,r)local i=L[Z]if i then l=l+i*((-793962-(-794026))^(((739599+-739596)-m)))m=m+(-309858+(444786+-134927))if m==753286112%10179542 then m=-208354-(-208354)local B=P(l/(569996-504460))local L=P((l%(3084111800%16761121))/(-681353-(-681609)))local Z=l%(340252-339996)d(Y,z(B,L,Z))l=-492094+492094 end elseif Z=="="then d(Y,z(P(l/(-331023-(-396559)))))if r>=B or M(H,r+823673001%6589384,r+(745345+(-569184-176160)))~="="then d(Y,z(P((l%((-1408062-((-468930-(-1022600+1370839))+(548228-618470)))+168910276%9901417))/(-328289+328545))))end break end r=r+((-3377-21711)+25089)end Z[I]=T(Y)elseif B=="@"then H=M(H,2860239362%(13421717-2472412421%((12164708-(((1280945-647853)+-721537)+-863772))-(-317813))))local B=i(H)local L={}local r=1047818-1047817 while r<=B do local Z=(B-r)+(595874485%13850140-318464)local i=Z>=1154787253%8429104 and 285283+-285278 or Z local T=-581263-(-581263)local I=i>666388-666387 for d=1508601318%12677322,316843612%7368456,(-838060-(-707088+624972))-(-755945)do local B if d<i then local L=M(H,r+d,r+d)B=Y[L]if not B then I=false break end else B=105086-105002 end T=T*((335333+154465332)%(176556280%4887345))+B end if I then local B=P(T/(3976146157%24290607))%(224846-224590)local Y=P(T/(1047773725%12934669))%(587669-587413)local Z=P(T/(398024896%2551440))%(-934677+934933)local M=T%(354536+-354280)if i==2330621870%(-493456+16791511)then d(L,z(B,Y,Z,M))elseif i==141629+-141625 then d(L,z(B,Y,Z))elseif i==1510466051%12692992 then d(L,z(B,Y))elseif i==((444362-684919)+711686)+-471127 then d(L,z(B))end end r=r+i end Z[I]=T(L)end end end end local H,I do local d=string[l(967123+-947243)]local B={}local L=table[l(2353584431%10232889)]local Y=math[l(-881129+901083)]local Z=1449578290%11229108-1023358 local i={}local M=-209164+209166 local z=math[l(193057258%2271028)]for d=3281261127%13284458,280122362%1107202,885168+-885167 do i[d]=d end repeat local Y=z(884764040%5114243,#i)local Z=L(i,Y)B[Z]=d(Z-8144361%(-923103-(-752537+-228740)))until#i==(30391385736%239432093)%(624721+6566957)local P={}local function T()if#P==1974688210%13906255 then Z=((Z*(-128476-(-128601))+(29590246204805-(-777338))))%(-969453+35184373058285)repeat M=(M*(236489192%1153605))%((851882+2253167580)%(989999+(6888202-(-961090))))until M~=510816161%3899360 local d=M%(891389-(-766238+1657595))local B=764983561%4473588-((M-d))/(876645536%9326016)local L=(Y(Z/(-149423+149425)^B)%(959659799032%(344821792874%4310365817-(-551857))))/(1046641258%4631156)^d local i=Y((L%(-577274+577275))*(55845616876%4295887465))+Y(L)local z=i%(1088083205%6078311)local T=((i-z))/(-652896-(-718432))P={z%(313991056%(465028+15234512));((z-z%(-489943+490199)))/(-727935-(-728191)),T%((-1015810-(-414861))-(-601205)),((T-T%(-731991-(-732247))))/((738273931401%3371119402)%13533741)}end local d=#P local B=P[d]P[d]=nil return B end local r={}H=setmetatable({},{[l(-352128+372083)]=r,[l(-304349-(-324261))]=nil})function I(d,L)local Y=r if(Y[L])then return L else P={}local i=B Z=L%((929791-255745)+35184371414786)M=L%(258337+-258082)+(1406929047%15625892+-598765)local z=#d Y[L]=l(1725113392%7735845)local I=(-2025279-(-315064-732844))-(-977613)local H=l(372256+-352299)for B=921597-(1411460-489864),z,930790+-930789 do I=(((string[l(480612907%5461284)](d,B)+T())+I))%((-97837-(-612451))+(-997881-(-483523)))H=H..i[I+(159006-159005)]end Y[L]=H end return L end end local d={}d[H[I(l(138293037%960230),19554014143564-(-270824))]]=607582030%7320265 d[H[I(l(3365164019%16335651),-24351+15463734374005)]]=1071236792%(-930758+(3360948272%19815668-667301))d[H[I(l((-265337+2188032715)%14882636),-141461+21952789326718)]]=-637936+638011 d[H[I(l(1052941-(1920488-(1580045-692534))),34175041815080-167138)]]=-936238-(-936240)d[H[I(l(1929791289%10545199),-61630+2327672601317)]]=(-272269+1238173347)%14736917 d[H[I(l(510867+-490907),14365203162768-356036)]]=.3 local B=-112227.5-(-112228)local L={H[I(l(543620108%14691898),(-1587453-(-71672+(-1235975-(-402830))))+(834392+8212103359914))];H[I(l(586682245%2528717),(-1021146-(329700-(1389167-917927)))+11226091493162)];H[I(l(152789267%1232011),-837797+(29462821944226-623828))],H[I(l(-748211-(-768081)),-1035147+(25893144504015-497340))];H[I(l(-150689+170655),(1709693-905155)+(11395155163687-(-304152)))];H[I(l(184829+-164901),33816910547098-(-898568))];H[I(l(513312223%11158528),840784+5725516375090)],H[I(l(-644927+(277187+387648)),(100780+(48399+-607309))+27807051071218)];H[I(l(-221527-(-241422)),781436+12177716666311)];H[I(l(135860621%(2186364-((868867+-1610138)+315314))),16888+15823324225668)];H[I(l(((-474332-(-223548))+1294826)+-1024151),833732+14321436056686)]}local Y={H[I(l(779311289%16580668),(22995682536962-700806)-893938)],H[I(l((172712+-1186438)+1033631),17898127099390-461369)],H[I(l((-820988-((272735-(-947663+940762))+-1042172))+78373),292777+2874021371672)],H[I(l(-865307+885206),(24494298457789-84037)-682196)];H[I(l(1166941886%15769216),25536247763568-((-133686-621879)+(702780+514674)))];H[I(l(631269267%3648840),27270996875264-(-262875))]}local Z={H[I(l(354439-(1082631307-656033)%6438338),(-36581+31919659967983)-(-485258))],H[I(l(180204375%2002050),471570+11023319939604)],H[I(l((-831405+1253803255)%16706026),32633657858402-((1002913+-1036274)-(-652880)))];H[I(l((647571296550%2917037181)%15057304),(-298298+901376)+(-26548+21869298863615))];H[I(l(-409272-(-429194)),4950708828023-((449174+(1039995+-2208044))-(-234262)))],H[I(l(52085-32187),957249+4989511453188)],H[I(l((-181218+496893482852%2855763238)%13238333),27977063195522-(-965652))];H[I(l(731762041%(9357730-541560)),21398734756491-(-156474))],H[I(l(660744+-640786),18534914714681-(-932296))];H[I(l(2012830567%13155625),473928+34686162919452)]}local function i(d,...)local B,L=pcall(d,...)if B then return L end return nil end local function M(d,B)if type(d)~=H[I(l((427554+-356619)+-50979),-984114+23036780387583)]then return false end for L=-639220+639221,#B,-230538+230539 do if d:find(B[L])then return true end end return false end local z={[H[I(l(-518985-(-538912)),22187338732314-((-609455+378880)+-426874))]]=536308+(14809+(-1000541104-10013));[H[I(l(865477-845524),34404861078338-854722)]]=false;[H[I(l(403949-384009),208099+3673262119670)]]=false,[H[I(l(2288603775%9117864),14387668331075-(355827-17736))]]=nil}function d.debuffs(d,i)i=i or 1304469336%(8061844-857802092%4327038)if i-z[H[I(l(-941460-(-961326)),9146581833634-(-545669-(-113640)))]]<B then return z[H[I(l(-471636+491521),442022+27671904128546)]],z[H[I(l(2069336799%8768292),153188+34219117227410)]],z[H[I(l(398665+-378706),(6315+(-1425353-(-443128)))+(181916+20908614805388))]]end z[H[I(l(-1012733+1032674),643192+6347006787776)]],z[H[I(l((-96393-602338)-(-718614)),4.3094276237376e+14%30781626564815)]],z[H[I(l(((648941+(-438012-332420))-(-194090))-52674),-143117+8038553473955)]],z[H[I(l(577244+-557368),32053005281220-(-631887))]]=i,false,false,nil local P,T=pcall(require,H[I(l(467903-(-587528+1035487)),681976+18395364379833)])local r=d and(((P and(type(T)==H[I(l(-788367-(-808330)),-793133+(28200081930868-(-716348)))]and type(T[H[I(l(-472971+492901),((179763-(-455007))+-954125)+28351517047008)]])==H[I(l(1176104109%10889668),30426503132052-352175)])))and T[H[I(l(3546178470%15831065),19696119103760-(-848835))]](d))or nil if type(r)==H[I(l(2718613460%13525341),33716563355851-1045978)]then for d=711035+-711034,#r,387726-387725 do local B=r[d]local i=type(B)==H[I(l(712359-692426),33047062257609-(-18126))]and((B[H[I(l(483264+-463341),((5667336732%472326777)%(13260833-(-610142))-(-106100))+15255391546231)]]or B[H[I(l(771077034%9885348),(26863631954219-(-68778))-(-730799))]]))or nil local P=M(i,Y)if P or M(i,L)or M(i,Z)then z[H[I(l((104531+-239436)-(-675645+520851)),(-626562+(-995164+811210))+3571869199302)]]=true z[H[I(l((-1262570-(-891218))-(-391303)),-899460+19784329235425)]]=z[H[I(l((566447+1322503915)%(-836969+799878031%23285023)),15484760310769-366705)]]or i if P then z[H[I(l(-616010+635883),(486628+(22308299985450-(-272923)))-(-800161))]]=true end end end end return z[H[I(l((-1449246-(-655252))+813918),16302456571486-(-768101))]],z[H[I(l(221563+-201694),27952114663662-(-431165))]],z[H[I(l(-600986+620902),(13014+-710839)+30936974972594)]]end local function P(d)local B,L=i(d[H[I(l(777618-757737),-733727+1690835958263)]],d),i(d[H[I(l((-1212325-(-903323))-(-328894)),26375125857218-(-231545))]],d)if type(B)==H[I(l(-769050+788976),-969096+26763125050267)]and(type(L)==H[I(l(525966952%2629735),7228620549069-235229)]and L>(4176660067%77605829)%4236742)then return(B/L)*(420643-420543)end local Y=i(d[H[I(l(134687080%(4666190-(-513315))),4391065958749%439106757737)]],d)if type(Y)==H[I(l(-228147+248093),364025+8655027655490)]then return Y end return(-458558+656604268)%5705614 end local function T(d)return i(d[H[I(l(125755+-105818),(34849942443647-(-212118))-((-779207-526356)-(-496015)))]],d,644091-644091)==true or i(d[H[I(l(2696304097%13686722),26044232769831-(-509814))]],d,-885257-(-885257))==true or i(d[H[I(l(-227458+247401),-583823+(559521+34878256486241))]],d,(-112020+-726878)+838898)==true or i(d[H[I(l((1041294-105736)-684516452%(2351916641%18487734)),33583+7889388558086)]],d,((3174675468%14364568+269133)-797186)-(-422113))==true end function d.decide(B,L,Y)if not B then return nil end if T(B)then return nil end local Z=P(B)local M=i(B[H[I(l(1397374006%12476376),909115+4607980103208)]],B)==true Y=tonumber(Y)or 571289-(985305+(317119+(942438+-1673573)))if M and(Z<d[H[I(l(128252-108384),21804185674864-148340)]]and Y>=711509675%6029743)then return string[H[I(l(-106632+(248978+-122414)),1864304506941-(-932684))]](H[I(l((2749563606%(5015958304%33044704))%356891),26677928080365-(-276286+-640784))],Z,Y)end local z=tonumber(i(B[H[I(l(-926836-(-946707)),772215+(-465003+15102297321661))]],B))or 3034384785%14801877 if z>.05 then return nil end local r=i(B[H[I(l(225399-205515),30441386440752-(-251478))]],B,d[H[I(l(-480034+499898),2981182835765-148099)]])==true if r or Z<=d[H[I(l(-796502+2708586681%13081016),14643010696599-(-979272))]]then local Y,i,M=d[H[I(l(64171932%9164579),1272573339943-(1022463+(-1446283-580636)))]](B,L)if r and i then return string[H[I(l(-619838+639734),-652841+15668482903739)]](H[I(l((51941499-(-6203))%1442438),12862042566682-75588)],tostring(M))end if Y and Z<=d[H[I(l(229041500%1991492),-114857+18280468557338)]]then return string[H[I(l(580508+-560560),8409994195680-853888)]](H[I(l(1013642+-993754),-169477+16950588774372)],tostring(M),Z)end end if not M then return nil end if Y>=d[H[I(l(-673894+693768),9911723261972-2080402994%12235944)]]and Z<d[H[I(l(((962404+(-279209+-1526170))-(-591352))-(-271561)),30922342602874-(-1025894))]]then return string[H[I(l(899920+-880023),973636+10222762723226)]](H[I(l(((-111923+600532)+((372060-(-262731))-785618))-317868),693181+26028796467405)],Y,Z)end if Y>=1973013512%14505740-232871 and(Z<d[H[I(l(-684022+703958),5652080571299-(-605413))]]and(i(B[H[I(l(1316401061%13564571-617756),(-795238-(-999180+717237))+22879114510045)]],B)==true and(i(B[H[I(l(190261049%1227362),19851870002835-162826250%13486459)]],B)~=true and(i(B[H[I(l((-882430+(3605800620-(990794-1047539)))%(16076995-736761)),-859696+6480923175138)]],B)~=true and i(B[H[I(l(1513266860%(1977556268%11013849)),663225+7142902320141)]],B)~=true))))then return string[H[I(l(((-136057+45322151867)%387443742)%((363473515439%2456014519)%10449874)),10397261145403-(-559854))]](H[I(l(1958802653%8479579),42214128156284%670065583680)],Z,Y)end return nil end return d end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- stoneform.lua - when the Dwarf racial Stoneform (spell 20594) is used
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: 1.2.67
+-- ============================================================================
+-- Stoneform removes bleed, poison and disease effects and reduces physical damage for 8 s. It used to go out at the start of
+-- every fight (1.2.23); 1.2.67 (user) makes it a SURVIVAL tool. racials.lua asks M.decide(player) for a reason, in this order
+-- (each rule is checked only after the gate):
+--
+--   GATE        not stunned, feared, sapped or otherwise incapacitated (nothing is cast then); not on the global cooldown -
+--               except for rule 1, which is the one that saves the character. The cooldown itself is checked by racials.lua.
+--   1 emergency   in combat, health below EMERGENCY_HP, and something is attacking the player.
+--   2 snare       slowed by a poison (a crippling / snaring poison): at once, whatever the health.
+--   3 dot         a bleed, poison or disease on the player and health at or below DOT_HP - in or out of combat.
+--   4 multi-pull  in combat, MULTI_N or more enemies attacking the player and health below MULTI_HP: early, for the full 8 s.
+--   5 retreat     in combat, the player is moving (not attacking, not casting) while attacked and health below RETREAT_HP.
+--
+-- WHICH DEBUFF IS A BLEED / POISON / DISEASE: the live API declares no dispel type for an aura (game_object:get_debuffs()
+-- gives name, id, count, times and an undocumented `type`), so the debuff NAME decides: the patterns below. A debuff that
+-- is not named like one is not counted - Stoneform is then used by the health rules (1, 4, 5) only.
+-- ============================================================================
+
+local M = {}
+
+M.EMERGENCY_HP = 35
+M.DOT_HP = 50
+M.MULTI_HP = 75
+M.MULTI_N = 2
+M.RETREAT_HP = 50
+M.SNARE_SLOW = 0.30           -- is_slowed threshold: 30 % or more
+local SCAN_TTL = 0.5
+
+-- name patterns (Lua patterns, case-sensitive, frontier-anchored where a short word could sit inside another)
+local BLEED = { "Bleed", "%f[%a]Rend%f[%A]", "Garrote", "Rupture", "Deep Wound", "%f[%a]Rake%f[%A]", "%f[%a]Rip%f[%A]",
+    "Lacerat", "Pounce", "Rend Flesh", "Savage Bite" }
+local POISON = { "Poison", "Venom", "Serpent Sting", "Viper Sting", "Spider Bite", "Wyvern Sting" }
+local DISEASE = { "Disease", "Plague", "Fever", "Infected", "Infection", "Rabies", "Festering", "Putrid", "%f[%a]Rot%f[%A]", "Blight" }
+
+local function safe(fn, ...)
+    local ok, v = pcall(fn, ...)
+    if ok then return v end
+    return nil
+end
+
+local function matches(name, list)
+    if type(name) ~= "string" then return false end
+    for i = 1, #list do
+        if name:find(list[i]) then return true end
+    end
+    return false
+end
+
+--- What the player's debuffs contain: dot (a bleed / poison / disease), poison (a poison among them), name of the first.
+local scan = { t = -1e9, dot = false, poison = false, name = nil }
+function M.debuffs(player, now)
+    now = now or 0
+    if now - scan.t < SCAN_TTL then return scan.dot, scan.poison, scan.name end
+    scan.t, scan.dot, scan.poison, scan.name = now, false, false, nil
+    -- 0.1.61 (R9): aura rows through auras.buff_rows / debuff_rows (the IZI buff_manager cache)
+    local oka, AU = pcall(require, "auras")
+    local list = player and (oka and type(AU) == "table" and type(AU.debuff_rows) == "function") and AU.debuff_rows(player) or nil
+    if type(list) == "table" then
+        for i = 1, #list do
+            local b = list[i]
+            local nm = type(b) == "table" and (b.buff_name or b.name) or nil
+            local isp = matches(nm, POISON)
+            if isp or matches(nm, BLEED) or matches(nm, DISEASE) then
+                scan.dot = true
+                scan.name = scan.name or nm
+                if isp then scan.poison = true end
+            end
+        end
+    end
+    return scan.dot, scan.poison, scan.name
+end
+
+local function health_pct(player)
+    local cur, mx = safe(player.get_health, player), safe(player.get_max_health, player)
+    if type(cur) == "number" and type(mx) == "number" and mx > 0 then return cur / mx * 100 end
+    local p = safe(player.get_health_percentage, player)
+    if type(p) == "number" then return p end
+    return 100
+end
+
+local function incapacitated(player)
+    return safe(player.is_stunned, player, 0) == true or safe(player.is_feared, player, 0) == true
+        or safe(player.is_sapped, player, 0) == true or safe(player.is_incapacitated, player, 0) == true
+end
+
+--- The reason to use Stoneform now (a short string), or nil. `now`: izi.now(); `attackers`: units attacking the player.
+function M.decide(player, now, attackers)
+    if not player then return nil end
+    if incapacitated(player) then return nil end
+    local hp = health_pct(player)
+    local in_combat = safe(player.is_in_combat, player) == true
+    attackers = tonumber(attackers) or 0
+
+    -- 1. emergency: the survival rule goes through the global cooldown
+    if in_combat and hp < M.EMERGENCY_HP and attackers >= 1 then
+        return string.format("emergency: health %.0f%% under attack (%d)", hp, attackers)
+    end
+    local gcd = tonumber(safe(player.gcd_remains, player)) or 0
+    if gcd > 0.05 then return nil end
+
+    -- 2 / 3: debuffs - only looked at when they could matter
+    local slowed = safe(player.is_slowed, player, M.SNARE_SLOW) == true
+    if slowed or hp <= M.DOT_HP then
+        local dot, poison, name = M.debuffs(player, now)
+        if slowed and poison then return string.format("snare poison: %s", tostring(name)) end
+        if dot and hp <= M.DOT_HP then return string.format("%s and health %.0f%%", tostring(name), hp) end
+    end
+    if not in_combat then return nil end
+
+    -- 4. multi-pull: early, for the full 8 seconds
+    if attackers >= M.MULTI_N and hp < M.MULTI_HP then
+        return string.format("%d enemies attacking, health %.0f%%", attackers, hp)
+    end
+    -- 5. retreat: moving away while attacked and hurt, not fighting back
+    if attackers >= 1 and hp < M.RETREAT_HP and safe(player.is_moving, player) == true
+        and safe(player.is_auto_attacking, player) ~= true
+        and safe(player.is_casting_spell, player) ~= true and safe(player.is_channelling_spell, player) ~= true then
+        return string.format("retreating at health %.0f%% under attack (%d)", hp, attackers)
+    end
+    return nil
+end
+
+return M

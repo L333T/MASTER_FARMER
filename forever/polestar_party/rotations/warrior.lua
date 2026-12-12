@@ -1,1 +1,140 @@
-return(function(...)local n={"2cptqPubZZv==","ua4SetA1","2q4kwXq35AWFEzWR=","utSRkMCmV!aI#kr)","2CAdS+ER=";"2";"2WSKeo+==";"uA-&*2;5B","u\"Ob\'s","2eLPqxu==";"uK0Pj[AE","2P/fYrbZWmu==","2px4fjphf";"2PDgg9NkyQPGACu==","2V+iTUQ6=","2kDX7xulR33Pr0v==";"2UFECh5X6","usG1MaskZrfnq","2r1yOb4AXfv==","2EhqApQ7eiV/sJbiBxvG=";"2hMDtc+LfGWIIGhM=";"2cFnRUm/noBuQ","u0f@\'OJ)B3";"2RD6iOVgmfaLwl1OP","2MnpwzBXx","ulReSO2d=bZGb#Q?_&9>m%=lENH$Q","u=p8n?[QPS8hpc","u\"oV\\/","2GgMPR6rMr+MIkN==";"2WyjobaYy";"uVS<fXPu_";"u5DXnj+E#K";"u)f;I$";"2SsQWeap2uVv=";"2gNTy","2q4k2zn3xr+==";"2mkIFw/a1tN=="}for b,H in ipairs({{662873666%14103695,-153735-(-153772)};{(58458943-(-318546))%(1825325-44189);298815893%4668998};{575221-575199,52289841%(519540+(-1028616+762910))}})do while H[616876-616875]<H[(735920+(-353388-(((-404714-66935)+2051070)-1016339)))-(-180552)]do n[H[304841-304840]],n[H[-734327+734329]],H[-706759+(2599421942-396162)%15747388],H[854637-854635]=n[H[2849429787%15481463-840593]],n[H[277266-277265]],H[16812636%480361]+((1021569-(1240187-296315))-77696),H[3459073802%16471780]-768855946%(14667905-688706)end end local function e(b)return n[b-(11625-(-15441))]end do local b=string.len local H=n local z=string.sub local a=table.concat local u={q=659952-((-280434-(-851950))-(804174+-892587)),W=(41443971878%(1337779957-747784))%7090461;[")"]=((-406039+(-494672-(896138+-762228)))+470183)+564497,T=-369670-(-369753),a=298392-298315;["]"]=-939299+939304,j=-602287+602321,["7"]=979565+((-782718-(-833171+-149664))+-1179672),N=405265-405181,k=2702555150%12628762;l=918357-(948477744-488358)%11274656;[";"]=916755-916720;R=589568-589501;["?"]=(1713413965%15709722-(1422320-850228558%6386057))-514909;r=101582696%12697830,["2"]=151673+-151592,u=521784-521722,t=425256939%6075098,["\""]=-34957+34988,["<"]=555171+-555150;p=987140+-987107;U=(755182+-1758248)+1003090;[">"]=22449292%10821960-805320,["8"]=495466+-495415;Y=1198785577%15568643,Q=631501+-631498;_=477129-477076;V=-311387+(-649418-(-960823));["\'"]=594606338%3886257+-8992,["!"]=-341281-((829083+-2105329)-(-934895)),["*"]=227541288%7110663,B=47480+-47478,M=310074-310029,["#"]=-218851+218892;m=1029783432%5596649,d=1698521255%7582684;["0"]=-367537-(-367615);o=610130-610075;K=(502546-975955)-(-473441);[","]=511059+-511009,h=702370833%(-315393+3113683),P=((((-477582+-1781622)-(-815011))-(-996764))-(-688614))+(517880-759057),["\\"]=-264964+264970;["+"]=(-628216+1463084)+(-68600-766249),L=18841+-18773;["."]=1260533306%5208815;I=452667+-452618,E=640896466%4678076,A=261766-261730;G=-277040-(-277078);["`"]=(89822066-(-916234+972406))%(997903+11825788),C=((625696+177445)+-1830997)+(141806-(-886111));b=701504-701444;i=(-261957+-343031)+604988;["["]=23863432%954537,["$"]=605003+(894882+-1499839);n=(-587413+161579)+425907,["&"]=-997779+997842;["1"]=598038-598011;["3"]=895881378%4245883,F=36352-36335;H=(-1044933+1348554)+-303591;X=-564198+564256;J=327058551%(713798-(-779620));["9"]=577802+-577790;O=1545448734%15291112+(-744820-301522);c=-950097+501165118%((166169017256%1582699939)%(23343678-45557));S=857050-857010;D=-528295+528342;["5"]=1112522669%(7585577-(-361013)),["@"]=449771432%12472420-764286,s=-343235+343309,["/"]=-686825-(-686836);["^"]=876455+-876427,g=-590718+(416401+174365),Z=-535767+535804;["("]=-663137+663208,["4"]=602732253%13698460;["%"]=1701178161%(-477193+8209821);["="]=-688254+688268;f=256781-256737;["6"]=-385913+385955,["-"]=-365283-(-365347);e=(931602+-568616)-(-988264+1351221),[":"]=-996514+(1135243-138707)}local T={p=-575229-(-575250);["3"]=((((74521656983%1863354649)%9947426+(79856700000-(1442891914-787415)%(11384873-941927)))%((3802700732-(-607968))-1065255229%11705396))%(51764+(138741+15337877)))%(2403667-(-107453));J=-510854-(-510890);m=330108488%(1740524728%23037710),["9"]=-285712-(-285724),["4"]=-907686-(-907739),H=-234994+235052,Y=288792109%1208335;P=675475139%15708724;["2"]=-283001-(-283042);V=74716574%(78825+(434901+-142002));L=-67935-(32484-100482),n=((-861257-(408424+-1218309))+-411164)-(-462574);o=-389354-(-389363),z=((-609337+-1006207)-(-996031+251764))+871304;w=((-879735+(94344+676583703273))%3505686536)%15516013;K=(358933+-351905)+-7027;r=116777940%7785194,E=905033730%16161316,["1"]=(57492266640%(587044652-(1203038-862793)))%12381684;D=2602451531%13554435;v=10325-10309;j=-135306+135365,["0"]=-129428+129459,b=838402-838380,i=-549736+549739,W=1020733+-1020727;k=-931343-(-931404);c=-879610+879620;["6"]=-185117+185125;M=-899298-(-899326);["8"]=(2700572667-(-966168))%13507694;["/"]=-772958+773010,y=(-841736+1280092)-438316,h=-828899-(-828956);["+"]=-68237+68237;q=(((-535885+670791)+80882)+-574632)+(1002725-643858),R=1834456500%11465353;g=128205691%((672906+541436937)%4329500);S=403520230%4338927;l=178057889%2000650,I=(3882738493%(3305677207%(844590+30751612)))%7315286;a=1026586+-1026524;G=(933954-153745)+-780153;t=-719245+719287;F=(-18562+2150395367)%13439855,B=-653568+653623,s=(441643+438179)-(241228+638568);C=329875824%3974407;A=-253927-(-253247+-709);X=310133-310108;Z=-46514+46560;u=-1015066+1015098,e=-990166-(-655725-334495);T=-792827+792829;U=650989-(-757477+1408417);f=213990615%9726844;x=656424516%(3262531049%19388084)+-473228;Q=196328-196304;O=-604977-(-239194-365798),d=1506369811%6148448,N=(713739-113687)+-600004,["7"]=(125712+37674198)%(3202338498%13342404);["5"]=2650543638%12929481}local O=string.char local P=table.insert local p=math.floor local m=type for x=142792-142791,#H,329397121%2111520 do local w=H[x]if m(w)=="string"then local m=z(w,2176003409%11392688,-119970+119971)if m=="2"then w=z(w,(-625179+-369807)-(-994988))local u=b(w)local m={}local k=282136+-282135 local N=1050278054%7048846 local n=757385-757385 while k<=u do local b=z(w,k,k)local H=T[b]if H then N=N+H*(((245680590898%(-753098+979578800))%(10310261-(282981154%5038770-(3738690354%14894828-(-178783-595925)))))^((27429561%703322-n)))n=n+(234814+-234813)if n==(376873351-352622)%2151547 then n=727467069%(5112327-(-233639+827537))local b=p(N/(-106372-(215767+-387675)))local H=p((N%(-511260-(-576796)))/(1437856384%5966208))local z=N%(824424142%15267109)P(m,O(b,H,z))N=-273298+2919306298%14595165 end elseif b=="="then P(m,O(p(N/(1385837921%8010245))))if k>=u or z(w,k+3024395009%(11817635-3592),k+(-181285-(-181286)))~="="then P(m,O(p((N%(2064448829%8637587))/(851728+-851472))))end break end k=k+((434014+562383)-996396)end H[x]=a(m)elseif m=="u"then w=z(w,668697+-668695)local T=b(w)local m={}local k=(852930+(((470871+-1150662)-(-18018))-443597))+252441 while k<=T do local b=(T-k)+(-210478+210479)local H=b>=385151-385146 and 960183-960178 or b local a=-915846-(-1013531-(-97685))local x=H>(76172883033%634886934)%3432806 for b=-192560-((-305072+-373064)-(-485576)),-514833+514837,900195-900194 do local T if b<H then local H=z(w,k+b,k+b)T=u[H]if not T then x=false break end else T=725058+-724974 end a=a*((1372447207-(-434662))%12703742+-877648)+T end if x then local b=p(a/(1133771096%27924847))%((-93318+-889757)+983331)local z=p(a/(-706047+771583))%(73856+-73600)local u=p(a/((64984+(-70742+(-987157-(-1078116-(-261331-13933)))))-(-190319)))%((70458812612%546272779)%15761666)local T=a%(-125650+125906)if H==(-416919+215357)+201567 then P(m,O(b,z,u,T))elseif H==1100676703%15077763 then P(m,O(b,z,u))elseif H==-733437-(-733440)then P(m,O(b,z))elseif H==-335095-(-335097)then P(m,O(b))end end k=k+H end H[x]=a(m)end end end end local k,N do local b=85290-85290 local H=math[e(482990-606443742%12119757)]local z=math[e(629646-((-844204-(650314+-853709))+1243360))]local a={}local u=879477+(-274102+-605373)local T=string[e(2169031680%11180436)]local O={}local P=table[e(91711-64636)]for b=53476+(((-471089+579796)-(387473-1010807))+-785516),(-645631+-53122)+(715176+-16167),2886482845%15272396 do O[b]=b end repeat local b=z(-884202+884203,#O)local H=P(O,b)a[H]=T(H-(-895643+895644))until#O==(764993-(-354323+443530213%2333780))-1007303 local p={}local function m()if#p==937950+-937950 then b=((b*(526514+-526513)+(34554061085293-1047522)))%((35184373077762-863614)-(1018210-(287385-(-605509))))repeat u=(u*(((-1898050-(-537646))-(-228842-503530))+628037))%(1148561727%6919045)until u~=2829292517%16354292 local z=u%(1477412768%15389716)local a=((-677940-(-25436+74165))-(-28545-698137))-((u-z))/(1512295422%(563538+6040372))local T=(H(b/(859484+(1028224+-1887706))^a)%(-570429+4295537725))/(-59872-(-59874))^z local O=H((T%(138715489%8669718))*(-292103+4295259399))+H(T)local P=O%(206247-140711)local m=((O-P))/(-821160+886696)p={P%(174237046%829699);((P-P%(550264-163174618%4279595)))/(-766029-(-766285)),m%(420179872%2746272),((m-m%((-432239+89439)-(-343056))))/(806302+-806046)}end local z=#p local a=p[z]p[z]=nil return a end local x={}N=setmetatable({},{[e(((3229965380-320948)-(338117-364366))%15754359)]=x;[e(301556-274466)]=nil})function k(H,z)local T=x if(T[z])then return z else p={}local O=a b=z%((105789+(193003+(1919+635300)))+35184371152821)u=z%(3130408250%12471745)+(-933718+933720)local P=#H T[z]=e(1162416594%12773511)local x=31419014%7854743 local w=e(-918294+945387)for b=109134991%3637833,P,-431593-(-431594)do x=(((string[e(2098072600%12487884+(135754-(947408+-730644)))](H,b)+m())+x))%(1263669520%16200888)w=w..O[x+(172076+(183788+-355863))]end T[z]=w end return z end end local b=require(N[k(e(847965-820874),5975459724762-(-34542))])local H=require(N[k(e(-143404+170489),1616391266%9391822+16269094383625)])local z=require(N[k(e(908378+(-156970+-724339)),-948688+11419707032081)])local a=require(N[k(e(909021+-881934),771011+15275878502580)])local u=require(N[k(e(172977242%(1680002-(-263258))),30325756064157-(1901778-1004016))])local T=require(N[k(e(-563483-(-590551)),29349073884616-(976130+-952123))])local O=require(N[k(e(739280-712188),16069567983579-(-1283513-(-954943)))])local P={}local function p(b)local H,z=pcall(b)if H then return z end return nil end local function m(b)if not b or not T[N[k(e(92068+-64979),21583161420685-(-355455+-36922))]]()then return false end return T[N[k(e(-481993-(-509064)),1694811207233-610814)]](b)end local function x(H)local z=p(function()return H:rage_current()end)if type(z)==N[k(e(1300245155%7976798),-62590+((1046684+-1786752)+((298212-478253)+28603301572134)))]then return z end local a=b[N[k(e(-58908-(-912113+826126)),31076262090748-(-228487))]]and b[N[k(e(-195415+222518),-496033+(28535941742027-(-603926)))]][N[k(e(781731-(-162277+916911)),8661870810590-363502)]]if type(a)==N[k(e(816247+-789180),-763519+(16836101727301-825814))]then z=p(function()return H:power_current(a)end)if type(z)==N[k(e(-231770+258870),16859+14131362703354)]then return z end end return-567289+567289 end local function w()local b=p(function()return core[N[k(e(1035926+-1008825),10856536837157-(-444934))]][N[k(e(62774514%((553538+-1039936)+799668)+-93438),4629455486090-(-272766))]]()end)if type(b)==N[k(e(593292-978346839%7034393),20830420427551-(-800376))]and b>(78225676380%449628340)%6768824 then return b end return nil end function P.class_id()return b[N[k(e(-433302+460386),38444991170-116103)]][N[k(e(932163-905090),-135817+13611428998643)]]end function P.label()return N[k(e(-976206+1088566043%11951239),18383623571198-(-225157))]end function P.combat_range(b)return 165249423%(-502664+10223218)end function P.is_melee(b)return true end function P.scan_range(b)return 701931-701911 end function P.combat_profile()return{[N[k(e(1942362450%13678418),339218582006-845406)]]=N[k(e(205026033%(3519279951%27167730)),-509798+25503097787139)];[N[k(e((-455865-(-81977))+400962),(259845+((-1028276+1687461)+-1963158))+26581313279067)]]=-43563+464127768%2379919;[N[k(e(1103114264%6232131),2217082787974-(-339063))]]=361716-361716;[N[k(e(-326616-(-353686)),(-605307+265608)+24147351310466)]]=function()return false end}end function P.rest(b)return z[N[k(e(1940239046%15774081),8196242782062-(-307740))]](b,{[N[k(e(587489+-560407),-997550+(24176994543034-500875))]]=1329510737%((699322+1751357815%(3565924350%16137583))-(-64667));[N[k(e((-604812+1649863)+-1017979),196798+21274007506717)]]=1768041080%13600316})end return P end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Warrior grind filler (TBC)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- RAGE IS NOT MANA AND NOT ENERGY
+--   Rage is earned by fighting and decays out of combat, so there is nothing
+--   to conserve and nothing to drink for. A warrior opens a fight with an
+--   empty bar, which is why the rotation leads with what is cheap and keeps
+--   Heroic Strike behind a rage floor: spend it too early and the specials
+--   never fire.
+--
+--   resting.lua already gates drinking on mana_max > 0, so the drink
+--   threshold passed below is inert for this class. It is passed anyway so
+--   the interface reads the same as the other eight.
+--
+-- STANCES: THIS ROTATION DOES NOT DANCE
+--   Most of the warrior book is stance-locked. Whirlwind and Pummel need
+--   Berserker, Shield Bash and Taunt need Defensive, Charge and Overpower
+--   need Battle. Switching stance costs rage, drops the rest, and takes a
+--   global - doing it mid-fight to fit one ability in is a trade this bot
+--   cannot judge, and a rotation that flickers between stances spends the
+--   whole fight paying for the privilege.
+--
+--   So: Battle Stance is maintained out of combat when the toggle is on, and
+--   the stance-locked abilities are offered only when the player is ALREADY
+--   in the right stance. A Fury warrior who lives in Berserker gets
+--   Whirlwind and Pummel; an Arms warrior in Battle gets Overpower. Neither
+--   gets moved.
+--
+--   core.spell_book.get_shapeshift_form_id is what reports this. Nothing else
+--   in the project reads it yet, so it is called through pcall and an
+--   unreadable stance means "do not offer the stance-locked abilities"
+--   rather than an error.
+--
+-- OVERPOWER IS OFF BY DEFAULT
+--   It is only usable for five seconds after the target dodges, and no call
+--   in the reflected reference reports a dodge. The spell simply fails when
+--   the window is closed, which costs a tick. Left in, defaulted off, so a
+--   player who wants it can have it.
+--
+-- SPELL IDS
+--   Highest rank first; mfz_warrior_debug prints what resolved. Wrong or
+--   missing ids degrade to "not learned" rather than erroring, because every
+--   use is behind learned().
+-- ============================================================================
+
+---@type enums
+local enums = require("common/enums")
+
+local gui = require("gui")
+local resting = require("resting")
+local racials = require("racials")
+local state = require("state")
+local spellbook = require("spellbook")
+local auras = require("auras")
+
+local warrior = {}
+
+local function safe(fn)
+    local ok, r = pcall(fn)
+    if ok then return r end
+    return nil
+end
+
+local function learned(spell)
+    if not spell or not spellbook.ready() then return false end
+    return spellbook.spell_known(spell)
+end
+
+--- Current rage, 0-100.
+---
+--- rage_current is the documented name and is what a warrior build will have;
+--- power_current(RAGE) is the generic form and is kept as the fallback. A
+--- build that can report neither returns 0, which reads as "no rage" and
+--- leaves the rage-gated abilities alone rather than firing them blind.
+local function rage(player)
+    local r = safe(function() return player:rage_current() end)
+    if type(r) == "number" then return r end
+    local pt = enums.power_type and enums.power_type.RAGE
+    if type(pt) == "number" then
+        r = safe(function() return player:power_current(pt) end)
+        if type(r) == "number" then return r end
+    end
+    return 0
+end
+
+--- The stance the player is in, or nil when it cannot be read.
+---
+--- Nil is not "Battle". Everything stance-locked below treats nil as "do not
+--- offer", because guessing wrong means queueing an ability the server will
+--- refuse on every tick.
+local function stance()
+    local f = safe(function() return core.spell_book.get_shapeshift_form_id() end)
+    if type(f) == "number" and f > 0 then return f end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- IDENTITY
+-- ----------------------------------------------------------------------------
+function warrior.class_id() return enums.class_id.WARRIOR end
+function warrior.label() return "Warrior" end
+function warrior.combat_range(player) return 5 end
+function warrior.is_melee(player) return true end
+
+--- How far out to look for something to fight.
+---
+--- Melee has to walk into contact and then stand still, so a wide scan only
+--- drags extra mobs into a fight it cannot kite out of.
+function warrior.scan_range(player)
+    return 20
+end
+
+-- Pure melee with no ranged filler: stepping out is a flat DPS loss, the
+-- target simply follows, and a warrior who backs off loses the rage that
+-- pays for everything. Never retreats.
+function warrior.combat_profile()
+    return {
+        name = "warrior", melee_danger = 0, melee_safe = 0,
+        should_retreat = function() return false end,
+    }
+end
+
+-- ----------------------------------------------------------------------------
+-- RESTING
+-- ----------------------------------------------------------------------------
+--- Sit down and eat. The thresholds are this class's to choose; the machinery
+--- lives in resting.lua so a fix lands once rather than nine times.
+---
+--- drink_pct is inert here - resting.lua gates drinking on mana_max > 0 and a
+--- warrior has none - and is passed so this reads like the other eight.
+function warrior.rest(player)
+    return resting.tick(player, { eat_pct = 35, drink_pct = 0 })
+end
+
+return warrior

@@ -1,1 +1,523 @@
-return(function(...)local Y={",TmgQAh4=","=T;#JRb].",",NgXE5a0=";",uLMCsEZfAp==",",lOryrMfEAXl=",",m0Iwnp==","=D6o/g!R\"_lH+-`","=`0-Et",",IHX5mxRDnKpo7syFVdpOU6==";",14m8QKZpSNhMyv5w","=*Y/Wo",",QSBHXIdlJZ1Yjx==","=0WeL<pceVi#^\"","=0UXP)hG#";",bDooeXtwz5oPB1ANCS8B";"=npT)(_^TE_","=Xc0;4-P#RQ",",NacyfT8DOa8=",",NmBMN00fQcY=";"=1cmEkPeu7E","=Vq]S@3:a.";",GMF5Wu3/YoDJ6hjjquiT6tx=","=hBFYpf_mTB;tor0j_T6";",NWPO6+wmfE0=";",4UCTt6==","=#Nf\\Q5%",",ew8IMhaq7oaAmxiO4dx=";"=jA0IU^!)J6";",v0xw0B6=",",7X3LtOEnv6==",",LzDNNSi=";"=?!2/1fZKO@8:\"]X",",WG8/nzbILEUn","=)bnjQs-e";",9M/RqEwFJy0=",",NHukKFJuFuqjgJl=","=MC7*q","=\'\\<Q\'";",y25RochcAoqtrWQe2/5=";"=$W!\\1";"=+Rgkq9e";",wzBRs8+feU8=",",xRnb5L7vFsZXlHQT","=Y/=%mRW!Jh";"=^,TVG29U8UYecC/c^Z9GWHV","=oM-Ni",",mdhmiDu/";",zDWpjck7Kg6=",",u5K4cg6=","=-3PoK!1-a;sD","=b(obLVUnf_";",s9yivtY=";",AL17PLdwWz8=";",cvj5fOm5ziT198yOGAQA";"=T1;E:/M","=]t4[VPVZ%kPsR-";",GUWfPfXY27==","=)NR6Z``oL,mj\'u=[EL$G+Fs";",np75Qnne";",PfjU";"=00CXliG@7Fc\\j!NHSb*R;$4IpY%?\"t";"=(\\]I";",ckk03HY=","=*HLHb8,";",PTqObV6=",",ZaNp/p0=";",qATznHHS/d2TE7==";"=5Jm10<GV^DBc=",",2nfxSJ3d";",Oa/Nio4=";"=<*K47",",RXt+Fgi=";",Fl95mKzbws7=";"=iEHZ\'rq3WA+_-\\","=8Pto^jLuR/u4V",",DDFvm1YcAf4=","=-^ZgX0s$967A0%";"=l80KNlIJTYSYc.,";"=EPo9G#KN_Zirm",",19Z1R6==";"=lb5#M","=LlKBXhglgcAnh";"=[m%$^";"=N(KBNP/B0.",",VD3g1bQO";",0/OCzsE=",",CLlKVm2EhGHfv7==","=,3TKb1id","=uYIEs]9","=\\?rRt)=";",Dxr1UDdnwp==";"=#,Ks2","=h:\\ZuSb#g\'/,";",UFxvY+ut5zgCMQo=";",LUTcT4rpBp==";",nUtefwgOBBNpJ6/PCR7wS7==","=)PWK.JiR";"=Pch@$gs",",mASZEx4=","=D6omP\\Ig%";",qDSJP3UCDeJKT6==";"=&-R;P\'j";",mb+Okd0=";"=4mg\\]";"=:P?23hWb[";"=o]7o%";"=>KndpQ`KtrV>*";"=M6EYA?QsT7","=0gOsBu?L?]g*P";",3dr6eMLz";",suvnLI6=";"=\".ALBBCu;\'t1&";"=tekk#hgV0Y";"=M$(XduW&p2Rl<O",",1F5msrfh8Qo=","=9HoJt2dArJYgIK","=;%/W)#\"`g";"=-rLNihB,m1._";",OYLCsjl8dXZ7dNp=";",67BI17==","=;NFVf+[X<Z","=u.-OpS`",",winftUEn",",4u33lx==";"=[GTO";"=)q`MMN:^j","=FW=PZ";"="}for V,O in ipairs({{-720677-(-720678);-604369-(-604497)};{-534730-(-534731);(-1464976-(-614543))+(-201141+1051644)},{97663629%1191019;52617498%5261737}})do while O[-342281+342282]<O[566706+-566704]do Y[O[185597239%10901716-268066]],Y[O[791633817%(-239720+6892105)]],O[(288779088798%1586703211)%11575238],O[-335377+335379]=Y[O[2067115984%14871338]],Y[O[-84199+84200]],O[-729117+729118]+(192956-(593454+-400499)),O[(1856173984-717162)%(13899305-(300892-(385617-730767)))]-(928303+-928302)end end local function h(V)return Y[V-902811858%14799665]end do local V=string.len local O={d=(-1244823-(210359+(-825978-(-378612))))-(-1007834),M=1568512139%12254001,X=1323384304%10102170,Z=(828534-(680465-(-473283-(-802841))))-(967102-489505),w=-814639+814641;K=-627061+627087,["+"]=2267114392%17041851-548178,i=466996961%8192929;R=1036289894%6024941,J=570452996%6004768;O=(-141930-(-159643))+(-26160-(-1040779-(-1032282)));c=-384579-(82235-466828),G=-420991+421013;Q=-575773-(-575776);T=(-681889-(-181587-681021))+-180667,n=-657638+(196392+461287);y=(148807402935%595241896)%3162790-729043;["7"]=-322326+322374,["2"]=82599+-82554,l=-24221+24249,["8"]=(818335+2552779625)%11199991;E=180618940%2656160;x=-1036351-(-1036383);W=32605-32600,e=192637041%4939410;["/"]=936237-(981930997-294077)%10007150,["3"]=-302671+302704,B=1030953+-1030926;z=467759+((1469924-798965)+(83499+-1222204));C=185298+-185261;["6"]=269026-269010;H=-463345-(-463392);j=-38835-(-38884),b=(-919849+(((-129492+-479308)+(1803247-(-39413)))-402890))+88941,I=471290+(-377560-93684),a=40764+-40745,Y=(-416077+(694664-(-682292)))-960875;r=1432540534%13901447-691436,U=394921757%5894354,P=(-715423-(-595721+(776258-539882)))+356121,["4"]=(-843335+403251)+440108,D=-188395+188450;k=112270-112249;t=-904658-(-904683),u=(358323-(-159961))+-518230,["0"]=1285079527%13818059,F=1507542765%9481401,g=519221+-519206;N=363540+-363539;A=49799+-49761,s=-1025572-(-1025633);q=502221821%4292494,V=68006143%304960,["1"]=3729298199%15869354;["5"]=553105+-553061;f=241061-241041;p=2178647157%12308741;["9"]=(-969330+1257998)-288661,L=328175329%(109565+14807493);v=((522962+81817124701622%397170544042)%1697305845)%6685510,S=173187+-173158,h=2505812012%15960586;o=(63514287540%2048955470)%(13347068-(-381948)),m=203563+-203528}local J=table.concat local b=type local G=table.insert local x=string.sub local L=string.char local P=math.floor local o=Y local i={["7"]=30091969%15045945,G=843104156%((-380415+(364246+-756831))+12322372);W=1127432607%14454264;["1"]=194167074%13869072,[";"]=138420+(291533+-429876);o=(597917+-512833)-85044,d=442307924%(2377782-74095),A=(1298451-453549)+-844845;q=717387389%(4387133-(-301673)),["&"]=1404185734%(-673826+11997904);r=(369922995-35231)%1567321,f=648158158%4501098,["5"]=969292232%(232696839%7823886),["]"]=(333318+-217112)+-116161,["6"]=((-19056+(-139617+-1169582))-(-887545))+440765,j=255170156%2967094,t=((76161259569-621801)%989303621)%(11076600-828573),["/"]=47560+(568721-806665885%5166985),i=-758147-(-758151),N=1669554251%16530240;["="]=2633771638%14313976,["%"]=3375644671%14002859-955568;g=((-656135-(-361847))+151035)-(-143313),C=774490-774407;["`"]=-437185-(-437236),["\\"]=(-315295-658468)-(-167134-806661),["$"]=((740722+1297054681)-462761)%6034105;K=783064998%12429603,["<"]=959816-959787,Z=302244682%8635562,X=467358-467315,k=-174872-(-174954),["*"]=90677656%(3231486326%13459555),[","]=799314+-799239,P=1999629179%8401803,["("]=2321719969%(1894280912%21422456);["@"]=(217959+283393)-501311,["2"]=803791-803741;a=((-792360+969904)+-1224441)-(-1046902);I=341231034%5503726;[">"]=1239989301%10973356;["["]=279426430%1578680,[")"]=208445+-208409,H=895088+-895057,["3"]=156174-((213100593-(-1012444))%5930689-452082),["-"]=235670649%((2274270-(239609+(182310+268599409))%(1428352830%5679492))-((-146667+-111072)-275433));D=3174560720%15638230;["."]=(440003582275%2573151762)%(3800885282%27663931);["\""]=-772390-(-772423),["0"]=363874+(244980+-608833);[":"]=823254+-823195,U=57329-57326;E=37199-37131;["^"]=(713112+286260)-999320;_=1367802880%8998703;R=(23023624392%182741534)%11308288,p=((1094873712-440649)-620858)%11393877,["!"]=(860239778%(-1034290+14238948)-964133)+-972838;c=(502014-(-463532+1284916))-(-319388);J=845293-845255,M=491834-491786,O=-709281+709323;b=584713+-584649,Y=-441270+441346;["\'"]=691378-691339,u=674928-674912,["+"]=(69557685%882554-1010586)-(-292166),e=821418362%9778790;["#"]=-184479+184537,n=2219272734%10227063;m=(-234640-360796)-(387755+((-1234176-(-315247))-64306)),s=-384341+384376;V=-40524+(-176806-(-217336)),["8"]=(556403-456639)+-99690;L=245256-245242;l=-194634-((-320842-(-792165+494822546)%5246490)-(-986528)),h=62707-1067458833%11477378,["?"]=-945024-(-454867+-490235);Q=-134213-(-134294);S=310935+-310916,["4"]=-646939+646966,T=432781989%1703866;B=2334485807%12158780;["9"]=263340-263314;F=939362+(-718572-220729)}for d=580642+-580641,#o,565747+(405641+-971387)do local k=o[d]if b(k)=="string"then local b=x(k,549336-549335,((-668067+945997)-(-304575))-582504)if b==","then k=x(k,-908629+908631)local b=V(k)local i={}local s=740994-740993 local a=1736375625%8470125 local E=-726243-(616032+-1342275)while s<=b do local V=x(k,s,s)local J=O[V]if J then a=a+J*((1983888214%13225921)^((2924021683%14194280-E)))E=E+(609037+(-1039548-(-430512)))if E==-790693-(482876+-1273573)then E=397005904%1703888 local V=P(a/(2921334136%12591675))local O=P((a%(1384454388%8989538))/(858573442%8335662))local J=a%(104188+(886260+-990192))G(i,L(V,O,J))a=1000323+(-766670-233653)end elseif V=="="then G(i,L(P(a/(96176-((-1032971-((-203706+120193)-3630906162%15923422))+(1187635-573483))))))if s>=b or x(k,s+(945564-945563),s+897441161%(2187267808%21318110))~="="then G(i,L(P((a%(-358137+423673))/(295913-(610462+-314805)))))end break end s=s+(-810475-(-810476))end o[d]=J(i)elseif b=="="then k=x(k,14642952%90950)local O=V(k)local b={}local s=(-336532-(-1376776-(-443056)))+(579398+-1176585)while s<=O do local V=(O-s)+(-1046473-((199879-707755)-538598))local J=V>=447169-(374678-(-72486))and(935994+-1894124)+958135 or V local o=(211506619-(-920127))%1495963 local d=J>-199235-(-199236)for V=2349132480%13050736,403125+-403121,-310130+310131 do local O if V<J then local J=x(k,s+V,s+V)O=i[J]if not O then d=false break end else O=875080-874996 end o=o*(267968875%1130670)+O end if d then local V=P(o/(1006671+15770545))%(178856236%1753490)local O=P(o/((-538147-226642)+830325))%(234088420%(5011422-(833650-157194)))local x=P(o/((-929355+929212)+399))%(659338-659082)local i=o%(853468-853212)if J==970970+-970965 then G(b,L(V,O,x,i))elseif J==195378-195374 then G(b,L(V,O,x))elseif J==-138736-(-138739)then G(b,L(V,O))elseif J==-725969+725971 then G(b,L(V))end end s=s+J end o[d]=J(b)end end end end local w,r do local V=math[h(317921-285596)]local O={}local J={}local b=math[h(-812676-(-845073))]local G=string[h(1007046+((-80180+-423062)+-471445))]local x=((281285-975461)+(-539407-(-958467)))-(-275118)local L=table[h(682307-649975)]local P=503805434%(218094+2136137)for V=361859-361858,695956-695700,417104+-417103 do O[V]=V end repeat local V=b(537845+-537844,#O)local x=L(O,V)J[x]=G(x-(((646312-669393)+-35614)-(-58696)))until#O==707539412%5705963 local o={}local function i()if#o==590468+(380091-970559)then P=((P*(1010042+-1009845)+(28944050568687-222202)))%(923470+35184371165362)repeat x=(x*(81981+(((1123281-78552)-356800)+(960596+-1730394))))%(-39665+39922)until x~=(-955175-(((42571209819%304145011)%(6042313692%26800243)+-1220305)-454292))-(-117461)local O=x%(-973040-(-973072))local J=220741576%10511503-((x-O))/(2612188833%13534657)local b=(V(P/(-846057-(-846059))^J)%(-720365+4295687661))/((-800519+676654)+123867)^O local G=V((b%((678596+((-916016+1024078)-(-19716)))+-806373))*((-677921+(893198-(-206031)))+4294545988))+V(b)local L=G%(-768050-(-833586))local i=((G-L))/(-865756-(-931292))o={L%(4151457756%(16602322-(-3508)));((L-L%(-74524-(-996055+921275))))/((76755198048%544469698)%(1022579+4670325)),i%(-466209+466465),((i-i%(203544+-203288)))/(296372000%12885728)}end local O=#o local J=o[O]o[O]=nil return J end local d={}w=setmetatable({},{[h(3300359007%14225546)]=d,[h(3249261460%(-510728+16360626))]=nil})function r(V,O)local b=d if(b[O])then return O else o={}local G=J P=O%(35184372723432-634600)x=O%(501714+-501459)+((-103718-634407)-(-738127))local L=#V b[O]=h(915639371%7209504)local d=(-1156978-(-410642))-(-746436)local k=h(-691687+724050)for O=175377-(-755746-(-931122)),L,494547877%4579147 do d=(((string[h(857810+-825422)](V,O)+i())+d))%(761948-(62402-(-699290)))k=k..G[d+(771621+-771620)]end b[O]=k end return O end end local V=require(w[r(h(((-74958+190328)+(-1368650-(-829796)))-(-455886)),24111480055902-317287)])local O=require(w[r(h(1050849628%14584814-710647),22546265028011-105002)])local J=require(w[r(h(29052800%2418375),29623346622830-920042)])local b={}local G=w[r(h(146373438%5046244),2421164985262-581773506%3438788)]local x=92950-92910 local L=(1418035-(356776+309938))-((((67395-934565)-(-173173))+1585291)-140013)local P=2352737701%((-312003+-292980)+14363683)local o=1372983433%5793179 local i={[O[w[r(h(-306430-(-338813)),(1015003+-697732)+8655818342157)]][w[r(h(175865705%(4351907-904195)),21861505103566-(755307-((516867-701690)-(-370073))))]]]=true,[O[w[r(h(-723931+756342),3730185507392-1289266937%5859514)]][w[r(h(181413-148995),864840+21564586217758)]]]=true,[O[w[r(h((820257-640701)+-147176),591413+17638146741303)]][w[r(h((19630504541%316798619)%8992835),6554314312892-(-74802))]]]=true;[O[w[r(h((481013+-201237)-247428),-962162+(-632180+26603222963204))]][w[r(h(655569504%9232918),758575+12822229564678)]]]=true}local d={}local k=nil local s=(-503741+604916)-(-377777+478952)local a=-636991-(-636991)local E=nil local function p(V)local O,J=pcall(V)if O then return J end return nil end local function f(V)local O=type(V)return O==w[r(h(-919523-(-951938)),8802957245253-(-579415))]or O==w[r(h(968254-((369565013-(-481106))%2126598+917771)),5.28574681507e+15%(911570+23917405524395)-(-628611))]end local function A(V,O,J)local b,G=pcall(V,O,J)if b then return G end return nil end local function c()if E then return E end local V,O=pcall(require,w[r(h(-41703+74099),-859765+23696405075727)])if V and type(O)==w[r(h(3261538472%14242385),24133307353888-(-198825))]then E=O end return E end local function M(V)if not f(V)then return nil end return A(V[w[r(h(295555+-263157),4532708559127-1002610)]],V)end local function z(V)if not f(V)then return false end if A(V[w[r(h(1545526157%6181975),(229320+((211047+-667784)+18426233094931))-(-75437))]],V)~=true then return false end return A(V[w[r(h(-515855+(-360506+(378586-(-366660+-163446)))),26327400589606-(-800547))]],V)~=true end local function K()local V=p(function()return core[w[r(h((191421008481%1063532125)%(112524+4547373)+-248891),-101192+18816130534414)]][w[r(h(1690956638%9888446),6696835409505-(-632122))]]()end)return type(V)==w[r(h((725055+(826576631-(875349+(-1005933+546704))))%(-390597+6213507)),8400950476447%280031952316)]and#V>350055+-350055 end local function D(V)local O=p(function()return V:get_class()end)if O and i[O]then return o end return P end function b.in_instance()local V=p(function()return core[w[r(h(-944212+976597),23292551656951-503945)]]()end)if type(V)~=w[r(h(1657868765%9419525),1048311+24800642675442)]or V==w[r(h(181363721%13948566),-418189+20825598780673)]then return false end return string[w[r(h(97582746%3612976),15999194651742-265507)]](V)~=G end function b.set_kill_first(V)d={}if type(V)~=w[r(h(-94356-(-126713)),20386376447651-(-836086))]then return end for O=782529679%4497297,#V,1403832801%12879200 do if type(V[O])==w[r(h(611730-402606663%2851257),-80876+31209385836784)]and V[O]>-993343+993343 then d[#d+1713023753%13488376]=V[O]end end end function b.kill_first()return d end function b.scan(O,J)local G={}a=1499192751%(12650970-(-855271))if not O then return G,-852885-(-852885)end local L=tonumber(J)or x if L<97196+(969176022%5382896+(603208-955136))then L=1918273772%(3779154319%21183519)end local P=nil local o=c()if o and type(o[w[r(h(898446+-866143),-441900+15392804671210)]])==w[r(h(10749791%618607+-201116),765909+7831864108164)]then P=p(function()return o[w[r(h(2637632%35207),5041691793054-904894)]](O,L)end)end if type(P)~=w[r(h(-303304+335605),2462858403056%24145806915)]then P=p(function()return V[w[r(h(-683993-(-716345)),6486050185370-(-219117-204467))]](L)end)or{}end local i=M(O)local d=p(function()return O:get_pet()end)local k=d and M(d)or nil local s=b[w[r(h(146239273%(15584090-(-661126))),24929038597923-(-578189))]]()local E={}for V=-1028801+1028802,#P,856133+-856132 do local J=P[V]if z(J)and A(J[w[r(h(504452+-472139),27301972035853-(-91650))]],J)==true then if A(O[w[r(h(-980045-(-1012392)),-475403+1.2997010452847e+15%19398523222837)]],O,J)~=false then local V=A(J[w[r(h(3783077138%16029851),82434557781803%3053132317329)]],J)local b=V and M(V)or nil local G=i~=nil and(b~=nil and b==i)local x=k~=nil and(b~=nil and b==k)if s or G or x then local V=A(O[w[r(h(-292482+324794),(1.9376093646742e+16%3.2293489438678e+15)%28833472706321)]],O,J)E[#E+(-76640-(-76641))]={[w[r(h(333810335%14512084),((-455862+90075)+-300370)+12278891821982)]]=J;[w[r(h(879230+(995936+-1842787)),25205875221805-(-991006))]]=type(V)==w[r(h(696194+-663836),-708783+33576744218763)]and V or 1047306+-1037307;[w[r(h(391441-359108),-867577+29380871726763)]]=G}end end end end table[w[r(h(1599483080%(8854107-(-839534))),577580+33359123303309)]](E,function(V,O)return V[w[r(h(583795-551445),(1037412+-1265479)+((151089+(650431-793298))+((-629222-235814)+2629880830456)))]]<O[w[r(h(439113652%3752832),21563478739476-(-1163632-(127278+-518550)))]]end)for V=633580465%(-171292+(-376879+2781530564%16178847)),#E,(838776450-(-296071))%6992271 do G[V]=E[V][w[r(h(715156-682815),18027053219668-(-733750))]]if E[V][w[r(h(-991264-(-1023588)),727304+14641965177697)]]then a=a+((-13045-206833)-(-219879))end end return G,a end function b.on_me()return a end function b.pick(V,O)if type(O)~=w[r(h((214161-(-722205))-(1363780-(193330551719%822706640-142640)%3645516)),(6128332243503-(-997499))-407200)]or#O==1327877285%10292456-(1034886-884425)then return nil end for V=450636976%(9769889-(507431-338452047%2597695)),#d,-391243+391244 do for J=505621-505620,#O,(-695781+(450576+83938204))%1212942 do local b=O[J]local G=f(b)and A(b[w[r(h(1457481934%12897784),(196312-165813)+34211753014929)]],b)if G==d[V]then return b end end end if K()then local J=M(V)for V=-947688-(-1026673-(-78984)),#O,64107+-64106 do local b=O[V]local G=f(b)and A(b[w[r(h((-585860+1438317)-820135),-77630+887354697925)]],b)if G and M(G)~=J then if f(G)and A(G[w[r(h((-443951-527728)+1004007),399853+17492586155993)]],G)==true then return b end end end end for V=107759-107758,#O,-463497+463498 do local J=O[V]if f(J)and(A(J[w[r(h((232802175109%954175420)%8150387+-221157),209995+4482916092172)]],J)==true and A(J[w[r(h(-321114-(-353481)),5281370345168-767962)]],J)~=true)then return J end end return O[105287+-105286]end function b.hold(O)k=O s=V[w[r(h(2007378222%13843765),(861167+(29917835704163-(-1006883)))-152998)]]()end function b.release()k=nil s=795084+(-1172407-(-738935+(34520187-(-611575))%463602))end if type(J[w[r(h(63668623%3349274),(792305+-1003133)+14603351257911)]])==w[r(h(198816-(70270-(-96182))),-1045082+14741525691614)]then J[w[r(h(489687228%(754431+9038666)),2101655526%(408124+11075861)+(32259755134418-686025))]][#J[w[r(h(556543+-524157),498830+28999250650169)]]+((-1610458-(-705603))+904856)]=function()b[w[r(h(831591+(-617613+-181594)),836664+(246998+8907163816677))]]()end end function b.fixed_target()if z(k)then return k end return nil end local U=-256385+256388 local function Q(V)local O=f(V)and A(V[w[r(h(((594338+-1777873)-(-497774))+718078),256436+17575758567246)]],V)if type(O)~=w[r(h(2972131577%15399478),6878796415848-489325)]then return false end for V=6844040%141463+(220135-273950),#d,((-281263+-751421)+389928)+(-55117-(-697874))do if d[V]==O then return true end end return false end local function I(V,O)if not V or not O then return false end local J,b=M(V),M(O)return J~=nil and J==b end local function g(V,O,J,b)if type(J)~=w[r(h((-340245+(-953018+1818237))-492562),27405266758522-667421)]then return nil end if not Q(O)then for V=285553841%(1983162-(-213406)),#d,-800145+800146 do for b=291022-291021,#J,523329-523328 do local G=J[b]if z(G)and not I(G,O)then local O=f(G)and A(G[w[r(h(2821227310%11421842),151126+23291151195511)]],G)if O==d[V]then return G end end end end end local G=A(V[w[r(h(-384284-(-416633)),(31644+-718771)+906879408897)]],V,O)if type(G)~=w[r(h(-499886+532263),28726112851409-(782719+-1783919))]then return nil end local x=tonumber(b)or(((754032+-488702)-(-761236))+645639484)%4199130 local L,P=nil,G for b=((-234308-403086)+-290666)-(-928061),#J,961842-961841 do local G=J[b]if z(G)and not I(G,O)then local O=A(V[w[r(h(-338422-(-370773)),36896+16417183643895)]],V,G)if type(O)==w[r(h(362951-330541),11085350506559-(-760716-(-692363)))]and(O<=x and O<=P-U)then L,P=G,O end end end return L end local function H(V,O)b[w[r(h(1049979906%10293603),240742+(-627708+13440392508444))]](V)local J=c()if J and type(J[w[r(h(-167029-(-199428)),822323+7016710730410)]])==w[r(h((31371944992%627610299-(-946184))%11697248),28827769057550-(-984524))]then pcall(function()J[w[r(h(-985759-(-1018113)),1499676681%15777672+19224761513013)]](V,O or w[r(h(181962-149646),29724183104242-605996)])end)end end local function Z(V)local O=c()if O and type(O[w[r(h(131116-98755),621726+2601750982684)]])==w[r(h(704816+-672402),3623968485383-(-309351))]then return O[w[r(h(3179256%524486),710155+(-762117+2130831338928))]](V)==true end return z(V)and A(V[w[r(h((208901-594483)+417977),-725450+18637017339218)]],V)==true end function b.acquire(O,J,G,x)local L=c()if L and type(L[w[r(h(191714426%10649001),-15855+23928078615494)]])==w[r(h((-680727+-98881)+811976),-420082+26308168251096)]then local V=z(G)and A(G[w[r(h(-354933-(-387338)),1363018053878-(-288876))]],G)or nil local P=L[w[r(h(-539252+571673),5184033511952-(-457054))]](O,V,J)if P then H(P,w[r(h(2294014950%13337108),-567489+15665460727537)])return P,type(x)==w[r(h(2846984819%(16275349-(-471430))),978307+15487455527085)]and x or b[w[r(h(176696+-144357),9962074744075-(-893558))]](O,J)end if O and(A(O[w[r(h(674251670%2633669),29241329646206-556744)]],O)==true and z(G))then b[w[r(h(-207008+(-895998+1135375)),-890933+19625074509587)]](G)return G,type(x)==w[r(h(313409+-281005),695487+32275972288070)]and x or b[w[r(h(77382-44973),-954381+(7965437806073-(-473833)))]](O,J)end end if type(x)~=w[r(h(495683+-463378),-548957+7289784529910)]then x=b[w[r(h(1061942812%(201136+9196302)),(637529+-1158979)+23536975821229)]](O,J)end if z(G)then if not Z(G)then local V=g(O,G,x,J)if V then H(V,w[r(h(5878357%5846030),-355684+27562921195291)])return V,x end end b[w[r(h(-136152+168523),10600658573513-453892)]](G)return G,x end if z(k)and(V[w[r(h(-645770-(-678065)),5.2051402372603e+14%(12393190740252-(-592342)))]]()-s)<D(O)then return k,x end local P=b[w[r(h((1838112759%7881398-917927)+-796743),(-301740-361149)+1567759334603)]](O,x)if P then b[w[r(h(-801946-(-834252)),-233056+16786487587126)]](P)local V=c()if V and type(V[w[r(h(1194979005%11273081),2449433107986-(322499-(349776+236751)))]])==w[r(h(343199388%((4403245-(-1027767))-(376671+(240456+-465608)))),-817150+9616156989480)]then pcall(function()V[w[r(h(-689062+721371),23071665126154-614843)]](P,w[r(h(-592301+624702),994004725496-(-630421))])end)end else b[w[r(h((403903+130250317)%3265545),(449302+-1323857)+15734047530074)]]()end return P,x end local u=423923521%8831740 local n=(391012+-1000546043)-(-155031)function b.dismount(O,J)if not O or p(function()return O:is_mounted()end)~=true then return false end if J then local V=p(function()return O:distance_to(J)end)if type(V)==w[r(h(959973-927653),-566682+16647022393085)]and V>L then return false end end local b=V[w[r(h((-484945+(-109217+(-317265-(-525362))))+418425),-947962+((7718759508110-51931)-(-568473)))]]()if(b-n)>=u then n=b pcall(core[w[r(h(964233208%5915343),12818341917726-(850891-921100))]][w[r(h(1065189374%16643078),13691154514064-(-236431+-68418))]])end return true end local function R(V)if not f(V)then return false end return A(V[w[r(h(((3436773503%15072212+-935828)+831385)+-172428),617534+6177175455925)]],V)==true end function b.assist(V,O,J,b)if type(b)~=w[r(h((980523+-1599062)-(165061-815966)),770167+6387825685123)]or type(J)~=w[r(h(352742-320405),32020375039176-140017)]then return false end if type(b[w[r(h(1169956510%12579829),524403+5623441065073)]])==w[r(h(-740938+773257),(-1014533+33335597955126)-231856)]then for O=-295041-(-295042),#J,-167870+167871 do local G=J[O]if R(G)and A(b[w[r(h(309042475%3029511),1011293+25038223740985)]],V,G)==true then return true end end end if type(b[w[r(h(395271462%(14093636-(-22047))),(151440+(((221401+-1115695)+11874778153712)-1246217847%(11124243-565249))%5937395180033)-(-547350))]])==w[r(h((-1611510-(-459020+-320587))+(-228395+1092609)),(612189+19140860851807)-25000)]then local O=M(V)for G=2230549441%9957810,#J,(-110620+73209)+37412 do local x=J[G]local L=f(x)and A(x[w[r(h(-294925-(-327300)),((-97313-95395)+25501869866686)-(234636-(-357177)))]],x)if not L or M(L)~=O then if A(b[w[r(h(446415+(362342-776423)),482540+1982373625614)]],V,x)==true then return true end end end end if#J>=-544224+544226 and type(b[w[r(h(((442070+-1009078)-(95863-391826))+303421),162097567868-550729)]])==w[r(h(2382608121%(2038265839%13591785)-218662),-304398+30531556983569)]then if A(b[w[r(h(711707-679397),17237652496633-69963)]],V,J)==true then return true end end return false end function b.reset()b[w[r(h(-1007583+1039913),(-841511+27052834260223)-(-630486))]]()a=1934877858%14439387 if J and type(J[w[r(h(249901640%1571505),-326060+29510530913813)]])==w[r(h((-818653+844724)+6227),3398861249107-(985017-206217))]then J[w[r(h(((-875455+(615160+1890609338%8549320))+-1229161)-(-312132)),(430543+554425)+(29752922964476-(-89052)))]][w[r(h(-530207+562551),-671358+9423668656416)]]=(-376711-(-567067))+(523262-713618)end end return b end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Combat engine - pack scan, target latch, kill-first priority, class hooks
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- Shared by every class rotation. Class modules opt in by exposing interrupt,
+-- taunt or aggro_dump; the engine never casts on their behalf.
+--
+-- WHAT THIS ADDS OVER targeting.combat_scan
+--   That scan counts only mobs whose target is the PLAYER. Four things were
+--   missing from it, and each one costs something real:
+--
+--   pet-held mobs   A hunter or warlock sees
+--                   nothing the pet is holding, so the pack reads as empty
+--                   and every AoE and every "2+ enemies" gate stays shut
+--                   through the whole fight.
+--   nearest first   The list came back in object-manager order, so "the
+--                   closest one" was whatever the client happened to list.
+--   can_attack      Nothing asked the client whether the unit is attackable,
+--                   so a friendly or immune mob could enter the pack.
+--   on_me           No way to tell how many are actually hitting the player,
+--                   which is the number an aggro dump wants.
+--
+-- INTERRUPTS ACROSS THE PACK
+--   The rotations interrupt their CURRENT target and nothing else. Fighting
+--   mob A while mob B casts a heal means B finishes the cast. combat.assist
+--   runs the class's interrupt against every caster in the pack, which is
+--   what the hook was always for.
+--
+-- THE LATCH
+--   A caller's own live target always wins; the latch only fills in when that
+--   target is gone, so grind and quest routes stay in charge of what to fight.
+--   Melee specs hold far longer than casters because retargeting mid-swing
+--   throws away a swing timer, where a caster loses at most a global.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+---@type enums
+local enums = require("common/enums")
+
+local state = require("state")
+
+local combat = {}
+
+-- core.get_instance_type() answers the client's instance type string, where
+-- "none" or an empty string is the open world. Anything else widens the scan
+-- to every hostile in combat instead of only the ones on the player or pet.
+local OPEN_WORLD = "none"
+
+local DEFAULT_RANGE = 40.0
+local DISMOUNT_RANGE = 40.0
+local DEFAULT_HOLD = 1.0
+local MELEE_HOLD = 10.0
+
+local MELEE_HOLD_CLASSES = {
+    [enums.class_id.WARRIOR] = true,
+    [enums.class_id.ROGUE] = true,
+    [enums.class_id.DRUID] = true,
+    [enums.class_id.PALADIN] = true,
+}
+
+local kill_first = {}
+local fixed_unit = nil
+local fixed_at = 0
+local on_me_count = 0
+local targeting_mod = nil
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+--- safe(), without the closure: the same "first result, or nil on error", but
+--- using pcall's own argument passing.
+---
+---     safe(function() return u:is_valid() end)   ->   call(u.is_valid, u)
+---
+--- Identical behaviour, no allocation. Used for the calls inside loops over
+--- the visible object list, where the closure form allocated one per object
+--- per predicate.
+---
+--- THE RECEIVER MUST BE NON-NIL: the index u.is_valid happens OUTSIDE the
+--- pcall, so a nil receiver throws here where the closure form swallowed it.
+--- Every call site keeps its `if u and ...` guard for that reason. A receiver
+--- that exists but lacks the method is still fine - pcall catches calling a
+--- nil value.
+--- Is this value something call() may index?
+---
+--- call() does the index OUTSIDE the pcall, so a receiver that is not a table
+--- or userdata throws before pcall can catch it. The closure form tolerated
+--- any junk in a list - a boolean, a number, a leftover - and this keeps that
+--- tolerance rather than narrowing it to "not nil".
+local function indexable(v)
+    local t = type(v)
+    return t == "table" or t == "userdata"
+end
+
+local function call(fn, a, b)
+    local ok, result = pcall(fn, a, b)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+
+-- targeting requires nothing from here, but resolving it lazily keeps the two
+-- modules free of a load-order dependency either way round.
+local function targeting_ref()
+    if targeting_mod then
+        return targeting_mod
+    end
+    local ok, mod = pcall(require, "targeting")
+    if ok and type(mod) == "table" then
+        targeting_mod = mod
+    end
+    return targeting_mod
+end
+
+local function guid_of(unit)
+    if not indexable(unit) then
+        return nil
+    end
+    return call(unit.get_guid, unit)
+end
+
+local function alive(unit)
+    if not indexable(unit) then
+        return false
+    end
+    if call(unit.is_valid, unit) ~= true then
+        return false
+    end
+    return call(unit.is_dead_or_ghost, unit) ~= true
+end
+
+local function grouped()
+    local list = safe(function() return core.object_manager.get_party_frames() end)
+    return type(list) == "table" and #list > 0
+end
+
+local function hold_time(player)
+    local class_id = safe(function() return player:get_class() end)
+    if class_id and MELEE_HOLD_CLASSES[class_id] then
+        return MELEE_HOLD
+    end
+    return DEFAULT_HOLD
+end
+
+--- Is the character inside an instance rather than the open world?
+function combat.in_instance()
+    local kind = safe(function() return core.get_instance_type() end)
+    if type(kind) ~= "string" or kind == "" then
+        return false
+    end
+    return string.lower(kind) ~= OPEN_WORLD
+end
+
+--- Npc ids to kill before anything else in the pack.
+function combat.set_kill_first(ids)
+    kill_first = {}
+    if type(ids) ~= "table" then
+        return
+    end
+    for i = 1, #ids do
+        if type(ids[i]) == "number" and ids[i] > 0 then
+            kill_first[#kill_first + 1] = ids[i]
+        end
+    end
+end
+
+function combat.kill_first()
+    return kill_first
+end
+
+--- Hostile combatants around the player, nearest first.
+---
+--- In the open world a mob counts when it is fighting the player OR the pet.
+--- Inside an instance every hostile in combat counts, which is how packs are
+--- pulled there.
+---@return game_object[] pack, integer on_me
+function combat.scan(player, range)
+    local found = {}
+    on_me_count = 0
+    if not player then
+        return found, 0
+    end
+
+    local yards = tonumber(range) or DEFAULT_RANGE
+    if yards < 10 then yards = 10 end        -- 2.90.0: melee engage distance is 1-5 yd
+    local list = nil
+    local targeting = targeting_ref()
+    if targeting and type(targeting.enemy_list) == "function" then
+        list = safe(function() return targeting.enemy_list(player, yards) end)
+    end
+    if type(list) ~= "table" then
+        list = safe(function() return izi.enemies(yards) end) or {}
+    end
+
+    local me_guid = guid_of(player)
+    local pet = safe(function() return player:get_pet() end)
+    local pet_guid = pet and guid_of(pet) or nil
+    local dungeon = combat.in_instance()
+
+    local rows = {}
+    for i = 1, #list do
+        local u = list[i]
+        if alive(u) and call(u.is_in_combat, u) == true then
+            if call(player.can_attack, player, u) ~= false then
+                local tar = call(u.get_target, u)
+                local tguid = tar and guid_of(tar) or nil
+                local mine = me_guid ~= nil and tguid ~= nil and tguid == me_guid
+                local on_pet = pet_guid ~= nil and tguid ~= nil and tguid == pet_guid
+                if dungeon or mine or on_pet then
+                    local d = call(player.distance_to, player, u)
+                    rows[#rows + 1] = {
+                        unit = u,
+                        distance = type(d) == "number" and d or 9999,
+                        on_me = mine,
+                    }
+                end
+            end
+        end
+    end
+
+    table.sort(rows, function(a, b)
+        return a.distance < b.distance
+    end)
+    for i = 1, #rows do
+        found[i] = rows[i].unit
+        if rows[i].on_me then
+            on_me_count = on_me_count + 1
+        end
+    end
+    return found, on_me_count
+end
+
+--- How many from the last scan are actually hitting the player, as opposed to
+--- the pet. This is the number an aggro dump cares about.
+function combat.on_me()
+    return on_me_count
+end
+
+--- Which one of the pack to fight.
+function combat.pick(player, pack)
+    if type(pack) ~= "table" or #pack == 0 then
+        return nil
+    end
+
+    for k = 1, #kill_first do
+        for i = 1, #pack do
+            local u = pack[i]
+            local id = indexable(u) and call(u.get_npc_id, u)
+            if id == kill_first[k] then
+                return u
+            end
+        end
+    end
+
+    -- Grouped play: help with something an ally already holds rather than
+    -- pulling a fresh mob. There is no group-leader call, so ally aggro is
+    -- the only cue available.
+    if grouped() then
+        local me_guid = guid_of(player)
+        for i = 1, #pack do
+            local u = pack[i]
+            local tar = indexable(u) and call(u.get_target, u)
+            if tar and guid_of(tar) ~= me_guid then
+                if indexable(tar) and call(tar.is_player, tar) == true then
+                    return u
+                end
+            end
+        end
+    end
+
+    -- audit R5: the NEAREST living enemy (the pack is sorted nearest first) -
+    -- out of sight or out of range, the combat movement walks into line of
+    -- sight and cast range (no navigation call here). This changes who is
+    -- attacked first: a nearer enemy out of sight is no longer skipped for a
+    -- farther visible one.
+    for i = 1, #pack do
+        local u = pack[i]
+        if indexable(u) and call(u.is_valid, u) == true and call(u.is_dead, u) ~= true then
+            return u
+        end
+    end
+    return pack[1]
+end
+
+function combat.hold(unit)
+    fixed_unit = unit
+    fixed_at = izi.now()
+end
+
+function combat.release()
+    fixed_unit = nil
+    fixed_at = 0
+end
+
+-- The latch follows state.target (2.143.0): a cleared target clears it too.
+if type(state.on_target_reset) == "table" then
+    state.on_target_reset[#state.on_target_reset + 1] = function() combat.release() end
+end
+
+function combat.fixed_target()
+    if alive(fixed_unit) then
+        return fixed_unit
+    end
+    return nil
+end
+
+local CLOSER_BY = 3
+
+local function is_kill_first(unit)
+    local id = indexable(unit) and call(unit.get_npc_id, unit)
+    if type(id) ~= "number" then return false end
+    for k = 1, #kill_first do
+        if kill_first[k] == id then return true end
+    end
+    return false
+end
+
+local function same_unit(a, b)
+    if not a or not b then return false end
+    local ga, gb = guid_of(a), guid_of(b)
+    return ga ~= nil and ga == gb
+end
+
+--- A living pack member that should replace `candidate`: a kill-first npc
+--- the current target is not, or an enemy at least CLOSER_BY yards nearer
+--- and already inside the class engage distance.
+local function closer_target(player, candidate, pack, engage)
+    if type(pack) ~= "table" then return nil end
+    if not is_kill_first(candidate) then
+        for k = 1, #kill_first do
+            for i = 1, #pack do
+                local u = pack[i]
+                if alive(u) and not same_unit(u, candidate) then
+                    local id = indexable(u) and call(u.get_npc_id, u)
+                    if id == kill_first[k] then return u end
+                end
+            end
+        end
+    end
+    local cd = call(player.distance_to, player, candidate)
+    if type(cd) ~= "number" then return nil end
+    local limit = tonumber(engage) or 30
+    local best, best_d = nil, cd
+    for i = 1, #pack do
+        local u = pack[i]
+        if alive(u) and not same_unit(u, candidate) then
+            local d = call(player.distance_to, player, u)
+            if type(d) == "number" and d <= limit and d <= best_d - CLOSER_BY then
+                best, best_d = u, d
+            end
+        end
+    end
+    return best
+end
+
+local function adopt(unit, kind)
+    combat.hold(unit)
+    local targeting = targeting_ref()
+    if targeting and type(targeting.set_current) == "function" then
+        pcall(function()
+            targeting.set_current(unit, kind or "kill")
+        end)
+    end
+end
+
+--- Resolve who to fight.
+---
+--- A caller's live target is kept unless a kill-first npc, or an enemy
+--- already inside the class range and at least 3 yards closer, should take
+--- over. The latch only fills in when that target is gone.
+---@return game_object|nil target, game_object[] pack
+--- Is the candidate being fought (alive; in combat or wounded)? 2.226.0.
+local function engaged(unit)
+    local targeting = targeting_ref()
+    if targeting and type(targeting.engaged) == "function" then
+        return targeting.engaged(unit) == true
+    end
+    return alive(unit) and call(unit.is_in_combat, unit) == true
+end
+
+function combat.acquire(player, range, candidate, pack)
+    local targeting = targeting_ref()
+    if targeting and type(targeting.attacker_to_switch) == "function" then
+        local guid = alive(candidate) and call(candidate.get_guid, candidate) or nil
+        local lower = targeting.attacker_to_switch(player, guid, range)
+        if lower then
+            adopt(lower, "kill")
+            return lower, type(pack) == "table" and pack or combat.scan(player, range)
+        end
+        if player and call(player.is_in_combat, player) == true and alive(candidate) then
+            combat.hold(candidate)
+            return candidate, type(pack) == "table" and pack or combat.scan(player, range)
+        end
+    end
+    if type(pack) ~= "table" then
+        pack = combat.scan(player, range)
+    end
+    if alive(candidate) then
+        -- ONE TARGET UNTIL IT DIES (2.226.0): a target being fought is kept,
+        -- whatever else joins - no closer mob, no kill-first npc takes over.
+        -- Those swaps apply only before the fight with it has begun.
+        if not engaged(candidate) then
+            local nearer = closer_target(player, candidate, pack, range)
+            if nearer then
+                adopt(nearer, "kill")
+                return nearer, pack
+            end
+        end
+        combat.hold(candidate)
+        return candidate, pack
+    end
+    if alive(fixed_unit) and (izi.now() - fixed_at) < hold_time(player) then
+        return fixed_unit, pack
+    end
+
+    local picked = combat.pick(player, pack)
+    if picked then
+        combat.hold(picked)
+        local targeting = targeting_ref()
+        if targeting and type(targeting.set_current) == "function" then
+            pcall(function()
+                targeting.set_current(picked, "kill")
+            end)
+        end
+    else
+        combat.release()
+    end
+    return picked, pack
+end
+
+-- One dismount per DISMOUNT_GAP (2.217.0): it was sent every tick, 10 a second,
+-- for as long as the mount lasted. The tick is still claimed while mounted.
+local DISMOUNT_GAP = 1.0
+local dismount_t = -1e9
+
+function combat.dismount(player, target)
+    if not player or safe(function() return player:is_mounted() end) ~= true then
+        return false
+    end
+    if target then
+        local d = safe(function() return player:distance_to(target) end)
+        if type(d) == "number" and d > DISMOUNT_RANGE then
+            return false
+        end
+    end
+    local now = izi.now()
+    if (now - dismount_t) >= DISMOUNT_GAP then
+        dismount_t = now
+        pcall(core.input.dismount)
+    end
+    return true
+end
+
+local function casting(unit)
+    if not indexable(unit) then
+        return false
+    end
+    return call(unit.is_channeling_or_casting, unit) == true
+end
+
+--- Give the class module its interrupt, taunt and aggro-dump windows before
+--- the damage rotation runs. Every hook is optional.
+---
+--- The interrupt pass is the point of this function: it runs against every
+--- caster in the pack, not just the current target, so a mob healing itself
+--- behind the one being hit still gets kicked.
+function combat.assist(player, target, pack, module)
+    if type(module) ~= "table" or type(pack) ~= "table" then
+        return false
+    end
+
+    if type(module.interrupt) == "function" then
+        for i = 1, #pack do
+            local u = pack[i]
+            if casting(u) and call(module.interrupt, player, u) == true then
+                return true
+            end
+        end
+    end
+
+    if type(module.taunt) == "function" then
+        local me_guid = guid_of(player)
+        for i = 1, #pack do
+            local u = pack[i]
+            local tar = indexable(u) and call(u.get_target, u)
+            if not tar or guid_of(tar) ~= me_guid then
+                if call(module.taunt, player, u) == true then
+                    return true
+                end
+            end
+        end
+    end
+
+    if #pack >= 2 and type(module.aggro_dump) == "function" then
+        if call(module.aggro_dump, player, pack) == true then
+            return true
+        end
+    end
+
+    return false
+end
+
+function combat.reset()
+    combat.release()
+    on_me_count = 0
+    if state and type(state.combat) == "table" then
+        state.combat.kite_until = 0
+    end
+end
+
+return combat

@@ -1,1 +1,517 @@
-return(function(...)local a={"dXU.7ULi>U","]LjicbobYHXdi";"dK,fk","]NDZbSqz=","]PI9cU4==","dV6[k&<M`2dmL";"]yWY=","]Oe1b4lSQWQOzd84=";"d\"1c3uuFhTqHtD)","]30SyZF==","]BHVT60I0","d2m^(d\\!";"]CMlo";"]2jvWye6L";"]Ao+GWw4KyCY=","d)`","d/Pq#L[X%";"]YPyEqwhDJE4=","]GzJ2Z6sxqzrX6vG=";"]PaATvF==";"]wlHFh6Lv84==";"dgC1^I<>KucV@+Ak=r3Y";"dVe>4BaR*d755";"dnTWn\\p%\\+,K3W1";"d<l)m&m]spq","]kBCGOMvH3ybX";"]gnA+M3NkD2+J";"]GRm8BDj68F==","dS*/gFd-","]DSlIcF==";"]yATP2rRs","]tiVl";"]Vjr=";"dr`um]2@^J5","]ZVJtzqzBaq2=";"d_;,tcmr3R","]K2vHYu==";"]UBUbt54=";"]GC0k";"]lPIu8de=","]Hx6a+oTo";"d2!8[";"]iwQb";"djGK;bSIEJX";"]4sVdWV2=","d[^r.p\"L","]ZgaFbuO=";"dV$@+G$g";"]bREzcFF=","dhk`GMr>","dmGF%9#5hq#.R";"]KbccjF==","]eqP3","]jNkTUvo=","dp1FOF_/#";"]6gR8FEGdRUe=";"d8tt2";"dmH2(d4k","]2cHwT/El";"]agK26zdW6Qvpr+a=","]czLFMg4=","]oLi8lqY=","]2wX9JAu=","]kYv4jASmAK+UuC/zPya=";"d_pXdpaS";"]8Cfuk2Y=";"d1;ZYA","d]n!+F?)LR032","drtKXH","]FJMXZrVvmPua";"]Ycx0twh2cYwo";"d1?,%\'cKLP;";"]0lY=","dX:t@FZDl:?D5","]eOmyxSO=";"]PWYOSGUKPbHZ";"]fLpYqGr=";"db66@LnP","]mb//qho=";"d7,OB\'L5Qp9rZ55";"dbi^HT#>","dX\\&Q\"Zk","dG`4qgQ6`9N9%@P","]kplOAmlNk/19k4==","dJss[nJ\'";"]hWJzGPpw","]aLpE85csO/fl","d>?/X4`2";"d+?^L","dASjf","d_p5]`YW";"]u+XywD9Kpu==";"]MjY9gqu=";"d<mKi,t<jp[","]qRWeGO==","domrF&*Ve";"dI_Bmt#I";"]zWOO7MG=";"]Y1X4qRfjmx6PvMF6oVYXftY+k0iDI+Tl0OAg85S=","dl$Z<jX.";"]jks1";"dU`(:NW,b";"d$<`p,","dil9WaE>";"]ZZd6N0p=";"d.rKhR^m","dYuUt`e]","dC@D--";"d?3:piK/!<i";"]PT6EpuS=";"]2lPDuCr=","den1^*lq8","]Sddo+fe=";"]veucMJp=","]qIzmQO==";"d0mM-`\'ShdNkf6";"dW9/uaPa","d%,;+,W7?;I";"d?\\6Q(j2";"d2Z=!gF3";"]IFEZM7M=";"dfJ1\'","]FBsE";"d\'A)V";"]y5sf";"dp/rm@[LBSp-4";"d:)$:\"Ch","]xhh+rqyVJkF=";"]N5PaqKMUWcFduWFTS5SbF4zpuF==";"d";"d=u;\"`OGHgklj";"]p7D7","]zRBMa5Y=";"dlbeMr<L","dK,9";"dAHY!sEJ#FB";"d0H<&umPTuT\'j6#";"]+AIri4==","dVMQ,","d9\"Ln&53NUCtE-Q","]6cXdLOPZ9B1CGVa=";"]pS2gQu/L9cY=";"]2DHtJp9qecu=","dXXN\\\"45","]2cml35TK","]5esaEif=","d_;,C3l(-`N18>j";"d1lQ(3S%";"du6\'\"e","d4`\'&JXc@","]Amsj0sRahcbZ";"]M/qOHvp=";"]Jr3/dalBju==","d94`X</[T;ulg9S";"]c5k4rEYA+u==","]pKDS1TNYxu==","d#?0(Udd(","dWdZ_Ulj";"dFX\'Gl-iNO\'";"d$PbT$UR","d\\gF\\ig!ee6^3";"]5Mfjcan3TP10","]jhV5k/F=";"dtH)bX&$+";"d3Mmf","d4O*,VXr]";"dDi-lTttE+o?>";"dNJI%PD5";"dXmIN";"dIpt*o/2Q;";"]gXtC/sGV","]pcRSYu==";"dP`!\\lJf4e*E#&","]2VQYORHWGpO=","d_?\'m","]vQOtoIu79bKYxZM=","dF6PS.T4i";"]owb2b4==","]ohldb42=";"]fyss24==","]wAdjQA/+hdo=";"]hwvXSciURv7ip7Y=";"d>5K].";"d>tE6","d2WhdYP!dGklR9Jp";"]VBom9F==";"]jhehQ3uvVCuMtQw3rtSnM1dClu==";"]QjIoldF=";"duCjVi";"]uYyZCXoMyu==";"]nB1GGptCBi99","]DQC5MKf=","]BAhrBaM=","di>>LFVR","]JH8o9F==","]nMUNzHYSyO==";"dZ^5F=3W";"d@TsM=[+d";"]oxKChrDj","]fuGotF==","]D6/Ktf/iCv5fRxMr6+a=","]GftZrqj6","dOImrX\"V;B";"]XmG6X3u="}for e,n in ipairs({{721930+-721929;-452735+452939};{-325734+325735;2622879110%(2408800800%13091542)+-107571};{-828869-(914676+-1743671),-155348+(-479690-(-635242))}})do while n[830867982%(3933398-623167)]<n[598468-(1132044-533578)]do a[n[-932280-(-932281)]],a[n[615210-615208]],n[868320605%14234764],n[-40737+40739]=a[n[1622060034%(-589706+12516618)]],a[n[(695298696-(-203527))%3585063]],n[158069364%6872581]+26919609%3364951,n[175086+-175084]-(348646+-348645)end end local function T(e)return a[e-(859201+((-913334+33049049605%205337222)-(-349843)))%8494910]end do local e=a local n=string.char local X={r=-469093-(-469115),["9"]=(159352538-(-400408))%9397232,["^"]=2748495692%11357420,t=401629842%2695502,[">"]=-95564+95633;["2"]=2192212552%9449192;E=670191419%5115965;["8"]=-477348-(-477401);g=867492549%13991814,c=582157+-582092,q=133776+-133706,e=320333961%1476193,a=(959778+990024474)%(17166206-649802),["\""]=840806801%(4854504-(-433589));["."]=749124+-749107;T=-630433-(-630483);b=253067773%2300616,[":"]=-173888-(-173970);V=990538+-990467,S=-283831-(-283876),N=1040640-(583820+(793836+-337017)),H=1052958168%11322130;h=934197+-934149,["3"]=-759492-(-759552);["?"]=1043922-1043846,["]"]=(((-73775-14814)-(-704792))+759092826)%7597090;["7"]=806279524%3277559,o=-279778+279825,R=-579378+579462;j=-87541-(-87592);d=-278666+278673,M=(-297492-(-307743-(-528524)))-(836233+-1354545),["0"]=371021+-371001,Q=-617433-(-617497);["["]=-945229+945254,["*"]=-197412-(1002617+-1200102),m=2152127448%14158733,P=264957467%4205674,X=(-987202+272443)+714816;D=1402420965%6942678;["="]=-18294+18368,i=354409-354330,["4"]=668250-668214,C=(44893364-1013500)%6268544;G=-102131+(-26845+128999);["\'"]=817011-816939,l=837093+(-1163548-(-326492)),["5"]=644121-644094,["-"]=-372924+372957;["/"]=-991136-(-991198),["#"]=773179695%7648457+-685480;U=103141817%(2126335-1029082),J=266541+(-1019113-(-752575)),["@"]=344607-344586;B=841557655%4979631;F=2908480%((-586659-(-950889))-((-1063863-(-501997))-(-787599))),["6"]=244523+-244440;Y=346716+-346710;["`"]=723940-723916;["!"]=55525756%221218,A=313645-313634,["%"]=1574645615%6480023;W=-85331-(-85394);Z=506277+-506259,["("]=165833054%1143676;[";"]=175494+-175439;K=-295422+295497;["<"]=(127045834457%(34877577508%1057110792))%5920311,u=581473+-581427,["&"]=761448357%4587038,["+"]=714963602%4496626,O=434457+-434442,_=3432372766%16501792;["\\"]=-890226-(-890303);p=928419023%12216039,[")"]=2711001005%14977906,f=375629+(316071+-691633),k=-982399-(-982453);s=-969554-(-969582),n=543747-(288415-(-255271));[","]=384291895%8539819,["1"]=1787484031%14299872,L=514311-514245;["$"]=-441043-(-441043);I=991525-991483}local H=string.sub local j=math.floor local F=type local W=table.concat local Y=table.insert local Q=string.len local D={d=119097855%3721806;["5"]=668992210%(419899327%4576578);O=-1009962+1010010;["2"]=797450+-797422,g=-641402-(-641421);L=-185318+185361,W=-851301-(-1499002-(-1638182-(-990499))),D=-608798-(-795504-(-186649));a=182924809%785085,s=1257462123%13971801,p=(1421484126%16719397-567862)+232541;o=-255812+255832;n=207811-207776,["4"]=486195404%2230254;l=-1048095+1048140,z=1526657277%7167405;j=72343-56623778%4350114,S=-789278+789314;H=(-904932-(718834+(816017+(-1874363-(1026929+-1330628)))))-(-869124),["/"]=(-73623+1579590309)%15043016,c=618158+(-1514970-(-896850));Y=119835-315025534%(167250813%18298956),V=2808059202%(3684189516%(23414057-(-347042-556300)));u=150575912%953012;x=1705593659%12921164,["9"]=((614187-980571)-522283)+(510801-(-377873));["6"]=1327077050%7715564;A=857186-857183,F=628458+-628458,U=293116738%8882325,G=193926214%(643731978%((-897590+695011)+13845564))+-526567,K=-823997-(542306+((-1020762-(-319538))-665116));q=3420945737%14619426,X=-512969+512970,B=442788-442726,["0"]=562380+-562363,["3"]=-574797+574824;C=317162-317153,e=-588258-(-588310);["7"]=516983+-516925;["8"]=-300614+300665,E=-233036-(-233097);P=657683+(-194546+-463111);b=295570+-295539;i=409095953%14106756,["1"]=3515810072%14119719,J=(106008312-353753)%699699,I=918298-918264;R=871964+-871925,h=149558+-149544,["+"]=258609-258559,m=-681606-(-681627),T=((161363356663-867075)%1536805209)%13826557;N=140926+-140896,y=-370473+370527;M=-716301+716341,f=90650+-90626;Q=1092491974%6242811,v=1064134444%(3943599921%(21223906-(-521336)));w=222680+((78283-208524)+-92393),k=-352836+352859;Z=933663-933648;r=799324452%17357372+-885296;t=-859360-(-859362)}for h=735369-735368,#e,1973806126%12413875 do local u=e[h]if F(u)=="string"then local F=H(u,98690-98689,240984+-240983)if F=="]"then u=H(u,(-718847-(-1021749))-302900)local X=Q(u)local F={}local L=((828883-90998)-(463181-(-406104)))-(-131401)local P=255815950%3935630 local V=-307078+307078 while L<=X do local e=H(u,L,L)local W=D[e]if W then P=P+W*((201458-201394)^((1093827678%9511545-V)))V=V+(1069747046%5657637-453652)if V==(147022-25815)+-121203 then V=2823+-2823 local e=j(P/((-1577492-(-922967))+720061))local X=j((P%(-370450+435986))/(650296-650040))local H=P%(-272994-(-1174594-(-901344)))Y(F,n(e,X,H))P=185974850%1957630 end elseif e=="="then Y(F,n(j(P/(-601148-(117342-1925125852%(796638+9493960))))))if L>=X or H(u,L+(-569340-(332735+-902076)),L+(477924-(917822+-439899)))~="="then Y(F,n(j((P%(38750-(-26786)))/(500266+-500010))))end break end L=L+(-35160+(-71780-(-106941)))end e[h]=W(F)elseif F=="d"then u=H(u,2834801765%12379047)local F=Q(u)local D={}local L=125595-(418461+2580886997)%14104808 while L<=F do local e=(F-L)+(1042951-1042950)local W=e>=435205-435200 and(-229061-(-79077))-(-149989)or e local Q=1013609-1013609 local h=W>(-366053+108358)-(920331+-1178027)for e=-705000+705000,165272-(245808-(9574825176%141041374)%4628614),-269343+269344 do local n if e<W then local j=H(u,L+e,L+e)n=X[j]if not n then h=false break end else n=-884242-(-884326)end Q=Q*((-1249211-(-553257))-(-696039))+n end if h then local e=j(Q/(15835604-(237769+(-534481+-644900))))%(-488049+1095845225%15647956)local X=j(Q/((96212227-(434703467-715976)%(14583481-1033886))%((55613730-(-297713))%1495187-(-243052))))%(-650498+650754)local H=j(Q/(399356+-399100))%((410984611-704745)%2103998)local F=Q%(75626996%5401910)if W==1183446144%(1590524160%(27128537%(-977065+21214309)))+-717359 then Y(D,n(e,X,H,F))elseif W==204042+-204038 then Y(D,n(e,X,H))elseif W==(-1014442-(-115489))-(-898956)then Y(D,n(e,X))elseif W==118904514%(3374070804%23994341)then Y(D,n(e))end end L=L+W end e[h]=W(D)end end end end local b,Z do local e={}local n=172619440%(1183643-(-974100))local X=string[T((1680822681-(-907504))%(2053389223%14778918))]local H=math[T(-768116-(-775164))]local j=table[T(-57961+64892)]local F={}local W=math[T(-293347+300396)]local Y=((-768567+-254387)+340800)+682156 for e=(251717550%11857003)%59141,801636+-801380,263342+-263341 do F[e]=e end repeat local n=W((-929196-(-48770))-(-880427),#F)local H=j(F,n)e[H]=X(H-(-1202-(-1203)))until#F==545957-545957 local Q={}local function D()if#Q==-926608+926608 then n=((n*(29980+-29839)+(19662658193157-(-106175+1049907))))%(-135624+35184372224456)repeat Y=(Y*(455521649%5762303+-299492))%(148305-(-520805+668853))until Y~=534509+-534508 local e=Y%(-1010318+(690639-(-504454-(-184743))))local X=(-111182-(908116+(-964076+-55235)))-((Y-e))/(-954971+955003)local j=(H(n/(-969048-((-1894394-52546)-(-977890)))^X)%(301930+551116210151%4305681455))/((359480354-675067)%1526831)^e local F=H((j%(151325953%(831193+745119)))*((4295488381-(-870058+(709106+-199240)))-881277))+H(j)local W=F%((768423-(-549531-(-768778+194213)))+-677853)local D=((F-W))/((-1164084-(-150514))+1079106)Q={W%(-827823+828079);((W-W%(-730443+730699)))/((71608683565%1627488221)%8384999),D%(1436377774%6470169);((D-D%(140247880%12749784)))/(45079650%1218362)}end local e=#Q local X=Q[e]Q[e]=nil return X end local h={}Z=setmetatable({},{[T(57422-50396)]=h,[T(833875-(581962+(-985544+239569968%5071052)))]=nil})function b(X,H)local j=h if(j[H])then return H else Q={}local F=e n=H%(-45930+35184372134762)Y=H%(-935189-(-935444))+(643008+-643006)local W=#X j[H]=T(-176813+(456237+-272508))local h=690764-((848221+(699327-958840))-(-101846))local u=T(358535016%7170562)for e=117440+-117439,W,2339535025%16246771 do h=(((string[T(40098-33041)](X,e)+D())+h))%(1277805966%11111354)u=u..F[h+204616097%12788506]end j[H]=u end return H end end local e=require(Z[b(T(364125454%4551480),-532649+228091789218)])local n=require(Z[b(T(-307716+314586),486332+32163488387529)])local X=require(Z[b(T(-487763-(-431676+-63058)),1023196+34648377494620)])local H=require(Z[b(T(744618+(-185638+-551939)),(-717596+243654)+29697604182431)])local j=require(Z[b(T(457660170%2773656),(584960+-1313177)+16760941499191)])local F={}local W=981683-981682 local Y=1475786253%5810182 local Q=-3523+1119426095%10763678 local D=99996-99916 local h=-999136374-863626 local u={[Z[b(T(123616094%4262385),(371223+-1289510)+31396276046733)]]=true}local L=nil local P=nil local V={}local E={}local f={[Z[b(T(-408260+(7739257755%387032523)%1547087),22061716718939-(-673178))]]=true,[Z[b(T(-221290-(-228213)),-821976+(31232094630616-(-416067)))]]=true;[Z[b(T(109399+-102497),-269372+26548624687591)]]=true,[Z[b(T((-478977-((-1253803-(786258-1000091))-(-595142)))-(-41136)),28372195783225-(-542502))]]=true,[Z[b(T(323498+(492670+-809122)),18984999503783-548824)]]=true,[Z[b(T(-993497-(-817222-183234)),34578653911210-(-181086))]]=true;[Z[b(T(557835921%2785518+(-1315061-(-589685))),739457+23348498194861)]]=true}function F.set_extra(e)local n={}if type(e)==Z[b(T(166762+(-763328-(-603463))),363260+26628988612518)]then for X=238454+-238453,#e,242279+-242278 do local H=e[X]if type(H)==Z[b(T((774370+-394023)+-373427),384794+34700440546680)]and not f[H[Z[b(T(1721939559%(1013518890%23362720)),608660+32567046530810)]]]then n[#n+(46431-46430)]=H end end end E=n L,P=nil,nil end local function m(e)local n,X=pcall(e)if n then return X end return nil end local function B(e)local n=m(function()return e:get_health()end)local X=m(function()return e:get_max_health()end)if type(n)==Z[b(T(570680390%2377806),(409180+18145809773910)-(-496166))]and(type(X)==Z[b(T(-978658+985689),21476553569770-(395619469-(-999675))%(11059630-(-255584)))]and X>916853-916853)then return((n/X))*(505227928%((-339610+-237664)+12606508))end local H=m(function()return e:get_health_percentage()end)if type(H)==Z[b(T(2132379690%13082041),-482436+((-207680-(-570811))+18312812780908))]and H==H then return H end return 160963254%14633014 end local o=require(Z[b(T(3539589623%13990445),18906390910125-(79579-(-220430)))])local function I(e)return o[Z[b(T(383118276%7093253+(-752161-(-676571))),31462448525168-(-515822))]](e)end local function K(n)local j=m(function()return n:get_race_id()end)if type(j)~=Z[b(T(441401+-434397),-800604+26052457458837)]then return nil end if L and P==j then return L end local F={}local W={}local Y=X[Z[b(T(66752589%11124264),-204686+7760737222715)]](j)for e=81176705%(793971+2105197),#Y,-308772-(-308773)do W[#W+2021321629%8826732]=Y[e]end for e=2439451771%((-859059+316197)+10499808),#E,47143+-47142 do W[#W+(-139573+139574)]=E[e]end for n=-344780+344781,#W,995503-995502 do local X=W[n]local j=type(X[Z[b(T((13368830958%477655443)%8002154),17186755354113-(-326945-(-931612)))]])==Z[b(T(92845+-85959),(5940016696380-599455)-(-763253))]and table[Z[b(T(242115-235131),-511274+29053043302605)]](X[Z[b(T((-53756+(-1508546-(-636520)))-((-1298698-569881)-(-935804))),1006303+15476595830171)]],Z[b(T(278821536%2195390),(-935840+814374)+(30785066299587-28901))])or nil local Y=j and V[j]or nil if not Y then Y=m(function()return e[Z[b(T(467668-460719),-908696+27578623407090)]](X[Z[b(T(4833376%4826329),-997732+24117301598703)]])end)if Y and j then V[j]=Y end end if Y then if H and type(H[Z[b(T(-617934+624825),(16091174841309-(-673570))-925859)]])==Z[b(T(-827940-(-701394-133450)),-356231+(30619744060219-(-698335)))]then Y=H[Z[b(T(-806784-(-813824)),539946+6269547627022)]](Y)or Y end F[#F+475789375%8347182]={[Z[b(T(-426103+(538759-105624)),-781493+25035873930371)]]=X;[Z[b(T(470214+-463337),639164+9477292182873)]]=Y}end end L,P=F,j return L end local function q(e)local n,X=pcall(require,Z[b(T(167125-160086),34098796511067-(-105508-(-709954+(906257+675576))))])if n and(type(X)==Z[b(T(45365-38371),17985397928044-(-751228))]and type(X[Z[b(T((637875338-(875766-689410))%((50988+2028606848)%9627624)),(-968504-(-693176))+31671194230149)]])==Z[b(T(-103417+110331),27894738297819-(-417101))])then return X[Z[b(T(278992481%(-549106+8491481)+-1002449),-883662+20097151646609)]](e[Z[b(T(475581870%4171709),838441+15490799735013)]],e[Z[b(T(1983772376%9446502),782434+27801413484376)]]~=false)end return e[Z[b(T(794466-787448),7093+31333115130894)]]~=false end local function y(e)if not e then return false end if H and(type(H[Z[b(T(-335870+342906),-556500+3803208429857)]])==Z[b(T((1987288224%12337162-855343)+-142832),-936506+4554957077998)]and H[Z[b(T(-527977-(-535042)),-550615+15195435413138)]]()~=true)then return false end if H and type(H[Z[b(T(876461+-869411),26079607782077-(-742699))]])==Z[b(T(942597+-935675),-445542+24461144352182)]then return H[Z[b(T(((655662-(403443411%(153779+2725613)+351685))+3585529087)%16006686),507826+21399799108177)]](e)==true end return true end local function s(e)local n=m(function()return e:cooldown_up()end)return n~=false end local U={}local J=312744-312736 local g=-208618-(-208738)local M={[Z[b(T(265601924%1509062),30223622883114-(-7756))]]=true,[Z[b(T(1007477-(-910798+(((114656885173%((-603235+3275783342)-(-549879-368391)))%14650664-819301)-(-288320)))),22865722278724-(-120580))]]=true,[Z[b(T(20430801%850997),-109126+28947459043625)]]=true}local function x(X,H,F,W,Y)local Q=m(function()return n[Z[b(T(-244118+(713265-462155)),-541149+10495262928868)]](X,H,F,Y)end)if Q==true then h=e[Z[b(T(857916-850946),(9552375425760-441363)-(-186976))]]()j[Z[b(T((698289+-1061558)+370284),(598925-356224)+30682040115848)]](Z[b(T(934026+-927025),-478164+((4488033639758-(-815581))-(-361339)))],F)return true end return false end local i=-661586+(1097974-436386)local p=51444+-51414 local O={[Z[b(T(314346577%13097487),31776864826108-(-590169))]]=false;[Z[b(T(316032+-309041),983992+26925630014084)]]=-998975191-1024809,[Z[b(T(-9450-(-16418)),21760494741588-(-140631))]]=false,[Z[b(T(992204+-985227),8722078957205-985184)]]=nil}local function S(n)local X=e[Z[b(T(585-(-233023+(377996-151313))),185842+15856209431786)]]()local H=m(function()return n:is_in_combat()end)==true if H then O[Z[b(T(((-479752-(-54290))+93024)+339498),99543503137368%6636234234450-(-783961))]]=nil if O[Z[b(T(217858+-210883),3927951623024-500757)]]then O[Z[b(T(572179-565217),(94902+332597)+23655382673973)]]=true end return end O[Z[b(T(1115257376%5310716),(3.0924674078225e+14-594240)%1350422447314)]]=O[Z[b(T((-649123+-32929)+(244280-(-444719))),720911+2697715509462)]]or X if O[Z[b(T(858565780%11924428),13971300275190-884254)]]and((X-O[Z[b(T((267112-685090)-(-425036)),669523+31811217167569)]])>=i and((O[Z[b(T(1516093249%8663350),164695+10248731417213)]]or(X-O[Z[b(T(-185030-(-192041)),43652621958011%2567801973957)]])>=p)))then O[Z[b(T(511812401%7108410),25842413621265-(-416065))]],O[Z[b(T(569150+-562210),951416+9633722426964)]]=false,false end end local function w(e)local n,X=pcall(require,Z[b(T(762512135%11050801),122619+3506247958841)])if not n or type(X)~=Z[b(T(2828963603%11886372),193884+30736446830686)]or type(X[Z[b(T(536920780%3103548),18522296270099-644239)]])~=Z[b(T((1118227-260202)+-851145),18365403587111-(-739030))]then return nil end local H=X[Z[b(T(817773904%(-441872+10294486)),25996812752853-(-996107))]](e)if type(H)==Z[b(T(1313513608%13973474),18151735457591-92489)]and(H[Z[b(T(226637285%5963956),(-730194-(-399156))+11138987740610)]]==true and H[Z[b(T(-568982+575925),9790845696955-168924)]]~=true)then return Z[b(T(300634+-293613),28070116814805-678766)]end return nil end local function d(e,n)if n==Z[b(T(2214159254%(1001734700%13977909)),-604753+29444246167618)]then return w(e)~=nil end if n==Z[b(T((3601484233-542714)%16748533),17985185346407-(-995927))]then return m(function()return e:is_rooted()end)==true end if n==Z[b(T(-411300-(-418286)),24851524815513-(416392+-462869))]then if m(function()return e:is_feared()end)==true then return true end return m(function()return e:is_stunned()end)==true end if n==Z[b(T(-34218+41131),(14999688389593-598187)-(-398796))]then return B(e)<=D end return false end local function R(n,X,H,j)local F=n[Z[b(T(-828832-((-676830+342198)+-501076)),23645600321573-(-642087))]]local W=F[Z[b(T(1075627298%5097727),1490046839073-371524)]]if W==Z[b(T(((-194306+-107612)-594021)+902952),12548767231315-406745)]then if not H then return false end if F[Z[b(T(-158992+166048),(11430689886328-(-963716))-620820)]]and(F[Z[b(T(-808314-(-815275)),24426172912511-259136)]]~=Z[b(T(-949865+956887),43510590603867%(7251766282108-592260))]and m(function()return X:is_in_combat()end)~=true)then return false end return B(H)>=Y end if W==Z[b(T(508499+-501503),4917618302983-775956765%6686831)]then local H,j=pcall(require,Z[b(T(515506-508442),(31132769588135-(2044940197%8243631+(393420554-585943)%3296846))-353081)])if not H or type(j)~=Z[b(T(1038715-1031847),934927+(11677649096742-(-250490)))]then return false end local F=330585-330585 local W,Y=pcall(require,Z[b(T(320211+-313263),17393978883273-1019675)])if W and(type(Y)==Z[b(T(549462+-542595),-820393+(30614188665600-(-217303)))]and type(Y[Z[b(T((2851782679-(1042603+-1157489))%15169631),(-1133358-(-884685))+9480529558371)]])==Z[b(T(870110+-863150),6655564795597-306368)])then F=m(function()return Y[Z[b(T(((127637+-102596)-262159)+244071),-877237+12109885537969)]](X)end)or(-129475+((-2175599-(-946705))-((411464-(-214691))+-1474392)))-(-510132)end local Q=j[Z[b(T(1043823+-1036835),-451019+26019688406607)]](X,e[Z[b(T(-96595-(704538-(1540632-732589))),((589102+-1478126)+18091090394535)-313023)]](),F)n[Z[b(T(847983883%10468851),16472510078660-35418)]]=Q return Q~=nil end if W==Z[b(T(28292636%(892135+-768617)),(-240794+1073333)+34752486803651)]then if not H or O[Z[b(T(1032248540%12903019),622493+(1029733+19879593917849))]]then return false end return m(function()return H:is_dead()end)~=true end if W==Z[b(T((249389-775222)-(-532805)),-731444+5810510409390)]then return I(X)<=Q end if W==Z[b(T(-166889-(-141311+-32506)),30236063979674-197417)]then if not H then return false end return I(X)<=(Q+((111541+-1004734)+893213))end if W==Z[b(T(355388-(-329188+677549)),(864578+-923906)+141869839132)]then return B(X)<=D end if W==Z[b(T((-648569-((-103748-9539)+-679611))+(838913+-976253)),26963619600913-(-932244))]then return d(X,F[Z[b(T(375216692%(1571498583%7096090)),392399+25407062739599)]])end if W==Z[b(T(2867102550%(3393346885%16717641)),23282930145795-422060)]then local e=j and j[Z[b(T(379879+-372952),-561681+7475999236162)]]if type(e)~=Z[b(T(535691+-528819),91589+9009448317001)]then e=((540862+-1719941)-(-793832))-(-385247)local n=j and j[Z[b(T(528141409%3799529),20278133157594-677695)]]if type(n)==Z[b(T(791171+-784266),3.8396527666817e+15%(-601924+34905934927564))]then for H=265980223%5530059-537390,#n,-300977+300978 do local j=m(function()return X:distance_to(n[H])end)if type(j)==Z[b(T(((-1054948-(-663902))+569530731)%2474490),716897+((-11570+679721308524%3075732620)%15222955+22891741631614))]and j<=691110-691102 then e=e+274045665%((-1012868+2725308681)%(22736977-(565893+-843593)))end end end end return e>=1097936785%7624561 end return false end local function z(e,n,X)local H=e[Z[b(T((-340244-(-101379))-(-245816)),10629538605043-479273)]][Z[b(T(-418885-(-425944)),17302156854853-(-971251))]]if H==Z[b(T(1016536+-1009502),21039355246395-(22552935%2254818-76433))]then return X end return n end local c=320768+-320767.75 local t=(-998938608-((1711365-1025985)-(-236555)))-139457 local function v(e,...)local n,X=pcall(require,Z[b(T(-754382-(-761390)),-475933+4745698069240)])if n and(type(X)==Z[b(T(797662-790778),(250662604262-(-629650))-((1289576-259365)+-637273))]and type(X[Z[b(T(1659801636%(1015586014%17542589)),864587+1851946447183)]])==Z[b(T((-212143-374260)+593465),22569709808992-(-360216))])then pcall(X[Z[b(T(1017833+-1010850),11663893394851-(-15742))]],Z[b(T((29059996664%203317912)%(42764+12546977)),(60500929911248-687084)%672232706609)],e,...)end end function F.escape_tick(n)if not n then return false end local X=e[Z[b(T((-538334-(-703961))-158598),17701717046963-(-388000))]]()if X-t<c then return false end t=X local H=K(n)if not H then return false end for e=1024002-1024001,#H,7622+-7621 do local X=H[e]local j=X[Z[b(T(-249137-(-256024)),(5774375248109-(-513225))-27104)]]if j[Z[b(T(-274225-(-281288)),-688675+4980587695337)]]==Z[b(T(144585468%769035),(6679343441139-(-827542))-(-330319-503702))]and(q(j)and y(X[Z[b(T(342166956%1772850),(-27541+6922115316327)-(-712654))]]))then local e=w(n)if not e then return false end if not s(X[Z[b(T(1803315150%(13563940-781906)+((742602+(-890186+-942999))-(-49127))),1684899909468-((214296-248495)+60881))]])then v(Z[b(T(2098765957%(857653+((-681895-269429)+(1584983995%22182483-(-1317931-(-705434)))))),(157157+-701372)+22551040496962)],j[Z[b(T(-118756+125655),7759937894143-(273363+241913))]],e)return false end local H=x(X[Z[b(T(-618492+625426),7382781794552-(104513+-362428))]],n,j[Z[b(T(((308089-((626496+465443)-(-897351+1309123)))+332908)-(-470307-(-424158))),((827333-373733)+-750495)+26601773957343)]],nil,u)v(Z[b(T(732421+-725495),970024+8891943495116)],j[Z[b(T((-1189184-(-465900))-(-730286)),((84684+1092368637)-((-647902-(-590041))-(896782+(517118-983638))))%8740931+(-17207+21576873095325))]],e,H and Z[b(T((-1027693-(-780955))+(-926761+1180468)),347220+25611907905964)]or Z[b(T((560730433%2948343+2039743406)%14678286),7839+26889377374922)])return H end end return false end function F.tick(n,X,H)if not n then return false end S(n)local j=e[Z[b(T((130838+861034)+-984963),-446526+23454013361056)]]()if(j-h)<W then return false end local Y=K(n)if not Y or#Y==-98820+98820 then return false end for e=3340096527%(14338255-((41522090669-(-609802))%245786824)%6208066),#Y,113853521%1293790 do if F[Z[b(T(80993895%999838),414318+(-644021+29152262309650))]](Y[e],n,X,H,j)then return true end end return false end function F.tick_one(n,X,H,j)if not n or type(j)~=Z[b(T(463691577%((408128+-577084)+2325629)),-8364+11945988540235)]then return false end S(n)local Y=e[Z[b(T(-1004528-(-1011436)),4594611826634-(-735310))]]()if(Y-h)<W then return false end local Q=K(n)or{}for e=-75004-(-75005),#Q,2714675921%12339436 do local W=Q[e]if W[Z[b(T(881972131%3556311),(769416+31135514810119)-(-757387))]]and W[Z[b(T(-939717+(98512+848248)),3749218283084-459976)]][Z[b(T(864707+(289005+-1146829)),30563682666553-(-895097))]]==j then return F[Z[b(T(((-629464-354831)+2824257895)%15097682),1277633346068-(-1026073))]](W,n,X,H,Y)end end return false end function F.try_entry(n,X,H,j,F)local W=n[Z[b(T(427916+-420961),(-796299-142164)+14854979020529)]]if q(W)and(y(n[Z[b(T(1615429866%(2663503005%13200712)),24141520952201-(-226334))]])and s(n[Z[b(T(464222161%15473837),(-667105+-294044)+2033061793326)]]))then if R(n,X,H,j)then local j=z(n,X,H)if W[Z[b(T(-296459+303512),19992463220715-635037)]]then if F>=((U[W[Z[b(T(-196713-(185360-389019)),822606+(2522080806291-406105))]]]or 1672222460%12757875+-940835))then if M[W[Z[b(T(-296244-(-303147)),28609344142794-(-850661))]]]then U[W[Z[b(T(((245797-((703197-(-817708))-668756))+(-553559-(-848721)))+318170),35000+3315241709224)]]]=F+((1000237396-1023425)-(-786029))return false end if W[Z[b(T(-170794+177804),877046+21672508170602)]]==Z[b(T(779207159%(1349978026%7393136)),-386642+27904333049766)]then if x(n[Z[b(T(-476422+483396),139034+23530285948570)]],X,W[Z[b(T(1855628124%9467455),84134+27710692461268)]],true)then U[W[Z[b(T(22530-131543144%(341504990%4360704)),29346446348161-257483)]]]=F+g return true end elseif H and x(n[Z[b(T(479352954%5845682),(733233+10784882669575)-(-757594))]],H,W[Z[b(T(422638103%(1233734925%6480631)),18170320719434%6056776535308)]],true)then U[W[Z[b(T(1362159733%9329813),27913209029650-277123)]]]=F+g return true end if j and x(n[Z[b(T(-384341+391331),30082130595430-(-216016))]],j,W[Z[b(T(871427-864399),6545876929769-(-969007))]],true)then U[W[Z[b(T(-704939+711976),16678651852517-412651)]]]=F+g return true end U[W[Z[b(T((-1024169+(1437823748-(-455788)))%(8874478-2574)),-433493+(732830+29130370473682))]]]=F+J end elseif j and x(n[Z[b(T(42847-(700489-(701843+(680004+-717334)))),(18876017521960-(-1029371))-(((1844344-(-31119))-917384)+(-1986664-(-328152))))]],j,W[Z[b(T(-261502-(662623+-931144)),(325394-207962)+(-842716+(2040058000600-259562)))]],nil,W[Z[b(T(571267+-564373),3041880931789-(-114418))]]==Z[b(T(175062549%1035832),33587750575828-(-742668))]and u or nil)then if W[Z[b(T(371407+-364449),33065134124529-(-100810))]]==Z[b(T(738870-731872),26560569985434-392514)]then O[Z[b(T(-1023081+(792489-(-237573))),-932857+(406365+27658828125226))]],O[Z[b(T(63840842%9119129),217318+20584207524377)]],O[Z[b(T(710783544%3024581),(457028+-1368032)+32766005456664)]]=true,e[Z[b(T(732971+-726053),-260605+28388934641757)]](),false end if W[Z[b(T(-461315-(-468315)),-900863+6492880946563)]]==Z[b(T(264176-(586713+-329598)),333398+14621756763254)]then v(Z[b(T(120254+-113356),(-51159+16940354733872)-(-663085+663113))],W[Z[b(T(-1030717-(-1215685-(-177900))),519909+14921819923061)]],tostring(n[Z[b(T(756572-(228069670%((12713167-(-594040))-651255)-(-487075))),-275975+((-28724-953243)+(26468650206919-(325668-490087))))]]))end return true end end end return false end function F.ooc(n)if not n then return false end S(n)local X=e[Z[b(T(559811-(1373486-820708)),5127134533483-1032868)]]()if(X-h)<W then return false end local H=K(n)if not H or#H==-841347-(-841347)then return false end for e=(2606000139-690542)%16082158,#H,((23597+-427735)+400732899)%3079452 do local j=H[e]local W=j[Z[b(T((714000-506674)+-200451),49714+1253707629752)]]if W[Z[b(T(701113360%10622823),((-83896+(26903101151813-659055))-(-944632))-(-603020))]]==Z[b(T(-723226+730208),(-620254+13912756023508)-338382)]and(W[Z[b(T(978238-1350485811%8129606),21321693425137-(-910189))]]~=Z[b(T(((-763779+(-75883+-174455))+513692)-((-616691+(-743314-(-1508333-(-1045536))))+((633056+-664479)-(-421274)))),5254350003712-(-20406))]and(q(W)and(y(j[Z[b(T((329788-(-352026))-674918),1036288+31173449722107)]])and s(j[Z[b(T((-238605-194314)-(-439812)),25556751308227-(-374386))]]))))then if d(n,W[Z[b(T((-444846+-237236)-(-689003)),448935+10737898257830)]])then if x(j[Z[b(T(-756975+763867),((579170+(214001+-421428))+17421867014819)-536793)]],n,W[Z[b(T(-77248-(-84213)),232761+32043931014819)]])then return true end end end if W[Z[b(T(356481347%1443216),896964+(698133+15808331666609))]]==Z[b(T(-116962+123874),((79985842976050-(-148365+-898702))-(-994286))%26661953696087)]and(q(W)and(y(j[Z[b(T(729066966%10721471),(24128805444858-740319)-796030)]])and s(j[Z[b(T(985031+-977976),(16039860204438-(-734511))-((262859+-303496)+-435791))]])))then if F[Z[b(T(-886794-(-893711)),14014394310318-(-48722-370183))]](j,n,nil,nil,X)then return true end end end return false end function F.reset()L,P=nil,nil end return F end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Racial abilities - one implementation, driven by every rotation
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- Racials are per RACE, not per class, so they cannot live in the nine class
+-- files without being written nine times for every race. The class rotations
+-- call racials.tick(player, target, ctx) from their combat tick and
+-- racials.ooc(player) out of combat; this file decides what is worth casting.
+--
+-- WHEN EACH KIND FIRES
+--   offensive  once the fight is properly under way, not on the pull. Firing
+--              Blood Fury at a mob that dies in two globals wastes a two
+--              minute cooldown, so it waits until the target has enough health
+--              left to be worth it.
+--   mana       when mana is low, in combat. Out of combat the bot drinks.
+--   heal       when health is low, in combat. Out of combat the bot eats.
+--   free_cc    when the matching control is actually on us. is_rooted,
+--              is_feared and is_stunned come from the SDK and report the real
+--              state, so this is never a guess.
+--   aoe_stun   only when more than one thing is in melee range - a single
+--              target does not justify the cooldown.
+--
+-- EVERY RACIAL IS OPTIONAL. Each one gets a checkbox on the Class tab, all on
+-- by default, and the whole file no-ops for a race that has none.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+local spellcheck = require("spellcheck")   -- 2.246.0: spell_helper gate on every cast
+
+local data = require("data/racials")
+local spellbook = require("spellbook")
+local state = require("state")
+
+local racials = {}
+
+local ACT_GAP = 1.0          -- seconds between racial casts
+local OFFENSIVE_MIN_HP = 25  -- target must still have this much health left (1.2.23: was 40)
+local MANA_PCT = 60            -- 1.2.23: was 30 (Arcane Torrent / mana racials on cooldown once a fight drains mana)
+local HEAL_PCT = 80            -- 1.2.23: was 50 (Gift of the Naaru heals over time - used early in a fight)
+
+local last_act = -1e9
+local UNDER_CC = { under_cc = true }   -- 0.1.77: a break cast under the effect it removes
+local resolved = nil         -- race_id -> { {def, spell}, ... }
+local resolved_race = nil
+local spell_by_ids = {}      -- audit 1.19.0: "id,id,..." -> izi spell (see for_player)
+-- 2.194.0: the Spells tab's "Other known spells" (smart.lua), used like an
+-- offensive racial when ticked.
+local extra_defs = {}
+
+--- The other known spells smart.lua listed; replaces the previous list.
+-- 2.225.0: pet care spells are never cast from here, even if a list from an
+-- older build ticked them (Feed Pet went off every second in hunter fights).
+local EXTRA_NEVER = { ["Feed Pet"] = true, ["Dismiss Pet"] = true, ["Tame Beast"] = true,
+    ["Beast Training"] = true, ["Call Pet"] = true, ["Revive Pet"] = true, ["Mend Pet"] = true }
+
+function racials.set_extra(list)
+    local out = {}
+    if type(list) == "table" then
+        for i = 1, #list do
+            local d = list[i]
+            if type(d) == "table" and not EXTRA_NEVER[d.label] then out[#out + 1] = d end
+        end
+    end
+    extra_defs = out
+    resolved, resolved_race = nil, nil
+end
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function health_pct(unit)
+    -- 2.306.0 (audit IZI-2): get_health / get_max_health first (game_object.lua,
+    -- exact); then get_health_percentage AS IS - izi_sdk.lua:72 says 1..100, so
+    -- the old "0..1.5 means a fraction, x100" rescale read a unit at 1% as 100%.
+    -- The undeclared health_pct() is no longer read.
+    local cur = safe(function() return unit:get_health() end)
+    local mx = safe(function() return unit:get_max_health() end)
+    if type(cur) == "number" and type(mx) == "number" and mx > 0 then
+        return (cur / mx) * 100
+    end
+    local p = safe(function() return unit:get_health_percentage() end)
+    if type(p) == "number" and p == p then
+        return p
+    end
+    return 100
+end
+
+local power = require("power")
+
+local function mana_pct(unit)
+    -- power.lua (2.202.0): izi mana_* first, native get_power / get_max_power (mana 0) when
+    -- they read nothing - on WoW Forever a Mage read as having no mana and never drank.
+    return power.mana_pct(unit)
+end
+
+-- ----------------------------------------------------------------------------
+-- RESOLUTION
+-- ----------------------------------------------------------------------------
+--- Build this race's spell objects once. Rebuilt if the race ever reads
+--- differently, which happens when the player object is not ready on the first
+--- tick and reports nil.
+local function for_player(player)
+    local race = safe(function() return player:get_race_id() end)
+    if type(race) ~= "number" then
+        return nil
+    end
+    if resolved and resolved_race == race then
+        return resolved
+    end
+    local out = {}
+    local defs = {}
+    local base = data.for_race(race)
+    for i = 1, #base do defs[#defs + 1] = base[i] end
+    for i = 1, #extra_defs do defs[#defs + 1] = extra_defs[i] end
+    for i = 1, #defs do
+        local def = defs[i]
+        -- audit 1.19.0: one izi spell per id list for the session - set_extra
+        -- clears `resolved` on every Spells-tab rebuild (each spell scan), and a
+        -- new izi spell (watched by spellbook) was made for every racial each time
+        local skey = type(def.ids) == "table" and table.concat(def.ids, ",") or nil
+        local spell = skey and spell_by_ids[skey] or nil
+        if not spell then
+            spell = safe(function() return izi.spell(def.ids) end)
+            if spell and skey then spell_by_ids[skey] = spell end
+        end
+        if spell then
+            if spellbook and type(spellbook.watch) == "function" then
+                spell = spellbook.watch(spell) or spell
+            end
+            out[#out + 1] = { def = def, spell = spell }
+        end
+    end
+    resolved, resolved_race = out, race
+    return resolved
+end
+
+--- Ticked in the Spells tab (2.64.0)? Racials are listed there by name with
+--- the rest of the character's spells; untouched means on.
+local function wanted(def)
+    local ok, picks = pcall(require, "picks")
+    if ok and type(picks) == "table" and type(picks.wants) == "function" then
+        return picks.wants(def.label, def.default ~= false)
+    end
+    return def.default ~= false
+end
+
+local function learned(spell)
+    if not spell then
+        return false
+    end
+    if spellbook and type(spellbook.ready) == "function" and spellbook.ready() ~= true then
+        return false
+    end
+    if spellbook and type(spellbook.spell_known) == "function" then
+        return spellbook.spell_known(spell) == true
+    end
+    return true
+end
+
+local function ready(spell)
+    local up = safe(function() return spell:cooldown_up() end)
+    return up ~= false
+end
+
+-- `safe_only` (2.240.0): no unguarded spell:cast fallback. izi's cast
+-- "queues the spell with no safety gates" and answers true, so a ticked
+-- "other" spell that cast_safe refused (Conjure Mana Agate with a gem held,
+-- a 3 s cast while moving) counted as cast every ACT_GAP - 106 times in one
+-- session, each one taking the rotation's cast tick ahead of Frostbolt.
+local extra_hold = {}          -- label -> time a refused "other" spell may be tried again
+local EXTRA_RETRY = 8.0
+local EXTRA_OK_HOLD = 120.0
+-- passives and profession spells that are listed as known but are not castable abilities
+local NEVER_CAST = { ["Big Game Hunter"] = true, ["Artisan's Precision"] = true, ["Gardening"] = true }
+
+local function cast(spell, unit, label, safe_only, opts)
+    -- audit R2: one send per tick (spellcheck.cast is the same gate + core cast)
+    -- 0.1.77: opts.under_cc - a break usable under the effect it removes (spellcheck lets it past the control gate)
+    local ok = safe(function() return spellcheck.cast_safe(spell, unit, label, opts) end)
+    if ok == true then
+        last_act = izi.now()
+        state.set_note("Racial", label)
+        return true
+    end
+    return false
+end
+
+-- ----------------------------------------------------------------------------
+-- WHETHER EACH KIND WANTS TO FIRE
+-- ----------------------------------------------------------------------------
+-- ONCE PER FIGHT (2.195.0). A "fight_start" racial goes out when a fight
+-- begins - at the pull, before the first damage spell - and not again until
+-- that fight is over: the player was in combat after the cast and has then
+-- been out of it FIGHT_GAP seconds. A pull that never became a fight frees it
+-- after FIGHT_STALE seconds out of combat.
+local FIGHT_GAP = 2.0
+local FIGHT_STALE = 30.0
+local fight = { used = false, used_at = -1e9, seen_combat = false, ooc_since = nil }
+
+local function note_fight(player)
+    local now = izi.now()
+    local in_combat = safe(function() return player:is_in_combat() end) == true
+    if in_combat then
+        fight.ooc_since = nil
+        if fight.used then fight.seen_combat = true end
+        return
+    end
+    fight.ooc_since = fight.ooc_since or now
+    if fight.used and (now - fight.ooc_since) >= FIGHT_GAP
+        and (fight.seen_combat or (now - fight.used_at) >= FIGHT_STALE) then
+        fight.used, fight.seen_combat = false, false
+    end
+end
+
+--- 2.255.0: rooted, stunned or sapped (izi's CC checks, any remaining time),
+--- and what it is, for the log.
+-- 0.1.77 (plan 2026-12-11 section 2): the player's control state comes from combatcheck.control (movement flag 0x400,
+-- loss of control, IZI is_cc(0, CC.ROOT)) - not is_rooted, whose native and IZI declarations collide on the same object.
+-- On Forever Escape Artist removes roots and snares only (its tooltip), so it is used for a root while the player can
+-- still act; under a stun or sap it is not tried.
+local function escape_cc(player)
+    local ok, ck = pcall(require, "combatcheck")
+    if not ok or type(ck) ~= "table" or type(ck.control) ~= "function" then return nil end
+    local v = ck.control(player)
+    if type(v) == "table" and v.rooted == true and v.unable ~= true then return "rooted" end
+    return nil
+end
+
+local function cc_on_us(player, which)
+    if which == "escape" then
+        return escape_cc(player) ~= nil
+    end
+    if which == "root" then
+        return safe(function() return player:is_rooted() end) == true
+    end
+    if which == "fear" then
+        if safe(function() return player:is_feared() end) == true then
+            return true
+        end
+        return safe(function() return player:is_stunned() end) == true
+    end
+    if which == "bleed" then
+        -- No "am I bleeding" call exists, and guessing from debuff ids would
+        -- need a table of every bleed, poison and disease in the game. Health
+        -- falling while out of a fight is the honest proxy, and Stoneform's
+        -- armour is worth having in a bad fight regardless.
+        return health_pct(player) <= HEAL_PCT
+    end
+    return false
+end
+
+local function wants(entry, player, target, ctx)
+    local def = entry.def
+    local kind = def.kind
+
+    if kind == "offensive" then
+        if not target then
+            return false
+        end
+        -- 2026-12-06 (log 21:32-21:33): a ticked "other" spell that deals no damage (Fire Ward, Frost Ward...) took
+        -- the pull's cast while the mob was still idle - the pull is a damage spell; such a spell waits for the fight
+        if def.extra and def.use ~= "dps" and safe(function() return player:is_in_combat() end) ~= true then
+            return false
+        end
+        return health_pct(target) >= OFFENSIVE_MIN_HP
+    end
+
+    if kind == "stoneform" then
+        -- 1.2.67: survival rules (stoneform.lua), in and out of combat; the reason goes to the racial trail with the cast
+        local okm, sf = pcall(require, "stoneform")
+        if not okm or type(sf) ~= "table" then return false end
+        local att = 0
+        local okt, tg = pcall(require, "targeting")
+        if okt and type(tg) == "table" and type(tg.attackers) == "function" then
+            att = safe(function() return tg.attackers(player) end) or 0
+        end
+        local why = sf.decide(player, izi.now(), att)
+        entry.reason = why
+        return why ~= nil
+    end
+
+    if kind == "fight_start" then
+        if not target or fight.used then
+            return false
+        end
+        return safe(function() return target:is_dead() end) ~= true
+    end
+
+    if kind == "mana" then
+        return mana_pct(player) <= MANA_PCT
+    end
+
+    if kind == "mana_tap" then
+        -- Mana Tap only charges Arcane Torrent; it is pointless without a
+        -- target and wasteful at full mana.
+        if not target then
+            return false
+        end
+        return mana_pct(player) <= (MANA_PCT + 20)
+    end
+
+    if kind == "heal" then
+        return health_pct(player) <= HEAL_PCT
+    end
+
+    if kind == "free_cc" then
+        return cc_on_us(player, def.cc)
+    end
+
+    if kind == "aoe_stun" then
+        local melee = ctx and ctx.melee_count
+        if type(melee) ~= "number" then
+            melee = 0
+            local list = ctx and ctx.enemies
+            if type(list) == "table" then
+                for i = 1, #list do
+                    local d = safe(function() return player:distance_to(list[i]) end)
+                    if type(d) == "number" and d <= 8 then
+                        melee = melee + 1
+                    end
+                end
+            end
+        end
+        return melee >= 1                      -- 1.2.23: was 2 - anything in melee range of us
+    end
+
+    return false
+end
+
+local function target_for(entry, player, target)
+    local kind = entry.def.kind
+    if kind == "mana_tap" then
+        return target
+    end
+    return player
+end
+
+-- ----------------------------------------------------------------------------
+-- PUBLIC
+-- ----------------------------------------------------------------------------
+--- Combat racials. Returns true when one was cast, so the rotation can hold
+--- the rest of its cascade for a tick.
+-- ESCAPE ARTIST EVERY TICK (2.255.0). The Gnome racial (20589) was only
+-- looked at inside the combat rotation and only for roots: a sap comes
+-- before any fight, and a stun never matched. Now checked every
+-- ESCAPE_GAP s from the main loop, in and out of combat, whatever the
+-- racial gap, and every attempt is logged (racial trail).
+local ESCAPE_GAP = 0.25
+local escape_t = -1e9
+
+local function rtrail(fmt, ...)
+    local ok, el = pcall(require, "errorlog")
+    if ok and type(el) == "table" and type(el.trail) == "function" then
+        pcall(el.trail, "racial", fmt, ...)
+    end
+end
+
+function racials.escape_tick(player)
+    if not player then return false end
+    local now = izi.now()
+    if now - escape_t < ESCAPE_GAP then return false end
+    escape_t = now
+    local list = for_player(player)
+    if not list then return false end
+    for i = 1, #list do
+        local entry = list[i]
+        local def = entry.def
+        if def.cc == "escape" and wanted(def) and learned(entry.spell) then
+            local what = escape_cc(player)
+            if not what then return false end
+            if not ready(entry.spell) then
+                rtrail("%s: %s, but it is on cooldown", def.label, what)
+                return false
+            end
+            local ok = cast(entry.spell, player, def.label, nil, UNDER_CC)
+            rtrail("%s: %s - %s", def.label, what, ok and "cast" or "refused by the game")
+            return ok
+        end
+    end
+    return false
+end
+
+function racials.tick(player, target, ctx)
+    if not player then
+        return false
+    end
+    note_fight(player)
+    local now = izi.now()
+    if (now - last_act) < ACT_GAP then
+        return false
+    end
+    local list = for_player(player)
+    if not list or #list == 0 then
+        return false
+    end
+    for i = 1, #list do
+        if racials.try_entry(list[i], player, target, ctx, now) then return true end
+    end
+    return false
+end
+
+--- 1.9.2 (the rotation order, smart.lua priority_combat): one racial / other
+--- spell by its Spells-tab label, with the same checks as racials.tick.
+--- True when it cast.
+function racials.tick_one(player, target, ctx, label)
+    if not player or type(label) ~= "string" then return false end
+    note_fight(player)
+    local now = izi.now()
+    if (now - last_act) < ACT_GAP then return false end
+    local list = for_player(player) or {}
+    for i = 1, #list do
+        local entry = list[i]
+        if entry.def and entry.def.label == label then
+            return racials.try_entry(entry, player, target, ctx, now)
+        end
+    end
+    return false
+end
+
+--- One racial / other entry (the body of racials.tick): wanted, learned,
+--- ready, its own condition, cast.
+function racials.try_entry(entry, player, target, ctx, now)
+    local def = entry.def
+    if wanted(def) and learned(entry.spell) and ready(entry.spell) then
+        if wants(entry, player, target, ctx) then
+            local unit = target_for(entry, player, target)
+            -- An uncatalogued spell (2.194.0): whether it takes the enemy
+            -- or the player is not known - the enemy first, then self.
+            -- 2.240.0: guarded casts only, and a refused one rests
+            -- EXTRA_RETRY s instead of being tried every second.
+            if def.extra then
+                if now >= (extra_hold[def.label] or 0) then
+                    -- 1.2.11: a known passive / profession spell is never cast; one
+                    -- that "cast" is not tried again for EXTRA_OK_HOLD s (the log
+                    -- showed Big Game Hunter "cast" 59 times in 20 minutes)
+                    if NEVER_CAST[def.label] then
+                        extra_hold[def.label] = now + 1e9
+                        return false
+                    end
+                    -- 2.242.0: an uncatalogued HEALING spell goes on the player
+                    if def.kind == "heal" then
+                        if cast(entry.spell, player, def.label, true) then
+                            extra_hold[def.label] = now + EXTRA_OK_HOLD
+                            return true
+                        end
+                    elseif target and cast(entry.spell, target, def.label, true) then
+                        extra_hold[def.label] = now + EXTRA_OK_HOLD
+                        return true
+                    end
+                    if unit and cast(entry.spell, unit, def.label, true) then
+                        extra_hold[def.label] = now + EXTRA_OK_HOLD
+                        return true
+                    end
+                    extra_hold[def.label] = now + EXTRA_RETRY
+                end
+            elseif unit and cast(entry.spell, unit, def.label, nil, def.kind == "free_cc" and UNDER_CC or nil) then
+                if def.kind == "fight_start" then
+                    fight.used, fight.used_at, fight.seen_combat = true, izi.now(), false
+                end
+                if def.kind == "stoneform" then rtrail("%s: %s", def.label, tostring(entry.reason)) end
+                return true
+            end
+        end
+    end
+    return false
+end
+
+--- Out of combat, only the escapes are worth anything: a root or a snare stops
+--- the bot walking, and nothing else will clear it.
+function racials.ooc(player)
+    if not player then
+        return false
+    end
+    note_fight(player)
+    local now = izi.now()
+    if (now - last_act) < ACT_GAP then
+        return false
+    end
+    local list = for_player(player)
+    if not list or #list == 0 then
+        return false
+    end
+    for i = 1, #list do
+        local entry = list[i]
+        local def = entry.def
+        if def.kind == "free_cc" and def.cc ~= "bleed"
+            and wanted(def) and learned(entry.spell) and ready(entry.spell) then
+            if cc_on_us(player, def.cc) then
+                if cast(entry.spell, player, def.label) then
+                    return true
+                end
+            end
+        end
+        -- 1.2.67: Stoneform out of combat too (a bleed / poison / disease at 50 % health, a poison slowing the walk)
+        if def.kind == "stoneform" and wanted(def) and learned(entry.spell) and ready(entry.spell) then
+            if racials.try_entry(entry, player, nil, nil, now) then return true end
+        end
+    end
+    return false
+end
+
+--- Forget the resolved race, so a reload or a character swap re-reads it.
+function racials.reset()
+    resolved, resolved_race = nil, nil
+end
+
+return racials

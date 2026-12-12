@@ -1,1 +1,112 @@
-return(function(...)local j={"eNTO(!","epKi;ub!","e)t3i6?+TF#E:_V";"e1B&=M##";"e;Z,ePVQu";"e@t&pe6G","e\\?Z\'=5P^?o\'t.1$\\&\\>?$G";"j3nbTjOqjla==";"jEs0FrjbEBY0AnS5geVRA4xn=";"jrPJwQFVYPQoto+tfgdHSQHkQ","edT46Z@.\"G","e#2F\'K-ph(V03$+a";"jQNIEh3wG3k7/","eP?%ZLT9Y#kYro","j/di5fFU=";"jH7qZZNAoDY5M";"j1Vt12sY=","e_+\"_122F","eQgeJ4#_";"jMjIOqu6egOLy3iwipFxX7RP0";"e)U@%/,MI=\"";"jM+ot/MTOkmj1fmn=","eKn#@_(KW9>dP2K";"epM*FEW(";"eJfST&_H?(","ep71?";"jjAd93GH=","jNoVaQmMU67==";"jwdjG/mot","eEq!CD)m^-d[Dhc(E4mh";"e\\ZG#4","eu674M.`","jdp87iihvHhwwDYGI";"jr8z6uGH=";"eJRD^k8(e\\M%_jAR6Ct0","eSVtUtCTXFRTe#.n:0i","e*oa^nC\"","jcCJVpPw=","e\"tpC!XpR","jPgFEXPRd4x7=";"eNL\"oE";"jrAF3ngB=";"jhGYpsyU8D2A=";"ejeo#7/W`=8","jvJiQWa==","e","eRB]NFqBunN";"jNVCV";"jsD3zSyuY";"jcbOegBj+"}for F,g in ipairs({{612519951%((7422884-(-889907+1691131))-(-500665));(-881876+(148613266-300207))%4755843};{((2859702085-463109)-(-600441))%12824392,-951441-(-951478)},{377369618%2567140,798280-((1136775-442778)+104233)}})do while g[614087995%8899826]<g[-618853+618855]do j[g[(344064+-967877)-(-623814)]],j[g[-1026234-(-1026236)]],g[2039267759%13153310-504708],g[(682657+3037991713)%15826429]=j[g[579437+-579435]],j[g[356022881%9622240]],g[99171+(-613629+514459)]+1123027821%6606046,g[(421254+(-780075+384205363))%1517180]-1211342715%9039871 end end local function O(F)return j[F-(2678988380%16533485-523702)]end do local F=string.sub local g={a=1244060714%7449465,["("]=-520577-(-520583);["0"]=885606-885563,V=(-246107-482479)+728624,B=1401736503%((178525+((-371425+(-979338+2622183))-782585))+8204390);c=((566276+-1504748)+668537)+269992,["1"]=754220+-754139,o=-285199-(-285224);[")"]=535356968%3636677-765400,["/"]=413751-413732,["`"]=945515-(163014+782459);D=-415219-(-415292);["2"]=-783452+783528;f=-261105+(245858222-(-848806))%12322292;C=390023+(853180586%3892348+-1146318),[";"]=760611888%9751434,["\'"]=130335818%3711987-1516336700%13068280;["!"]=165186158%1603749;b=1035919-1035869,["&"]=438676845%5349717;N=536737-536706;_=1425316531%8586244,K=435498+-435477,["7"]=949327+((727377+-969036)-707586);["+"]=482130-482083,["3"]=(379774250691%(((-1256527-(-683908))+216843952381)%2126074054))%(3532631240%22838053),g=(14617771082%487607529)%12896020,I=518427-(315908+(120460-(-82057)));["-"]=170079559%6299241,M=-905822-(-905883),S=78268688%(-1018914+3134282),J=1943861299%((-589216-(-922767))+12980567),["*"]=(1093424398-((232146-706233)+(807218-806050)))%9766940;e=-836777+836786,["^"]=452376321%1831483;W=451522067%2052373,Y=2769173576%13377650,L=2251570121%11913069;["5"]=-477203-(294858+(-98103-673999)),d=782519190%3639624,["\\"]=(-901956+514993690)%2720062,["<"]=1298579230%(-770853+16230129),["="]=2945865289%14231233;E=127555+-127481,p=((-119908-1029715)-(-1763901-(-955160+102171)))+(1032068+-793287);j=-1037023+1037100,["4"]=101030+((165210-(-78812))+-345012),X=522331+(-749324-(-227017));[","]=((1030559-38676)+-474846)+(-153526+-363496);["8"]=97734-97671,["["]=947606+-947537,k=(-102850+28584285)%123832,P=695493-695483;O=(1627811291-(-743653))%14671666;T=570439-570384;["]"]=-764394-(-593868-170590);["6"]=692538782%14123176+(68839-571953);Z=(976779+3391389130)%(15233804-980166),h=-829626+829674,["?"]=((-1956703-(-867418))-(-760744))+328609,R=1705205157%15225046,["@"]=45423576%857048;["%"]=907022-906944,l=-428409+(379839-(-48637));m=23261599%1789349;["."]=823598-823576,H=97191-97152,["9"]=759802-759769;G=242579-242495;i=936764-936719;[":"]=(256614-228855)-27705;U=33460279%(884323865%3962316);u=874448-874414;["#"]=-81189+81189;["$"]=((479890-(783391-399543))+900865)-996872;A=982839+((-632734-188282)+-161809),s=385577+(432449-817960);q=1907801466%9586942,t=542418959%7861144;[">"]=-255501-(-380042-(-124528)),["\""]=102712-102652,F=1314281856%10772802;n=32597+(-365138-(-332569));Q=(-258945+-126788)+385737,r=1736829551%14120565}local Q=table.concat local v={Y=693391465%13082857,J=(291142-(-709470))-1000576,["9"]=1675403442%13961695;C=1283606063%12836060,w=(-350543+1197428)-846857,F=544392-544337,["/"]=98948909%5207836;x=685143286%9649905;d=-219274-(-219312);s=(687310+-255582)+-431678,R=215125009%2561012;n=-918822+918842;r=(464651-329948)-134663;u=2729898431%12241697;["8"]=40170-40168;V=-593142-(-593172);["1"]=-881938-(-140981-740991);["4"]=(575603536%(5792815-(-746971))-(490388+-197382))-(-190679),b=887480-887422,i=128437867%701846;A=30687824%211640,D=2830715589%12097075;p=441993-441975,M=22133195%3688862;Z=569594-(489517-(-80064)),["3"]=-391342-(-391394),B=541939-(699228-157349),H=-854047-(-854095),m=606162+(276963+-883119);y=2244453470%11166435;e=2649888947%15675542+-722287,["2"]=5500+-5496;["7"]=496711-(625494+(-524072+(782501-387228)));W=639798+-639789,j=1884897221%13089564,I=599233216%14615444,["+"]=-664236-(-664289);P=-703384-(-703443),U=-676114+676122;g=(184470+-1181656)+1940261751%8936703,E=1563600687%13364108,["0"]=728724-728681;o=-609460-(-609521),["5"]=-297713-(-297760);t=133002954%(9986177-(-244816));S=15108771%(-747673+1434435),O=991969+-991936,v=398071556%(-175389+3723001)+-738986,q=838937-838922,T=698898967%5028050,h=11838+(382858+-394639),["6"]=837848-837794;l=4643+-4621;z=901484418%9105903,c=-480976+481032;L=315192889%1346978,f=128431035%((899285056-(-294413))%5719746)-503901;G=((-417480+-1035539)-(1022803+-1430847))-(-1045021),k=852079+-852050,N=469566041%12357001;K=-70755+70765,a=(495486+3558280353%14703544)-(-81571+64341934%15935551),Q=(489007+-1506613)-(-1017625);X=(990458578-(-916129))%6354966}local w=math.floor local n=j local u=table.insert local T=string.len local E=string.char local L=type for j=520752151%3471681,#n,(-289625+3006395826)%15030531 do local O=n[j]if L(O)=="string"then local L=F(O,(-281593+(-792798+95071))+979321,-613056+613057)if L=="j"then O=F(O,-859103-(-859105))local g=T(O)local L={}local Y=(-1401978-(-443381))-(-958598)local r=-322596-(-322596)local o=724550-724550 while Y<=g do local Q=F(O,Y,Y)local n=v[Q]if n then r=r+n*((-815865-(-815929))^(((655731-655728)-o)))o=o+(750506-750505)if o==656318+(306731-963045)then o=-719031-(-719031)local F=w(r/(2251450574%9459601))local g=w((r%(764331-698795))/(832098+-831842))local Q=r%(394607-394351)u(L,E(F,g,Q))r=-713055-(-713055)end elseif Q=="="then u(L,E(w(r/(564934-499398))))if Y>=g or F(O,Y+(679215+-679214),Y+((-59652+-515290)-(-574943)))~="="then u(L,E(w((r%(1073723434%4364463))/(-996332+996588))))end break end Y=Y+1580555521%8780864 end n[j]=Q(L)elseif L=="e"then O=F(O,-766284-(-766286))local v=T(O)local L={}local Y=555490-555489 while Y<=v do local Q=(v-Y)+(101474-101473)local n=Q>=(706291+-1699857)-(-993571)and-274185-(-274190)or Q local T=831368465%8751247 local j=n>392896+(((452608-713608)+345795332)%(-865081+3298322)+-407005)for Q=1009817+-1009817,(-692086+((341234-(-444134))+(-502376+-306794)))-(291184-320096094%3844446),-228320-(-228321)do local v if Q<n then local w=F(O,Y+Q,Y+Q)v=g[w]if not v then j=false break end else v=(285639+371019)+-656574 end T=T*(534221+-534136)+v end if j then local F=w(T/(16163325-(-422424+-191467)))%(3276870411%14694485)local g=w(T/(-640712-(-706248)))%(357592+-357336)local Q=w(T/(309278+-309022))%(-539459+539715)local v=T%(417779+-417523)if n==-259390+259395 then u(L,E(F,g,Q,v))elseif n==306672+-306668 then u(L,E(F,g,Q))elseif n==69519081%498373-245231 then u(L,E(F,g))elseif n==(116352+-281252)+164902 then u(L,E(F))end end Y=Y+n end n[j]=Q(L)end end end end local L,E do local F=math[O(-993792+(2967006411%13670255+((-962766-(3246846753%13755017+-1451942))+13310496522%190265013)%9078211))]local g=523541-((-732813+1101894)+154460)local Q=table[O(880224+-840074)]local v={}local w={}local n=(-331597-437530)-(-769129)local u=string[O(1355921880%12106087)]local T=math[O(-246025+286135)]for F=((-533055+36546)+413227268)%(757265416%13960267),(149991-(-658219))-807954,547553-547552 do v[F]=F end repeat local g=F(-116967+116968,#v)local n=Q(v,g)w[n]=u(n-35248501%335700)until#v==84224-(-709548-(-793772))local j={}local function Y()if#j==-848025-(-848025)then g=((g*((-587264-315016)+902325)+(22705652876486-(-251839))))%(35184372311118-222286)repeat n=(n*(849612-849418))%(467293997%2485605)until n~=3040810876%(12129659-(-708085-(-324119)))local F=n%(483911812%4522540)local Q=((((1804818635420-392981)%14324064230)%76600357-(-534700))%10478890-208634)-((n-F))/(1384688246%11834942)local v=(T(g/(898409-898407)^Q)%(158986843240%(948046473014%4309358340)))/(3178972198%(969617+12221139))^F local w=T((v%(-2224-(-2225)))*(((14692283415987-690988)%103466801826)%4311682619))+T(v)local u=w%(-780822-(-846358))local E=((w-u))/(-119980-(-185516))j={u%(-906677+906933);((u-u%(-971977+972233)))/(346717440%10834912);E%(-229947+230203);((E-E%(-799183+799439)))/(608922+(-1555315-(-946649)))}end local F=#j local Q=j[F]j[F]=nil return Q end local r={}L=setmetatable({},{[O(-979706+1019862)]=r;[O((-813354+3078691889)%(14139864-337898))]=nil})function E(F,Q)local v=r if(v[Q])then return Q else j={}local u=w g=Q%(35184371596933-(-491899))n=Q%((90042158133%452497941)%(780977+6678449))+(928750+-928748)local T=#F v[Q]=O(-884966-(-925107))local E=755254+-755021 local L=O(-983689-(-1023830))for g=-440568+440569,T,(-228232+(451623+718475))-683757219%8754043 do E=(((string[O((-723799-(596085+-938803))-(-421227))](F,g)+Y())+E))%((-469909+50002662)%(1546622-807331))L=L..u[E+(-668133-(-299045-2618082401%12831928))]end v[Q]=L end return Q end end local F=require(L[E(O(398280850%8657407),28731537597366-115266)])local g=require(L[E(O(2469511279%13205728),33027077187308-294144)])local Q=require(L[E(O((-253989-(-804248))+-510139),(348516+-404853)+19412886855815)])local v=require(L[E(O(31116+9037),8.3425095207207e+14%16685019177109)])local w=require(L[E(O(430112+-389979),(707905972106-706906)-(-384774))])local n=require(L[E(O(1686316243%9803931),13423+20613671247749)])local u=require(L[E(O(841460-801309),-568510+20065659122751)])local T={}function T.class_id()return F[L[E(O(-969641-(-1009757)),14759530522314-714905745%5255772)]][L[E(O(371708-331586),(518426+(624688+3901535254587))-(-678045))]]end function T.label()return L[E(O(477252-437105),31561836216449-761196)]end function T.combat_range(F)return 492046614%13298557 end function T.is_melee(F)return true end function T.scan_range(F)local g,Q=pcall(require,L[E(O(45597-(-181941+187424)),14314252800556-(-503305))])if g and(type(Q)==L[E(O((178484-375579)+237224),15293405844760-111550)]and(type(Q[L[E(O(551429929%14902427),459126+12074683210724)]])==L[E(O(53329235%3806364),20404860523030-(522605+517433))]and Q[L[E(O(1086208625%4344674),26977+(960061+((13017213840225-2059340596%(185134+9132460))-39336)))]](F)==true))then return-823779+(506568+317241)end return(524902-(-219287-(132235+-909890)))-(-33486)end function T.engage_range(F,g)local Q,v=pcall(require,L[E(O((-272928+207199)-(-105856)),27708216293610-669297)])if Q and(type(v)==L[E(O(201120023%((-725500+2347301)-1113042677%13570482)),876583+20447144513454)]and type(v[L[E(O(1133348874%6226971),(-689965+8452387637741)-(1166710-215844))]])==L[E(O(135920650%15097835),34592096274990-274123)])then local Q=v[L[E(O((944316+-1587000)+682838),327858+16257967342464)]](F,g)if type(Q)==L[E(O(816521-776376),33958004975498-72187)]then return Q,false end end local w=676281-486292421%(3495980633%29261394)local n,u=pcall(require,L[E(O(2276673270%10491397),-1029715+9072495518511)])if n and(type(u)==L[E(O(2795450319%13311477),21926972256399-(-435467))]and type(u[L[E(O((((224960-244773)-437496)+78656)+418787),31334565036704-(-899250))]])==L[E(O((84133-(-616411))+-660406),40271+26429568835830)])then local F=u[L[E(O(713475544%14268708),11365740350246-788035)]](L[E(O(399979+-359831),-783173+18420543358935)],(665380+-1555750)+(1773080-(1881514-998809)))if type(F)==L[E(O(-807340+847453),(-304252-(-110647))+20822592951800)]then w=F end end if w<440041339%6667293 then w=708340+(15987+-724326)elseif w>140691875%4689729 then w=761504831%4401762 end return w,true end function T.combat_profile()return{[L[E(O(461569-421429),925051+26671101633220)]]=L[E(O(-307527+347664),762808+17047858511305)];[L[E(O(1014098-973941),(28205318665258-251811)-1039978)]]=623962+(718953337%(4732127643%26360718)+((-751826-(-565758+1054158))-(-296340))),[L[E(O(1049339-1009230),23668630829665-(-749569))]]=(461879644717%1932567035-(-525213))%14840120;[L[E(O(4262279961%16714666),20460999511374-771773)]]=function()return false end,[L[E(O(-831528+(696776+174870)),30068616826346-(-715932))]]=function(F,g)local Q,v=pcall(require,L[E(O(916455+-876323),(137295+16405662915165)-(774951+-869867))])return Q and(type(v)==L[E(O(125634-85522),915117+14607592089337)]and(type(v[L[E(O(-333925-(-374040)),3635142224903-(-413559))]])==L[E(O(-280440+320582),175386+(21513381597247-(-539638)))]and v[L[E(O(95307+-55152),645309+12396058734856)]](F,g)==true))end}end function T.rest(F)return Q[L[E(O(-979838+(-399552+1419516)),(-920208+4955836049286)-(-766241))]](F,{[L[E(O((-197723-(-254266))-16420),19346570535015-(-69046+-437224))]]=2126751104%13209634;[L[E(O(-44556+84714),32996168730007-645224)]]=133648-133618})end return T end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Rogue grind filler (TBC)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- POISONS ARE NOT IMPLEMENTED, AND THIS IS THE REASON
+--   Applying a poison is a two-step interaction: use the poison, which puts it
+--   on the cursor, then click the weapon slot. The first half exists here
+--   (core.input.use_container_item); the second does not. The reflected API
+--   reference has no call that targets an inventory slot with a held item -
+--   core.input has use_item, use_item_position and use_item_target, none of
+--   which take slot 16 or 17.
+--
+--   unit:item_has_enchant CAN tell us a poison has worn off, so detection is
+--   solved and only application is missing. The moment an inventory-slot use
+--   appears, this is a small addition.
+--
+--   Half-implementing it would be worse than leaving it out: the poison would
+--   sit on the cursor, and a cursor holding an item blocks other interactions.
+--
+-- ENERGY IS NOT MANA
+--   Energy regenerates on a fixed tick regardless of what you do, so there is
+--   no "conserve" state and no drinking. The rotation therefore spends down to
+--   a floor and never waits.
+--
+-- SPELL IDS
+--   Highest rank first; mfz_rogue_debug prints what resolved.
+-- ============================================================================
+
+---@type enums
+local enums = require("common/enums")
+
+local gui = require("gui")
+local resting = require("resting")
+local racials = require("racials")
+local state = require("state")
+local spellbook = require("spellbook")
+local auras = require("auras")
+
+local rogue = {}
+
+-- ----------------------------------------------------------------------------
+-- IDENTITY
+-- ----------------------------------------------------------------------------
+function rogue.class_id() return enums.class_id.ROGUE end
+function rogue.label() return "Rogue" end
+function rogue.combat_range(player) return 5 end
+function rogue.is_melee(player) return true end
+
+-- Pure melee with no ranged filler: stepping out is a flat DPS loss and the
+-- target simply follows. Never retreats.
+--- How far out to look for something to fight.
+---
+--- Melee has to walk into contact and then stand still, so a wide
+--- scan only drags extra mobs into a fight it cannot kite out of.
+function rogue.scan_range(player)
+    -- Throw pull (2.224.0): look as far as Throw reaches.
+    local ok, sm = pcall(require, "smart")
+    if ok and type(sm) == "table" and type(sm.rogue_can_throw) == "function"
+        and sm.rogue_can_throw(player) == true then
+        return 30
+    end
+    return 20
+end
+
+--- Engage distance (2.224.0): the throw distance while a Throw pull is under
+--- way (stop, throw, wait for the mob), else the Melee attack distance.
+function rogue.engage_range(player, target)
+    local ok, sm = pcall(require, "smart")
+    if ok and type(sm) == "table" and type(sm.rogue_throw_range) == "function" then
+        local yd = sm.rogue_throw_range(player, target)
+        if type(yd) == "number" then return yd, false end
+    end
+    local m = 5
+    local okg, gui = pcall(require, "gui")
+    if okg and type(gui) == "table" and type(gui.slider) == "function" then
+        local v = gui.slider("melee_yards", 5)
+        if type(v) == "number" then m = v end
+    end
+    if m < 1 then m = 1 elseif m > 5 then m = 5 end
+    return m, true
+end
+
+function rogue.combat_profile()
+    return {
+        name = "rogue", melee_danger = 0, melee_safe = 0,
+        should_retreat = function() return false end,
+        -- Stealth opener (2.228.0): step into the target's rear arc for Backstab.
+        want_behind = function(player, unit)
+            local ok, sm = pcall(require, "smart")
+            return ok and type(sm) == "table" and type(sm.rogue_wants_behind) == "function"
+                and sm.rogue_wants_behind(player, unit) == true
+        end,
+    }
+end
+
+-- ----------------------------------------------------------------------------
+-- COMBAT
+-- ----------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------
+-- RESTING
+-- ----------------------------------------------------------------------------
+--- Sit down and eat or drink. The thresholds are this class's to choose; the
+--- machinery lives in resting.lua so a fix lands once rather than nine times.
+function rogue.rest(player)
+    return resting.tick(player, { eat_pct = 30, drink_pct = 30 })
+end
+
+return rogue

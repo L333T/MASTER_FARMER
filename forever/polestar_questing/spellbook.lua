@@ -1,1 +1,886 @@
-return(function(...)local j={"-a5/XLW3FSzgJQm8Zvf4R/D==","-7v230Ikg";"fPcaB!:C2W","-ztyOWC==";"-jH36GdzO";"-qyv2go7vH17BR8ga0yR2QGc=","f&p+r%4-mbcK`","fgUEA";"-frZP3VliJ2C1";"-W3svZ30QV34XkdW0ccd=","-bifZQ+jxJ8riRyXih4kTl7D=","f,)N-;jb","-rpJf6OZcwvxw";"fE2S\"<1=","f#\\R-0PKoC)8N.$&","f]HeKe74","fmmdJ*Qt#";"-20NfRKIG","fk0KXBrRP","fU(hE2","fTAC3M$`0VO?r!";"-5xheLnWA","-Uv5SIE8=";"foE.>!^_","-pxJwl6ARcEn1JC==","-MPa90LtR2H3hOp==";"-3xtO8N4k";"f#;pgHZT%.^UrAR","-M/Lzfp==";"-pnaSJ2qqVXT=","-IiYXs2mu","-ipsX/+s=","f\"6,..";"fen2C1\\K","-6BJiO4B+";"-2++wrG8=";"f\">I","feP#\"Qp?SkVUV";"-ZSal6yUh";"-4HQ+MGc=","fKuYl<^+irtX!a";"-Xmk=","-jUs=";"-BEljNU==";"f`jh","-ohaRX8Bc3p==";"-LIMphBpHhhUgVrGjl48No8/=";"-";"f&0tNa$S_";"f2fW92r4M","f@aA3";"f%1#h(8D\\XB","fY=0B$)OA@Cj.1q<ubc","f$tn[$u3[f4=a=";"-Y5BeaCfmcFiFiIDiPbEE";"fmu_";"-hzcOoHGX","-YLRU701=","fu&!O","-bfnXgol5";"f%b;Pp0e)H\'=/6","-IkC=","-fbjFq0KxmD==";"fsXR?B8`";"-Bt1=","f8kPdl``","f5CHXUqH";"-w1tDOWnfcG5tBp==";"-63h4kp==";"-a6dzDbkK","fsX5`-d>l@=i-*Qo";"-GxjlGMlgWNkc";"fJPRf";"fJ6:o8a]";"-2qWBF/C=";"-vUrwvp==";"-8qIB6mXf";"fsJV?m3\\","f\"mLJQXB";"-ArufuH+cntU=";"fnJZYfOA1N","-ovvTsU==","-d04yWojv","fnUY0$","fj%I@*";"-JjGKPfrg";"f300Na]hUf/","fsa9DnI\\";"-qpDdl5C=";"f2]>EAZQn;[3D>`@","fVj]thr6","f3i]s+*aT";"-zhS3Qp==";"fj9&F";"-thCZvz/=";"f4K#g]hR";"fm)\"f","fZKd5SpQ0n&3+F&b*XJ","-ao27w0I+nqDk8dEciCAE","fc-CY";"fpn2<!";"fU?Hu7","-+PPO/6hFx4qTKD==";"-g4R5Cgc2","-ntfBYD==","f#qG5F","ft0nVDnpX";"-rno9bWs=","-uAVONDd=";"-AGKPlnIY";"feth`@WW","f.?PHWR=\\00O.11rfnZ","-tRb/DC==";"fF[NTCTH","-bE9RuC==";"fWpC=";"f1jh\\uLK>KIR5ImL(gH!,","ffPfSCW*1a(-6s";"f4N9]U1ke";"-4CkanvRtrIzt","fMY_R","fDFbd@b\"","fWiW7!3m@$[@m\"";"fbZQ.4\'\"B!";"-Bmab4KC=","fO)G","-KDXlqGV=";"fun#HFjq#","f\\`","f<_`!G\"%\'lr";"-Nh/DOC==";"-TSxkWC==";"f4kpO?HP]4:$j(";"-zzQLo4jptgJ=";"-XEd=","fFT9iK9QW";"fi<%/U(`u.P;7OEDi#O5K*YYAQE;>%O^gi#?!?Zm=?,[DUtECiee]m)Z0#OiS!Fk8V[3JF)HOe-=joRr=uLj\"]E12-+$#NYS&Ts:U&c@W*;\\CP4,t)AJ*?ki","fjX:HsTP";"f^K-?ned","f<oMZ#+`:G@qP";"-J21zTRit9+fB3/vc","fJ;7[+=sj";"fd-*q3Or<";"f;^d9FL[";"-/CwlCQe2tBNqXU7=","-pvxht8er","-gJJWlU8=";"f\'G7h\"Ii9","-mkLfmX/pJfakLC==","-BWxWt7s=","-12FChGU=";"f6;6ku","-9YvdM0U=","-V/2yI8T=";"-K1VC8C==","fYQjV0h_].","f2!8n.f`";"f3B*g";"-S3+TTOV=","f8AttHpV";"fDn,Y=","foM&B";"-NscsbYr/";"-0U==";"-LemAPBs=";"-3x0ofWXNE/d=";"-U4h+cWa8JgqJq7H7QA9PhoBK9O3w37VsWEBa5/H9Zh5BdArNZR5GyjEa5CHhwTMaVmFVeRTwFGUpWVoc3MdM9Ki4+QXFcWRbnBWbgJhRJhvCtyucZmQ0c0xe0Top6b0kBDs8pJWZMG1kDxJvRiNfDi3rpanFT7sTvf4Bjys6DQN+8LdYf6VwuXbvExNlJtsSpjPHJPofseuiU4c9q4XXcOVhTxEpDM5dOjAYyfzCSxHldsXUWGme4p3yr8wFo2j/rEggecpPgJzFVVJ1uwfpYWpcCNxpj63CpeYiy7I9MIH9O7QCkZKhTrnVEGywfmiAOfRglSr2g8kvrnNmInsnaolj2K04pKnSwc8=";"f+cX2V!6";"fVg=@0\'Ab","-5MuZrjU=";"fDo`Vg;]!","fFnqgq4!","fp+!H\'";"-K4Rh0DU=","-nlD3Xzd=","fK_[an\'6","-Gu8oFIPv","fFKh@mO.A,TbcR]..0sr$O\\N#8b<","-MelkLdCQTBRp8C==";"fYUg!\\#r2abSD.d";"-Sma1YeT=";"fN_XTY3K","-nmWl+BlG2N26";"fD*fS";"f]clk]cB","-xGh/2C==";"-0gOW";"fSuTEa","-4CE3nD==";"-WuSxeC==","fC?45jS3C\'kYA:";"fjB\'Yf","fporuL)OB","-xKqowNQnu8s=","-viji/V8=";"-vqZeD9J=","fNaUJ-`qm%Ya\'n(A6#S3UC\'n=5AX";"-YPhnRis=","f^8XV\\md","-qw0i/JC2";"-mq+GnjHFsh3vDD==","-pU8XLXus","-4VUknYhPScgalD==";"fTT0<RHMRoq^+(","-Ulv21O/="}local function aT(a)return j[a-(560374+-526821)]end for a,r in ipairs({{2193273093%(-862841+10524837),1494251425%14230964},{642395927%4065797;697498670%9964264},{733163063%9399524;763413077%8297966}})do while r[436388431%9486705]<r[-141383+141385]do j[r[(986162+-1650217)-(-664056)]],j[r[-944052-(-1122833-(-178779))]],r[610071-610070],r[12086552%57555]=j[r[-504217-(-504219)]],j[r[(246056264-79369)%4310124-299826]],r[568098-568097]+(402391-402390),r[(-200173-(-536275))+-336100]-(-245129+245130)end end do local a=math.floor local r=type local o=table.concat local R=table.insert local T=j local Y=string.char local x={g=-620802+620849;["7"]=-673399-(526807+-1200226),Z=51088661%16799566+-689912,D=-478682-(((-444001-540739)+-46407)-(-552465));S=-335765+335804,p=1890454460%12948318;n=-533614+533669,y=-726536+726582,m=(243191+-645472)+402311,L=((-88149-(-45692))-(-625556))-(719980+(-1046022-(-909132))),["9"]=429757045%((-855881+-176794)+4737477),G=-949869-(-949870);["4"]=-750486-(1036825+(994219+-2781535));["+"]=(-101752+8153)+620065280%((965504+-1799709)+3529734);j=-405238-(-405299);F=925401+-925360;b=-194339+194392,l=((1355409892-(-840579))-(-625859))%13173556,h=581569-581548;x=(116986845282%1103710259)%5775095;O=-5819+5848;K=862051-862034,o=((485842526-((-80044-(5728+-582362))+3167560483)%(1715552921%14808130))-(-837948))%(4320760-22228),d=-935449-(-935477);k=-338576-(-694053+355425);W=((-390710+1308861500%6924186)-403330)+603719;f=247099+-247076,V=116838466%6149390;H=1984079362%15622672;i=1532607280%(1591359611%22308218),u=-114187-((712230+-1636083)-(-809612));["3"]=672207-672157,Y=(-288003-(-681008))-(-221913+614915),["6"]=931193505%13898410,a=1301408345%10667281;r=-575695-(-575728),X=3508727743%(3986394726%(383374+(18800240-707784))),e=-374550-(-374557),c=(846462248280%3372364832)%14046001,C=2603063585%15587207,A=827245-(844265286%6542447-(-537600));q=399899703%4596548;z=2472404210%14374443;E=985832+-985774,["1"]=384433385%2358487;N=72820602%(474795640%9122094),v=116943+(638497-755395),I=(37558159773%395381330)%(-818642+2760794),s=-461253-(798215+(-340819+(109321-1027978)));M=-992922+992964,T=293285076%1416836;P=2888804574%12614867,J=-268175-(-798307+170195796%844108);B=(254784-(731766+-395501))+81538;R=332118+-332075,w=204302518%854822;["0"]=(96421130990%468141896)%10273688,t=-566563-(-990961+424388);["2"]=-60496-(-60555),Q=548082+-548080;["8"]=-72797-(-72809),U=544093752%9715959,["5"]=(617991-992094)+374137;["/"]=2157425324%9259336}local J={c=656815-656744;["^"]=(720119-(-638210+2477541804%((((-1381992-(-682389))-(-556878))-154244)+(231850+16143143))))-(-167780),["="]=-339707-(-339746);["."]=-144382+((321111-105636)-71069),s=889313+-889304,W=1011606608%(1417006649%16541305),b=262955+(-482518+219604);["4"]=-889406-(-889481),["2"]=-321626+321699,g=910354844%10837557,F=94780519%1316395,Z=358289677%8957241,O=1912479000%10566182,["!"]=1405665416%(1846180831%24470456),["#"]=265639404%2270422;Y=-1032545+1032552;["/"]=-837233-(-837245);["\""]=461669796%4798726+-992034,I=469147-469129;C=564212-564136,p=9320+-9280,t=1520008870%14074156,J=(612951-803850)+190902;["?"]=53185+-53105;["&"]=-1027493-(-1027528),i=734733719%(2431623163%11441513);m=-817319+(-178088-(561507+-1556943)),j=920027-919960;["5"]=-782427+782473;["]"]=87372774%628581,["9"]=(-381996-(-95529))-(-286526),N=267898+-267866,["`"]=669586+-669505;E=(6761758675%398253685)%3676412,[")"]=238586104%5964651,V=(860506+(-2559943-(-683596)))+1015855,["["]=-869369+869390;B=-644365-(-644449),U=746784-746753,_=368248050%6036852;["$"]=934209999%5219050,M=1902678917%15221431;l=279103525%3001113,[":"]=15009289%64142,S=((728144+-660169)+1831281012)%10464851,e=79460-79440,["8"]=353051+((-798042-214229)+659292);D=560298147%2844153,R=437028-436977;["\\"]=121004-120977,["0"]=208199264%5338442,o=-122669-(-122714);[">"]=-727427-(-687640-39870),["3"]=-988724-(-529168-459592),["("]=-167267+167319;["\'"]=((751914-532135)-(-814021))-1033756,A=1120635030%5261197;T=((304557-(-392550))+-348620)-348453,["7"]=927810+-927736;["1"]=(-1816486-(147470-923875))+1040131,["%"]=1179451121%6273676;f=-347473+999583256%6706280,["<"]=-291879+291890;[","]=1176207421%5654843,["6"]=1575988121%9974608,r=(-600303+346123424)%15705594;d=20882-20834,G=563008-(319142682%7960046+-177881),q=287207-287137;["+"]=594867+-594857;L=(-951462+(512370+1057006704))%4159715;["-"]=-859668-(-859687);Q=-676480+676562;a=401580204%2868430;k=-337548+337561,[";"]=-342461-(-342516),X=(((620448-(-128206))-323044)+-560332)+134730;H=605864+-605804,K=219563426%15683098;u=760442-760417,n=188188+-188120,["*"]=661466-661428;["@"]=651668+-651645,P=-552055-(-492+-551568);h=116608-116580}local b=string.sub local k=string.len for c=645349-645348,#T,1013593-(430195134717%1748789691)%8926394 do local O=T[c]if r(O)=="string"then local r=b(O,(((-463581+134444)-(-581418-(-32264)))-210926)+-9090,492079-492078)if r=="-"then O=b(O,1686241699%12678509)local r=k(O)local J={}local A=973843+(-679657-294185)local I=-134904+134904 local V=274071-274071 while A<=r do local o=b(O,A,A)local T=x[o]if T then I=I+T*((809540-809476)^((1784397543%(909935+6916370)-V)))V=V+(9395759263%247355334)%(241175124%16014901)if V==(-94218+-460613)-(-554835)then V=1504405504%14895104 local r=a(I/(1857378888%8005661))local o=a((I%(375106916%3947804))/(964807-964551))local T=I%(-566624-(-566880))R(J,Y(r,o,T))I=-678597-((-1090798-119447)-(-531648))end elseif o=="="then R(J,Y(a(I/(117991486%2358519))))if A>=r or b(O,A+(-320085+320086),A+(-752611+752612))~="="then R(J,Y(a((I%(-584234+892697706%6559176))/(-567231-(-567487)))))end break end A=A+(((-1400793-(-557058))+558317)-(-285419))end T[c]=o(J)elseif r=="f"then O=b(O,-42152+42154)local r=k(O)local x={}local A=531627526%3145725 while A<=r do local o=(r-A)+(956022+-956021)local T=o>=(172602-447703)-(-275106)and-422685-(-1396339-(-973649))or o local k=-658864-(-658864)local c=T>507999130%15393913 for a=(696526-38054)-(-139284+797756),1018855-1018851,-293206-(-293207)do local r if a<T then local o=b(O,A+a,A+a)r=J[o]if not r then c=false break end else r=-156848-(-156932)end k=k*(293299198%1237549)+r end if c then local r=a(k/(-681064+17458280))%(-206627+206883)local o=a(k/(247609-182073))%(459658-459402)local J=a(k/(116469976%5823486))%((-1279738-(-354095+-579106))-(-346793))local b=k%((-98607+1094183863)%10940850)if T==296418505%1185674 then R(x,Y(r,o,J,b))elseif T==(-963316+1533061)-3231931166%(15615619-((156541+255497)-(-448506)))then R(x,Y(r,o,J))elseif T==-858530+(-182923+1041456)then R(x,Y(r,o))elseif T==(8685032238%81226766)%468719 then R(x,Y(r))end end A=A+T end T[c]=o(x)end end end end local v,t do local a=string[aT((1009038-2262947669%15712510)-629169)]local r=338952+-338950 local o=table[aT(164062671%(6178202469%31127731))]local R=132994-132994 local T=math[aT(-931281+965001)]local Y={}local x=math[aT(-247234-(-431500-(-150645)))]local J={}for a=712726366%10965021,944175300%9166748,1888508656%(176106+13812847)do Y[a]=a end repeat local r=x(240473+-240472,#Y)local R=o(Y,r)J[R]=a(R-1374053769%12841624)until#Y==(-81746+-708624)-(-790370)local b={}local function k()if#b==810347-810347 then R=((R*(941478-941265)+(-777531+34480189618064)))%(35184372529721-440889)repeat r=(r*(275190371%(1672251-((-174226-786112)+107907))))%(-1008751+1009008)until r~=133511731%(1868574-(-558912))local a=r%((-962373+(-463269+956093))-(-1089206-(-619625)))local o=2424457213%16163048-((r-a))/(1529652792%7114664)local Y=(T(R/(315832002%3947900)^o)%(116314057362%4308426541))/((-1718233-(-830304))+(266392010262%3097663794)%15371641)^a local x=T((Y%(-78878+(-328908-(-407787))))*(-939593+(4295252551-(-654338))))+T(Y)local J=x%(662033-596497)local k=((x-J))/(-563738-(-629274))b={J%(1389249074%6372701),((J-J%(38803+-38547)))/(950692+-950436);k%(-368551+368807),((k-k%(-764949+((-835054+(513727+(-163278-(-914036))))-(-335774)))))/(1034362-1124208506%11231744)}end local a=#b local o=b[a]b[a]=nil return o end local c={}v=setmetatable({},{[aT(1855292860%(-70989+623059950%23420765)+(-511211+-270676))]=c;[aT(396669-363103)]=nil})function t(a,o)local T=c if(T[o])then return o else b={}local Y=J R=o%(35184372249952-161120)r=o%(1083151155%4628850)+247608142%9523390 local x=#a T[o]=aT(96297-62711)local c=1373220563%6764633 local O=aT(554612+-521026)for r=-312239+312240,x,1639754984%11005067 do c=(((string[aT(960515338%6489741)](a,r)+k())+c))%(1209440012%(3847968628%20275423))O=O..Y[c+(99146836%8201458+(-541069+-188270))]end T[o]=O end return o end end local a=require(v[t(aT((1342635-562238)-746806),24280789693588-(-1815509-(-860978)))])local r={}local o=218347+-218342 local R=(-1760661-(-794841))+965880 local T=false local Y=nil local x=a[v[t(aT(1021966+-988334),5554982116500-(-200855))]]()local J=212098705%6059963 local b=false local k={}local c={}local O={}local A={}local I={}local V local e=(-852636+51196372)%6292967 local W={}local L={}local S={}local h={}local X={}local K={}local N={}local H={}local u={}local z={}local U={}local f=-64358-(-467660-(-403302))local function M(a)local r,o=pcall(a)if r then return o end return nil end local function E(a)if type(a)~=v[t(aT(280319+(760602+-1007306)),-639488+1853166854560)]or a<=848740703%(-464649+4411083)+-257393 then return nil end local r=M(function()return core[v[t(aT(143393-171786630%1418818),12569416727211-(-206481))]][v[t(aT(2667031101%10930317),(-145553+(8249679473769-693021))-605932)]](a)end)if type(r)==v[t(aT(((-244898-(-298680+-681472))+-328307)-373339),26024844510436-1028026)]and r~=v[t(aT(1049659520%8820386),(-926329+30487957766887)-(-189321))]then return r end return nil end local function p(a)if type(a)==v[t(aT(727385-693704),32339984693410-(-255593+-747076))]and a>(253723464-(-638077))%1523123 then if not k[a]then k[a]=true e=e+692082938%7605307 end end end local function P(a,r,o)if a==nil then return end local R=type(a)if R==v[t(aT(118634084%2117866),818874+30285299602619)]then if a>(((-637903+1199192)-346276)-(-384634-((-221435+392978)-165736082%(345823194%6262100))))+264694 and a==math[v[t(aT(3441238333%(15708739-615736)),-671790+7084195362539)]](a)then r[a]=true end return end if R~=v[t(aT(-235005+268634),(-341219-(-185583))+32976259126705)]then return end o=o or{}if o[a]then return end o[a]=true for a,R in pairs(a)do if type(a)==v[t(aT(921868+-888244),12136311543799-(-1011629))]and(a>209071436%4266764 and a==math[v[t(aT(229190+-195564),29193654743312-(172609-(76679+50908)))]](a))then r[a]=true end P(R,r,o)end end local function s(a)if type(a)~=v[t(aT(1732923083%10253784),-639805+30974036590133)]or a<=2264804598%15406834 then return false end if M(function()return core[v[t(aT((48382600086%(950677+193415328))%2568532),(269807-359061)+33881319277403)]][v[t(aT(100896+-67238),19344822978334-(-1015918))]](a)end)==true then return true end if M(function()return core[v[t(aT((((141921+(882587+-1043118))+((137491+228770)+2123539954))-(-6592))%12642027),12978188553927-(-560926))]][v[t(aT(-526968-(-560712)),748151144%5840135+4952360247166)]](a)end)==true then return true end return M(function()return core[v[t(aT(330949-297308),-234750+2237246933339)]][v[t(aT(947125-(-448415+1361890)),54559692138752%((22228149294887-(-527642))%1010370708095))]](a)end)==true end local l=false local i={}function r.probe_ids(a)if type(a)~=v[t(aT(436479+-402863),(317839-178743)+34000266218180)]then return end for r=-881211+881212,#a,1763597212%(10176114-(-1039914+1472397))do local o=a[r]if type(o)==v[t(aT(800523-766881),33746710469387-389665)]and(o>-273494+273494 and(o==math[v[t(aT(12065-(-21598)),28288420883326-242459)]](o)and not i[o]))then i[o]=true T=true end end end local D={(80766-320374)+244627,701545+-698781,1961662178%13254460}local G={[v[t(aT(533701972%12706389),-997170+34260021211776)]]={},[v[t(aT(-529390-(-563088)),924304929%10380751+(((-850565+661544)+(7958817906928-836640))-(798166+-1189058)))]]={[137956140%1189277]={((-551816+630663)+1338187)-105032;341858658%15520819,678621-(-561423),-377399+1617444,1644059-(-48090+452103),(1122498817-(-1008264-(-362634)))%(884202363%25593487);1123343267%(5062577-624072),473156812%4719195,900288-(-337025)};[(168590201797%(1145947730-((-897649+-553001)-(-426065))))%7166100]={514048-505977;467970-1702030191%(-648974+8279314);14727296%7360951}}}for a,r in ipairs({(-515379+-468437)+2295818,25339+375301;659862+580182,285775225%2817180,1170105-(-69941),(801020-(-346920))-(-92107)})do G[v[t(aT(385770980%4704113),735294+2153027657619)]][r]=a end function G.rank_less(a,r)local o,R=G[v[t(aT((-914929+146983989)%1570274),292071+((271563-479573)+29174441114061))]][a],G[v[t(aT(28838083%(204929003%(-884576+(228500+3863855165)%(1790483477%20156477)))),(-703636+((2303716052254-(-330346))-(-506431)))-(-360031))]][r]if o and R then return o<R end return a<r end local function F()local r,o=pcall(require,v[t(aT(483545-(121182+328701)),-880697+4169163194033)])if not r or type(o)~=v[t(aT(612703772%(184802+(15462063-330110))),-462387+(34475930017276-(-124145)))]or not o[v[t(aT(296665-262994),(-249777-(-104813))+33791631566086)]]()then return nil end local R=M(function()return a[v[t(aT(792724+((-1665425-(-186972))-(-719402))),-422855+34712285512566)]]()end)if not R then return nil end local T={}local Y=M(function()return R:get_class()end)local x,J=pcall(require,v[t(aT(1023211-989463),11522265388410-(-31931))])if x and(type(J)==v[t(aT((221649+(-921606+351586))+382066),(85948+((-20885-(-274615))+31796430546017))-(-393762))]and(type(J[v[t(aT(560582803%5963289),26735407742065-852118)]])==v[t(aT(149064766%((672518648463%4151390262)%17418807)),22129046908766-(-618140))]and Y))then local a=M(function()return J[v[t(aT(((-853145+-74822)+205067)+756493),-796210+22944202576253)]](Y,M(function()return R:get_race_id()end))end)if type(a)==v[t(aT(113453922%(((5204951883284%59827225406)%1031429172)%(6593318-(-288493)))),491524+17761370802055)]and#a>-16354+16354 then T[#T+(744828+(404204+-1149031))]=a end end local b=G[v[t(aT(2023729740%(766573343%15449543)),507693+3463756039806)]][Y or-918032-(-918031)]if b then T[#T+1211107961%8295260]=b end return T end local function q(a)local r={}local o=F()if o then for R=-855940+855941,#o,602714+-602713 do local T=o[R]for o=645607+-645606,#T,(1395390-807949)+-587440 do local R=T[o]if type(R)==v[t(aT(87413063%477483),-72534+(((-191238+6535761403630)-(-641550))-(1080822-123641)))]and not a[R]then a[R],r[R]=true,true end end end end for o=198835+-198834,#D,407855+-407854 do local R=D[o]if not a[R]then a[R],r[R]=true,true end end local R,T=pcall(require,v[t(aT(2362026283%14315107),560358+8796991710579)])if R and(type(T)==v[t(aT(592216+-558611),((-101690-483098)+(31038054494489-373305))-(-582056+517287681%6984984))]and type(T[v[t(aT(163194727%((-731513+1876149)-(-366114))),25717986848287-(-542436))]])==v[t(aT(-664162-(-697774)),799435+15081793517611)])then for o=-526588-(-526589),#T[v[t(aT(-352841-(((-825586+1615718818%16482391)-(-51187))-(600931+-544336))),(3754306494%14719560+-199812)+20661463348488)]],(-37999-1522223017%10281930)-(-535377)do local R=T[v[t(aT(-972814+1104974244%6772808),596048+8264154082888)]][o][v[t(aT(-1019225+1052950),-849504+(1867597238%14143713+14068072726089))]]if type(R)==v[t(aT(290124+(869813+-1126246)),-281457+33123301356757)]then for o=2385186516%((-555164+15551428)-(981036+-887451))+-757875,#R,-564733+564734 do local T=R[o]if type(T)==v[t(aT((473147762-(-340247))%4931817),19432722143970-(-606498-(-644819)))]and(T>1049285743%8671783 and not a[T])then a[T],r[T]=true,true end end end end end for o in pairs(i)do if not a[o]then a[o],r[o]=true,true end end return r end local function B(a)local r={}P(a,r,nil)local o=q(r)local R={}for a in pairs(r)do if s(a)then R[#R+(587623+-587622)]=a end end if#R==797622784%(-629259+3179861595%16120160)then for a in pairs(r)do if not o[a]and E(a)then R[#R+838220748%8641451]=a end end if#R>667262200%(722543+5950079)and not l then l=true;(require(v[t(aT(1266558908%6736836),((237602-574895)+(8043954615691-328952))-487377)]))[v[t(aT(-910706+944464),916507+29432210194266)]](v[t(aT(1507195697%7689602),-505591+10552288335069)])end end table[v[t(aT(-542504+576127),(795005+-1593137)+12570692899139)]](R)return R end local function m(a)W=B(a)L={}e=(719650-746553)-(-26903)k={}for a=278039-278038,#W,(58506654931%(312262051-989661))%2133700 do local r=W[a]p(r)local o=E(r)if o then L[r]=o end end end local function C(a)local r,o=pcall(require,v[t(aT(157072-123337),23667548056938-(-686204))])if not r or type(o)~=v[t(aT(-94606-(-128283)),12444482012043-(-949307))]or type(o[v[t(aT((184531-(-620080))+-770893),(15948404906757-(-516004))-(-788709+1102034))]])~=v[t(aT(1023892-990267),(715349+-1261418)+13343819222499)]then return v[t(aT(-509500-(-543219)),672332+3906692260456)]end local R=M(function()return o[v[t(aT(235673+-201990),20617026340547-(-922356))]](a[v[t(aT(-1014541-(-1048141)),22298782003117-317000)]],a[v[t(aT(-103739-(-137382)),(34240395015241-(-1238217-(-636741)))-(-1048355))]])end)if type(R)==v[t(aT(768718+-735120),-534719+8071314513083)]and R~=v[t(aT(-338948-(-372534)),-633154+22656766189815)]then return R end return v[t(aT(852312574%5681860),20992919390927-(-1018412))]end local function y()S={}K={}X={}local a={}local r={}h={}for o=93033370%8457579,#W,2033380950%13466099 do local R=W[o]local T=M(function()return core[v[t(aT(297072+(((-5180-(-998135))+(-1265947-(-917703)))-908054)),76653+34576454464065)]][v[t(aT(-302917+336666),((-272246-(368595-915403))-380985)+34102222557771)]](R)end)local Y=(type(T)==v[t(aT(((-530123-(-914478))-479360)+128712),23694440696004-246957)]and T>-110124+110124)local x=L[R]or E(R)if not x and Y then x=L[T]or E(T)end if not x and not Y then h[#h+(657863658-409355)%11335419]=R else x=x or(v[t(aT(2245984755%9242597),205338+(7189483153788-24419))]..tostring(T))local o if Y then o=v[t(aT(781585-747883),-807173+((-128809+(279660-(608061-(673609-(-121942)))))+(19443840658129-459684)))]..tostring(T)else o=v[t(aT((7635915263%477766185)%(3924581-(-500538))-(270420-(-55787))),23805141907245-(-748861))]..x end local J=a[o]if not J then J={[v[t(aT(-766256-(-1548877-(-749040))),33142289571703-188707)]]=R,[v[t(aT(777179-743557),31032282183561-154109)]]=x;[v[t(aT(308949-275192),-902827+4373822355848)]]={}}a[o]=J r[#r+(1009565-608451192%15985306)]=J end J[v[t(aT(1776465034%(14659760-(-394744))),1093556414078-828232)]][#J[v[t(aT(-205501-(-239256)),500118+30963286161824)]]+2023579139%10484866]=R if G[v[t(aT(-154779-(-188531)),(-4691+30316774354490)-(-765215))]](J[v[t(aT(34121-518),970337+9249838307676)]],R)then J[v[t(aT((344857794-(-538504))%(737055818%8348504-367801)),17202646850376-512162)]]=R J[v[t(aT(2040132648%12830811),27987287200728-(-240600))]]=x end end end for a=537684304%13786777,#r,(974010-210621)+(492509+-1255897)do local o=r[a]table[v[t(aT(254343+-220723),-377720+(-155040+23798551978994))]](o[v[t(aT(2101963100%12220520),(686128+33468087734353)-(-698431))]],G[v[t(aT(1566662514%16150812),209320+((-719364+-262729)+9050119229276))]])o[v[t(aT(-596870-(-630488)),11522868430380-(558198-(-46626)))]]=C(o)S[#S+(-361326+361327)]=o local R=K[o[v[t(aT(1015744+-982105),(-129596+17856676861449)-(-219459))]]]if not R or G[v[t(aT((-905765-(-486265))-(-453221)),8438442390656-(((560144+-900322)-(-631150))+(-975024+268260)))]](R[v[t(aT((-673653+(((985187-644849)+-1315545)+2307256))-624821),-210270+(14790912848121-438748))]],o[v[t(aT(745635732%13807447),-494989+6424483379751)]])then K[o[v[t(aT(529325+-495718),6234449273063-295084152%2265325)]]]=o end local T=X[o[v[t(aT(687875+-654207),(-105284+2192689991304)-(-878890))]]]if not T then T={}X[o[v[t(aT(-608582+642286),871804+30550691778545)]]]=T end T[#T+(737884+-737883)]=o end table[v[t(aT((((6607968680-672600)-179440)%(20770396579%(-1032021+(162537532-(-882237)))))%13236943),61722+12632084395025)]](S,function(a,r)return a[v[t(aT(235845+(-82192+-120071)),26791816191226-206963)]]<r[v[t(aT(15969-(-17662)),135780+32741148999033)]]end)for a,r in pairs(X)do table[v[t(aT(596141-562417),(-396256-637174)+(-515431+28032626622127))]](r,function(a,r)return a[v[t(aT((784830-((898240+-986950)+1006662))+166869),30914645532571-(903145+-545497))]]<r[v[t(aT(-96899+130470),-983374+(27902748716279-329437))]]end)end end local function Z(a)if type(a)~=v[t(aT(((326621-(-232401))+-1541758)-(-1271145-(-254853))),4886997545904-842975)]then return false end if k[a]then return true end if M(function()return core[v[t(aT(288653+-255061),20245415643922-529827)]][v[t(aT(-575581-(-629401+(614399+-594155))),33085049374282-1035243)]](a)end)==true then p(a)return true end if M(function()return core[v[t(aT(1236844998%12245656),-124574+9686712683437)]][v[t(aT(-115267-(-148922)),18088686878804-(-1419580-(-739279)))]](a)end)==true then p(a)return true end if M(function()return core[v[t(aT(274944+-241381),-176351+5626595732294)]][v[t(aT((628980538%8165907-(213408-(-314644+77477312)%5486344))+-312507),21142588703448-1037125)]](a)end)==true then p(a)return true end return false end local function d(a)if type(a)~=v[t(aT(-1035159+1068856),-736995+15875457523186)]or not b then return false end if rawget(a,v[t(aT(-530848-(302956+-867515)),-331185+(16570126576664-705756))])~=nil then local r=rawget(a,v[t(aT(-495111-(404595+-933310)),(-48954+11274930010112)-860417)])~=nil c[a]=r or nil return r end if c[a]==true then return true end if M(function()return a:is_learned()end)==true then c[a]=true return true end local r=a[v[t(aT(1136244558%13689288),-398279+(363188+12503310318180))]]if type(r)==v[t(aT(1058186908%4301436),11161714585022-413308)]then for o=510980653%8110804,#r,356336-356335 do if Z(r[o])then c[a]=true return true end end end local o=M(function()return a:id()end)if Z(o)then c[a]=true return true end return false end local function w()for a,r in pairs(N)do if not H[a]then local o=E(r)if o then H[a]=o end end end local r=false for o,R in pairs(N)do local T=H[o]local Y={}local x={}local function J(a)if type(a)~=v[t(aT(-696723-(-730296)),-165850+28021981084769)]or a<=(3661+(-439154+589965733))%2456376 or x[a]then return end if not Z(a)then return end local r=L[a]or E(a)local o=false if T and r==T then o=true else local r=M(function()return core[v[t(aT(-716104+749703),253892+9509428449911)]][v[t(aT((442027+((-276576+-471987)-(-925100)))-584979),26607277985574-(-599302))]](a)end)local T=M(function()return core[v[t(aT(-329533-(-363220)),576382+(303115+17687582781614))]][v[t(aT(-656270+690024),979709+1706953280538)]](R)end)if type(r)==v[t(aT(944444319%4745782),22835471971977-(-533551))]and(type(T)==v[t(aT(((397901+1559604069)%15135744+-381535)-(732309-127192)),300545+547437636909)]and(r>957690915%10080957 and r==T))then o=true elseif a==R then o=true end end if o then x[a]=true Y[#Y+(241235-241234)]=a end end for a=897906+-897905,#W,879829+-879828 do J(W[a])end J(R)table[v[t(aT(2166509228%(10729380-313632)),2447213582%(357457+14295144)+26665254266294)]](Y,G[v[t(aT(-788873-(-822483)),28972065692522-317578)]])z[o]=Y local b=Y[#Y]if type(b)==v[t(aT(937478+-903747),24795724324985-(1927737-916116))]and u[o]~=b then u[o]=b local R=a[v[t(aT((-187330+324582)+-103691),126311+26360684102965)]](b)if R then U[o]=R end r=true end end if r then f=f+(-528279-(-528280))end end local g=((1724329-706959)-278755)+-738615 local function Q()m(M(function()return core[v[t(aT(445224347%(1968460-(-561033))),394299+9105596985388)]][v[t(aT((999539+-423110)+-542712),-982096+27133262151857)]]()end))y()b=true g=g+1341093541%7328380 J=a[v[t(aT(-243504+277101),(762476+-1223313)+25253741485931)]]()w()c={}for a=1935067759%7618377,#I,990608+-990607 do V(I[a])end for a=(1225103019-(-180310))%9572526,#O,42817782%(1162654693%(3199358750%20147125))do d(O[a])end end function r.define(a)if type(a)~=v[t(aT(-976173-(-1009775)),34576175370971-(-30188))]then return end for a,r in pairs(a)do if type(a)==v[t(aT(319848397%1962054),13114549211629-(((-916444-(-471550))+((-873089+((-106765-18367166%(-526262+(162233952-(-774839))%11800180))-(-171366)))-(-943952)))-((147956+-749279)+(838020-596530))))]and(type(r)==v[t(aT((-528531-104219)+(420865-(-245445))),24717337213713-(-553342))]and r>500868-500868)then N[a]=r end end end V=function(r)local o=rawget(r,v[t(aT(892422+-858753),-871329+25166707571474)])if type(o)~=v[t(aT(967322-933586),23835495298821-803261)]then return end local R=nil for a=789710412%16116539,#o,903299-903298 do if Z(o[a])then R=o[a]break end end rawset(r,v[t(aT((585590176-(-501263))%15839398),2318838493455-575629)],R)if not R or rawget(r,v[t(aT(3059003589%12640372),772317+19968306402627)])==R then return end local T=M(function()return a[v[t(aT(987894-(1877098-1036821535%(5489209-(-129827+-621317)))),((-2140762-(-848482))-(-259102))+2727986055227)]](R)end)if type(T)~=v[t(aT(433736+-400013),18668196902066-(-780064))]then return end if rawget(r,v[t(aT(-22528-(210318+-266552)),-511850+(25657608258210-(-641351)))])and type(T[v[t(aT(-622697+656353),27280874377749-539624)]])==v[t(aT((-43302-(783726-1020462))-159844),(-598658+419728)+23010223547511)]then pcall(T[v[t(aT(1441059919%16011404),-773492+32308050363111)]],T,o)end if rawget(r,v[t(aT(-86585-(-948766+828487)),13272368366683-701956)])and type(T[v[t(aT(-140776+174385),5968193807478-(-950189))]])==v[t(aT((334576+773990516)%7169365),32731538833100-(-64331))]then pcall(T[v[t(aT((832618+(152826+479103459))%10910346),(630175-(-259152+1832034790)%15786760)+30430911386645)]],T,o)end rawset(r,v[t(aT(125551-91861),(505939+19255591554673)-(-937082))],T)rawset(r,v[t(aT((-1450104-(55683+((1064289155-(171838-683840))%(-190179+4697666)+-2116350)))-((224783-(-10665))-692819)),-193747+26939995155195)],R)rawset(r,v[t(aT((180316474367%1803226994)%11744891),30132870430915-(-758299))],{})end local n={[v[t(aT(-668091+701710),13233970717715-(-186757))]]=function(a,r)local o=rawget(a,v[t(aT(-210955-(-244648)),34928192388997-(-651314))])local R=o[r]if type(R)~=v[t(aT(-151936+185668),(443376+-1273875)+19041597533145)]then return R end local T=rawget(a,v[t(aT(50190+-16601),302803+28405153037325)])local Y=T[r]if not Y then Y=function(o,...)local R=rawget(a,v[t(aT((2197584425%9151012-(407320+411185))+-489426),4992214364670-(-855883+(892190-(-83475))))])local T=R[r]if o==a then return T(R,...)end return T(o,...)end T[r]=Y end return Y end}function r.watch(a,r,o,R)if type(a)~=v[t(aT(116507+-82770),31302293316226-532605)]then return a end if type(r)~=v[t(aT(-747276+780903),-945481+27909909344910)]then if not A[a]then A[a]=true O[#O+(-664569+664570)]=a end return a end local T=setmetatable({[v[t(aT(-927576+961143),119486+8043348490077)]]=a;[v[t(aT(147086+-113435),-134381+(1099900777118-111080))]]=r,[v[t(aT((166800840468%3791290532)%16133820),833400759888-(-740424))]]=o==true,[v[t(aT(-1020162+1053908),(-228650+65922904385741)%6592290638563)]]=R==true,[v[t(aT(-956832+990532),83039335%((((1357081-966905)+13703484140)%(22050941449%90373379))%10179267+2173195)+2115369883600)]]={};[v[t(aT(687683-654035),10161845983555-1043298)]]=nil;[v[t(aT(242514372%(921573+11840572)),(-880953+34068552023637)-((-332317-210818)-(-327365)))]]=nil;[v[t(aT(777211+-743552),-477220+((939923+(-927344-405951))+28649653712819))]]=r},n)I[#I+((532808777961%3372304494)%15051191-1029606761%(5634431-1040458))]=T O[#O+4066200421%16529270]=T if b then V(T)end return T end function r.bound_id(a)return type(a)==v[t(aT(438747376%2580669),280670+19850486298992)]and rawget(a,v[t(aT(412676+-378987),-709693+(-509793+31994789675804))])or nil end function r.ready()return b end function r.wait_left()if b then return 320362+-320362 end local r=o-((a[v[t(aT(22809775%5694006),((919428+24653177999448)-(-76481))-(606301+-757817))]]()-x))if r<(-858013+368061)+489952 then return 259353-259353 end return r end function r.tick()local r=a[v[t(aT(-110208-(-143819)),6.9290140381918e+14%32995305377414)]]()if not b then if(r-x)<o then return false end Q();(require(v[t(aT(-758093+791773),86543947731558%8654395011448)]))[v[t(aT((1031783-206107)-792092),22083038844767-798984)]](string[v[t(aT(488958-455313),-337973+34004841490315)]](v[t(aT(805334847%6882916),106468+31795312496449)],e,#O))return true end local k=nil local c,A=pcall(a[v[t(aT(523103-489439),21200453372223-(-201971))]])if c and A then local a,r=pcall(A[v[t(aT(-614292+648048),-112472+21476105174746)]],A)if a and type(r)==v[t(aT(112519-78804),613319+14890894978634)]then k=r end end if k and(Y and k~=Y)then T=true end if k then Y=k end if not T and(r-J)<R then return true end T=false Q()return true end function r.request_rescan()T=true end function r.spell_known(a)if not b then return false end if type(a)==v[t(aT(1461047994%(8007992-437969)),27208421349591-429527)]then return type(u[a])==v[t(aT(-109135-(-142873)),541525+4372797629546)]end if type(a)~=v[t(aT(1333330999%(11537302-784904)),1040918+23428563640401)]then return false end if a[v[t(aT(-231249+264988),762266+3405969598081)]]~=nil or a[v[t(aT(-101580-(-135302)),27911123124966-(-519093))]]~=nil then return d(a)end for r=-1046196+1046197,#a,-506794+((-40124-(-875973))-329054)do if d(a[r])then return true end end return false end function r.has(a)return type(u[a])==v[t(aT(-783732-(-817389)),8223722240917-(-662664))]end function r.best_id(a)return u[a]end function r.spell(a)return U[a]end function r.ranks(a)return z[a]end function r.generation()return f end function r.scan_count()return g end function r.all_families()return S end function r.family_count()return#S end function r.family(a)if type(a)~=v[t(aT(180542-146876),-76758+1056301380187)]then return nil end return K[a]end function r.counts()return e,#S end function r.unnamed_count()return#h end function r.name_of_id(a)if type(a)~=v[t(aT(932579-898834),575721+9842384091662)]or a<=(251694-(-615579))+-867273 then return nil end for r=650010+(432204+-1082213),#S,(-717618+242599606)%6537351 do local o=S[r]if o[v[t(aT(-928347+961927),((((486819-975994)+(-1259075-(-534910)))-(-278773))+1198339)+13371682142438)]]==a then return o[v[t(aT(-298660+(1136202-803812)),26797470730150-618495)]]end local R=o[v[t(aT(404923437%(2082538110%(-994756+23311259))),2300676632%11614289+23660815904831)]]if type(R)==v[t(aT(172496543%3193757),14219186074943-929252)]then for r=-622281-(-622282),#R,629400229%11875476 do if R[r]==a then return o[v[t(aT((((932583-(-85543))+-1790112)+357357408)%6147443),-822550+11545834077216%1443229496758)]]end end end end return nil end function r.category(a)return X[a]or{}end function r.categories()local a,r=pcall(require,v[t(aT(942483744%8891038),17181667358497-(996450+-1797727))])local o=(a and(type(r)==v[t(aT((-228731+372391973511%2622555289)%11816359),958528+29994872904036)]and r[v[t(aT(809182-775497),223744+7619313218924)]]))or{v[t(aT(1838008739%9881586),(-531854+-403820)+19172764553410)]}local R={}for T=(-255384+438704)-183319,#o,1022312-1022311 do local Y=o[T]local x=X[Y]if x and#x>(468618+1473501322)%10380070 then R[#R+(931923-931922)]={[v[t(aT(846404928%6717232),15893152043327-(849384+-1390281))]]=Y;[v[t(aT(-275385+308939),-693197+28626852663544)]]=(a and(r[v[t(aT(2627761894%(11770780-((-88990+-104111)-(-969202)))),780745+14442298533505)]]and r[v[t(aT(-219685+253361),10018555689115-721158)]](Y)))or Y;[v[t(aT(593546-559977),-900421+30214346463931)]]=x}end end local T=X[v[t(aT(((847986+252872902439)%1264374791)%5564464),7873597640770-208025)]]local Y={}for a=(-211470+719208)-507737,#o,-492188-(-492189)do Y[o[a]]=true end if T and(#T>-630660-(-630660)and not Y[v[t(aT(-701294-(-734890)),1971778632493-843524)]])then R[#R+(941156+-941155)]={[v[t(aT(((1843416-((253436+-432721)+939030))-431677)-618359),5.8175634392677e+14%(13221735267127-(-171130)))]]=v[t(aT(-967380+1001013),15950278986122-834133)],[v[t(aT(-978907+1012641),-807018+26823010843288)]]=v[t(aT(353250-319540),19603524391273-(-801694))],[v[t(aT((-633312-(-61906))+604963),16171625799810-577609)]]=T}end return R end r[v[t(aT(421799-(395592-7357)),3257912705%(14376018-(-365392))+(-150453+29787348545128))]]=G[v[t(aT(951107-917429),7663264271660-(-18477))]]return r end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Spellbook — delayed scan, then auto-rank by name to the highest known ID
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- Wait 5 seconds so the client and IZI finish loading, then scan.
+-- Re-scan on a level-up or a trainer visit (60 s safety net). DEFS are rank-1 IDs; highest matching ID wins.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local spellbook = {}
+
+local WAIT_SEC = 5.0
+-- A full scan is a native call per spell in the book - several hundred at
+-- level 60 - and it used to run every 2 seconds for the whole session. The
+-- book only changes at a trainer or on a level-up, so a rescan now waits for
+-- one of those (spellbook.request_rescan, or the player's level changing),
+-- with RESCAN_GAP as the safety net.
+local SCAN_GAP = 60.0
+local rescan_wanted = false
+local last_level = nil
+local started_at = izi.now()
+local last_scan = 0
+local scanned = false
+local id_known = {}
+local spell_known = {}
+local watched = {}
+local watched_set = {}       -- audit 1.19.0: spell -> true, once per spell object
+-- Best-rank proxies and their binder (see BEST KNOWN RANK below). Declared
+-- here because run_scan, defined before that section, re-binds them.
+local proxies = {}
+local rebind
+local book_count = 0
+local book_ids = {}
+local book_names = {}
+
+-- Every spell the character has, grouped into rank families.
+--
+-- The scanner already read the whole book to answer the defined keys; it just
+-- threw the rest away. Grouping it costs one pass and gives the GUI the thing
+-- it actually wants: one row per spell, at the best rank, rather than eleven
+-- rows of Frostbolt.
+local families = {}        -- array of { id, name, ranks = { id, ... }, category }
+local unnamed = {}         -- ids the client will not name and cannot group
+local by_category = {}     -- category -> array of families
+local families_by_name = {}
+local defs = {}
+local resolved_name = {}
+local best_id = {}
+local all_ranks = {}
+local spells = {}
+local generation = 0
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function spell_name(id)
+    if type(id) ~= "number" or id <= 0 then
+        return nil
+    end
+    local name = safe(function()
+        return core.spell_book.get_spell_name(id)
+    end)
+    if type(name) == "string" and name ~= "" then
+        return name
+    end
+    return nil
+end
+
+local function mark_id(id)
+    if type(id) == "number" and id > 0 then
+        if not id_known[id] then
+            id_known[id] = true
+            book_count = book_count + 1
+        end
+    end
+end
+
+-- ============================================================================
+-- COLLECT EVERY SPELL ID
+-- ============================================================================
+-- Recursive, and it takes numeric KEYS and numeric VALUES at every depth.
+--
+-- The previous version probed twelve entries, decided globally whether ids
+-- lived in the keys or the values, and then only looked one level down. On the
+-- three shapes core.spell_book.get_spells() can actually return that is not
+-- enough - measured against a stub, a mixed table lost half the book and a
+-- table nested by spell tab lost all of it. Whether the client groups by tab,
+-- returns a flat list, or returns a set, this finds the same ids.
+--
+-- `visited` guards against a cyclic table, which a recursive walk would
+-- otherwise follow for ever.
+local function collect_ids(value, out, visited)
+    if value == nil then
+        return
+    end
+
+    local t = type(value)
+    if t == "number" then
+        if value > 0 and value == math.floor(value) then
+            out[value] = true
+        end
+        return
+    end
+    if t ~= "table" then
+        return
+    end
+
+    visited = visited or {}
+    if visited[value] then
+        return
+    end
+    visited[value] = true
+
+    for k, v in pairs(value) do
+        if type(k) == "number" and k > 0 and k == math.floor(k) then
+            out[k] = true
+        end
+        collect_ids(v, out, visited)
+    end
+end
+
+--- Does THIS character own the spell?
+---
+--- The recursive walk cannot tell a spell id from an array index - a flat list
+--- of four spells has keys 1..4, and taking those produced four phantom
+--- entries. Every candidate therefore has to be put to the client.
+---
+--- Ownership is the only question worth asking. core.spell_book.get_spell_name
+--- answers for any id in the game's spell data, so a name proves the id exists,
+--- not that this character learned it: index 78 named itself "Heroic Strike"
+--- and 2457 "Battle Stance", so a Hunter's Spells tab offered Warrior
+--- abilities, and smart.lua treated them as known because the family was in the
+--- book. has_spell / is_spell_learned / is_spell_known are per-character, which
+--- is what id_in_book below already relies on.
+-- duplicate (audit D1): spell known -> spellbook.id_in_book is the copy to keep
+local function owns_spell(id)
+    if type(id) ~= "number" or id <= 0 then
+        return false
+    end
+    if safe(function() return core.spell_book.has_spell(id) end) == true then
+        return true
+    end
+    if safe(function() return core.spell_book.is_spell_learned(id) end) == true then
+        return true
+    end
+    return safe(function() return core.spell_book.is_spell_known(id) end) == true
+end
+
+local name_fallback_warned = false
+
+-- IDS ASKED FOR DIRECTLY (2.194.0). get_spells() is the client's spell book
+-- walk, and it can leave spells out - on WoW Forever a Mage's racial
+-- (Eureka!, 1259817) never reached the Spells tab. Every racial id in
+-- data/racials, plus anything handed to spellbook.probe_ids, is put to the
+-- ownership calls on each scan whether or not the walk listed it.
+local probe_set = {}
+
+--- Ask the next scans about these ids directly (owned ones join the book).
+function spellbook.probe_ids(ids)
+    if type(ids) ~= "table" then return end
+    for i = 1, #ids do
+        local id = ids[i]
+        if type(id) == "number" and id > 0 and id == math.floor(id) and not probe_set[id] then
+            probe_set[id] = true
+            rescan_wanted = true
+        end
+    end
+end
+
+-- General-tab spells the walk may leave out, asked about directly (2.197.0):
+-- 5019 Shoot (wand); 2764 Throw (2.224.0, the rogue's pull); 2098 Eviscerate
+-- (2.229.0, rogue - hard-coded).
+local ALWAYS_PROBE = { 5019, 2764, 2098 }
+
+-- WoW FOREVER TRAINER IDS (2.207.0; 0.1.79 / Party 0.2.59, user 2026-12-11 "use Polestar Addon's and LibForeverData
+-- addon for all data sources"): every spell this class and race trains in the installed Polestar addon
+-- (Polestar/QoL/ClassSpells.lua through psdata.lua) is asked about too. The RestedXP list (data/forever_spells.lua) is gone.
+
+-- 2026-12-06 (Forever mage plan) - one table, so this file gains a single top-level local (the release wrapper turns
+-- top-level locals into upvalues, 60 at most).
+-- FOREVER RANK ORDER: a family's top rank was its largest id. Forever's Ice Lance ranks are not in id order - rank 1 is
+-- the talent 1312002, ranks 2-6 are 400640 and 1240044-1240047 (Forever 1.60.1, docs/AUTO_DUNGEON_MAGE_ENGINE_SOURCES.md
+-- row 7) - so rank 1 beat every trained rank and was cast for ever.
+-- EXTRA: Ice Lance ranks 1-6 and Frostfire Bolt ranks 1-3 (row 10) are asked about too, so the spellbook finds them even
+-- when the Polestar addon is not installed.
+-- Shaman: the quest-taught starter totems Polestar's trainer list leaves out (Stoneskin 8071, Searing 3599, Healing Stream
+-- 5394 - the ids the removed TBC spell table held for the Forever shaman probe).
+local FV = { ORDER = {}, EXTRA = { [8] = { 1312002, 400640, 1240044, 1240045, 1240046, 1240047, 401502, 1237312, 1237313 },
+    [7] = { 8071, 3599, 5394 } } }
+for i, id in ipairs({ 1312002, 400640, 1240044, 1240045, 1240046, 1240047 }) do FV.ORDER[id] = i end
+--- Is id `a` a lower rank than id `b`? (FV.ORDER where both are listed, else the id order)
+function FV.rank_less(a, b)
+    local ra, rb = FV.ORDER[a], FV.ORDER[b]
+    if ra and rb then return ra < rb end
+    return a < b
+end
+
+local function forever_ids()
+    local ok_g, gamever = pcall(require, "gamever")
+    if not ok_g or type(gamever) ~= "table" or not gamever.is_forever() then return nil end
+    local me = safe(function() return izi.me() end)
+    if not me then return nil end
+    local out = {}
+    local class = safe(function() return me:get_class() end)
+    local ok_p, ps = pcall(require, "psdata")
+    if ok_p and type(ps) == "table" and type(ps.class_spell_ids) == "function" and class then
+        local ids = safe(function() return ps.class_spell_ids(class, safe(function() return me:get_race_id() end)) end)
+        if type(ids) == "table" and #ids > 0 then out[#out + 1] = ids end
+    end
+    local extra = FV.EXTRA[class or -1]
+    if extra then out[#out + 1] = extra end
+    return out
+end
+
+local function probe_candidates(set)
+    local only = {}
+    local fids = forever_ids()
+    if fids then
+        for k = 1, #fids do
+            local list = fids[k]
+            for i = 1, #list do
+                local id = list[i]
+                if type(id) == "number" and not set[id] then set[id], only[id] = true, true end
+            end
+        end
+    end
+    for i = 1, #ALWAYS_PROBE do
+        local id = ALWAYS_PROBE[i]
+        if not set[id] then set[id], only[id] = true, true end
+    end
+    local ok_r, rdata = pcall(require, "data/racials")
+    if ok_r and type(rdata) == "table" and type(rdata.list) == "table" then
+        for i = 1, #rdata.list do
+            local ids = rdata.list[i].ids
+            if type(ids) == "table" then
+                for k = 1, #ids do
+                    local id = ids[k]
+                    if type(id) == "number" and id > 0 and not set[id] then
+                        set[id], only[id] = true, true
+                    end
+                end
+            end
+        end
+    end
+    for id in pairs(probe_set) do
+        if not set[id] then set[id], only[id] = true, true end
+    end
+    return only
+end
+
+--- Every id in the book this character owns, sorted.
+local function extract_ids(raw)
+    local set = {}
+    collect_ids(raw, set, nil)
+    local probe_only = probe_candidates(set)
+
+    local ids = {}
+    for id in pairs(set) do
+        if owns_spell(id) then
+            ids[#ids + 1] = id
+        end
+    end
+
+    -- A client that answers none of the three ownership calls would leave the
+    -- book empty and the rotation with nothing to cast, so fall back to "the
+    -- game can name it" - what every build before this one did - and say so
+    -- once, because that is when a wrong-class spell can still appear.
+    if #ids == 0 then
+        for id in pairs(set) do
+            -- Not the probed ids: the game names every race's racials.
+            if not probe_only[id] and spell_name(id) then
+                ids[#ids + 1] = id
+            end
+        end
+        if #ids > 0 and not name_fallback_warned then
+            name_fallback_warned = true
+            require("actlog").console_warn(
+                "[Master Farmer - Polestar Questing] Spellbook: this client confirms no spell ownership "
+                .. "(has_spell / is_spell_learned / is_spell_known all answer false), so the book "
+                .. "falls back to every id the game can name and the Spells tab may list abilities "
+                .. "your class cannot use.")
+        end
+    end
+
+    table.sort(ids)
+    return ids
+end
+
+local function ingest_book(raw)
+    book_ids = extract_ids(raw)
+    book_names = {}
+    book_count = 0
+    id_known = {}
+    for i = 1, #book_ids do
+        local id = book_ids[i]
+        mark_id(id)
+        local name = spell_name(id)
+        if name then
+            book_names[id] = name
+        end
+    end
+end
+
+-- ============================================================================
+-- Group The Whole Book Into Rank Families
+-- ============================================================================
+-- Ranks are grouped by base spell id, which is what the client itself uses to
+-- say "these are the same spell" - Frostbolt rank 1 and rank 11 share one base
+-- id. Name is the fallback for a build where get_base_spell_id is unhelpful,
+-- and is also what keeps the grouping right for spells the API returns a base
+-- id of 0 for.
+--
+-- The highest id in a family is taken as the best rank. That is the same
+-- assumption rank_families already makes for defined keys, and it holds
+-- because Blizzard issues ascending ids per rank within a spell.
+--- Which category a family belongs to, via the registered rules.
+--- Nothing is guessed from the fact that a spell exists: a family with no
+--- matching rule lands in "other" and is still shown.
+local function classify(fam)
+    local ok, rules = pcall(require, "data/spell_categories")
+    if not ok or type(rules) ~= "table" or type(rules.category_of) ~= "function" then
+        return "other"
+    end
+    local cat = safe(function()
+        return rules.category_of(fam.id, fam.name)
+    end)
+    if type(cat) == "string" and cat ~= "" then
+        return cat
+    end
+    return "other"
+end
+
+local function group_families()
+    families = {}
+    families_by_name = {}
+    by_category = {}
+
+    local by_key = {}
+    local order = {}
+
+    unnamed = {}
+
+    for i = 1, #book_ids do
+        local id = book_ids[i]
+        local base = safe(function()
+            return core.spell_book.get_base_spell_id(id)
+        end)
+        local has_base = (type(base) == "number" and base > 0)
+
+        -- The name, tried through the base spell too. A rank whose own id will
+        -- not resolve usually shares a base id with one that will, and taking
+        -- the base's name is what lets that rank join its family instead of
+        -- standing alone.
+        local name = book_names[id] or spell_name(id)
+        if not name and has_base then
+            name = book_names[base] or spell_name(base)
+        end
+
+        if not name and not has_base then
+            -- Nothing to group it by and nothing to call it. Previously this
+            -- was labelled "Spell <id>", which is unique per rank - so every
+            -- rank of it became its own family and the list showed eleven
+            -- Frostbolts instead of one. Count it and move on; the tab
+            -- reports the total rather than a screen of numbered rows.
+            unnamed[#unnamed + 1] = id
+        else
+            name = name or ("Spell " .. tostring(base))
+
+            -- Key on the base id when the client gives a usable one, on the
+            -- name otherwise. Two spells sharing a name but not a base id are
+            -- the same family; two sharing neither are not.
+            local key
+            if has_base then
+                key = "b" .. tostring(base)
+            else
+                key = "n" .. name
+            end
+
+            local fam = by_key[key]
+            if not fam then
+                fam = { id = id, name = name, ranks = {} }
+                by_key[key] = fam
+                order[#order + 1] = fam
+            end
+            fam.ranks[#fam.ranks + 1] = id
+            if FV.rank_less(fam.id, id) then
+                fam.id = id
+                fam.name = name
+            end
+        end
+    end
+
+    for i = 1, #order do
+        local fam = order[i]
+        table.sort(fam.ranks, FV.rank_less)
+        fam.category = classify(fam)
+        families[#families + 1] = fam
+        -- 2026-12-06: two families with one name (a Forever talent rank on its own base id, Ice Lance 1312002) - the name
+        -- keeps the one with the higher rank (FV.rank_less), not simply the last one listed
+        local same = families_by_name[fam.name]
+        if not same or FV.rank_less(same.id, fam.id) then families_by_name[fam.name] = fam end
+        local bucket = by_category[fam.category]
+        if not bucket then
+            bucket = {}
+            by_category[fam.category] = bucket
+        end
+        bucket[#bucket + 1] = fam
+    end
+
+    table.sort(families, function(a, b)
+        return a.name < b.name
+    end)
+    for _, list in pairs(by_category) do
+        table.sort(list, function(a, b)
+            return a.name < b.name
+        end)
+    end
+end
+
+local function id_in_book(id)
+    if type(id) ~= "number" then
+        return false
+    end
+    if id_known[id] then
+        return true
+    end
+    if safe(function() return core.spell_book.has_spell(id) end) == true then
+        mark_id(id)
+        return true
+    end
+    if safe(function() return core.spell_book.is_spell_learned(id) end) == true then
+        mark_id(id)
+        return true
+    end
+    if safe(function() return core.spell_book.is_spell_known(id) end) == true then
+        mark_id(id)
+        return true
+    end
+    return false
+end
+
+local function evaluate_spell(spell)
+    if type(spell) ~= "table" or not scanned then
+        return false
+    end
+    -- A best-rank proxy is learned exactly when a rank of it is in the book.
+    if rawget(spell, "_ids") ~= nil then
+        local known = rawget(spell, "_best") ~= nil
+        spell_known[spell] = known or nil
+        return known
+    end
+    if spell_known[spell] == true then
+        return true
+    end
+    if safe(function() return spell:is_learned() end) == true then
+        spell_known[spell] = true
+        return true
+    end
+    local ids = spell.ids
+    if type(ids) == "table" then
+        for i = 1, #ids do
+            if id_in_book(ids[i]) then
+                spell_known[spell] = true
+                return true
+            end
+        end
+    end
+    local active = safe(function() return spell:id() end)
+    if id_in_book(active) then
+        spell_known[spell] = true
+        return true
+    end
+    return false
+end
+
+local function rank_families()
+    for key, seed in pairs(defs) do
+        if not resolved_name[key] then
+            local n = spell_name(seed)
+            if n then
+                resolved_name[key] = n
+            end
+        end
+    end
+    local changed = false
+    for key, seed in pairs(defs) do
+        local want = resolved_name[key]
+        local ranks = {}
+        local seen = {}
+        local function consider(id)
+            if type(id) ~= "number" or id <= 0 or seen[id] then
+                return
+            end
+            if not id_in_book(id) then
+                return
+            end
+            local name = book_names[id] or spell_name(id)
+            local match = false
+            if want and name == want then
+                match = true
+            else
+                local base = safe(function()
+                    return core.spell_book.get_base_spell_id(id)
+                end)
+                local seed_base = safe(function()
+                    return core.spell_book.get_base_spell_id(seed)
+                end)
+                if type(base) == "number" and type(seed_base) == "number" and base > 0 and base == seed_base then
+                    match = true
+                elseif id == seed then
+                    match = true
+                end
+            end
+            if match then
+                seen[id] = true
+                ranks[#ranks + 1] = id
+            end
+        end
+        for i = 1, #book_ids do
+            consider(book_ids[i])
+        end
+        consider(seed)
+        table.sort(ranks, FV.rank_less)
+        all_ranks[key] = ranks
+        local top = ranks[#ranks]
+        if type(top) == "number" and best_id[key] ~= top then
+            best_id[key] = top
+            local spell = izi.spell(top)
+            if spell then
+                spells[key] = spell
+            end
+            changed = true
+        end
+    end
+    if changed then
+        generation = generation + 1
+    end
+end
+
+local scan_count = 0
+
+local function run_scan()
+    ingest_book(safe(function()
+        return core.spell_book.get_spells()
+    end))
+    group_families()
+    scanned = true
+    scan_count = scan_count + 1
+    last_scan = izi.now()
+    rank_families()
+    spell_known = {}                  -- re-judged against the new ranks
+    for i = 1, #proxies do
+        rebind(proxies[i])
+    end
+    for i = 1, #watched do
+        evaluate_spell(watched[i])
+    end
+end
+
+function spellbook.define(map)
+    if type(map) ~= "table" then
+        return
+    end
+    for key, id in pairs(map) do
+        if type(key) == "string" and type(id) == "number" and id > 0 then
+            defs[key] = id
+        end
+    end
+end
+
+-- ----------------------------------------------------------------------------
+-- BEST KNOWN RANK (2.52.0)
+-- ----------------------------------------------------------------------------
+-- Every rotation builds a spell from a rank list, highest first, and the
+-- "is it learned" test answered yes when ANY rank was in the book - but the
+-- cast went out as the spell object's own id, which was not necessarily a
+-- rank the character had. At low level the rotation kept casting a rank it
+-- had not learned: "spell not learned", over and over.
+--
+-- watch() now returns a thin proxy. Rotation code calls it exactly as before
+-- (spell:cast_safe(...), spell:cooldown_up(), ...); the proxy forwards to an
+-- izi spell bound to ONE id. After every scan - start-up, a level-up, a
+-- trainer purchase - each proxy is re-bound to the highest rank of its list
+-- that is actually in the spellbook, with its buff / debuff tracking re-applied
+-- over the whole list, so an aura from any rank still counts. A spell with no
+-- known rank stays unbound and reads as not learned, so it is never cast.
+rebind = function(proxy)
+    local ids = rawget(proxy, "_ids")
+    if type(ids) ~= "table" then
+        return
+    end
+    local best = nil
+    for i = 1, #ids do               -- highest rank first
+        if id_in_book(ids[i]) then
+            best = ids[i]
+            break
+        end
+    end
+    rawset(proxy, "_best", best)
+    if not best or rawget(proxy, "_bound") == best then
+        return
+    end
+    local sp = safe(function() return izi.spell(best) end)
+    if type(sp) ~= "table" then
+        return
+    end
+    if rawget(proxy, "_buff") and type(sp.track_buff) == "function" then
+        pcall(sp.track_buff, sp, ids)
+    end
+    if rawget(proxy, "_debuff") and type(sp.track_debuff) == "function" then
+        pcall(sp.track_debuff, sp, ids)
+    end
+    rawset(proxy, "_cur", sp)
+    rawset(proxy, "_bound", best)
+    rawset(proxy, "_fn", {})
+end
+
+local proxy_mt = {
+    __index = function(t, k)
+        local cur = rawget(t, "_cur")
+        local v = cur[k]
+        if type(v) ~= "function" then
+            return v
+        end
+        -- A method: call it on whatever the proxy is bound to NOW.
+        local cache = rawget(t, "_fn")
+        local f = cache[k]
+        if not f then
+            f = function(self, ...)
+                local target = rawget(t, "_cur")
+                local m = target[k]
+                if self == t then
+                    return m(target, ...)
+                end
+                return m(self, ...)
+            end
+            cache[k] = f
+        end
+        return f
+    end,
+}
+
+--- Register a spell for the scan. `ids` is its rank list (highest first);
+--- `track_buff` / `track_debuff` say whether the rotation tracks an aura
+--- from it. Returns the proxy the rotation keeps.
+function spellbook.watch(spell, ids, track_buff, track_debuff)
+    if type(spell) ~= "table" then
+        return spell
+    end
+    if type(ids) ~= "table" then
+        -- audit 1.19.0: racials.lua re-watches its spells on every Spells-tab
+        -- rebuild (each scan); the list grew for the whole session
+        if not watched_set[spell] then
+            watched_set[spell] = true
+            watched[#watched + 1] = spell
+        end
+        return spell
+    end
+    local proxy = setmetatable({
+        _cur = spell, _ids = ids, _buff = track_buff == true, _debuff = track_debuff == true,
+        _fn = {}, _bound = nil, _best = nil,
+        ids = ids,
+    }, proxy_mt)
+    proxies[#proxies + 1] = proxy
+    watched[#watched + 1] = proxy
+    if scanned then
+        rebind(proxy)
+    end
+    return proxy
+end
+
+--- The rank id a watched spell is cast as, or nil when no rank is known.
+function spellbook.bound_id(proxy)
+    return type(proxy) == "table" and rawget(proxy, "_best") or nil
+end
+
+function spellbook.ready()
+    return scanned
+end
+
+function spellbook.wait_left()
+    if scanned then
+        return 0
+    end
+    local left = WAIT_SEC - (izi.now() - started_at)
+    if left < 0 then
+        return 0
+    end
+    return left
+end
+
+function spellbook.tick()
+    local now = izi.now()
+    if not scanned then
+        if (now - started_at) < WAIT_SEC then
+            return false
+        end
+        run_scan()
+        require("actlog").console(string.format(
+            "[Master Farmer - Polestar Questing] Spellbook scanned (%d entries, %d rotation spells watched).",
+            book_count,
+            #watched
+        ))
+        return true
+    end
+    local level = nil
+    local okp, me = pcall(izi.me)
+    if okp and me then
+        local okl, l = pcall(me.get_level, me)
+        if okl and type(l) == "number" then
+            level = l
+        end
+    end
+    if level and last_level and level ~= last_level then
+        rescan_wanted = true
+    end
+    if level then
+        last_level = level
+    end
+    if not rescan_wanted and (now - last_scan) < SCAN_GAP then
+        return true
+    end
+    rescan_wanted = false
+    run_scan()
+    return true
+end
+
+--- Ask for a rescan on the next tick - after a spell was bought, say.
+function spellbook.request_rescan()
+    rescan_wanted = true
+end
+
+function spellbook.spell_known(spec)
+    if not scanned then
+        return false
+    end
+    if type(spec) == "string" then
+        return type(best_id[spec]) == "number"
+    end
+    if type(spec) ~= "table" then
+        return false
+    end
+    if spec.is_learned ~= nil or spec.ids ~= nil then
+        return evaluate_spell(spec)
+    end
+    for i = 1, #spec do
+        if evaluate_spell(spec[i]) then
+            return true
+        end
+    end
+    return false
+end
+
+function spellbook.has(key)
+    return type(best_id[key]) == "number"
+end
+
+function spellbook.best_id(key)
+    return best_id[key]
+end
+
+function spellbook.spell(key)
+    return spells[key]
+end
+
+function spellbook.ranks(key)
+    return all_ranks[key]
+end
+
+function spellbook.generation()
+    return generation
+end
+
+--- How many scans have run. Moves on EVERY scan, so a cache built from the
+--- families (the Spells tab / smart rotation, 2.64.0) knows to rebuild after a
+--- trainer visit or a level-up even when no defined key changed rank.
+function spellbook.scan_count()
+    return scan_count
+end
+
+-- ============================================================================
+-- The Whole Spellbook
+-- ============================================================================
+--- Every spell the character knows, one entry per rank family, sorted by name.
+---
+--- Each entry is { id = <best rank id>, name = <string>, ranks = { id, ... } }.
+--- The table is rebuilt on every scan, so callers should read it rather than
+--- hold it across frames; `generation` tells you when the resolved set moved.
+function spellbook.all_families()
+    return families
+end
+
+--- How many distinct spells the character has, as opposed to how many rank
+--- rows the client reported.
+function spellbook.family_count()
+    return #families
+end
+
+--- One family by exact spell name, or nil.
+function spellbook.family(name)
+    if type(name) ~= "string" then
+        return nil
+    end
+    return families_by_name[name]
+end
+
+--- Raw scan totals, for a status line: how many ids the client listed and how
+--- many distinct spells that collapsed to.
+function spellbook.counts()
+    return book_count, #families
+end
+
+--- How many ids the scan found that the client would neither name nor give a
+--- base spell for. They are real spells the character has, so they are counted
+--- rather than dropped, but they cannot be shown as named rows.
+function spellbook.unnamed_count()
+    return #unnamed
+end
+
+--- The family NAME that owns this spell id, or nil.
+---
+--- Any rank answers with the family's name, so a checkbox registered against
+--- rank 1 resolves to the same row the Spells tab draws at the top rank. That
+--- is what lets a tick in the tab override a class checkbox.
+function spellbook.name_of_id(id)
+    if type(id) ~= "number" or id <= 0 then
+        return nil
+    end
+    for i = 1, #families do
+        local fam = families[i]
+        if fam.id == id then
+            return fam.name
+        end
+        local ranks = fam.ranks
+        if type(ranks) == "table" then
+            for r = 1, #ranks do
+                if ranks[r] == id then
+                    return fam.name
+                end
+            end
+        end
+    end
+    return nil
+end
+
+--- Families of one category, sorted by name.
+function spellbook.category(cat)
+    return by_category[cat] or {}
+end
+
+--- Every category that actually has spells in it, in the registry's order.
+function spellbook.categories()
+    local ok, rules = pcall(require, "data/spell_categories")
+    local order = (ok and type(rules) == "table" and rules.order) or { "other" }
+    local out = {}
+    for i = 1, #order do
+        local cat = order[i]
+        local list = by_category[cat]
+        if list and #list > 0 then
+            out[#out + 1] = { key = cat, label = (ok and rules.label and rules.label(cat)) or cat, spells = list }
+        end
+    end
+    local leftovers = by_category["other"]
+    local named = {}
+    for i = 1, #order do
+        named[order[i]] = true
+    end
+    if leftovers and #leftovers > 0 and not named["other"] then
+        out[#out + 1] = { key = "other", label = "Other", spells = leftovers }
+    end
+    return out
+end
+
+spellbook._rank_less = FV.rank_less          -- tests
+
+return spellbook

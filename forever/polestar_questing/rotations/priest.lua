@@ -1,1 +1,163 @@
-return(function(...)local j={"_Njcg+8je",")FG(Xq","_d1diniz=";"_gibwiLt=","_n6kOaxHW8p==";")pu:?JW^N&;>_d-","_I7dwm7UZ";")TH2_B";"_xiuATb7J";"_qPwGNtrJ",")Rh.%q6l%gP/2ACbHl","):HR=SY`o5jT+)l";"_8/3Dg3rL","_uE7cjdz=","_z+/ERUmovo4knsOfqbF=";")ldcR4:Nstf","_78U7xuhNdVu/PgFx","_tqT27pdEwIPh";"_/KAj",")0A91>40#RLTUZT7HKF";")toJQ8EB","_oNBBkKyFFEMhvTJE","_lxhNemk2";")Dn[[+`rb>b+b\'ns";"_nA4XSvewrnkH";")",")0I?U,0Z@dWNI=H",")U++L2&M3";"_9YPvbnIDJLBvB5huvv==",")6!&R*ul";")p5N*o/a?=A*9f";")1?>^t9r2t","_GwsslS==",")/t(b$=JR";")4VKEC/L5c",")6<cW_\"_HqV)/#";"_36g0eKgvsS==",")]8i(AN_-";"))6:hj::=1a",")0U,&F.<1W<rILig7U";"_exEBa5X=";")<c7Y>0Gg";"_Orb86v==","_lxI2a5eW"}local function w(Y)return j[Y-(-259903-(-306713))]end for Y,p in ipairs({{436690621%9704236;1740929955%9113028+(-517568-(-176005))};{-782836+782837,92501103%(419147+-53530)};{376918564%2630487-758920;-428571-(-428615)}})do while p[(748902-(-268899))-1017800]<p[1243528650%6986116]do j[p[212372-212371]],j[p[-942008-(-33655-908355)]],p[513346-513345],p[(-601645+504221)+(805431+152046237)%787393]=j[p[-259598+259600]],j[p[200897+-200896]],p[-124408-(-124409)]+(-798808+798809),p[858826-(-659618+1518442)]-(599947-599946)end end do local Y=string.sub local p=table.concat local I=j local q=table.insert local y=string.len local S=math.floor local O={[":"]=370639-370609;["7"]=508117+-508082,n=223576963%1803040;u=(22871913450%586832505)%2965172;W=(359762163598%(326823+2276738458))%9629423;k=(1203106-859990)+-343038;["9"]=-515257+515305;["`"]=554462269%9397665;[")"]=(473068+(612956289%4863873+-396426))-184864;["%"]=232642-232560,t=-1006218-(-1006239),s=404174-404104;["1"]=(930658869-(-913536))%4657862,q=(540868+-1225211)+684356;d=662983+-662960;F=417785+-417714,J=-858646-(-601895+-256766),Z=-177219+177280;["/"]=2506545562%15764437;["#"]=411381-411319,["4"]=-518858+518875,["5"]=1174999479%9873945,["^"]=-278920-(-278939),e=(495576+752494024)%11073376;p=384242-384226;[";"]=(685308-((-281251+-262445)+(204553-(-289158))))-735255,Y=684340-684303,h=245580-245571,M=-271188+271262;["]"]=-558060+558099;["3"]=-315317-(-315390);N=1003394+-1003349,r=-497751+1388091851%7708856,S=(-637162-139102)+776324,_=226877-226871;X=960399347%(1516853328%13326900);K=410908-410901,["\\"]=44562752%2785172,b=391954332%(3289151743%15125127);["$"]=1208489627%12856272;E=-416550+416600,G=631628-230442591%(814989+792081);O=-498982+(818528+-319488);A=-518046-(-518113),m=552837216%14941546,f=-461174+461196;["."]=779100-(-70177+2092719385%15728347),["!"]=397822+-397776;["8"]=(625004+-887061)-(-262129),g=-82020-(-82061);o=1083415743%8333967;["6"]=501626+-501616,["-"]=131213+-131164,["="]=1233575306%(1020053849%5174286+(15885676-157513)),a=289822614%(1715619886%7897735),C=717767833%14953496,V=828704+-828662;["@"]=1041657-1041591;H=-859936-(-953232+240287602%7278617);c=165810763%3188668;["*"]=196570865%3276180,[">"]=(1330815-412196)-(((186117-176992)+-171709)+1081128);I=-228390+228416;["2"]=-256361+(-976924+1233303),["("]=(173150555280%794338330)%7714234,R=431155849%(3040730-(-201043)),["["]=1802615953%16537761;Q=404324-404312;["0"]=440453-440372,[","]=-475888+475932,B=((-1368117-(-504041))+765761839)%4157053;U=273221123%1616256-73802;["?"]=1113141672%5510602;["<"]=68642213%2860091;T=(-1015252+1917703)-902420,["+"]=121629191%2587854;i=-841677-(-841685);l=-176411-(-176462),["&"]=2244905700%11395460;["\""]=(-749808+1026661)-276851;["\'"]=(446584-175366590%3066473)-(-109892-(807484-786254)),L=-544080-(202060+(791371+-1537595));P=22310488%769325;j=524307-524306,D=-958769-(-958821)}local T=type local D={y=(19825322614%198292046)%(1841124074%10761732),j=310405095%4311181,f=-458239-(-458295);e=972899-972874;X=81489-81481;g=-589141+589183;w=-239897-(-239951);["4"]=-972104-(-972123);P=2916486092%13020027,c=(1349136-((1821152956-222622)-(-948939))%11601202)+-858574,k=2328439101%16751360,O=-788934-(-788975),N=822098416%(395816530%19532305);["1"]=((-1828153-(-184136))-(-652856))-(-991176);b=(-971737+1261521)-((904247-472535)-141967);U=-694120+694142;["6"]=-233989-(-234042);u=-122760+122794;v=-747193-(-747209),m=-84353+84359,J=(797714+-951326)-(-110098-43525),I=612094873%(-209931+14444695);h=((905618+-1848800)+((9308916637760%51716250446)%400861391)%(352152+1225558))+-601481;z=1669694760%16696947,Q=-82044+82062,K=-940438-(-940448);n=723659219%7094698;["2"]=-37635-(-37680),B=-238607-(-1025910+787256);M=(-68640-574639)+643331,G=(-35064-(-372354+1335179))-(-997913);p=450468+(-348302-102166),q=-753232-(-753258),["+"]=317088+(-4593-312438),s=805818683%4090450,C=688850390%11480839;o=((-72209+-486519)+1105447)+-546718;H=-165392+(515352+3358474141)%16627842;S=400516+(-411201-(-10717)),x=(-239864-801109532%4351694)+637738;W=1308510163%((3908624059-(-10172))%24684414),F=(230601065%1036970+(146046+(760397+(-353299+-1012760))))+65911;R=280935+-280933;r=622019+-621971,l=336814-336786;D=2861032967%11490092;["0"]=584288308%2337153;V=1048817150%5462589,A=(-330371+-668543)-(-475199+-523766),d=-370924-(509094+(-230619+-649412)),i=-855319+855350,["/"]=902427782%7396949,T=-67856+(-460831-(-528722)),a=-39478+39505;Z=634485834%(360223+2459714);["5"]=-423492+(453760-30213);L=-99771-((1011304-10942)+(-375704+-724469));["8"]=-487867+((431539+521475)-465117),["9"]=459546559%3213612;["7"]=212237+-212223;t=-785423-((-510127+280619)-555951);["3"]=703380+-703373;Y=91333685%(-266552+3649280);E=1074926473%8143382}local d=string.char for Z=1352003745%7428592,#I,((-1112159-(2200079795%16295869+-470146))-(-618466))-(-161028)do local U=I[Z]if T(U)=="string"then local T=Y(U,(315618406306%1277822555)%9437465,-976952-(-976953))if T=="_"then U=Y(U,-501568-(-501570))local O=y(U)local T={}local v=3116030341%12666790 local K=11015+(-429080+418065)local g=272585+-272585 while v<=O do local p=Y(U,v,v)local I=D[p]if I then K=K+I*((-993904-(-993968))^((949175115%7654638-g)))g=g+(742469+-742468)if g==-39375-(-39379)then g=689729-689729 local Y=S(K/(436805+-371269))local p=S((K%(789370+-723834))/((-519188+1384627982%(7344067-(-564714)))-71863))local I=K%(434260-434004)q(T,d(Y,p,I))K=-999562+999562 end elseif p=="="then q(T,d(S(K/(-306167+371703))))if v>=O or Y(U,v+(-478503+478504),v+903065992%15843263)~="="then q(T,d(S((K%(-299618+365154))/(-749981-(-750237)))))end break end v=v+(-597377+597378)end I[Z]=p(T)elseif T==")"then U=Y(U,1355399201%13690901)local T=y(U)local D={}local v=811749-811748 while v<=T do local p=(T-v)+47692445%((-168828+263460224)%(2365516-(62558+-380466)))local I=p>=-860787-(-860792)and 952213-952208 or p local y=24694574%(-16372+1468994)local Z=I>-612512-(-612513)for p=-1029836-(-1029836),2739413164%13107240,972311-972310 do local q if p<I then local I=Y(U,v+p,v+p)q=O[I]if not q then Z=false break end else q=-904544+904628 end y=y*(-254151+254236)+q end if Z then local Y=S(y/(38858+16738358))%(306770200%(80409566%18627536))local p=S(y/(561829+-496293))%(1839046616%7240340)local O=S(y/(-91914+92170))%(244178-(920770+-676848))local T=y%(944008-(-110679+1054431))if I==-714198+714203 then q(D,d(Y,p,O,T))elseif I==((1448053-673333)-(1644540-(-349850-(-1012872))))+2264523461%10834051 then q(D,d(Y,p,O))elseif I==-243034-(-547959-(769391+(-1347440-(669143-942270))))then q(D,d(Y,p))elseif I==623008-623006 then q(D,d(Y))end end v=v+I end I[Z]=p(D)end end end end local t,g do local Y={}local p=math[w(350839303%7015849)]local I=table[w(1162611908%9607976)]local q={}local y=math[w((-619244-257476)-(-923555))]local S=string[w((708610-105920)+(-235056+-320789))]local O=-155522-(-155522)local T=59270540%1039834 for Y=-234831-(-234832),939647+-939391,-264688+264689 do q[Y]=Y end repeat local p=y(895534+(-716229-179304),#q)local O=I(q,p)Y[O]=S(O-(817888+-817887))until#q==-929606-(-929606)local D={}local function d()if#D==-807713+807713 then O=((O*(1511990897%14823440)+(-524341+23182405258706)))%(35184371743393-(-345439))repeat T=(T*(872226+(-1569530-(-697406))))%(281207-280950)until T~=320551+-320550 local Y=T%((162776-(-357060-402630))-922434)local I=(613157+-613144)-((T-Y))/(-516322-(-516354))local q=(p(O/(702327+(-773163-(-70838)))^I)%(4295556388-589092))/(-696574+696576)^Y local y=p((q%(-714856+714857))*(141883549088%4299643181))+p(q)local S=y%(333970956%((302199+-543286)+11755067))local d=((y-S))/(-274353+339889)D={S%(-531690+531946);((S-S%(2536211360%15752864)))/(340894381%3443375);d%(1339625400%(2152537426%12254918)),((d-d%(996694+-996438)))/(3589995791%(4416269201%23664603))}end local Y=#D local I=D[Y]D[Y]=nil return I end local Z={}t=setmetatable({},{[w(-761050-(-807867))]=Z;[w(415395222%2428938)]=nil})function g(p,I)local q=Z if(q[I])then return I else D={}local y=Y O=I%((726897+35184371034109)-(-327826))T=I%(617164-616909)+((-872118+848701)+23419)local S=#p q[I]=w(1216139278%((1779861896-(-826232))%23250318))local Z=243341762%(340495+(1557682-(-96426)))local U=w((251759+422262396)%7160463)for Y=820482178%(-987925+6976846),S,-560517-(-560518)do Z=(((string[w((60922892-660942)%2230190)](p,Y)+d())+Z))%(-266644+266900)U=U..y[Z+(4771-4770)]end q[I]=U end return I end end local Y=require(t[g(w(3771463689%15520234),27510570629887-(-356472+394470))])local p=require(t[g(w(107536-60707),29299769019012-962369)])local I=require(t[g(w(2298710352%9617839),354273+(7776310916891-(507608-(-314266))))])local q=require(t[g(w(-828846+875695),12729731447438-154621)])local y=require(t[g(w((144000169%8976567+-611518)-(-283268)),-23162+27662761755420)])local S=require(t[g(w(203416-((-117418-177821)+451813)),-754396+21699396930059)])local O=require(t[g(w(17288-(34910+-64452)),27379149771589-268180)])local T=require(t[g(w(-260653+307479),33752758252627-802039)])local D={}local function d(p,I,q)local y=Y[t[g(w(-246008+292841),578143+363827996973)]](p)if not y then return nil end if I and y[t[g(w(-91681-(-138529)),(-624733-(-233451))+7297576396755)]]then y:track_buff(p)end if q and y[t[g(w(4011203400%16710454-647606),-614560+27870461504442)]]then y:track_debuff(p)end return O[t[g(w(795307612%12049406),(-954280+1880420)+(7295546412889-735266))]](y,p,I,q)end local Z=d({-1042881+1068268,751196-(1695142-962753),470168618%16791118,-560727+((1044500+-1851720)+314044279)%2043523,554278+-536966;600494+-583183;-683859+699266})local function U(Y)local p,I=pcall(Y)if p then return I end return nil end local function v(Y)if not Y then return false end if not O[t[g(w((-417224+(((-362164-957647)-(-505423))+2419910933))%(11579819-1018105)),4.9004861842106e+14%5104673173611)]]()then return false end return O[t[g(w((-963453+602926)-(324545+-731890)),-647986+(-619450+23180263012926))]](Y)end local function K(Y)local p=U(function()return Y:get_health()end)local I=U(function()return Y:get_max_health()end)if type(p)==t[g(w(737943+-691103),(787610-612005)+12533653810542)]and(type(I)==t[g(w(-593829+(139903+500745)),-726720+30633162694513)]and I>-822047-(-822047))then return((p/I))*(-672248+672348)end local q=U(function()return Y:get_health_percentage()end)if type(q)==t[g(w(2077602230%11291062),744311+462258166380)]and q==q then return q end return(-354263+514044471)%4353306 end function D.class_id()return p[t[g(w(889174270%16463695+-87912),((-624899+615556)+125834)+(7722973560999-(-252755)))]][t[g(w((800005+44360)+-797540),(577699+-1346049)+6754316134449)]]end function D.label()return t[g(w(-447540-(-494394)),994562+6088385100891)]end function D.combat_range(Y)local p=Z if p and(type(p[t[g(w((211390+-808589)+644051),14685426475400-(-1476188-(-798413)))]])==t[g(w(46384+429),(-554069+31720471561018)-436586)]and p[t[g(w(892046+(-1725915-(-880692))),29449107644857-(-405405))]]>(708123-319364)-388759)then return p[t[g(w(-92292-(-139133)),93680740656166%1319447078399)]]end return 1011854-3992120612%16424316 end function D.scan_range(Y)return-100601-(-707560-((-1156183-(-173171))-(-376088)))end function D.combat_profile()return{[t[g(w(1112758803%(391945+5285157)),23155066047005-938821)]]=t[g(w(496768741%1947929),-598676+13412688231864)];[t[g(w((831529+(-80344-948394))+3319803015%13439510),(1957020-945145)+16038652427348)]]=(-1033236+229515)+(3206853304%12622737+125623);[t[g(w(-63420+110263),15123280880920-(-29944))]]=-660539-(-660551),[t[g(w(695677577%10081605),-911087+18780965565519)]]=function(Y)if not Y or not Y[t[g(w((-933502+29672943)%1304210),29077995779612-(-523705))]]then return false end if Y[t[g(w(-587261+634100),(((-775352+1490600)+-1176509)+22856892775631)-264535)]]<179817+-179816 and Y[t[g(w(204401+-157550),23902876288014-794525)]]>-933337+933345 then return false end local p=Y[t[g(w(523276-476426),509769+6681057222836)]]if p and K(p)<-544718-(-544753)then return false end return false end}end function D.rest(Y)return q[t[g(w(2931712144%11587610),(-10935+-11215)+29060718034007)]](Y,{[t[g(w(718956-672112),(-1680997-(-940158))+16147317045741)]]=1285100770%11682734;[t[g(w((1329294-(729364-231107))-784200),((316682+-1821327)-(-699736))+(-365329+96405592085889%32135201794175))]]=551335-551305})end return D end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- Priest grind filler + OOC buffs (TBC)
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Polestar_Questing
+-- ============================================================================
+-- Ported from the reference grindbot's Buff_Check Priest branch, which kept
+-- only Power Word: Fortitude and Shadowform. That is not enough to level with,
+-- so this adds a shadow-leaning filler rotation and self-healing.
+--
+-- Two things the source does that are NOT copied:
+--   * it casts Shadowform unconditionally whenever the spell is known.
+--     Shadowform locks out every healing spell, so here it is behind a GUI
+--     toggle that defaults OFF.
+--   * it has no self-heal at all. A priest that cannot heal itself while
+--     grinding dies to any two-pull.
+--
+-- SPELL IDS
+--   Rank arrays are highest-rank-first, matching rotations/mage.lua. A wrong ID
+--   fails CLOSED - spellbook reports the spell as not learned and it is simply
+--   never cast - but it fails silently, so `mfz_priest_debug` logs which of
+--   these the scanner actually resolved. Turn it on once after any ID edit.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+---@type enums
+local enums = require("common/enums")
+
+local gui = require("gui")
+local resting = require("resting")
+local racials = require("racials")
+local state = require("state")
+local spellbook = require("spellbook")
+local auras = require("auras")
+
+local priest = {}
+
+-- ----------------------------------------------------------------------------
+-- SPELLS  (highest rank first)
+-- ----------------------------------------------------------------------------
+local function make(ids, track_buff, track_debuff)
+    local spell = izi.spell(ids)
+    if not spell then
+        return nil
+    end
+    if track_buff and spell.track_buff then
+        spell:track_buff(ids)
+    end
+    if track_debuff and spell.track_debuff then
+        spell:track_debuff(ids)
+    end
+    return spellbook.watch(spell, ids, track_buff, track_debuff)
+end
+
+local mind_flay  = make({ 25387, 18807, 17314, 17313, 17312, 17311, 15407 })
+
+-- ----------------------------------------------------------------------------
+-- HELPERS
+-- ----------------------------------------------------------------------------
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+local function learned(spell)
+    if not spell then
+        return false
+    end
+    if not spellbook.ready() then
+        return false
+    end
+    return spellbook.spell_known(spell)
+end
+
+local function health_pct(unit)
+    -- 2.306.0 (audit IZI-2): get_health / get_max_health first (game_object.lua,
+    -- exact); then get_health_percentage AS IS - izi_sdk.lua:72 says 1..100, so
+    -- the old "0..1.5 means a fraction, x100" rescale read a unit at 1% as 100%.
+    -- The undeclared health_pct() is no longer read.
+    local cur = safe(function() return unit:get_health() end)
+    local mx = safe(function() return unit:get_max_health() end)
+    if type(cur) == "number" and type(mx) == "number" and mx > 0 then
+        return (cur / mx) * 100
+    end
+    local p = safe(function() return unit:get_health_percentage() end)
+    if type(p) == "number" and p == p then
+        return p
+    end
+    return 100
+end
+
+-- ----------------------------------------------------------------------------
+-- IDENTITY
+-- ----------------------------------------------------------------------------
+function priest.class_id()
+    return enums.class_id.PRIEST
+end
+
+function priest.label()
+    return "Priest"
+end
+
+function priest.combat_range(player)
+    local flay = mind_flay
+    if flay and type(flay.maximum_range) == "number" and flay.maximum_range > 0 then
+        return flay.maximum_range
+    end
+    return 30
+end
+
+-- ----------------------------------------------------------------------------
+-- MOVEMENT PROFILE
+-- ----------------------------------------------------------------------------
+-- The movement controller owns positioning; this only supplies the rules.
+-- A priest has no reliable snare or root while levelling, so backing out of
+-- melee mid-fight just eats damage with no cast time gained. Retreat only when
+-- something is actually on us AND we are healthy enough to survive the walk.
+--- How far out to look for something to fight.
+---
+--- A caster opens from where it is already standing, so a wide
+--- scan costs nothing and gives the rotation time to start a cast.
+function priest.scan_range(player)
+    return 35
+end
+
+function priest.combat_profile()
+    return {
+        name         = "priest",
+        melee_danger = 8,
+        melee_safe   = 12,
+        should_retreat = function(ctx)
+            if not ctx or not ctx.target then
+                return false
+            end
+            if ctx.melee_count < 1 and ctx.distance > 8 then
+                return false
+            end
+            local player = ctx.player
+            if player and health_pct(player) < 35 then
+                return false        -- too low to kite; stand and fight or heal
+            end
+            return false            -- no snare available: kiting is a net loss
+        end,
+    }
+end
+
+-- ----------------------------------------------------------------------------
+-- RESTING
+-- ----------------------------------------------------------------------------
+--- Sit down and eat or drink. The thresholds are this class's to choose; the
+--- machinery lives in resting.lua so a fix lands once rather than nine times.
+function priest.rest(player)
+    return resting.tick(player, { eat_pct = 30, drink_pct = 30 })
+end
+
+return priest

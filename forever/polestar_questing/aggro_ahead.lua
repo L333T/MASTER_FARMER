@@ -1,1 +1,132 @@
-return(function(...)local Q={"s@?*\\M&fiLb","V4wQa";"sf=","s4Ynls&2[1aK$";"V7jX0eE3+","sQrRnMn=[+K+j","sb-_M3bape-","s%R5pMh5g+o7m";"V6o==","s.%G`:bT&u","VdFvkz4pWjNCW","Vk/==";"Vg/==";"VNX==","ViGvOS3hch3h7uFsA8o==";"sOq9;5<C";"sWB";"VXf==";"Vl1m5k0o=","Vytr64yDgmncvjnF=","VaZGjavLB";"VVSncdrjspyTi";"s`r";"sZ.o-M#:u","VX/==";"smD&`5K*+DV","VUWPyoeM=","sC<b;N33<mE@!!`QbW[";"sFr)chU2\\N3K.1","Vj/==","Vytr5jOD0+o==","sQdj=pZFFV<2/IE:","Vt/==","sTT";"V8o==";"VqX==","s#%]D","VLQ0J4X==","VvVSo561=","VZKsmJU7YAX==";"Vr/==";"s8Q\\cdZg","VIEZsNmGjOJLx","s][Z4-";"Vo/==";"s<pY8BB/u","VZf==","sQ6e,U";"sDW51`-L";"V2X==";"VVf==";"s/u.H[_O_n!Jl","s0!";"smUA?)uBJaCD7";"sC$";"Vd98ILVV=","V5/==";"VffbR2N3Y+oiJ","srQOZ*P&H04Gc<s!";"VvGNZXSHV";"s<$AsN[7X%S","VZCFQ";"VWX==","VTtLjI4+kFP7h";"sht","s9oM\\\"CI2","s!-NCfZ<!";"Vs/==";"VB/==";"s0d+6hRs]o96gdp","s-_5VT;5\"GC";"VdryYio==","Viqgm62lDBBRA","s*0";"sS!.^R\'ZWjm";"VrX==","V3K5i+sUDwBNZT/==";"VFx3LTtlVKmAJ","sjsNr@K6m","s","s7@ZU6sFC";"s4)","VlOcG4nr6";"VQMIzlQmX2nMC";"VzlsAukV=";"VYf==","V/f==";"VDo==","sc>D]g(i[","VUpd9EnCLPiEF","VyVWV343=","spL";"s%&";"V4OzEjk1=","sQj";"VBYxn+Sf=";"sHIMZ";"VEuA8Sx/=";"Vif==";"sb)"}for p,H in ipairs({{613171-613170,-312808-(-312908)};{1274363821%(3463784532%(14655515-63974));631347463%5845809};{603109-603017,(1239590629-(-50135))%8319736}})do while H[-2191-(-2192)]<H[164540360%4817792-((778537+(-879665+-49632))+886190)]do Q[H[-878996+878997]],Q[H[513631-513629]],H[299821+(-451911+152091)],H[998995+-998993]=Q[H[488455042%(2455956-(-596888))]],Q[H[-641861-(-641862)]],H[-207109+(-664373-(-871483))]+(-680203-(321939-1002143)),H[(235044054111%(160113969831%1135560355))%6907388+-1002879]-((4487-544745)-(-540259))end end local function i(p)return Q[p-((501969+2225070243)%17245723+-822871)]end do local p=string.sub local H=string.char local t={["="]=71766242%448539,f=425123974%4522595;t=117034-117002,o=(-486905-(-325340))+(-747371-(-908951));l=265867+-265783,["<"]=329343-329297;Z=(-103976-(-898090))-794078,H=(-1042986-(-203092))-(-839899),m=-874372+874389,["7"]=845225+-845168;["0"]=448385+(-832862-(-384500));N=1961229900%13619652,b=258607+-258557;["&"]=(1523911-490036)-(610673-(-423157));Y=178714+-178666;["$"]=-735729+735737,["4"]=-42426+(635502-593062);V=499503852%(9926946-502346);j=1548430278%(124746102%22081757),["6"]=(1048422+-590191)-(-847659+1449535488)%8672034;["*"]=1415999455%(-9966+11429316);[","]=992769+-992744;A=-367691-(-967913-(-600209));i=-887156-(-887238);a=-952358-(-952377);[";"]=419618-419583;["2"]=155011+-154948,q=165267+-165205;n=904888+(-1187787-(-282958)),["9"]=(64186619-(-200212))%12877355;["+"]=2113172926%10461252,[")"]=(318674+813653853)%14535223,["("]=(380013+-1324120)-(-944188);u=-456138-(-456172);["`"]=-187604-(-187647),D=-771576-(-771629);["@"]=648649-2279856620%16636555;["^"]=917186+-917117;k=(495480-975801)+480350;["!"]=(152129516507%1257276089)%9971316,L=983487282%7623932,["3"]=575586-575566;p=61241858%(36057+242315),["\""]=-14087-(-14115);["%"]=-1012798-(-1012828),d=631613548%5492291;["\'"]=-548263-(-548324);["["]=-59587+59628,S=113334+-113259;O=-453225-(-453251);_=199708+-199638;W=317681850%11345778;F=1458125976%(-1014374+2694857306%(11302922-(-126700))),[">"]=-911047-(-911063);I=(-671756+70277)+601556;["]"]=-256679+256716,["-"]=189128-189119,r=983946867%8409802;J=912698-(1717294-804667);T=1908081690%13437195,["5"]=581484025%5100737;P=755810+((-434564+((2158281-1040562)-428689))+-1010208),B=126280212%3006670;["/"]=388710-388643,["#"]=293016086%11269848;K=934697454%16115472;["?"]=218146-218125,Q=-263657+263688,E=-95061-(-993070-(-883375+((291895-(-908884-((-571834-(-288594))+(790601+-1035396))))+-687377)));e=109769+-109709,["."]=2202462920%15189399;R=661476+-661436,["1"]=(181411+-849908)+668573;c=(62828832790%1102409512)%14206495;h=67958+-67879,["8"]=151669-(-835633+987253),G=1047919258%7177529,g=135462+-135435;X=822093-822046,U=-298663-(-298737),M=53620+(-1016781+963171);[":"]=-811788+811792;["\\"]=139807+-139734,C=1007335-(482563639%((3421014-172335)-(-908015))-(-620149)),s=116400558%5820025}local f=type local a=string.len local Z=table.insert local J={v=1000676+(-1533779-(-533137));p=270405731%1240393,Q=428942378%((-33766-229047)+(3865666-328484)),k=(325733+79882)-405560,["1"]=-1011902-(-1011910);C=-721987+(690552+401312242)%3459317,Y=13495853%13495839;S=195050101%933254,e=(674757+-1654240)+979541;j=136315+-136288,["6"]=((-488337-(-921327))+427808527)%4979552,D=231345197%11567259,["4"]=(-1503554-(-1821508-(-863146)))+545217,["8"]=1141+-1079,K=734502+-734489;m=114612681%5209666,w=381644+-381625,["+"]=35767225%7153439;["3"]=-370584-(-370588),W=1770826430%10416626;q=1112609280%4879865,r=-950264-(-950325);V=(-926269+1504444)-578135,x=(((-79938+25427990322144)%103365815486-40768)%2461401619)%15493297;["2"]=2686815777%13633514-1013498;J=(257485+1650954629)%(8518205-303737)+(-531274-(-427280)),s=892023+(8127+-900132);b=-103640-(-103691);y=(-764103+604937)-(-159189);["0"]=(1047388+-1364194)-(-316843),H=-96798+96820;T=671801+-671794,z=200013835%3703959,G=1048460-1048414,g=200679066%11804649;R=-1042504-(-1042505),["5"]=1649363416%13194907,u=-247167+247178,B=-426844-(-426903);t=(954260+-306051)-648156;E=368335+(354586+-722874),c=-658344-(-658349),X=(714830218-973927)%12979205;["9"]=2134154697%15808553,N=312426-312372,U=-896845-(-896895),n=944725898%7807652,F=226474842%1856351;P=1030256-1030247,Z=69122156%300531;i=-320542+320585,I=(-452627+1603484466)%10831296,O=-225818+225856;M=((7457535039794%63739681578)%321891718)%1663064,l=-1032896+1032924,["7"]=2801940974%(4473687775%18898670);["/"]=1432751828%11371046,h=127120+-127118,d=(-227820+568815)-1413285459%11677227,L=-634622+634646,f=1059024287%11637629,A=358278816%6397835;a=(502701383658%2060285764)%9771157,o=269749896%6916664}local i=Q local R=math.floor local u=table.concat for Q=971580-971579,#i,-932047-(-932048)do local N=i[Q]if f(N)=="string"then local f=p(N,2037102155%16553769+(-521138-(407985-(-59444))),807563+-807562)if f=="V"then N=p(N,(-977783+357680)+620105)local t=a(N)local f={}local D=(-474732+-201347)+676080 local w=-831293+(1816298-985005)local Y=-748105+748105 while D<=t do local a=p(N,D,D)local Q=J[a]if Q then w=w+Q*((-1040993+1041057)^((183070317%(507808+1286999)-Y)))Y=Y+(401383+-401382)if Y==(43476752820%(31490751681%(17290764143%402309959)))%(443258+4315958)then Y=49044+-49044 local p=R(w/(629522951%11876555))local t=R((w%(2311028511%9833885))/((912087+(-844188+(-313322-574578)))+820257))local a=w%(-684342+684598)Z(f,H(p,t,a))w=796186+-796186 end elseif a=="="then Z(f,H(R(w/((199915972-(-321162))%9098709))))if D>=t or p(N,D+(118895939%7858836+(16165167720%63945852-262430))%12890996,D+(134391559253%1232962385)%6880568)~="="then Z(f,H(R((w%(-554090+619626))/(-319295-(-319551)))))end break end D=D+258465390%2840279 end i[Q]=u(f)elseif f=="s"then N=p(N,737670-737668)local f=a(N)local J={}local D=(9190+28912)+-38101 while D<=f do local a=(f-D)+2400004%88889 local Q=a>=254396105%(-432271+2128245)and-586953+586958 or a local i=((-229847-(-980676))+-1205873)-(-455044)local u=Q>576252-576251 for H=243500880%(1005447+3052901),1100785959%12950423,1278454213%(334812403%((415153+2192827570)%20308942))do local f if H<Q then local a=p(N,D+H,D+H)f=t[a]if not f then u=false break end else f=-564909+564993 end i=i*((35812363561%994883189-(-411938))%5969138-986891)+f end if u then local p=R(i/(118775+16658441))%(444513-444257)local t=R(i/(2207148836%(3692554549%27041484)))%(467198848%(411936+6888042))local f=R(i/(930610-930354))%(-785668+(1275555-489631))local a=i%((621095+((-209378-(-328311-(-983222)))+617161290))%(6678411-383331))if Q==875039+-875034 then Z(J,H(p,t,f,a))elseif Q==944247+-944243 then Z(J,H(p,t,f))elseif Q==722215+-722212 then Z(J,H(p,t))elseif Q==916448570%5455051 then Z(J,H(p))end end D=D+Q end i[Q]=u(J)end end end end local Z,J do local p={}local H=math[i(1844138715%(16562213-242854))]local t={}local f=(-208021-760205)+968228 local a=table[i(1061458481%5645784)]local Q=string[i((-500613-400428)-(-914200-37954))]local R=math[i(-54929+106088)]local u=(-1331754-(((764705+-859928)-(-858275))+-1540268))+554538 for p=1041594-1041593,329911-(((-683553+443464)-(1018113-955433))-(-632424)),993562-993561 do t[p]=p end repeat local f=H(645666-645665,#t)local Z=a(t,f)p[Z]=Q(Z-(-773521+773522))until#t==112933-11590652%(-146931-(506209+-1023389))local N={}local function D()if#N==355576723%((2604146519-11494)%11484347)then u=((u*(255308+-255255)+(((23901821735849-(221678+-125466))-(-281508))-(-355376))))%(35184372799542-710710)repeat f=(f*(649200-649018))%(440377+-440120)until f~=181546903%1043373 local p=f%(196143462%2802049)local H=(-650877-(423604+-1074494))-((f-p))/(-656115-(-656147))local t=(R(u/(9114828%651059)^H)%(-878372+590775447436%4312350013))/((211943-((-831686+853939)+-235280))+-424968)^p local a=R((t%(408306-408305))*((-837784+1174332552)%11070590+4294955068))+R(t)local Z=a%(219852+-154316)local J=((a-Z))/(-318286+383822)N={Z%(226838+-226582),((Z-Z%(-689600-(-689856))))/(950266-950010);J%((516696-(-74664))+-591104);((J-J%(80876-(-495435+576055))))/(231401184%7231279)}end local p=#N local H=N[p]N[p]=nil return H end local w={}J=setmetatable({},{[i(-15130-(-66226))]=w;[i(-784827-(-835912))]=nil})function Z(H,t)local a=w if(a[t])then return t else N={}local Z=p u=t%(-260849+(267208+35184372082473))f=t%(891783-891528)+(1024523+-1024521)local J=#H a[t]=i(756519+-705374)local Q=221440404%1800328 local R=i(64442+-13297)for p=(-1078727-(-353080))+725648,J,590897161%4689660 do Q=(((string[i(((3039031166692%(101301430880-284699))%397281055)%8265710)](H,p)+D())+Q))%(2074294288%10168108)R=R..Z[Q+2410307649%10213168]end a[t]=R end return t end end local p={}p[J[Z(i((710295+-119054)-(502235+(682402-644498))),9094964558018-26776)]]=623265+(30842+(708306+-1362412.5))p[J[Z(i(245916465%8195513),274196+15594679494298)]]=-230504-(-230510)p[J[Z(i(-656186-(-707357)),833018+(504822+23871767843843))]],p[J[Z(i(320660-269531),700681+15740288495582)]]=636208955%3176855+-837915,(243488+1703732160)%14440471 p[J[Z(i(-746845+(395230138-9675)%11952197),(901751134%5271744+(471982+(-234645+-1004807)))+1149721352281)]]=-865320-(-865327)p[J[Z(i((-1038643+((1146404-265426)+557652))-348844),8327542881585-732781)]]=283514113%5786002 local H=((-506088-(-577944-(-1018376)))+-998399530)-653950 local function t(p)local H,t=pcall(p)if H then return t end return nil end local function f()local p,H=pcall(require,J[Z(i(2571845304%((1282425483%429116555)%27348674-2873408141%(10669284-(-683955)))),27838914809647-812023)])if p and(type(H)==J[Z(i(-876737+927898),30312311202532-374963)]and type(H[J[Z(i(715791775%(747855659%(5921960-(-389655)))),33717901524435-(-847083))]])==J[Z(i(-1027715+1078806),34635163038174-645986)])then local p=t(H[J[Z(i(91943-40776),18510782365415-(740729-(1487940-816301)))]])if type(p)==J[Z(i(526037-474891),-289963+23896449058028)]then return p end end return 834761592%4968819 end local function a(p)local H=package[J[Z(i(340365210%6187528),94723868744235%2104975079807)]][p]if type(H)==J[Z(i(518093-467012),14499500660203-(-870523))]then return H end return nil end function p.ahead_yards(H)local f=H and tonumber(t(function()return H:get_movement_speed()end))or nil if not f or f~=f or f<922538674%14643471 or f>700105110%(3737839-(-309011))then f=p[J[Z(i(-967225-(-638615-379765)),4562517905839-2397589998%((-282375-(-551902))+1966305583%22670890))]]end local a=f*p[J[Z(i(413170779%2374251),982033+26858856067318)]]if a<p[J[Z(i(65082-13944),8295828616016-(-908809))]]then a=p[J[Z(i(536060356%3646321),(277271+11742636481415)-(-1025915))]]end if a>p[J[Z(i(214088529%1840967-485238),-60303+21032442745433)]]then a=p[J[Z(i(791672654%6542327),12049097802047-(-169843))]]end return a end function p.stand_point(p,H,t)local f,a=H[J[Z(i(-674474+725625),18992096315431-2151959003%8572996)]]-p[J[Z(i(300691+(-1236452-(-986862))),31822452288005-(-798199))]],H[J[Z(i(((-965592+1305174)+741184375)%11052766-937540),1358213706131-446204)]]-p[J[Z(i(434719+((-545122-475138)+636651)),898202+(31071388584488-583333935%17143277))]]local Q=math[J[Z(i(812140-2590359993%(17735222-585560)),30697458886755-(-973121))]](f*f+a*a)if Q<=t or Q<=(596340169-791089)%3544935 then return{[J[Z(i(209930314%7773305),25897554216311-(-973264))]]=p[J[Z(i(-468317-(-519407)),352428+3801750623291)]];[J[Z(i(901447-850365),(4067+-491913)+3559202080119)]]=p[J[Z(i((101112-840645)-(-790649)),-766416+33471551283652)]];[J[Z(i(71018-19860),8168123021553-(880438+-1206545))]]=p[J[Z(i(1034473255%5473133),21833555635299-(-1425240-(-829402+-144360)))]]}end local R=((Q-t))/Q local u=p[J[Z(i(1477612840%((-1293039-(-399886))+6998780)),(142266-348983)+12276479849316)]]if type(p[J[Z(i(117878613%(2257607764%((945457+-1422983)+12919498))),-161525+29059198567744)]])==J[Z(i(-3438-(-310842-(-256318))),12376820343543-(-727829+-12882))]and type(H[J[Z(i(181317756%871474),378523+((-1433857-(-613146))+25356501413645))]])==J[Z(i(-912195-(-963339)),367772+5867676151854)]then u=p[J[Z(i(-258408+309565),-209073+21657488787106)]]+((H[J[Z(i(-895868+946966),469252+605256187795)]]-p[J[Z(i(-352888-(-404048)),((183630686%4155794-(-53744))-830266)+((8727520452909-(-413229+1207736))-(-352165)))]]))*R end return{[J[Z(i(1050740943%6735191),-706020+1835409091927)]]=p[J[Z(i(-582908+634042),91888+2120300992552)]]+f*R,[J[Z(i(-474903+(-75768-(-601793))),(-744003+13438556610350)-(-233561))]]=p[J[Z(i(((-26710+906402)+-938534)-(-109972)),10080199816132-1045294)]]+a*R;[J[Z(i(229065+-177977),(905228+((-673859-(-541363-(-245817)))+(-883598+13033495287469)))-15206)]]=u}end function p.approach_line(H,t,f,a)local Q={}local R=f*f if type(a)==J[Z(i(907110001%5669118),201583+9264806974537)]then for p=463683771%4215307,#a,17494301%699772 do local H=a[p]if type(H)==J[Z(i(2256924702%16473530),-577636+4534074984304)]and(type(H[J[Z(i((-799738-(-380087+552286))+1023037),255843+31937625171120)]])==J[Z(i(1103372406%6938682+(-567975+(-88639-(-585800)))),28307932827899-166061)]and type(H[J[Z(i(-953182+1004294),393910+11764402302381)]])==J[Z(i(28337757%1885775),23349143681825-680175)])then if((H[J[Z(i(-229057-(-1003651-(-723516))),15328802120327-629464)]]-t[J[Z(i(1781408641%(807272+6805367)),871043817247-(-933678))]]))^(-364326+364328)+((H[J[Z(i(2069346140%11065749),-816053+4701279999777)]]-t[J[Z(i(548349993%8307559),-839801+1517149930375)]]))^(-695991-(-695993))<=R then break end Q[#Q+3511260136%14691465]=H end end end Q[#Q+(622563-622562)]=p[J[Z(i((-244063+1225764)+-930566),23913429150514-251666)]](Q[#Q]or H,t,f)return Q end function p.approach_add(Q,R,u,N)local D=f()if D-H<p[J[Z(i(-10592-(-61754)),32401817694859-(-648136-(-194882)))]]then return nil end H=D if not Q or not R then return nil end if t(function()return Q:is_in_combat()end)==true then return nil end local w=type(N)==J[Z(i(1800685140%9477021),3141188544292-(-798766))]and N or{}local Y=w[J[Z(i(1369075047%12792256-252506),848525+(5965560024215-(-999203)))]]or a(J[Z(i(706547-655439),35046904249405-(-973808-(-153139)))])local M=w[J[Z(i(324694+-273558),17490996770650-(834236+-353824))]]or a(J[Z(i(1553015782%8925084),(-910520+17341442140081)-(-151680))])if type(Y)~=J[Z(i((11281932823%(2283884005%254116930))%(1783948546%15036803)),-806702+32000020659869)]or type(Y[J[Z(i(460113628%6053454),73525+12572679177754)]])~=J[Z(i(22545819%1730361),(33583041486763-922403)-(-75105))]then return nil end local z=t(function()return Q:get_position()end)local l=t(function()return R:get_position()end)if type(z)~=J[Z(i(961865-910758),6102799047109-511261)]or type(l)~=J[Z(i(822759+-771675),5258311343758-808528)]or type(z[J[Z(i(442846-391681),808773+6783643091703)]])~=J[Z(i(75432+-24307),14473629699632-(-776432))]or type(l[J[Z(i(937066380%(17106944-961104)-556492),-957163+((145928+2944659347830)-(-969949)))]])~=J[Z(i(-579496-(-630627)),916402085145-598689)]then return nil end u=tonumber(u)or-806591+806621 local k=((l[J[Z(i(256563716%(2444246-(-609475))),-122104+1226551682489)]]-z[J[Z(i(-781262+832401),(-826454+697785)+25349803530255)]]))^(2560919844%(3278089385%19671154))+((l[J[Z(i((-215455+364617)+-98009),((22638+(-834438+-232076))-(-1268021-(-785061)))+25339197894860)]]-z[J[Z(i((339873+461074736)%(660675757%17410770)),((((-688478+(-578687+-122570))-(-516218))-(-891367-85380))+-691780)+26390987697947)]]))^(924286+-924284)if k<=u*u then return nil end local x=nil if type(M)==J[Z(i(444230+((-973280+-77193)-(-584775-72572))),(-537948+22054368660258)-700366362%2846945)]and(type(M[J[Z(i(-383374+434516),2852862913407-(-390885))]])==J[Z(i(607466+-556294),-123240+26645484182037)]and(type(M[J[Z(i(8964436%8913263),(464950-696796)+13860336334967)]])==J[Z(i(1437357836%5703598),-105981+2732657667767)]and t(function()return M[J[Z(i(3699204567%15674379),(-312952+189391)+15945167588143)]](l,p[J[Z(i(-918575+969651),-127591+(842975+26780894443771))]])end)==true))then x=t(function()return M[J[Z(i((509230321-(-119563))%(-891498+(5325648-516467))),-554212+29821063076362)]](math[J[Z(i(283643-232506),797883+7397047751756)]](k))end)end local S=p[J[Z(i((933143+-1197927)+315864),(-782999-(-520911))+23938549749914)]](z,l,u,x)local U,d=pcall(Y[J[Z(i((421219735024%2522361180)%10581131),11133310416756-639388)]],Q,S)if not U or type(d)~=J[Z(i(5713872%((81995236461%828284090-(-17519-109399))%3477505)),-908394+29472173858833)]then return nil end local P=t(function()return R:get_guid()end)for p=307416691%8783334,#d,757400016%4231285 do local H=d[p]local f=t(function()return H:get_guid()end)if f~=nil and f~=P then local p=t(function()return H:get_position()end)if type(p)==J[Z(i(-1926+(345790+-292708)),-73199+23638230154688)]and(type(p[J[Z(i(1027935945%9697027),18862753570582-926739)]])==J[Z(i(746124+-695013),-318874+29195368679754)]and((p[J[Z(i(1996706373%8643529),-250938+(443142+18158571690855))]]-z[J[Z(i((405609-822367)+467848),11683305529334-(-361831))]]))^(1192352104%11576234)+((p[J[Z(i(357409802%(-324491+15861825)),14027787636889-(-891113))]]-z[J[Z(i(26097-(800831-825862)),13705496021288-792521)]]))^(467940+-467938)<k)then return H end end end return nil end function p._reset()H=(-1000736850-(-188699))-((-1473036-(-860823))+64062)end return p end)(...)
+-- ============================================================================
+-- Master Farmer - Polestar Questing
+-- aggro_ahead.lua - enemies a walk will pull, found before they are reached
+-- ============================================================================
+-- 0.1.15 (user 2026-12-05, "detect targets further ahead ... preemptively attack targets that the player will aggro when
+-- navigating to a position or in casting range of a specific enemy target"):
+--   * LOOK-AHEAD BY SPEED: the travel check (quest/engine IS.path_threat) reads AA.ahead_yards of the walk's path -
+--     AHEAD_S seconds at the player's own movement speed (game_object:get_movement_speed), AHEAD_MIN..AHEAD_MAX yd - so
+--     a mounted or sprinting character sees a camp as early, in seconds, as a walking one.
+--   * THE APPROACH TO A TARGET: while the bot walks up to a quest target (out of combat, not yet in casting range) the
+--     quest engine's fight_back owns the tick and the travel check never ran, so an idle mob beside the approach or
+--     beside the spot the pull is cast from joined the fight mid-cast. AA.approach_add finds it: the line the player
+--     walks (the AXIOM path ahead when it heads at the target, else straight) up to the stand point `reach` yd short of
+--     the target, checked by targeting.path_threats (level band, guide avoid list, tap owner, estimated aggro radius,
+--     same floor). An add nearer to the player than the target is pulled first, from range.
+-- Why not izi.enemies / enemies_if / pick_enemy: the stub says game_object:get_enemies_in_range (which they read)
+-- "includes combat filter for non-player controlled units" - an idle mob, the very one this looks for, is not in it.
+-- targeting.find_mobs reads the shared visible-object list instead.
+-- ============================================================================
+
+local AA = {}
+
+AA.GAP = 0.5               -- s between approach checks
+AA.AHEAD_S = 6             -- s of travel looked ahead
+AA.AHEAD_MIN, AA.AHEAD_MAX = 40, 70
+AA.RUN_SPEED = 7           -- yd/s when the speed cannot be read
+AA.HEADED_YD = 15          -- the walk counts as headed at the target within this many yd
+
+local last_t = -1e9
+
+local function safe(fn)
+    local ok, v = pcall(fn)
+    if ok then return v end
+    return nil
+end
+
+local function now()
+    local ok, izi = pcall(require, "common/izi_sdk")
+    if ok and type(izi) == "table" and type(izi.now) == "function" then
+        local t = safe(izi.now)
+        if type(t) == "number" then return t end
+    end
+    return 0
+end
+
+local function mod(name)
+    local m = package.loaded[name]
+    if type(m) == "table" then return m end
+    return nil
+end
+
+--- Yards of path to look ahead: AHEAD_S s at the player's movement speed, clamped.
+function AA.ahead_yards(player)
+    local sp = player and tonumber(safe(function() return player:get_movement_speed() end)) or nil
+    if not sp or sp ~= sp or sp < 1 or sp > 60 then sp = AA.RUN_SPEED end
+    local y = sp * AA.AHEAD_S
+    if y < AA.AHEAD_MIN then y = AA.AHEAD_MIN end
+    if y > AA.AHEAD_MAX then y = AA.AHEAD_MAX end
+    return y
+end
+
+--- The point `reach` yd short of `up` on the line from `pp` (pp itself when already within reach).
+function AA.stand_point(pp, up, reach)
+    local dx, dy = up.x - pp.x, up.y - pp.y
+    local d = math.sqrt(dx * dx + dy * dy)
+    if d <= reach or d <= 0 then return { x = pp.x, y = pp.y, z = pp.z } end
+    local f = (d - reach) / d
+    local z = pp.z
+    if type(pp.z) == "number" and type(up.z) == "number" then z = pp.z + (up.z - pp.z) * f end
+    return { x = pp.x + dx * f, y = pp.y + dy * f, z = z }
+end
+
+--- The approach polyline: the points of `ahead` (the walk's path) still outside `reach` of `up`, then the stand point.
+function AA.approach_line(pp, up, reach, ahead)
+    local out = {}
+    local r2 = reach * reach
+    if type(ahead) == "table" then
+        for i = 1, #ahead do
+            local p = ahead[i]
+            if type(p) == "table" and type(p.x) == "number" and type(p.y) == "number" then
+                if (p.x - up.x) ^ 2 + (p.y - up.y) ^ 2 <= r2 then break end
+                out[#out + 1] = p
+            end
+        end
+    end
+    out[#out + 1] = AA.stand_point(out[#out] or pp, up, reach)
+    return out
+end
+
+--- An idle enemy that walking to within `reach` yd of `target` would pull, nearer to the player than the target, or
+--- nil. At most one check per GAP s; never in combat. opts.targeting / opts.movement replace the loaded modules (tests).
+function AA.approach_add(player, target, reach, opts)
+    local t = now()
+    if t - last_t < AA.GAP then return nil end
+    last_t = t
+    if not player or not target then return nil end
+    if safe(function() return player:is_in_combat() end) == true then return nil end
+    local o = type(opts) == "table" and opts or {}
+    local tg = o.targeting or mod("targeting")
+    local mv = o.movement or mod("movement")
+    if type(tg) ~= "table" or type(tg.path_threats) ~= "function" then return nil end
+    local pp = safe(function() return player:get_position() end)
+    local up = safe(function() return target:get_position() end)
+    if type(pp) ~= "table" or type(up) ~= "table" or type(pp.x) ~= "number" or type(up.x) ~= "number" then return nil end
+    reach = tonumber(reach) or 30
+    local d2t = (up.x - pp.x) ^ 2 + (up.y - pp.y) ^ 2
+    if d2t <= reach * reach then return nil end
+    local ahead = nil
+    if type(mv) == "table" and type(mv.path_ahead) == "function" and type(mv.headed_to) == "function"
+        and safe(function() return mv.headed_to(up, AA.HEADED_YD) end) == true then
+        ahead = safe(function() return mv.path_ahead(math.sqrt(d2t)) end)
+    end
+    local line = AA.approach_line(pp, up, reach, ahead)
+    local ok, list = pcall(tg.path_threats, player, line)
+    if not ok or type(list) ~= "table" then return nil end
+    local tguid = safe(function() return target:get_guid() end)
+    for i = 1, #list do
+        local u = list[i]
+        local g = safe(function() return u:get_guid() end)
+        if g ~= nil and g ~= tguid then
+            local ap = safe(function() return u:get_position() end)
+            if type(ap) == "table" and type(ap.x) == "number" and (ap.x - pp.x) ^ 2 + (ap.y - pp.y) ^ 2 < d2t then
+                return u
+            end
+        end
+    end
+    return nil
+end
+
+function AA._reset() last_t = -1e9 end
+
+return AA
