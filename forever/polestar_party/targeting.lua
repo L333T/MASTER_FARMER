@@ -85,7 +85,12 @@ targeting.MAX_RANGE = MAX_RANGE
 -- How far every mode looks for an enemy to fight (2.94.0): one number for all
 -- classes. The nearest valid one is attacked, closing to the GUI melee /
 -- ranged attack distance first (rotation.combat_range).
-targeting.ENEMY_SCAN = 50
+-- Polestar Questing 0.1.82 / Party 0.2.62 (user 2026-12-11: "search for enemy targets 360 degrees around player x, y, z
+-- position in a 100 yard circle"): 100 yd (was 50), measured flat - a circle round the player's x, y - with SCAN_VERT yd
+-- above / below the player's z (another floor or a cliff top far overhead is not "around" the player; can_see still
+-- checks levels and sight for a pick). find_mobs measures the same way, so the scan and the pick agree.
+targeting.ENEMY_SCAN = 100
+targeting.SCAN_VERT = 40
 local PATH_ENEMY_SCAN = 100
 
 --- A range argument clamped to MAX_RANGE. nil stays nil so each caller's own
@@ -179,6 +184,29 @@ local function is_other_player(player, u, my_guid)
     return true
 end
 
+-- Polestar Questing 0.1.82 / Party 0.2.62 (user 2026-12-11: "Avoid attacking targets that players not in the party are in
+-- combat with"): an OUTSIDE FIGHTER is a player who is not us / our party, or a pet / guardian owned by one (get_owner) -
+-- a mob fighting another player's pet is theirs too, and their pets' targets count like their own.
+local function outside_fighter(player, u, my_guid)
+    if is_other_player(player, u, my_guid) then return true end
+    if not indexable(u) or call(u.is_valid, u) ~= true or call(u.is_player, u) == true then return false end
+    local owner = call(u.get_owner, u)
+    return indexable(owner) and is_other_player(player, owner, my_guid)
+end
+
+-- 0.1.82: OURS BY OUR HITS replaces "wounded = we tagged it" (a mob another player is hitting is wounded too, so any mob
+-- they fought passed whenever is_tap_denied did not answer). Ours only when the bot engaged it (state.was_engaged), the
+-- bot is in combat, it is wounded, and the game says explicitly that it is NOT tap-denied (false / 0, not nil).
+local function ours_by_hits(player, unit)
+    local g = call(unit.get_guid, unit)
+    if g == nil or type(state.was_engaged) ~= "function" or state.was_engaged(g) ~= true then return false end
+    if call(player.is_in_combat, player) ~= true then return false end
+    local td = call(unit.is_tap_denied, unit)
+    if td ~= false and td ~= 0 then return false end
+    local hp, mx = call(unit.get_health, unit), call(unit.get_max_health, unit)
+    return type(hp) == "number" and type(mx) == "number" and mx > 0 and hp < mx
+end
+
 local function other_player_targets(player)
     local now = izi.now()
     if (now - other_cache.t) < 0.5 then return other_cache.set end
@@ -189,7 +217,7 @@ local function other_player_targets(player)
     if type(list) == "table" then
         for i = 1, #list do
             local u = list[i]
-            if is_other_player(player, u, my_guid) and call(u.is_in_combat, u) == true then
+            if outside_fighter(player, u, my_guid) and call(u.is_in_combat, u) == true then   -- 0.1.82: their pets too
                 local t = call(u.get_target, u)
                 if indexable(t) and call(t.is_valid, t) == true then
                     local tgid = call(t.get_guid, t)
@@ -244,6 +272,8 @@ end
 ---   * "tagged by another player": the game says it is tapped by someone outside our group (is_tap_denied);
 ---   * "fought by another player": its target is a player who is not us / our party, or a visible such player in combat
 ---     has it targeted - unless we tagged it already (wounded and not tap-denied: our hits, our kill).
+--- 0.1.82: "another player" includes their pets (outside_fighter), and "we tagged it" is ours_by_hits (engaged by us, we
+--- are in combat, wounded, and the game answers not tap-denied).
 function targeting.claimed_by_other(player, unit)
     if not player or not indexable(unit) then return nil end
     local my_guid = call(player.get_guid, player)
@@ -255,9 +285,15 @@ function targeting.claimed_by_other(player, unit)
         local owner = call(tgt.get_owner, tgt)
         if indexable(owner) and call(owner.get_guid, owner) == my_guid then return nil end   -- on our pet
         if is_party_player(tgt, my_guid) then return nil end                    -- 0.2.46: on a party member: the party's
-        other_target = call(unit.is_in_combat, unit) == true and is_other_player(player, tgt, my_guid)
+        do                                                                      -- 0.2.62: on a party member's pet: the party's
+            local pown = call(tgt.get_owner, tgt)
+            if indexable(pown) and is_party_player(pown, my_guid) then return nil end
+        end
+        other_target = call(unit.is_in_combat, unit) == true and outside_fighter(player, tgt, my_guid)   -- 0.1.82: or their pet
     end
-    do                                                                          -- 0.2.46: a party member's target: the party's
+    -- 0.2.46: a party member's target is the party's - 0.2.62: unless the mob itself is fighting an outside player / pet
+    -- (a party member targeting someone else's fight does not make it ours)
+    if not other_target then
         local g = call(unit.get_guid, unit)
         if g ~= nil and party_targets(player)[g] == true then return nil end
     end
@@ -267,8 +303,7 @@ function targeting.claimed_by_other(player, unit)
         other_target = g ~= nil and other_player_targets(player)[g] == true
     end
     if not other_target then return nil end
-    local hp, mx = call(unit.get_health, unit), call(unit.get_max_health, unit)
-    if type(hp) == "number" and type(mx) == "number" and mx > 0 and hp < mx then return nil end   -- we tagged it
+    if ours_by_hits(player, unit) then return nil end                          -- 0.1.82: we engaged and hit it first
     return "fought by another player"
 end
 
@@ -370,6 +405,15 @@ local SCAN_TTL = 0.25
 local attack_scan = { t = -1, attack = {}, avoid = {} }
 local path_scan = { t = -1, attack = {}, avoid = {} }
 
+--- 0.1.82: flat (x, y) distance from `pos` to `u`, or nil.
+function targeting.flat_dist(pos, u)
+    if type(pos) ~= "table" or type(pos.x) ~= "number" then return nil end
+    local up = call(u.get_position, u)
+    if type(up) ~= "table" or type(up.x) ~= "number" then return nil end
+    local dx, dy = up.x - pos.x, up.y - pos.y
+    return math.sqrt(dx * dx + dy * dy)
+end
+
 function targeting.scan_enemies(player, path_policy)
     local scan = path_policy and path_scan or attack_scan
     local now = izi.now()
@@ -377,7 +421,7 @@ function targeting.scan_enemies(player, path_policy)
         return scan.attack, scan.avoid
     end
     scan.t = now
-    local attack, avoid = {}, {}
+    local attack, avoid, dist2_of = {}, {}, {}
     if not player then
         scan.attack, scan.avoid = attack, avoid
         return attack, avoid
@@ -394,8 +438,12 @@ function targeting.scan_enemies(player, path_policy)
                 and call(player.can_attack, player, u) == true then
                 local up = call(u.get_position, u)
                 if up then
-                    local dx, dy, dz = up.x - pos.x, up.y - pos.y, up.z - pos.z
-                    if dx * dx + dy * dy + dz * dz <= range * range then
+                    -- 0.1.82: a flat circle of `range` yd round the player's x, y; within SCAN_VERT yd of its z
+                    local pz = tonumber(pos.z) or 0
+                    local dx, dy, dz = up.x - pos.x, up.y - pos.y, (tonumber(up.z) or pz) - pz
+                    local flat2 = dx * dx + dy * dy
+                    if flat2 <= range * range and math.abs(dz) <= targeting.SCAN_VERT then
+                        dist2_of[u] = flat2
                         local lvl = call(u.get_level, u) or 1
                         if lvl > my_lvl + LEVEL_CAP then
                             if call(u.is_enemy_with, u, player) == true then
@@ -409,6 +457,10 @@ function targeting.scan_enemies(player, path_policy)
             end
         end
     end
+    -- 0.1.82: nearest first (flat distance), so every pick that walks the list meets the closest enemy first
+    local function nearer(a, b) return (dist2_of[a] or 1e18) < (dist2_of[b] or 1e18) end
+    table.sort(attack, nearer)
+    table.sort(avoid, nearer)
     -- Travel threat selection examines both lists with its own level policy.
     scan.attack, scan.avoid = attack, avoid
     return attack, avoid
@@ -596,7 +648,8 @@ function targeting.find_mobs(player, mobs, range, pve_only, opts)
     for i = 1, #all do
         local u = all[i]
         -- audit 1.19.0: the scan list is cached - is_valid before distance_to on a stored unit
-        local d = (indexable(u) and call(u.is_valid, u) == true) and call(player.distance_to, player, u) or nil
+        -- 0.1.82: the scan's own measure - flat distance from the player's x, y (targeting.flat_dist)
+        local d = (indexable(u) and call(u.is_valid, u) == true) and targeting.flat_dist(pos, u) or nil
         if type(d) == "number" and d <= range then
             list[#list + 1] = u
         end

@@ -425,6 +425,16 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.82 (2026-12-11, user: "Avoid attacking targets that players not in the party are in combat with ... search for enemy
+-- targets 360 degrees around player x, y, z position in a 100 yard circle ... compatible with the Axiom navigation enemy
+-- target avoidance"):
+--   * targeting.claimed_by_other: another player's PET counts as that player (outside_fighter - a mob on a stranger's pet,
+--     or one a stranger's pet in combat targets, is skipped); "a wounded mob is ours" is now ours_by_hits (engaged by us,
+--     we are in combat, wounded, the game answers not tap-denied) - a mob a stranger is hitting is wounded too.
+--   * targeting.scan_enemies / find_mobs: ENEMY_SCAN 100 yd (was 50), a flat circle round the player's x, y within
+--     SCAN_VERT (40) yd of its z, all directions, nearest first; find_mobs measures the same flat distance.
+--   * avoidance.ring (AXIOM avoid_ring): the bot's own kill target gets 0 - avoid_mobs no longer bends the approach walk
+--     away from the mob the scan picked; every other mob keeps the built-in ring. Readable release. Untested in game.
 -- 0.1.81 (2026-12-11, user: "Finish correcting and coding the: combat_engage, combat.lua, locks.lua, starting with their
 -- requires and the movement/core fields they read. When all corrections have been made push the update"): the Mage Blink
 -- Away no-walk-back (movement/locks.lua Lk.after_blink, AFTER_BLINK_S 6 s; movement/combat.lua combat_engage stops the
@@ -459,6 +469,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.81",
+    version = "0.1.82",
     folder = "Polestar_Questing",
 }

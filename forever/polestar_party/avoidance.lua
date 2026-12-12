@@ -339,8 +339,23 @@ function A.walk_zones()
     return A.zones(pos.x, pos.y, pos.z or 0, map)
 end
 
---- avoid_ring for every red mob AXIOM considers: an elite guard gets a wider ring, every other mob the built-in one.
+-- Polestar Questing 0.1.82 / Party 0.2.62 (user 2026-12-11: "Make this logic compatible with the Axiom navigation enemy
+-- target avoidance when called"): AXIOM calls avoid_ring(unit, info) for each red mob its avoid_mobs considers (docs
+-- walk-options: <= 0 or false suppresses the ring). The enemy the bot is walking to FIGHT (state.target, kind "kill") gets
+-- no ring - avoid_mobs no longer bends the approach walk away from the very mob the 360-degree scan picked. Every other mob
+-- keeps the built-in ring (nil), an elite guard the wider one.
+function A.is_fight_target(unit)
+    local s = package.loaded["state"]
+    local tg = type(s) == "table" and type(s.target) == "table" and s.target or nil
+    if not tg or tg.guid == nil or tg.kind ~= "kill" then return false end
+    local g = safe(function() return unit:get_guid() end)
+    return g ~= nil and g == tg.guid
+end
+
+--- avoid_ring for every red mob AXIOM considers: our fight target none (0.1.82), an elite guard a wider ring, every other
+--- mob the built-in one.
 function A.ring(unit, info)
+    if A.is_fight_target(unit) then return 0 end
     local d = data()
     local id = type(info) == "table" and tonumber(info.npc_id) or nil
     if d and id and d.guards and d.guards[id] then
