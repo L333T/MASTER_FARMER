@@ -811,6 +811,14 @@ function PT.teleport_tick(player, goal, kind, wps, label)
         C.state.set_note("Travel", "Dismounting to cast " .. name)
         return true
     end
+    do  -- 0.1.87 / 0.2.69: a party leader gathers its party first (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("teleport", name) or nil
+        if held then
+            C.state.set_note("Travel", "Waiting to cast " .. name .. " - " .. held)
+            return true
+        end
+    end
     C.movement.nav_stop()
     -- 0.1.33 (audit INT-07): nav_stop may be deferred (awaiting path / fresh leg) and AXIOM resumes after a still frame;
     -- the 10 s cast waits until movement.is_moving() (AXIOM busy) is false too
@@ -915,6 +923,14 @@ function PT.hearth_tick(player, kind, label)
     if walking or safe(function() return player:is_moving() end) ~= false then
         C.state.set_note("Travel", "Stopping to use the Hearthstone")
         return true
+    end
+    do  -- 0.1.87 / 0.2.69: a party leader gathers its party first (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+        if held then
+            C.state.set_note("Travel", "Waiting to use the Hearthstone" .. " - " .. held)
+            return true
+        end
     end
     if now - H.used_t >= PT.TP_GAP then
         H.used_t, H.tries = now, H.tries + 1

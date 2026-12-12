@@ -583,6 +583,7 @@ function guide.use_bag_item(entry, target)
     if type(iid) ~= "number" then
         return false
     end
+    do local fr = package.loaded["actlog"] if fr then fr.note("use_item", iid) end end
     if target then
         local ok, res = pcall(function() return core.input.use_item_target(iid, target) end)
         return ok and res ~= false

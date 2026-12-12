@@ -23,6 +23,10 @@ M.MIN_WALK = 900        -- yd: shorter trips are walked
 M.SAVE = 700            -- yd the bind must be nearer to the goal than the player
 M.JUMP_YD = 400         -- a teleport this long is a candidate landing
 M.CD_FRESH = 3000       -- s of cooldown left that only a hearth just used can show
+-- 0.1.87 / 0.2.69 (log 2026-12-11 22:05: "learned (landed 2032 yd away, Hearthstone on cooldown) - (-5212, -948)" - the tick had
+-- not run for 8 minutes while the party catch-up owned the update; the WALK since the last sample was taken for a landing and the
+-- bind was overwritten with a road in Dun Morogh): a jump counts only against a sample at most SAMPLE_MAX s old.
+M.SAMPLE_MAX = 30.0        -- a loading screen pauses the tick; a mounted run covers < 400 yd (JUMP_YD) in 30 s
 M.GAP = 15              -- s between uses
 M.TRIES = 3
 M.BLOCK_S = 600
@@ -114,7 +118,7 @@ end
 function M.learn(player, pos, why)
     if type(pos) ~= "table" or type(pos.x) ~= "number" then return end
     if st.bind and flat(st.bind, pos) < 30 then return end
-    st.bind = { x = pos.x, y = pos.y, z = pos.z or 0, cont = continent(pos) }
+    st.bind = { x = pos.x, y = pos.y, z = pos.z or 0, cont = continent(pos), confirmed = true }   -- 0.1.87: seen this session
     st.hint = nil
     trail("learned (%s) - (%.0f, %.0f), continent %s", tostring(why), pos.x, pos.y, tostring(st.bind.cont))
     save_file(player)
@@ -131,8 +135,10 @@ function M.tick(player)
         if cooldown(player) > 3300 and not st.bind then M.learn(player, here, "first tick, hearth cooldown fresh") end
     end
     local last = st.last
-    st.last = { x = here.x, y = here.y, z = here.z }
-    if last and flat(last, here) >= M.JUMP_YD and cooldown(player) > M.CD_FRESH then
+    local now = izi.now()
+    st.last = { x = here.x, y = here.y, z = here.z, t = now }
+    local fresh = last and type(last.t) == "number" and now >= last.t and now - last.t <= M.SAMPLE_MAX
+    if fresh and flat(last, here) >= M.JUMP_YD and cooldown(player) > M.CD_FRESH then
         M.learn(player, here, string.format("landed %.0f yd away, Hearthstone on cooldown", flat(last, here)))
     end
 end
@@ -201,6 +207,14 @@ function M.consider(player, goal, kind, wps, label)
     if mv.is_moving() then
         require("state").set_note("Travel", "Stopping to use the Hearthstone")
         return true
+    end
+    do  -- 0.1.87 / 0.2.69: a party leader gathers its party first (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+        if held then
+            require("state").set_note("Travel", "Waiting to use the Hearthstone - " .. held)
+            return true
+        end
     end
     if now - st.used_t >= M.GAP then
         st.used_t, st.tries = now, st.tries + 1

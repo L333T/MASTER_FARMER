@@ -59,6 +59,17 @@ K.HOP_GAP = 12            -- s between two casts of a hop
 K.HOP_JUMP = 300          -- yd: a position jump this long after a cast = it took
 K.HOP_LAND = 6            -- s after a cast was seen running for the jump to show
 K.HOP_BLOCK = 600         -- s a hop that did not take 3 times is left alone
+-- 0.2.69 (log 2026-12-11 21:57-22:05: the leader teleported to Ironforge and flew on to Refuge Pointe; the follower hearthed to a
+-- bind the save file placed in Ironforge but the Hearthstone was bound in Thelsamar, then WALKED 8 minutes after a leader in the
+-- air, and the bind was overwritten with a road):
+--   a leader moving TAXI_MIN..TAXI_MAX yd/s between two samples is on a flight path: the follower stops and waits for the
+--   landing (TAXI_HOLD s after the last fast sample), then picks the quickest way to where it landed;
+--   a Hearthstone to a bind not confirmed by a landing this session costs UNSURE_S s more (a Mage city teleport near the leader
+--   wins a close call), and a Hearthstone landing of the catch-up teaches bindhearth the bind.
+K.TAXI_MIN = 20           -- yd/s: faster than any mount
+K.TAXI_MAX = 80           -- yd/s: more is a teleport / loading-screen jump, not a flight
+K.TAXI_HOLD = 4           -- s after the last fast sample the leader still counts as flying
+K.UNSURE_S = 30           -- s added to a Hearthstone whose bind no landing confirmed
 K.TRIP_RIDES = { wait = true, board = true, stand = true, to_exit = true, at_exit = true, step_off = true }   -- never stopped
 
 local function finite(n)
@@ -95,7 +106,7 @@ function K.choose(o)
     for _, h in ipairs(type(o.hops) == "table" and o.hops or {}) do
         if type(h) == "table" and finite(h.x) and finite(h.y) and h.c ~= nil and h.c == o.leader.c
             and finite(o.leader.x) and finite(o.leader.y) then
-            local eta = K.CAST_S + K.LOAD_S + flat(h, o.leader) * K.DETOUR / speed
+            local eta = K.CAST_S + K.LOAD_S + flat(h, o.leader) * K.DETOUR / speed + (h.unsure and K.UNSURE_S or 0)
             local beats_walk = walk_s == nil or eta + K.MIN_GAIN_S <= walk_s
             if beats_walk and (best_hop_s == nil or eta < best_hop_s) then
                 best_hop_s = eta
@@ -165,9 +176,19 @@ function K:sample(leader, now)
     if self.target and self.sampled and now >= self.sampled and now - self.sampled < K.SAMPLE then return self.target end
     local loc = call(self.deps.locate, leader)
     if type(loc) ~= "table" or not finite(loc.x) or not finite(loc.y) then return self.target end
+    local prev, prev_t = self.target, self.sampled
     self.target = { x = loc.x, y = loc.y, z = finite(loc.z) and loc.z or nil, c = loc.c }
     self.sampled = now
+    if prev and finite(prev_t) and now > prev_t and now - prev_t <= 5 and prev.c == self.target.c then
+        local v = flat(prev, self.target) / (now - prev_t)
+        if v >= K.TAXI_MIN and v <= K.TAXI_MAX then self.lead_fly_t = now end
+    end
     return self.target
+end
+
+--- 0.2.69: is the leader on a flight path (fast samples within TAXI_HOLD s)?
+function K:leader_flying(now)
+    return finite(self.lead_fly_t) and now >= self.lead_fly_t and now - self.lead_fly_t <= K.TAXI_HOLD
 end
 
 --- AXIOM find_distance, at most every MEASURE_GAP s and only after the leader moved MEASURE_MOVE yd from the last measure.
@@ -195,6 +216,7 @@ function K:watch_hop(player, now)
     local here = call(D.my_pos, player)
     if here and h.from and flat(here, h.from) >= K.HOP_JUMP then
         self:trail("catch-up: %s took (%.0f yd)", h.key, flat(here, h.from))
+        if h.kind == "hearth" then call(D.learn_bind, player, here) end           -- 0.2.69: the landing is the bind
         self.landed[h.key] = now
         self.hop, self.tries[h.key] = nil, 0
         self.target, self.sampled, self.m, self.sent = nil, nil, nil, nil
@@ -325,6 +347,16 @@ function K:tick(player, leader, now)
         self:note("Party: the leader's position is unknown")
         return false
     end
+    if self:leader_flying(now) then                                               -- 0.2.69
+        if not self.fly_said then
+            self.fly_said = true
+            self:trail("catch-up: the leader is on a flight path - waiting for the landing before choosing the way")
+        end
+        if self.sent then call(D.stop) self.sent = nil end
+        self:note("Party: the leader is on a flight - waiting for the landing")
+        return true
+    end
+    self.fly_said = nil
     local here = call(D.my_pos, player)
     if not here then return false end
     local mine = call(D.my_continent, here)
@@ -502,7 +534,7 @@ function K.bind(locate)
             local recall = type(bh.recall_spell) == "function" and bh.recall_spell(player, cd) or nil
             if (finite(cd) and cd <= 0) or recall then
                 out[#out + 1] = { kind = "hearth", name = recall and "Astral Recall" or "Hearthstone", x = bind.x, y = bind.y,
-                    c = bind.cont, recall = recall }
+                    c = bind.cont, recall = recall, unsure = bind.confirmed ~= true }
             end
         end
         return out
@@ -519,6 +551,12 @@ function K.bind(locate)
         local sc = mod("spellcheck")
         if not izi or not sc or type(sc.cast_safe) ~= "function" or not hop.id then return false end
         return sc.cast_safe(izi.spell(hop.id), player, hop.name) == true
+    end
+    D.learn_bind = function(player, here)
+        local bh = mod("bindhearth")
+        if bh and type(bh.learn) == "function" and type(here) == "table" then
+            bh.learn(player, { x = here.x, y = here.y, z = here.z }, "catch-up Hearthstone landing")
+        end
     end
     D.note = function(text)
         local st = mod("state")

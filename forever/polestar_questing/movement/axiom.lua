@@ -1133,10 +1133,17 @@ note_plan_reply = function(c, nodes, success, data, dt)
     if not why then return end
     local R = package.loaded["movement/core"]
     if why == "failed" and R and R.trail then report_data_build(c, R, R.now()) end
-    for i = 2, #nodes do S.mark_bad(nodes[i].x, nodes[i].y, why) end
+    -- 0.1.87 / 0.2.69 (logs 2026-12-11: 84 "bad point (failed, 0.2 s)" right after "plan audit: the path enters the aggro circle
+    -- of ... - asking for a route round it"): a request WITH via points (the plan audit's side routes) that fails says the via
+    -- is off the mesh, not that the destination is - corpses, quest targets and the leader's place were skipped for 10 minutes.
+    -- Such a failure marks the via points only; a direct plan (2 nodes) still marks its goal.
+    local last = #nodes
+    if #nodes > 2 and why ~= "partial" then last = #nodes - 1 end
+    for i = 2, last do S.mark_bad(nodes[i].x, nodes[i].y, why) end
     if R and R.trail then
-        local g = nodes[#nodes]
-        R.trail("nav", "bad point (%s, %.1f s): (%.0f, %.0f) is skipped for %.0f min", why, dt, g.x, g.y, S.BAD_TTL / 60)
+        local g = nodes[last]
+        R.trail("nav", "bad point (%s, %.1f s): (%.0f, %.0f) is skipped for %.0f min%s", why, dt, g.x, g.y, S.BAD_TTL / 60,
+            last < #nodes and " (a via point; the destination is kept)" or "")
     end
 end
 

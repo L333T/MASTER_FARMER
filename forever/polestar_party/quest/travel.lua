@@ -477,6 +477,14 @@ function FM.take(player, idx, dest, goal, travel, now)
         end
         return true
     end
+    do  -- 0.1.87 / 0.2.69: a party leader gathers its party before it flies (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("flight", tostring(dest)) or nil
+        if held then
+            state.set_note(travel and "Travel" or "Quest", "Flight to " .. tostring(dest) .. " - " .. held)
+            return true
+        end
+    end
     local node = tostring(safe(function() return core.taxi.node_name(idx) end))
     movement.nav_stop()
     -- 0.1.34 (audit INT-08): nav_stop may defer; take off only once the walk has really

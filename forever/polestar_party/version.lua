@@ -195,6 +195,16 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.69 (Polestar Questing 0.1.87) (2026-12-11, user: "Check Logs, polestar_party Follower not pathing to Leader using the fastest methods, Quests not
+--   being accepted by follower from leader correctly, ... Interacting with quest objects on the ground correctly"; Party 0.2.67
+--   logs of two Mages, Badlands 20:46 / 21:32): a quest panel this client did not open (no interact / object / item use for 12 s,
+--   no gossip: actlog.since) is a party member's push and is accepted, every offer decision logged; a leader on a flight path
+--   (20-80 yd/s) is waited for, not walked after; an unconfirmed Hearthstone bind loses close calls to a city teleport and a
+--   catch-up landing teaches the bind; bindhearth learns a landing only against a fresh sample (a road became the bind); the
+--   party leader holds a teleport / Hearthstone / flight until the party is within 50 yd (travelgate.lua, 120 s at most); a
+--   failed via route no longer bans the destination for 10 min (84 "bad point" bans); a chest's open cast is waited out for its
+--   loot; group-loot rolls answered (lootroll.lua: need on an upgrade, else greed); "standing up to loot" stands up.
+--   test_polestar_party_log_fixes_0269.lua. Untested in game.
 -- 0.2.68 (Polestar Questing 0.1.86) (2026-12-11, user: "Check the past few log files examine closely for issues, Correct errors polstar_questing and push";
 --   session log 20:45-21:43, Mage 27, Duskwood): the idle guard counted fights, a death and loot walks as idle and ignored
 --   progress ("idle 153 s" at 1/6 Gooey Spider Leg -> goal held, step skipped; Rot Blossoms the same) - a gap between calls
@@ -297,6 +307,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.68",
+    version = "0.2.69",
     folder = "Polestar_Party",
 }

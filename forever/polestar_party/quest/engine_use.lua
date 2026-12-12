@@ -284,6 +284,13 @@ local g_obj_skip = {}          -- guid -> until
 -- CLOSER_STALL s: stop trying to close the distance.
 local OX = { FAR = 20, CLOSER_STALL = 6.0, SIT_NEAR = 4.0, SIT_WAIT = 5.0, SIT_TRIES = 4,
     sit = { guid = nil, tries = 0, next_t = 0, sit_at = nil } }   -- one local: engine.lua is at Lua's 200
+-- 0.1.87 / 0.2.69 (logs 2026-12-11 21:29 Ancient Chest, 21:32 Storage Chest): after use_object the 5 s "Opening" cast ran, the
+-- loot window came a moment AFTER it ended - in that moment the bot walked at the chest ("That is already being used",
+-- interaction_out_of_reach), gave up 6 s later and skipped it. A finished open cast now waits OX.LOOT_WAIT s for the loot without
+-- moving, and proves the chest was in reach (the reach is not narrowed). Farther than OX.FAR yd the "no closer" give-up waits
+-- OX.FAR_STALL s (21:31: Storage Chest skipped from 36.8 yd after 0 uses while the trainer module held the character).
+OX.LOOT_WAIT = 3.0
+OX.FAR_STALL = 20.0
 
 -- 2.296.0: "SIT NEAR THE CAMPFIRE" (The Great Outdoors): an emote objective,
 -- not a click - the bot used the campfire 4 times a minute for 35 minutes.
@@ -332,10 +339,10 @@ function OX.close_in(obj, odist, label, arrive)
     if not g_obj.closer_t or odist < (g_obj.closer_best or 1e9) - 0.5 or moved then
         g_obj.closer_t, g_obj.closer_best = now, math.min(odist, g_obj.closer_best or odist)
         g_obj.closer_at = at or g_obj.closer_at
-    elseif now - g_obj.closer_t > OX.CLOSER_STALL then
+    elseif now - g_obj.closer_t > (odist > OX.FAR and OX.FAR_STALL or OX.CLOSER_STALL) then
         g_obj.no_closer = true
         trail("act", "quest object %s: no closer than %.1f yd in %.0f s",
-            tostring(safe(function() return obj:get_name() end)), odist, OX.CLOSER_STALL)
+            tostring(safe(function() return obj:get_name() end)), odist, odist > OX.FAR and OX.FAR_STALL or OX.CLOSER_STALL)
         return false
     end
     local cp = safe(function() return obj:get_position() end)
@@ -430,14 +437,26 @@ local function object_goal(player, goal, label, ground_giver)
         end
         pcall(function() core.input.close_loot() end)
         g_obj.uses, g_obj.used_t, g_obj.ready_t, g_obj.retry_t, g_obj.need = 0, nil, nil, nil, nil
+        g_obj.cast_seen, g_obj.cast_end, g_obj.cast_ok = nil, nil, nil
         trail("act", "looted %d slot(s) from a quest object", n)
         state.set_note("Quest", "Guide: looting " .. label)
         return true
     end
     -- 2. Mid "Collecting" / "Opening" cast: wait for it.
     if safe(function() return player:is_channeling_or_casting() end) == true then
+        if g_obj.used_t then g_obj.cast_seen, g_obj.cast_end = true, nil end
         state.set_note("Quest", "Guide: using " .. label)
         return true
+    end
+    -- 0.1.87: the open cast ended - the loot window follows; stand still for it
+    if g_obj.cast_seen then
+        local nowc = izi.now()
+        g_obj.cast_end = g_obj.cast_end or nowc
+        if nowc - g_obj.cast_end < OX.LOOT_WAIT and nowc >= g_obj.cast_end then
+            state.set_note("Quest", "Guide: waiting for the loot of " .. label)
+            return true
+        end
+        g_obj.cast_seen, g_obj.cast_end, g_obj.cast_ok = nil, nil, true
     end
 
     local obj, odist
@@ -448,6 +467,7 @@ local function object_goal(player, goal, label, ground_giver)
     local guid = safe(function() return obj:get_guid() end)
     if guid ~= g_obj.guid then
         g_obj.guid, g_obj.uses, g_obj.used_t, g_obj.need = guid, 0, nil, nil
+        g_obj.cast_seen, g_obj.cast_end, g_obj.cast_ok = nil, nil, nil
         g_obj.closer_t, g_obj.closer_best, g_obj.no_closer = nil, nil, nil
         g_obj.closer_at = nil
         g_obj.ready_t, g_obj.retry_t = nil, nil
@@ -483,7 +503,7 @@ local function object_goal(player, goal, label, ground_giver)
         return true
     end
 
-    local reach = g_obj.need or (g_obj.uses > 0 and OBJECT_CLOSE or OBJECT_REACH)
+    local reach = g_obj.need or ((g_obj.uses > 0 and not g_obj.cast_ok) and OBJECT_CLOSE or OBJECT_REACH)
     if g_obj.uses < OBJECT_TRIES then
         if type(odist) ~= "number" then return false end
         if odist > reach then
@@ -506,11 +526,12 @@ local function object_goal(player, goal, label, ground_giver)
                 g_obj.uses = g_obj.uses + 1
                 -- Native NPC interaction can crash on world objects. Use the world-object API for every attempt.
                 -- 0.1.17: use_object answers whether the game accepted the use; a refusal is logged with it
+                do local fr = package.loaded["actlog"] if fr then fr.note("use_object") end end
                 local accepted = safe(function() return core.input.use_object(obj) end)
                 if ground_giver then ground_giver.wait_until = now + 3 end
                 trail("act", "use quest object %s (%.1f yd, use %d)%s",
                     tostring(safe(function() return obj:get_name() end)), odist, g_obj.uses,
-                    accepted == true and "" or " - refused by the game")
+                    accepted == true and "" or " - use_object answered false (an open cast follows if it took)")
             end
             state.set_note("Quest", "Guide: click " .. label)
             return true

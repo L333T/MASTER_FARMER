@@ -272,8 +272,24 @@ function actlog.detail(kind, text)
     pcall(detail_push, tostring(kind or "detail"), text ~= nil and tostring(text) or nil)
 end
 
+--- 0.2.69 / 0.1.87: when each kind of native call was last sent (core.time s), kept whether the log is on or off.
+local last_call = {}
+
+--- Seconds since the newest call of any of `kinds` (a list of note kinds), or nil when none was sent.
+function actlog.since(kinds)
+    local newest = nil
+    for _, k in ipairs(type(kinds) == "table" and kinds or { kinds }) do
+        local t = last_call[tostring(k)]
+        if t and (newest == nil or t > newest) then newest = t end
+    end
+    if newest == nil then return nil end
+    local d = now_s() - newest
+    return d >= 0 and d or 0
+end
+
 --- A native call the product sent (cast, AXIOM move, loot, key ...): a detail entry.
 function actlog.note(kind, detail)
+    last_call[tostring(kind)] = now_s()
     if state.disabled then return end
     pcall(detail_push, "call", tostring(kind) .. (detail ~= nil and (" " .. tostring(detail)) or ""))
 end

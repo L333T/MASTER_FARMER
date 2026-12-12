@@ -102,9 +102,11 @@ function geometry.interact(obj)
     local okk, is_unit = pcall(function() return obj:is_unit() end)
     if not okk or type(is_unit) ~= "boolean" then return false end
     if not is_unit then
+        do local fr = package.loaded["actlog"] if fr then fr.note("use_object") end end
         local oku, used = pcall(function() return core.input.use_object(obj) end)
         return oku and used == true
     end
+    do local fr = package.loaded["actlog"] if fr then fr.note("interact") end end
     local ok, sent = pcall(function() return core.input.interact_with_object(obj) end)
     return ok and sent == true
 end

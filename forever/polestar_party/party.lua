@@ -1405,9 +1405,57 @@ local function act(player, d, me, lead, members, now)
 end
 
 -- ---- the tick -----------------------------------------------------------------------------------------------------------------
+-- 0.2.69 (log 2026-12-11 21:56:54 "Leader waits: follower far", 21:57:06 "Teleport: Ironforge cast", 21:58:22 a flight to Refuge
+-- Pointe: the follower was left 3527 yd behind): travelgate.lua holds the LEADER's teleport / Hearthstone / flight while an online
+-- member is farther than HOP_GATHER yd (or at no known distance), at most HOP_HOLD_MAX s per hop; then it goes and says so. The
+-- followers walk in meanwhile (the ordinary follow / catch-up), and leave right behind it.
+party.HOP_GATHER = 50
+party.HOP_HOLD_MAX = 120
+party._hop = { key = nil, since = nil, seen = nil, said = false, gone = false }
+function party.hop_gate(kind, name)
+    local d = P.decision
+    if not P.active or type(d) ~= "table" or d.role ~= "leader" or type(P.me) ~= "table" then return nil end
+    local far, far_yd = nil, nil
+    for _, m in ipairs(type(P.members) == "table" and P.members or {}) do
+        if type(m) == "table" and m.is_self ~= true and m.key ~= P.me.key and m.online ~= false then
+            local yd = dist(P.me, m)
+            if yd == nil or yd > party.HOP_GATHER then far, far_yd = far or m, far_yd or yd end
+        end
+    end
+    local h, now = party._hop, clock()
+    local key = tostring(kind) .. "|" .. tostring(name)
+    if not far then
+        if h.key == key and h.said then trail("travel gate: the party is together - %s %s goes", tostring(kind), tostring(name)) end
+        party._hop = { key = nil, since = nil, seen = nil, said = false, gone = false }
+        return nil
+    end
+    if h.key ~= key or not h.since or now < h.since or now - (h.seen or now) > 30 then
+        h = { key = key, since = now, seen = now, said = false, gone = false }
+        party._hop = h
+    end
+    h.seen = now
+    if now - h.since >= party.HOP_HOLD_MAX then
+        if not h.gone then
+            h.gone = true
+            trail("travel gate: waited %d s for %s - %s %s goes without it", party.HOP_HOLD_MAX,
+                tostring(far.name or far.key), tostring(kind), tostring(name))
+        end
+        return nil
+    end
+    if not h.said then
+        h.said = true
+        trail("travel gate: holding %s %s - %s is %s away (gathering within %d yd, at most %d s)", tostring(kind), tostring(name),
+            tostring(far.name or far.key), far_yd and string.format("%.0f yd", far_yd) or "at an unknown distance",
+            party.HOP_GATHER, party.HOP_HOLD_MAX)
+    end
+    return string.format("gathering the party (%s %s)", tostring(far.name or "a member"),
+        far_yd and string.format("%.0f yd", far_yd) or "far")
+end
+
 local function configure()
     if P.configured then return end
     P.configured = true
+    do local tg = mod("travelgate") if type(tg) == "table" and type(tg.set) == "function" then tg.set(party.hop_gate) end end
     quests.configure({ step_quest = function()
         local guide = mod("quest/guide")
         if not guide or type(guide.goal) ~= "function" then return nil end

@@ -282,6 +282,10 @@ function handlers.UI_ERROR_MESSAGE(args)
     if id == "ERR_NO_LOOT" or text:find("there is no loot", 1, true) then
         ui.no_loot_at = ui.UI_ERROR_MESSAGE
     end
+    -- 0.1.87 / 0.2.69: "You need to be standing up to loot something!" (17 in 2 s, log 2026-12-11 21:41:31) - loot.frame stands up
+    if id == "ERR_LOOT_NOTSTANDING" or text:find("standing up to loot", 1, true) then
+        ui.stand_err_at = ui.UI_ERROR_MESSAGE
+    end
     -- 0.1.18: "A more powerful spell is already active" (917 in the 2026-12-06 13:50 log): smart.lua holds that buff
     if id == "SPELL_FAILED_AURA_BOUNCED" or text:find("more powerful spell", 1, true) then
         ui.stronger_at = ui.UI_ERROR_MESSAGE
@@ -447,6 +451,22 @@ do
             local ok, err = true, nil
             if prev then ok, err = pcall(prev, args) end
             require("party/lifecycle").handle(name, args)
+            if not ok then error(err, 0) end
+        end
+    end
+end
+
+-- 0.1.87 / 0.2.69: group-loot rolls (lootroll.lua queues; loot.tick answers). Entries in the existing table: no second callback.
+do
+    local ROLL_EVENTS = { "START_LOOT_ROLL", "CONFIRM_LOOT_ROLL" }
+    for i = 1, #ROLL_EVENTS do
+        local name = ROLL_EVENTS[i]
+        local prev = handlers[name]
+        handlers[name] = function(args)
+            local ok, err = true, nil
+            if prev then ok, err = pcall(prev, args) end
+            local okl, lr = pcall(require, "lootroll")
+            if okl and type(lr) == "table" and type(lr.on_event) == "function" then lr.on_event(name, args) end
             if not ok then error(err, 0) end
         end
     end

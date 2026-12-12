@@ -572,6 +572,7 @@ end
 function loot.working() return working_guid ~= nil end
 
 function loot.tick(player)
+    do local lr = package.loaded["lootroll"] if type(lr) == "table" and type(lr.tick) == "function" then pcall(lr.tick) end end   -- 0.1.87
     local now_t = izi.now()
     if last_tick_t and player and #queue > 0 then
         local dt = now_t - last_tick_t
@@ -920,6 +921,20 @@ function loot.frame()
         if okE and type(EV) == "table" and type(EV.no_loot_since) == "function" and EV.no_loot_since(b.first_call) then
             b.attempt = 0
             e.fires = MAX_CYCLES
+            return
+        end
+    end
+    -- 0.1.87 / 0.2.69 (log 2026-12-11 21:41:31: "You need to be standing up to loot something!" 17 times in 2 s - the character
+    -- still sat / lay after a rest or a Cozy Sleeping Bag): the client's answer makes it stand up (core.input.jump, the stand-up the
+    -- sit goals use), one second before the next attempt
+    do
+        local okS, EV = pcall(require, "events")
+        if okS and type(EV) == "table" and type(EV.since) == "function" and EV.since("stand_err_at", now - 2)
+            and (not b.stood_t or now - b.stood_t > 2 or now < b.stood_t) then
+            b.stood_t = now
+            pcall(core.input.jump)
+            b.blocked_until = now + 1.0
+            elog_probe("loot:stand_up")
             return
         end
     end

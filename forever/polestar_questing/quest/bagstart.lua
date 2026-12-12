@@ -130,6 +130,7 @@ function BS.use(id)
             end
         end
     end
+    do local fr = package.loaded["actlog"] if fr then fr.note("use_item", id) end end
     local ok, r = pcall(function() return core.input.use_item(id) end)
     return ok and r ~= false, "use_item"
 end

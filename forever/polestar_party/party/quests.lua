@@ -117,7 +117,7 @@ local extra = { expand_at = nil, step = nil, step_at = nil, blocked = nil, said 
 
 local function zero_stats()
     stats = { queued = 0, accepted = 0, confirmed = 0, expired = 0, ignored_other_quest = 0, ignored_unidentified = 0,
-        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0 }
+        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0, party_offers = 0, ignored_done = 0 }
 end
 zero_stats()
 
@@ -390,10 +390,30 @@ function quests.configure(o)
     if o.step_quest ~= nil then opts.step_quest = type(o.step_quest) == "function" and o.step_quest or nil end
 end
 
+-- 0.2.69 (user 2026-12-11: "Quests not being accepted by follower from leader correctly"; logs 21:32: the leader pushed
+-- every quest 3 times, the follower answered none and logged nothing): the API names no sharer for an offer, but in a party a
+-- quest panel this client did not open itself - no interact / use_object / item use for OWN_OFFER_S s and no gossip window -
+-- can only be a party member's push. Such an offer is accepted (not a quest already flagged completed); every decision is logged.
+quests.OWN_OFFER_S = 12
+quests.OWN_CALLS = { "interact", "use_object", "use_item", "use_container_item" }
+
+--- "own" (this client talked to an NPC / object / item just now), "party" (a member's push) or "unknown" (actlog cannot tell:
+--- the old rules decide).
+function quests.offer_origin()
+    local al = package.loaded["actlog"]
+    if type(al) ~= "table" or type(al.since) ~= "function" then return "unknown" end
+    local ok, d = pcall(al.since, quests.OWN_CALLS)
+    if not ok then return "unknown" end
+    if type(d) == "number" and d <= quests.OWN_OFFER_S then return "own" end
+    local okg, gossip = qcall("is_gossip_frame_shown")
+    if okg and gossip == true then return "own" end
+    return "party"
+end
+
 function quests.on_event(event, args)
     if event ~= "QUEST_DETAIL" and event ~= "QUEST_ACCEPT_CONFIRM" then return false end
     args = type(args) == "table" and args or {}
-    local entry = { at = clock() }
+    local entry = { at = clock(), origin = quests.offer_origin() }
     if event == "QUEST_DETAIL" then
         entry.kind = "detail"
     else
@@ -473,8 +493,13 @@ function quests.blocked()
 end
 
 --- Is an offer for `quest_id` (nil = not identified) something to accept? true, or false with the stat to count.
-local function allowed(quest_id, leader, now)
+local function allowed(quest_id, leader, now, origin)
     local usable_leader = type(leader) == "table" and leader.is_self ~= true
+    if origin == "party" then                                                  -- 0.2.69: a member's push
+        if quest_id and flagged_completed(quest_id) then return false, "ignored_done" end
+        stats.party_offers = stats.party_offers + 1
+        return true
+    end
     if quest_id then
         if quest_id == step_quest() then return true end
         if in_list(quests.step_quests(now), quest_id) then return true end      -- 0.2.66: my own Polestar step needs it
@@ -511,18 +536,21 @@ function quests.tick(now, leader)
         if now - e.at > C.SHARE_WINDOW then
             table.remove(queue, i)
             stats.expired = stats.expired + 1
+            trail("quest offer (%s, %s) expired - no quest panel within %d s", e.kind, tostring(e.origin), C.SHARE_WINDOW)
         elseif e.kind == "detail" then
             local status, id = open_offer()
             if status == "none" then
                 i = i + 1                           -- the panel is not open (yet): wait for it, within SHARE_WINDOW
             else
                 table.remove(queue, i)
-                local ok, why = allowed(id, leader, now)
+                local ok, why = allowed(id, leader, now, e.origin)
                 if ok then
                     local called = qcall("accept_quest")
+                    trail("quest offer %s (%s): %s", tostring(id), tostring(e.origin), called and "accepted" or "accept_quest failed")
                     if called then stats.accepted = stats.accepted + 1 return "accepted" end
                 else
                     stats[why] = stats[why] + 1
+                    trail("quest offer %s (%s): not taken - %s", tostring(id), tostring(e.origin), tostring(why))
                 end
             end
         else
@@ -546,12 +574,14 @@ function quests.tick(now, leader)
                     trail("quest log full - cannot take the party quest %s (free a slot)", title)
                 end
             else
-                local ok, why = allowed(e.quest_id, leader, now)
+                local ok, why = allowed(e.quest_id, leader, now, e.origin)
                 if ok then
                     local called = qcall("confirm_accept_quest")
+                    trail("quest confirm %s (%s): %s", tostring(e.quest_id), tostring(e.origin), called and "confirmed" or "confirm failed")
                     if called then stats.confirmed = stats.confirmed + 1 return "confirmed" end
                 else
                     stats[why] = stats[why] + 1
+                    trail("quest confirm %s (%s): not taken - %s", tostring(e.quest_id), tostring(e.origin), tostring(why))
                 end
             end
         end
