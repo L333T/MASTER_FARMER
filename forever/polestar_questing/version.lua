@@ -536,12 +536,20 @@
 -- 2 levels above (D2, quest/psquests); a step waiting for Polestar's question skipped after 30 s (D10); a quest-less interact / use
 -- goal holding the step ticked once after the interaction; an accept closing a quest the guide accepts in its next 30 steps refused
 -- (QuestDB exclusive / Codex closedBy); test_polestar_phase1_0190.lua. Untested in game.
+-- 0.1.91 / Polestar Party 0.2.73 (Phase 2 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user 2026-12-12 "Start Phase 2"): item sources from Polestar's
+-- QuestDB (tools/import_polestar_quests.py -> data/polestar_items.lua, itemsrc.lua): get goals take droppers / objects, a goal
+-- with no point walks to the nearest best source, a missing reagent no step goal gives is farmed from its best dropper; use
+-- items find the creatures Polestar uses them on; a level goal is passed when finished hand-ins ahead cover the XP, the guide's
+-- grind mob first; keep.lua keeps items the log or the guide ahead needs; the cheapest grey (price x count) is deleted at 2
+-- free slots (D6); timed quests (quest/timed.lua): hand-in first, no hearth / teleport while one runs, warnings at 300 / 60 s;
+-- hearth only on >= 180 s trips saving >= 120 s, a teleport must save max(60 s, 20 %) (travelcost.lua);
+-- test_polestar_phase2_0191.lua. Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.90",
+    version = "0.1.91",
     folder = "Polestar_Questing",
 }

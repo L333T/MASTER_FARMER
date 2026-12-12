@@ -1095,9 +1095,9 @@ end
 -- and the Divining Scroll was used 157 times): the item the game refused for a missing reagent is blocked, and the step's goal
 -- that gives that reagent is worked again. quest/engine_use TK.reagent_short / TK.reagent_tick own it.
 guide.short = nil      -- { item_id, name (lower case), use_index, ctx }
-function guide.block_item(item_id, reagent_name, use_index)
+function guide.block_item(item_id, reagent_name, use_index, reagent_id)
     guide.short = { item_id = tonumber(item_id), name = type(reagent_name) == "string" and reagent_name:lower() or nil,
-        use_index = tonumber(use_index), ctx = guide.context_key() }
+        use_index = tonumber(use_index), ctx = guide.context_key(), reagent_id = tonumber(reagent_id) }
     snap.memo = {}
 end
 function guide.unblock_item()
@@ -1133,7 +1133,18 @@ function guide.short_reagent_count()
         local g = step.goals[i]
         if guide.reagent_goal(g) and tonumber(g.target_id) then return bag_count(tonumber(g.target_id)) end
     end
+    -- Phase 2 (I2): no goal of the step gives it, but its item id is known (Polestar QuestDB by name / Codex j modifier)
+    if guide.short.reagent_id and guide.short.ctx == guide.context_key() then return bag_count(guide.short.reagent_id) end
     return nil
+end
+--- Phase 2: does a goal of the live step give the missing reagent (it is collected there)?
+function guide.reagent_in_step()
+    local step = guide.step()
+    if not guide.short or type(step) ~= "table" or type(step.goals) ~= "table" then return false end
+    for i = 1, #step.goals do
+        if guide.reagent_goal(step.goals[i]) then return true end
+    end
+    return false
 end
 
 function guide.goal_completed(goal)
@@ -1280,6 +1291,25 @@ local function compute_goal()
         local first = { marked }
         for j = 1, #base do if base[j] ~= marked then first[#first + 1] = base[j] end end
         order = first
+    end
+    -- Phase 2 (I10, Polestar Quests/Timed.lua): a running timed quest whose objectives are done is handed in before the
+    -- step's other goals (quest/timed.rush).
+    do
+        local okt, tq = pcall(require, "quest/timed")
+        local rush = okt and type(tq) == "table" and type(tq.rush) == "function" and tq.rush() or nil
+        if rush then
+            for j = 1, #goals do
+                local o = goals[j]
+                if type(o) == "table" and o.action == "turnin" and rush[tonumber(o.quest_id) or -1] and not guide.goal_completed(o) then
+                    local base = order or {}
+                    if not order then for k = 1, #goals do base[k] = k end end
+                    local first = { j }
+                    for k = 1, #base do if base[k] ~= j then first[#first + 1] = base[k] end end
+                    order = first
+                    break
+                end
+            end
+        end
     end
     -- 0.1.58 (user 2026-12-09 "Not clicking crystals on ground"; log 03:01-04:32: the Draenethyst Crystal collect of
     -- quest 1389 was an ALONG goal - Polestar's arrow led to it - while the live step's "Accept Noboru the Cudgel" (an
@@ -2494,6 +2524,22 @@ compute_goal_waypoints = function(goal)
             local pos, _, title = guide.waypoint()
             if pos then
                 out[1] = { pos = pos, title = title, wtype = guide.waypoint_type(), own = false }
+            end
+        end
+    end
+    -- Phase 2 (I2): a get / collect goal with no point at all walks to the nearest spawn of its best source in Polestar's
+    -- QuestDB (itemsrc.best: droppers and objects within half the best drop chance, nearest first).
+    if #out == 0 and type(goal) == "table" and index and (goal.action == "get" or goal.action == "collect")
+        and tonumber(goal.target_id or goal.item_id) then
+        local oki, isrc = pcall(require, "itemsrc")
+        local me = safe(function() local m = izi.me() return m and m:get_position() end)
+        if oki and type(isrc) == "table" and me then
+            local okg, gv = pcall(require, "gamever")
+            local cont = okg and type(gv) == "table" and type(gv.continent_of) == "function" and gv.continent_of(me) or nil
+            local b = isrc.best(tonumber(goal.target_id or goal.item_id), me, cont)
+            if b then
+                out[1] = { pos = { x = b.x, y = b.y, z = me.z }, title = (b.name or ("npc " .. tostring(b.id))) .. " (Polestar QuestDB)",
+                    wtype = "itemsrc", own = false, radius = b.r }
             end
         end
     end

@@ -332,12 +332,20 @@
 -- goal holding the step ticked once after the interaction; an accept closing a quest the guide accepts in its next 30 steps refused
 -- (QuestDB exclusive / Codex closedBy); Party: the leader waits at Polestar's "For <name>:" waypoint for that member, no step skip (D3, party.ps_hold); party offers
 -- of escorts / guide-closing quests refused; test_polestar_phase1_0190.lua. Untested in game.
+-- 0.2.73 / Polestar Questing 0.1.91 (Phase 2 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user 2026-12-12 "Start Phase 2"): item sources from Polestar's
+-- QuestDB (tools/import_polestar_quests.py -> data/polestar_items.lua, itemsrc.lua): get goals take droppers / objects, a goal
+-- with no point walks to the nearest best source, a missing reagent no step goal gives is farmed from its best dropper; use
+-- items find the creatures Polestar uses them on; a level goal is passed when finished hand-ins ahead cover the XP, the guide's
+-- grind mob first; keep.lua keeps items the log or the guide ahead needs; the cheapest grey (price x count) is deleted at 2
+-- free slots (D6); timed quests (quest/timed.lua): hand-in first, no hearth / teleport while one runs, warnings at 300 / 60 s;
+-- hearth only on >= 180 s trips saving >= 120 s, a teleport must save max(60 s, 20 %) (travelcost.lua);
+-- test_polestar_phase2_0191.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.72",
+    version = "0.2.73",
     folder = "Polestar_Party",
 }

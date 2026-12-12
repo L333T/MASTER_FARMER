@@ -201,6 +201,16 @@ local function frame(map)
     return frames[map]
 end
 
+--- Phase 2 (itemsrc.lua): a point of UI map `map` at map fractions fx, fy (0-1) in world yards: x, y, continent; nil when
+--- the map is not measured (core.game_ui.get_world_pos_from_map_pos, three corners once per map).
+function M.world_point(map, fx, fy)
+    map, fx, fy = tonumber(map), tonumber(fx), tonumber(fy)
+    if not (map and fx and fy) then return nil end
+    local f = frame(map)
+    if not f then return nil end
+    return f.ox + fx * f.xx + fy * f.yx, f.oy + fx * f.xy + fy * f.yy, f.cont
+end
+
 --- World entries of a category for a faction: { npc, name, x, y, z (nil when unknown), cont, side, cats }.
 function M.world(category, side)
     local key = tostring(category):lower() .. "|" .. tostring(side)

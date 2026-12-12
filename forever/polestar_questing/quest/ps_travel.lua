@@ -659,7 +659,40 @@ function PT.suggested(player, goal, wps)
         end
     end
     if nearest ~= nil and nearest <= PT.TP_FAR then return nil end
+    -- Phase 2 (I20): the guide's teleport line is cast only when it saves max(60 s, 20 %) of the walk (travelcost)
+    if nearest ~= nil then
+        local city = nil
+        for i = 1, #PT.CITIES do if PT.CITIES[i].name == name then city = PT.CITIES[i] end end
+        local okc, tc = pcall(require, "travelcost")
+        local gp = wps and wps[1] and wps[1].pos or nil
+        if city and okc and type(tc) == "table" and gp and type(gp.x) == "number" then
+            local gv = mod("gamever")
+            local gc = gv and type(gv.continent_of) == "function" and safe(function() return gv.continent_of(here) end) or nil
+            local d_land = (gc == nil or gc == city.c) and flat(city, gp) or math.huge
+            local worth, why = tc.teleport_worth(nearest, d_land, player)
+            if not worth then
+                if T.worth_said ~= name .. tostring(why) then
+                    T.worth_said = name .. tostring(why)
+                    trail("travel", "%s not cast: %s", name, tostring(why))
+                end
+                return nil
+            end
+        end
+    end
     return name, "goal"
+end
+
+--- Phase 2 (I10, Polestar Quests/Timed.lua): no teleport and no hearth while a timed quest runs (quest/timed).
+function PT.timed_block(what)
+    local tq = mod("quest/timed")
+    if not tq or type(tq.blocks_travel) ~= "function" then return false end
+    local ok, blocked, q = pcall(tq.blocks_travel)
+    if not ok or not blocked then return false end
+    if T.timed_said ~= q then
+        T.timed_said = q
+        trail("travel", "%s not used: timed quest %s runs (no hearth or teleport until it is handed in)", tostring(what), tostring(q))
+    end
+    return true
 end
 
 -- 0.1.59 (user 2026-12-09, "Mage not casting teleport"; log 16:48:55, 0.1.58): a Mage in Stonetalon with the goal in
@@ -822,6 +855,7 @@ function PT.teleport_tick(player, goal, kind, wps, label)
     end
     if (T.block[name] or 0) > now then return false end
     if now - (T.landed[name] or -1e9) < PT.TP_SETTLE then return false end
+    if PT.timed_block(name) then return false end                          -- Phase 2 (I10)
     if safe(function() return player:is_in_combat() end) == true then return false end
     if safe(function() return player:is_dead() end) == true then return false end
     if PT.carried(player) then
@@ -945,6 +979,7 @@ function PT.hearth_tick(player, kind, label)
     local leg = PT.arrow_leg(player)
     if not leg or leg.kind ~= "hearth" then H.tries = 0 return false end
     if now < H.block or now - H.landed < PT.TP_SETTLE then return false end
+    if PT.timed_block("Hearthstone") then return false end                 -- Phase 2 (I10)
     if safe(function() return player:is_in_combat() end) == true then return false end
     if safe(function() return player:is_dead_or_ghost() end) == true then return false end
     local bags = mod("bags")

@@ -272,9 +272,25 @@ function TK.reagent_short(item_id, rname, index, label)
         TK.farm = f
     end
     f.name, f.index, f.blocked_t = rname or f.name, index, now
-    guide.block_item(item_id, f.name, index)
+    f.reagent_id = f.reagent_id or (type(TK.reagent_id_of) == "function" and TK.reagent_id_of(f.name, index) or nil)   -- Phase 2
+    guide.block_item(item_id, f.name, index, f.reagent_id)
     trail("quest", "%s: item %s refused - missing reagent %s; collecting it (%d s left, then the step is skipped)", tostring(label),
         tostring(item_id), tostring(f.name or "?"), math.max(0, math.floor(TK.REAGENT_FARM - (now - f.t0))))
+end
+--- Phase 2 (I2): the missing reagent's item id - by its name in Polestar's QuestDB items, else the Codex "j" (reagent first)
+--- modifier of the use goal's quest objectives. nil when neither knows it.
+function TK.reagent_id_of(rname, index)
+    local oki, isrc = pcall(require, "itemsrc")
+    local id = oki and type(isrc) == "table" and isrc.id_of(rname) or nil
+    if id then return id end
+    local goal = nil
+    for _, g in ipairs(guide.goals() or {}) do if g.index == index then goal = g end end
+    local okq, pq = pcall(require, "quest/psquests")
+    local r = goal and okq and type(pq) == "table" and pq.rec(goal.quest_id) or nil
+    for _, o in ipairs(type(r) == "table" and type(r.ob) == "table" and r.ob or {}) do
+        if type(o.j) == "table" and tonumber(o.j[1]) then return tonumber(o.j[1]) end
+    end
+    return nil
 end
 function TK.open_others(index)
     local n, gl = 0, guide.goals()

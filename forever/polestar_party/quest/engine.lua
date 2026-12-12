@@ -2371,6 +2371,22 @@ local function item_target(player, goal, item_id)
         local u = targeting.find_named(player, names[i], nil, 40)
         if u and safe(function() return u:is_dead_or_ghost() end) ~= true then return u end
     end
+    -- Phase 2 (I3): the creatures Polestar uses the item on - the goal's npc, the guides' fromNpcs, Codex a / g - nearest
+    -- living one (itemsrc.use_on, targeting.find_npc by get_npc_id)
+    local oki, isrc = pcall(require, "itemsrc")
+    if item_id and oki and type(isrc) == "table" then
+        local ids, best, best_d = {}, nil, nil
+        if tonumber(goal.npc_id) then ids[#ids + 1] = tonumber(goal.npc_id) end
+        for _, n in ipairs(isrc.use_on(item_id)) do ids[#ids + 1] = n end
+        for _, n in ipairs(ids) do
+            local u = targeting.find_npc(player, n, 40)
+            if u and safe(function() return u:is_dead_or_ghost() end) == false then
+                local d = safe(function() return player:distance_to(u) end) or 1e9
+                if not best_d or d < best_d then best, best_d = u, d end
+            end
+        end
+        if best then return best end
+    end
     local step = guide.step()
     local goals = step and step.goals or {}
     local quest_id = tonumber(goal.quest_id)
@@ -2561,14 +2577,79 @@ end
 -- Zygor ".xp" / "Grind to N xp": pull the nearest valid enemy within
 -- ENEMY_SCAN yards of the player, then walk the grind waypoints when none
 -- are in range. Sitting "waiting at" never gained the XP (01:11 log).
+-- Phase 2 (I7, Polestar Engine levelCover): a level goal is passed (held as final, so the step moves on to its hand-ins)
+-- when the XP of the finished quests the guide hands in within its next steps covers what is missing - quests in the log that
+-- are complete (core.quests.is_quest_complete), their full XP from the Codex (psquests rec.x), the missing XP from
+-- unit:get_xp / unit:get_max_xp. Only a target within the next level is judged (the XP of later levels is not known here).
+-- The guide's own grind mob for that level (itemsrc.grind: the level goal's `grind` npc) is fought first.
+function IS.level_target(goal)
+    local text = tostring(goal.line or goal.target or goal.text or "")
+    local n = tonumber(text:match("[Ll]evel%s+(%d+%.?%d*)"))
+    return n
+end
+function IS.level_cover(player, goal)
+    if goal.held then return false end
+    local target = IS.level_target(goal)
+    local lvl = safe(function() return player:get_level() end)
+    local xp = safe(function() return player:get_xp() end)
+    local max = safe(function() return player:get_max_xp() end)
+    if not (target and type(lvl) == "number" and type(xp) == "number" and type(max) == "number" and max > 0) then return false end
+    local whole = math.floor(target)
+    local need
+    if whole == lvl then need = (target - whole) * max - xp
+    elseif whole == lvl + 1 then need = (max - xp) + (target - whole) * max
+    else return false end
+    if need <= 0 then return false end
+    local okp, ps = pcall(require, "quest/polestar")
+    local okq, pq = pcall(require, "quest/psquests")
+    local okk, keep = pcall(require, "keep")
+    if not (okp and okq and okk) or type(ps.turnins_ahead) ~= "function" then return false end
+    local ahead, sum, ids = ps.turnins_ahead() or {}, 0, {}
+    for _, q in ipairs(keep.log_quests()) do
+        local r = pq.rec(q)
+        if ahead[q] and type(r) == "table" and tonumber(r.x)
+            and safe(function() return core.quests.is_quest_complete(q) end) == true then
+            sum = sum + tonumber(r.x)
+            ids[#ids + 1] = tostring(q)
+        end
+    end
+    if sum < need then return false end
+    local why = string.format("%d XP of finished quests to hand in (%s) cover the %d missing - cannot finish it from here",
+        sum, table.concat(ids, ", "), math.floor(need))
+    trail("act", "level %s goal: %s; holding the goal, hand-ins first", tostring(target), why)
+    guide.hold_goal(guide.step_num(), goal.index, "blocked: " .. why)
+    return true
+end
+function IS.grind_unit(player, goal, range)
+    local okp, ps = pcall(require, "quest/polestar")
+    local oki, isrc = pcall(require, "itemsrc")
+    if not (okp and oki) or type(ps.guide_id) ~= "function" then return nil end
+    local row = isrc.grind(ps.guide_id(), IS.level_target(goal))
+    if type(row) ~= "table" or not tonumber(row.npc) then return nil end
+    local g = { index = "grind:" .. tostring(row.npc), action = "kill", target_id = tonumber(row.npc), src_ids = {}, src_names = {},
+        obj_names = {} }
+    local unit, d = guide.find_mob(player, range, g, true)
+    return unit, d, row.npc
+end
+
 local function xp_goal(player, goal, wps, label)
     local now = izi.now()
     if now < ES.g_scan_until then
         return false
     end
     ES.g_scan_until = now + SCAN_GAP
+    if IS.level_cover(player, goal) then return true end                      -- Phase 2 (I7)
     local limit = tonumber(targeting.ENEMY_SCAN) or 50
     local range = math.min(gui.slider("pull_radius", limit), limit)
+    do                                                                        -- Phase 2 (I7): the guide's grind mob first
+        local gu, gd, gnpc = IS.grind_unit(player, goal, range)
+        if gu then
+            trail("act", "xp grind: the guide's mob %s (npc %s) at %.0f yd", tostring(safe(function() return gu:get_name() end)),
+                tostring(gnpc), gd or -1)
+            engage(player, gu, "Guide: " .. (label or "grinding"))
+            return true
+        end
+    end
     local unit, d = nearest_xp_enemy(player, range)
     if not unit then
         return false
@@ -3800,6 +3881,49 @@ end
 
 local GOAL = { prof = prof_goal, train = train_goal, buy = buy_goal, walk_to = walk_to, dialog = dialog_goal,
     item = item_goal, object = object_goal, kill = kill_goal, xp = xp_goal }
+
+-- Phase 2 (I2, docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md): a reagent the game asked for that no goal of the step gives
+-- (the 0.1.89 farm only reopened such a goal) is farmed from its best dropper in Polestar's QuestDB: the nearest spawn of a
+-- dropper within half the best drop chance (itemsrc.best). Its mobs in range are fought as a kill goal of their own; with
+-- none in sight the bot walks to the spawn. TK.reagent_tick still ends it (the reagent in the bags) or skips the step after
+-- TK.REAGENT_FARM s. Object sources are not farmed here (no click target without a goal).
+IS.FARM_ARRIVE = 25
+function IS.reagent_farm(player)
+    local f = TK.farm
+    if not f or not f.reagent_id or f.ctx ~= guide.context_key() then return false end
+    if not guide.item_blocked(f.item_id) or guide.reagent_in_step() then return false end
+    local oki, isrc = pcall(require, "itemsrc")
+    if not oki or type(isrc) ~= "table" then return false end
+    local me = safe(function() return player:get_position() end)
+    if not me then return false end
+    local okg, gv = pcall(require, "gamever")
+    local cont = okg and type(gv) == "table" and type(gv.continent_of) == "function" and gv.continent_of(me) or nil
+    local ids = isrc.droppers(f.reagent_id)
+    if #ids == 0 then return false end
+    local label = "farm " .. tostring(f.name or ("item " .. f.reagent_id))
+    local g = { index = "reagent:" .. tostring(f.reagent_id), action = "kill", src_ids = ids, src_names = {}, obj_names = {},
+        target = nil, target_id = nil }
+    if GOAL.kill(player, g, "kill", {}, label) then return true end
+    local b = f.spot
+    if not b or not f.spot_t or izi.now() - f.spot_t > 30 then
+        b = isrc.best(f.reagent_id, me, cont)
+        if b and b.kind ~= "npc" then b = nil end
+        f.spot, f.spot_t = b, izi.now()
+        if b and f.spot_said ~= b.id then
+            f.spot_said = b.id
+            trail("quest", "reagent %s: farming npc %d (%.0f%% drop) at %.0f yd (Polestar QuestDB)", tostring(f.name), b.id,
+                b.chance or 0, b.dist or -1)
+        end
+    end
+    if not b then return false end
+    local dest = { x = b.x, y = b.y, z = me.z }
+    if geometry.distance_flat(me, dest) <= IS.FARM_ARRIVE then
+        state.set_note("Quest", "Guide: " .. label .. " - waiting for a spawn")
+        return true
+    end
+    walk_to(dest, "Guide: " .. label, IS.FARM_ARRIVE)
+    return true
+end
 local g_step_retried, g_step_hold_logged, g_unknown_logged = nil, nil, nil
 
 tick_inner = function(player)
@@ -3897,6 +4021,7 @@ tick_inner = function(player)
     npc.settle_hold()                                    -- 1.2.173: walk on once a quest dialog is done
     if TK.tick_bag_starters(player) then return end
     if IS.policy_tick(player) then return end                -- Phase 1 (user 2026-12-12): escorts, group quests, choice steps
+    if IS.reagent_farm(player) then return end              -- Phase 2 (I2): a reagent no step goal gives
     if IS.step_watchdog(player) then return end
     probe("q:learn_npc_id")
     guide.learn_npc_id(player)

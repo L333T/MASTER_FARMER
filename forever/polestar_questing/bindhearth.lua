@@ -188,6 +188,28 @@ function M.consider(player, goal, kind, wps, label)
     if d_here < M.MIN_WALK or (d_here - d_bind) < M.SAVE then
         return false
     end
+    -- Phase 2 (I20, Polestar Nav/Travel.lua): a trip of at least 180 s that the hearth shortens by at least 120 s
+    -- (travelcost.hearth_worth: 7 yd/s, x1.6 mounted, the hearth 15 s) - on top of the yard rules above
+    do
+        local okc, tc = pcall(require, "travelcost")
+        if okc and type(tc) == "table" then
+            local worth, why = tc.hearth_worth(d_here, d_bind, player)
+            if not worth then
+                if st.worth_said ~= key then st.worth_said = key trail("Hearthstone not used for %s: %s", key, tostring(why)) end
+                return false
+            end
+        end
+    end
+    -- Phase 2 (I10): never while a timed quest runs (quest/timed)
+    do
+        local okt, tq = pcall(require, "quest/timed")
+        local blocked, q = false, nil
+        if okt and type(tq) == "table" and type(tq.blocks_travel) == "function" then blocked, q = tq.blocks_travel() end
+        if blocked then
+            if st.timed_said ~= q then st.timed_said = q trail("Hearthstone not used: timed quest %s runs", tostring(q)) end
+            return false
+        end
+    end
     local cg = continent(gp)
     if cg == nil or bind.cont == nil or cg ~= bind.cont then return false end
     if safe(function() return player:is_in_combat() end) == true then return false end

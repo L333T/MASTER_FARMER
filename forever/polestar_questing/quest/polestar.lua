@@ -320,6 +320,15 @@ function M.engine_goal(g)
             end
         end
     end
+    -- Phase 2 (I2): a "get" goal with no source in the static import takes its droppers and objects from Polestar's QuestDB
+    -- (itemsrc, data/polestar_items.lua).
+    if action == "get" and item_id and #src_ids == 0 and #obj_names == 0 then
+        local oki, isrc = pcall(require, "itemsrc")
+        if oki and type(isrc) == "table" then
+            for _, n in ipairs(isrc.droppers(item_id)) do src_ids[#src_ids + 1] = n end
+            for _, n in ipairs(isrc.object_names(item_id)) do add_name(obj_names, seen_o, n) end
+        end
+    end
     return {
         action = action,
         quest_id = id(g.quest_id),
@@ -950,32 +959,55 @@ end
 --- Phase 1 (I8): the quests the guide accepts from the live step on, at most M.ACCEPT_AHEAD steps: { [quest] = step }.
 --- Read at most every TRAIN_AHEAD_GAP s per guide and live step; {} when Polestar answers nothing.
 M.ACCEPT_AHEAD = 30
-local AA = { t = -1e9, key = nil, set = {} }
-function M.accepts_ahead()
+-- Phase 2 (I12): the same pass collects the items the guide's open goals need ahead (keep.lua): { [item] = step }.
+M.ITEM_VERBS = { collect = true, get = true, use = true, loot = true, deliver = true, give = true }
+local AA = { t = -1e9, key = nil, set = {}, items = {}, turnins = {} }
+local function scan_ahead()
     local ns = M.api()
-    if not ns or type(ns.get_step) ~= "function" or safe(ns.is_loaded) ~= true then return {} end
+    if not ns or type(ns.get_step) ~= "function" or safe(ns.is_loaded) ~= true then return nil end
     local g = safe(ns.get_guide)
     local live = type(g) == "table" and tonumber(g.live_step) or 0
     local count = type(g) == "table" and tonumber(g.step_count) or 0
-    if live < 1 or count < 1 then return {} end
+    if live < 1 or count < 1 then return nil end
     local t = now()
     local key = tostring(g.id or "") .. "#" .. live
-    if AA.key == key and t - AA.t >= 0 and t - AA.t < M.TRAIN_AHEAD_GAP then return AA.set end
-    AA.t, AA.key, AA.set = t, key, {}
+    if AA.key == key and t - AA.t >= 0 and t - AA.t < M.TRAIN_AHEAD_GAP then return AA end
+    AA.t, AA.key, AA.set, AA.items, AA.turnins = t, key, {}, {}, {}
     for i = live, math.min(count, live + M.ACCEPT_AHEAD - 1) do
         local s = safe(ns.get_step, i)
         if type(s) == "table" and not SHUT[s.status or ""] and type(s.goals) == "table" then
             for j = 1, #s.goals do
                 local goal = s.goals[j]
-                local q = type(goal) == "table" and tonumber(goal.quest_id) or nil
-                if q and q > 0 and type(goal.type) == "string" and goal.type:lower() == "accept"
-                    and goal.is_complete ~= true and not SHUT[goal.status or ""] and AA.set[q] == nil then
+                local open = type(goal) == "table" and goal.is_complete ~= true and not SHUT[goal.status or ""]
+                local verb = open and type(goal.type) == "string" and goal.type:lower() or ""
+                local q = open and tonumber(goal.quest_id) or nil
+                if q and q > 0 and verb == "accept" and AA.set[q] == nil then
                     AA.set[q] = tonumber(s.num) or i
+                end
+                if q and q > 0 and verb == "turnin" and AA.turnins[q] == nil then
+                    AA.turnins[q] = tonumber(s.num) or i
+                end
+                local it = open and tonumber(goal.item_id) or nil
+                if it and it > 0 and M.ITEM_VERBS[verb] and AA.items[it] == nil then
+                    AA.items[it] = tonumber(s.num) or i
                 end
             end
         end
     end
-    return AA.set
+    return AA
+end
+function M.accepts_ahead()
+    local a = scan_ahead()
+    return a and a.set or {}
+end
+function M.items_ahead()
+    local a = scan_ahead()
+    return a and a.items or {}
+end
+--- Phase 2 (I7): the quests the guide hands in from the live step on, at most ACCEPT_AHEAD steps: { [quest] = step }.
+function M.turnins_ahead()
+    local a = scan_ahead()
+    return a and a.turnins or {}
 end
 
 --- Phase 1 (D3, user 2026-12-12 "Follow Polestar's hold"): the player Polestar's live waypoint waits for - its label reads

@@ -574,6 +574,10 @@ function vendor.quest_related(item_id)
         end
     end
     if next(qi.starts(item_id)) ~= nil then return "starts a quest" end
+    -- Phase 2 (I12): needed by a quest in the log or by the guide ahead, per Polestar's own data (keep.lua)
+    local okk, keep = pcall(require, "keep")
+    local why = okk and type(keep) == "table" and keep.why(item_id) or nil
+    if why then return why end
     return nil
 end
 
@@ -689,7 +693,7 @@ local function cheapest(list, accept)
             local price = type(info.sell_price) == "number" and info.sell_price or 0
             local stack_max = type(info.stack_count) == "number" and info.stack_count or 1
             local count = type(e.count) == "number" and e.count or 1
-            local v = (stack_max + count) * price / 2
+            local v = count * price                          -- Phase 2 (D6, Polestar QoL/Space): sell price x count
             if best_v == nil or v < best_v then best, best_v = e, v end
         end
     end
@@ -720,12 +724,13 @@ function vendor.low_level_supply(player, list, food, water)
     end)
 end
 
---- Delete the cheapest grey item (or a low-level food / water stack) - only with no free bag slot. True when one was deleted.
-function vendor.destroy_cheapest_junk(player, why)
+--- Delete the cheapest grey item (or, with no free bag slot, a low-level food / water stack). `at_free` (default 0): act only
+--- with at most that many free slots. True when one was deleted.
+function vendor.destroy_cheapest_junk(player, why, at_free)
     if not player or gui.is_on("delete_junk") ~= true then return false end
     if safe(function() return player:is_dead() end) == true then return false end
     local free = tonumber(safe(function() return bags.free_slots(player) end))
-    if free == nil or free > 0 then return false end
+    if free == nil or free > (tonumber(at_free) or 0) then return false end
     local keep = keep_ids(player)
     local food, water = bags.food_water(player)
     local list = bags.list(player)
@@ -740,9 +745,26 @@ function vendor.destroy_cheapest_junk(player, why)
         return nil
     end)
     if best then return destroy_slot(best, why or "bags full") end
+    if free > 0 then return false end                    -- low-level food / water only with the bags full
     local low = vendor.low_level_supply(player, list, food, water)
     if low and not keep[low.item_id] then return destroy_slot(low, (why or "bags full") .. ", low-level food / water") end
     return false
+end
+
+-- Phase 2 (D6, user 2026-12-12 "Grey delete at 2 slots"; Polestar QoL bagsLow = 2): with at most SPACE_FREE free general
+-- slots the cheapest grey stack (sell price x count) is deleted, out of combat, one every SPACE_GAP s; never an item a quest
+-- or the guide still needs (vendor.quest_related -> keep.lua) and never a quest-class item.
+vendor.SPACE_FREE = 2
+vendor.SPACE_GAP = 3
+vendor._space_t = -1e9
+function vendor.space_tick(player)
+    if not player then return false end
+    local now = izi.now()
+    if now - vendor._space_t < vendor.SPACE_GAP and now >= vendor._space_t then return false end
+    vendor._space_t = now
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    if safe(function() return player:is_casting_spell() end) == true then return false end
+    return vendor.destroy_cheapest_junk(player, "bags low (" .. vendor.SPACE_FREE .. " free slots or fewer)", vendor.SPACE_FREE)
 end
 
 -- SOUL SHARD CAP (2.208.0, RestedXP maxSoulShards): a warlock keeps at most
@@ -1744,6 +1766,7 @@ function vendor.tick(player)
         if okm and type(mer) == "table" and type(mer.scan) == "function" then pcall(mer.scan, player) end
     end
     vendor.cap_soul_shards(player)      -- 2.208.0
+    vendor.space_tick(player)           -- Phase 2 (D6): grey delete at 2 free slots
     local quest_repair = false
     if gui.is_on("use_quest") and gui.is_on("repair") and (state.vendor.lack_gold or 0)
         <= (safe(function() return core.inventory.get_gold() end) or 0) then
