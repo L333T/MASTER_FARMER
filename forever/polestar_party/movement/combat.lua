@@ -38,6 +38,17 @@
 --     wounded and moving away - chases at once (no chase gap, re-path at 1 yd)
 --     and holds the GUI melee distance (+1 yd), even for a Shaman whose engage
 --     distance is Lightning Bolt range.
+--   * CHASE BY CLASS (Polestar Questing 0.1.83 / Party 0.2.63, user 2026-12-11: "Ensure players chase fleeing enemy
+--     targets, and keep casting until the enemy target is dead. Use the player class to determine how a specific player
+--     should chase"): C.chase_role(player, yards) - Warrior, Paladin, Rogue: "melee"; Mage, Priest, Warlock, Hunter:
+--     "ranged"; Shaman, Druid by the engage distance asked for (melee when it is a melee distance).
+--       - melee: a running target is chased inside the GUI melee distance (as since 1.2.28), for every melee class even
+--         when the engage distance asked for was a ranged one (a Paladin's Judgement);
+--       - ranged: a running target IN COMBAT flags the chase too; the caster closes to FLEE_RANGED_MARGIN yd inside its
+--         engage range, and while the target is still in range but past that it keeps walking after it AND returns true -
+--         the rotation casts on the move (smart.lua FLEE: instants, or a cast that lands before the target leaves range);
+--       - while a target runs (within FLEE_FOLLOW_MAX yd) the "no way closer" clock does not run: a runner is never
+--         marked unreachable for keeping its distance. The measured speed is C.flee_speed(guid).
 -- ============================================================================
 
 local R = require("movement/core")
@@ -66,6 +77,8 @@ local DEFAULT_MELEE_DANGER = 8
 local BEHIND_DEG, BEHIND_YD, FRONT_GAP, FRONT_TIME = 110, 12, 6.0, 2.0
 local FLEE_SPEED, FLEE_SPEED_HURT, FLEE_HURT_HP, FLEE_HOLD = 1.5, 0.5, 35, 4.0
 local FLEE_CHASE_GAP, FLEE_CHASE_REPATH = 0.25, 1.0
+local FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX = 6, 60      -- 0.1.83: yd inside the cast range a caster keeps; chase limit
+C.FLEE_RANGED_MARGIN, C.FLEE_FOLLOW_MAX = FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX
 local PENDING_MAX = 3.0        -- audit 1.19.0: s a kite / flee answer is waited for (a lost callback held it forever)
 
 local st = {
@@ -179,13 +192,15 @@ end
 
 --- 1.2.28: is the target running away? Sampled every 0.25 s; once seen it stays
 --- flagged while the target moves and is out of position.
-local function target_fleeing(unit, guid, range, t, band)
+local function target_fleeing(unit, guid, range, t, band, combat_only)
     local f = st.fl
     if not f or f.guid ~= guid then
         st.fl = { guid = guid, range = range, t = t, on = false }
         return false
     end
     local moving = select(2, pcall(unit.is_moving, unit)) == true
+    -- 0.1.83: a caster's runner must be in combat (a patrol walking off before the pull is no runner)
+    if combat_only and select(2, pcall(unit.is_in_combat, unit)) ~= true then f.on = false return false end
     if f.on then
         if moving and range > band then return true end
         f.on = false
@@ -198,7 +213,7 @@ local function target_fleeing(unit, guid, range, t, band)
     local okh, hp = pcall(unit.get_health_percentage, unit)
     local hurt = okh and type(hp) == "number" and hp <= FLEE_HURT_HP
     if speed >= FLEE_SPEED or (hurt and speed >= FLEE_SPEED_HURT) then
-        f.on = true
+        f.on, f.speed = true, speed
         R.trail("move", "target is fleeing (%.1f yd/s, %.0f yd away) - chasing at once", speed, range)
         return true
     end
@@ -259,6 +274,45 @@ function C.chasing_fleeing(guid)
     return guid ~= nil and st.fl ~= nil and st.fl.guid == guid and st.fl.on == true
 end
 
+--- 0.1.83: the runner's measured speed away from the player (yd/s), or nil when `guid` is not running.
+function C.flee_speed(guid)
+    if not C.chasing_fleeing(guid) then return nil end
+    return tonumber(st.fl.speed)
+end
+
+--- 0.1.83: how this player chases - "melee" or "ranged" - by class (unit:get_class, enums.class_id); the hybrids
+--- (Shaman, Druid) and an unknown class by the engage distance asked for.
+local MELEE_CLASS = { WARRIOR = true, PALADIN = true, ROGUE = true }
+local RANGED_CLASS = { MAGE = true, PRIEST = true, WARLOCK = true, HUNTER = true }
+function C.chase_role(player, yards)
+    local okc, cls = pcall(player.get_class, player)
+    local oke, enums = pcall(require, "common/enums")
+    local ids = oke and type(enums) == "table" and type(enums.class_id) == "table" and enums.class_id or nil
+    if okc and type(cls) == "number" and ids then
+        for name in pairs(MELEE_CLASS) do if ids[name] == cls then return "melee" end end
+        for name in pairs(RANGED_CLASS) do if ids[name] == cls then return "ranged" end end
+    end
+    return ((tonumber(yards) or 20) <= MELEE_YARDS) and "melee" or "ranged"
+end
+
+--- The chase walk toward `unit` (re-pathed when it moved; a runner at once).
+local function chase_walk(unit, t, running, melee, los, reach)
+    local okp, pos = pcall(unit.get_position, unit)
+    if not okp or not pos then return end
+    local tx, ty = R.xyz(pos)
+    local gx, gy = N.destination()
+    local chasing = N.mode() == "combat" and N.busy()
+    local moved = (not gx or not tx) or R.dist2(gx, gy, tx, ty) > (running and FLEE_CHASE_REPATH or CHASE_REPATH)
+    if not chasing or (moved and (t - (st.chase_t or 0)) >= (running and FLEE_CHASE_GAP or CHASE_GAP)) then
+        st.chase_t = t
+        -- 0.1.61 (R2): ranged and out of sight - the nearest spot that sees the target (AXIOM move_to_sight)
+        if melee or los or not N.sight_walk(pos, reach) then
+            N.nav_to(pos, true, "combat")
+        end
+    end
+end
+C._chase_walk = chase_walk
+
 --- 1.2.65: AXIOM's floor / path answer is still awaited.
 local function nav_waiting()
     return (type(N.pending) == "function" and N.pending() == true) or (type(N.awaiting_path) == "function" and N.awaiting_path() == true)
@@ -296,16 +350,18 @@ function C.combat_engage(player, unit, yards)
     -- 1.2.28: a melee class chases a running target and holds the melee distance
     local running = false
     -- A hybrid using a ranged spell keeps its requested engagement band.
-    -- Class alone must not turn a 30-yard cast into a melee chase.
-    if yards <= MELEE_YARDS then
-        local my = melee_yards()
-        if target_fleeing(unit, guid, range, t, math.max(1, my - 0.5)) then
-            running = true
-            yards = my
-        end
+    -- 0.1.83: the CLASS decides how a runner is chased (C.chase_role): a melee class inside the melee distance, a caster
+    -- inside its own cast range (FLEE_RANGED_MARGIN yd in), casting on the move.
+    local role = C.chase_role(player, yards)
+    local melee_chase = role == "melee" or yards <= MELEE_YARDS
+    local my = melee_yards()
+    if target_fleeing(unit, guid, range, t, melee_chase and math.max(1, my - 0.5) or 1, not melee_chase) then
+        running = true
+        if melee_chase then yards = my end
     end
     local melee = yards <= MELEE_YARDS
     local reach = melee and yards or math.max(MELEE_YARDS, yards - (C.pull_band or CHASE_BAND))
+    if running and not melee then reach = math.max(MELEE_YARDS, yards - FLEE_RANGED_MARGIN) end
     local hold = melee and (yards + 1) or yards
     local ready = los and range <= hold
 
@@ -370,8 +426,20 @@ function C.combat_engage(player, unit, yards)
         end
     end
 
+    -- 0.1.83: a caster's runner still inside the cast range but past the margin (after the Blink check:
+    -- Blink Away's no-walk-back wins): walk after it and fight on the move
+    -- (true: the rotation casts what lands - smart.lua FLEE). No turn here: the walk heads at the target (never turn
+    -- during an active walk).
+    if running and not melee and los and range <= hold then
+        st.best, st.best_t, st.pend0 = range, t, nil
+        chase_walk(unit, t, running, melee, los, reach)
+        return true
+    end
+
     -- closing
     if not nav_waiting() then st.pend0 = nil end   -- 1.2.65
+    -- 0.1.83: a runner keeping its distance is chased, never marked unreachable for it (up to FLEE_FOLLOW_MAX yd)
+    if running and range <= FLEE_FOLLOW_MAX then st.best, st.best_t = range, t end
     if st.best == nil or range < st.best - CHASE_GAIN then
         st.best, st.best_t = range, t
     elseif nav_waiting() and (t - (st.pend0 or t)) < 60 then
@@ -386,20 +454,7 @@ function C.combat_engage(player, unit, yards)
         st.best, st.best_t = range, t
         return false
     end
-    local okp, pos = pcall(unit.get_position, unit)
-    if okp and pos then
-        local tx, ty = R.xyz(pos)
-        local gx, gy = N.destination()
-        local chasing = N.mode() == "combat" and N.busy()
-        local moved = (not gx or not tx) or R.dist2(gx, gy, tx, ty) > (running and FLEE_CHASE_REPATH or CHASE_REPATH)
-        if not chasing or (moved and (t - (st.chase_t or 0)) >= (running and FLEE_CHASE_GAP or CHASE_GAP)) then
-            st.chase_t = t
-            -- 0.1.61 (R2): ranged and out of sight - the nearest spot that sees the target (AXIOM move_to_sight)
-            if melee or los or not N.sight_walk(pos, reach) then
-                N.nav_to(pos, true, "combat")
-            end
-        end
-    end
+    chase_walk(unit, t, running, melee, los, reach)
     return false
 end
 

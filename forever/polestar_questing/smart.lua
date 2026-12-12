@@ -2160,6 +2160,33 @@ function c.self_would_break(e)
     return nil
 end
 
+-- Polestar Questing 0.1.83 / Party 0.2.63 (user 2026-12-11: "keep casting until the enemy target is dead ... a casting
+-- class should stay within there casting range, and use instant cast spells on fleeing enemy targets"). While the target
+-- runs (c.tfleeing: movement/combat's chase flag or the rotation's own sample) a targeted spell with a cast time or a
+-- channel goes out only when it lands: the player stands still and the target, at its measured speed away
+-- (movement/combat C.flee_speed, else FLEE.SPEED yd/s), is still inside the spell's own maximum range
+-- (izi spell.maximum_range, else FLEE.RANGE) when the cast ends. Otherwise the entry is skipped, so the instants further
+-- down the list (Fire Blast, Frost Shock, Shadow Word: Pain, Arcane Shot ...) fire on the move. Instants and spells
+-- usable while moving are never held by it. smart.FLEE.refuse(e) -> reason or nil.
+smart.FLEE = { SPEED = 4.0, RANGE = 30, SLACK = 0.25, EDGE = 1.0 }
+function smart.FLEE.refuse(e)
+    if not T or e.self or e.role == "heal" or not c.tfleeing() then return nil end
+    local sp = spell_of(e)
+    if not sp then return nil end
+    local ct = CHANNEL[e.name] and channel_seconds(e.name) or (tonumber(safe(function() return cast_seconds(sp) end)) or 0)
+    if ct <= 0 or safe(sp.is_usable_while_moving, sp) == true then return nil end
+    if c.moving() then return "target fleeing: instants only while chasing" end
+    local mc = package.loaded["movement/combat"]
+    local g = safe(T.get_guid, T)
+    local v = mc and type(mc.flee_speed) == "function" and tonumber(mc.flee_speed(g)) or nil
+    if not v or v <= 0 then v = smart.FLEE.SPEED end
+    local mx = tonumber(safe(function() return sp.maximum_range end))
+    if not mx or mx <= 0 then mx = smart.FLEE.RANGE end
+    local d = tonumber(c.dist()) or 99
+    if d + v * (ct + smart.FLEE.SLACK) <= mx - smart.FLEE.EDGE then return nil end
+    return string.format("target fleeing: %.1f s cast would land out of range (%.0f yd, %.1f yd/s)", ct, d, v)
+end
+
 local function try(e, role_cond, opening)
     if not opening and not usable(e) then why_not[e.name] = "unticked / not in use" return false end
     if built.class == enums.class_id.SHAMAN then
@@ -2193,6 +2220,10 @@ local function try(e, role_cond, opening)
     end
     if not e.self and e.role ~= "heal" and T then
         local why = ck_refuse(e)                 -- 1.16.0: CC / immunity / DoT / facing
+        if why then why_not[e.name] = why return false end
+    end
+    do                                           -- 0.1.83: a fleeing target - only what lands
+        local why = smart.FLEE.refuse(e)
         if why then why_not[e.name] = why return false end
     end
     -- 1.2.171: crowd control for self-cast area spells

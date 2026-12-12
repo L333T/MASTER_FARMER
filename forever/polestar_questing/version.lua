@@ -425,6 +425,16 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.83 (2026-12-11, user: "Ensure players chase fleeing enemy targets, and keep casting until the enemy target is dead. Use
+-- the player class to determine how a specific player should chase ... melee ... within melee range ... a casting class
+-- ... within there casting range, and use instant cast spells on fleeing enemy targets"):
+--   * movement/combat.lua C.chase_role: Warrior / Paladin / Rogue chase a runner inside the melee distance (a Paladin too
+--     when its engage distance was a ranged one); Mage / Priest / Warlock / Hunter keep it inside their cast range (6 yd
+--     in), walking after it while it is still in range and casting on the move; Shaman / Druid by the engage distance.
+--   * a runner (within 60 yd) is never marked "no way closer / unreachable" for keeping its distance.
+--   * smart.lua smart.FLEE: at a runner a cast-time / channelled spell goes out only standing and only when it lands
+--     before the target leaves the spell's own maximum range (measured flee speed); else the instants fire.
+--   * Blink Away's no-walk-back still wins. Readable release. Untested in game.
 -- 0.1.82 (2026-12-11, user: "Avoid attacking targets that players not in the party are in combat with ... search for enemy
 -- targets 360 degrees around player x, y, z position in a 100 yard circle ... compatible with the Axiom navigation enemy
 -- target avoidance"):
@@ -469,6 +479,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.82",
+    version = "0.1.83",
     folder = "Polestar_Questing",
 }
