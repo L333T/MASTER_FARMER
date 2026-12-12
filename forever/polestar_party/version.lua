@@ -325,12 +325,19 @@
 -- aoe + damage); pet rows stay with the pet maintenance (out of combat, pets.maintain); Fireball waits only for a slowing
 -- bolt that can cast now (c.can_cast: cooldown, school lock, silence, power); Cold Snap honours the Ice Barrier / Ice Block
 -- boxes; Cure Poison / Cure Disease / Purge are listed under a Utility section. Untested in game.
+-- 0.2.72 / Polestar Questing 0.1.90 (Phase 1 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user 2026-12-12 "Start Phase 1"): quest facts from Polestar's own
+-- files, regenerated per release (tools/import_polestar_quests.py -> data/polestar_quests.lua; Codex lists from Polestar_Codex.toc);
+-- escort quests always skipped (D1); group / elite quests skipped solo, done by a party of the guide's size with no elite more than
+-- 2 levels above (D2, quest/psquests); a step waiting for Polestar's question skipped after 30 s (D10); a quest-less interact / use
+-- goal holding the step ticked once after the interaction; an accept closing a quest the guide accepts in its next 30 steps refused
+-- (QuestDB exclusive / Codex closedBy); Party: the leader waits at Polestar's "For <name>:" waypoint for that member, no step skip (D3, party.ps_hold); party offers
+-- of escorts / guide-closing quests refused; test_polestar_phase1_0190.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.71",
+    version = "0.2.72",
     folder = "Polestar_Party",
 }

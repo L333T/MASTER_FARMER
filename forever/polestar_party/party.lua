@@ -1820,6 +1820,40 @@ function party.leader_holds()
     return false
 end
 
+--- Phase 1 (D3, user 2026-12-12 "Follow Polestar's hold"): Polestar's live waypoint reads "For <name>:" and <name> is an online
+--- member of this party other than me, and I lead it - the guide waits for that member there. Returns the member's name, or
+--- nil. While it answers, the quest engine walks to the waypoint and fights as usual (party.urgent assists) but never skips the
+--- step (engine IS.party_hold: the step watchdog and the choice-step skip are paused).
+party._ps_hold = { name = nil, said = nil }
+function party.ps_hold()
+    local s = mod("settings")
+    local h = party._ps_hold
+    if not (s ~= nil and type(s.party_mode) == "function" and s.party_mode() == 1) then h.name = nil return nil end
+    if not P.active or type(P.me) ~= "table" or type(P.lead) ~= "table" or P.lead.key ~= P.me.key then h.name = nil return nil end
+    local ps = mod("quest/polestar")
+    local want = nil
+    if ps and type(ps.hold_for) == "function" then
+        local ok, v = pcall(ps.hold_for)
+        if ok then want = v else report("polestar.hold_for", v) end
+    end
+    if type(want) ~= "string" or want == "" then h.name = nil return nil end
+    local short = want:match("^([^%-]+)") or want
+    for _, m in ipairs(P.members or {}) do
+        if type(m) == "table" and m.key ~= P.me.key and m.online ~= false and type(m.name) == "string"
+            and m.name:lower() == short:lower() then
+            if h.said ~= m.name then
+                h.said = m.name
+                trail("Polestar holds the step for %s (waypoint \"For %s:\") - waiting there, no step skip", m.name, want)
+            end
+            h.name = m.name
+            set_note("Party: Polestar waits here for " .. m.name)
+            return m.name
+        end
+    end
+    h.name = nil
+    return nil
+end
+
 --- 0.2.52 (party/bagjoin.lua): the units of the other online party members this client can see (Party Mode on, a party running).
 function party.member_units()
     local out = {}
@@ -1834,7 +1868,7 @@ function party.member_units()
 end
 
 function party.status()
-    return { state = lifecycle.state(), decision = P.decision, leader = P.lead, leader_why = P.leader_why, leash = P.R.leash,
+    return { state = lifecycle.state(), active = P.active == true, decision = P.decision, leader = P.lead, leader_why = P.leader_why, leash = P.R.leash,
         members = P.members, holdings = P.holdings, dists = P.dists }
 end
 

@@ -120,7 +120,8 @@ local extra = { expand_at = nil, step = nil, step_at = nil, blocked = nil, said 
 
 local function zero_stats()
     stats = { queued = 0, accepted = 0, confirmed = 0, expired = 0, ignored_other_quest = 0, ignored_unidentified = 0,
-        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0, party_offers = 0, ignored_done = 0 }
+        no_popup = 0, log_full = 0, pushed = 0, share_no_index = 0, expanded = 0, party_offers = 0, ignored_done = 0,
+        ignored_escort = 0, ignored_closes_guide = 0 }
 end
 zero_stats()
 
@@ -496,8 +497,26 @@ function quests.blocked()
 end
 
 --- Is an offer for `quest_id` (nil = not identified) something to accept? true, or false with the stat to count.
+--- Phase 1 (docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md): an offer no rule may take, whoever pushed it - an escort quest
+--- (user 2026-12-12 D1: "Always skip") or one whose taking closes a quest my guide accepts in its next steps (QuestDB exclusive
+--- set / Codex closedBy, I8). The reason key, or nil.
+function quests.refused(quest_id)
+    if not quest_id then return nil end
+    local okq, pq = pcall(require, "quest/psquests")
+    if not okq or type(pq) ~= "table" then return nil end
+    if pq.is_escort(quest_id) then return "ignored_escort" end
+    local okp, ps = pcall(require, "quest/polestar")
+    local ahead = okp and type(ps) == "table" and type(ps.accepts_ahead) == "function" and ps.accepts_ahead() or {}
+    for _, x in ipairs(pq.closes(quest_id)) do
+        if ahead[x] and x ~= quest_id and not flagged_completed(x) then return "ignored_closes_guide", x end
+    end
+    return nil
+end
+
 local function allowed(quest_id, leader, now, origin)
     local usable_leader = type(leader) == "table" and leader.is_self ~= true
+    local refused = quests.refused(quest_id)
+    if refused then return false, refused end
     if origin == "party" then                                                  -- 0.2.69: a member's push
         if quest_id and flagged_completed(quest_id) then return false, "ignored_done" end
         stats.party_offers = stats.party_offers + 1

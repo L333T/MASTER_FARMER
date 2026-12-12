@@ -581,10 +581,65 @@ function M.tickable_tasks(step, guide_id, t)
     return out
 end
 
+-- Phase 1 (I-verbs, docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md): Polestar closes a quest-less "interact" / "use" goal
+-- itself only once a LATER quest goal of the step is done (Engine Own.laterQuestDone). With no later quest goal it holds the
+-- step for good. Such a goal is ticked once (toggle_goal) when it is the step's only open goal and the bot sent an interact /
+-- object use / item use (actlog.since) after it became so, then waited QUESTLESS_SETTLE s for Polestar to see it itself.
+-- Quest-less "kill" goals are left to Polestar and the step watchdog (no kill is stamped per goal).
+M.QUESTLESS_VERBS = { interact = true, use = true }
+M.QUESTLESS_SETTLE = 3
+local questless_since = {}             -- "<guide>|<step>|<goal>" -> time it became the step's only open goal
+function M.tickable_questless(step, guide_id, t, since)
+    local out = {}
+    if type(step) ~= "table" or type(step.goals) ~= "table" then return out end
+    local raw, open, open_n = step.goals, nil, 0
+    for i = 1, #raw do
+        local g = raw[i]
+        local verb = type(g.type) == "string" and g.type:lower() or ""
+        if verb ~= "note" and verb ~= "task" and not M.counts_as_complete(g) then
+            open_n = open_n + 1
+            open = { g = g, i = i, verb = verb }
+        end
+    end
+    local base = tostring(guide_id) .. "|" .. tostring(step.num)
+    if open_n ~= 1 or not M.QUESTLESS_VERBS[open.verb] or id(open.g.quest_id) or open.g.optional == true then
+        for k in pairs(questless_since) do
+            if k:sub(1, #base + 1) == base .. "|" then questless_since[k] = nil end
+        end
+        return out
+    end
+    for j = open.i + 1, #raw do
+        if id(raw[j].quest_id) then return out end   -- Polestar closes it once that later quest goal is done
+    end
+    local k = base .. "|" .. tostring(open.g.index)
+    if ticked[k] then return out end
+    questless_since[k] = questless_since[k] or t
+    local ago = type(since) == "function" and since() or nil
+    if ago == nil or t - ago < questless_since[k] then return out end      -- no action since it became the open goal
+    if ago < M.QUESTLESS_SETTLE then return out end                          -- give Polestar a moment to see it itself
+    local tr = tries[k]
+    if tr and (tr.n >= TASK_TRIES or t - tr.t < TASK_RETRY) then return out end
+    out[#out + 1] = tonumber(open.g.index)
+    return out
+end
+function M._questless_reset() questless_since = {} end
+
+local function action_since()
+    local fr = package.loaded["actlog"]
+    if type(fr) ~= "table" or type(fr.since) ~= "function" then return nil end
+    local ok, d = pcall(fr.since, { "interact", "use_object", "use_item" })
+    return ok and tonumber(d) or nil
+end
+
 --- Tick the task goals that may be ticked now. Returns how many were ticked.
 function M.tick_tasks(ns, step, guide_id)
     local t = now()
     local list = M.tickable_tasks(step, guide_id, t)
+    for _, gi in ipairs(M.tickable_questless(step, guide_id, t, action_since)) do
+        list[#list + 1] = gi
+        trail("quest-less goal %d of step %s: the only open goal, the bot interacted - ticking it in Polestar", gi,
+            tostring(type(step) == "table" and step.num))
+    end
     local n = 0
     for i = 1, #list do
         local k = tostring(guide_id) .. "|" .. tostring(step.num) .. "|" .. tostring(list[i])
@@ -604,7 +659,7 @@ function M.tick_tasks(ns, step, guide_id)
 end
 
 function M._reset()
-    ticked, ready_since, tries = {}, {}, {}
+    ticked, ready_since, tries, questless_since = {}, {}, {}, {}
     M._forget_cache()
 end
 
@@ -883,6 +938,68 @@ end
 
 --- The reads table quest/guide.lua indexes by name.
 function M.namespace() return NS end
+
+-- Phase 1 (docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md): the loaded guide's id and the live step's raw goals, for
+-- quest/psquests (escort / group / choice rules keyed by guide id and step signature).
+--- The loaded guide's id ("" when none).
+function M.guide_id()
+    local ns = M.api()
+    if not ns then return "" end
+    return read_all(ns).gid or ""
+end
+--- Phase 1 (I8): the quests the guide accepts from the live step on, at most M.ACCEPT_AHEAD steps: { [quest] = step }.
+--- Read at most every TRAIN_AHEAD_GAP s per guide and live step; {} when Polestar answers nothing.
+M.ACCEPT_AHEAD = 30
+local AA = { t = -1e9, key = nil, set = {} }
+function M.accepts_ahead()
+    local ns = M.api()
+    if not ns or type(ns.get_step) ~= "function" or safe(ns.is_loaded) ~= true then return {} end
+    local g = safe(ns.get_guide)
+    local live = type(g) == "table" and tonumber(g.live_step) or 0
+    local count = type(g) == "table" and tonumber(g.step_count) or 0
+    if live < 1 or count < 1 then return {} end
+    local t = now()
+    local key = tostring(g.id or "") .. "#" .. live
+    if AA.key == key and t - AA.t >= 0 and t - AA.t < M.TRAIN_AHEAD_GAP then return AA.set end
+    AA.t, AA.key, AA.set = t, key, {}
+    for i = live, math.min(count, live + M.ACCEPT_AHEAD - 1) do
+        local s = safe(ns.get_step, i)
+        if type(s) == "table" and not SHUT[s.status or ""] and type(s.goals) == "table" then
+            for j = 1, #s.goals do
+                local goal = s.goals[j]
+                local q = type(goal) == "table" and tonumber(goal.quest_id) or nil
+                if q and q > 0 and type(goal.type) == "string" and goal.type:lower() == "accept"
+                    and goal.is_complete ~= true and not SHUT[goal.status or ""] and AA.set[q] == nil then
+                    AA.set[q] = tonumber(s.num) or i
+                end
+            end
+        end
+    end
+    return AA.set
+end
+
+--- Phase 1 (D3, user 2026-12-12 "Follow Polestar's hold"): the player Polestar's live waypoint waits for - its label reads
+--- "For <name>: ..." (core.addons.polestar get_current_waypoint().label) - or nil.
+function M.hold_for()
+    local ns = M.api()
+    if not ns then return nil end
+    local c = read_all(ns)
+    local a = c.arrow
+    if not c.raw or type(a) ~= "table" then return nil end
+    if a.step ~= nil and tonumber(a.step) ~= tonumber(c.raw.num) then return nil end
+    local label = str(a.label)
+    if not label then return nil end
+    local name = label:match("^%s*[Ff]or%s+([^:%s][^:]-)%s*:")
+    return name
+end
+
+--- The live step's raw Polestar goals (core.addons.polestar get_current_step().goals), {} when none.
+function M.raw_goals()
+    local ns = M.api()
+    if not ns then return {} end
+    local raw = read_all(ns).raw
+    return type(raw) == "table" and type(raw.goals) == "table" and raw.goals or {}
+end
 
 --- Where the route is: "<title> step <live>/<count>", shown beside the step.
 function M.describe()

@@ -82,6 +82,33 @@ end
 
 local ESC = { n = "\n", t = "\t", ["\\"] = "\\", ['"'] = '"', ["'"] = "'", r = "\r" }
 
+-- Phase 1 (docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md I1): Polestar's build splits each Codex group into <Group><n>.lua and
+-- chooses n itself (rust/crates/forge-data/src/codex/pack.rs), so a fixed list loses a Quests3.lua a later release adds. The
+-- pack's own .toc lists the files it loads; M.FILES stays the fallback when the .toc cannot be read.
+M.TOC = "Polestar_Codex/Polestar_Codex.toc"
+local TOC_KIND = { npcs = "Npcs", items = "Items", quests = "Quests" }
+
+--- The Codex files of one kind ("npcs" / "items" / "quests") the installed pack's .toc loads, in .toc order; M.FILES[kind]
+--- when the .toc cannot be read or names none (said once).
+function M.files(kind)
+    S.toc = S.toc or {}
+    if S.toc[kind] then return S.toc[kind] end
+    local prefix, list = TOC_KIND[kind], {}
+    local text = prefix and M.read(M.TOC) or nil
+    if text then
+        for line in gmatch(text, "[^\r\n]+") do
+            local f = match(line, "^%s*(" .. prefix .. "%d*%.lua)%s*$")
+            if f then list[#list + 1] = "Polestar_Codex/" .. f end
+        end
+    end
+    if #list == 0 then
+        list = M.FILES[kind] or {}
+        say("toc:" .. tostring(kind), "no " .. tostring(kind) .. " files listed in " .. M.TOC .. " - using the built-in list")
+    end
+    S.toc[kind] = list
+    return list
+end
+
 --- A Lua quoted string literal starting at `p` (its opening quote): its value and the position after it, or nil.
 function M.lua_string(s, p)
     local q = sub(s, p, p)
@@ -294,7 +321,7 @@ function M.npcs()
     if S.npcs then return S.npcs end
     S.npcs = {}
     local count = 0
-    for _, rel in ipairs(M.FILES.npcs) do
+    for _, rel in ipairs(M.files("npcs")) do
         for _, call in ipairs(M.codex_calls(M.read(rel))) do
             if call.group == "npc" then
                 local names = {}
@@ -327,7 +354,7 @@ function M.item_vendors(ids)
         end
     end
     if #need == 0 then return out end
-    for _, rel in ipairs(M.FILES.items) do
+    for _, rel in ipairs(M.files("items")) do
         local left = false
         for _, id in ipairs(need) do if not out[id] then left = true end end
         if not left then break end
@@ -379,7 +406,7 @@ function M.quest_pre(id)
     if not id then return nil end
     if S.quest_pre[id] ~= nil then return S.quest_pre[id] or nil end
     local read_any = false
-    for _, rel in ipairs(M.FILES.quests) do
+    for _, rel in ipairs(M.files("quests")) do
         local text = M.read(rel)
         if text then read_any = true end
         for _, call in ipairs(M.codex_calls(text)) do
@@ -402,7 +429,7 @@ end
 
 function M.reset()
     S.root, S.said, S.spells, S.builds, S.taxi, S.npcs, S.item_vendors = nil, {}, nil, nil, nil, nil, {}
-    S.quest_pre = {}
+    S.quest_pre, S.toc = {}, nil
 end
 
 return M

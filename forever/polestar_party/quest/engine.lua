@@ -1679,6 +1679,28 @@ function IS.prereq_hold(goal, qid)
     return true
 end
 
+-- Phase 1 (I8, docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md): taking quest q closes for good the quests of its QuestDB
+-- exclusive set and every quest whose Codex closedBy names q. An accept that would close a quest the guide itself accepts in
+-- its next ACCEPT_AHEAD steps (quest/polestar accepts_ahead, core.addons.polestar get_step) is refused: the goal is held as
+-- final, the guide's own branch goes on.
+function IS.excl_hold(goal, qid)
+    if goal.held then return false end
+    local okq, pq = pcall(require, "quest/psquests")
+    local okp, ps = pcall(require, "quest/polestar")
+    if not okq or not okp or type(pq) ~= "table" or type(ps) ~= "table" or type(ps.accepts_ahead) ~= "function" then return false end
+    local ahead = ps.accepts_ahead() or {}
+    for _, x in ipairs(pq.closes(qid)) do
+        if ahead[x] and x ~= qid and safe(function() return core.quests.is_quest_flagged_completed(x) end) ~= true then
+            local why = string.format("quest %d closes quest %d, which the guide accepts at step %d - cannot finish it from here",
+                qid, x, ahead[x])
+            trail("act", "accept %d: %s - holding the goal", qid, why)
+            guide.hold_goal(guide.step_num(), goal.index, "blocked: " .. why)
+            return true
+        end
+    end
+    return false
+end
+
 local function dialog_goal(player, goal, kind, wps, label)
     local now = izi.now()
     local qid = nil
@@ -1695,6 +1717,7 @@ local function dialog_goal(player, goal, kind, wps, label)
         end
     end
     if kind == "accept" and qid and IS.prereq_hold(goal, qid) then return true end     -- 0.1.86
+    if kind == "accept" and qid and IS.excl_hold(goal, qid) then return true end       -- Phase 1 (I8)
     if kind == "accept" and qid and TK.ground_accept(player, goal, label, qid) then return true end
     if kind == "accept" and qid and TK.item_accept(player, qid, label, goal) then return true end   -- 1.29.4
     if kind == "turnin" and qid then
@@ -2732,6 +2755,7 @@ function IS.idle_guard(player, goal, kind)
         or (type(movement.nav_active) == "function" and safe(movement.nav_active) == true)
         or (healing and type(healing.is_resting) == "function" and healing.is_resting() == true)
         or (loot and type(loot.has_work) == "function" and safe(function() return loot.has_work(player) end) == true)
+        or (type(IS.party_hold) == "function" and IS.party_hold() ~= nil)   -- Phase 1 D3: waiting for a party member by design
     if busy or w.key ~= key or not w.x or geometry.distance_flat(me, { x = w.x, y = w.y, z = me.z }) > IS.IDLE.YD then
         if busy then w.t = now end
         if w.key ~= key or (me and w.x and geometry.distance_flat(me, { x = w.x, y = w.y, z = me.z }) > IS.IDLE.YD) then
@@ -3512,7 +3536,7 @@ IS.HELD_ONLY_S = 90
 -- bot stands there - a turn-in of a quest it cannot finish here, an accept whose earlier quest is not turned in - the step is
 -- skipped after IS.HELD_FINAL_S active seconds. Holds that may clear by themselves (idle, an NPC that offered nothing) keep 90.
 IS.HELD_FINAL_S = 10
-IS.FINAL_HOLD = { "cannot finish it from here", "turned in first" }
+IS.FINAL_HOLD = { "cannot finish it from here", "turned in first", "is an escort quest", "is a group quest the bot does not do" }
 function IS.final_hold(reason)
     if type(reason) ~= "string" then return false end
     for _, p in ipairs(IS.FINAL_HOLD) do
@@ -3520,6 +3544,121 @@ function IS.final_hold(reason)
     end
     return false
 end
+-- ----------------------------------------------------------------------------------------------------------------------------
+-- Phase 1 (docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user decisions 2026-12-12), from Polestar's own data
+-- (quest/psquests over data/polestar_quests.lua):
+--   D1 escorts: "Always skip" - an open goal of an escort quest is held for a final reason, so the step watchdog skips the
+--      step after IS.HELD_FINAL_S once nothing else is open (other goals of the step still run first).
+--   D2 group / elite: "Solo skips, party does" - psquests.group_decide with this client's party size (1 in Polestar
+--      Questing), level and side; "skip" holds the goal the same way.
+--   D10 choice steps: "Skip after 30 s" - a step that waits for the player's answer in Polestar's window ("Do it with a group
+--      / Skip it", or a 0.4.5 "which way" choice) is skipped when none of its goals is done within IS.CHOICE_WAIT s.
+-- A quest already ready to hand in is never held (the turn-in goes on).
+-- ----------------------------------------------------------------------------------------------------------------------------
+IS.CHOICE_WAIT = 30
+--- D3 (Polestar Party): the member Polestar's "For <name>:" waypoint waits for while this client leads (party.ps_hold), or nil.
+--- Polestar Questing has no party module: always nil.
+function IS.party_hold()
+    local p = package.loaded["party"]
+    if type(p) ~= "table" or type(p.ps_hold) ~= "function" then return nil end
+    local ok, v = pcall(p.ps_hold)
+    return ok and v or nil
+end
+function IS.party_size()
+    local p = package.loaded["party"]
+    if type(p) ~= "table" or type(p.status) ~= "function" then return 1 end
+    local ok, st = pcall(p.status)
+    if not ok or type(st) ~= "table" or st.active ~= true or type(st.members) ~= "table" then return 1 end
+    local n, self_in = 0, false
+    for _, m in ipairs(st.members) do
+        if type(m) == "table" and m.online ~= false then
+            n = n + 1
+            if m.is_self == true then self_in = true end
+        end
+    end
+    if not self_in then n = n + 1 end
+    return math.max(1, n)
+end
+function IS.side(player)
+    local okd, db = pcall(require, "npcdb")
+    if okd and type(db) == "table" and type(db.side) == "function" then
+        local ok, s = pcall(db.side, player)
+        if ok then return s end
+    end
+    return nil
+end
+function IS.policy_tick(player)
+    local okq, pq = pcall(require, "quest/psquests")
+    if not okq or type(pq) ~= "table" then return false end
+    local goals = guide.goals() or {}
+    local step = guide.step_num()
+    local now = izi.now()
+    local level = safe(function() return player:get_level() end)
+    local size, side = IS.party_size(), IS.side(player)
+    local qids, seen, done_n = {}, {}, 0
+    IS.policy_said = IS.policy_said or {}
+    for i = 1, #goals do
+        local g = goals[i]
+        local idx = g.index or i
+        local q = tonumber(g.quest_id)
+        local done = g.is_complete == true or guide.goal_completed(g)
+        if done then done_n = done_n + 1 end
+        if q and q > 0 and not seen[q] then seen[q] = true qids[#qids + 1] = q end
+        if not done and q and q > 0 and not guide.goal_held(idx, g) then
+            local why = nil
+            if safe(function() return core.quests.is_quest_complete(q) end) ~= true then
+                if pq.is_escort(q) then
+                    why = "an escort quest (user 2026-12-12: escort quests are always skipped)"
+                else
+                    local d, r = pq.group_decide(q, size, level, side)
+                    if d == "skip" then why = "a group quest the bot does not do here (" .. tostring(r) .. ")" end
+                end
+            end
+            if why then
+                local k = tostring(guide.context_key()) .. "|" .. tostring(idx)
+                if not IS.policy_said[k] then
+                    IS.policy_said[k] = true
+                    trail("act", "goal %d: quest %d is %s - holding the goal", idx, q, why)
+                end
+                guide.hold_goal(step, idx, "blocked: quest " .. tostring(q) .. " is " .. why)
+            end
+        end
+    end
+    local okp, ps = pcall(require, "quest/polestar")
+    if not okp or type(ps) ~= "table" or type(ps.guide_id) ~= "function" or type(ps.raw_goals) ~= "function" then return false end
+    local c = pq.choice(ps.guide_id(), pq.signature(ps.raw_goals()), qids)
+    if not c then return false end
+    local key = guide.context_key()
+    local w = IS.choice
+    if not w or w.key ~= key then
+        w = { key = key, t = now, done = done_n, c = c }
+        IS.choice = w
+        trail("quest", "step %s waits for a player answer in Polestar (%s) - skipped if nothing on it is done within %d s",
+            tostring(step), c, IS.CHOICE_WAIT)
+    end
+    if w.off then return false end
+    if IS.party_hold() then w.t = now return false end      -- D3: the party waits for a member here; no skip
+    if done_n > w.done then
+        w.off = true
+        trail("quest", "step %s: a goal was done - Polestar's question (%s) was answered", tostring(step), c)
+        return false
+    end
+    local left = IS.CHOICE_WAIT - (now - w.t)
+    if left > 0 then
+        state.set_note("Quest", string.format("Polestar asks (%s): answer it in Polestar's window - skipping in %d s", c, math.ceil(left)))
+        return false
+    end
+    w.off = true
+    local reason = string.format("Polestar's question (%s) had no answer in %d s (user 2026-12-12)", c, IS.CHOICE_WAIT)
+    trail("quest", "step %s: %s; requesting the step skip", tostring(step), reason)
+    if guide.skip_current(reason) then
+        IS.step_watch = nil
+        movement.nav_stop()
+        return true
+    end
+    return false
+end
+
 function IS.step_watchdog(player)
     local now = izi.now()
     local key = guide.context_key()
@@ -3588,6 +3727,7 @@ function IS.step_watchdog(player)
     if movement.transport_blocked and movement.transport_blocked() then w.t = now return false end
     if movement.boat_active and movement.boat_active() then w.t = now return false end      -- 1.2.32: waiting for / riding the ship is no stall
     if movement.trip_riding and movement.trip_riding() then w.t = now return false end      -- 0.1.89: an AXIOM trip's ship / tram / lift
+    if IS.party_hold() then w.t = now return false end      -- Phase 1 D3: Polestar holds the step for a party member
     -- 0.1.68 (B1): every goal still open is one the bot holds (it gave up on each) - the step can only move by a skip,
     -- so it is skipped after IS.HELD_ONLY_S active seconds instead of the full 300
     local limit = (held_n > 0 and open_n == 0) and (all_final and IS.HELD_FINAL_S or IS.HELD_ONLY_S) or 300
@@ -3756,6 +3896,7 @@ tick_inner = function(player)
     end
     npc.settle_hold()                                    -- 1.2.173: walk on once a quest dialog is done
     if TK.tick_bag_starters(player) then return end
+    if IS.policy_tick(player) then return end                -- Phase 1 (user 2026-12-12): escorts, group quests, choice steps
     if IS.step_watchdog(player) then return end
     probe("q:learn_npc_id")
     guide.learn_npc_id(player)
