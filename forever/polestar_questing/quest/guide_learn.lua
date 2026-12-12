@@ -583,6 +583,7 @@ function guide.use_bag_item(entry, target)
     if type(iid) ~= "number" then
         return false
     end
+    if type(guide.item_blocked) == "function" and guide.item_blocked(iid) then return false end  -- 0.1.89: missing reagent
     do local fr = package.loaded["actlog"] if fr then fr.note("use_item", iid) end end
     if target then
         local ok, res = pcall(function() return core.input.use_item_target(iid, target) end)

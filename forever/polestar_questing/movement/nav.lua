@@ -1253,7 +1253,10 @@ local function pre_start(c, id, x, y, z, finished)
                         -- - the mesh has no other way, Axiom's switchback road is the route. Its spans were each a short ramp under the
                         -- client limit, but more than RAMP_SPANS of them, so the destination was given up and the step skipped. The
                         -- only route is walked when each span is a short ramp, however many; Axiom's stuck handling covers a real wall.
-                        local only = type(why) == "table" and (why.noplan or 0) > 0 and (why.short or 0) == 0 and (why.steep or 0) == 0
+                        -- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:09, Prospector Whelgar: no plan 5, still steep 5, ended short 0 - the
+                        -- step skipped after 6 minutes; user 2026-12-12 "walk it"): no via route ENDED SHORT of the span, so none avoids it
+                        -- - whether the others had no plan or were steep too, the plan is the only way.
+                        local only = type(why) == "table" and (why.short or 0) == 0 and ((why.noplan or 0) + (why.steep or 0)) > 0
                         if only and N.tolerable_steep(audit, N.RAMP_SPANS_ONLY) and not st.started then
                             stats.pre_tolerated = (stats.pre_tolerated or 0) + 1
                             R.trail("nav", "plan audit: no other route exists round the steep span at point %d (every via route unplannable) - its spans are short ramps under the %.2f client limit, walking the plan as Axiom made it", i, N.RAMP_MAX)
@@ -1746,6 +1749,12 @@ issue_walk = function(c, x, y, z, mode, keep_z)
         if ne and R.now() < (ne.until_t or ne.t + NR.BACKOFF) then
             stats.refused = stats.refused + 1
             return true
+        end
+        -- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:12-09:14: "giving this destination up for a while", then the same goal planned
+        -- again every 5 s, 78 times, through walk paths that never read the hold): every walk honours the steep hold
+        if N.steep_held(x, y) then
+            stats.refused = stats.refused + 1
+            return false
         end
     end
     local wl = walk_loop(c, x, y, z, mode)

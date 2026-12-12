@@ -644,6 +644,12 @@ function S.travel_active()
     return trip ~= nil
 end
 
+--- 0.1.89: the place the running trip was asked for ({ x, y, z, map_id }), or nil.
+function S.trip_asked()
+    if S.travel_active() then return trip.asked end
+    return nil
+end
+
 --- audit L1 (2026-11-28): travel_to and get_travel are documented since AXIOM NAV 1.35
 --- (WoW Forever). VERSION is compared by its number parts; an unknown version is "no".
 function S.version_at_least(want)

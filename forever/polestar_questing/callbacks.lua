@@ -94,7 +94,16 @@ function handlers.spell_cancel(ev)
     if type(sm) == "table" and type(sm.cast_cancelled) == "function" then pcall(sm.cast_cancelled, id) end
     local mv = package.loaded["movement"]
     if type(mv) == "table" and type(mv.cast_cancelled) == "function" then pcall(mv.cast_cancelled) end
-    trail("cast cancelled: spell %d", id)
+    -- 0.1.89 / Party 0.2.71 (log 2026-12-12: 30 Frostbolts cancelled, several in the second "Racial: Eureka!" was cast or the other
+    -- Mage killed the target - the line gave no cause): the facts around the cancel, so the cause can be read from the next log
+    local me = ok_izi and safe(izi.me) or nil
+    local moving = me and safe(function() return me:is_moving() end)
+    local tgt = me and safe(function() return me:get_target() end)
+    local tdead = tgt and safe(function() return tgt:is_valid() and tgt:is_dead() end)
+    local sc = package.loaded["spellcheck"]
+    local lt = type(sc) == "table" and type(sc.last_try) == "table" and sc.last_try or nil
+    trail("cast cancelled: spell %d (moving %s, target %s, last cast asked: spell %s)", id, tostring(moving),
+        tgt == nil and "none" or (tdead == true and "dead" or "alive"), tostring(lt and lt.id))
 end
 
 cb.handlers = handlers

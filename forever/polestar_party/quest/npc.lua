@@ -501,6 +501,10 @@ local dlg = {
 -- Quests this session has seen handed in, by id. Guards against selecting a
 -- quest again while the log and RestedXP catch up.
 local turned_in = {}
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 10:42:25, 11:15:51: the next accept was held "needs quest 1241 / 173 turned in
+-- first" in the same second as that hand-in - the client's log still listed it): quest id -> when this client last worked
+-- a hand-in dialog for it (npc.turn_in). quest/engine's pre-quest gate waits for the log instead of holding the goal.
+local handing = {}
 
 local function dlg_reset(key, label)
     dlg.key, dlg.stage, dlg.t, dlg.tries, dlg.picked = key, "interact", -1e9, 0, nil
@@ -1294,6 +1298,7 @@ function npc.turn_in(player, quest_id, quest_name, npc_id, unit, reward)
     if dlg.key ~= key then
         dlg_reset(key, tostring(quest_name or quest_id))
     end
+    if tonumber(quest_id) then handing[tonumber(quest_id)] = izi.now() end
     dlg.reward_hint = tonumber(reward)
     if dlg.stage == "done" then
         return dlg.result
@@ -1555,6 +1560,15 @@ end
 --- Was `quest_id` confirmed handed in this session?
 function npc.was_turned_in(quest_id)
     return quest_id ~= nil and turned_in[quest_id] ~= nil
+end
+
+--- 0.1.89: this client confirmed or worked a hand-in of `quest_id` within the last `within` seconds.
+function npc.handed_recently(quest_id, within)
+    local id = tonumber(quest_id)
+    if not id then return false end
+    local t = turned_in[id] or handing[id]
+    if handing[id] and (not t or handing[id] > t) then t = handing[id] end
+    return type(t) == "number" and (izi.now() - t) <= (tonumber(within) or 15)
 end
 
 --- WoW Forever (2.123.0): no quest-log index API. A quest is ready to hand in

@@ -37,6 +37,12 @@ R.MAX_S = 900                 -- s a run may take before it is given up
 R.BLOCK_S = 1800              -- s no new run after a run gave up
 R.CAST_TRIES = 3
 R.MAGE = 8
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:43: the run picked Llana in Astranaar 1138 yd away while the guide's Teleport:
+-- Stormwind was being cast, then walked at her from Stormwind - 11,866 yd, another continent - for 11 minutes): no run starts
+-- during a cast or R.SETTLE_S s after a long jump (teleport, hearth, flight end), and a run picks its vendor again after a jump
+-- or when the vendor is R.REPICK_X times farther than when it was picked.
+R.SETTLE_S = 10
+R.REPICK_X = 3
 
 local st = { phase = nil, t0 = 0, check_t = -1e9, block_until = 0, cast_t = 0, cast_pos = nil, tries = 0,
     vendor = nil, skip = {}, buy_t = -1e9, said = nil }
@@ -161,7 +167,7 @@ local function start_buy(player, t, why)
         finish("no reagent vendor known on this continent - " .. why .. "; tried again in " .. R.BLOCK_S .. " s", true)
         return false
     end
-    st.phase, st.vendor = "buy", v
+    st.phase, st.vendor, st.vendor_d = "buy", v, d
     trail("rune run: %s - %s (%s) %.0f yd away, buying %d Rune of Teleportation", why, tostring(v.name), tostring(v.npc_id),
         d or -1, R.BUY_TO)
     return true
@@ -175,8 +181,16 @@ function R.tick(player)
     if safe(function() return player:is_dead_or_ghost() end) == true then return false end
     if safe(function() return player:is_in_combat() end) == true then return false end   -- the fight first; the run waits
     local D = R.deps
+    local here = pos(player)
+    local jumped = false
+    if here and st.last_pos and t - (st.last_t or -1e9) <= 5 and flat(here, st.last_pos) >= R.JUMP_YD then
+        jumped, st.jump_t = true, t
+    end
+    if here then st.last_pos, st.last_t = here, t end
     if st.phase == nil then
         if t < st.block_until or t - st.check_t < R.CHECK_GAP then return false end
+        if t - (st.jump_t or -1e9) < R.SETTLE_S then return false end
+        if safe(function() return player:is_casting() end) == true then return false end
         st.check_t = t
         local n = D.count()
         if n > R.LOW or D.vendor_busy() or D.resting() then return false end
@@ -230,6 +244,14 @@ function R.tick(player)
         return false
     end
     local v = st.vendor
+    if not D.merchant_open() then
+        local dv = flat(me, v)
+        if jumped or (st.vendor_d and dv > R.REPICK_X * math.max(st.vendor_d, 100)) then
+            if not start_buy(player, t, string.format("%s moved far (%.0f yd from it) - the nearest reagent vendor again",
+                tostring(v.name), dv)) then return false end
+            v = st.vendor
+        end
+    end
     if D.merchant_open() then
         if t - st.buy_t < R.BUY_GAP then return true end
         st.buy_t = t
@@ -273,6 +295,7 @@ function R.active() return st.phase ~= nil end
 function R.reset()
     st.phase, st.t0, st.check_t, st.block_until, st.cast_t, st.cast_pos, st.tries = nil, 0, -1e9, 0, 0, nil, 0
     st.vendor, st.skip, st.buy_t, st.said = nil, {}, -1e9, nil
+    st.vendor_d, st.last_pos, st.last_t, st.jump_t = nil, nil, nil, nil
 end
 
 R._st = st

@@ -856,6 +856,31 @@ end
 -- walks - to the goal, to the flight master, and from the WALK_LANDINGS known landings nearest the goal to it - and the
 -- flight is taken when walk-to-flight-master + landing walk <= the walk x gain. No AXIOM answer within WALK_WAIT s
 -- (or no route server): the straight-line verdict stands, as before.
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 10:43-10:54: "To Stormwind, Elwynn flight master" for 11 minutes, each walk ending at the
+-- nearest reachable floor 35 yd short, 27 yd below the master; user 2026-12-12: "hearth if nearer, else walk"): a flight master
+-- the walk gets no FM.APPROACH_GAIN yd closer to in FM.APPROACH_STALL s (fights, rests and the trip's own pauses excluded: the
+-- clock restarts after a gap) is not used for FM.UNREACH_S s; the goal is walked (bindhearth.consider hearths when the bind is
+-- nearer and the Hearthstone is ready).
+FM.APPROACH_STALL, FM.APPROACH_GAIN, FM.APPROACH_GAP, FM.UNREACH_S = 60, 5, 5, 1800
+FM.unreach = {}
+function FM.unreachable(n)
+    local u = type(n) == "table" and FM.unreach[tostring(n.name)] or nil
+    return u ~= nil and izi.now() < u
+end
+function FM.approach_stalled(trip, to_start, now)
+    if trip.fm_guid then trip.ap = nil return false end
+    local ap = trip.ap
+    if not ap or now - ap.seen > FM.APPROACH_GAP then
+        trip.ap = { best = to_start, t = now, seen = now }
+        return false
+    end
+    ap.seen = now
+    if to_start < ap.best - FM.APPROACH_GAIN then
+        ap.best, ap.t = to_start, now
+        return false
+    end
+    return now - ap.t >= FM.APPROACH_STALL
+end
 FM.WALK_LANDINGS = 3
 FM.WALK_WAIT = 4
 local W = nil                     -- { key, t0, left, walk, walk_how, to_fm, land = { [i] = { node, yd } }, sent }
@@ -1010,7 +1035,7 @@ local function far_travel(player, goal, kind, wps, label)
             local n = cat.nodes[i]
             if node_usable(n, map, fkey) then
                 local d = d2(here, n)
-                if sd == nil or d < sd then start, sd = n, d end
+                if (sd == nil or d < sd) and not FM.unreachable(n) then start, sd = n, d end
                 -- 0.1.23: a landing this character is known NOT to have is no landing
                 local g = d2(n, target)
                 if FM.may_land(player, n) then
@@ -1102,6 +1127,11 @@ local function far_travel(player, goal, kind, wps, label)
     -- 1. Walk to the flight point.
     local sp = trip.start
     local to_start = d2(here, sp)
+    if FM.approach_stalled(trip, to_start, now) then
+        FM.unreach[tostring(sp.name)] = now + FM.UNREACH_S
+        return trip_fail(key, string.format("the flight master at %s cannot be reached (%.0f yd, no closer in %d s) - not tried again for %d min",
+            tostring(sp.name), to_start, FM.APPROACH_STALL, FM.UNREACH_S / 60))
+    end
     if to_start > FM_SEARCH * 0.5 and not trip.fm_guid then
         -- 0.1.86 (log 2026-12-11 21:36-21:42: "To Stormwind, Elwynn flight master 494y" for 6 minutes, AXIOM 0 walks issued):
         -- the flight point record had no height (sp.z nil) - the walk went out without one. The player's height stands in
@@ -1353,9 +1383,37 @@ function TR.ps_travel(player, goal, kind, wps, label)
 end
 
 --- 0.1.59: true while a Mage's city teleport to a goal on another continent owns the tick (before the port flight).
+-- 0.1.89 / Party 0.2.71 (user 2026-12-12: "Ship to Menethil" - in Darkshore with a Wetlands goal the leader teleported to Stormwind,
+-- in the middle of AXIOM's Auberdine -> Menethil trip): the city teleport is passed over when the ship's landing port is nearer
+-- the goal than the teleport's city and the departure port is within TR.SHIP_NEAR yd; the ship trip (TR.port_flight /
+-- travel_to) takes it. A goal nearer the city still teleports.
+TR.SHIP_NEAR = 2000
+function TR.ship_beats_teleport(player, dest, pt)
+    if type(dest) ~= "table" or type(dest.map_id) ~= "number" or type(pt.continent_teleport) ~= "function" then return false end
+    local here = pos_of(player)
+    if not here then return false end
+    local hc = gamever.continent_of(here)
+    if type(hc) ~= "number" or hc == dest.map_id then return false end
+    local name = pt.continent_teleport(player, dest)
+    if not name then return false end
+    local city
+    for i = 1, #(pt.CITIES or {}) do if pt.CITIES[i].name == name then city = pt.CITIES[i] end end
+    if not city then return false end
+    local dep, arr = TR.pick_port(here, hc, dest, dest.map_id, faction_key(player))
+    if not dep or not arr or d2(here, dep) > TR.SHIP_NEAR or d2(arr, dest) >= d2(city, dest) then return false end
+    local key = tostring(name) .. "|" .. tostring(arr.name)
+    if TR.ship_said ~= key then
+        TR.ship_said = key
+        trail("travel", "goal on another continent: the ship %s -> %s lands %.0f yd from it, %s %.0f yd - taking the ship",
+            tostring(dep.name), tostring(arr.name), d2(arr, dest), tostring(name), d2(city, dest))
+    end
+    return true
+end
+
 function TR.ps_continent(player, goal, kind, label, dest)
     local pt = FM.ps()
     if not pt or type(pt.continent_tick) ~= "function" then return false end
+    if TR.ship_beats_teleport(player, dest, pt) then return false end
     return pt.continent_tick(player, goal, kind, label, dest) == true
 end
 

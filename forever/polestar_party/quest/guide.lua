@@ -1091,8 +1091,54 @@ end
 
 -- Positive completion evidence only. A ready turn-in still needs its dialog;
 -- accepted repeatable quests still need their new objectives.
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:37: Polestar called "get Intact Elemental Bracer" complete with no bracer in the bags
+-- and the Divining Scroll was used 157 times): the item the game refused for a missing reagent is blocked, and the step's goal
+-- that gives that reagent is worked again. quest/engine_use TK.reagent_short / TK.reagent_tick own it.
+guide.short = nil      -- { item_id, name (lower case), use_index, ctx }
+function guide.block_item(item_id, reagent_name, use_index)
+    guide.short = { item_id = tonumber(item_id), name = type(reagent_name) == "string" and reagent_name:lower() or nil,
+        use_index = tonumber(use_index), ctx = guide.context_key() }
+    snap.memo = {}
+end
+function guide.unblock_item()
+    guide.short = nil
+    snap.memo = {}
+end
+function guide.item_blocked(item_id)
+    local s = guide.short
+    return s ~= nil and s.ctx == guide.context_key() and s.item_id ~= nil and s.item_id == tonumber(item_id)
+end
+function guide.short_reagent_name()
+    local s = guide.short
+    return s and s.name or nil
+end
+--- Is `goal` (raw or shaped) the step goal that gives the missing reagent? By name; with no name, the use goal's ingredient.
+function guide.reagent_goal(goal)
+    local s = guide.short
+    if not s or type(goal) ~= "table" or (goal.action ~= "get" and goal.action ~= "collect") then return false end
+    if s.ctx ~= guide.context_key() then return false end
+    if s.name and type(goal.target) == "string" then return goal.target:lower() == s.name end
+    if not s.name and s.use_index and type(guide.use_ingredient) == "function" then
+        local id = guide.use_ingredient({ action = "use", index = s.use_index })
+        local gid = tonumber(goal.item_id or goal.target_id)
+        return id ~= nil and gid == id
+    end
+    return false
+end
+--- Bag count of the missing reagent, or nil when its item id is not known.
+function guide.short_reagent_count()
+    local step = guide.step()
+    if not guide.short or type(step) ~= "table" or type(step.goals) ~= "table" then return nil end
+    for i = 1, #step.goals do
+        local g = step.goals[i]
+        if guide.reagent_goal(g) and tonumber(g.target_id) then return bag_count(tonumber(g.target_id)) end
+    end
+    return nil
+end
+
 function guide.goal_completed(goal)
     if type(goal) ~= "table" then return false end
+    if guide.reagent_goal(goal) then return false end          -- 0.1.89: the missing reagent is collected again
     if goal.is_complete == true then return true end
     local qid = tonumber(goal.quest_id)
     if not qid or qid <= 0 then return false end

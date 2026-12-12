@@ -87,10 +87,35 @@ function N.trip_to(dest)
     return N.travel_to({ x = x, y = y, z = tonumber(z) or 0, map_id = map }) == true
 end
 
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 10:02-10:23: Pilot Longbeard 4,676 yd and Caitlin Grassman 5,500 yd away on the same
+-- continent were walked in 150-500 yd legs that never take the Deeprun Tram or a ship, and both steps were skipped after 5
+-- minutes; user 2026-12-12: "1,500 yd or more"): a guide walk N.TRIP_FAR yd or more away on this map is AXIOM's travel_to
+-- (map_id = core.get_map_id(), the same map) - a plain walk when nothing quicker exists. The running trip to the same place
+-- is kept however near it has come.
+N.TRIP_FAR = 1500
+function N.far_trip(dest)
+    local x, y, z = R.xyz(dest)
+    if type(x) ~= "number" or type(y) ~= "number" then return nil end
+    local hx, hy = R.here()
+    if not hx then return nil end
+    local okm, map = pcall(core.get_map_id)
+    if not okm or type(map) ~= "number" then return nil end
+    local asked = type(S.trip_asked) == "function" and S.trip_asked() or nil
+    local running = type(asked) == "table" and asked.map_id == map and type(asked.x) == "number"
+        and R.dist2(asked.x, asked.y, x, y) < 30
+    if not running and R.dist2(hx, hy, x, y) < N.TRIP_FAR then return nil end
+    if EL.active() or BT.active() or not S.travel_supported(N.client()) then return nil end
+    return { x = x, y = y, z = tonumber(z) or 0, map_id = map }
+end
+
 function N.nav_to(dest, direct, mode)
     do
         local okt, trip = pcall(function() return dest.trip end)
         if okt and trip == true then return N.trip_to(dest) end
+    end
+    if not direct and (mode == nil or mode == "guide" or mode == "indoor") then
+        local place = N.far_trip(dest)
+        if place and N.travel_to(place) == true then return true end
     end
     if S.travel_active() then return false end
     local x, y, z = R.xyz(dest)

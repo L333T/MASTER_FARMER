@@ -192,6 +192,10 @@ function M.consider(player, goal, kind, wps, label)
     if cg == nil or bind.cont == nil or cg ~= bind.cont then return false end
     if safe(function() return player:is_in_combat() end) == true then return false end
     if safe(function() return player:is_dead_or_ghost() end) == true then return false end
+    do  -- 0.1.89: never while a ship / transport carries the player (quest/ps_travel PT.carried)
+        local pt = package.loaded["quest/ps_travel"]
+        if type(pt) == "table" and type(pt.carried) == "function" and pt.carried(player) then return false end
+    end
     local okb, bags = pcall(require, "bags")
     if not okb or type(bags) ~= "table" or bags.count(M.HEARTH_ID) <= 0 then return false end
     local cd = cooldown(player)

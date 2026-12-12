@@ -732,11 +732,49 @@ function PT.spell_for(player, name, spell_id)
     return nil
 end
 
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:04:54: started on the Auberdine -> Menethil ship, the bot cast Teleport: Stormwind
+-- twice - both Interrupted - and at 09:07:53 logged "Teleport: Stormwind took (10258 yd)" for the ship's own crossing): no API
+-- says the player stands on a transport (docs/API_REQUESTS.md). CARRIED: an AXIOM trip of ours past its walk (get_travel phase),
+-- or the position moving PT.CARRY_SPEED yd/s or more on two reads in a row while neither the player (unit:is_moving) nor our
+-- walk moves it - held PT.CARRY_HOLD s after the last such read. Carried, no teleport or Hearthstone is cast. A jump counts as a
+-- cast's landing only within PT.TOOK_S s of the cast.
+PT.CARRY_SPEED, PT.CARRY_HOLD, PT.CARRY_MAX = 3.0, 8.0, 60.0
+PT.TOOK_S = 45
+local CR = { p = nil, t = nil, n = 0, until_t = -1e9 }
+PT._CR = CR
+function PT.carried(player)
+    local now = izi.now()
+    local mv = C.movement
+    if mv and type(mv.trip_riding) == "function" and safe(function() return mv.trip_riding() end) == true then return true end
+    local here = player and pos_of(player) or nil
+    if not here then return now < CR.until_t end
+    if CR.p and CR.t and now - CR.t >= 0.5 then
+        local dt = now - CR.t
+        local self_moving = safe(function() return player:is_moving() end) == true
+        local ours = mv and type(mv.is_moving) == "function" and safe(function() return mv.is_moving() end) == true
+        local taxi = safe(function() return player:is_on_taxi() end) == true
+        local speed = flat(here, CR.p) / dt
+        if dt <= 3 and not self_moving and not ours and not taxi and speed >= PT.CARRY_SPEED and speed < PT.CARRY_MAX then
+            CR.n = CR.n + 1
+            if CR.n >= 2 then CR.until_t = now + PT.CARRY_HOLD end
+        else
+            CR.n = 0
+        end
+        CR.p, CR.t = here, now
+    elseif not CR.p or not CR.t or now < CR.t then
+        CR.p, CR.t = here, now
+    end
+    return now < CR.until_t
+end
+
 --- True while a suggested travel spell (a teleport or bind spell) owns the tick.
 function PT.teleport_tick(player, goal, kind, wps, label)
     if not setting("mage_teleport", true) then return false end
     if kind == "hearth" or kind == "confirm" then return false end
     local now = izi.now()
+    if T.from and now - (T.cast_t or now) > PT.TOOK_S then
+        T.from, T.cast_seen, T.cast_end = nil, nil, nil        -- 0.1.89: a later jump is not this cast's landing
+    end
     -- a cast of ours: did it take? (a long jump of position)
     if T.from then
         local here = pos_of(player)
@@ -786,6 +824,15 @@ function PT.teleport_tick(player, goal, kind, wps, label)
     if now - (T.landed[name] or -1e9) < PT.TP_SETTLE then return false end
     if safe(function() return player:is_in_combat() end) == true then return false end
     if safe(function() return player:is_dead() end) == true then return false end
+    if PT.carried(player) then
+        if T.carried_said ~= name then
+            T.carried_said = name
+            trail("travel", "%s not cast: a ship / transport is carrying the player - riding on (%s)", name, tostring(label))
+        end
+        C.state.set_note("Travel", "On a transport - " .. name .. " waits")
+        return false
+    end
+    T.carried_said = nil
     local spell = safe(function() return izi.spell(id) end)
     if not spell or safe(function() return spell:is_learned() end) ~= true then return false end
     local bags = mod("bags")
@@ -870,6 +917,7 @@ function PT.hearth_tick(player, kind, label)
     if not setting("mage_teleport", true) then return false end
     if kind == "hearth" or kind == "confirm" then return false end      -- the engine's own hearth goal
     local now = izi.now()
+    if not H.from and PT.carried(player) then return false end           -- 0.1.89: never on a ship
     if H.from then
         local here = pos_of(player)
         -- Polestar 0.1.73 / Party 0.2.51 (log 2026-12-11 13:57:11: "Teleport: Ironforge took (6895 yd)" and "Hearthstone took
@@ -1048,6 +1096,7 @@ function PT.tick(player, goal, kind, wps, label)
     if not player then return false end
     PT.read_map(player)                               -- any open flight map teaches what is known
     if C.in_flight and C.in_flight(player) then return false end
+    PT.carried(player)                                -- 0.1.89: one position read every tick
     if PT.teleport_tick(player, goal, kind, wps, label) then return true end
     if PT.hearth_tick(player, kind, label) then return true end
     if PT.npc_teleport_tick(player, kind, label) then return true end

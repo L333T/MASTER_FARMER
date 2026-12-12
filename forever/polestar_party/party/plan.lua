@@ -161,6 +161,22 @@ local function number(n)
 end
 
 --- The wait reasons active right now: reason -> true (or the member's key for dead / rest / turnin / fight).
+-- 0.2.71: is member `key` closing in on the leader? The distance is sampled every 1..3 s (waits._track, kept across ticks);
+-- nil until two samples compare (a first sight is neither).
+local function closing(waits, key, d, now)
+    local tr = waits._track
+    if type(tr) ~= "table" then tr = {} waits._track = tr end
+    local s = tr[key]
+    if not s or now - s.t > 3 or now < s.t then
+        tr[key] = { d = d, t = now, closing = nil }
+        return nil
+    end
+    if now - s.t < 1 then return s.closing end
+    local c = d < s.d - C.CLOSING_YD
+    tr[key] = { d = d, t = now, closing = c }
+    return c
+end
+
 local function active_reasons(ctx, waits, R)
     local now, me = ctx.now, ctx.me
     local active = {}
@@ -187,7 +203,18 @@ local function active_reasons(ctx, waits, R)
                 end
                 -- 0.2.49 (user: "When the follower is =< 50 yards of the Leader then the Leader should wait for the follower to
                 -- get within =< 15 yards before resuming"): beyond the release and short of the catch-up distance (see the header)
-                if d and d > R.wait and d < R.catchup then active.far = true end
+                -- 0.2.71 (user 2026-12-12: "wait only past 30 yd"): a new wait starts beyond C.LEADER_WAIT_START for a follower that is
+                -- not closing in; a running wait holds until it is within R.wait. A follower on a floor the walk cannot reach
+                -- (ctx.floor_gap, party.floor_gap) is not waited for (user: "stop waiting, carry on").
+                if d then
+                    local near_in = closing(waits, m.key, d, now)
+                    if d > R.wait and d < R.catchup and read(ctx.floor_gap, m) ~= true then
+                        local running = type(waits.far) == "table"
+                        -- a first sight (closing unknown) beyond C.LEADER_WAIT_START waits; the party's first leader tick (ctx.gather)
+                        -- gathers from R.wait on, as before
+                        if running or ctx.gather == true or (d > C.LEADER_WAIT_START and near_in ~= true) then active.far = true end
+                    end
+                end
                 local mana = type(seen) == "table" and number(seen.mana) or nil
                 if mana and mana <= C.MANA_LOW and read(ctx.in_combat, me) == false and read(ctx.in_combat, m) == false then
                     active.mana = true

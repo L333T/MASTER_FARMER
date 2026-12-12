@@ -163,6 +163,14 @@ local function item_goal(player, goal, label, wps)
         return true
     end
     local id = tonumber(entry.item_id)
+    -- 0.1.89 / Party 0.2.71 (log 2026-12-12 09:37-09:42: the Divining Scroll used 157 times, "Missing reagent: Intact Elemental
+    -- Bracer" each time, through the collect goal's patrol): one gate for every path that uses this item - while its reagent is
+    -- missing the item is not used; the goal that gives the reagent is worked (TK.reagent_tick, guide.item_blocked).
+    if type(guide.item_blocked) == "function" and guide.item_blocked(id) then
+        guide.hold_goal(guide.step_num(), goal.index, "a reagent for its item is missing - collecting it first")
+        state.set_note("Quest", "Guide: " .. tostring(label) .. " - the reagent " .. tostring(guide.short_reagent_name() or "") .. " is missing")
+        return false
+    end
     local qi = require("questitems")
     if type(qi.use_on) == "function" then
         local npcs, range, quests = qi.use_on(id)
@@ -200,12 +208,11 @@ local function item_goal(player, goal, label, wps)
     TK.reagent = TK.reagent or {}
     local rw = TK.reagent[uk]
     if rw and rw.sent and events and type(events.since) == "function" and events.since("reagent_err_at", rw.sent) then
-        TK.reagent[uk] = { until_t = izi.now() + TK.REAGENT_WAIT, index = goal.index, ctx = guide.context_key(),
-            others = TK.open_others(goal.index) }
+        TK.reagent[uk] = nil
         TK.use_n[uk] = math.max(0, (TK.use_n[uk] or 1) - 1)
-        trail("quest", "%s: item %s refused - a reagent is missing; the step's other goals first (%d s at most)", tostring(label),
-            tostring(entry.item_id), TK.REAGENT_WAIT)
-        guide.hold_goal(guide.step_num(), goal.index, "a reagent for its item is missing")
+        local rname = type(events.reagent_name) == "function" and events.reagent_name() or nil
+        TK.reagent_short(id, rname, goal.index, label)
+        guide.hold_goal(guide.step_num(), goal.index, "a reagent for its item is missing - collecting it first")
         return false
     end
     local cooling = TK.item_cooling(goal, id, label)
@@ -251,6 +258,24 @@ end
 TK.USE_MAX = 8
 -- 0.1.88: a goal held for a missing reagent comes back once every other goal of its step is done, or after REAGENT_WAIT s
 TK.REAGENT_WAIT = 60
+-- 0.1.89 / Party 0.2.71 (user 2026-12-12: "farm it, then skip"): a missing reagent blocks its item (guide.block_item) and
+-- reopens the step's goal that gives it - even when Polestar calls that goal complete - so its source mobs are killed. The
+-- reagent in the bags ends it; TK.REAGENT_FARM s without it skip the step. With no known item id for the reagent the item is
+-- tried again every TK.REAGENT_WAIT s (one use, not one every tick).
+TK.REAGENT_FARM = 600
+TK.farm = nil          -- { item_id, name, t0, ctx, index, blocked_t }
+function TK.reagent_short(item_id, rname, index, label)
+    local now, ctx = izi.now(), guide.context_key()
+    local f = TK.farm
+    if not (f and f.ctx == ctx and f.item_id == item_id) then
+        f = { item_id = item_id, t0 = now, ctx = ctx }
+        TK.farm = f
+    end
+    f.name, f.index, f.blocked_t = rname or f.name, index, now
+    guide.block_item(item_id, f.name, index)
+    trail("quest", "%s: item %s refused - missing reagent %s; collecting it (%d s left, then the step is skipped)", tostring(label),
+        tostring(item_id), tostring(f.name or "?"), math.max(0, math.floor(TK.REAGENT_FARM - (now - f.t0))))
+end
 function TK.open_others(index)
     local n, gl = 0, guide.goals()
     for i = 1, #(gl or {}) do
@@ -261,9 +286,30 @@ function TK.open_others(index)
     return n
 end
 function TK.reagent_tick(now)
-    if type(TK.reagent) ~= "table" then return end
     now = now or izi.now()
     local ctx = guide.context_key()
+    local f = TK.farm
+    if f then
+        local have = type(guide.short_reagent_count) == "function" and guide.short_reagent_count() or nil
+        if f.ctx ~= ctx then
+            TK.farm = nil
+            guide.unblock_item()
+        elseif have and have > 0 then
+            TK.farm = nil
+            guide.unblock_item()
+            guide.release_goal(f.index)
+            trail("quest", "reagent %s is in the bags - item %s is used again", tostring(f.name), tostring(f.item_id))
+        elseif now - f.t0 >= TK.REAGENT_FARM then
+            TK.farm = nil
+            guide.unblock_item()
+            trail("quest", "reagent %s not collected in %d s - the step is skipped", tostring(f.name), TK.REAGENT_FARM)
+            guide.skip_current("missing reagent " .. tostring(f.name) .. " not collected in " .. TK.REAGENT_FARM .. " s")
+        elseif have == nil and guide.item_blocked(f.item_id) and now - (f.blocked_t or now) >= TK.REAGENT_WAIT then
+            guide.unblock_item()                 -- no id for the reagent: one more try of the item (re-blocked if refused)
+            guide.release_goal(f.index)
+        end
+    end
+    if type(TK.reagent) ~= "table" then return end
     for uk, rw in pairs(TK.reagent) do
         if rw.until_t then
             local release = rw.ctx ~= ctx or now >= rw.until_t

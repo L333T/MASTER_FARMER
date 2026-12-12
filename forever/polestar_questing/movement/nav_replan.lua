@@ -346,6 +346,13 @@ function N.travel_to(place, done)
 end
 
 N.travel_active = S.travel_active
+--- 0.1.89: an AXIOM trip of ours runs and is not walking on land (get_travel phase: waiting for, riding or leaving a ship,
+--- the tram or a lift) - the quest engine's no-progress clock does not run then.
+function N.trip_riding()
+    if not S.travel_active() then return false end
+    local status = S.travel_status(N.client())
+    return type(status) == "table" and type(status.phase) == "string" and status.phase ~= "walk" and status.phase ~= "to_dock"
+end
 --- 2026-12-06: AXIOM travel_to can be used on this client (it rides ships and lifts itself).
 function N.travel_supported() return S.travel_supported(N.client()) end
 

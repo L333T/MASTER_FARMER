@@ -425,6 +425,18 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.1.89 (2026-12-12, user: "Check the log files for 12/12/2026 ... Ensure ALL issues are addressed"; Polestar Party 0.2.70 logs,
+--   review docs/POLESTAR_PARTY_LOG_REVIEW_2026-12-12.md, shared fixes): the follow-up accept after a hand-in waits up to 15 s for the quest log instead of being held and skipped (quest 1243 was lost);
+--   a "Missing reagent" refusal blocks that item on every use path and reopens the step's goal that gives the reagent - its mobs are
+--   killed, and after 10 min without it the step is skipped (157 Divining Scroll uses); the rune run picks its vendor again after a
+--   teleport / long jump and never starts during a cast (11 min walking at Astranaar from Stormwind); a steep plan with no via
+--   route ending short is walked when its spans are short ramps, and every walk honours the steep hold (78 re-plans); a flight
+--   master no walk gets nearer in 60 s is not used for 30 min (11 min at the Stormwind gryphons); guide walks 1,500 yd or more on
+--   the same map go through AXIOM travel_to (tram, ships, lifts) and the stall clock waits while a trip rides; no teleport or
+--   Hearthstone while a ship carries the player (no API: position moving while unit:is_moving is false), a teleport "took" only
+--   within 45 s of its cast, and a ship whose landing port is nearer the goal beats the city teleport; cast-cancel and
+--   inventory-full lines say what surrounded them.
+--   test_polestar_party_log_fixes_0271.lua. Untested in game.
 -- 0.1.88 (2026-12-12, user: "Check the new logs and fix any issues"; overnight logs 12-11 22:15 - 12-12 06:03 of three Mages):
 --   3 deaths on one guide step within 45 min skip it once alive (stepdeaths.lua; 53 deaths on one Stranglethorn step), never a
 --   level step; with Eat / Drink off the bot stands until health and mana come back (healing.regen_hold; it pulled at HP 53
@@ -524,6 +536,6 @@ return {
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.88",
+    version = "0.1.89",
     folder = "Polestar_Questing",
 }

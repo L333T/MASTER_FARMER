@@ -397,6 +397,37 @@ local function dist(a, b)
     return math.sqrt(dx * dx + dy * dy)
 end
 
+-- 0.2.71 FLOOR GAP (log 2026-12-12 10:04-10:06: in Stormwind the leader stood 76 yd above the follower, 15-19 yd flat; the follower's
+-- walks ended at the nearest reachable floor below and the leader waited its whole 120 s budget; user 2026-12-12: "stop waiting,
+-- carry on"): member b within party.FLOOR_FLAT yd flat of a and party.FLOOR_DZ yd or more above / below it, that has come no
+-- party.FLOOR_GAIN yd nearer (3D) in party.FLOOR_STALL s, is on a floor the walk cannot reach - the leader does not wait for it and
+-- the follower does not walk at the leader. It ends once the height gap is under FLOOR_DZ or the flat distance over FLOOR_FLAT.
+party.FLOOR_FLAT, party.FLOOR_DZ, party.FLOOR_GAIN, party.FLOOR_STALL = 40, 10, 2, 10
+party._floor = {}
+function party.floor_gap(a, b, now)
+    local key = tostring(type(a) == "table" and a.key) .. ">" .. tostring(type(b) == "table" and b.key)
+    local ax, ay, az = position(a)
+    local bx, by, bz = position(b)
+    if not ax or not bx or type(az) ~= "number" or type(bz) ~= "number" then party._floor[key] = nil return false end
+    local dx, dy, dz = ax - bx, ay - by, az - bz
+    local flat = math.sqrt(dx * dx + dy * dy)
+    if flat > party.FLOOR_FLAT or math.abs(dz) < party.FLOOR_DZ then party._floor[key] = nil return false end
+    local d3 = math.sqrt(flat * flat + dz * dz)
+    local s = party._floor[key]
+    if not s or now - s.seen > 3 or now < s.seen then
+        party._floor[key] = { best = d3, t = now, seen = now }
+        return false
+    end
+    s.seen = now
+    if d3 < s.best - party.FLOOR_GAIN then s.best, s.t = d3, now return false end
+    if now - s.t >= party.FLOOR_STALL and not s.said then
+        s.said = true
+        trail("floor gap: %s is %.0f yd %s, %.0f yd flat, no nearer in %d s - not waited for / not walked at",
+            tostring(type(b) == "table" and b.key), math.abs(dz), dz < 0 and "above" or "below", flat, party.FLOOR_STALL)
+    end
+    return now - s.t >= party.FLOOR_STALL
+end
+
 local function observed(m)
     if type(m) ~= "table" then return nil end
     local out = {}
@@ -1251,6 +1282,12 @@ local function act_follower(player, d, me, lead, members, now)
         return true
     end
     end_catchup()
+    if (d.action == "follow" or d.action == "assist") and party.floor_gap(me, lead, now) then
+        -- 0.2.71: the leader is on a floor the walk cannot reach - stand at this floor until it comes down or moves on
+        if P.walk then stop_own_follow() if P.F then P.F:finished() end end
+        set_note("Party: the leader is on a floor I cannot reach - waiting here")
+        if d.action == "follow" then return true end
+    end
     if d.action == "follow" then
         owner.release("interact")
         dispatch(F:step(d, me, lead, now), now, "Party: following the leader (" .. tostring(d.reason) .. ")")
@@ -1281,6 +1318,7 @@ local function act_follower(player, d, me, lead, members, now)
     -- note per tick - walking when this tick sent or keeps a walk, else "with the leader"
     local walking_note = type(dl) == "number" and string.format("Party: walking to the leader (%.0f yd)", dl)
         or "Party: walking to the leader"
+    if party.floor_gap(me, lead, now) then return true end           -- 0.2.71: the note is set by the tick above
     local walked = dispatch(F:step({ role = "follower", action = "follow" }, me, lead, now), now, walking_note)
     if walked ~= true and not (P.walk ~= nil and F.pending == true) then
         set_note(type(dl) == "number" and dl > P.R.far and walking_note or "Party: with the leader")
@@ -1590,6 +1628,7 @@ function party.tick(player)
         observed = observed,
         in_combat = in_combat,
         resting = member_resting,
+        floor_gap = function(m) return party.floor_gap(me, m, now) end,     -- 0.2.71
         turnin_near = function() return turnin_near(now) end,
         handing_in = handing_in,
         catching = P.catching,                                  -- 0.2.49: the catch-up runs (plan holds it down to 150 yd)
@@ -1598,7 +1637,38 @@ function party.tick(player)
     local d = plan.decide(ctx, P.plan)
     if d.role == "leader" then P.gather = false end   -- the gather is the first leader tick only; its wait runs on by itself
     P.decision = d
+    -- 0.2.71 (log 2026-12-12 09:14, 09:43: each Stormwind landing the follower's trainer walk and the party follow walk stopped each
+    -- other every second and the trainer window never opened; user 2026-12-12: "anytime a Leader or Follower goes to the Mage
+    -- trainer ... train the spells; no spells to train: a follower continues to the leader, a leader or solo the next goal"): while
+    -- trainer.lua owns the character (walking to a trainer, its gossip or its open window, trainer.busy) the party sends no walk and
+    -- the guide waits; trainer.lua ends by itself once everything affordable is trained or nothing is left. A catch-up still runs.
+    if d.action ~= "catchup" and party.trainer_owns() then
+        if P.walk then stop_own_follow() if P.F then P.F:finished() end end
+        set_note("Party: at the class trainer - training first")
+        return true
+    end
     return act(player, d, me, lead, members, now)
+end
+
+--- 0.2.71: trainer.lua is walking to a class trainer, talking to it or training (its window open and not finished).
+--- At most party.TRAINER_MAX s in a row (a trainer visit that never ends does not hold the party for ever).
+party.TRAINER_MAX = 180
+party._trainer = { since = nil, said = false }
+function party.trainer_owns()
+    local t = package.loaded["trainer"]
+    local ok, v = false, false
+    if type(t) == "table" and type(t.busy) == "function" then ok, v = pcall(t.busy) end
+    local tr, now = party._trainer, clock()
+    if not (ok and v == true) then tr.since, tr.said = nil, false return false end
+    tr.since = tr.since or now
+    if now - tr.since >= party.TRAINER_MAX then
+        if not tr.said then
+            tr.said = true
+            trail("trainer visit still running after %d s - the party goes on", party.TRAINER_MAX)
+        end
+        return false
+    end
+    return true
 end
 
 -- ---- 0.2.45: help a fighting member before anything else ------------------------------------------------------------------

@@ -99,7 +99,10 @@ local wire = require("party/wire")
 local quests = {}
 
 local PUSH_GAP = 2           -- seconds between two product-side pushes
-local PUSH_RETRY = 30        -- 0.2.66: seconds before the same quest is pushed again to a member set that still lacks it
+-- 0.2.71 (log 2026-12-12 09:09-09:11: 17 quests x 3 tries every few minutes from the level 28 leader, no offer ever reached the level
+-- 36 follower; user 2026-12-12: "current step's quests only; a share with no offer within 10 s is not retried for that member for 30
+-- minutes"): only the Polestar step's quests are pushed (no log fallback), and a member still lacking one is pushed again after 30 min
+local PUSH_RETRY = 1800      -- 0.2.66: seconds before the same quest is pushed again to a member set that still lacks it (0.2.71: 30 min)
 local PUSH_TRIES = 3         -- 0.2.66: pushes of one quest per member set
 local EXPAND_GAP = 30        -- 0.2.66: seconds between two expand_quest_header(0) calls
 local STEP_READ_GAP = 1      -- 0.2.66: seconds between two reads of the Polestar step's quests
@@ -632,7 +635,6 @@ function quests.share_tick(now, me, leader, members)
         if mine[id] and not placed[id] then placed[id] = true order[#order + 1] = id end
     end
     if step and mine[step] and not placed[step] then placed[step] = true order[#order + 1] = step end
-    for _, id in ipairs(ids) do if not placed[id] then placed[id] = true order[#order + 1] = id end end
     for _, id in ipairs(order) do
         local rec = pushed[id]
         if rec and rec.sig ~= sig then rec = nil end

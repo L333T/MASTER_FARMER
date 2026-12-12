@@ -195,6 +195,22 @@
 -- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
+-- 0.2.71 (Polestar Questing 0.1.89) (2026-12-12, user: "Check the log files for 12/12/2026 ... Ensure ALL issues are addressed";
+--   Party 0.2.70 logs 09:04-11:36 of two Mages, review docs/POLESTAR_PARTY_LOG_REVIEW_2026-12-12.md, answers of the user):
+--   the follow-up accept after a hand-in waits up to 15 s for the quest log instead of being held and skipped (quest 1243 was lost);
+--   a "Missing reagent" refusal blocks that item on every use path and reopens the step's goal that gives the reagent - its mobs are
+--   killed, and after 10 min without it the step is skipped (157 Divining Scroll uses); the rune run picks its vendor again after a
+--   teleport / long jump and never starts during a cast (11 min walking at Astranaar from Stormwind); a steep plan with no via
+--   route ending short is walked when its spans are short ramps, and every walk honours the steep hold (78 re-plans); a flight
+--   master no walk gets nearer in 60 s is not used for 30 min (11 min at the Stormwind gryphons); guide walks 1,500 yd or more on
+--   the same map go through AXIOM travel_to (tram, ships, lifts) and the stall clock waits while a trip rides; no teleport or
+--   Hearthstone while a ship carries the player (no API: position moving while unit:is_moving is false), a teleport "took" only
+--   within 45 s of its cast, and a ship whose landing port is nearer the goal beats the city teleport; cast-cancel and
+--   inventory-full lines say what surrounded them.
+--   Party: the leader starts waiting only for a follower beyond 30 yd that is not closing in (70 walk stops); a member on a floor
+--   the walk cannot reach (10+ yd above / below, no nearer in 10 s) is not waited for and not walked at; only the Polestar step's
+--   quests are shared, a member still lacking one is pushed again after 30 min (17 quests x 3 tries); a trainer visit owns the
+--   party tick until it has trained what it can afford (3 min at most). test_polestar_party_log_fixes_0271.lua. Untested in game.
 -- 0.2.70 (Polestar Questing 0.1.88) (2026-12-12, user: "Check the new logs and fix any issues"; overnight logs 12-11 22:15 - 12-12 06:03 of three Mages):
 --   3 deaths on one guide step within 45 min skip it once alive (stepdeaths.lua; 53 deaths on one Stranglethorn step), never a
 --   level step; with Eat / Drink off the bot stands until health and mana come back (healing.regen_hold; it pulled at HP 53
@@ -315,6 +331,6 @@ return {
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.70",
+    version = "0.2.71",
     folder = "Polestar_Party",
 }

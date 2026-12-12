@@ -779,6 +779,7 @@ TR_CTX.dismount = function() Mt.dismount(R.me(), "an entrance too low for the mo
 
 --- Once per frame (main.lua), before anything reads movement state.
 movement.travel_active = N.travel_active
+movement.trip_riding = N.trip_riding                       -- 0.1.89
 movement.travel_supported = function() return N.travel_supported() end     -- 2026-12-06
 movement.travel_to = function(place, done)
     if EL.active() or BT.active() then return false end

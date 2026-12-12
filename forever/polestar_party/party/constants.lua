@@ -33,7 +33,12 @@ local C = {
     LEADER_MOVING = 2,       -- 0.2.49: yards per second: a leader moving at least this fast is walking
     MOTION_KEEP = 1.0,       -- 0.2.49: seconds a leader still counts as walking after its last observed motion
     FAR = 30,                -- 0.2.49: a follower farther than this drops its own business (turn-in / accept / do) and follows
-    LEADER_WAIT_NEAR = 50,   -- 0.2.49: the leader waits for a follower within this (and beyond FOLLOW_START) until within FOLLOW_START
+    LEADER_WAIT_NEAR = 50,
+    -- 0.2.71 (log 2026-12-12: "Leader waits: follower far" 70 times, each stopping the leader's walk for a follower 15-17 yd behind;
+    -- user 2026-12-12): the leader starts waiting only for a follower farther than this that is not closing in, and the wait
+    -- still ends within FOLLOW_START
+    LEADER_WAIT_START = 30,
+    CLOSING_YD = 0.5,        -- 0.2.71: yards the follower must gain per sample (1..3 s apart) to count as closing in   -- 0.2.49: the leader waits for a follower within this (and beyond FOLLOW_START) until within FOLLOW_START
     CATCHUP_FAR = 200,       -- 0.2.49: a follower this far or farther takes the quickest way to the leader (party/catchup)
     CATCHUP_RELEASE = 150,   -- 0.2.49: ... and goes back to the ordinary follow once nearer than this (no flapping on 200)
     POS_SAMPLE = 0.5,        -- 0.2.49: seconds between two reads of the leader's position on a catch-up (user: at most every 500 ms)

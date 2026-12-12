@@ -1640,7 +1640,10 @@ function IS.prereq_block(qid)
     if not okp or type(psdata) ~= "table" or type(psdata.quest_pre) ~= "function" then return nil end
     local okr, r = pcall(psdata.quest_pre, qid)
     if not okr or type(r) ~= "table" then return nil end
-    local function done(id) return IS.DONE.done(id) == true end
+    -- 0.1.89: the game's own completed flag answers at once, the cached set only every quest/done GAP s
+    local function done(id)
+        return IS.DONE.done(id) == true or safe(function() return core.quests.is_quest_flagged_completed(id) end) == true
+    end
     local function pending(id)
         return not done(id) and safe(function() return core.quests.is_on_quest(id) end) == true
     end
@@ -1658,10 +1661,18 @@ function IS.prereq_block(qid)
     end
     return nil
 end
+-- 0.1.89 / Party 0.2.71 (log 2026-12-12 10:42:25, 10:43:21, 11:15:51, 11:29:23: the follow-up accept was held in the same
+-- second as the prerequisite's hand-in, the step skipped at 0 s and quest 1243 lost): a prerequisite this client handed in
+-- within IS.PRE_GRACE s is waited for (the log lags the hand-in) - the goal is not held and the step is not skipped.
+IS.PRE_GRACE = 15
 function IS.prereq_hold(goal, qid)
     if goal.held then return false end
     local p = IS.prereq_block(qid)
     if not p then return false end
+    if type(npc) == "table" and type(npc.handed_recently) == "function" and npc.handed_recently(p, IS.PRE_GRACE) then
+        state.set_note("Quest", "Guide: waiting for quest " .. tostring(p) .. " to leave the quest log")
+        return true
+    end
     local why = "quest " .. tostring(qid) .. " needs quest " .. tostring(p) .. " turned in first"
     trail("act", "accept %d: %s (in the log, not complete) - holding the goal, no NPC asked", qid, why)
     guide.hold_goal(guide.step_num(), goal.index, "blocked: " .. why)
@@ -3576,6 +3587,7 @@ function IS.step_watchdog(player)
     end
     if movement.transport_blocked and movement.transport_blocked() then w.t = now return false end
     if movement.boat_active and movement.boat_active() then w.t = now return false end      -- 1.2.32: waiting for / riding the ship is no stall
+    if movement.trip_riding and movement.trip_riding() then w.t = now return false end      -- 0.1.89: an AXIOM trip's ship / tram / lift
     -- 0.1.68 (B1): every goal still open is one the bot holds (it gave up on each) - the step can only move by a skip,
     -- so it is skipped after IS.HELD_ONLY_S active seconds instead of the full 300
     local limit = (held_n > 0 and open_n == 0) and (all_final and IS.HELD_FINAL_S or IS.HELD_ONLY_S) or 300

@@ -289,6 +289,8 @@ function handlers.UI_ERROR_MESSAGE(args)
     -- 0.1.88 / Party 0.2.70: "Missing reagent: Intact Elemental Bracer" (8 in the 2026-12-12 05:34 log) - the item goal waits
     if id == "SPELL_FAILED_REAGENTS" or text:find("missing reagent", 1, true) then
         ui.reagent_err_at = ui.UI_ERROR_MESSAGE
+        -- 0.1.89: the reagent's name, as the client wrote it ("Missing reagent: Intact Elemental Bracer")
+        ui.reagent_name = type(ui.error_text) == "string" and ui.error_text:match("[Rr]eagent:%s*(.-)%s*$") or nil
     end
     -- 0.1.18: "A more powerful spell is already active" (917 in the 2026-12-06 13:50 log): smart.lua holds that buff
     if id == "SPELL_FAILED_AURA_BOUNCED" or text:find("more powerful spell", 1, true) then
@@ -299,6 +301,22 @@ function handlers.UI_ERROR_MESSAGE(args)
         or text:find("inventory is full", 1, true) or text:find("bags are full", 1, true)
         or text:find("inventory full", 1, true) then
         ui.inv_full_at = ui.UI_ERROR_MESSAGE
+        -- 0.1.89 (log 2026-12-12 10:29: "Inventory is full." x5 with 6-7 free slots): the free slots and the bot's last item / loot /
+        -- written with the error, so the next log shows what the client refused
+        do
+            local el, bg, al = package.loaded["errorlog"], package.loaded["bags"], package.loaded["actlog"]
+            local oki, iz = pcall(require, "common/izi_sdk")
+            local me = oki and type(iz) == "table" and type(iz.me) == "function" and select(2, pcall(iz.me)) or nil
+            local free = (type(bg) == "table" and type(bg.free_slots) == "function" and me) and select(2, pcall(bg.free_slots, me)) or nil
+            local function ago(k)
+                local d = type(al) == "table" and type(al.since) == "function" and select(2, pcall(al.since, k)) or nil
+                return type(d) == "number" and string.format("%.1f s ago", d) or "never"
+            end
+            if type(el) == "table" and type(el.trail) == "function" then
+                pcall(el.trail, "bags", "client: inventory full - %s free slot(s) read; last item use %s, last loot %s, last object use %s",
+                    tostring(free), ago("use_item"), ago("loot_item"), ago("use_object"))
+            end
+        end
     end
     -- 3.8.0: mount refusals back mounting off (the 1-60 product's events.lua)
     local mt = package.loaded["movement/mount"]
@@ -364,6 +382,12 @@ function events.last_ui_error()
 end
 
 --- Did `name` fire at or after time `t`?
+--- 0.1.89: the reagent named by the last "Missing reagent: <name>" error, or nil.
+function events.reagent_name()
+    local n = ui.reagent_name
+    return type(n) == "string" and n ~= "" and n or nil
+end
+
 function events.since(name, t)
     local at = ui[name]
     return type(at) == "number" and type(t) == "number" and at >= t
