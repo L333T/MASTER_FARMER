@@ -9,6 +9,9 @@
 -- Pure: the caller hands in the aura rows and the rank table (data/tbc_spells: { id, level, rank }).
 local M = {}
 
+--- 0.74.0: a party buff of ours with fewer seconds than this left is renewed out of combat (main.lua support())
+M.REFRESH_S = 60
+
 --- the group / greater version of a single-target buff: it holds the same stat, at least as strong
 M.STRONGER = {
     ["Arcane Intellect"] = { "Arcane Brilliance" },
@@ -24,14 +27,30 @@ M.STRONGER = {
     ["Blessing of Salvation"] = { "Greater Blessing of Salvation" },
 }
 
+--- 0.74.0 (user 2026-12-12: "Correct the issue player attempting to cast lower rank of ANY buff"; log 19:00-19:16:
+--- "Fleeing: frost_armor" sent 20+ times while Ice Armor was up - flee.lua asked only for its own Frost Armor ids):
+--- one-at-a-time self buffs, weakest first. A member at the same place or later in its group on the unit counts
+--- as that type being up (Ice Armor up: no Frost Armor); an earlier one does not (Frost Armor up: Ice Armor is cast).
+M.GROUPS = {
+    armor = { "Frost Armor", "Ice Armor", "Mage Armor", "Molten Armor" },
+    warlock_armor = { "Demon Skin", "Demon Armor", "Fel Armor" },
+}
+M.GROUP_OF, M.GROUP_AT = {}, {}
+for _, names in pairs(M.GROUPS) do
+    for at, name in ipairs(names) do M.GROUP_OF[name], M.GROUP_AT[name] = names, at end
+end
+
 --- does a buff of the same type, at least as strong as rank `rank` of `name`, already sit on the unit?
 --- auras: get_buffs() rows; rank_of: spell id -> rank. Returns covered, reason, held id, held rank.
 --- Same name with a LOWER known rank is not covered (ours replaces it). Same name with an unknown rank counts as
 --- covered: its strength cannot be read, and a refused cast every 3 s is the defect this prevents.
 function M.covered(auras, name, rank, rank_of)
     if type(auras) ~= "table" or type(name) ~= "string" then return false end
-    local group = {}
+    local group, sibling = {}, {}
     for _, other in ipairs(M.STRONGER[name] or {}) do group[other] = true end
+    for at, other in ipairs(M.GROUP_OF[name] or {}) do
+        if other ~= name and at >= M.GROUP_AT[name] then sibling[other] = true end
+    end
     rank = tonumber(rank) or 0
     for _, aura in ipairs(auras) do
         local held = type(aura) == "table" and aura.buff_name
@@ -43,6 +62,8 @@ function M.covered(auras, name, rank, rank_of)
             end
         elseif held and group[held] then
             return true, "group_version", aura.buff_id
+        elseif held and sibling[held] then
+            return true, "same_group:" .. held, aura.buff_id
         end
     end
     return false
@@ -52,6 +73,7 @@ end
 --- guarded unit() call; writes one buff.skip line per member, spell and reason a minute (log = session_log.event).
 M.skips = {}
 function M.held(unit, ally, name, rank, rank_of, now, log)
+    if type(name) ~= "string" then return false end
     local covered, why, held_id, held_rank = M.covered(unit(ally, "get_buffs"), name, rank, rank_of)
     if not covered then return false end
     local key = tostring(unit(ally, "get_guid")) .. "|" .. name .. "|" .. why

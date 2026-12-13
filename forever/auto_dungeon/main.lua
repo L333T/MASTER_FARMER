@@ -355,6 +355,14 @@ function opt.swing_sent(id)
     if name and opt.NEXT_SWING[name] then opt.swing_pressed[name] = core.time() end
 end
 
+--- 0.74.0 (user 2026-12-12: "Correct the issue player attempting to cast lower rank of ANY buff"): a buff spell
+--- `id` aimed at a friendly unit is not sent while that unit holds the same buff at an equal or higher rank (any
+--- caster), its group version, or another of its one-at-a-time group (buff_rank.lua: Ice Armor over Frost Armor ...)
+function opt.buff_held(u, id, now)
+    local name = safe(core.spell_book.get_spell_name, id)
+    return require("buff_rank").held(unit, u, name, (buff_spells.rank_of or {})[id] or 0, buff_spells.rank_of, now,
+        opt.log.event)
+end
 local function cast(ids, target, me, now, allow, keep_moving)
     if not target then return nil end
     -- Moving: an eligible spell that can be cast on the move goes first, so the
@@ -366,6 +374,7 @@ local function cast(ids, target, me, now, allow, keep_moving)
             local recipient = row and row.self and me or target
             local spell = (not allow or allow(id)) and safe(izi.spell, id)
             if not (row and row.self and unit(me,"buff_up",id) == true) and eligible(spell, recipient, true)
+                and not (spell and (row and row.self or recipient == me) and opt.buff_held and opt.buff_held(recipient, id, now))   -- 0.74.0
                 and safe(spell.is_usable_while_moving, spell) == true
                 and opt.swing_allows(me, spell, id, recipient) and opt.pull_safe(me, id, recipient)
                 and opt.view_try(me, recipient, id, now)                 -- 0.56.0: not at a unit out of sight
@@ -381,6 +390,7 @@ local function cast(ids, target, me, now, allow, keep_moving)
         local recipient = row and row.self and me or target
         local spell = (not allow or allow(id)) and safe(izi.spell, id)
         if not (row and row.self and unit(me,"buff_up",id) == true) and eligible(spell, recipient, true)
+            and not (spell and (row and row.self or recipient == me) and opt.buff_held and opt.buff_held(recipient, id, now))   -- 0.74.0
             and opt.swing_allows(me, spell, id, recipient) and opt.pull_safe(me, id, recipient)
             and opt.view_try(me, recipient, id, now)                     -- 0.56.0: not at a unit out of sight
             and opt.casting.facing_ready(me, spell, id, recipient)
@@ -438,11 +448,17 @@ local function support(me, members, origin, now)
             local buff = buff_spells[id]
             if buff then
                 for _, ally in ipairs(buff.party and opt.buff_party:get_state() ~= false and members or { me }) do
-                    if unit(ally, "buff_up", buff.auras) == false
-                        and not require("buff_rank").held(unit, ally, buff.name, buff.rank, buff_spells.rank_of, now, opt.log.event)
-                        and support_cast({id}, ally, me, now) then
+                    -- 0.74.0 (user: "ensure player buffs all party members and keeps them active"): one of OUR ranks
+                    -- with less than buff_rank.REFRESH_S left is renewed between pulls; a missing one is cast unless
+                    -- the member holds a stronger buff of the same type
+                    local up = alive(ally) and unit(ally, "buff_up", buff.auras)
+                    local left = up == true and unit(ally, "buff_remains", buff.auras)
+                    local fading = type(left) == "number" and left > 0 and left < require("buff_rank").REFRESH_S
+                    if ((up == false
+                        and not require("buff_rank").held(unit, ally, buff.name, buff.rank, buff_spells.rank_of, now, opt.log.event))
+                        or fading) and support_cast({id}, ally, me, now) then
                         safe(opt.log.event, "buff.cast", { spell = buff.name, id = id, rank = buff.rank,
-                            target = unit(ally, "get_name") })
+                            target = unit(ally, "get_name"), renew_s = fading and math.floor(left) or nil })
                         return true
                     end
                 end
@@ -979,7 +995,9 @@ local flee_api = {
     buffed = function(family)
         local ids, best = { family }, opt.flee_best[family]
         if best and best ~= family then ids[2] = best end
-        return unit(flee_state.me, "buff_up", ids) == true
+        if unit(flee_state.me, "buff_up", ids) == true then return true end
+        -- 0.74.0: any rank of it at least as strong (also an unlisted Forever id), or another armor of its group
+        return opt.buff_held(flee_state.me, best or family, flee_state.now or 0) == true
     end,
     ready = function(id) return eligible(safe(izi.spell, id), flee_state.me, true) end,
     cast = function(id) return cast({ id }, flee_state.me, flee_state.me, flee_state.now, nil, true) == "cast" end,
@@ -4182,7 +4200,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.73.0"
+local AD_VERSION = "0.74.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
