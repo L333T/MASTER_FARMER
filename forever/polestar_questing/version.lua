@@ -589,12 +589,19 @@
 -- IL.tail); Arcane Missiles waits for Fingers of Frost; Cone of Cold at 5 Winter's Chill stacks; AoE - Arcane Explosion / Frost
 -- Nova on a packed pack first, then Flamestrike (if ticked), Blizzard, Cone of Cold. tests/test_polestar_mage_0281.lua.
 -- Mock tests only; untested in game.
+-- 0.1.99 / Polestar Party 0.2.82 (user 2026-12-13, Frost Mage ids + rotation): Missile Barrage 400588 / 401736 / 44401 and Fingers of Frost
+-- 400669 / 400670 match by id (auras.NAME_IDS); Forever Frost Nova 1220855 / 1310354 are freezes; Winter's Chill 12579 by id.
+-- Cold Snap on by default: offensive after Cone of Cold (>7 s cooldown) on a tough target / 2+ enemies close by, defensive
+-- below 30% health or 3+ enemies with Frost Nova and Ice Barrier on cooldown, Ice Block below 25%. Arcane Missiles never
+-- while Fingers of Frost is up; a proc during the channel ends it with Ice Lance (ice_lance.lua IL.missiles_break). Ice Lance
+-- finishes a fleeing mob or one at 20% health or less. Cone of Cold on a mob that reached the Mage; AoE Cone of Cold ->
+-- Flamestrike -> Blizzard. tests/test_polestar_frost_0282.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.98",
+    version = "0.1.99",
     folder = "Polestar_Questing",
 }

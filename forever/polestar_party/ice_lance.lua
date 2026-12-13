@@ -27,7 +27,8 @@
 
 local IL = {}
 
-IL.FREEZE_IDS = { 12494, 122, 865, 6131, 10230 }
+-- 0.1.99 / PP 0.2.82: + Forever's Frost Nova 1220855 / 1310354 (user 2026-12-13)
+IL.FREEZE_IDS = { 12494, 122, 865, 6131, 10230, 1220855, 1310354 }
 IL.FOF_ID = 400669
 IL.FOF_NAME = "Fingers of Frost"
 IL.RANGE = 30
@@ -159,11 +160,52 @@ end
 
 --- Called every update while the player casts: during a Frostbolt at TAIL_PCT+ with TAIL_MS or less left, on a frozen /
 --- Fingers of Frost target, send Ice Lance once (spellcheck.core_cast with skip_casting). True when it was sent.
+local function family_ids(name)
+    local sb = package.loaded["spellbook"]
+    local fam = type(sb) == "table" and type(sb.family) == "function" and safe(sb.family, name) or nil
+    local out = {}
+    if type(fam) == "table" then
+        if type(fam.ranks) == "table" then for _, id in ipairs(fam.ranks) do out[id] = true end end
+        if fam.id then out[fam.id] = true end
+    end
+    return out
+end
+
+--- 0.1.99 / PP 0.2.82 (user 2026-12-13): "If Fingers of Frost procs mid-channel, cancel Arcane Missiles so you don't waste
+--- freeze charges." An Arcane Missiles channel with a Fingers of Frost charge up: Ice Lance (ticked, known, target in reach)
+--- is cast over the channel (skip_casting) - the instant spell ends the channel and spends the charge. Once per channel.
+function IL.missiles_break(player, cast_id)
+    local st = IL._am
+    if st and st.cast_id == cast_id and st.done then return false end
+    if not family_ids("Arcane Missiles")[cast_id] then return false end
+    if IL.fof(player) < 1 then return false end
+    local ok_sm, smart = pcall(require, "smart")
+    if not (ok_sm and type(smart) == "table" and type(smart.is_enabled) == "function" and smart.is_enabled("Ice Lance", true)) then
+        return false
+    end
+    local sb = package.loaded["spellbook"]
+    local id = type(sb) == "table" and type(sb.best_id) == "function" and safe(sb.best_id, "ice_lance") or nil
+    if not id then return false end
+    local target = call(player, "get_target")
+    if not target or call(target, "is_valid") ~= true or call(target, "is_dead") == true then return false end
+    if (tonumber(call(player, "distance_to", target)) or 99) > IL.RANGE then return false end
+    local ok_s, spellcheck = pcall(require, "spellcheck")
+    if not ok_s or type(spellcheck) ~= "table" or type(spellcheck.core_cast) ~= "function" then return false end
+    IL._am = { cast_id = cast_id, done = true }
+    local sent = spellcheck.core_cast(id, target, { skip_casting = true }) == true
+    local okE, el = pcall(require, "errorlog")
+    if okE and type(el) == "table" and type(el.trail) == "function" then
+        pcall(el.trail, "act", "shatter: Fingers of Frost during Arcane Missiles - Ice Lance %s", sent and "sent" or "refused")
+    end
+    return sent
+end
+
 function IL.tail(player)
-    if not player or not IL.busy(player) then IL._tail = nil return false end
+    if not player or not IL.busy(player) then IL._tail = nil IL._am = nil return false end
     local cast_id = tonumber(call(player, "get_active_cast_or_channel_id")) or 0
     local rem = tonumber(call(player, "get_channeling_or_casting_remaining_ms")) or 0
     if cast_id <= 0 or rem <= 0 then return false end
+    if IL.missiles_break(player, cast_id) then return true end
     local st = IL._tail
     if not st or st.cast_id ~= cast_id or rem > (st.last_rem or 0) + 50 then
         st = { cast_id = cast_id, first_rem = rem, sent = false }

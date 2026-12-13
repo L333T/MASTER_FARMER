@@ -496,7 +496,7 @@ W.SHAMAN = t({
 -- Classic-numbered ranks plus Forever's Ice Lance, Frostfire Bolt, Arcane Blast, Fingers of Frost and Missile Barrage.
 -- Molten Armor, Icy Veins, Summon Water Elemental and Dragon's Breath are TBC spells - not on Forever, removed.
 -- The catalog names spells; the spellbook binds each name to the best rank the character owns.
-local MAGE_FROZEN = { 122, 865, 6131, 10230, 12494 }   -- Frost Nova ranks, Frostbite freeze
+local MAGE_FROZEN = { 122, 865, 6131, 10230, 1220855, 1310354, 12494 }   -- Frost Nova ranks (+ Forever's), Frostbite freeze
 local function target_frozen(c)
     return c.tdebuff_any(MAGE_FROZEN)
 end
@@ -583,23 +583,27 @@ W.MAGE = t({
     { "Ice Lance",              "proc", on = true,
       when = function(c)
           local il = ice_lance()
-          if il then return il.should_cast(c) end
-          return shatter_window(c)
+          if il and il.should_cast(c) then return true end
+          if not il and shatter_window(c) then return true end
+          -- 0.1.99 / PP 0.2.82 (user 2026-12-13): low-HP finisher - a fleeing or nearly dead mob, no full Frostbolt
+          return c.in_combat() and (c.thp() <= 20 or c.tfleeing() == true)
       end,
-      tip = "Frost Mage: a frozen target or Fingers of Frost (+300% damage, 30 yards, 8 s cooldown), after a Frostbolt in progress lands. With 2+ Fingers of Frost charges and 3+ s left Frostbolt goes first; 1 charge or under 3 s left, Ice Lance first." },
+      tip = "Frost Mage: a frozen target or Fingers of Frost (+300% damage, 30 yards, 8 s cooldown). 2 charges: Frostbolt first; 1 charge or a freeze that outlasts a Frostbolt: Frostbolt, then Ice Lance at 80-90% of its cast; too little time: Ice Lance now. Also finishes a fleeing mob or one at 20% health or less." },
     -- 0.1.98 / PP 0.2.81 (user 2026-12-13): Fingers of Frost before Missile Barrage - with Ice Lance in use and a Fingers of
     -- Frost charge (or a frozen target) Arcane Missiles waits, so it does not use up the freeze charges
     { "Arcane Missiles",        "proc", on = true,
       when = function(c)
-          if lance_in_use(c) and shatter_window(c) then return false end
+          -- 0.1.99 / PP 0.2.82: never while Fingers of Frost is up (Missile Barrage 400588 / 401736 / 44401 by id or name)
+          if c.buff_stacks("Fingers of Frost") > 0 then return false end
+          if lance_in_use(c) and target_frozen(c) then return false end
           return c.buff_stacks("Missile Barrage") > 0 or c.buff_stacks("Arcane Blast") >= 3
       end,
-      tip = "With Missile Barrage up, or at 3 Arcane Blast stacks. Waits while Fingers of Frost / a frozen target can go into Ice Lance." },
+      tip = "With Missile Barrage up, or at 3 Arcane Blast stacks. Never while Fingers of Frost is up or a frozen target can take Ice Lance; a Fingers of Frost proc during the channel ends it with Ice Lance." },
 
     -- 0.1.12 (user 2026-12-05): cast by rotations/mage.lua (mage.aoe) - as many enemies within 10 yd in the 90 degree
     -- arc in front of the player as the "Area of effect at enemies" slider asks for (3 by default); no single-target cast
     { "Cone of Cold",           "aoe", on = true, self = true, cone = true, angle = 90, r = 10, n = 3, module = true,
-      tip = "3 or more enemies (the Area of effect slider) within 10 yards in the 90 degree arc in front of you." },
+      tip = "A melee mob that reached you (it targets you within 10 yards in front), a target at 5 Winter's Chill stacks within 10 yards, or 3 or more enemies (the Area of effect slider) in the 90 degree arc - on a frozen pack first." },
     { "Blast Wave",             "aoe", on = true, self = true, center = "self", r = 8, n = 2 },
     { "Arcane Explosion",       "aoe", on = true, self = true, center = "self", r = 10 },
     -- 1.7.25: cast by rotations/mage.lua (mage.aoe); 0.1.12: centred on the enemy that puts the most enemies under it
@@ -612,18 +616,27 @@ W.MAGE = t({
     { "Arcane Power",           "cooldown", on = false, self = true },
     { "Presence of Mind",       "cooldown", on = true, self = true },
     { "Combustion",             "cooldown", on = true, self = true },
-    -- ticked -> off cooldown and NEEDED: it resets the Frost cooldowns, so only when one the rotation wants is down
-    { "Cold Snap",              "cooldown", on = false, self = true, any_time = true,
+    -- ticked -> off cooldown and NEEDED: it resets the Frost cooldowns, so only when one the rotation wants is down.
+    -- 0.1.99 / PP 0.2.82 (user 2026-12-13): on by default, three uses:
+    --   offensive  an elite / tough target or 2+ enemies within 10 yd, the target within 10 yd, right after Cone of Cold
+    --              (more than 7 s of its cooldown left) - a second Cone of Cold, Ice Barrier again
+    --   defensive  below 30% health or 3+ enemies within 10 yd (an overpull / large pull), Frost Nova on cooldown and Ice
+    --              Barrier on cooldown (or not used) - Frost Nova roots the pack again, Ice Barrier shields
+    --   Ice Block  on cooldown below 25% health
+    { "Cold Snap",              "cooldown", on = true, self = true, any_time = true,
       when = function(c)
           if not c.in_combat() then return false end
-          if c.ticked("Frost Nova", true) and c.near(6) >= 1 and c.cd_left("Frost Nova") > 3 then return true end
-          -- 0.1.81: each reset honours its spell's box, as Frost Nova's does
-          if c.hp() < 40 and c.ticked("Ice Barrier", true) and c.known("Ice Barrier") and not c.buff("Ice Barrier")
-              and c.cd_left("Ice Barrier") > 3 then return true end
-          if c.hp() < 25 and c.ticked("Ice Block", true) and c.known("Ice Block") and c.cd_left("Ice Block") > 3 then return true end
+          local function usable(n) return c.ticked(n, true) and c.known(n) end
+          local function down(n) return usable(n) and c.cd_left(n) > 3 end
+          local near = c.near(10)
+          if usable("Cone of Cold") and c.cd_left("Cone of Cold") > 7 and c.dist() <= 10
+              and (c.tough() or near >= 2) then return true end
+          if (c.hp() < 30 or near >= 3) and down("Frost Nova")
+              and (not usable("Ice Barrier") or c.cd_left("Ice Barrier") > 3) then return true end
+          if c.hp() < 25 and down("Ice Block") then return true end
           return false
       end,
-      tip = "Only when needed: Frost Nova on cooldown with an enemy in melee, Ice Barrier on cooldown below 40% health, or Ice Block on cooldown below 25% - each only while that spell is ticked." },
+      tip = "Offensive: right after Cone of Cold on an elite / tough target or 2+ enemies close by, for a second Cone of Cold. Defensive: below 30% health or 3+ enemies within 10 yards with Frost Nova and Ice Barrier on cooldown, to root and shield again. Also Ice Block on cooldown below 25% health." },
 
     { "Fire Blast",             "damage", on = true,
       when = function(c) return not (lance_in_use(c) and shatter_window(c)) end,

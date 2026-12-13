@@ -63,7 +63,7 @@ local flamestrike = make({ 10216, 10215, 8423, 8422, 2121, 2120 })
 -- highest learned rank is cast either way.
 local blizzard = make({ 10 })
 local cone_of_cold = make({ 10161, 10160, 10159, 8492, 120 })
-local frost_nova = make({ 10230, 6131, 865, 122 }, false, true)
+local frost_nova = make({ 1310354, 1220855, 10230, 6131, 865, 122 }, false, true)   -- 0.2.82: + Forever ids
 -- WoW Forever: the talent (1312002) is rank 1, the trainer sells ranks 2-6
 local ice_lance = make({ 1240047, 1240046, 1240045, 1240044, 400640, 1312002 })
 local blast_wave = make({ 11113 })
@@ -154,7 +154,7 @@ end
 -- ============================================================================
 -- Frost Nova ranks + Frostbite. A target carrying one of these is held in
 -- place, which is the moment a mage wants to be walking out of melee.
-local FROZEN_IDS = { 10230, 6131, 865, 122, 12494 }      -- 2026-12-06: + Frostbite's freeze
+local FROZEN_IDS = { 1310354, 1220855, 10230, 6131, 865, 122, 12494 }      -- 2026-12-06: + Frostbite's freeze
 -- Cone of Cold ranks: a successful cast means the pack is snared right now.
 local COLD_IDS   = { 10161, 10160, 10159, 8492, 120 }
 
@@ -576,7 +576,8 @@ end
 AOE.CHILL_STACKS = 5
 AOE.CHILL_NAME = "Winter's Chill"
 AOE.PACKED_YD = 8
-AOE.FREEZE_IDS = { 12494, 122, 865, 6131, 10230 }
+AOE.FREEZE_IDS = { 12494, 122, 865, 6131, 10230, 1220855, 1310354 }
+AOE.CHILL_ID = 12579           -- 0.2.82: Winter's Chill aura id (user 2026-12-13)
 AOE.FLAME = { RANGE = 30, RADIUS = 8, GAP = 8.0, CAST_S = 3.0 }
 AOE.flame_t = -1e9
 
@@ -587,7 +588,7 @@ function mage.chill_stacks(u)
     if type(rows) ~= "table" then return 0 end
     for i = 1, #rows do
         local r = rows[i]
-        if type(r) == "table" and r.buff_name == AOE.CHILL_NAME then
+        if type(r) == "table" and (r.buff_id == AOE.CHILL_ID or r.buff_name == AOE.CHILL_NAME) then
             local n = tonumber(r.count) or 0
             return n > 0 and n or 1
         end
@@ -601,15 +602,27 @@ local function frozen_unit(u)
     return auras.debuff_up(u, AOE.FREEZE_IDS) == true
 end
 
---- Single target: Cone of Cold on a target with 5 Winter's Chill stacks within the cone's reach.
+--- Does `u` target the player?
+local function targets_me(player, u)
+    local ok_t, t = pcall(function() return u:get_target() end)
+    if not ok_t or not t then return false end
+    local ok_a, a = pcall(function() return t:get_guid() end)
+    local ok_b, b = pcall(function() return player:get_guid() end)
+    return ok_a and ok_b and a ~= nil and a == b
+end
+
+--- Single target: Cone of Cold on a target within the cone's reach that has 5 Winter's Chill stacks, or (0.1.99 / PP 0.2.82,
+--- user 2026-12-13: "When a melee mob reaches you, hit it with Cone of Cold") a mob that reached the Mage and targets it.
 local function cone_chill(player, target, spellcheck, now)
     if not spell_on("Cone of Cold", nil) then return false end
     if now - AOE.cone_t < AOE.CONE.GAP then return false end
-    if mage.chill_stacks(target) < AOE.CHILL_STACKS then return false end
     local ok_d, d = pcall(function() return player:distance_to(target) end)
     if not ok_d or type(d) ~= "number" or d > AOE.CONE.RANGE then return false end
+    local stacks = mage.chill_stacks(target)
+    local reached = targets_me(player, target)
+    if stacks < AOE.CHILL_STACKS and not reached then return false end
     if cast_cone(player, 1, spellcheck, now) then
-        trail("Cone of Cold at %d Winter's Chill stacks (%.0f yd)", mage.chill_stacks(target), d)
+        trail("Cone of Cold: %s (%.0f yd, %d Winter's Chill)", reached and "the mob reached me" or "5 Winter's Chill stacks", d, stacks)
         return true
     end
     return false
@@ -689,9 +702,11 @@ function mage.aoe(player, target, pack)
     if cone_chill(player, target, spellcheck, now) then return true end
     -- the pack is on the Mage and not frozen: Arcane Explosion / Frost Nova first, the walk-back steps out
     if mage.aoe_wait_for_nova(player, need, spellcheck) then return false end
+    -- 0.1.99 / PP 0.2.82 (user 2026-12-13): the rooted pack takes Cone of Cold first (Ice Lance shatters it through the
+    -- proc row), then Flamestrike into it, then Blizzard to kite
+    if cast_cone(player, need, spellcheck, now) then return true end
     if cast_flamestrike(player, target, need, spellcheck, now) then return true end
-    if cast_blizzard(player, target, need, spellcheck, now) then return true end
-    return cast_cone(player, need, spellcheck, now)
+    return cast_blizzard(player, target, need, spellcheck, now)
 end
 
 -- ----------------------------------------------------------------------------
@@ -942,7 +957,7 @@ end
 local FROST_DEBUFF_IDS = {
     25304, 10181, 10180, 10179, 8408, 8407, 8406, 7322, 837, 205, 116,      -- Frostbolt
     10161, 10160, 10159, 8492, 120,                                          -- Cone of Cold
-    10230, 6131, 865, 122, 12494,                                            -- Frost Nova, Frostbite
+    10230, 6131, 865, 122, 1220855, 1310354, 12494,                                          -- Frost Nova, Frostbite
     12484, 12485, 12486, 6136, 7321, 12579,                                  -- Chilled (Blizzard / Frost Armor), Winter's Chill
 }
 local FROST_DEBUFF_NAMES = { ["Frostbolt"] = true, ["Cone of Cold"] = true, ["Frost Nova"] = true, ["Frostbite"] = true,

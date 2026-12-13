@@ -291,6 +291,11 @@ end
 -- alias buff_table). enUS names. The first id seen per name goes to the action log once, so it can be recorded in
 -- docs/API_REQUESTS.md and replace the name match.
 auras._named_seen = {}
+-- 0.1.99 / PP 0.2.82 (user 2026-12-13, Forever aura ids): a named proc aura also matches these ids
+auras.NAME_IDS = {
+    ["Fingers of Frost"] = { 400669, 400670 },
+    ["Missile Barrage"] = { 400588, 401736, 44401 },
+}
 
 -- 0.1.61 (R9, API audit 2026-12-09): the aura rows of a unit through the IZI buff_manager's cache
 -- (common/modules/buff_manager, colon API: get_buff_cache / get_debuff_cache(unit) -> buff_manager_cache_data[]
@@ -318,7 +323,12 @@ function auras.buff_stacks_named(unit, name)
     if type(list) ~= "table" then return 0 end
     for i = 1, #list do
         local b = list[i]
-        if type(b) == "table" and b.buff_name == name then
+        local by_id = false
+        local ids = auras.NAME_IDS[name]
+        if type(b) == "table" and ids then
+            for k = 1, #ids do if b.buff_id == ids[k] then by_id = true break end end
+        end
+        if type(b) == "table" and (b.buff_name == name or by_id) then
             if auras._named_seen[name] == nil then
                 auras._named_seen[name] = b.buff_id or false
                 local okE, el = pcall(require, "errorlog")
