@@ -4272,7 +4272,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.76.0"
+local AD_VERSION = "0.77.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -4336,7 +4336,7 @@ menu:adopt("checkbox", "auto_dungeon_loot_need", opt.loot_need, { tab = "general
     tooltip = "Need on usable gear that improves your equipped gear, including upgrades you can wear at a higher level. The loot window must allow Need." })
 menu:adopt("checkbox", "auto_dungeon_death_run", opt.death_run, { tab = "general",
     label = "Run Back After Dying In A Dungeon",
-    tooltip = "Dead in a dungeon with no one to resurrect you: release, run back from the graveyard through the entrance (AXIOM) and rejoin the party." })
+    tooltip = "Dead in a dungeon: the spirit is released after 2 seconds and the ghost runs back from the graveyard through the entrance (AXIOM) to rejoin the party. Also picks up a ghost after a reload or a manual release." })
 menu:adopt("checkbox", "auto_dungeon_corpse_run", opt.corpse_run, { tab = "general",
     label = "Corpse Run After Dying Outdoors",
     tooltip = "Dead outside a dungeon: release the spirit after a few seconds, run to the corpse (AXIOM) with a line and distance on screen, resurrect there, then start the interrupted dungeon trip again." })

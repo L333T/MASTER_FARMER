@@ -1,5 +1,5 @@
 -- Death run (0.7.0, user: "run back into the dungeon when player dies").
---   dead inside a dungeon  -> wait for a resurrection, then release the spirit
+--   dead inside a dungeon  -> release the spirit (0.77.0: after RELEASE_DELAY, no wait for a resurrection)
 --   ghost                  -> walk (AXIOM) to the dungeon's entrance and through
 --                             the portal; entering it brings us back to life
 -- The entrance is, in this order: where we were standing outside the last time we
@@ -7,9 +7,14 @@
 -- corpse marker the world map shows (core.game_ui.get_corpse_position).
 local M = {}
 
-local PARTY_WAIT = 20        -- s a living party, out of combat, gets to resurrect us
-local WIPE_WAIT = 5          -- s after the whole party is down
+-- 0.77.0 (user 2026-12-12: "If player dies in dungeon release spirit and enter dungeon again."): the spirit is
+-- released RELEASE_DELAY s after a death inside a dungeon - before, the run waited for the fight to end and then
+-- 20 s more for a resurrection (5 s after a wipe). A ghost the product did not see die (a reload, a manual
+-- release) is taken over from the pending file written at the death (PENDING_FILE, PENDING_MAX_S).
+local RELEASE_DELAY = 2
 local RELEASE_GAP = 3
+local PENDING_FILE = "master_farmer/products/auto_dungeon/deathrun_pending.txt"
+local PENDING_MAX_S = 3600
 local NEAR = 3               -- yd from the entrance spot: step into the portal
 local PUSH = { 4, 7, -3, 10 }  -- yd along the way we walked in, tried in turn
 local PUSH_S = 4
@@ -70,6 +75,19 @@ function M.new(api)
     end
 
     function R.entry(instance_map) load() return entries[instance_map] end
+
+    --- 0.77.0: the dungeon a death happened in, kept on disk until the character lives again
+    local function pending_write(instance_map, t)
+        api.write(PENDING_FILE, instance_map and string.format("%d %.1f\n", instance_map, t) or "\n")
+    end
+    local function pending_read(now)
+        local text = api.read(PENDING_FILE)
+        if type(text) ~= "string" then return nil end
+        local map, t = text:match("^(%d+) (%-?[%d.]+)")
+        map, t = tonumber(map), tonumber(t)
+        if map and t and now >= t and now - t <= PENDING_MAX_S then return map end
+    end
+
     function R.reset() if run and run.walking then api.stop() end run = nil end
     function R.active() return run ~= nil end
 
@@ -93,30 +111,29 @@ function M.new(api)
                 if run.walking then api.stop() end
                 if ctx.in_instance and run.released then api.log("Back in the dungeon after a death.") end
                 run = nil
+                pending_write(nil)
             end
             return nil
         end
         if not run then
-            if not ctx.in_instance or ctx.ghost then return nil end      -- died outdoors: not ours
-            run = { instance_map = ctx.map, since = now, release_at = 0, push = 0 }
+            if ctx.in_instance and not ctx.ghost then
+                run = { instance_map = ctx.map, since = now, release_at = 0, push = 0 }
+                pending_write(ctx.map, now)
+            elseif ctx.ghost and not ctx.in_instance then
+                -- 0.77.0: a ghost whose dungeon death we did not see (reload, manual release): resume from the file
+                local map = pending_read(now)
+                if not map then return nil end                       -- died outdoors: not ours
+                run = { instance_map = map, since = now, release_at = 0, push = 0, released = true }
+                api.log("Resuming the death run to the dungeon after a reload.")
+            else
+                return nil
+            end
         end
 
         if not ctx.ghost then
             if not ctx.in_instance then return nil end
-            local wait
-            if not ctx.party_alive then
-                run.wiped = run.wiped or now
-                wait = WIPE_WAIT - (now - run.wiped)
-            else
-                run.wiped = nil
-                if ctx.party_fighting then
-                    run.calm = nil
-                    return "Dead - waiting for the fight to end"
-                end
-                run.calm = run.calm or now
-                wait = PARTY_WAIT - (now - run.calm)
-            end
-            if wait > 0 then return string.format("Dead - releasing in %d s unless resurrected", math.ceil(wait)) end
+            local wait = RELEASE_DELAY - (now - run.since)
+            if wait > 0 then return string.format("Dead - releasing the spirit in %d s", math.ceil(wait)) end
             if now >= run.release_at then
                 run.release_at = now + RELEASE_GAP
                 run.released = true
