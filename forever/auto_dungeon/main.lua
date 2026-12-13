@@ -438,7 +438,11 @@ local function support(me, members, origin, now)
             local buff = buff_spells[id]
             if buff then
                 for _, ally in ipairs(buff.party and opt.buff_party:get_state() ~= false and members or { me }) do
-                    if unit(ally, "buff_up", buff.auras) == false and support_cast({id}, ally, me, now) then
+                    if unit(ally, "buff_up", buff.auras) == false
+                        and not require("buff_rank").held(unit, ally, buff.name, buff.rank, buff_spells.rank_of, now, opt.log.event)
+                        and support_cast({id}, ally, me, now) then
+                        safe(opt.log.event, "buff.cast", { spell = buff.name, id = id, rank = buff.rank,
+                            target = unit(ally, "get_name") })
                         return true
                     end
                 end
@@ -449,6 +453,7 @@ local function support(me, members, origin, now)
     if stone_spell then
         for _, ally in ipairs(decisions.party_tanks(members)) do
             if unit(ally, "buff_up", tonumber(stone_aura)) == false
+                and not require("buff_rank").held(unit, ally, safe(core.spell_book.get_spell_name, tonumber(stone_aura)), 0, nil, now, opt.log.event)
                 and support_cast({tonumber(stone_spell)}, ally, me, now) then return true end
         end
     end
@@ -4177,7 +4182,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.71.0"
+local AD_VERSION = "0.72.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")

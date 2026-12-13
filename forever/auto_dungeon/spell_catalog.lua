@@ -114,7 +114,9 @@ function M.buffs(book, definitions, ranks)
             end
         end
     end
-    local result = { list = {}, ranks = {} }
+    -- 0.72.0: every rank of the class (not only the learned ones), so buff_rank.covered can read a party member's
+    -- higher rank from a higher-level caster
+    local result = { list = {}, ranks = {}, rank_of = rank_by_id }
     for _, row in pairs(best) do
         result[row.id] = row
         result.list[#result.list + 1] = row

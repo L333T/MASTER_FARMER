@@ -40,6 +40,7 @@ M.LEGEND = {
     "#   aoe.*     area spells: aoe.cast (spell id, hits), aoe.wait (why a Blizzard did not start), aoe.step_out",
     "#   blizzard.*  each Blizzard channel to its end: blizzard.full or blizzard.partial (elapsed s, reason)",
     "#   kick.*    interrupts: kick.sent (caster, spell, ms left, owner or backup)",
+    "#   buff.*    buffs: buff.cast (spell, rank, target), buff.skip (a same-type buff at least as strong is held)",
     "#   target.*  target.switch when the attacked enemy changes, with the reason",
     "#   cancel    our own cast / channel cancel and why;  rate  game calls sent in the last window",
     "#   error     a code error (reported once per site);  log  session start / stop / summary",
