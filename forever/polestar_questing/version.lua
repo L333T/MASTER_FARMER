@@ -559,12 +559,17 @@
 -- 50 g cap). Codex vendorAfter vendors wait for their quest; data/reagent_vendors.lua is gone (the Codex Rune vendors and
 -- Polestar's reagentVendors cover all seven rows). A named single-count kill target in sight within 500 yd is worked first.
 -- Ammo by ranged weapon is NOT done in this release (left for later). Mock tests only: tests/test_polestar_phase4_0275.lua.
+-- 0.1.94 / Polestar Party 0.2.76 (log 2026-12-12 20:49 - 2026-12-13 04:20, user "Check the latest logs" -> "fix it"): a mage spent 4 h on one
+-- xp step in Bluegill Marsh and died 43 times - every rest needed in the water was dropped and the next murloc pulled at 16 % /
+-- 13 %. movement/swim no longer samples the dry spot while dead or a ghost (the ghost walks ON the water: "dry ground 0 yd
+-- away"); with no dry spot >= 3 yd away, or after the 60 s swim back, resting waits in the water for natural regen to 80 %
+-- (150 s at most, no new pull; resting.water_plan). tests/test_polestar_water_rest_0194.lua. Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.93",
+    version = "0.1.94",
     folder = "Polestar_Questing",
 }

@@ -96,7 +96,12 @@ local FULL_LINE, FULL_MAX_S = 99.5, 180
 local full_req = { on = false, t = 0, why = nil }
 -- 0.1.66 SHORE: a rest that is needed while swimming walks back to the last dry spot (movement/swim last_dry) first
 local SHORE_MAX_YD, SHORE_MAX_S = 150, 60
-local shore = { t0 = nil, said = false }
+-- 0.1.94 (log 2026-12-12 20:49-04:20: 4 h on one xp step in Bluegill Marsh, 43 deaths): with no dry spot to reach (none
+-- known, under SHORE_MIN_YD away - the player is already there and still swimming - or the swim back took SHORE_MAX_S) the
+-- rest was dropped and the next murloc pulled at 16 % / 13 %. Now the player waits in the water for natural regen to
+-- REGEN_DONE, WATER_WAIT_MAX_S at most; a wait that hit the cap is not repeated for WATER_WAIT_GAP s.
+local SHORE_MIN_YD, WATER_WAIT_MAX_S, WATER_WAIT_GAP = 3, 150, 60
+local shore = { t0 = nil, said = false, w0 = nil, block_until = 0 }
 local function done_line() return full_req.on and FULL_LINE or REST_DONE end
 local REGEN_DONE = 80            -- 2.139.0: no food / water - wait for this much HP and MP
 local regen_wait = false
@@ -958,7 +963,26 @@ function resting_mod.tick(player, opts)
         local nowsh = izi.now()
         shore.t0 = shore.t0 or nowsh
         local dry = resting_mod.shore_spot(player)
-        if dry and (nowsh - shore.t0) < SHORE_MAX_S then
+        local plan = "go"
+        if nowsh >= (shore.block_until or 0) then
+            plan = resting_mod.water_plan(dry and dry.d, nowsh - shore.t0, shore.w0 and (nowsh - shore.w0) or nil,
+                hp, mana, has_mana)
+        end
+        if plan == "wait" then
+            -- 0.1.94: no dry ground to reach - wait here for natural regen, no new pull from the water
+            if not shore.w0 then
+                shore.w0 = nowsh
+                rtrail("rest needed (HP %.0f MP %.0f) in the water, %s - waiting here for %d%% (%d s at most), no new pull",
+                    hp, mana, dry and string.format("dry spot only %.0f yd away", dry.d) or "no dry spot known",
+                    REGEN_DONE, WATER_WAIT_MAX_S)
+                local rising = movement and type(movement.swim_recovering) == "function" and movement.swim_recovering() == true
+                if not rising and movement and type(movement.nav_stop) == "function" then pcall(movement.nav_stop) end
+            end
+            if movement and type(movement.set_resting) == "function" then movement.set_resting(false) end
+            state.set_note("Rest", string.format("In the water - waiting  HP %.0f%%  MP %.0f%%", hp, has_mana and mana or 100))
+            return true               -- hold the tick: no new pull at low health from the water
+        end
+        if plan == "shore" then
             if not shore.said then
                 shore.said = true
                 rtrail("rest needed (HP %.0f MP %.0f) while swimming - swimming back to dry ground %.0f yd away", hp, mana, dry.d)
@@ -971,10 +995,18 @@ function resting_mod.tick(player, opts)
             state.set_note("Rest", string.format("Swimming to dry ground to rest  %.0fy", dry.d))
             return true               -- hold the tick: no new pull at low health from the water
         end
+        if shore.w0 then
+            local recovered = hp >= REGEN_DONE and (not has_mana or mana >= REGEN_DONE)
+            rtrail("water wait over after %.0f s - HP %.0f MP %.0f (%s)", nowsh - shore.w0, hp, mana,
+                recovered and "recovered" or string.format("%d s cap, next wait in %d s", WATER_WAIT_MAX_S, WATER_WAIT_GAP))
+            if not recovered then shore.block_until = nowsh + WATER_WAIT_GAP end
+            shore.w0 = nil
+        end
+        -- a full rest after a resurrect stays requested (FULL_MAX_S): it is taken on the next dry ground
         clear_rest()
         return false
     end
-    shore.t0, shore.said = nil, false
+    shore.t0, shore.said, shore.w0 = nil, false, nil
     -- audit 1.19.0: a merchant window is open - core.input.use_item on food /
     -- water there SELLS it (bags.use_id), and healing runs before vendor in the
     -- cascade. Stand down (latches kept, as in combat) so the vendor trip can
@@ -1209,6 +1241,17 @@ function resting_mod.shore_spot(player)
     local d = math.sqrt((me.x - p.x) ^ 2 + (me.y - p.y) ^ 2)
     if d > SHORE_MAX_YD then return nil end
     return { x = p.x, y = p.y, z = p.z, d = d }
+end
+
+--- 0.1.94: what a rest that is needed in the water does (pure). dry_d = yards to the last dry spot (nil: none known),
+--- swim_s = seconds since the rest met the water, wait_s = seconds already waited in the water (nil: not waiting).
+--- "shore": swim back to the dry spot; "wait": hold the tick, natural regen; "go": the quest goes on.
+function resting_mod.water_plan(dry_d, swim_s, wait_s, hp, mana, has_mana)
+    if wait_s == nil and type(dry_d) == "number" and dry_d >= SHORE_MIN_YD and swim_s < SHORE_MAX_S then return "shore" end
+    wait_s = wait_s or 0
+    local recovered = hp >= REGEN_DONE and (not has_mana or mana >= REGEN_DONE)
+    if not recovered and wait_s < WATER_WAIT_MAX_S then return "wait" end
+    return "go"
 end
 
 --- Test hook (1.7.8): the start / stop latch alone.

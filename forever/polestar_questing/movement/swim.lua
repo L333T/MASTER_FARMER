@@ -173,6 +173,15 @@ local function here_point(now)
     return { x = x, y = y, z = z or 0, t = now }
 end
 
+--- 0.1.94 (log 2026-12-12 20:49-04:20, 43 deaths in Bluegill Marsh): a dead player or a ghost is not "standing on dry
+--- ground" - the ghost walks ON the water on its corpse run, and that spot became last_dry ("swimming back to dry ground 0 yd
+--- away" after every resurrect, then the rest was dropped). unit:is_dead() / unit:is_ghost() (game_object stub).
+local function dead_or_ghost()
+    local me = R and R.me and R.me()
+    if not me then return false end
+    return call(function() return me:is_dead() end) == true or call(function() return me:is_ghost() end) == true
+end
+
 --- The last place with air / without fatigue, sampled every SAMPLE_GAP s.
 local function sample(now)
     if not last_air or now - last_air.t >= SW.SAMPLE_GAP then
@@ -181,7 +190,7 @@ local function sample(now)
     if not fat and (not last_safe or now - last_safe.t >= SW.SAMPLE_GAP) then
         if SW.read_fatigue() ~= "active" then last_safe = here_point(now) or last_safe end
     end
-    if (not last_dry or now - last_dry.t >= SW.SAMPLE_GAP) and not SW.swimming() then
+    if (not last_dry or now - last_dry.t >= SW.SAMPLE_GAP) and not dead_or_ghost() and not SW.swimming() then
         last_dry = here_point(now) or last_dry
     end
 end
