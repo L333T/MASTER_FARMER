@@ -888,6 +888,7 @@ encounter.supplies = require("mage_supplies")
 encounter.wand_pick = require("wand_pick")
 encounter.enemy_scan = require("enemy_scan")
 encounter.mage_aoe = require("mage_aoe")            -- 0.71.0: Rank 1 area spells, complete Blizzard channels
+encounter.ranks = require("mage_ranks")             -- 0.75.0: mana-aware Mage spell ranks
 encounter.tactics = require("party_tactics")      -- 0.70.0: shared kicks, enemy prediction, sight-aware picks
 encounter.rotation_options.options(core.menu)
 -- 0.13.0 (user: "a Navigation tab with the same logic as Zygor Forever's"): destinations.lua
@@ -3338,13 +3339,76 @@ function encounter.mana_pct(me)
     return math.floor(current * 100 / maximum + 0.5)
 end
 --- the rank aoe_dispatch casts for a listed area spell: a Mage's Rank 1 Blizzard / Arcane Explosion (Spells tab box)
+-- 0.75.0: the rank comes from mage_ranks.pick (mana budget for the fight, kill shot, never below half the ranks)
+-- instead of always Rank 1 - the 19:45 log had 71 Rank 1 Arcane Explosions, most of the area damage lost
 function encounter.aoe_rank(id)
-    if current_class ~= 8 then return id end
-    return encounter.mage_aoe.cast_rank(id, function(rank_id)
+    if current_class ~= 8 or opt.mage_aoe_rank1:get_state() ~= true then return id end
+    local family = encounter.mage_aoe.family_of(id)
+    if not family then return id end
+    local learned = {}
+    for _, rank_id in ipairs(encounter.mage_aoe.FAMILIES[family]) do
         local spell = safe(izi.spell, rank_id)
-        return spell ~= nil and safe(spell.is_learned, spell) == true
-    end, opt.mage_aoe_rank1:get_state() == true)
+        if spell ~= nil and safe(spell.is_learned, spell) == true then learned[#learned + 1] = rank_id end
+    end
+    if #learned == 0 then return id end
+    local ctx = encounter.ranks.ctx or {}
+    return encounter.rank_choice(learned, math.max(2, math.min(ctx.pack_n or 2, 6)), family) or id
 end
+encounter.rank_cache, encounter.rank_logged = {}, {}
+--- tooltip damage / mana cost of a rank, read once per 30 s (spell power and talents change slowly)
+function encounter.rank_figure(kind, id)
+    local now = safe(core.time) or 0
+    local key = kind .. id
+    local row = encounter.rank_cache[key]
+    if row and now - row.at < 30 then return row.value end
+    local value
+    if kind == "damage" then
+        local helper = safe(require, "common/utility/spell_helper")
+        value = helper and safe(helper.get_spell_damage, helper, id) or nil
+    else
+        value = 0
+        for _, entry in ipairs(safe(core.spell_book.get_spell_costs, id) or {}) do
+            if entry.cost_type == 0 then value = value + (entry.cost or 0) end
+        end
+    end
+    encounter.rank_cache[key] = { at = now, value = value }
+    return value
+end
+--- pick a rank and write a rank.pick line when a spell's chosen rank or reason changes
+function encounter.rank_choice(ids, hits, name)
+    local id, why = encounter.ranks.pick(ids, hits)
+    if id then
+        local key = tostring(name or ids[1])
+        local mark = tostring(id) .. why
+        if encounter.rank_logged[key] ~= mark then
+            encounter.rank_logged[key] = mark
+            local at = 0
+            for i, rank_id in ipairs(ids) do if rank_id == id then at = i end end
+            local ctx = encounter.ranks.ctx or {}
+            encounter.log_event("rank.pick", { spell = id, of = #ids, rank_at = at, reason = why, hits = hits,
+                mp = encounter.mana_pct(encounter.rank_me), pack_hp = ctx.pack_hp, target_hp = ctx.target_hp })
+        end
+    end
+    return id
+end
+--- every tick: what the rank picker reads (mage_ranks.update)
+function encounter.rank_update(me, target, pack)
+    local on = current_class == 8 and opt.mage_aoe_rank1:get_state() == true
+    encounter.rank_me = me
+    if not on then return encounter.ranks.update(false, nil) end
+    local pack_hp, n = 0, 0
+    for _, enemy in ipairs(pack or {}) do
+        local h = alive(enemy) and unit(enemy, "get_health")
+        if type(h) == "number" and h > 0 then pack_hp, n = pack_hp + h, n + 1 end
+    end
+    local target_hp = alive(target) and unit(target, "get_health") or nil
+    if n == 0 and type(target_hp) == "number" then pack_hp, n = target_hp, 1 end
+    encounter.ranks.update(true, { mana = unit(me, "get_power", 0), mana_max = unit(me, "get_max_power", 0),
+        pack_hp = pack_hp, pack_n = n, target_hp = target_hp,
+        damage = function(id) return encounter.rank_figure("damage", id) end,
+        cost = function(id) return encounter.rank_figure("cost", id) end })
+end
+function encounter.rank_pick(ids, name) return encounter.rank_choice(ids, 1, name) end
 --- the engine's copies of the area spells aoe_dispatch owns (quest_rotation.set_owned_area)
 function encounter.owned_area()
     if current_class ~= 8 or opt.mage_aoe_rank1:get_state() ~= true then return {} end
@@ -3872,6 +3936,8 @@ local function update()
         aoe_delay = gate_delay, aoe_threat_pct = gate_pct })))
     safe(encounter.rotation.set_interrupts, encounter.interrupts_on())
     safe(encounter.rotation.set_owned_area, encounter.owned_area())          -- 0.71.0: Rank 1 area spells are ours
+    encounter.rank_update(me, target, pack)                                  -- 0.75.0: mana-aware spell ranks
+    safe(encounter.rotation.set_rank_pick, encounter.ranks.enabled and encounter.rank_pick or nil)
     safe(encounter.rotation.set_shocks_held, encounter.shocks_held(now))
     safe(encounter.rotation.set_spells, not (target and encounter.SPELL_CLASSES[current_class]
         and decisions.spell_immune(target)))
@@ -4200,7 +4266,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.74.0"
+local AD_VERSION = "0.75.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -4423,9 +4489,9 @@ menu:adopt("checkbox", "auto_dungeon_tune_kick_delay", opt.tune_kick_delay, { ta
     label = "Interrupts: Random Delay Into The Cast",
     tooltip = "On: an interrupt goes at a random point 35-75% into the enemy's cast (at once for heals, fears, polymorphs and other dangerous spells, and before the cast gets too late). A party member's earlier interrupt then makes ours unnecessary. Off: as soon as the cast is seen." })
 menu:adopt("checkbox", "auto_dungeon_mage_aoe_rank1", opt.mage_aoe_rank1, { tab = "spells",
-    label = "Rank 1 Blizzard And Arcane Explosion (Save Mana)",
+    label = "Mana-Saving Spell Ranks (Mage)",
     visible_if = function() return current_class == 8 end,
-    tooltip = "Mage: Blizzard and Arcane Explosion are cast at Rank 1 to keep your mana pool for the whole dungeon (they still slow and hit the whole pack). A Blizzard starts only when it can channel all 8 seconds: the tank stands still, nothing is attacking you, you stand outside the circle and within the tank's leash, and enough of the pack has health left. Off: the highest learned rank." })
+    tooltip = "Mage: every damage and area spell picks its rank each cast for the most damage your mana can pay for: the top rank while your mana lasts the fight, a lower rank only when it would not, the cheapest rank that still kills a nearly dead target, and never below half your ranks. Off: always the highest learned rank. A Blizzard starts only when it can channel all 8 seconds: the tank stands still, nothing is attacking you, you stand outside the circle and within the tank's leash, and enough of the pack has health left. Off: the highest learned rank." })
 menu:adopt("checkbox", "auto_dungeon_mage_poly", opt.mage_poly, { tab = "spells",
     label = "Polymorph Adds (Mage)",
     tooltip = "Keeps one Polymorph on an add the tank is not fighting: healers and casters first, then an enemy attacking a party member. Humanoids, beasts and critters only; never the tank's target, a skull / cross, a boss or an immune enemy; only with 2 or more enemies and no other crowd control up. Re-casts when it breaks. Area spells never hit it." })

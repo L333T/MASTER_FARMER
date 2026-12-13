@@ -158,6 +158,7 @@ local function load_engine()
             local out = order(bucket, role, ...)
             if role ~= "damage" then return out end
             if mage_tree then out = rotation.tiered(out, rotation.MAGE_TIERS[mage_tree]) end    -- 0.67.0
+            out = rotation.ranked(out)                                                          -- 0.75.0
             if not rotation.blast_on(picks.state(rotation.BLAST)) then return out end
             return rotation.lead_with(out, rotation.BLAST)
         end
@@ -212,6 +213,37 @@ function rotation.set_aoe(ok)
 end
 
 --- 0.71.0: names (set) of area spells cast by Auto Dungeon's aoe_dispatch (mage_aoe ranks); the engine skips them.
+-- 0.75.0 (mage_ranks.lua): the engine builds each damage spell at its top rank (e.id); with a rank picker set, the
+-- ordered damage list carries copies whose id is the rank to cast now (e.ids: the learned ranks, lowest first).
+-- Copies are kept per entry and rank, so the engine's per-key timers (e.key) are unchanged.
+local rank_pick, rank_copies = nil, setmetatable({}, { __mode = "k" })
+function rotation.set_rank_pick(fn)
+    rank_pick = type(fn) == "function" and fn or nil
+end
+function rotation.ranked(list)
+    if not rank_pick or type(list) ~= "table" then return list end
+    local out
+    for i, e in ipairs(list) do
+        local pick = type(e) == "table" and type(e.ids) == "table" and #e.ids > 1 and rank_pick(e.ids, e.name)
+        if pick and pick ~= e.id then
+            local by = rank_copies[e] or {}
+            rank_copies[e] = by
+            local copy = by[pick]
+            if not copy then
+                copy = {}
+                for k, v in pairs(e) do copy[k] = v end
+                copy.id, copy.top_id = pick, e.id
+                by[pick] = copy
+            end
+            out = out or { unpack(list, 1, i - 1) }
+            out[i] = copy
+        elseif out then
+            out[i] = e
+        end
+    end
+    return out or list
+end
+
 function rotation.set_owned_area(names)
     owned_area = type(names) == "table" and names or {}
 end
