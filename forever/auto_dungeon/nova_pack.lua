@@ -22,6 +22,9 @@
 -- not hold, or one under a crowd control Frost Nova's damage would break, and nothing starts (a pass under way
 -- is dropped). A dropped approach waits RETRY_S before the next try. Travel is AXIOM only (ctx.walk); the jump
 -- is core.input.jump (live stub core.lua: "Makes the player character jump").
+-- 0.80.0 (user 2026-12-13: "do not run away from enemy packs when casting Frost Nova unless health is below 30%"):
+-- after the Nova the pass backs away only while ctx.may_retreat() says so (health under 30 %); otherwise it ends
+-- right after the cast and the Mage stays and casts. A host without may_retreat keeps the old back-off.
 local M = {}
 
 M.NOVA_IDS = { 27088, 10230, 6131, 865, 122 }   -- Frost Nova ranks, highest first (main.lua NOVA_IDS)
@@ -137,6 +140,10 @@ function M.tick(ctx)
     local now, origin = ctx.now, ctx.origin
     if type(origin) ~= "table" then return nil end
     if state and state.stage == "settle" then
+        if ctx.may_retreat and not ctx.may_retreat() then          -- 0.80.0: stand and fight
+            drop(ctx, now, false)
+            return nil
+        end
         if not ctx.idle() then
             if now - state.cast_at > M.SETTLE_S then drop(ctx, now, false) return nil end
             ctx.release()
@@ -199,6 +206,10 @@ function M.tick(ctx)
         local spell, id = ctx.nova()
         if spell and ctx.cast(spell, id) then
             if state.walked then ctx.release() end
+            if ctx.may_retreat and not ctx.may_retreat() then      -- 0.80.0: no back-off above 30 % health
+                state, retry_at = nil, now + M.RETRY_S
+                return "Frost Nova on the pack"
+            end
             state = { stage = "settle", cast_at = now, center = pack.center }
             return "Frost Nova on the pack"
         end

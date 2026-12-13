@@ -3121,6 +3121,13 @@ end
 -- go out the dispatcher acts first and this is not reached.
 encounter.GROUND_CHANNEL_S = 10
 encounter.STEP_OUT_YD, encounter.STEP_OUT_AFTER_S, encounter.STEP_OUT_CLOSE_YD = 10, 6, 6
+-- 0.80.0 (user 2026-12-13: "do not run away from enemy packs when casting Frost Nova or Arcane Blast unless health is
+-- below 30%"): the Mage's walks away from a pack after its own Frost Nova (mage_escape back-off, Nova Packs back-off)
+-- or a self-centred Arcane cast (ae_step_out) happen only under MAGE_RETREAT_HP % health; above it the Mage stays.
+encounter.MAGE_RETREAT_HP = 30
+function encounter.mage_may_retreat(me)
+    return alive(me) and hp(me) * 100 < encounter.MAGE_RETREAT_HP
+end
 function encounter.ae_step_out(leader, origin, pack, safe_point, now, key)
     local cast_at = aoe_dispatch.last_self_cast
     if not cast_at or now - cast_at > encounter.STEP_OUT_AFTER_S then return nil end
@@ -3177,6 +3184,7 @@ function encounter.mage_escape(me, leader, origin, safe_point, now, key, threats
         end
         return nil
     end
+    if held and not encounter.mage_may_retreat(me) then return nil end    -- 0.80.0: no back-off above 30 % health
     if held then
         -- the rooted enemy: step out of its reach, then cast from there
         for _, row in ipairs(threats or {}) do
@@ -4139,7 +4147,8 @@ local function update()
     end
     -- 0.67.0 (audit T3): after an Arcane Explosion from inside the pack, step back out once no more area casts go
     if current_class == 8 and not melee then
-        local stepping = encounter.ae_step_out(leader, origin, pack, safe_point, now, key)
+        -- 0.80.0: the step out of the pack after an Arcane Explosion only under 30 % health
+        local stepping = encounter.mage_may_retreat(me) and encounter.ae_step_out(leader, origin, pack, safe_point, now, key)
         if stepping then return act("move", stepping) end
     end
     if current_class == 8 and not melee then
@@ -4413,7 +4422,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.79.0"
+local AD_VERSION = "0.80.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -5660,6 +5669,7 @@ function encounter.nova_packs_tick(me, tank, origin, pack, safe_point, now)
         back_start = function() safe(core.input.move_backward_start) end,
         line_clear = function(spot) return nav.line_clear(vec3.new(spot.x, spot.y, spot.z)) end,   -- 0.64.0: no wall behind
         back_stop = encounter.nova_back_stop,
+        may_retreat = function() return encounter.mage_may_retreat(me) end,      -- 0.80.0
     })
 end
 function encounter.nova_back_stop() safe(core.input.move_backward_stop) end
