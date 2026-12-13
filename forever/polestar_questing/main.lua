@@ -63,7 +63,8 @@ local PLUGIN_MODULES = {
     "data/consumables",
     "dns",                                         -- the per-character Do Not Sell list (fresh code on a reload)
     "data/class_reagents",                         -- the class reagent table the Do Not Sell defaults read
-    "data/reagent_vendors",                        -- 0.1.75 / Party 0.2.54: Mage reagent vendors npcdb merges in
+    "world",                                       -- 0.1.93 / Party 0.2.75: Polestar world data (portals, chains, healers)
+    "data/polestar_world",
     "loader",
     "gui",
     "auto_reply",
@@ -87,6 +88,7 @@ local PLUGIN_MODULES = {
     "scrolls",                                     -- 1.2.182: use looted / deciphered scrolls
     "sleepbag",                                    -- 0.1.2: Cozy Sleeping Bag for Well-Rested
     "runes", "quest/near_turnin",                  -- 0.1.74 / Party 0.2.53: Rune of Teleportation restock, nearby turn-ins
+    "mailtake",                                    -- 0.1.93 / Party 0.2.75: a step's collect item taken from the mail
     "lfd",                                         -- 0.1.7: LibForeverData reader (NPC roles)
     "psdata",                                      -- 0.1.79 / Party 0.2.59: Polestar addon reader (spells, talents, taxi, NPCs)
     "talents",                                     -- 1.2.177: talent builds (Polestar's since 0.1.79)
@@ -1047,6 +1049,15 @@ local function on_update()
             if ok_t and acted == true then return end
         end
     end
+    -- 0.1.93 / Party 0.2.75 (Phase 4, I29): a step's collect item that is in the mail is taken from the nearest mailbox
+    do
+        local ok_m, mt = need("mailtake")
+        if ok_m and type(mt) == "table" and type(mt.tick) == "function" and not casting_now then
+            probe("u:mail")
+            local ok_t, acted = guarded("mailtake.tick", mt.tick, player)
+            if ok_t and acted == true then return end
+        end
+    end
     probe("u:vendor")
     if vendor and not casting_now and vendor.tick(player) then
         return
@@ -1362,7 +1373,7 @@ local function on_unload()
     if auto_reply and type(auto_reply.clear) == "function" then guarded("auto_reply.clear", auto_reply.clear) end
     if path_runner then guarded("path_runner.stop", path_runner.stop) end
     do local sb = package.loaded["sleepbag"] if type(sb) == "table" and type(sb.reset) == "function" then guarded("sb.reset", sb.reset) end end
-    for _, rn in ipairs({ "runes", "quest/near_turnin" }) do
+    for _, rn in ipairs({ "runes", "quest/near_turnin", "mailtake" }) do
         local m = package.loaded[rn]
         if type(m) == "table" and type(m.reset) == "function" then guarded(rn .. ".reset", m.reset) end
     end

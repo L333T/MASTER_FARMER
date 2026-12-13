@@ -787,7 +787,12 @@ function PT.carried(player)
         local ours = mv and type(mv.is_moving) == "function" and safe(function() return mv.is_moving() end) == true
         local taxi = safe(function() return player:is_on_taxi() end) == true
         local speed = flat(here, CR.p) / dt
-        if dt <= 3 and not self_moving and not ours and not taxi and speed >= PT.CARRY_SPEED and speed < PT.CARRY_MAX then
+        -- 0.1.93 / Party 0.2.75 (Phase 4, I21): a movement speed of 0 (unit:get_movement_speed) while the position moves is
+        -- being carried whatever our walk says; with no speed read, the old rule (neither the player nor our walk moves)
+        local spd = safe(function() return player:get_movement_speed() end)
+        spd = type(spd) == "number" and spd or nil      -- safe() may return no value: tonumber() of nothing throws
+        local still = (spd == 0) or (spd == nil and not self_moving and not ours)
+        if dt <= 3 and still and not taxi and speed >= PT.CARRY_SPEED and speed < PT.CARRY_MAX then
             CR.n = CR.n + 1
             if CR.n >= 2 then CR.until_t = now + PT.CARRY_HOLD end
         else

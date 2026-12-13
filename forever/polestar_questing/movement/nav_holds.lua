@@ -125,6 +125,55 @@ function N.nav_to(dest, direct, mode)
         if NS.cur.mode == mode and NS.cur.x and not NS.cur.done then N.stop("unsafe mob pack", true) end
         return false
     end
+    -- 0.1.93 / Party 0.2.75 (Phase 4, I18 / I19, world.lua): a goal in a portal-only area (Rut'theran Village, Wizard's
+    -- Sanctum, Rohashi Spires) is reached by its portal - walk to the entry, then the straight step in; a goal a walk
+    -- failed to reach is walked along a Polestar chain, or through the cave / building entrance near it first
+    if mode == nil or mode == "guide" or mode == "npc" or mode == "move" then
+        local okw, Wd = pcall(require, "world")
+        local hx, hy, hz = R.here()
+        if okw and type(Wd) == "table" and hx then
+            local here, goal = { x = hx, y = hy, z = hz }, { x = x, y = y, z = z }
+            local leg = Wd.portal_leg(goal, here)
+            local lift = not leg and Wd.lift_between(goal, here) or nil
+            if lift then
+                -- a lift between the player and the goal: AXIOM's travel_to rides it (move_to never takes a lift);
+                -- without travel_to the walk below runs as before
+                local c0 = N.client()
+                local okm, map = pcall(core.get_map_id)
+                if c0 and okm and type(map) == "number" and S.travel_supported(c0) then
+                    if N.lift_said ~= lift.to then
+                        N.lift_said = lift.to
+                        R.trail("nav", "(%.0f, %.0f, %.0f) is across the %s lift - travel_to rides it", x, y, z, tostring(lift.from.lift))
+                    end
+                    if N.travel_to({ x = x, y = y, z = z, map_id = map }) then return true end
+                    if S.travel_active() then return true end
+                end
+            end
+            if leg then
+                if N.portal_said ~= leg.portal.id then
+                    N.portal_said = leg.portal.id
+                    R.trail("nav", "(%.0f, %.0f) is in %s - only a portal goes there: taking %s", x, y, tostring(leg.area.name),
+                        tostring(leg.portal.id))
+                end
+                if R.dist2(hx, hy, leg.x, leg.y) <= Wd.PORTAL_STEP then return N.step_into(leg, "portal") end
+                x, y, z = leg.x, leg.y, leg.z
+            elseif N.fail_count(x, y) >= 1 then
+                local pts, ch = Wd.chain_points(goal, here)
+                if pts and N.chain_walk(pts, ch, x, y) then return true end
+                if not pts then
+                    local e = Wd.entrance(goal, here)
+                    if e then
+                        if N.entrance_said ~= e then
+                            N.entrance_said = e
+                            R.trail("nav", "walk to (%.0f, %.0f) failed before - through the %s entrance %s first", x, y,
+                                tostring(e.kind), tostring(e.name))
+                        end
+                        x, y, z = e.x, e.y, e.z
+                    end
+                end
+            end
+        end
+    end
     -- Indoors, another reachable floor is not an alternative destination.
     -- Exact interactions already have their own mode and observed height.
     if mode == nil or mode == "guide" or mode == "npc" then

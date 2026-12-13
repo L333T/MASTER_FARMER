@@ -10,7 +10,7 @@
 -- the generated Zygor / QuestieDB table (data/zygor_npcs) is gone. Categories:
 --   vendor, repair, food (sells food, innkeeper), ammo (sells arrows / bullets), flight, innkeeper, pet_trainer,
 --   class_<class>, prof_<profession> (spaces as "_", lower case), reagent / poison (the Codex vendors of the class
---   reagents / poison ingredients, a "Reagent" / "Poison" title, and data/reagent_vendors - the user's own rows),
+--   reagents / poison ingredients, a "Reagent" / "Poison" title, and Polestar's reagentVendors - 0.1.93 world.lua),
 --   water<level> (the Codex vendors of the six vendor waters, from the lowest level that can drink one) and "water" (all),
 --   seller (anyone who sells).
 --
@@ -71,7 +71,7 @@ function M.categories(id, r, sets)
     end
     local title = type(r.title) == "string" and r.title or ""
     if title == "Pet Trainer" then out[#out + 1] = "pet_trainer" end
-    if title:find("Reagent", 1, true) or (sets.reagent and sets.reagent[id]) then out[#out + 1] = "reagent" end
+    if title:find("Reagent", 1, true) or (sets.reagent and sets.reagent[id]) or (sets.ps_reagent and sets.ps_reagent[id]) then out[#out + 1] = "reagent" end
     if title:find("Poison", 1, true) or (sets.poison and sets.poison[id]) then out[#out + 1] = "poison" end
     if sets.water and sets.water[id] then out[#out + 1] = "water" .. sets.water[id] end
     return out
@@ -91,19 +91,21 @@ local function item_sets(ps)
     end
     for _, item in ipairs(M.REAGENT_ITEMS) do for _, npc in ipairs(vendors[item] or {}) do sets.reagent[npc] = true end end
     for _, item in ipairs(M.POISON_ITEMS) do for _, npc in ipairs(vendors[item] or {}) do sets.poison[npc] = true end end
+    local okw, W = pcall(require, "world")
+    sets.ps_reagent = okw and type(W) == "table" and type(W.reagent_vendors) == "function" and W.reagent_vendors() or {}
     return sets
 end
 
 local function load_rows()
     if rows then return rows end
     rows = {}
-    local placed = {}                -- "npc|map" -> row (data/reagent_vendors merges into these)
-    local function add(npc, side, map, x, y, z, name, cats, merge)
+    local placed = {}                -- "npc|map" -> row (one row per NPC and map)
+    local function add(npc, side, map, x, y, z, name, cats, merge, after)
         local key = npc .. "|" .. map
         local row = merge and placed[key] or nil
         if not row then
             if placed[key] then return end
-            row = { npc = npc, side = side, map = map, x = x, y = y, z = z, name = name, cats = {} }
+            row = { npc = npc, side = side, map = map, x = x, y = y, z = z, name = name, cats = {}, after = after }
             rows[#rows + 1] = row
             placed[key] = row
         end
@@ -127,24 +129,21 @@ local function load_rows()
             if #cats > 0 then
                 local side = r.faction == "A" and "A" or r.faction == "H" and "H" or "B"
                 for _, p in ipairs(r.spawns or {}) do
-                    add(id, side, p.map, p.x, p.y, p.z, r.name, cats, false)
+                    add(id, side, p.map, p.x, p.y, p.z, r.name, cats, false, r.vendor_after)
                 end
             end
         end
     end
-    -- 0.1.75 (user 2026-12-11): the Mage reagent vendors (data/reagent_vendors.lua, the user's own rows)
-    local okx, extra = pcall(require, "data/reagent_vendors")
-    if okx and type(extra) == "string" then
-        for line in extra:gmatch("[^\r\n]+") do
-            local npc, side, map, x, y, cats, name = line:match("^(%d+) ([ABH]) (%d+) ([%d%.]+) ([%d%.]+) (%S+) (.*)$")
-            if npc then
-                local list = {}
-                for cat in cats:gmatch("[^,]+") do list[#list + 1] = cat end
-                add(tonumber(npc), side, tonumber(map), tonumber(x), tonumber(y), nil,
-                    name ~= "?" and (name:gsub("_", " ")) or nil, list, true)
-            end
+    -- 0.1.93 / Party 0.2.75 (Phase 4, I29): the Codex mailboxes, category "mailbox" (row npc = minus the object id)
+    if okp and type(ps) == "table" and type(ps.mailboxes) == "function" then
+        for id, r in pairs(ps.mailboxes() or {}) do
+            local side = r.faction or "B"
+            for _, p in ipairs(r.spawns or {}) do add(-id, side, p.map, p.x, p.y, p.z, "Mailbox", { "mailbox" }, false) end
         end
     end
+    -- 0.1.93 / Party 0.2.75 (Phase 4, I27): data/reagent_vendors.lua (the user's 0.1.75 rows) is gone - every one of its
+    -- seven NPCs is a Codex vendor of the Rune of Teleportation (17031), filed "reagent" above, and Polestar's own reagent
+    -- vendor list (QoL/Data.lua reagentVendors, world.lua) is filed too (sets.ps_reagent in item_sets)
     return rows
 end
 
@@ -162,7 +161,16 @@ function M.side(player)
     return nil
 end
 
+-- 0.1.93 / Party 0.2.75 (Phase 4, I27): a Codex "v<quest>" vendor (npc.vendorAfter, Zorbin Fandazzle after Zapped Giants)
+-- sells only once that quest is handed in (core.quests.is_quest_flagged_completed)
+function M.after_done(q)
+    if not q then return true end
+    local ok, v = pcall(function() return core.quests.is_quest_flagged_completed(q) end)
+    return ok and v == true
+end
+
 local function usable(row, side)
+    if row.after and not M.after_done(row.after) then return false end
     return row.side == "B" or side == nil or row.side == side
 end
 

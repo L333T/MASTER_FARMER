@@ -573,6 +573,36 @@ local function find_spirit_healer(player)
     return best, best_pos, best_d
 end
 
+-- 0.1.93 / Party 0.2.75 (Phase 4, D9 / I17 - Polestar QoL/Death.lua): the run time to the corpse is yd / RUN_YPS; at a
+-- spirit healer it is yd / RUN_YPS plus Resurrection Sickness (none up to level SICK_LEVEL, else SICK_S s). The healer is
+-- taken when it is HYSTERESIS s faster - below level 11 that is any corpse a little farther than the healer. The healers
+-- are Polestar's (world.lua, QoL/Data.lua spiritHealers), so one out of sight is walked to as well.
+SPIRIT.RUN_YPS, SPIRIT.SICK_LEVEL, SPIRIT.SICK_S, SPIRIT.HYSTERESIS, SPIRIT.KNOWN_MAX = 7, 10, 600, 5, 1500
+function SPIRIT.known(player)
+    local okw, W = pcall(require, "world")
+    local here = safe(function() return player:get_position() end)
+    if not okw or type(W) ~= "table" or not as_vec3(here) then return nil end
+    local c = W.continent()
+    local h, d = W.nearest_healer(c, here.x, here.y)
+    if not h or d > SPIRIT.KNOWN_MAX then return nil end
+    return { x = h.x, y = h.y, z = here.z }, d
+end
+function SPIRIT.times(level, d_corpse, d_healer)
+    local sick = (type(level) == "number" and level <= SPIRIT.SICK_LEVEL) and 0 or SPIRIT.SICK_S
+    return d_corpse / SPIRIT.RUN_YPS, d_healer / SPIRIT.RUN_YPS + sick
+end
+--- A reason to take the spirit healer because it is faster, or nil.
+function SPIRIT.faster(player, level, d_corpse)
+    if type(d_corpse) ~= "number" then return nil end
+    local _, dh = SPIRIT.known(player)
+    if not dh then return nil end
+    local tc, th = SPIRIT.times(level, d_corpse, dh)
+    if th + SPIRIT.HYSTERESIS < tc then
+        return string.format("the spirit healer is faster: %.0f s against %.0f s to the corpse", th, tc)
+    end
+    return nil
+end
+
 --- Should the ghost give up on the corpse? d = distance to the corpse (or nil).
 local function corpse_unreachable(now, d)
     if (state.dead.retrieve_tries or 0) >= SPIRIT.AFTER_TRIES then return "revive refused " .. SPIRIT.AFTER_TRIES .. " times" end
@@ -606,6 +636,16 @@ local function spirit_healer(player, now, why)
     local here = safe(function() return player:get_position() end)
     local d = (as_vec3(pos) and as_vec3(here)) and dist2d(here, pos) or nil
     if not unit or not d then
+        local known, kd = SPIRIT.known(player)
+        if known and kd > SPIRIT.NEAR then
+            if not sp.known_said then
+                sp.known_said = true
+                dtrail("no spirit healer in sight - walking to the nearest known one, %.0f yd", kd)
+            end
+            run_to(known)
+            state.set_note("Death", string.format("Spirit healer  %.0f yd", kd))
+            return true
+        end
         if not sp.none_logged then
             sp.none_logged = true
             dtrail("no spirit healer in sight - carrying on with the corpse run")
@@ -783,6 +823,7 @@ function death.tick(player)
     -- audit M4: an unreachable corpse - the spirit healer instead of a logout at 5 minutes
     do
         local why = state.dead.spirit and state.dead.spirit.why or corpse_unreachable(now, d)
+            or SPIRIT.faster(player, my_level, d)
         if why and spirit_healer(player, now, why) then return true end
     end
     if type(d) ~= "number" then

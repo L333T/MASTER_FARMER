@@ -358,16 +358,57 @@ function N.leg_age()
 end
 function N.leg_fresh() return N.leg_age() < FRESH_LEG end
 
+--- 0.1.93 / Party 0.2.75 (Phase 4, I22): the player is falling (game_object:is_falling, core 2.127+).
+function N.falling()
+    local me = R.me()
+    if not me then return false end
+    local ok, f = pcall(function() return me:is_valid() and me:is_falling() end)
+    return ok and f == true
+end
+
+--- 0.1.93 / Party 0.2.75 (Phase 4, I21): the first surface under (x, y) from 10 yd above z
+--- (core.get_height_for_position: a ray from a little above pos straight down; 0 on a miss), or nil.
+N.GROUND_PROBE = 10
+function N.ground_z(x, y, z)
+    if type(core) ~= "table" or type(core.get_height_for_position) ~= "function" then return nil end
+    local okv, v3 = pcall(require, "common/geometry/vector_3")
+    if not okv or type(v3) ~= "table" or type(v3.new) ~= "function" then return nil end
+    local ok, h = pcall(function() return core.get_height_for_position(v3.new(x, y, (z or 0) + N.GROUND_PROBE)) end)
+    if ok and type(h) == "number" and h ~= 0 and h == h then return h end
+    return nil
+end
+
+--- A height within HEIGHT_SAME of one already tried at this spot (retry_at_ground's state).
+function N.tried_near(st, v)
+    for j = 1, #(st.tried or {}) do
+        if math.abs(v - st.tried[j]) <= HEIGHT_SAME then return true end
+    end
+    return false
+end
+
 --- An "arrived" far from the goal is not counted (logged once per leg).
-function N.false_arrival(x, y, z)
+--- 0.1.93 / Party 0.2.75 (Phase 4): never while falling (third return "falling": the walk is simply issued again),
+--- and a walk to a known height (`exact_z`: a mesh floor read there) arrives only within Z_ARRIVE yd of it.
+N.Z_ARRIVE = 8
+function N.false_arrival(x, y, z, exact_z)
     local hx, hy, hz = R.here()
     if not hx or not x then return false end
+    if N.falling() then
+        R.trail("nav", "walk ended as 'arrived' while falling, (%.0f, %.0f) - not counted", x, y)
+        return true, nil, "falling"
+    end
     local d = R.dist2(hx, hy, x, y)
     if type(z) == "number" and hz then
         local oks, sw = pcall(function() return core.character.is_swimming() end)
         if oks and sw == true then d = R.dist3(hx, hy, hz, x, y, z) end
     end   -- 2026-12-02: depth counts in the water
-    if d <= FALSE_ARRIVAL then return false end
+    if d <= FALSE_ARRIVAL then
+        if exact_z and type(z) == "number" and hz and math.abs(hz - z) > N.Z_ARRIVE then
+            R.trail("nav", "walk ended as 'arrived' %.0f yd off the height of (%.0f, %.0f, %.0f) - not counted", math.abs(hz - z), x, y, z)
+            return true, nil, "height"
+        end
+        return false
+    end
     R.trail("nav", "walk ended as 'arrived' %.0f yd short of (%.0f, %.0f) - not counted", d, x, y)
     return true, d
 end
@@ -446,6 +487,26 @@ local function retry_at_ground(c, id, x, y, z, code, mode)
                 x, y, tostring(code), z, hz, #list)
             issue_walk(c, x, y, hz, mode, true)
         else
+            -- 0.1.93 / Party 0.2.75 (Phase 4, I21): no mesh floor worked - the ground under the spot (a ray), then the
+            -- player's own height (AXIOM needs a height; ours lets it end on the floor nearest us), each once
+            if not st.ground_tried then
+                st.ground_tried = true
+                local gz = N.ground_z(x, y, z)
+                if gz and not N.tried_near(st, gz) then
+                    R.trail("nav", "(%.0f, %.0f): %s - walking again at the ground there, z %.1f", x, y, tostring(code), gz)
+                    issue_walk(c, x, y, gz, mode, true)
+                    return
+                end
+            end
+            if not st.own_tried then
+                st.own_tried = true
+                local _, _, pz = R.here()
+                if pz and not N.tried_near(st, pz) then
+                    R.trail("nav", "(%.0f, %.0f): %s - walking again at the player's height, z %.1f", x, y, tostring(code), pz)
+                    issue_walk(c, x, y, pz, mode, true)
+                    return
+                end
+            end
             NS.zfix[k] = nil                         -- no floor worked: no height is kept for the route
             if not st.spent then
                 st.spent = true
@@ -1811,7 +1872,8 @@ issue_walk = function(c, x, y, z, mode, keep_z)
             end
         end
         if success then
-            local fa, sd = N.false_arrival(x, y, z)
+            local fa, sd, why = N.false_arrival(x, y, z, keep_z == true)
+            if fa and why == "falling" then return end     -- 0.1.93: the next tick walks again once landed
             if fa then
                 MEM.walk_ended(false)
                 if sd and sd <= SHORT_OK then
@@ -2041,6 +2103,46 @@ local P_nav_replan = require("movement/nav_replan").install({
 -- failures
 -- ----------------------------------------------------------------------------
 function N.last_fail_reason() return NS.fail.reason end
+
+--- 0.1.93 / Party 0.2.75 (Phase 4): failed walks to (x, y) inside FAIL_WINDOW s.
+function N.fail_count(x, y)
+    local e = NS.fails_at[key_of(x, y)]
+    if not e or (R.now() - e.t) > FAIL_WINDOW then return 0 end
+    return e.n or 0
+end
+
+--- 0.1.93 / Party 0.2.75 (Phase 4, I18): a goal a plain walk failed to reach at the far end of one of Polestar's walk
+--- chains (world.lua W.chain_points: the Undercity lift, barrow dens, Darkcloud Pinnacle ...) is walked as follow_path
+--- along the chain's nodes with their heights. Once per goal per CHAIN.GAP s; true while that walk runs.
+N.CHAIN = { key = nil, t = -1e9, GAP = 30 }
+function N.chain_walk(points, ch, gx, gy)
+    local c = N.client()
+    if not c or type(points) ~= "table" or #points < 2 then return false end
+    local k = key_of(gx, gy)
+    if NS.cur.mode == "chain" and not NS.cur.done and N.CHAIN.key == k then return true end
+    local now = R.now()
+    if N.CHAIN.key == k and now - N.CHAIN.t < N.CHAIN.GAP then return false end
+    if start_blocked(c, "chain") then return false end
+    N.CHAIN.key, N.CHAIN.t = k, now
+    NS.cur.id = NS.cur.id + 1
+    local id = NS.cur.id
+    local last = points[#points]
+    NS.cur.x, NS.cur.y, NS.cur.z, NS.cur.t, NS.cur.mode, NS.cur.route, NS.cur.done = last.x, last.y, last.z, now, "chain", nil, false
+    NS.cur.leg_t = now
+    NS.stop_req = nil
+    NS.cur.scanning = nil
+    stats.issued = stats.issued + 1
+    local name = tostring(ch and ch.name or "?")
+    R.trail("nav", "walk to (%.0f, %.0f) failed before - following Polestar's %s chain, %d points", gx, gy, name, #points)
+    local ok = S.follow_path(c, points, function(success, reason)
+        if NS.cur.id ~= id then return end
+        NS.cur.done = true
+        R.trail("nav", "%s chain walk ended: %s", name, success and "arrived" or tostring(reason))
+        if not success then record_fail(reason or "failed", last.x, last.y, last.z, true) end
+    end, path_options("move"))
+    if not ok then NS.cur.done = true end
+    return ok
+end
 --- 1.20.1: the last walk to `pos` ended "arrived" up to SHORT_OK yd short of it (the
 --- navmesh ends there) within SHORT_HOLD s - as close as Axiom can get.
 function N.reached_short(pos)

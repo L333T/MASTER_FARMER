@@ -1292,6 +1292,30 @@ local function compute_goal()
         for j = 1, #base do if base[j] ~= marked then first[#first + 1] = base[j] end end
         order = first
     end
+    -- 0.1.93 / Party 0.2.75 (Phase 4, I28): a single-count kill goal (a named mob: progress_max 1) whose mob is alive in sight
+    -- within guide.NAMED_YD is worked before the step's other goals (a timed hand-in below still comes first)
+    do
+        local okt, tg = pcall(require, "targeting")
+        local me = okt and type(tg) == "table" and type(tg.find_npc) == "function"
+            and safe(function() return core.object_manager.get_local_player() end) or nil
+        if me then
+            for j = 1, #goals do
+                local o = goals[j]
+                if type(o) == "table" and o.action == "kill" and tonumber(o.progress_max) == 1 and tonumber(o.target_id)
+                    and not guide.goal_completed(o) then
+                    local u = safe(function() return tg.find_npc(me, tonumber(o.target_id), guide.NAMED_YD) end)
+                    if u and safe(function() return u:is_valid() and not u:is_dead() end) == true then
+                        local base = order or {}
+                        if not order then for k = 1, #goals do base[k] = k end end
+                        local first = { j }
+                        for k = 1, #base do if base[k] ~= j then first[#first + 1] = base[k] end end
+                        order = first
+                        break
+                    end
+                end
+            end
+        end
+    end
     -- Phase 2 (I10, Polestar Quests/Timed.lua): a running timed quest whose objectives are done is handed in before the
     -- step's other goals (quest/timed.rush).
     do
@@ -1393,6 +1417,8 @@ local function compute_goal()
     end
     return held_fb or fallback
 end
+
+guide.NAMED_YD = 500   -- 0.1.93 (Phase 4, I28): a named kill target this close ranks first
 
 function guide.goal()
     local g = memo("goal", compute_goal)

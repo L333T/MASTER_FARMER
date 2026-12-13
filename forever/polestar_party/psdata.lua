@@ -30,6 +30,7 @@ M.FILES = {
     travel = "Polestar/Nav/TravelData.lua",
     npcs = { "Polestar_Codex/Npcs1.lua", "Polestar_Codex/Npcs2.lua", "Polestar_Codex/Npcs3.lua" },
     quests = { "Polestar_Codex/Quests1.lua", "Polestar_Codex/Quests2.lua" },   -- 0.1.86: quest prerequisites
+    objects = { "Polestar_Codex/Objects1.lua" },                                -- 0.1.93: mailboxes
     items = { "Polestar_Codex/Items1.lua", "Polestar_Codex/Items2.lua", "Polestar_Codex/Items3.lua",
         "Polestar_Codex/Items4.lua", "Polestar_Codex/Items5.lua", "Polestar_Codex/Items6.lua" },
 }
@@ -86,7 +87,7 @@ local ESC = { n = "\n", t = "\t", ["\\"] = "\\", ['"'] = '"', ["'"] = "'", r = "
 -- chooses n itself (rust/crates/forge-data/src/codex/pack.rs), so a fixed list loses a Quests3.lua a later release adds. The
 -- pack's own .toc lists the files it loads; M.FILES stays the fallback when the .toc cannot be read.
 M.TOC = "Polestar_Codex/Polestar_Codex.toc"
-local TOC_KIND = { npcs = "Npcs", items = "Items", quests = "Quests" }
+local TOC_KIND = { npcs = "Npcs", items = "Items", quests = "Quests", objects = "Objects" }
 
 --- The Codex files of one kind ("npcs" / "items" / "quests") the installed pack's .toc loads, in .toc order; M.FILES[kind]
 --- when the .toc cannot be read or names none (said once).
@@ -289,10 +290,11 @@ end
 
 local function decode_npc(rec)
     local t, n = split(rec, ";")
-    local title
+    local title, vendor_after
     while n >= 8 do
         local c = sub(t[n], 1, 1)
-        if c == "w" or c == "c" or c == "v" then n = n - 1
+        if c == "v" then vendor_after = tonumber(sub(t[n], 2)) n = n - 1        -- 0.1.93: npc.vendorAfter
+        elseif c == "w" or c == "c" then n = n - 1
         elseif c == "t" then title = sub(t[n], 2) n = n - 1
         else break end
     end
@@ -312,7 +314,7 @@ local function decode_npc(rec)
             end
         end
     end
-    return { faction = t[3] ~= "" and t[3] or nil, roles = roles, title = title, spawns = spawns }
+    return { faction = t[3] ~= "" and t[3] or nil, roles = roles, title = title, spawns = spawns, vendor_after = vendor_after }
 end
 
 --- Codex NPCs that have a role or a title (vendors, trainers, flight masters ...): { [id] = { name, faction ("A" / "H" /
@@ -341,6 +343,50 @@ function M.npcs()
     end
     say("npcs", count .. " Codex NPCs with a role read")
     return S.npcs
+end
+
+--- 0.1.93 / Party 0.2.75 (Phase 4, I29): the Codex mailboxes - object records ending in an "m" flag (Lookup/Codex.lua
+--- decodeObject: treasure;loot;spawn groups...[;z<heights>][;m<faction>][;i<instance>][;w<wing>]):
+--- { [object id] = { faction ("A" / "H" / nil), spawns = { { map, x, y (0-1), z } } } }. Read once.
+function M.mailboxes()
+    if S.mailboxes then return S.mailboxes end
+    S.mailboxes = {}
+    local count = 0
+    for _, rel in ipairs(M.files("objects")) do
+        for _, call in ipairs(M.codex_calls(M.read(rel))) do
+            if call.group == "object" then
+                for id, rec in gmatch(call.recs, "\n(%d+)\t([^\n]*)") do
+                    if find(rec, ";m[AH]*;?") then
+                        local t, n = split(rec, ";")
+                        while n >= 3 and (sub(t[n], 1, 1) == "w" or sub(t[n], 1, 1) == "i") do n = n - 1 end
+                        local mf = t[n]
+                        if n >= 3 and (mf == "m" or mf == "mA" or mf == "mH" or mf == "mAH") then
+                            n = n - 1
+                            local heights
+                            if n >= 3 and sub(t[n], 1, 1) == "z" then heights, n = split(sub(t[n], 2), ","), n - 1 end
+                            local spawns, p = {}, 0
+                            for i = 3, n do
+                                local g, m = split(t[i], ",")
+                                local map = tonumber(g[1])
+                                for k = 3, m - 1, 2 do
+                                    p = p + 1
+                                    local x, y = tonumber(g[k]), tonumber(g[k + 1])
+                                    if map and x and y then
+                                        spawns[#spawns + 1] = { map = map, x = x / 1000, y = y / 1000, z = heights and tonumber(heights[p]) or nil }
+                                    end
+                                end
+                            end
+                            local side = sub(mf, 2)
+                            S.mailboxes[tonumber(id)] = { faction = (side == "A" or side == "H") and side or nil, spawns = spawns }
+                            count = count + 1
+                        end
+                    end
+                end
+            end
+        end
+    end
+    say("mailboxes", count .. " Codex mailboxes read")
+    return S.mailboxes
 end
 
 --- The vendors (npc ids) of each item id in `ids`, from the Codex item records: { [item] = { npc, ... } }. The pack files
@@ -430,6 +476,7 @@ end
 function M.reset()
     S.root, S.said, S.spells, S.builds, S.taxi, S.npcs, S.item_vendors = nil, {}, nil, nil, nil, nil, {}
     S.quest_pre, S.toc = {}, nil
+    S.mailboxes = nil
 end
 
 return M

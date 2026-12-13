@@ -189,7 +189,38 @@ end
 --- Best vendor index stocking anything in `ids`, preferring the entry earliest
 --- in the ranked list (data/consumables.lua is ordered best-first, so the first
 --- match is the best item the vendor actually stocks).
-local function find_on_vendor(ids)
+-- 0.1.93 / Party 0.2.75 (Phase 4, I14 - Polestar QoL/Restock.lua): the merchant's own rows first. Every row the player can
+-- use and buy is classed by its use spell (bags.classify_item: "Food" / "Drink" / "Refreshment", core.quests.get_item_spell);
+-- of the food (or drink) rows the one with the highest required level wins, then the dearest, never above RESTOCK_CAP
+-- copper a purchase. data/consumables.lua's ranked list is the fallback when no row is classed (item info not loaded yet).
+local RESTOCK = { CAP = 500000 }
+local function best_on_vendor(kind, player)
+    if kind ~= "food" and kind ~= "drink" then return nil end
+    local best, best_lvl, best_cost, best_e = nil, nil, nil, nil
+    for index = 1, vendor_count() do
+        local e = vendor_entry(index)
+        local id = type(e) == "table" and field_of(e, ID_KEYS) or nil
+        if type(id) == "number" and id > 0 and e.is_usable ~= false and e.is_purchasable ~= false and e.num_available ~= 0 then
+            local c = bags.classify_item(id)
+            local cost = tonumber(field_of(e, PRICE_KEYS)) or 0
+            local fits = c and ((kind == "food" and c.food) or (kind == "drink" and c.water))
+            if fits and cost <= RESTOCK.CAP and (not player or bags.level_ok(player, id) ~= false) then
+                local lvl = tonumber(c.min_level) or 0
+                if not best or lvl > best_lvl or (lvl == best_lvl and cost > best_cost) then
+                    best, best_lvl, best_cost, best_e = index, lvl, cost, e
+                end
+            end
+        end
+    end
+    if not best then return nil end
+    return best, field_of(best_e, PRICE_KEYS), field_of(best_e, QTY_KEYS), best_e.item_name
+end
+
+local function find_on_vendor(ids, kind, player)
+    do
+        local bi, bp, bl, bn = best_on_vendor(kind, player)
+        if bi then return bi, bp, bl, bn end
+    end
     local rank = {}
     for i = 1, #ids do
         if rank[ids[i]] == nil then rank[ids[i]] = i end
@@ -277,7 +308,7 @@ local function restock(ids, target, reason, player)
         return false, "stock"
     end
 
-    local index, price, lot, item_name, blind = find_on_vendor(ids)
+    local index, price, lot, item_name, blind = find_on_vendor(ids, reason, player)
     if blind then
         return false, "blind"
     end

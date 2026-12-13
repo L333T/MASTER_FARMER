@@ -242,6 +242,15 @@ local function guard_duplicate_starter(args)
 end
 
 handlers.UI_INFO_MESSAGE = guard_duplicate_starter
+-- 0.1.93 / Party 0.2.75 (Phase 4, I29): the mail frame for mailtake.lua
+handlers.MAIL_SHOW = function()
+    local mt = package.loaded["mailtake"]
+    if type(mt) == "table" and type(mt.on_mail_show) == "function" then pcall(mt.on_mail_show) end
+end
+handlers.MAIL_CLOSED = function()
+    local mt = package.loaded["mailtake"]
+    if type(mt) == "table" and type(mt.on_mail_closed) == "function" then pcall(mt.on_mail_closed) end
+end
 
 function handlers.UI_ERROR_MESSAGE(args)
     ui.UI_ERROR_MESSAGE = now()

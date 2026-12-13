@@ -193,6 +193,8 @@ function SW.last_safe() return last_safe end
 
 --- The breath (ms) at or below which the player must surface: the larger of 25 % of the bar and AXIOM's rule
 --- up_ms * 1.5 + 6 s (up_ms = the straight swim to the surface from here), never above 90 % of the bar.
+-- 0.1.93 / Party 0.2.75 (Phase 4, I22): surface with at least this much breath left (Polestar surfaces at 10 s)
+SW.SURFACE_MS = 10000
 function SW.threshold(max, up_ms)
     local low = max * SW.LOW_FRACTION
     up_ms = tonumber(up_ms)
@@ -200,6 +202,7 @@ function SW.threshold(max, up_ms)
         local need = up_ms * SW.UP_FACTOR + SW.MARGIN_MS
         if need > low then low = need end
     end
+    if low < SW.SURFACE_MS then low = SW.SURFACE_MS end
     local cap = max * SW.MAX_FRACTION
     if low > cap then low = cap end
     return low

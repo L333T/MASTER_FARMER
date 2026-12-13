@@ -547,12 +547,24 @@
 -- 0.1.92 / Polestar Party 0.2.74 (Phase 3, user 2026-12-12; D11 "Ignore and decline"): auto_reply.lua (shared) gives Polestar
 -- Group Finder's whispers ("Hi! I'm on ... too", "LFG ..., whisper me!") no reply. The rest of Phase 3 is Polestar Party only.
 -- test_polestar_party_phase3_0274.lua. Untested in game.
+-- 0.1.93 / Polestar Party 0.2.75 (Phase 4 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md, user 2026-12-12 "Start Phase 4"): data/polestar_world.lua is
+-- generated per release (tools/import_polestar_world.py) from the installed Polestar addon; world.lua reads it. A goal in a
+-- portal-only area (Rut'theran Village, Wizard's Sanctum, Rohashi Spires) is reached by its portal (item 9173 checked); a
+-- failed walk follows a Polestar chain (follow_path with heights) or goes through the cave / building entrance first; a goal
+-- across a lift is handed to AXIOM travel_to. Failed height walks retry at the ground (core.get_height_for_position), then
+-- at the player's height; no arrival while falling; a known height arrives within 8 yd; carried = movement speed 0 while
+-- the position moves; the player surfaces with 10 s of breath left. Death: healer vs corpse by run time + sickness (none
+-- up to level 10), 5 s hysteresis, a known healer out of sight is walked to. mailtake.lua takes a step's collect item from
+-- the nearest mailbox (Codex mailboxes). Restock buys the merchant's best food / drink by use spell (level, then price,
+-- 50 g cap). Codex vendorAfter vendors wait for their quest; data/reagent_vendors.lua is gone (the Codex Rune vendors and
+-- Polestar's reagentVendors cover all seven rows). A named single-count kill target in sight within 500 yd is worked first.
+-- Ammo by ranged weapon is NOT done in this release (left for later). Mock tests only: tests/test_polestar_phase4_0275.lua.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.92",
+    version = "0.1.93",
     folder = "Polestar_Questing",
 }

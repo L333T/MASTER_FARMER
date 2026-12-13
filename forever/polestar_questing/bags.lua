@@ -321,6 +321,10 @@ local function classify(id)
     return c
 end
 
+--- 0.1.93 / Party 0.2.75 (Phase 4, I14): the food / water class of any item id - { food, water, min_level } or nil (supplies.lua
+--- ranks a merchant's own rows with it).
+function bags.classify_item(id) return classify(id) end
+
 --- Every item that may be food or water: all of inventory_helper's bag entries (its slot
 --- numbers are not checked here - on this client backpack slots run past 16 and the
 --- filtered list dropped them), the worn bags' own contents (get_items_in_bag 1-4) and the
