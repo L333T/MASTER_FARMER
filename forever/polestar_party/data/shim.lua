@@ -2,8 +2,8 @@
 -- client. Nothing is bundled here. Providers are asked in this order and the first that knows the id answers:
 --   1. lfd               LibForeverData            (Data/*.lua text files, world-yard spawns)
 --   2. polestar_questdb  Polestar_QuestDB          (Quests/Npcs/Objects/Items.lua, map-percent spawns converted to yards)
--- 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources"): the live Questie bridge and the
--- bundled QuestieDB reader are no longer providers (their files are gone).
+-- 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources"): the live quest database bridge and the
+-- bundled quest database reader are no longer providers (their files are gone).
 -- Every record carries `source` (the tag above). A missing addon, an unexpected file layout or a throwing provider yields nil for
 -- that provider, one log line per cause, never an error. Use: local shim = require("data/shim")
 --

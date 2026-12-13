@@ -111,7 +111,7 @@ T.deps = {
         local g = mod("quest/guide")
         if type(g) == "table" and type(g.invalidate) == "function" then pcall(g.invalidate) end
     end,
-    -- 0.1.79 / Party 0.2.59: the quest's title from LibForeverData (lfd.quest) - QuestieDB is gone
+    -- 0.1.79 / Party 0.2.59: the quest's title from LibForeverData (lfd.quest) - quest database is gone
     quest_name = function(qid)
         local db = mod("lfd")
         local q = type(db) == "table" and type(db.quest) == "function" and safe(db.quest, qid) or nil

@@ -14,7 +14,7 @@
 -- RULE   a Mage, out of combat, alive, no vendor trip running, with at most 1 rune in the bags:
 --   1 rune + Teleport: Ironforge learned  -> stop the walk and cast Teleport: Ironforge (it uses the last rune), then buy.
 --   0 runes (or the teleport could not be cast / is not learned) -> walk to the nearest reagent vendor (npcdb "reagent",
---          Zygor's vendor data, this continent), open it and buy until 20 runes are in the bags.
+--          the guide's vendor data, this continent), open it and buy until 20 runes are in the bags.
 -- RETURN nothing special: once the runes are bought this module lets go and the guide's own far travel (quest/ps_travel:
 --        flights, Hearthstone, city teleports - the quickest known way) takes the character back to the questing area.
 -- ENDS   combat (the fight is left to the rest of the update; the run carries on after it), not enough gold or no stock

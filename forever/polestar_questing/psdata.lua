@@ -5,7 +5,7 @@
 -- Authors: BLIZZ - Anthonyk
 -- Version: see version.lua
 -- ============================================================================
--- 0.1.79 / Party 0.2.59 (user 2026-12-11: "Remove RestedXP API and related data, use Polestar Addon's and LibForeverData
+-- 0.1.79 / Party 0.2.59 (user 2026-12-11: "Remove the old guide API and related data, use Polestar Addon's and LibForeverData
 -- addon for all data sources"). Nothing is bundled: the files are read read-only with core.read_file (a path inside the
 -- World of Warcraft folder, core.lua:663) under the same roots lfd.lua probes, parsed as TEXT (no addon code is run) and
 -- cached. A missing addon or file answers empty tables and is reported once.

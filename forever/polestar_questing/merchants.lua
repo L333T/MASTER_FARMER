@@ -18,11 +18,11 @@
 -- player's continent as a merchant record { npc_id, name, x, y, z } - the
 -- shape vendor.lua already walks to and talks to.
 --
--- 1.9.2 ZYGOR VENDOR SPOTS (Forever 1.0.14's guide vendors, from the live
--- Zygor step - no guide book is imported): every vendor / buy goal of the
+-- 1.9.2 GUIDE VENDOR SPOTS (Forever 1.0.14's guide vendors, from the live
+-- guide step - no guide book is imported): every vendor / buy goal of the
 -- current step (quest/guide guide.vendor_goals: npc_id, npc name, the step
 -- waypoint converted by guide.to_world) is cached in
--- scripts_data/zfb/zygor_vendors.txt (at most GV_MAX, the oldest dropped),
+-- scripts_data/zfb/guide_vendors.txt (at most GV_MAX, the oldest dropped),
 -- so a vendor the guide passed is still usable when the bags fill on a later
 -- step. M.nearest ranks them with the remembered book: a repairer first when
 -- want_repair (a guide vendor repairs only when the book knows its npc as a
@@ -34,7 +34,7 @@
 
 local M = {}
 
-local FOLDER = "mfzb"
+local FOLDER = require("datafile").FOLDER
 local FILE = FOLDER .. "/merchants.txt"
 local NPC_REPAIR, NPC_INNKEEPER = 0x1000, 0x10000
 local SCAN_EVERY = 5.0
@@ -82,7 +82,7 @@ end
 
 local function load()
     loaded = true
-    local body = safe(function() return core.read_data_file(FILE) end)
+    local body = safe(function() return require("datafile").read(FILE) end)
     if type(body) ~= "string" or body == "" then return end
     for line in body:gmatch("[^\n]+") do
         local cont, npc, x, y, z, rep, inn, name =
@@ -130,7 +130,7 @@ function M.remember(cont, npc, x, y, z, repair, inn, name)
     return true
 end
 
--- audit 1.19.0: declared here, defined with the Zygor vendor spots below -
+-- audit 1.19.0: declared here, defined with the guide vendor spots below -
 -- M.scan read them as (nil) globals, so the 1.9.2 spots were never noted or saved
 local gv_dirty, gv_save, gv_note = false, nil, nil
 
@@ -142,7 +142,7 @@ function M.scan(player)
         next_save = t + SAVE_GAP
         save()
     end
-    if gv_dirty and t >= next_save then               -- 1.9.2: the Zygor vendor spots
+    if gv_dirty and t >= next_save then               -- 1.9.2: the guide vendor spots
         next_save = t + SAVE_GAP
         gv_save()
     end
@@ -176,8 +176,8 @@ end
 
 -- 1.7.19 REPAIR NPCs from the NPC database, offered to M.nearest beside the repairers the bot has seen - never in place of
 -- one with the same npc id. 0.1.79 / Party 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all
--- data sources"): the database is the installed Polestar Codex (npcdb.lua, psdata.lua); the local Zygor import files
--- (scripts_data/zfb/zygor_repair.txt, zygor_flight.txt) are no longer read. Heights come with the Codex rows; a row
+-- data sources"): the database is the installed Polestar Codex (npcdb.lua, psdata.lua); the local guide import files
+-- (scripts_data/zfb/an older data import, an older data import) are no longer read. Heights come with the Codex rows; a row
 -- without one takes the player's own z (the walk finds the ground; the NPC is talked to by its npc id).
 local zy = nil                 -- { { cont, npc, x, y, z, side, name } ... } once read
 local function zy_read(what, category)
@@ -190,7 +190,7 @@ local function zy_read(what, category)
     return out
 end
 local function zy_load() zy = zy_read("repairer", "repair") end
-local zv = nil                 -- Zygor's vendors (database only), for a full-bag trip
+local zv = nil                 -- the guide's vendors (database only), for a full-bag trip
 local function zv_load()
     local ok_db, db = pcall(require, "npcdb")
     zv = ok_db and type(db) == "table" and type(db.world) == "function" and db.world("seller") or {}
@@ -208,7 +208,7 @@ local function my_side(player)
     end
     return nil
 end
-function M.zygor_count()
+function M.db_count()
     if zy == nil then zy_load() end
     return #zy
 end
@@ -238,13 +238,13 @@ function M.nearest_flight(player, skip)
         end
     end
     if not best then return nil end
-    return { npc_id = best.npc, name = best.name, x = best.x, y = best.y, z = best.z or me.z, from_zygor = best.z == nil }, best_d
+    return { npc_id = best.npc, name = best.name, x = best.x, y = best.y, z = best.z or me.z, from_db = best.z == nil }, best_d
 end
 
 -- ----------------------------------------------------------------------------
--- 1.9.2 Zygor vendor spots (header)
+-- 1.9.2 guide vendor spots (header)
 -- ----------------------------------------------------------------------------
-local GV_FILE = FOLDER .. "/zygor_vendors.txt"
+local GV_FILE = FOLDER .. "/guide_vendors.txt"
 local GV_MAX = MAX_KEEP
 local BAD_S = 1800
 local gv = nil                 -- { key -> { cont, npc, x, y, z, name, seen, spot } } once read
@@ -257,11 +257,11 @@ local function span(e, me)
     return math.sqrt((e.x - me.x) ^ 2 + (e.y - me.y) ^ 2 + dz * dz)
 end
 local function is_bad(npc) return npc ~= nil and now() < (npc_bad[npc] or 0) end
-local gv_step = nil            -- the Zygor step whose goals were read last
+local gv_step = nil            -- the guide step whose goals were read last
 local function gv_key(e) return string.format("%s|%.0f|%.0f", tostring(e.npc or e.name or "spot"), e.x, e.y) end
 local function gv_load()
     gv, gv_n = {}, 0
-    local body = safe(function() return core.read_data_file(GV_FILE) end)
+    local body = safe(function() return require("datafile").read(GV_FILE) end)
     if type(body) ~= "string" or body == "" then return end
     for line in body:gmatch("[^\n]+") do
         local cont, npc, x, y, z, seen, name = line:match("^(%-?%d+) (%d+) (%-?[%d%.]+) (%-?[%d%.]+) (%-?[%d%.]+) (%d+) (.*)$")
@@ -275,7 +275,7 @@ local function gv_load()
             gv[k] = e
         end
     end
-    trail("loaded %d Zygor vendor spot(s)", gv_n)
+    trail("loaded %d guide vendor spot(s)", gv_n)
 end
 gv_save = function()
     gv_dirty = false
@@ -289,7 +289,7 @@ gv_save = function()
     -- 0.1.33 (audit API-02): datafile.replace checks the create, skips the append after a refused create, checks the size
     require("datafile").replace(GV_FILE, #out > 0 and (table.concat(out, "\n") .. "\n") or "")
 end
---- Read the vendor / buy goals of the current Zygor step into the cache
+--- Read the vendor / buy goals of the current guide step into the cache
 --- (merchants.scan, every SCAN_EVERY s, once per step).
 gv_note = function(player)
     if gv == nil then gv_load() end
@@ -339,7 +339,7 @@ function M.mark_bad(rec)
     end
 end
 
---- The nearest cached Zygor vendor on the player's continent: record,
+--- The nearest cached guide vendor on the player's continent: record,
 --- distance, rank (2 = not known to repair while want_repair).
 function M.nearest_guide(player, want_repair)
     if gv == nil then gv_load() end
@@ -368,7 +368,7 @@ function M.nearest_guide(player, want_repair)
 end
 
 --- The nearest merchant for a vendor trip: the remembered book (repairers,
---- innkeepers, Zygor's imported repairers) and 1.9.2 the Zygor step's vendor
+--- innkeepers, the guide's imported repairers) and 1.9.2 the guide step's vendor
 --- spots, ranked together - a repairer first when want_repair, then distance.
 function M.nearest(player, want_repair)
     local rec, d, rank = M.nearest_book(player, want_repair)
@@ -395,12 +395,12 @@ function M.nearest_book(player, want_repair)
             end
         end
     end
-    -- 1.7.19: Zygor's repairers (the local import) - the player's faction, this
+    -- 1.7.19: the guide's repairers (the local import) - the player's faction, this
     -- continent, an npc the bot has not recorded itself
     if zy == nil then zy_load() end
     local side = my_side(player)
     local zbest, zbest_d = nil, nil
-    -- Not repairing (full bags): any Zygor vendor sells for us.
+    -- Not repairing (full bags): any guide vendor sells for us.
     if not want_repair and zv == nil then zv_load() end
     for _, list in ipairs({ zy, not want_repair and zv or nil }) do
         for i = 1, #list do
@@ -414,7 +414,7 @@ function M.nearest_book(player, want_repair)
     end
     if zbest and (not best or best_rank == 2 or zbest_d < best_d) then
         return { npc_id = zbest.npc, name = zbest.name, x = zbest.x, y = zbest.y, z = zbest.z or me.z,
-            repair = not zbest.cats or zbest.cats.repair == true, inn = false, from_zygor = zbest.z == nil }, zbest_d, 1
+            repair = not zbest.cats or zbest.cats.repair == true, inn = false, from_db = zbest.z == nil }, zbest_d, 1
     end
     if not best then return nil end
     return { npc_id = best.npc, name = best.name, x = best.x, y = best.y, z = best.z,
@@ -463,7 +463,7 @@ local pending = nil            -- "save" | "clear"
 
 local function rv_load()
     rv_loaded = true
-    local body = safe(function() return core.read_data_file(RV_FILE) end)
+    local body = safe(function() return require("datafile").read(RV_FILE) end)
     if type(body) ~= "string" or body == "" then return end
     for line in body:gmatch("[^\n]+") do
         -- audit 1.19.0: the key is a route id = its file name, which may hold

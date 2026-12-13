@@ -669,7 +669,7 @@ function M._reset()
 end
 
 -- ----------------------------------------------------------------------------
--- the namespace quest/guide.lua reads (the Zygor seven + skip)
+-- the namespace quest/guide.lua reads (the guide seven + skip)
 -- ----------------------------------------------------------------------------
 local cache = { t = -1, step = nil, raw = nil, along = nil, arrow = nil, gid = "" }
 

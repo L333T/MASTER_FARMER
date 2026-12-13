@@ -6,7 +6,7 @@
 -- Version: 1.16.0
 -- ============================================================================
 -- 1.16.0 (improvements 7, 9 and 10 of the API-dump review; ported from
--- restedXP_questing 4.14.0). The izi unit
+-- an older quest product 4.14.0). The izi unit
 -- extensions (.api common/izi_sdk.lua), every call pcall-guarded; an answer
 -- of the wrong type is "unknown" (nil) and the caller keeps its old way.
 --

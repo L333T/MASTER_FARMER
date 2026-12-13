@@ -2,7 +2,7 @@
 -- Master Farmer - Polestar Questing
 -- bindhearth.lua - learn where the Hearthstone is bound; use it when it is the shortcut
 -- ============================================================================
--- Log 2026-11-19: the goal was 1270 yd away (Westfall coast -> AXIOM Hill) and Zygor's arrow never
+-- Log 2026-11-19: the goal was 1270 yd away (Westfall coast -> AXIOM Hill) and the guide's arrow never
 -- carries a hearth leg (always type "way"; fields dist / goal_num / is_manual only).
 -- No API reads the bind, but the landing of a hearth shows it. This module:
 --   * learns the bind: the position after a jump of 400+ yd while item 6948 is on a fresh cooldown
@@ -30,8 +30,8 @@ M.SAMPLE_MAX = 30.0        -- a loading screen pauses the tick; a mounted run co
 M.GAP = 15              -- s between uses
 M.TRIES = 3
 M.BLOCK_S = 600
-M.FOLDER = "mfzb"
-M.FILE = "mfzb/bind_hearth.txt"
+M.FOLDER = require("datafile").FOLDER
+M.FILE = M.FOLDER .. "/bind_hearth.txt"
 
 local st = { bind = nil, last = nil, loaded = false, first = true, key = nil, tries = 0,
     used_t = -1e9, block_until = 0 }
@@ -85,7 +85,7 @@ end
 
 local function load_file(player)
     st.loaded = true
-    local body = safe(function() return core.read_data_file(M.FILE) end)
+    local body = safe(function() return require("datafile").read(M.FILE) end)
     if type(body) ~= "string" or body == "" then return end
     local g = guid_of(player)
     for line in body:gmatch("[^\n]+") do
@@ -102,7 +102,7 @@ local function save_file(player)
     if not st.bind then return end
     -- one line per character; write_data_file APPENDS, so the file is emptied first (deathzones.lua)
     local lines, g = {}, guid_of(player)
-    local body = safe(function() return core.read_data_file(M.FILE) end)
+    local body = safe(function() return require("datafile").read(M.FILE) end)
     if type(body) == "string" then
         for line in body:gmatch("[^\n]+") do
             if line:match("^(%S+)") ~= g then lines[#lines + 1] = line end

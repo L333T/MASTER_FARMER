@@ -95,7 +95,7 @@ end
 -- "the current map"), else the continent of the nearest flight point that
 -- exists on this game version (data/taxi_nodes).
 -- UiMapID -> continent (2.204.0). core.get_map_id() answers the zone's UiMapID
--- (1426 Dun Morogh - the ids RestedXP's waypoints use; RXPGuides DB/*/db.lua
+-- (1426 Dun Morogh - the ids the guide's waypoints use; the old guide DB/*/db.lua
 -- addon.mapId). The nearest-flight-point fallback compared raw x / y, and
 -- Eastern Kingdoms and Kalimdor coordinates overlap: Dun Morogh came out as
 -- Kalimdor ("nearest Marshal's Refuge, Un'Goro Crater"), so every flight plan

@@ -9,7 +9,7 @@
 -- WHY (2.271.0)
 --   The end of a fight and a cancelled cast were only noticed by polling:
 --   the attacker count (cached ATTACK_TTL), loot's combat flag (read on the
---   next loot tick), the RestedXP snapshot (0.25 s window), the spell queue's
+--   next loot tick), the old guide snapshot (0.25 s window), the spell queue's
 --   stuck check (1 s) and the movement cast lock (re-checked every 0.25 s).
 --
 -- WHAT (IZI Callbacks: izi.on_combat_finish, izi.on_spell_cancel)
@@ -17,7 +17,7 @@
 --     * targeting's attacker cache is dropped - "nobody attacking" is true
 --       this tick, so looting and the rest start at once;
 --     * loot is told the exact moment the fight ended (its REST_DELAY hold);
---     * the RestedXP snapshot is dropped - a kill's progress is read now.
+--     * the old guide snapshot is dropped - a kill's progress is read now.
 --   on_spell_cancel, for the player's own casts only:
 --     * the spell is dropped from the spell queue's bookkeeping (castq) and
 --       from the rotation's back-off (smart) - it can be cast again at once,
@@ -28,7 +28,7 @@
 -- REGISTERING ONCE
 --   Same rule as events.lua: the plugin hot-reloads by clearing
 --   package.loaded, so the guard and the handler table live on
---   _G.MasterFarmer_Zygor, and the callback reads the CURRENT handlers.
+--   _G.MasterFarmer_Quest, and the callback reads the CURRENT handlers.
 --   Every izi.on_* returns an unsubscribe function: kept, and called by
 --   main.lua's on_unload (callbacks.uninstall).
 -- ============================================================================

@@ -7,25 +7,25 @@
 -- Folder: Polestar_Questing
 -- ============================================================================
 -- 1.8.0 (user spec: TBC-only behaviour in a module that runs only when
--- gamever.is_tbc()). Read from the Anniversary add-on (ZygorGuidesViewer
+-- gamever.is_tbc()). Read from the Anniversary add-on (the old guide addon
 -- ClassicTBCAnniv, Goal.lua + Code-TBC\Goal.lua, which loads after it):
 --   * Code-TBC\Goal.lua:23-35 makes learnmount, learnpet and earn copies of
 --     GOALTYPES['get'] (complete when GetItemCount >= count) - on TBC they are
 --     item goals, so they are the engine's "collect" kind here. On Retail they
---     are spell / pet-journal / currency checks (quest/zygor_midnight.lua).
+--     are spell / pet-journal / currency checks (quest/an older data import).
 --   * abandon: complete when the quests are no longer in the log -
 --     core.quests.abandon_quest_by_id (documented; IRREVERSIBLE - only what
 --     the guide line itself names).
 --   * trash: complete when GetItemCount(item) == 0 - core.input.
 --     destroy_container_item, one bag slot per tick, never the Hearthstone.
---   * bank: complete when the item has left the bank for the bags (Zygor
+--   * bank: complete when the item has left the bank for the bags (guide
 --     moves it at a banker); the API has no bank call - the bot holds and asks.
 --   * ActionBar.lua order (SetActionButtonsQueued 178-290): the step's
 --     incomplete goals, usable actions (use / useany / cast / equip / openskill /
 --     create / petaction) BEFORE npc actions (talk / clicknpc / kill); accept,
 --     turnin and goto are not buttons and keep their place. goal_order gives
 --     guide.compute_goal that order. A use / equip goal whose item is not in the
---     bags (Zygor's greyed-out icon, count 0) is NOT moved ahead - the kills
+--     bags (the guide's greyed-out icon, count 0) is NOT moved ahead - the kills
 --     that drop it come first.
 -- Dispatched from quest/engine.lua (one action per tick); registered from
 -- quest/guide.lua only on "Tbc".
@@ -55,7 +55,7 @@ M.QUEST_TITLES = { [10210] = "A'dal", [10211] = "City of Light",
     [10554] = "Ishanah", [10325] = "Marks of Kil'jaeden", [10021] = "Restoring the Light" }
 function M.quest_title(id) return M.QUEST_TITLES[tonumber(id)] end
 
--- Verified in installed Guides-TBC/Reputations/ZygorReputationsCommonCLASSIC.lua.
+-- Verified against the installed guide reputation data.
 -- Select only a currently offered interrogation option, never a guessed row.
 function M.gossip_option(unit, goals, rows)
     local ok,id = pcall(function()

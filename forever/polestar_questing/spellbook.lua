@@ -184,7 +184,7 @@ local ALWAYS_PROBE = { 5019, 2764, 2098 }
 
 -- WoW FOREVER TRAINER IDS (2.207.0; 0.1.79 / Party 0.2.59, user 2026-12-11 "use Polestar Addon's and LibForeverData
 -- addon for all data sources"): every spell this class and race trains in the installed Polestar addon
--- (Polestar/QoL/ClassSpells.lua through psdata.lua) is asked about too. The RestedXP list (data/forever_spells.lua) is gone.
+-- (Polestar/QoL/ClassSpells.lua through psdata.lua) is asked about too. the old guide list (data/forever_spells.lua) is gone.
 
 -- 2026-12-06 (Forever mage plan) - one table, so this file gains a single top-level local (the release wrapper turns
 -- top-level locals into upvalues, 60 at most).

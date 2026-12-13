@@ -24,8 +24,8 @@ function P.install(E)
 --- Objects are not units: the mob scan will never return a chest or a herb,
 --- so this walks the visible-object list itself.
 local kind_logged = {}                       -- 1.7.17
--- 1.2.179 (user: "edit the search range from zygor waypoints for quest items and quest
--- targets"): the General-tab sliders, measured from the goal's Zygor waypoint(s); from the
+-- 1.2.179 (user: "edit the search range from guide waypoints for quest items and quest
+-- targets"): the General-tab sliders, measured from the goal's guide waypoint(s); from the
 -- character when the goal has none.
 guide.RANGE_DEFAULT = { item = 150, target = 100 }
 
@@ -98,7 +98,7 @@ function guide.find_object(player, range, goal, skip, ground_giver, area, keep)
         return nil, nil
     end
 
-    -- ZYGOR (user, 2026-10-17): a world object is matched by NAME - no
+    -- GUIDE (user, 2026-10-17): a world object is matched by NAME - no
     -- documented game_object call returns its entry id (get_npc_id is
     -- NPC-only), so the click goal's target_id never matches. Kept: basic
     -- objects (not a unit, not an item) the client will use (can_be_used);
@@ -142,7 +142,7 @@ function guide.find_object(player, range, goal, skip, ground_giver, area, keep)
     if kept and best and kept ~= best and type(best_d) == "number" and kept_d <= best_d + guide.KEEP_YD then
         best, best_d = kept, kept_d
     end
-    -- 1.7.17 (step 29: Zygor's text says "click Portal Kaalez" on the Portal
+    -- 1.7.17 (step 29: the guide's text says "click Portal Kaalez" on the Portal
     -- Grimh step): nothing of that name - a usable object of the same KIND (the
     -- name's first word, "Portal") standing within KIND_YD of this goal's own
     -- waypoint is the one meant (logged once per object)
@@ -213,7 +213,7 @@ local function fightable(player, u)
             return false
         end
     end
-    -- ZYGOR avoid lines: never fought
+    -- GUIDE avoid lines: never fought
     local aid, aname = guide.avoided()
     local nid = call(u.get_npc_id, u)    -- (u is a unit: checked above)
     if (type(nid) == "number" and aid[nid]) or aname[call(u.get_name, u) or false] then
@@ -252,7 +252,7 @@ end
 
 --- The nearest unit this goal wants to fight, or nil.
 ---
---- Name-matched against RestedXP's objective names, because its mob and
+--- Name-matched against the guide's objective names, because its mob and
 --- target steps carry names rather than creature ids. An id is used when the
 --- guide happens to supply one.
 function guide.find_mob(player, range, goal, primary, area)
@@ -286,7 +286,7 @@ function guide.find_mob(player, range, goal, primary, area)
         -- distance rule out most units without fightable's native calls.
         if indexable(u) and call(u.is_valid, u) == true and call(u.is_unit, u) == true
             and call(u.is_player, u) ~= true then
-            -- 1.4.0 (Zygor spec): get_npc_id (NPCs only) against the goal's ids
+            -- 1.4.0 (guide spec): get_npc_id (NPCs only) against the goal's ids
             local uid = call(u.get_npc_id, u)
             local want = (type(uid) == "number" and ids[uid] == true)
                 or name_wanted(call(u.get_name, u), names)          -- 1.5.1: the goal's own mob names
@@ -307,7 +307,7 @@ function guide.find_mob(player, range, goal, primary, area)
 end
 
 --- 2.287.0: the nearest mob named by ANOTHER unfinished kill goal of the
---- current RestedXP step (each by its own targets: line + objectives), or
+--- current the old guide step (each by its own targets: line + objectives), or
 --- nil. Replaces the step's generic target lines as the kill fallback: in
 --- Northshire they listed Young Wolf for a Kobold Vermin step and a wolf was
 --- always within reach, so the bot fought wolves instead of the quest.
@@ -317,7 +317,7 @@ function guide.find_other_goal_mob(player, range, goal)
     local best, best_d = nil, nil
     for i = 1, #step.goals do
         local g = shape_goal(step.goals[i], i)
-        -- .target / .unitscan lines only set RestedXP's target macro: not a
+        -- .target / .unitscan lines only set the guide's target macro: not a
         -- kill directive (.mob / .rare and quest objectives are)
         local act = string.lower(tostring(g and g.action or ""))
         if g and g.is_complete ~= true and (not goal or g.index ~= goal.index)
@@ -361,7 +361,7 @@ function guide.find_npc_mob(player, range, npc_id)
     return best, best_d, n
 end
 
---- For an item objective whose drop source RestedXP does not name: its
+--- For an item objective whose drop source the old guide does not name: its
 --- waypoints sit on the camp that drops it, so what stands there is what to
 --- fight. Kept to within LEVEL_GAP levels below the player, so critters and
 --- grey wildlife around the camp are left alone.
@@ -421,7 +421,7 @@ end
 -- ============================================================================
 -- DROP SOURCES FROM THE ITEM NAME (2.24.0)
 -- ============================================================================
--- RestedXP names the ITEM a collect objective wants - "Tough Wolf Meat" - but
+-- the old guide names the ITEM a collect objective wants - "Tough Wolf Meat" - but
 -- not the creature that drops it, and no unit is called "Tough Wolf Meat". The
 -- bot used to fall straight back to fighting whatever stood at the waypoint:
 -- troggs, boars and rabbits for wolf meat, and the quest never moved.
@@ -538,7 +538,7 @@ function guide.find_source_mob(player, range, goal)
     return best, best_d
 end
 
---- The nearest unit RestedXP has marked with a raid-target icon (2.53.0).
+--- The nearest unit the old guide has marked with a raid-target icon (2.53.0).
 ---
 --- The guide puts raid markers (star ... skull, get_target_marker_index 1-8)
 --- on the NPC a step wants spoken to and the mobs it wants killed. `want` is

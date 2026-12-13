@@ -1,5 +1,5 @@
 -- ============================================================================
--- zygor_forever
+-- the older quest product
 -- quest/done.lua - the quests this character has completed (one set)
 -- ============================================================================
 -- Authors: BLIZZ - Anthonyk

@@ -631,7 +631,7 @@ tick_inner = function(player)
         close_at = nil
         local n = safe(function() return core.game_ui.get_loot_item_count() end)
         if type(n) == "number" and n > 0 then
-            -- Items left in the window with the bags full (2.208.0, RestedXP
+            -- Items left in the window with the bags full (2.208.0, the old guide
             -- InventoryManager): delete the cheapest junk first so they fit.
             local vend = package.loaded["vendor"]
             local bg = package.loaded["bags"]

@@ -86,7 +86,7 @@ movement.underwater   = SW.underwater
 movement.swimming     = SW.swimming
 movement.swim_context = SW.set_context
 movement.swim_on_resume = SW.on_resume
--- 3.5.0: RestedXP waypoints / movement instructions: 3-yard, object-checked walks
+-- 3.5.0: the old guide waypoints / movement instructions: 3-yard, object-checked walks
 movement.guide_to     = function(dest) return N.nav_to(dest, true, "guide") end
 -- 1.20.0: kept for the surface - a guide nav_to (the 1.4.0 per-key gate is gone)
 movement.waypoint_walk = function(dest, key) return N.waypoint_walk(dest, key) end
@@ -317,14 +317,14 @@ function movement.interact(unit)
     if N.busy() then return false end
     local stationary, moving = pcall(function() return me:is_moving() end)
     if not stationary or moving ~= false then return false end
-    -- 1.17.0 (restedXP 4.5.0): a game object that gives / takes a quest (a
+    -- 1.17.0 (the old guide 4.5.0): a game object that gives / takes a quest (a
     -- cauldron, a diary) is opened with use_object - interact_with_object
     -- does not cover every object
     local okq, is_unit = pcall(unit.is_unit, unit)
     if not okq or type(is_unit) ~= "boolean" then return false end
     if not Mt.ready_for_npc(me, NPC_HOLD) then return false end
     if is_unit == false then
-        -- 1.18.0 (restedXP 4.27.0): use_object ONLY - interact_with_object on a world
+        -- 1.18.0 (the old guide 4.27.0): use_object ONLY - interact_with_object on a world
         -- object crashed the game (Joseph Redpath's Monument, the Pamela's Doll pieces)
         do local fr = package.loaded["actlog"] if fr then fr.note("use_object") end end 
         local oku, used = pcall(function() return core.input.use_object(unit) end)
@@ -375,7 +375,7 @@ end
 -- the 1.7.8 indoor jump, the 1.9.2 outdoor nudge (jump + strafe right / left),
 -- the 1.8.7 slight-turn and back-up rungs and the 1.7.16 forward + strafe
 -- tries - each paused the walk ("mf_unstick"), which on AXIOM is a stop()
--- that cuts its own recovery short (restedXP 4.2.1, Eastern Plaguelands log).
+-- that cuts its own recovery short (the old guide 4.2.1, Eastern Plaguelands log).
 --
 -- What stays is the NO-PROGRESS WATCHDOG (1.7.21 / 1.7.23 / 1.7.24): "stuck"
 -- is no progress along the route - the distance to the walk's destination not

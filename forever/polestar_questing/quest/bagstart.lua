@@ -2,9 +2,9 @@
 -- Master Farmer - quests started from bag items (bagstart)
 -- ============================================================================
 -- User 2026-10-27: "requires using item from bag to begin a quest. Add logic to
--- ensure all Zygor, restedXP, Zygor_Forever completes the steps that require
+-- ensure all guide, the old guide, the older quest product completes the steps that require
 -- using items from inventory for completing quest tasks OR starting quests."
--- Log 14:17 (Zygor step 93 "kill "Count" Ungula / get "Count" Ungula's Mandible
+-- Log 14:17 (guide step 93 "kill "Count" Ungula / get "Count" Ungula's Mandible
 -- / use it / accept 9911"): the use goal names no item and the Mandible (25459)
 -- has NO use spell - an item that begins a quest never has one - so the bag's
 -- quest-item list (spell items only) held only Two of Beasts (19230), used 8x a

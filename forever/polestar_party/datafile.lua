@@ -44,6 +44,23 @@ function M.replace(path, body)
     return true
 end
 
+-- The product's own saved-data folder (no other product's name in it). Files saved before 0.1.96 / PP 0.2.79 lived
+-- in OLD_FOLDER; read() falls back to that copy until the file is saved again in FOLDER.
+M.FOLDER = "mf_quest"
+M.OLD_FOLDER = "mfzb"
+
+--- Read `path` (FOLDER/<file>); when it is missing or empty, the same file in OLD_FOLDER. nil when neither reads.
+function M.read(path)
+    local ok, body = pcall(core.read_data_file, path)
+    if ok and type(body) == "string" and body ~= "" then return body end
+    local prefix = M.FOLDER .. "/"
+    if type(path) == "string" and path:sub(1, #prefix) == prefix then
+        local ok2, old = pcall(core.read_data_file, M.OLD_FOLDER .. "/" .. path:sub(#prefix + 1))
+        if ok2 and type(old) == "string" and old ~= "" then return old end
+    end
+    return ok and body or nil
+end
+
 --- Tests: forget the reports.
 function M._reset() reported = {} end
 

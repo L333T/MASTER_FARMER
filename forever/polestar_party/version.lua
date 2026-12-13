@@ -180,19 +180,19 @@
 -- 0.2.58 (2026-12-11 object scan): the Sylvanas object-manager page marks get_visible_objects "Not currently implemented".
 -- targeting.visible_objects falls back to get_all_objects when the visible list is missing, throws or is empty, and
 -- avoidance.lua reads that shared scan. Untested in game.
--- 0.2.59 (2026-12-11, user: "DO NOT implement any TBC code. Remove RestedXP API and related data, use Polestar Addon's and
+-- 0.2.59 (2026-12-11, user: "DO NOT implement any TBC code. Remove the old guide API and related data, use Polestar Addon's and
 -- LibForeverData addon for all data sources"): new psdata.lua reads the installed Polestar addon files with core.read_file
 -- (class spells, talent builds, flight points, Polestar_Codex NPCs and item vendors). npcdb.lua is built on the Codex
 -- (vendor / repair / food / water<level> / reagent / poison / ammo / flight / class / profession trainer rows, heights kept;
 -- data/reagent_vendors.lua still merged); trainer trips use the Codex class trainers; merchants.lua no longer reads the
--- local Zygor import files; spellbook asks Polestar's trainer spells; Auto Talents follow Polestar's builds (node / entry
+-- local guide import files; spellbook asks Polestar's trainer spells; Auto Talents follow Polestar's builds (node / entry
 -- from the data); data/taxi_nodes.lua is Polestar's flight list with LibForeverData flight master heights; quest names and
 -- the quest diagnostic come from LibForeverData. Party: data/shim asks only LibForeverData and
--- Polestar_QuestDB (the live Questie bridge and bundled QuestieDB providers are gone); party/quests no longer asks
--- Questie for a member's quests (wire Q lines, then the in-range query); the TBC Arcane Intellect rank 6 / Arcane
--- Brilliance rank 2 ids are gone. Removed: QuestieDB (questiedb.lua + data/questiedb_*), the
--- RestedXP / Zygor data (data/forever_spells, trainer_locations, world_import, zygor_npcs, zygor_talents), the guide-file
--- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
+-- Polestar_QuestDB (the live quest database bridge and bundled quest database providers are gone); party/quests no longer asks
+-- quest database for a member's quests (wire Q lines, then the in-range query); the TBC Arcane Intellect rank 6 / Arcane
+-- Brilliance rank 2 ids are gone. Removed: quest database (quest database.lua + data/quest database*), the
+-- the old guide / guide data (data/forever_spells, trainer_locations, world_import, an older data import, an older data import), the guide-file
+-- guide_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
 -- 0.2.71 (Polestar Questing 0.1.89) (2026-12-12, user: "Check the log files for 12/12/2026 ... Ensure ALL issues are addressed";
@@ -381,12 +381,16 @@
 -- clams are never sold. A bag trip (free slots <= Vendor at Free Slots) with Repair ticked walks to the closest REPAIR vendor - in
 -- sight or the nearest Polestar Codex repairer (vendor.lua nearest_repairer) - and waits only for a guide repair stop; the sale
 -- keeps the Do Not Sell list. tests/test_polestar_clams_vendor_0195.lua. Mock tests only; untested in game.
+-- 0.2.79 / Polestar Questing 0.1.96 (user 2026-12-13): no other addon's name in this product's code: functions, fields, log tags, files and the
+-- global namespace use neutral names (guide_trainer, guide_walk, step_objectives, from_db, MasterFarmer_Quest, trail tag
+-- "guide"). Saved files move to scripts_data/mf_quest (datafile.FOLDER); datafile.read falls back to the old folder until the
+-- file is saved again. The guide diagnostic now reads core.addons.polestar (it read another addon's namespace).
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.78",
+    version = "0.2.79",
     folder = "Polestar_Party",
 }

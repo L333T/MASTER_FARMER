@@ -18,7 +18,7 @@
 --     the cost to the edge so a route that must cross keeps far from the middle):
 --       - each visible player that is_player, is_enemy_with(me), is_pvp_flagged and alive, within PLAYER_YD:
 --         PLAYER_R yd, PLAYER_COST; a zone moves only after the player moved PLAYER_MOVE yd (stable walk options);
---       - the towns of data/polestar_towns.lua (tools/import_polestar_towns.py: QuestieDB side + LibForeverData
+--       - the towns of data/polestar_towns.lua (tools/import_polestar_towns.py: quest database side + LibForeverData
 --         spawns) of the OTHER side on this continent (core.get_instance_id), keep_away, TOWN_COST;
 --       - the Steamwheedle towns (Booty Bay 21, Gadgetzan 369, Ratchet 470, Everlook 577) when
 --         core.reputation.get_faction_info_by_id(rep).standing_id <= HOSTILE (2 Hostile, 1 Hated): their guards attack.

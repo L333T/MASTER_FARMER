@@ -17,7 +17,7 @@ function P.install(E)
 -- ============================================================================
 -- LEARNING NPC IDS
 -- ============================================================================
--- RestedXP never names the NPC behind an accept or turnin, so one can only be
+-- the old guide never names the NPC behind an accept or turnin, so one can only be
 -- read off a unit. Two pairings are kept:
 --
 --   quest title -> npc id   learned whenever a gossip frame is open with the
@@ -321,10 +321,10 @@ end
 ---
 --- Returns the entry as core.inventory.get_items_in_bag gives it - the object
 --- and its slot - because core.input.use_item wants the object, not an id.
--- 1.29.2 (user: "interact with items in bags at Zygor set locations"): Zygor's
+-- 1.29.2 (user: "interact with items in bags at guide set locations"): the guide's
 -- API sends a use goal with no item id and no target (log 20:45, step 43 "use
 -- Ironvine Seeds##24355 / Disable the Umbrafen Lake Pump Controls |q 9720/1").
--- data/zygor_use_items.lua (tools/import_zygor_use_items.py) holds every use
+-- data/an older data import (tools/an older data import) holds every use
 -- line of the TBC guides with its step's quest ids: the step's quests name it.
 -- 1.29.3: the rows live in questitems.lua (QI.rows)
 local function use_table()
@@ -382,7 +382,7 @@ function guide.step_open_accepts()
     return out
 end
 
---- The item ids Zygor's guide uses on this goal's step (the step's quest ids),
+--- The item ids the guide's guide uses on this goal's step (the step's quest ids),
 --- the one in this use goal's place first. {} when none.
 function guide.use_item_ids(goal)
     local out = {}
@@ -438,9 +438,9 @@ end
 -- 1.2.159 PROFESSION BOOKS. "use Mining for Dummies##247840 / Learn Mining |skillmax"
 -- reaches the product as a use goal with no item id or name (log 2026-11-29 18:24:
 -- paused 30 s and skipped, the book in the bags). These are every item the installed
--- Zygor Guides Forever uses in a step that also raises a skill. One is taken only
+-- guide Forever uses in a step that also raises a skill. One is taken only
 -- when such a step is open and exactly one of them is carried; with several,
--- Zygor's objective ids (get_objectives) must name one.
+-- the guide's objective ids (get_objectives) must name one.
 guide.SKILL_BOOKS = {
     247840, 247841, 247846,     -- Mining for Dummies, Wild Harvest, Pelt Collecting for Beginners
     16072, 16083, 16084,        -- Expert Cookbook, Expert Fishing, Expert First Aid
@@ -457,7 +457,7 @@ function guide.skill_book()
         if entry then carried[#carried + 1] = entry end
     end
     if #carried > 1 then
-        local ids = guide.zygor_objectives()
+        local ids = guide.step_objectives()
         local named = {}
         for _, entry in ipairs(carried) do
             if ids and ids[entry.item_id] then named[#named + 1] = entry end
@@ -468,7 +468,7 @@ function guide.skill_book()
 end
 
 function guide.find_bag_item(goal)
-    -- ZYGOR: a use goal's target_id is the ITEM id (shape_goal: item_id).
+    -- GUIDE: a use goal's target_id is the ITEM id (shape_goal: item_id).
     -- Bags are matched by that id first (get_item_id on a bag item), the
     -- target name second (core.quests.get_item_info(id).name).
     local want_id = type(goal) == "table" and tonumber(goal.item_id) or nil

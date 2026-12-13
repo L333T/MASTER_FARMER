@@ -17,7 +17,7 @@ function P.install(E)
     local walk_to = E.walk_to
 -- BUY STEPS (2.167.0)
 -- ----------------------------------------------------------------------------
--- Zygor ".buy" ("Buy 2 stacks of Light Shot") was mapped to "collect",
+-- guide ".buy" ("Buy 2 stacks of Light Shot") was mapped to "collect",
 -- which went looking for a mob to kill. Now: the item name and amount are
 -- read from the goal text, the bot walks to the step's waypoint, opens the
 -- vendor there (the waypoint's named NPC, else the nearest NPC flagged
@@ -38,7 +38,7 @@ local BUY_IDS = {
 }
 
 local function strip_codes(t)
-    t = t:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|cRXP_[%u_]-_", ""):gsub("|r", ""):gsub("|T.-|t", "")
+    t = t:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|c%u+_[%u_]-_", ""):gsub("|r", ""):gsub("|T.-|t", "")
     t = t:gsub("[%[%]]", "")
     return (t:gsub("^%s+", ""):gsub("%s+$", ""))
 end
@@ -48,7 +48,7 @@ end
 local function parse_buy(text)
     if type(text) ~= "string" then return nil end
     local t = strip_codes(text)
-    -- 2.191.0: "Buy and equip a [Small Throwing Knife]" (a Zygor vendor
+    -- 2.191.0: "Buy and equip a [Small Throwing Knife]" (a guide vendor
     -- step) is a buy of ONE item; equip.lua wears it once the window closes.
     t = t:gsub("^([Bb]uy)%s+and%s+equip%s+", "%1 ")
     local one = t:match("^[Bb]uy%s+an?%s+(.+)$")
@@ -134,11 +134,11 @@ local function buy_done(goal, why)
     return true
 end
 
--- ITEM STEPS (2.209.0) - Zygor ".destroy <item>" and ".equip <slot>,<item>".
--- Both gate their step (RXPGuides functions.lua): .destroy until the item is
+-- ITEM STEPS (2.209.0) - guide ".destroy <item>" and ".equip <slot>,<item>".
+-- Both gate their step (the old guide functions.lua): .destroy until the item is
 -- gone from the bags, .equip (with text) until that item is in that slot. The
 -- bot walked to the waypoint and waited. The item comes from the goal text's
--- [name] through data/rxp_targets M.items; the API's container calls do the
+-- [name] through data/guide targets M.items; the API's container calls do the
 -- work (destroy_container_item, equip_container_item). The Hearthstone is
 -- never destroyed - vendor trips hearth home.
 -- One file-level table (2.210.0): quest/engine.lua sits at Lua's limit of
@@ -151,12 +151,12 @@ function IS.equipped_id(player, slot)
     return obj and safe(function() return obj:get_item_id() end) or nil
 end
 
--- ZYGOR equip / equipped (1.2.0): target_id = the item id; complete once it
+-- GUIDE equip / equipped (1.2.0): target_id = the item id; complete once it
 -- is worn. In the bags: core.input.use_container_item(bag, slot) (documented:
 -- using armour or a weapon equips it). Not in the bags: impossible - the goal
 -- is marked done here and the step retry / hold rule takes over.
-IS.BUY_ZYGOR_MAX = 20
-function IS.zygor_equip(player, goal, label)
+IS.BUY_GUIDE_MAX = 20
+function IS.guide_equip(player, goal, label)
     if safe(function() return player:is_in_combat() end) == true then return false end
     local now = izi.now()
     if IS.step.key ~= ES.g_key then IS.step = { key = ES.g_key, t = 0, tries = 0 } end
@@ -195,8 +195,8 @@ end
 
 function IS.goal(player, goal, label)
     local a = type(goal.action) == "string" and string.lower(goal.action) or ""
-    if (a == "equip" or a == "equipped") and goal.item_id then return IS.zygor_equip(player, goal, label) end
-    -- 0.1.79 / Party 0.2.59: the guide-file item table (RestedXP data/rxp_targets) is gone - a destroy / equip goal
+    if (a == "equip" or a == "equipped") and goal.item_id then return IS.guide_equip(player, goal, label) end
+    -- 0.1.79 / Party 0.2.59: the guide-file item table (the old guide data/guide targets) is gone - a destroy / equip goal
     -- without an item id is left to Polestar
     return false
 end
@@ -207,15 +207,15 @@ local function buy_goal(player, goal, wps, label)
     local a = type(goal.action) == "string" and string.lower(goal.action) or ""
     if a ~= "buy" then
         -- 2.191.0: a ".vendor" step reading "Buy and equip a [X]" was only
-        -- talked to - nothing bought, Zygor never moved on.
+        -- talked to - nothing bought, guide never moved on.
         if a ~= "vendor" or not parse_buy(goal.text or label) then return false end
     end
     local now = izi.now()
     if g_buy.key ~= ES.g_key and goal.item_id and goal.target then
-        -- ZYGOR buy (1.2.0): item id + name from the goal, the vendor is the
+        -- GUIDE buy (1.2.0): item id + name from the goal, the vendor is the
         -- step's talk NPC, the quantity never arrives - one lot at a time
-        -- while Zygor's goal stays incomplete (its completion is the bag count)
-        g_buy = { key = ES.g_key, name = goal.target, item_id = goal.item_id, zygor = true, bought = 0,
+        -- while the guide's goal stays incomplete (its completion is the bag count)
+        g_buy = { key = ES.g_key, name = goal.target, item_id = goal.item_id, guided = true, bought = 0,
             target = nil, since = now, pending = nil, fails = 0, talk_t = -1e9, bad = {} }
         trail("act", "buy step (guide): %s (item %d), one lot at a time", goal.target, goal.item_id)
     end
@@ -254,11 +254,11 @@ local function buy_goal(player, goal, wps, label)
             pcall(function() core.input.close_merchant() end)
             return true
         end
-        if b.zygor and not b.target then
-            b.target = math.huge                     -- Zygor decides when it is enough
+        if b.guided and not b.target then
+            b.target = math.huge                     -- guide decides when it is enough
             b.lot = (type(info.quantity) == "number" and info.quantity > 0) and info.quantity or 1
         end
-        if b.zygor and b.bought >= IS.BUY_ZYGOR_MAX then
+        if b.guided and b.bought >= IS.BUY_GUIDE_MAX then
             return buy_done(goal, string.format("bought %d lots of %s and Polestar still wants more - stopping", b.bought, b.name))
         end
         if not b.target then
@@ -305,7 +305,7 @@ local function buy_goal(player, goal, wps, label)
             q = math.max(1, math.min(q, per_call_cap))
             if cost > 0 then q = math.max(1, math.min(q, math.floor(gold / cost))) end
         end
-        if b.zygor then q = 1 b.bought = b.bought + 1 end
+        if b.guided then q = 1 b.bought = b.bought + 1 end
         b.pending = { before = have, q = q, t = now }
         trail("act", "buy step: buy_item(%d, %d) - %d/%d %s", idx, q, have, b.target, b.name)
         pcall(function() require("bags").invalidate() end)   -- audit P6
@@ -314,7 +314,7 @@ local function buy_goal(player, goal, wps, label)
         return true
     end
 
-    -- Not at the vendor yet: find it at the waypoint and open it (Zygor: the
+    -- Not at the vendor yet: find it at the waypoint and open it (guide: the
     -- step's talk NPC by id first).
     local unit = goal.npc_id and targeting.find_npc(player, goal.npc_id, 60) or nil
     if unit and g_buy.bad[safe(function() return unit:get_guid() end) or ""] then unit = nil end

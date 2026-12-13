@@ -39,7 +39,7 @@
 --   `blocked` is set only on a log-less entry: a quest that is in my log is no longer blocked, whatever an old push said.
 --
 -- QUEST-LOG SOURCES for ANOTHER member (member_has), in order, the first one that answers wins:
---   (0.2.59, user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources": the Questie addon's
+--   (0.2.59, user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources": the quest database addon's
 --   get_party_quests is no longer asked.)
 --   1. the member's wire Q lines (party/wire): an entry counts/"C" -> true, false -> false; an id with no entry is false when a
 --      full snapshot (Q|S) arrived at most C.Q_SNAPSHOT_TRUST seconds ago, and falls through (to 2, else unknown) when only

@@ -47,7 +47,7 @@
 --   error, so register once." This plugin hot-reloads by clearing
 --   package.loaded, which re-runs every module - so a module-local guard would
 --   reset on each reload and register again until the cap blew. The guard
---   lives on _G.MasterFarmer_Zygor, which survives a reload, and the
+--   lives on _G.MasterFarmer_Quest, which survives a reload, and the
 --   handler table is re-read through it so a reload still picks up new code.
 -- ============================================================================
 
@@ -120,7 +120,7 @@ end
 -- non-tradeable", core 2.252+), released by the same call.
 handlers.EQUIP_BIND_TRADEABLE_CONFIRM = confirm_equip
 
---- The innkeeper bind prompt (a Zygor "home" step binds the hearthstone, and
+--- The innkeeper bind prompt (a guide "home" step binds the hearthstone, and
 --- longstuck.lua uses it). Audit E4/E3: answered from the update tick while
 --- the bot is started, never inside this event callback.
 function handlers.CONFIRM_BINDER(args)
@@ -197,7 +197,7 @@ end
 
 -- QUIET EDGES (2.264.0): recorded, but they do not move ui.seq - the quest
 -- dialog reads seq as "a window changed", and QUEST_LOG_UPDATE fires on
--- every bag and objective change. quest/guide.lua re-reads RestedXP on the
+-- every bag and objective change. quest/guide.lua re-reads the old guide on the
 -- quest ones at once instead of waiting for its 0.25 s window; the loot and
 -- item-text pair tell an object goal that its click opened something.
 local QUIET_EVENTS = {
@@ -212,7 +212,7 @@ for i = 1, #QUIET_EVENTS do
     end
 end
 
--- The quest events after which RestedXP's step / goals may have changed.
+-- The quest events after which the guide's step / goals may have changed.
 local QUEST_CHANGE = { "QUEST_LOG_UPDATE", "QUEST_ITEM_UPDATE", "QUEST_ACCEPTED", "QUEST_TURNED_IN", "QUEST_FINISHED" }
 
 --- izi.now() time of the latest quest-state event, or nil.

@@ -37,7 +37,7 @@
 -- 1.29.1 (user): ENEMY DISMOUNT - mounted (not on a flight) with an enemy
 -- target within ENEMY_YD: the dismount is sent (once a second) and mounting is
 -- held off while one is near. An enemy target = the bot's kill target, a mob
--- fighting the player or the pet, or the Zygor step's own targets (kill /
+-- fighting the player or the pet, or the guide step's own targets (kill /
 -- collect mobs, an xp step's XP-worthy enemies - quest/engine sets enemy_fn).
 -- ============================================================================
 

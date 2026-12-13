@@ -1024,7 +1024,7 @@ local function on_update()
             end
         end
     end
-    -- 1.2.177: talent points on Zygor's recommended build (off unless "Auto Talents" is ticked)
+    -- 1.2.177: talent points on the guide's recommended build (off unless "Auto Talents" is ticked)
     do
         local ok_tl, tl = need("talents")
         if ok_tl and type(tl) == "table" and type(tl.tick) == "function" then
@@ -1291,7 +1291,7 @@ if errorlog then
     end)
 end
 
--- RestedXP may only be read inside this callback (quest/guide.lua,
+-- the old guide may only be read inside this callback (quest/guide.lua,
 -- allow_reads): never from a render hook.
 local quest_guide = nil
 do
@@ -1334,7 +1334,7 @@ end
 
 -- COMPILED DATA CHUNKS (2.220.0). The HTTP loader leaves every module's
 -- compiled main chunk in package.preload for the session. For a data file
--- that chunk is the whole table constructor - 800 KB for data/rxp_targets - and
+-- that chunk is the whole table constructor - 800 KB for data/guide targets - and
 -- once the module is in package.loaded it is never run again. These are
 -- released once loaded; nothing unloads them at run time (only grind zone and
 -- grind route files are unloaded and re-required, and they are not listed).
@@ -1420,7 +1420,7 @@ require("actlog").console(string.format("[Master Farmer - Polestar Party] v%s lo
 -- removes the callbacks it routed for this instance. There is no core API to
 -- unregister a callback, so outside the launcher (a folder loaded directly) the old
 -- callbacks stay registered: the session counter is bumped so every one of
--- them sees is_stale() and returns at once. _G.MasterFarmer_Zygor stays:
+-- them sees is_stale() and returns at once. _G.MasterFarmer_Quest stays:
 -- header.lua (session counter, meta), events.lua (event handlers, read by
 -- the event callback) and gui.lua (session) all read it.
 local function on_unload()

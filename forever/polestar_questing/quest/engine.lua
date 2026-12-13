@@ -1,12 +1,12 @@
 -- ============================================================================
 -- Master Farmer - Polestar Questing
--- Quest engine - driven entirely by the Zygor Guides addon. Never runs grind.
+-- Quest engine - driven entirely by the guide addon. Never runs grind.
 -- ============================================================================
 -- Authors: BLIZZ - Anthonyk
 -- Version: see version.lua
 -- Folder: Polestar_Questing
 -- ============================================================================
--- Zygor is the single source of quest information:
+-- guide is the single source of quest information:
 --
 --   which quest, and what to do with it   the current step's first open goal
 --   where to go                           the goal's own step waypoints, then
@@ -14,10 +14,10 @@
 --   who to talk to                        the waypoint title, an NPC learned
 --                                         on an earlier visit, or the nearest
 --                                         friendly unit at the waypoint
---   what to kill / collect / click        the quest's Zygor objectives:
+--   what to kill / collect / click        the quest's guide objectives:
 --                                         their text names the target and
 --                                         their type says which of the three
---   when it is done                       Zygor's own completion flags
+--   when it is done                       the guide's own completion flags
 --
 -- This file does the doing, with the dialog helpers in quest/npc and the same
 -- fight / walk primitives grind mode uses. quest/guide only reads the addon.
@@ -67,7 +67,7 @@ local ACT_GAP = 1.5           -- seconds between interacts / item uses
 local OBJECT_RANGE = 300      -- 1.5.0 (user): quest objects to 300 yd (was 40)
 local CAMP_RADIUS = 45        -- yards around a waypoint for unnamed drop sources
 
--- Walk state for the current goal. Zygor owns WHICH goal; these only track
+-- Walk state for the current goal. guide owns WHICH goal; these only track
 -- where the bot is in walking to it, and reset when the goal changes.
 -- 0.1.62 (R10): engine state the quest/engine_* parts read and write too (was six file locals)
 local ES = {}
@@ -88,7 +88,7 @@ local g_label = "fighting"
 local g_talk_opened = 0
 -- 2.204.0: a ".vendor" step's gossip -> vendor option tries on the current NPC.
 -- 2.206.0 gsel: the guide file's gossip choice, made once per opened frame;
--- GOSSIP_AFTER: Zygor's own gossip automation acts on GOSSIP_SHOW first.
+-- GOSSIP_AFTER: the guide's own gossip automation acts on GOSSIP_SHOW first.
 -- (One table, 2.210.0: the chunk's 200-local limit.)
 -- 2.215.0 gid: the goal's IDENTIFIED NPC (guide id / learned id / raid marker /
 -- waypoint title / guide giver name, standing at the goal's waypoint) - tried =
@@ -105,7 +105,7 @@ local BAD_GIVER_RETRY = 20.0
 -- Where the bot was last sent to reach the giver, to re-route when it moves.
 local g_giver_walk = nil
 
--- ARRIVAL IS FLAT (2.134.0). A Zygor waypoint's height is the terrain
+-- ARRIVAL IS FLAT (2.134.0). A guide waypoint's height is the terrain
 -- under it, and indoors that is the ground outside, not the floor the NPC
 -- stands on: a 3D "within 3 yards" never came true inside a building, so the
 -- bot circled the spot forever. Within ARRIVE_DZ of the guessed height is
@@ -445,7 +445,7 @@ local function engage(player, unit, note)
     fight_unit(player, unit, note)
 end
 
---- A TARGET OF A FINISHED STEP IS DROPPED (action log 2026-11-30 18:38: Zygor
+--- A TARGET OF A FINISHED STEP IS DROPPED (action log 2026-11-30 18:38: guide
 --- went from step 250 to 251 and the bot kept hunting step 250's Tunnel Rats,
 --- through Stop and Start, because fight_back keeps any live kill target before
 --- the step is read). A fight under way, a wounded or fighting target and a
@@ -737,8 +737,8 @@ local function walk_to(pos, note, arrive, exact)
     if near(pos, arrive, exact) then
         return false
     end
-    -- 1.20.0: no "one move_to per Zygor waypoint" branch (1.4.0) any more -
-    -- guide travel is Zygor's walk: the same destination while moving is a
+    -- 1.20.0: no "one move_to per guide waypoint" branch (1.4.0) any more -
+    -- guide travel is the guide's walk: the same destination while moving is a
     -- no-op, a new one one retarget (nudge / nav_to), never a stop first.
     -- Movement treats 5 yards as arrived and stops. Asking it for another
     -- 2 yards at a building door is the stall both Kharanos sessions showed:
@@ -911,7 +911,7 @@ local STEP_RETRY, prof_goal, train_goal = P_engine_trainer.STEP_RETRY, P_engine_
 ---
 --- In order of how certain the answer is:
 ---   1. an NPC learned for this exact quest on an earlier visit
----   2. the waypoint's title, which Zygor sets to the NPC it points at
+---   2. the waypoint's title, which guide sets to the NPC it points at
 ---   3. the player's own target, when it is a friendly creature
 ---   4. the nearest friendly unit standing at the waypoint
 -- NPCs that did not offer this goal's quest, or ran out of tries (2.50.0).
@@ -932,7 +932,7 @@ local g_giver_learned = nil   -- 2.185.0: { kind, qid, npc, text } when the give
 -- id). Kept in TK (engine.lua is at Lua's 200-local limit).
 TK.black = {}                  -- "g:<guid>" / "id:<npc id>" -> until
 TK.RELOAD_WAIT = 30
-TK.GOSSIP_WAIT = 6             -- 1.6.0: s a gossip frame stays open for Zygor's auto-gossip
+TK.GOSSIP_WAIT = 6             -- 1.6.0: s a gossip frame stays open for the guide's auto-gossip
 TK.CLICK_DONE = 2.0            -- 1.6.0: s after a clicknpc interact (no window) it counts as clicked
 TK.PASSIVE_WAIT = 20           -- 1.6.0: s at a passive goal's waypoint with nothing of it in sight
 function TK.talk_can_finish(gossip_open, elapsed)
@@ -978,7 +978,7 @@ local function bad(unit)
 end
 
 -- AT THE GOAL (2.215.0). A name, a learned id or the player's target only
--- identifies the NPC when it stands at the goal's waypoint - Zygor's
+-- identifies the NPC when it stands at the goal's waypoint - the guide's
 -- .goto for a dialog step is the NPC's own spot. Searched around the PLAYER,
 -- a turn-in picked Grelin Whitebeard 6 yd away while the guide pointed
 -- 200 yd off. No waypoint: anywhere in range, as before.
@@ -1094,7 +1094,7 @@ end
 
 local function find_giver(player, goal, kind, wps, qid)
     qid = qid or goal.quest_id
-    -- 1.4.0 (Zygor spec): the NPC is found ONLY by get_npc_id == goal.npc_id (a
+    -- 1.4.0 (guide spec): the NPC is found ONLY by get_npc_id == goal.npc_id (a
     -- gossip / home / buy goal borrows the step's talk NPC id). Not visible:
     -- the caller walks to the goal's waypoint and waits - no name, learned id,
     -- raid marker, waypoint title, player target or nearest-NPC guess.
@@ -1103,7 +1103,7 @@ local function find_giver(player, goal, kind, wps, qid)
         -- several NPCs of the id - six Scared Civilians - takes them in turn)
         local unit = nearest_npc_by_id(player, goal.npc_id, 300)
         if unit then
-            return unit, "zygor npc id " .. tostring(goal.npc_id)
+            return unit, "guide npc id " .. tostring(goal.npc_id)
         end
         return nil, nil
     end
@@ -1120,7 +1120,7 @@ local function find_giver(player, goal, kind, wps, qid)
             if type(sg) == "table" and sg.action == "click" and not sg.quest_id then
                 local o = guide.find_object(player, 300, sg)
                 if o and not bad(o) then
-                    return o, "zygor click object '" .. tostring(safe(function() return o:get_name() end)) .. "'"
+                    return o, "guide click object '" .. tostring(safe(function() return o:get_name() end)) .. "'"
                 end
             end
         end
@@ -1219,7 +1219,7 @@ end
 
 --- The quest this accept / turn-in goal is about right now (2.134.0).
 ---
---- Zygor names it in quest_id, or in ids for a multi-quest goal
+--- guide names it in quest_id, or in ids for a multi-quest goal
 --- (acceptmultiple / turninmultiple), which used to fall through to the
 --- generic talk path: the bot opened a frame, called the goal done after two
 --- seconds and never handed anything in. The first id still to do wins:
@@ -1227,7 +1227,7 @@ end
 --- not handed in this session.
 ---
 --- Returns (quest_id) to work on, or (nil, why) when every id the goal names
---- is already satisfied - Zygor's snapshot can lag a tick, or the player
+--- is already satisfied - the guide's snapshot can lag a tick, or the player
 --- did it by hand (2.63.0) - or the goal names none.
 local function resolve_quest(goal, kind)
     local ids = guide.goal_quest_ids(goal)
@@ -1400,7 +1400,7 @@ local function recover_stall(now, goal, label)
     TK.gid.tried, TK.gid.refused, TK.gid.asks = nil, nil, nil
     g_force_path = true
     g_stall.t, g_stall.best, g_stall.reach = now, nil, false
-    -- 1.6.0 (audit: after the ladder's UI reload Zygor read "no active step" and the
+    -- 1.6.0 (audit: after the ladder's UI reload guide read "no active step" and the
     -- continent broke): no UI reload - the 2nd rung is a plain retry
     if gv and g_stall.recoveries >= STALL_MAX then
         local until_t = now + TK.BLACK_FOR
@@ -1517,8 +1517,8 @@ local function redo_accept(player, goal, label)
     return true
 end
 
--- 1.29.4: a quest started by a bag item (data/quest_items S: Zygor ".use id
--- >> to start the quest", Zygor "use X / accept X"): the item is used, the
+-- 1.29.4: a quest started by a bag item (data/quest_items S: guide ".use id
+-- >> to start the quest", guide "use X / accept X"): the item is used, the
 -- quest panel it opens accepted - no NPC to find. TK.START_TRIES uses.
 TK.START_TRIES, TK.START_GAP = 3, 3.0
 function TK.item_accept(player, qid, label, goal)
@@ -1740,7 +1740,7 @@ local function dialog_goal(player, goal, kind, wps, label)
             return true
         end
     end
-    -- 1.4.0 (Zygor spec): hand in only when the log says ready - get_quest_log_title
+    -- 1.4.0 (guide spec): hand in only when the log says ready - get_quest_log_title
     -- is_complete == 1 or core.quests.is_quest_complete(quest_id)
     if kind == "turnin" and qid then
         local st = npc.quest_log_state(qid)
@@ -1819,7 +1819,7 @@ local function dialog_goal(player, goal, kind, wps, label)
     if not unit and TK.gid.refused and qid then
         -- The goal's own NPC listed no such quest (2.215.0). Nothing else in
         -- reach is evidence of a better one, so the goal is set aside here and
-        -- Zygor's own state decides what comes next - the guide steps back
+        -- the guide's own state decides what comes next - the guide steps back
         -- for a failed timed quest (Scalding Mornbrew Delivery, 5 min), the
         -- set-aside goal is asked again on "step complete" (30 s).
         local r = TK.gid.refused
@@ -1996,7 +1996,7 @@ local function dialog_goal(player, goal, kind, wps, label)
     trail("act", "%s with %s npc %s via %s", kind, tostring(uname), tostring(npc_id), tostring(how))
     -- Identified, not guessed (2.215.0): see TK.gid and find_giver.
     local identified = type(how) == "string" and (how:find("^guide") or how:find("^learned id")
-        or how:find("^zygor npc id")                    -- 1.6.0: the goal's own NPC id
+        or how:find("^guide npc id")                    -- 1.6.0: the goal's own NPC id
         or how == "raid marker" or how:find("^waypoint title")) ~= nil
     if identified and qid then
         TK.gid.tried = tostring(uname or npc_id)
@@ -2011,7 +2011,7 @@ local function dialog_goal(player, goal, kind, wps, label)
             result = npc.accept(player, qid, title, npc_id, unit)
         else
             state.set_note("Quest", "Guide: turn in " .. tostring(title or qid))
-            result = npc.turn_in(player, qid, title, npc_id, unit, goal.reward)   -- 2.258.0: Zygor reward choice
+            result = npc.turn_in(player, qid, title, npc_id, unit, goal.reward)   -- 2.258.0: guide reward choice
         end
         if result == "done" and kind == "accept" then
             remember_accept(qid, npc_id, unit)
@@ -2019,7 +2019,7 @@ local function dialog_goal(player, goal, kind, wps, label)
         if result == "done" or result == "skipped" then
             -- Landed and proven by quest/npc. Close the windows once and move
             -- on: the dialog keeps answering "done" for this quest, so nothing
-            -- re-interacts while Zygor catches up. A multi-quest goal comes
+            -- re-interacts while guide catches up. A multi-quest goal comes
             -- back here for its next id rather than being counted done.
             trail("act", "%s quest %d: %s", kind, qid, result)
             npc.close_frames()
@@ -2035,7 +2035,7 @@ local function dialog_goal(player, goal, kind, wps, label)
         if result == "not_ready" then
             -- The NPC has the quest but will not take it yet. Re-reading the
             -- guide once more covers an objective that finished a moment ago;
-            -- a second refusal means Zygor is ahead of the server.
+            -- a second refusal means guide is ahead of the server.
             g_not_ready = g_not_ready + 1
             npc.close()
             guide.invalidate()
@@ -2107,7 +2107,7 @@ local function dialog_goal(player, goal, kind, wps, label)
     --
     -- DONE ONCE THE FRAME HAS OPENED (2.42.0). This interacted every ACT_GAP
     -- unless a GOSSIP frame was open - a merchant window is not one - and
-    -- Zygor does not tick every vendor / trainer / flight step off by
+    -- guide does not tick every vendor / trainer / flight step off by
     -- itself, so the bot stood at the NPC re-interacting after the vendor had
     -- long finished. Now: once any NPC frame is open (gossip, merchant,
     -- trainer) and the vendor trip is over, the goal counts as done after
@@ -2141,7 +2141,7 @@ local function dialog_goal(player, goal, kind, wps, label)
     local merchant = ok_v and type(vendor) == "table" and type(vendor.merchant_open) == "function"
         and vendor.merchant_open() == true
 
-    -- VENDOR STEPS NEED THE MERCHANT WINDOW (2.204.0). Zygor ticks a
+    -- VENDOR STEPS NEED THE MERCHANT WINDOW (2.204.0). guide ticks a
     -- ".vendor" step off on MERCHANT_SHOW. The bot talked to the nearest NPC
     -- at the waypoint (npc 1694, a quest giver), counted the open GOSSIP as
     -- done, and the step retried every 30 s for two hours (17:46-19:53 log).
@@ -2217,14 +2217,14 @@ local function dialog_goal(player, goal, kind, wps, label)
             local ok_tr, tr = pcall(require, "trainer")
             busy = ok_tr and type(tr) == "table" and type(tr.busy) == "function" and tr.busy() == true
         end
-        -- 1.6.0 (Zygor Goal.lua: gossip goals are picked by Zygor itself on
+        -- 1.6.0 (guide Goal.lua: gossip goals are picked by guide itself on
         -- GOSSIP_SHOW, by gossip option id - not exposed to us): with a gossip goal
-        -- on the step the frame stays open GOSSIP_WAIT s for Zygor to choose
+        -- on the step the frame stays open GOSSIP_WAIT s for guide to choose
         if not busy and TK.talk_can_finish(gossip_open, now - g_talk_opened) then
-            -- 1.4.0 (Zygor spec): not marked done - the window is closed and the goal
-            -- waits for Zygor's own is_complete
+            -- 1.4.0 (guide spec): not marked done - the window is closed and the goal
+            -- waits for the guide's own is_complete
             -- 1.5.2: this NPC is done for the goal; another of the same id in sight
-            -- is talked to next - only with none left the goal waits for Zygor
+            -- is talked to next - only with none left the goal waits for guide
             if TK.closing ~= ES.g_key then
                 local tg = safe(function() return unit:get_guid() end)
                 if tg then g_bad_givers[tg] = true end
@@ -2233,7 +2233,7 @@ local function dialog_goal(player, goal, kind, wps, label)
                     trail("act", "talked to %s - next %s of this goal", tostring(safe(function() return unit:get_name() end)),
                         tostring(safe(function() return nxt:get_name() end)))
                 else
-                    -- 1.6.0: a talk goal is passive in Zygor (never ticked): done here, the
+                    -- 1.6.0: a talk goal is passive in guide (never ticked): done here, the
                     -- step's next goal is worked (passed over, not a wait) - audit Q8: on
                     -- a later tick, once every frame is closed
                     trail("act", "talked to %s - the step's next goal", tostring(safe(function() return unit:get_name() end)))
@@ -2242,7 +2242,7 @@ local function dialog_goal(player, goal, kind, wps, label)
                 TK.closing = ES.g_key
             end
             -- audit Q8: ONE frame closed per tick, in this order: gossip, merchant,
-            -- trainer, taxi. Zygor completes a ".vendor" step on MERCHANT_CLOSED
+            -- trainer, taxi. guide completes a ".vendor" step on MERCHANT_CLOSED
             -- and ".trainer" on TRAINER_CLOSED (2.205.0); a flight master's map is
             -- closed too (2.280.0).
             if gossip_open then
@@ -2326,14 +2326,14 @@ TR.init({
 quest.in_flight = TR.in_flight
 
 
--- ZYGOR "use": the item is used where the goal's waypoint is (the walk
+-- GUIDE "use": the item is used where the goal's waypoint is (the walk
 -- comes first, ITEM_AT yd). Only the item's named target or an objective
 -- from the same quest can receive a targeted use.
 local ITEM_AT = 30
 -- 1.2.27 (log 21:05-03:12 step 298 "no actionable goals", 03:35-08:40 step 12 "no
 -- verified item": 11 h standing still): a step the bot can do nothing on for 30 s is
--- skipped with Zygor's own skip_current_step (last rung), retried every 60 s; when
--- Zygor refuses (end of the guide) the note says to load the next guide.
+-- skipped with the guide's own skip_current_step (last rung), retried every 60 s; when
+-- guide refuses (end of the guide) the note says to load the next guide.
 IS.stuck_skip = function(why, at_once)
     local now = izi.now()
     local num = guide.step_num()
@@ -2519,8 +2519,8 @@ local function kill_goal(player, goal, kind, wps, label)
         return false
     end
     ES.g_scan_until = now + SCAN_GAP
-    -- 1.4.0 (Zygor spec, kill / get): progress is core.quests.get_quest_objectives -
-    -- every objective finished: stop and wait for Zygor to tick the goal off
+    -- 1.4.0 (guide spec, kill / get): progress is core.quests.get_quest_objectives -
+    -- every objective finished: stop and wait for guide to tick the goal off
     local q = tonumber(goal.quest_id)
     if q and q > 0 and type(guide.objectives) == "function" then
         local objs = guide.objectives(q)
@@ -2568,7 +2568,7 @@ do
     if ok_mt and type(mt) == "table" then mt.enemy_fn = TK.enemy_target end
 end
 
--- Zygor ".xp" / "Grind to N xp": pull the nearest valid enemy within
+-- guide ".xp" / "Grind to N xp": pull the nearest valid enemy within
 -- ENEMY_SCAN yards of the player, then walk the grind waypoints when none
 -- are in range. Sitting "waiting at" never gained the XP (01:11 log).
 -- Phase 2 (I7, Polestar Engine levelCover): a level goal is passed (held as final, so the step moves on to its hand-ins)
@@ -2672,7 +2672,7 @@ local function goal_label(goal, wps)
     return tostring(goal.quest_id or goal.action or "?")
 end
 
--- CONTINUOUS ROUTE WALKING (2.241.0; 1.20.0: Zygor's chain again, the
+-- CONTINUOUS ROUTE WALKING (2.241.0; 1.20.0: the guide's chain again, the
 -- 1.4.0 / 1.5.0 one-walk-per-waypoint spec is retired). Replaces the end of
 -- tick_inner, which walked one waypoint at a time and stood still at a
 -- single-waypoint goal.
@@ -2884,8 +2884,8 @@ IS.done_skip = function(goal, kind)
     state.set_note("Quest", "Guide: quest already completed - skipped")
     return true
 end
--- ZYGOR HEARTH (user, 2026-10-17): item Hearthstone 6948, used out of
--- combat while standing still; Zygor completes the goal when the zone
+-- GUIDE HEARTH (user, 2026-10-17): item Hearthstone 6948, used out of
+-- combat while standing still; guide completes the goal when the zone
 -- matches its param (not in the API goal table). On cooldown / not carried:
 -- the bot waits here and says why (no guessing at another way there).
 IS.HEARTH_ID = 6948
@@ -2951,7 +2951,7 @@ IS.hearth_goal = function(player, goal, label)
     return true
 end
 
--- ZYGOR CONFIRM: completes only when clicked in Zygor's own window, which no
+-- GUIDE CONFIRM: completes only when clicked in the guide's own window, which no
 -- API can click - the bot holds and asks the user to click it.
 IS.confirm_goal = function(player, goal)
     movement.nav_stop()
@@ -2972,7 +2972,7 @@ IS.mismatch = function(player, goal, wps)
     return false
 end
 
--- 1.7.6: another continent with a walk-in portal (Zygor's data, quest/guide
+-- 1.7.6: another continent with a walk-in portal (the guide's data, quest/guide
 -- PORTALS): the portal is walked like a waypoint (1.20.0: a plain walk_to) at
 -- the player's own height (the server snaps the end to the mesh), then stepped
 -- into; the loading screen and the new continent end it. True while handled.
@@ -3016,7 +3016,7 @@ IS.walk_portal = function(player, dest_map)
     return true
 end
 
--- 1.7.9: while a walk of a Zygor step runs (out of combat, not resting, not
+-- 1.7.9: while a walk of a guide step runs (out of combat, not resting, not
 -- at an NPC / in a dialog), the path ahead (PATH_AHEAD yd) is checked every
 -- PATH_GAP s for eligible hostiles whose estimated threat radius it enters.
 -- The first boundary along the route is engaged; combat uses lowest HP
@@ -3088,8 +3088,8 @@ IS.path_threat = function(player)
     return true
 end
 
--- 1.68.0: later incomplete Zygor work of this step (or a sticky after it).
-local function later_zygor_work(goal)
+-- 1.68.0: later incomplete guide work of this step (or a sticky after it).
+local function later_guide_work(goal)
     if type(goal) ~= "table" then return false end
     local function is_work(g)
         return type(g) == "table" and g.is_complete ~= true
@@ -3115,7 +3115,7 @@ local function later_zygor_work(goal)
 end
 
 -- A goal with no waypoint at all and nothing to act on (log 2026-11-15, step 57 "click Felix's Box",
--- 0 waypoints: "no usable waypoint" every tick for a minute, never ending). Zygor hides a waypoint
+-- 0 waypoints: "no usable waypoint" every tick for a minute, never ending). guide hides a waypoint
 -- that belongs to a conditional line, and the object was not in the object list. Ladder, once per
 -- goal: look for the named object across the whole object list and walk to it (the 2026-11-15 log shows the box
 -- resolving itself after ~75 s, once streamed in, so the wait is long); after NOWP_WAIT s
@@ -3164,7 +3164,7 @@ function IS.no_waypoint(player, goal, kind, label)
             end
         end
     end
-    -- Zygor's live arrow is the step's destination even when it names a later goal (action log 2026-11-15, step
+    -- the guide's live arrow is the step's destination even when it names a later goal (action log 2026-11-15, step
     -- 137: the kill had no point, the arrow pointed at the step's camp 550 yd away and the bot stood still).
     -- Work goals walk to it; accept / turn-in / talk goals do not (that would be another task's NPC).
     if kind == "kill" or kind == "collect" or kind == "xp" or kind == "object" or kind == "item" then
@@ -3297,7 +3297,7 @@ end
 
 IS.walk_route = function(player, goal, kind, wps, label)
     -- 1.3.1 (log 15:09: step 2 in Un'Goro, player in Stormwind): a goal whose
-    -- own point is on another continent. Zygor's arrow, when it is a travel
+    -- own point is on another continent. the guide's arrow, when it is a travel
     -- leg (route) on this continent, is walked; otherwise the bot pauses -
     -- boats / zeppelins / portals cannot be taken through the documented API.
     if #wps == 0 and type(guide.goal_off_continent) == "function" then
@@ -3321,7 +3321,7 @@ IS.walk_route = function(player, goal, kind, wps, label)
     end
     if #wps == 0 then
         if guide.wrong_continent() then
-            -- 1.7.6: Zygor's arrow on another continent (a goal with no point of
+            -- 1.7.6: the guide's arrow on another continent (a goal with no point of
             -- its own, e.g. "talk Sid Limbardi" in Honor Hold): its portal
             local om = type(guide.offworld_map) == "function" and guide.offworld_map() or nil
             if om and IS.walk_boat(player, om) then return end         -- 1.2.32
@@ -3335,9 +3335,9 @@ IS.walk_route = function(player, goal, kind, wps, label)
         return
     end
     local must_do = kind == "accept" or kind == "turnin" or kind == "talk" or kind == "fly" or kind == "goto"
-    -- 1.20.0: Zygor's chain - kill / collect / xp goals walk guide.route
+    -- 1.20.0: the guide's chain - kill / collect / xp goals walk guide.route
     -- (step waypoints, the arrow, a patrol ring around a lone point); accept /
-    -- turn-in / talk / fly keep Zygor's own waypoints
+    -- turn-in / talk / fly keep the guide's own waypoints
     local pts = wps
     -- 1.2.187: no patrol ring round the point of a "complete" line - it is a place
     if not must_do and not (kind == "wait" and goal.action == "complete")
@@ -3478,7 +3478,7 @@ IS.walk_route = function(player, goal, kind, wps, label)
         -- not only off-mesh, moves on to the next point
         local why = movement.last_fail_reason()
         local cp = pts[ES.g_move].pos
-        -- 1.20.0 (Zygor 4.0.8): the nav server timed out / is down - the
+        -- 1.20.0 (guide 4.0.8): the nav server timed out / is down - the
         -- point is not unreachable: keep it (movement backs off and asks again)
         if why and movement.server_trouble(why) then
             movement.clear_fail()
@@ -3566,14 +3566,14 @@ IS.walk_route = function(player, goal, kind, wps, label)
     end
     -- 1.8.1 (log 2026-10-19 16:13, step 74 "goto 52,62 / talk Foreman Biggums /
     -- turnin 10099"): the goto had no waypoint of its own (the step's one is the
-    -- turnin's, goal_num 3) - the bot walked Zygor's arrow there, stood next to
-    -- Biggums and "waited at 52,62" for 4 min: Zygor never ticks a goto that is
+    -- turnin's, goal_num 3) - the bot walked the guide's arrow there, stood next to
+    -- Biggums and "waited at 52,62" for 4 min: guide never ticks a goto that is
     -- not the step's last (Goal.lua default_not_completable). Arrived at the
     -- arrow's point (own or not), the step's next goal is worked.
     if kind == "goto" and pts[ES.g_move] and IS.goto_hand_off(goal, label) then
         return
     end
-    -- 1.6.0 (Zygor Goal.lua: talk / click / use goals are passive - never ticked):
+    -- 1.6.0 (guide Goal.lua: talk / click / use goals are passive - never ticked):
     -- at the goal's waypoint with nothing of it in sight for TK.PASSIVE_WAIT s,
     -- the step's next goal is worked (the goal is passed over, not waited on)
     if kind == "object" or kind == "item" or kind == "talk" then
@@ -3582,7 +3582,7 @@ IS.walk_route = function(player, goal, kind, wps, label)
         local first = TK.wait_at[wk]
         if not first then first = now TK.wait_at[wk] = now end
         if (now - first) >= TK.PASSIVE_WAIT then
-            if later_zygor_work(goal) then
+            if later_guide_work(goal) then
                 trail("quest", "%s: nothing of it in sight at its waypoint for %d s - the step's next goal", tostring(label),
                     TK.PASSIVE_WAIT)
                 guide.hold_goal(guide.step_num(), goal.index, "nothing of it in sight at its waypoint")
@@ -3928,7 +3928,7 @@ tick_inner = function(player)
     end
     -- FIGHT FIRST (2.38.0). Anything attacking the player, and the fight
     -- already under way, come before every other branch of this tick. The
-    -- early returns below (Zygor not loaded, no active step, step
+    -- early returns below (guide not loaded, no active step, step
     -- complete, resting) used to come first, and the first two also released
     -- combat movement every tick - a mob could hit the bot with no answer.
     TK.drop_old_step_target(player)
@@ -4024,9 +4024,9 @@ tick_inner = function(player)
 
     probe("q:goal")
     local goal = guide.goal()
-    -- 1.68.0: a local hold is not a skip of Zygor's current step. Confirm /
+    -- 1.68.0: a local hold is not a skip of the guide's current step. Confirm /
     -- manual / unknown and a user skip still pause; every other held goal is
-    -- still walked / talked / killed until Zygor marks it complete.
+    -- still walked / talked / killed until guide marks it complete.
     if goal and goal.held then
         local kind0 = guide.classify(goal)
         local why = tostring(goal.held)
@@ -4040,9 +4040,9 @@ tick_inner = function(player)
         if pause then
             movement.nav_stop()
             state.set_note("Quest", "WAITING for Polestar: step " .. tostring(guide.step_num()) .. " - " .. tostring(goal.held))
-            -- 1.2.48 A BLOCKED GOAL DOES NOT WAIT FOR EVER (action log 2026-11-18: 312 stale "WAITING for Zygor ... blocked: no
+            -- 1.2.48 A BLOCKED GOAL DOES NOT WAIT FOR EVER (action log 2026-11-18: 312 stale "WAITING for guide ... blocked: no
             -- progress after interaction retries" statuses). After BLOCKED_SKIP_S on the same held goal the step is skipped through
-            -- the same request the no-actionable-goal path uses (Zygor may refuse it at the end of a guide).
+            -- the same request the no-actionable-goal path uses (guide may refuse it at the end of a guide).
             if why:find("blocked:", 1, true) == 1 then
                 local bk = tostring(guide.step_num()) .. "|" .. tostring(goal.index)
                 local nowb = izi.now()
@@ -4068,14 +4068,14 @@ tick_inner = function(player)
         commit_pending()
         -- STEP COMPLETE ONLY ON OUR SIDE (2.150.0). Goals the bot marked done
         -- itself (a trainer not found, a talk that timed out) do not move
-        -- Zygor on; standing here waited for ever. After STEP_RETRY the
+        -- guide on; standing here waited for ever. After STEP_RETRY the
         -- marks are forgotten and the goals are tried again.
-        -- ZYGOR (no skip-step API, user 2026-10-17): goals the bot marked done
-        -- itself do not move Zygor on. After STEP_RETRY they are forgotten ONCE
+        -- GUIDE (no skip-step API, user 2026-10-17): goals the bot marked done
+        -- itself do not move guide on. After STEP_RETRY they are forgotten ONCE
         -- and tried again; if the same step is still incomplete after that,
         -- the bot stops here with the step number (the marks stay, so the
-        -- goals are not redone) until Zygor moves on or the user steps in.
-        -- 1.4.0 (rule 10): the step is done - wait for Zygor to move get_current_step().num
+        -- goals are not redone) until guide moves on or the user steps in.
+        -- 1.4.0 (rule 10): the step is done - wait for guide to move get_current_step().num
         local now_c = izi.now()
         if guide.has_local_done() then
             -- 1.13.0: goals of this step were skipped as already completed
@@ -4140,7 +4140,7 @@ tick_inner = function(player)
             return
         end
     end
-    -- ZYGOR: an action nobody has defined is never guessed at - pause and
+    -- GUIDE: an action nobody has defined is never guessed at - pause and
     -- prompt with the raw goal (log + note) until it is defined.
     if kind == "unknown" then
         movement.nav_stop()
@@ -4152,7 +4152,7 @@ tick_inner = function(player)
         local k = guide.step_num() .. "|" .. tostring(goal.index) .. "|" .. tostring(goal.action)
         if g_unknown_logged ~= k then
             g_unknown_logged = k
-            trail("quest", "UNKNOWN ZYGOR ACTION step %d goal %d: %s", guide.step_num(), goal.index or 0, raw)
+            trail("quest", "UNKNOWN GUIDE ACTION step %d goal %d: %s", guide.step_num(), goal.index or 0, raw)
         end
         return
     end
@@ -4204,7 +4204,7 @@ tick_inner = function(player)
         -- 1.3.1: the whole step once per step (goals, waypoints, continents)
         if IS.dumped_step ~= guide.step_num() and type(guide.dump_step) == "function" then
             IS.dumped_step = guide.step_num()
-            for _, line in ipairs(guide.dump_step()) do trail("zygor", "%s", line) end
+            for _, line in ipairs(guide.dump_step()) do trail("guide", "%s", line) end
         end
         debug("step %d goal %d: %s %s (quest %s, %d waypoint%s)",
             guide.step_num(), goal.index or 0, tostring(goal.action), tostring(label),
@@ -4226,13 +4226,13 @@ tick_inner = function(player)
     end
     g_loot_wait = false
     -- 2.319.0: a turn-in the game says is not ready finishes its quest first
-    -- 1.4.0 (Zygor spec rule 2): the first incomplete goal is worked as it is -
+    -- 1.4.0 (guide spec rule 2): the first incomplete goal is worked as it is -
     -- no redirect to another goal (IS.finish_first is not used)
     probe("q:act " .. kind)
     ES.g_cur_kind = kind
     TK.cur_goal = goal                       -- 1.29.1: the step's targets for the enemy dismount
 
-    -- 1.34.0: Zygor's travel router says to fly (its arrow: "Talk to <npc> / Fly to
+    -- 1.34.0: the guide's travel router says to fly (its arrow: "Talk to <npc> / Fly to
     -- <node>") - the flight master, the map, the flight; the goal goes on after landing
     -- 0.1.23: Polestar's route - a mage teleport, the walk to its flight master; a flight path
     -- nearby this character has not learned (quest/ps_travel.lua)
@@ -4242,11 +4242,11 @@ tick_inner = function(player)
     if TR.route_flight(player, goal, kind, label) then
         return
     end
-    -- 1.2.52: Zygor's route says use the Hearthstone (6948)
+    -- 1.2.52: the guide's route says use the Hearthstone (6948)
     if TR.route_hearth(player, goal, kind, label) then
         return
     end
-    -- 1.2.54: the learned bind is the shortcut (Zygor's arrow never carries a hearth leg)
+    -- 1.2.54: the learned bind is the shortcut (the guide's arrow never carries a hearth leg)
     do
         local okbh, BH = pcall(require, "bindhearth")
         if okbh and type(BH) == "table" and BH.consider(player, goal, kind, wps, label) then
@@ -4260,7 +4260,7 @@ tick_inner = function(player)
     end
     -- 1.34.3 (user 2026-10-27, Telredor -> Chieftain Mummaki 2367 yd: "never attempted
     -- to use flightmaster"): a goal over FAR_TRAVEL yd away is flown toward - the
-    -- nearest flight master, the known node landing closest. Zygor's router flight leg
+    -- nearest flight master, the known node landing closest. the guide's router flight leg
     -- never reaches the API (its arrow stays the 'way' destination). Was "fly" goals
     -- only, which far_travel itself refuses - it never ran.
     if kind ~= "fly" and kind ~= "hearth" and kind ~= "confirm" and kind ~= "fpath"
@@ -4268,18 +4268,18 @@ tick_inner = function(player)
         return
     end
 
-    -- QUEST TRAINER STEPS (2.149.0): questing follows the step. A Zygor
+    -- QUEST TRAINER STEPS (2.149.0): questing follows the step. A guide
     -- ".train" / ".trainer" goal asks trainer.lua for a visit now (the
     -- every-3-levels rule is only for visits the bot decides on itself),
     -- walks to the step's waypoint until the class trainer is in sight, and
-    -- is done when the visit finishes - or when Zygor ticks it off first.
+    -- is done when the visit finishes - or when guide ticks it off first.
     if IS.goal(player, goal, label) then
         return
     end
-    -- 1.3.0: a Zygor trainer goal is never the class-trainer visit - its NPC
+    -- 1.3.0: a guide trainer goal is never the class-trainer visit - its NPC
     -- not in sight yet: walk the goal's route toward it
-    if IS.is_zygor_trainer(goal) then
-        if not IS.zygor_trainer(player, goal, wps, label) then
+    if IS.is_guide_trainer(goal) then
+        if not IS.guide_trainer(player, goal, wps, label) then
             IS.walk_route(player, goal, kind, wps, label)
         end
         return
@@ -4294,7 +4294,7 @@ tick_inner = function(player)
         return
     end
 
-    -- BELOW LEVEL 2 (2.150.0): a ".vendor" step is still followed - Zygor
+    -- BELOW LEVEL 2 (2.150.0): a ".vendor" step is still followed - guide
     -- ticks it off when the merchant window opens, and skipping it on our
     -- side left the guide on that step for good ("step complete", standing
     -- at the vendor). vendor.tick sells and buys nothing below level 2.
@@ -4359,7 +4359,7 @@ tick_inner = function(player)
         state.set_note("Quest", "Guide: waiting for " .. condition)
         return
     elseif kind == "manual" then
-        -- 1.2.0: Zygor wants a learn / cast / pet action / unequip, and the
+        -- 1.2.0: guide wants a learn / cast / pet action / unequip, and the
         -- spell / item it needs never reaches the API goal table
         movement.nav_stop()
         state.set_note("Quest", string.format("PAUSED: Polestar step %d wants '%s' %s - the API does not say which spell / item; do it yourself, then the bot carries on",
@@ -4435,7 +4435,7 @@ function quest.is_ready(player)
     return player ~= nil and guide.is_loaded()
 end
 
--- tests/test_zygor_engine.lua: the step handlers and the goal key
+-- an older test: the step handlers and the goal key
 --- 1.2.15: the path-threat check for walks the quest engine does not own (loot walk, vendor trip).
 -- 2026-12-06 (log 21:32-21:33, Polestar Questing 0.1.22, Wetlands): a mob path_threat engaged on a VENDOR walk was
 -- never fought. path_threat runs only while a walk is under way; the engage stopped the walk, so the next tick
@@ -4491,7 +4491,7 @@ quest._test = { IS = IS, stalled = stalled, engage = engage, buy_goal = buy_goal
 
 -- 2026-12-02 BREATH RECOVERY (movement/swim): while the player surfaces for air the quest engine does
 -- not tick. This tells the swim module which step / goal / target is being worked, and when the
--- meter is gone the old approach state is dropped so the NEXT tick re-reads the current Zygor step,
+-- meter is gone the old approach state is dropped so the NEXT tick re-reads the current guide step,
 -- goal and target (a step that changed, or a target that vanished, is simply what that tick sees).
 if type(movement.swim_context) == "function" then
     movement.swim_context(function()

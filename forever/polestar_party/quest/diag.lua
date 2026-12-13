@@ -10,7 +10,7 @@
 --   Zangarmarsh) carried only TWO "quest: step" lines - step 112 was first read
 --   15 minutes in. Between them the log showed arrow updates and nothing else.
 --   That may be exactly right: the engine re-reads the step every update and
---   only logs when it has something to say, and Zygor's own goals complete
+--   only logs when it has something to say, and the guide's own goals complete
 --   without the bot touching them (guide.mark_goal_done only HOLDS a goal -
 --   this product never completes one). But the log cannot tell the difference
 --   between "progression is driven by goal completion" and "the bot is just
@@ -23,14 +23,14 @@
 --   its callers in pcall. It records:
 --
 --     * STEP TRANSITIONS, with the goal ledger of the step being left - how
---       many of its goals Zygor had marked complete, how many the bot was
+--       many of its goals guide had marked complete, how many the bot was
 --       HOLDING itself, how many were open, and which ones. A step that is left
 --       with open goals did NOT progress through goal completion; a step left
 --       with everything complete or held did.
 --
 --       The held count was added when this module was ported to the other three
 --       questing products (2026-10-28): guide.mark_goal_done only HOLDS a goal
---       and Zygor never marks it complete, so without it a step waiting on the
+--       and guide never marks it complete, so without it a step waiting on the
 --       user read exactly like a step that moved on its own.
 --     * GOAL TRANSITIONS inside a step (index, action, target), so a step that
 --       works through its goals in order is visible as such.
@@ -199,7 +199,7 @@ function D.arrow(kind, used)
 end
 
 --- The product's own corpse run started (death.lua), which is what actually
---- walks to the body - not Zygor's corpse arrow.
+--- walks to the body - not the guide's corpse arrow.
 function D.corpse_run(why)
     if not D.ON then return end
     corpse_runs = corpse_runs + 1

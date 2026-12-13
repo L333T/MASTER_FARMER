@@ -278,7 +278,7 @@ end
 --- Open the NPC's dialog. Called once per state-machine attempt, never on a
 --- timer: every call replaces the frame that is currently open.
 ---
---- `unit` is used when the caller already found the NPC - a RestedXP goal
+--- `unit` is used when the caller already found the NPC - an old guide goal
 --- names no NPC id, so the engine finds the giver itself and hands it over.
 --- It must still be valid and in reach; otherwise the id is searched for.
 local function interact_once(player, npc_id, unit)
@@ -391,7 +391,7 @@ end
 
 --- IN THE QUEST LOG (2.286.0). is_on_quest alone answered "no" for quests
 --- that were in the log (a 20:08 Northshire session on WoW Forever: Book
---- Inventory 92124 and Rascally Rodents 91743 were accepted - RestedXP moved
+--- Inventory 92124 and Rascally Rodents 91743 were accepted - the old guide moved
 --- on - while the bot read "still not on the quest", gave up as "bags_full"
 --- and later skipped the turn-in as "never taken"). Now, in order:
 --- is_on_quest, the quest log's id list (get_quest_log_quest_ids), then
@@ -499,7 +499,7 @@ local dlg = {
 }
 
 -- Quests this session has seen handed in, by id. Guards against selecting a
--- quest again while the log and RestedXP catch up.
+-- quest again while the log and the old guide catch up.
 local turned_in = {}
 -- 0.1.89 / Party 0.2.71 (log 2026-12-12 10:42:25, 11:15:51: the next accept was held "needs quest 1241 / 173 turned in
 -- first" in the same second as that hand-in - the client's log still listed it): quest id -> when this client last worked
@@ -671,7 +671,7 @@ end
 --- Which window the last interact opened, "refused", "timeout", or nil while
 --- it is still worth waiting.
 local function await_frame(now)
-    -- 1.4.0 (Zygor spec): quest panels are EVENTS, not a poll - the window is
+    -- 1.4.0 (guide spec): quest panels are EVENTS, not a poll - the window is
     -- the panel event that fired after the interact; nothing is assumed
     local since = dlg.t_interact
     local ev = ev_opened(since)
@@ -965,7 +965,7 @@ local MAX_REWARD_CHOICES = 10
 
 --- The reward choices currently on offer, as { index, link } pairs.
 --- An index past the last choice returns "", which ends the list.
-local ZYGOR_REWARD_GRACE = 2.5      -- 1.7.0: s for Zygor's own auto turn-in (its suggested reward)
+local GUIDE_REWARD_GRACE = 2.5      -- 1.7.0: s for the guide's own auto turn-in (its suggested reward)
 local function reward_choices()
     local out = {}
     for i = 1, MAX_REWARD_CHOICES do
@@ -994,7 +994,7 @@ local function best_choice(player, waited)
     local choices = reward_choices()
     -- 2.258.0: get_num_quest_choices is the game's count (get_quest_reward
     -- takes 1..n). With n > 0 the reward is never 0, even before the item
-    -- links load; RestedXP's goal.reward wins when it is in range.
+    -- links load; the guide's goal.reward wins when it is in range.
     local n = nil
     if type(core.quests.get_num_quest_choices) == "function" then
         n = tonumber(safe(function() return core.quests.get_num_quest_choices() end))
@@ -1016,19 +1016,19 @@ local function best_choice(player, waited)
     if #choices == 0 then
         return nil, 0, true
     end
-    -- 1.7.0 (user: "choose the quest reward suggested by Zygor"): Zygor's own
+    -- 1.7.0 (user: "choose the quest reward suggested by guide"): the guide's own
     -- QuestAuto:Complete (QuestAutoAccept.lua) selects its suggested reward and,
     -- with its auto turn-in on, hands the quest in itself on QUEST_COMPLETE. The
-    -- bridge does not expose that suggestion, so with a real choice Zygor gets
-    -- ZYGOR_REWARD_GRACE s first (its QUEST_TURNED_IN ends the dialog); only
-    -- then the bot picks - by Zygor's own rule (Item-Quest.lua
+    -- bridge does not expose that suggestion, so with a real choice guide gets
+    -- GUIDE_REWARD_GRACE s first (its QUEST_TURNED_IN ends the dialog); only
+    -- then the bot picks - by the guide's own rule (Item-Quest.lua
     -- GetQuestRewardIndex): one choice -> it; the best gear UPGRADE; else the
     -- highest SELL VALUE (stack counts are not in the Core API: sell price).
     if #choices == 1 then
         trail("%s: one reward choice - taking it (only one item)", tostring(dlg.label))
         return choices[1].index, 1, true
     end
-    if waited < ZYGOR_REWARD_GRACE then
+    if waited < GUIDE_REWARD_GRACE then
         return nil, #choices, false
     end
 
@@ -1066,7 +1066,7 @@ local function best_choice(player, waited)
     if missing and can_rate and waited < INFO_WAIT then
         return nil, #choices, false
     end
-    -- 1.7.0: Zygor's order - an upgrade, else the most money
+    -- 1.7.0: the guide's order - an upgrade, else the most money
     if up_idx then
         trail("%s: reward choice %d (%s) - the guide rule: upgrade", tostring(dlg.label), up_idx, tostring(up_name))
         return up_idx, #choices, true
@@ -1087,7 +1087,7 @@ local function best_choice(player, waited)
     return best_idx, #choices, true
 end
 
-npc._test_best_choice = best_choice           -- 1.7.0: read by tests/test_zygor_reward.lua
+npc._test_best_choice = best_choice           -- 1.7.0: read by an older test
 
 -- ----------------------------------------------------------------------------
 -- ACCEPT
@@ -1175,7 +1175,7 @@ function npc.accept(player, quest_id, quest_name, npc_id, unit)
     if dlg.stage == "accept" then
         -- The detail panel has no "shown" query; with events live it must
         -- have announced itself before accept_quest is worth calling.
-        -- 1.4.0 (Zygor spec): accept_quest only after QUEST_DETAIL fired AND
+        -- 1.4.0 (guide spec): accept_quest only after QUEST_DETAIL fired AND
         -- get_open_quest_info() is the quest this goal names
         if not ev_since("QUEST_DETAIL", dlg.t_interact) and dlg.frame ~= "QUEST_DETAIL" then
             if (now - dlg.t) >= FRAME_TIMEOUT then
@@ -1291,7 +1291,7 @@ npc._test_dlg = dlg
 
 --- Hand in `quest_id`. Call every tick while standing at the NPC.
 --- `unit` is optional: the NPC when the caller already has it.
---- `reward` (optional, 2.258.0): RestedXP's reward choice for this quest
+--- `reward` (optional, 2.258.0): the guide's reward choice for this quest
 --- (goal.reward); used when it is within get_num_quest_choices.
 function npc.turn_in(player, quest_id, quest_name, npc_id, unit, reward)
     local key = "turnin:" .. tostring(quest_id)
@@ -1419,7 +1419,7 @@ function npc.turn_in(player, quest_id, quest_name, npc_id, unit, reward)
             pcall(function() core.quests.close_quest() end)
             return dlg_finish("not_offered")
         end
-        -- 1.4.0 (Zygor spec): complete_quest on QUEST_PROGRESS only, and only when
+        -- 1.4.0 (guide spec): complete_quest on QUEST_PROGRESS only, and only when
         -- get_open_quest_info() is this goal's quest
         if progress and panel_is(panel, quest_id, dlg.label) then          -- 1.7.11
             -- complete_quest is the PROGRESS panel's "Continue". The quest is
@@ -1443,7 +1443,7 @@ function npc.turn_in(player, quest_id, quest_name, npc_id, unit, reward)
             dlg_to("verify", now)
             return
         end
-        -- 1.4.0 (Zygor spec): the reward / complete call only after QUEST_COMPLETE
+        -- 1.4.0 (guide spec): the reward / complete call only after QUEST_COMPLETE
         -- fired AND get_open_quest_info() is this goal's quest
         local up = ev_since("QUEST_COMPLETE", dlg.t_interact)
         local panel = npc.open_panel()
@@ -1469,7 +1469,7 @@ function npc.turn_in(player, quest_id, quest_name, npc_id, unit, reward)
             dlg_to("reward", now)
             return
         end
-        -- 1.4.0 (Zygor spec): no choice offered -> complete_quest()
+        -- 1.4.0 (guide spec): no choice offered -> complete_quest()
         pcall(function() core.quests.complete_quest() end)
         dlg_to("verify", now)
         return

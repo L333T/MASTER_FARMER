@@ -10,7 +10,7 @@
 --
 --   ENEMIES   living attackable units: level, elite, hostile, in combat, and how many other hostile mobs stand within LINK_YD
 --             (the "pack" that comes with a pull), whether an elite or a mob 5+ levels above stands within DANGER_YD.
---   QUEST     what the current Zygor goal wants: a world object whose name matches the goal's targets (guide.object_wanted) and
+--   QUEST     what the current guide goal wants: a world object whose name matches the goal's targets (guide.object_wanted) and
 --             any unit the game marks as a quest unit. REMEMBERED (MEMORY_S s) with its position, so a goal whose waypoint is
 --             missing can still be walked to after the object streamed out of view.
 --   NODES     herbs and ore (data/esp_nodes.lua, by name), remembered the same way.

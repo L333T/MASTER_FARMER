@@ -251,7 +251,7 @@ local function item_goal(player, goal, label, wps)
     return true
 end
 
--- 1.29.2 (user: "interact with items in bags at Zygor set locations"): a
+-- 1.29.2 (user: "interact with items in bags at guide set locations"): a
 -- step's objective with nothing to kill or click ("Disable the Umbrafen Lake
 -- Pump Controls |q 9720/1" next to "use Ironvine Seeds##24355") is done with the
 -- step's use item: at the objective's waypoint (ITEM_AT) the item is used.
@@ -354,7 +354,7 @@ function TK.step_use(player, goal, label)
             end
         end
     end
-    -- 1.29.3: no use goal in the step: a bag quest item Zygor's guides use for
+    -- 1.29.3: no use goal in the step: a bag quest item the guide's guides use for
     -- this objective's quest (questitems.lua), used at its waypoint
     local q = tonumber(goal.quest_id)
     local ok_qi, qi = pcall(require, "questitems")

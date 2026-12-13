@@ -510,7 +510,7 @@ local function end_death()
     save_died(nil)                                  -- 2.305.0: alive again
     resume_path()
     -- 1.27.0 (user: "after the player dies and resurrects, eat / drink until health
-    -- and mana are 100 % before resuming Zygor questing"): resting.lua holds the
+    -- and mana are 100 % before resuming guide questing"): resting.lua holds the
     -- cascade (quest included) until both are full; a fight comes first
     local ok_r, rest = pcall(require, "resting")
     if ok_r and type(rest) == "table" and type(rest.request_full) == "function" then

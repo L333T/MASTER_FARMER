@@ -8,16 +8,16 @@
 -- 1.29.3 (user: "Find all quest items in bag to use in completing quests").
 -- Every bag item with a use spell (core.quests.get_item_spell spell_id > 0)
 -- that is a quest item: item class 12 / item type "Quest"
--- (core.quests.get_item_info), or one of Zygor's guide use items
--- (data/zygor_use_items.lua, tools/import_zygor_use_items.py). Each carries
--- the quests Zygor's guides use it for, so a step names its item by quest id.
+-- (core.quests.get_item_info), or one of the guide's guide use items
+-- (data/an older data import, tools/an older data import). Each carries
+-- the quests the guide's guides use it for, so a step names its item by quest id.
 --   QI.rows()            the bundled use lines { item, n, quests = { [q] = true } }
 --   QI.quests_of(id)     the quests the guides use item `id` for (a set)
 --   QI.list()            the usable quest items in the bags (QI.TTL s cache)
 --   QI.for_quests(set)   those whose guide quests meet `set`, the rest after
--- 1.29.4 (user: "Extract itemID's that goes with any quest ID's in Zygor, along
--- with any other useful data ... RXPGuides"): data/quest_items.lua
--- (tools/import_quest_items.py - Zygor's TBC guides + RestedXP's guides and
+-- 1.29.4 (user: "Extract itemID's that goes with any quest ID's in guide, along
+-- with any other useful data ... the old guide"): data/quest_items.lua
+-- (tools/import_quest_items.py - the guide's TBC guides + the guide's guides and
 -- quest DB) adds, per item: U the quests it is used for, S the quests it
 -- starts, C the quests that ask for it, and the mobs / objects to use it on.
 --   QI.starts(id) / QI.starter_for(quest)   item-started quests
@@ -49,8 +49,8 @@ local function trail(fmt, ...)
     if ok and type(el) == "table" and type(el.trail) == "function" then pcall(el.trail, "act", fmt, ...) end
 end
 
--- 1.32.2 (user: "zygor_forever freezing on quest pickup, remove all added questing
--- data tables from all projects"): data/zygor_use_items, data/quest_items and the
+-- 1.32.2 (user: "the older quest product freezing on quest pickup, remove all added questing
+-- data tables from all projects"): data/an older data import, data/quest_items and the
 -- Master Farmer database are gone - their megabytes of string were decoded by the
 -- build's string obfuscation on first load (the freeze). Keep only small verified
 -- associations below; the bag
@@ -59,14 +59,14 @@ end
 -- use Ironvine Seeds##24355; Disable the Serpent Lake Controls |q 9720/3.
 -- Small explicit associations only; no restored bulk guide database.
 local VERIFIED_USE = {
-    -- Forever: Call of Water, Wetlands 64.84,74.96 (Zygor's live guide).
+    -- Forever: Call of Water, Wetlands 64.84,74.96 (the guide's live guide).
     {item=265732, n=1, quests={[94497]=true}, zone="Brackish Waterfall Lake"},
     {item=24355, n=1, quests={[9720]=true}},
     -- Zangarmarsh step 136: use Ahuurn's Elixir, then havebuff 32038 |q 9803.
     -- A transformation, not an item to use on the later Kuruti response goal.
     {item=24428, n=1, quests={[9803]=true}, buff_only=true},
     -- 1.2.188 Deeprun Rat Roundup: "use Rat Catcher's Flute##17117 |tip On Deeprun
-    -- Rats." reaches the API with no item and no target. QuestieDB 6661: source item
+    -- Rats." reaches the API with no item and no target. quest database 6661: source item
     -- 17117, objective creature 13016 (13017 is the rat already caught).
     {item=17117, n=1, quests={[6661]=true}, npcs={13016}, range=5},
 }
@@ -163,7 +163,7 @@ function QI.list()
     return out
 end
 
---- The bag's quest items for the quest set `quests`: those Zygor's guides use
+--- The bag's quest items for the quest set `quests`: those the guide's guides use
 --- for one of them first, then (with `all`) every other quest item.
 function QI.for_quests(quests, all)
     local hit, rest = {}, {}

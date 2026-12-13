@@ -186,11 +186,11 @@ function N.nav_to(dest, direct, mode)
     -- 1.22.0 / 1.66.0 LIFTS (movement/elevator): a walk that crosses Telredor's cap
     -- or Shattrath's Aldor Rise is the matching lift run; the run's own legs are mode "elevator"
     if mode ~= "elevator" then
-        -- an imported Zygor NPC (repairer / innkeeper / flight master: merchants.lua
-        -- from_zygor) has no height - the player's own stands in; under the cap it is
+        -- an imported guide NPC (repairer / innkeeper / flight master: merchants.lua
+        -- from_db) has no height - the player's own stands in; under the cap it is
         -- the town's. Guide points are corrected in quest/guide.lua to_world; real
         -- unit positions, corpses and combat walks keep their height.
-        local okz, fz = pcall(function() return dest.from_zygor end)
+        local okz, fz = pcall(function() return dest.from_db end)
         if okz and fz == true then
             local cz = EL.cap_z(x, y, z)
             if cz then z = cz end
@@ -441,8 +441,8 @@ function N.nav_to(dest, direct, mode)
     return issue_walk(c, x, y, z, mode)
 end
 
---- 1.20.0: the 1.4.0 / 1.5.0 "one walk per Zygor waypoint key, rechecked every
---- 5 s" gate is gone - the guide is one continuous Axiom walk (RestedXP's
+--- 1.20.0: the 1.4.0 / 1.5.0 "one walk per guide waypoint key, rechecked every
+--- 5 s" gate is gone - the guide is one continuous Axiom walk (the guide's
 --- chain in quest/engine). Kept for the movement surface: a guide nav_to (same
 --- destination while moving = no-op, a new one = one retarget, no stop); the
 --- key is ignored. Its refusals stay: a black goal cell (1.9.0), a give-up /

@@ -86,7 +86,7 @@ local rejected_logs = {} -- one diagnostic per item/reason, not every scan
 -- the table lives in the shared namespace the reload keeps, so an item that would not equip is not tried again until the game restarts.
 local failed_ids = {}         -- item id -> true: skipped until the game restarts
 do
-    local ns = rawget(_G, "MasterFarmer_Zygor")
+    local ns = rawget(_G, "MasterFarmer_Quest")
     if type(ns) == "table" then
         ns.equip_failed = type(ns.equip_failed) == "table" and ns.equip_failed or {}
         failed_ids = ns.equip_failed
@@ -402,9 +402,9 @@ local function hands_conflict(player, loc)
 end
 
 -- 0.1.79 / Party 0.2.59 (user 2026-12-11: "DO NOT implement any TBC code"): the 1.8.0 TBC item score (equip_tbc.lua,
--- Zygor's stat weights) is gone - the item-level rule below decides on Forever, as it always did.
+-- the guide's stat weights) is gone - the item-level rule below decides on Forever, as it always did.
 -- 1.8.0 (Item-Upgrades.lua 105-106, 340-341: a guide "equipped" item scores
--- 999999): the item a Zygor equip step put on is never swapped out
+-- 999999): the item a guide equip step put on is never swapped out
 local function quest_worn(player, slot)
     local qid = state.quest_equip_id
     if not qid then return false end

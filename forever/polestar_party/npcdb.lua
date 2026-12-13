@@ -7,7 +7,7 @@
 -- ============================================================================
 -- 0.1.79 / Party 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources"): the
 -- rows come from the installed Polestar Codex (psdata.lua - roles, faction, spawns with heights, the vendors of an item);
--- the generated Zygor / QuestieDB table (data/zygor_npcs) is gone. Categories:
+-- the generated guide / quest database table (data/an older data import) is gone. Categories:
 --   vendor, repair, food (sells food, innkeeper), ammo (sells arrows / bullets), flight, innkeeper, pet_trainer,
 --   class_<class>, prof_<profession> (spaces as "_", lower case), reagent / poison (the Codex vendors of the class
 --   reagents / poison ingredients, a "Reagent" / "Poison" title, and Polestar's reagentVendors - 0.1.93 world.lua),

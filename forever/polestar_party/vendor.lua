@@ -81,12 +81,12 @@ local ht = nil                -- hearth trip: { stage, t, tried = {}, cur, tries
 local ht_skip_until = 0       -- stone not ready: do not try to hearth again before this
 local ARRIVE = 5.0
 local FIND_RANGE = 12.0
--- 1.9.2: a Zygor vendor spot (no name / id) - a vendor this close to the player there
+-- 1.9.2: a guide vendor spot (no name / id) - a vendor this close to the player there
 local SPOT_RANGE = 40
 --- 1.9.2: a vendor that was missing / did not open is skipped for a while
---- (merchants.mark_bad). 1.2.193: every picked vendor, not only a Zygor step's.
+--- (merchants.mark_bad). 1.2.193: every picked vendor, not only a guide step's.
 local function mark_bad(info)
-    if type(info) ~= "table" or not (info.from_guide or info.from_zygor or info.from_book) then return end
+    if type(info) ~= "table" or not (info.from_guide or info.from_db or info.from_book) then return end
     local okm, mer = pcall(require, "merchants")
     if okm and type(mer) == "table" and type(mer.mark_bad) == "function" then pcall(mer.mark_bad, info) end
 end
@@ -457,9 +457,9 @@ local function merchant_open()
     return safe(function() return core.inventory.can_merchant_repair() end) == true
 end
 
--- RestedXP InventoryManager (2.208.0): grey items that are not junk.
+-- the old guide InventoryManager (2.208.0): grey items that are not junk.
 local JUNK_EXCEPTIONS = { [6196] = true,
-    -- 1.8.0 (Zygor Inventory.lua 120-133): profession tools are never sold -
+    -- 1.8.0 (guide Inventory.lua 120-133): profession tools are never sold -
     -- mining picks, blacksmith hammer, fishing poles, skinning knives
     [2901] = true, [1819] = true, [5956] = true, [6256] = true, [6365] = true, [6366] = true, [6367] = true,
     [7005] = true, [2709] = true, [9901] = true,
@@ -625,7 +625,7 @@ local function should_sell_item(player, item_id, greys_only)
     if greys_only then
         return info.quality == 0, "not grey"
     end
-    -- 1.8.0 TBC (Zygor Inventory.lua 666: whites are never auto-sold): a white
+    -- 1.8.0 TBC (guide Inventory.lua 666: whites are never auto-sold): a white
     -- weapon or armour piece this character can wear is kept on TBC
     if info.quality == 1 and (info.class_id == 2 or info.class_id == 4) then
         local okg, gv = pcall(require, "gamever")
@@ -644,8 +644,8 @@ end
 -- ----------------------------------------------------------------------------
 -- FULL BAGS, NO VENDOR: DELETE THE CHEAPEST JUNK (2.208.0)
 -- ----------------------------------------------------------------------------
--- From RestedXP's InventoryManager (FindJunk / DeleteItems): with the bags
--- full, the cheapest grey item is deleted so loot still fits - RestedXP rates
+-- From the guide's InventoryManager (FindJunk / DeleteItems): with the bags
+-- full, the cheapest grey item is deleted so loot still fits - the old guide rates
 -- a stack (max stack + count) * sell price / 2, so a nearly full stack of a
 -- cheap item goes before a single valuable one. core.input.destroy_container_item
 -- clears the cursor, picks the slot up and deletes it as one guarded call.
@@ -767,7 +767,7 @@ function vendor.space_tick(player)
     return vendor.destroy_cheapest_junk(player, "bags low (" .. vendor.SPACE_FREE .. " free slots or fewer)", vendor.SPACE_FREE)
 end
 
--- SOUL SHARD CAP (2.208.0, RestedXP maxSoulShards): a warlock keeps at most
+-- SOUL SHARD CAP (2.208.0, the old guide maxSoulShards): a warlock keeps at most
 -- "Max Soul Shards" (Vendor tab, 0 = no cap); extra shards are deleted, the
 -- smallest stack first. Never in combat.
 local SHARD_GAP = 3.0
@@ -1154,7 +1154,7 @@ function vendor.junk_copper(player)
 end
 
 -- VENDOR FIRST, THEN THE QUEST (2.160.0). A quest that hands over an item
--- cannot be accepted with full bags; RestedXP keeps the bot at the giver and
+-- cannot be accepted with full bags; the old guide keeps the bot at the giver and
 -- the free-slot count can be wrong (special bags). quest/npc.lua reports an
 -- accept that was clicked but never landed, or an "inventory is full" error,
 -- and asks for a trip here; it runs before the quest step gets the tick back.
@@ -1701,7 +1701,7 @@ end
 -- A merchant window that is simply open (2.166.0) is worked only when a trip
 -- would be wanted anyway - free slots at or below the slider, gear due for
 -- repair, or food / water asked for - or when the quest step is the one that
--- opened it (a RestedXP ".vendor" talk goal). Otherwise it is left alone.
+-- opened it (an old guide ".vendor" talk goal). Otherwise it is left alone.
 local function window_trip_wanted(player)
     if gui.is_on("sell") and bag_free() <= gui.slider("bag_free", 1) then return true end
     if gui.is_on("repair") then
@@ -1874,7 +1874,7 @@ function vendor.tick(player)
             return false
         end
         -- PAUSE THE QUEST STEP HERE (2.169.0): the trip walks back to this
-        -- spot before RestedXP gets the tick again.
+        -- spot before the old guide gets the tick again.
         if gui.is_on("use_quest") then
             local here = safe(function() return player:get_position() end)
             if here then
@@ -1954,11 +1954,11 @@ function vendor.tick(player)
         -- bot has seen on this continent (merchants.lua; a repairer first when
         -- the gear needs it), before the Hearthstone / zone merchant.
         -- 1.7.19: and QUESTING too when the gear needs repair - the nearest
-        -- repairer seen, or one of Zygor's (merchants.lua, the local import),
+        -- repairer seen, or one of the guide's (merchants.lua, the local import),
         -- is walked to instead of the Hearthstone
         local ratio_b, broken_b = worst_durability()
         local want_rep = gui.is_on("repair") and repair_due(ratio_b, broken_b, gui.slider("repair_pct", REPAIR_FLOOR))
-        -- 1.9.2: and FULL BAGS while questing - the nearest vendor of a Zygor
+        -- 1.9.2: and FULL BAGS while questing - the nearest vendor of a guide
         -- step passed earlier (merchants.lua's vendor spots) or one seen
         if not state.vendor.active and not path_merchant()
             and (running_grind() or want_rep or state.vendor.reason == "bags") then
@@ -2233,7 +2233,7 @@ function vendor.tick(player)
         unit = targeting.find_named(player, info.name, info.name_cn, FIND_RANGE)
     end
     if not unit and info.spot then
-        -- 1.9.2: a Zygor vendor SPOT (no name, no id): the vendor-flagged NPC
+        -- 1.9.2: a guide vendor SPOT (no name, no id): the vendor-flagged NPC
         -- nearest the player at the guide's point
         local v, vd = vendor_in_sight(player, false)
         if v and (vd or 99) <= SPOT_RANGE then unit = v end

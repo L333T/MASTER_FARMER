@@ -2,7 +2,7 @@
 -- Master Farmer - Polestar Questing
 -- movement/elevator.lua - Telredor (Zangarmarsh) and Aldor Rise (Shattrath)
 -- ============================================================================
--- 1.22.0 (user, reviewed draft drafts/zygor_telredor_elevator.lua).
+-- 1.22.0 (user, reviewed draft drafts/an older data import).
 -- 1.66.0 Shattrath Terrace of Light / Aldor Rise elevator (game object 184738),
 -- same board / wait / ride / exit machine as Telredor, from the Path Tool
 -- routes Shat_ele_up.json / Shat_ele_down.json.
@@ -15,7 +15,7 @@
 -- below - this product does not read the Path Tool's files).
 --
 -- Shattrath's Terrace of Light sits at z ~4; Aldor Rise at z ~131. The Aldor
--- Rise elevator (184738) is the only on-foot way between them. Zygor "Ride the
+-- Rise elevator (184738) is the only on-foot way between them. guide "Ride the
 -- elevator up |goto Shattrath City/0 41.68,38.61" (Terokkar Forest 63-64 step 8
 -- and the same goto in later Aldor legs) is the shaft; the Path Tool's
 -- Shat_ele_up wait/platform are the bottom landing, Shat_ele_down the top.
@@ -187,11 +187,11 @@ end
 -- ---------------------------------------------------------- Aldor Rise --
 -- Terrace of Light z ~4, Aldor Rise z ~131. Box covers the recorded landings
 -- and the rise north of the shaft, including Ishanah's shrine
--- (Zygor Shattrath City 23,29 / map 1955 0.2396,0.2972 -> -1733, 5822, 176).
+-- (guide Shattrath City 23,29 / map 1955 0.2396,0.2972 -> -1733, 5822, 176).
 -- The 1.66.0 box ended at y=5820, 2 yd short of that shrine, so Terokkar
 -- Forest 63-64 step 9 (turn in Ishanah, quest 10554) walked 800 yd without
 -- the lift. Lower City (taxi -1837, 5301 / spawn -1903, 5519) stays out.
--- GOTO_R is Zygor's 41.68,38.61 shaft (Terokkar Forest 63-64 step 8).
+-- GOTO_R is the guide's 41.68,38.61 shaft (Terokkar Forest 63-64 step 8).
 local ALDOR_RISE = { x1 = -1980, x2 = -1650, y1 = 5565, y2 = 5950 }
 local ALDOR = {
     name = "Aldor Rise",
@@ -274,7 +274,7 @@ function EL.side(x, y, z)
 end
 
 --- A destination given at ground height on a lift's upper level is that level:
---- the z to look for it at, else nil. Telredor town / Zygor's "Ride the elevator
+--- the z to look for it at, else nil. Telredor town / the guide's "Ride the elevator
 --- up to Telredor" point, and Shattrath's 41.68,38.61 shaft / Aldor Rise.
 function EL.cap_z(x, y, z)
     if not x or not on_map() then return nil end
@@ -437,12 +437,12 @@ local function at(p, yd, ztol)
     return R.dist2(x, y, p.x, p.y) <= (yd or AT_YD) and math.abs(z - p.z) <= (ztol or Z_TOL)
 end
 
--- Live Zygor step is Aldor Rise work (turn-in / accept / talk at Ishanah and
+-- Live guide step is Aldor Rise work (turn-in / accept / talk at Ishanah and
 -- the other Aldor NPCs). Used when the converted waypoint is on the rise XY
 -- but still at terrace height (map_to_world casts from the player's floor).
 local ALDOR_QUEST = { [10551] = true, [10554] = true, [10021] = true, [10325] = true }
 local ALDOR_NPC = { [18538] = true }   -- Ishanah (step 9 npc 18538)
-local function zygor_aldor_work()
+local function guide_aldor_work()
     local g = package.loaded["quest/guide"]
     if type(g) ~= "table" or type(g.step) ~= "function" then return false end
     local ok, step = pcall(g.step)
@@ -466,9 +466,9 @@ end
 
 local function aldor_dest_top(dx, dy, dz)
     if ALDOR.is_top(dx, dy, dz) then return true end
-    -- Aldor turn-in / talk: Zygor's NPC coords are the rise even when z is
+    -- Aldor turn-in / talk: the guide's NPC coords are the rise even when z is
     -- still the terrace probe.
-    return zygor_aldor_work() and aldor_in_rise(dx, dy)
+    return guide_aldor_work() and aldor_in_rise(dx, dy)
 end
 
 local function pick_need(hx, hy, hz, dx, dy, dz)
@@ -487,11 +487,11 @@ local function pick_need(hx, hy, hz, dx, dy, dz)
     return nil
 end
 
--- Zygor "Ride the elevator up/down" on the live step (Terokkar Forest 63-64
+-- guide "Ride the elevator up/down" on the live step (Terokkar Forest 63-64
 -- step 8 and the later Aldor copies). Telredor / Stormspire / Thunder Bluff
 -- lines are other lifts. Dest near 41.68,38.61 still fires through cap_z even
 -- when this snapshot is empty.
-local function zygor_aldor_ride()
+local function guide_aldor_ride()
     local g = package.loaded["quest/guide"]
     if type(g) ~= "table" or type(g.step) ~= "function" then return nil end
     local ok, step = pcall(g.step)
@@ -515,7 +515,7 @@ local function zygor_aldor_ride()
 end
 
 local function ride_hint(hx, hy, hz, dx, dy, dz)
-    local text_dir = zygor_aldor_ride()
+    local text_dir = guide_aldor_ride()
     if not text_dir then return nil end
     local near_goto = R.dist2(dx, dy, ALDOR.SHAFT.x, ALDOR.SHAFT.y) <= ALDOR.GOTO_R
         or aldor_in_rise(dx, dy)
@@ -531,7 +531,7 @@ end
 local BOARDED = { board = true, ride = true, exit = true }
 
 --- Should the walk from (hx, hy, hz) to `dest` take a lift? "up" | "down" | nil.
---- 1.22.1: a run not boarded yet follows the destination - a Zygor step that
+--- 1.22.1: a run not boarded yet follows the destination - a guide step that
 --- completes while the bot walks to / waits at the lift and points back to the
 --- player's own level ends the run (no ride for nothing); a boarded run (on the
 --- platform, riding, walking the exit path) always finishes.

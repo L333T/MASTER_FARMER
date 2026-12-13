@@ -215,7 +215,7 @@ menu:slider_int("mfz_mp_pot", 5, 50, 20, {
 })
 
 -- 3.0.3: enemies are searched for within this many yards of the player
--- (grinding, and Zygor "grind to N xp" steps)
+-- (grinding, and guide "grind to N xp" steps)
 menu:slider_int("mfz_pull_radius", 10, 50, 50, {
     label = "Pull Radius (yd)",
     tab = "general",           -- 1.2.195: "grind" was never drawn
@@ -241,7 +241,7 @@ menu:checkbox("mfz_grind_questing", true, {
 -- the player's level (targeting.scan_enemies -> movement danger map).
 
 -- Every questing setting lives on the Questing tab, under Enable Questing.
--- There is no quest list to pick from: Zygor decides what comes next.
+-- There is no quest list to pick from: guide decides what comes next.
 menu:checkbox("mfz_skip_trivial", true, {
     label = "Skip Grey Quests",
     tab = "questing",
@@ -393,7 +393,7 @@ menu:checkbox("mfz_herbing", false, {
     tab = "general",
     tooltip = "Harvest nearby herbs when it is safe to leave the quest route.",
 })
--- 1.2.179: how far from the Zygor waypoint quest items and quest targets are looked for
+-- 1.2.179: how far from the guide waypoint quest items and quest targets are looked for
 menu:slider_int("mfz_quest_item_range", 10, 300, 150, {
     label = "Quest Item Range (yards)",
     tab = "general",
@@ -478,7 +478,7 @@ menu:checkbox("mfz_strafe_combat", false, {
 -- was the mage's value on a hunter. class_id hides every other class's row.
 local class_slider_ids = {}
 
--- 1.2.177: talent points on Zygor's recommended build (talents.lua). Off by default: a
+-- 1.2.177: talent points on the guide's recommended build (talents.lua). Off by default: a
 -- point cannot be taken back without a paid respec.
 menu:checkbox("mfz_auto_talents", false, {
     label = "Auto Talents",
@@ -772,7 +772,7 @@ local rotation_held = false
 
 local function is_on(key)
     if rotation_held and (key == "rotation_only" or key == "mfz_rotation_only") then return false end
-    -- ZYGOR QUESTING (1.0.0): questing is the only mode of this product
+    -- GUIDE QUESTING (1.0.0): questing is the only mode of this product
     if key == "use_quest" then return true end
     local id = aliases[key] or key
 
@@ -864,7 +864,7 @@ end
 gui.modes = modes
 
 function gui.mode()
-    return modes.QUEST           -- questing only (Zygor)
+    return modes.QUEST           -- questing only (guide)
 end
 
 --- 3.0.0: carry out the menu clicks queued during the render pass (main.lua
@@ -926,7 +926,7 @@ function gui.sync_player(player)
     end
 end
 
---- Questing has no profile of its own: the Zygor guide is the profile, so
+--- Questing has no profile of its own: the guide is the profile, so
 --- questing is ready whenever the addon is loaded.
 function gui.has_quest_profile()
     local ok, guide = pcall(require, "quest/guide")
@@ -1210,11 +1210,11 @@ function gui.clear_quest_skips()
     state.set_note("Quest", "Cleared skipped quests and goals")
 end
 
---- 1.46.0: the Questing tab's Skip Goal button. Zygor has no skip-step call
+--- 1.46.0: the Questing tab's Skip Goal button. guide has no skip-step call
 --- (quest/guide.lua: skip_current answers false by design), so this is the
 --- same hold the engine uses when it gives up on a goal itself -
 --- guide.mark_goal_done - which takes the goal out of play locally and lets
---- Zygor move its own step on. The guide is never told the goal is complete.
+--- guide move its own step on. The guide is never told the goal is complete.
 function gui.skip_quest_goal()
     local ok, quest = pcall(require, "quest")
     if not ok or type(quest) ~= "table" or type(quest.skip_current_goal) ~= "function" then
@@ -1495,7 +1495,7 @@ menu:set_actions({
 -- ============================================================================
 -- QUESTING TAB
 -- ============================================================================
--- The Zygor detection panel is a diagnostic: shown only while the guide has
+-- The guide detection panel is a diagnostic: shown only while the guide has
 -- no active step (1.2.198).
 
 -- 1.75.0 (user: "the Vendor button isn't shown"). ui.lua draws a tab's controls first and its custom
@@ -1627,7 +1627,7 @@ menu:on_tab("questing", function(win, x, y, w, h)
     end
     local ok_g, guide = pcall(require, "quest/guide")
 
-    -- What the bot actually reads from core.addons.rested_xp, raw. Shown on
+    -- What the bot actually reads from the old guide namespace, raw. Shown on
     -- request, and always when the addon is not being read, because that is
     -- exactly when the answer is needed.
     if not info.ready and ok_g and type(guide.diagnose) == "function" then

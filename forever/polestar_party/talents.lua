@@ -6,9 +6,9 @@
 -- Version: see version.lua
 -- Folder: Polestar_Questing
 -- ============================================================================
--- User: "Use the following API for setting talents, use zygor recommended talents."
+-- User: "Use the following API for setting talents, use guide recommended talents."
 -- Builds: the installed Polestar addon's (Polestar/Talents/Builds.lua through psdata.lua; 0.1.79 / Party 0.2.59, user
--- 2026-12-11 "use Polestar Addon's and LibForeverData addon for all data sources" - data/zygor_talents.lua is gone).
+-- 2026-12-11 "use Polestar Addon's and LibForeverData addon for all data sources" - data/an older data import is gone).
 -- Each point is a node with its entry id, so a talent not owned yet is bought by its node (no staging needed);
 -- the staging read below stays for a node the data does not name.
 -- WoW Forever uses trait trees (core.game_ui, live stub):
@@ -84,7 +84,7 @@ end
 
 --- The build to follow. The builds share their early talents, so the ORDER counts: first
 --- how many owned ranks lie within the build's first N points (N = points owned), then how
---- many the build holds at all; Zygor's suggested one on a tie (and with nothing spent).
+--- many the build holds at all; the guide's suggested one on a tie (and with nothing spent).
 function M.pick(data, have)
     if type(data) ~= "table" or type(data.builds) ~= "table" then return nil end
     local total = 0
@@ -107,7 +107,7 @@ function M.pick(data, have)
 end
 
 --- The next talent name of `build`: the first point whose name is owned fewer times than
---- the build has asked for by then (Zygor's own rule). nil when the build is filled.
+--- the build has asked for by then (the guide's own rule). nil when the build is filled.
 function M.next_name(data, build, have)
     local count = {}
     for _, n in ipairs(names_of(data, build)) do

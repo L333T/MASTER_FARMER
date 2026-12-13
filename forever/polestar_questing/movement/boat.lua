@@ -2,7 +2,7 @@
 -- Master Farmer - Polestar Questing
 -- movement/boat.lua - Stormwind Harbor <-> Auberdine (Darkshore) boat
 -- ============================================================================
--- 1.2.32. A Zygor step whose point is on the other continent, with the player
+-- 1.2.32. A guide step whose point is on the other continent, with the player
 -- on Eastern Kingdoms (Stormwind side) or Kalimdor (Darkshore side), takes the
 -- boat: walk to the dock, WAIT for the ship (a game object, guid
 -- "Transport-..."), board it when it stands at the dock, RIDE (nothing else

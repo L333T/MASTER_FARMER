@@ -37,7 +37,7 @@
 --                                      on that side
 -- 2026-10-26 (user: "Add traceline and raycast logic using logic from this example
 -- or similar" - the Orca A* port): hit_z, ground_z, the jump checks and the side
--- snag are from it; its A* is Zygor's movement/astar.lua already.
+-- snag are from it; its A* is the guide's movement/astar.lua already.
 --
 -- SAFEGUARDS (the A* fallback's, movement/astar.lua): T.ON kill switch; at most
 -- T.BUDGET rays a frame; a self-check ray down through the ground under the

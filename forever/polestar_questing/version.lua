@@ -6,7 +6,7 @@
 -- 0.1.61 (2026-12-09, API audit refactor R1-R9): AXIOM mount handshake on travel move_to walks ({ mount = true }, cast at
 -- get_mount_here; follow_path walks keep the foot rule); ranged chases out of sight walk to a sight spot (move_to_sight) and
 -- has_line_of_sight is asked at eye height; General tab 'Jump Low Fences' (jump_fences, off by default); missing
--- AXIOM features named once; facing only through movement_handler; quest/zygor_tbc.lua renamed quest/goal_actions.lua;
+-- AXIOM features named once; facing only through movement_handler; quest/an older data import renamed quest/goal_actions.lua;
 -- one clock (izi.now) per file; aura rows through buff_manager. tests/test_polestar_questing_refactor_0161.lua.
 -- 0.1.60 (2026-12-09, API audit against the uxDQ5Ysexa stub, docs/POLESTAR_QUESTING_API_AUDIT_2026-12-09.md): every
 -- client:follow_path walk (precomputed guide plan, route walk, detour) now passes the product's avoid_ring with avoid_mobs
@@ -64,7 +64,7 @@
 -- the same rules; utility / unclassified skipped and logged as gaps. Least time left first; rechecked before
 -- cast_safe(unit, "Counterspell") (target unchanged); a queued cast instance is not asked for again; fast_queue_busy =
 -- next update. Kept from 0.1.30: the mage's own cast is stopped once for an enemy cast. tests/test_polestar_questing_counterspell.lua
--- (the 0.1.30 test kept for zygor_forever as tests/test_zygor_forever_counterspell_irq.lua).
+-- (the 0.1.30 test kept for the older quest product as tests/test_the older quest product_counterspell_irq.lua).
 -- 0.1.49 (2026-12-08, user: Frost Mage Ice Lance rules): new ice_lance.lua, asked by data/class_spells.lua's Ice Lance
 -- (proc) and Frost Nova (control) entries; smart.lua's helpers still cast (highest learned rank, castability, queue).
 -- Ice Lance only for a mage who knows it (Forever's rank 1 is a Frost talent) with it ticked, a living hostile target
@@ -85,7 +85,7 @@
 -- priority.lua's spell_sequence.txt. tests/test_polestar_questing_debug_logging.lua.
 -- 0.1.47 (2026-12-08, user: avoid flagged enemy players, wider aggro ring for elite guards, enemy-faction towns, neutral
 -- towns at Hostile or worse): new avoidance.lua + data/polestar_towns.lua (tools/import_polestar_towns.py: 106 one-side towns
--- from QuestieDB sides + LibForeverData spawns, Booty Bay / Gadgetzan / Ratchet / Everlook from their Bruisers, 64 elite
+-- from quest database sides + LibForeverData spawns, Booty Bay / Gadgetzan / Ratchet / Everlook from their Bruisers, 64 elite
 -- guard ids). AXIOM avoid_zones on the guide / move / gather / route / npc / indoor walks: flagged living enemy players
 -- within 100 yd (40 yd, cost 300), the other side's towns on this continent and Steamwheedle towns at standing <= 2
 -- (keep_away, cost 200, nearest 6 within 2500 yd). avoid_ring: elite guards built-in + 10 yd (max 58). The side comes from
@@ -177,7 +177,7 @@
 -- the safe() helpers of main, engine, npc, guide, travel, ps_travel, polestar and smart report the first error per site
 -- through errsite.lua instead of swallowing it (API-03, decision path only); a failing game-event handler is reported
 -- once per event name (API-04); spellcheck's clock falls back to core.time(), no os.clock (API-05); the two missing
--- modules left the reload list (API-06); dropdown text is cut on whole UTF-8 characters, shared ui.lua synced to Zygor
+-- modules left the reload list (API-06); dropdown text is cut on whole UTF-8 characters, shared ui.lua synced to guide
 -- Forever, Polestar Party and Auto Dungeon (API-09); the local AXIOM acceptance log is emptied per session and capped at
 -- 256 KB (API-10); a refused AXIOM listener registration is retried every 5 s (NAV-02); a goto goal arrives within
 -- Polestar's waypoint radius, 15 yd at most (NAV-07); the kite / flee requests AXIOM never answers are off
@@ -229,20 +229,20 @@
 -- items cannot be read) was held without a reason, so once the step's other goals were done it was run again every tick -
 -- 5 minutes standing still, the skip logged ~1000 times a minute, until the step watchdog. The hold now says "blocked: buy
 -- <item> - <why>": the bot waits with that note (buy it yourself, or skip it in the Polestar window) and skips the step after
--- 2 minutes. Same fix in Zygor Forever and Polestar Party (source).
+-- 2 minutes. Same fix in the older quest product and Polestar Party (source).
 -- 0.1.25 (log 2026-12-06 20:43-21:34, 0.1.22, mage fighting at 4 yd): during a repair trip the quest step is held, and a fight
 -- on the way got no answer - vendor.tick steps aside in combat and main.lua then returned on the held trip, so the mage stood
 -- 30 s next to a Torn Fin Oracle casting nothing. A held trip now fights back first (quest.defend, the quest walk's fight_back).
 -- A swing refused for facing no longer asks a new look-at every 0.25 s at the angle already held while a cast runs (four look-at
--- requests a second through each Frostbolt). Same fixes in Zygor Forever and Polestar Party (source).
+-- requests a second through each Frostbolt). Same fixes in the older quest product and Polestar Party (source).
 -- 0.1.24 (log 2026-12-06 21:32-21:33, 0.1.22, Wetlands, the vendor trip to Robert Aebischer): a mob whose threat range lay on a
 -- VENDOR walk was engaged and never attacked - the engage stopped the walk, the next tick the vendor trip walked on and the path
 -- check engaged it again (45 s, one buff a round). That target is now fought until it dies (quest.path_pull, as the quest walk's
 -- fight_back does; 30 s out of combat at most). A ticked "other" spell that deals no damage (Fire Ward, Frost Ward) no longer takes
--- the pull's cast while the mob is idle: it waits for the fight. Same fixes in Zygor Forever and Polestar Party (source).
+-- the pull's cast while the mob is idle: it waits for the fight. Same fixes in the older quest product and Polestar Party (source).
 -- 0.1.23 (user 2026-12-06, flight paths and mage teleports; quest/ps_travel.lua): Polestar's own route legs on its arrow are
 -- followed - "Walk / Ride to the flight master" walks to the flight master it chose, "Fly to X" and "Learn the flight path at X,
--- then fly to Y" talk to it, open the map and take X / Y (the engine's route-flight code; it only ever read Zygor's legs). Every
+-- then fly to Y" talk to it, open the map and take X / Y (the engine's route-flight code; it only ever read the guide's legs). Every
 -- open flight map is read: the flight paths this character has are saved (mfpq/known_flight_paths.txt), and a far goal is flown
 -- toward only over a landing it has. "Always Use Flight Paths" (on): a flight is tried for goals over 500 yd (was 1000) when it
 -- leaves at most 85% of the walk (was 60%). "Learn Nearby Flight Paths" (on): out of combat, a flight point of the player's faction
@@ -290,7 +290,7 @@
 -- the running quest engine, never from a read, and a refused toggle is retried 3 times 5 s apart; the Questing tab shows Polestar's own
 -- guide line, step title, note, goal text and progress counts (cut to the window width); Polestar's world position and continent ride
 -- with each waypoint; an AXIOM trip ends on combat or death; a gone sheep / pet target never raises; module errors reach the error log
--- (guarded) instead of a silent pcall; user text names Polestar, not Zygor; 8 more collect goals got sources from Polestar_QuestDB.
+-- (guarded) instead of a silent pcall; user text names Polestar, not guide; 8 more collect goals got sources from Polestar_QuestDB.
 -- 0.1.9 (logs 2026-12-04 17:46-18:08, three stalls): (1) every point of a goal in a loaded death zone left the bot standing 9 minutes where it
 -- started - it now walks to the zone's edge and holds the goal after 120 s; (2) a Polestar turn-in / accept with no NPC or click goal
 -- (Lifting the Curse: a strongbox on the sea floor) finds its giver through LibForeverData's quest record (NPC by id, object by name), and a
@@ -329,11 +329,11 @@
 -- as the goal's route instead of a ring round one point). Every Polestar verb is mapped (enter / explore walk to the place; abandon,
 -- destroy and deposit are handled; money, skill, rep, learn... wait for Polestar), so none pauses as "not handled yet" (step 65 'enter').
 -- goal_num is the engine's goal position (Polestar's own index can differ). 'complete' walks to its place and waits for the quest.
--- 0.1.0: first release. WoW Forever only. A fork of Zygor Forever 1.2.203 whose guide source is Polestar Guides, read through
+-- 0.1.0: first release. WoW Forever only. A fork of the older quest product 1.2.203 whose guide source is Polestar Guides, read through
 -- core.addons.polestar (core 2.196+) by quest/polestar.lua. Polestar goals are translated to the engine's goal shape, the live
 -- step (never the step the window shows) drives the route, optional / na / skipped goals never hold a step, task goals are ticked
 -- once the rest of the step is done, and skip_current_step is the last rung. Movement, combat, loot, death, vendor and trainer
--- come from Zygor Forever and drive the shared Axiom Navigation client through movement/axiom.lua only.
+-- come from the older quest product and drive the shared Axiom Navigation client through movement/axiom.lua only.
 -- 0.1.63 (2026-12-09, debug logs 18:31 on two mages; user: "not fighting back after kiting or fleeing", "not looting all killed
 -- targets", "Blizzard not casting", "cast at max range"): flee judges "dealing no damage" over the whole fight and the player's
 -- target (a healer that dropped its target left an idle second mob as "every attacker"), gives up after 2 pins (rooted), and its
@@ -413,16 +413,16 @@
 -- 0.1.78 (2026-12-11 object scan): the Sylvanas object-manager page marks get_visible_objects "Not currently implemented".
 -- targeting.visible_objects falls back to get_all_objects when the visible list is missing, throws or is empty, and
 -- avoidance.lua reads that shared scan. Untested in game.
--- 0.1.79 (2026-12-11, user: "DO NOT implement any TBC code. Remove RestedXP API and related data, use Polestar Addon's and
+-- 0.1.79 (2026-12-11, user: "DO NOT implement any TBC code. Remove the old guide API and related data, use Polestar Addon's and
 -- LibForeverData addon for all data sources"): new psdata.lua reads the installed Polestar addon files with core.read_file
 -- (class spells, talent builds, flight points, Polestar_Codex NPCs and item vendors). npcdb.lua is built on the Codex
 -- (vendor / repair / food / water<level> / reagent / poison / ammo / flight / class / profession trainer rows, heights kept;
 -- data/reagent_vendors.lua still merged); trainer trips use the Codex class trainers; merchants.lua no longer reads the
--- local Zygor import files; spellbook asks Polestar's trainer spells; Auto Talents follow Polestar's builds (node / entry
+-- local guide import files; spellbook asks Polestar's trainer spells; Auto Talents follow Polestar's builds (node / entry
 -- from the data); data/taxi_nodes.lua is Polestar's flight list with LibForeverData flight master heights; quest names and
--- the quest diagnostic come from LibForeverData. Removed: QuestieDB (questiedb.lua + data/questiedb_*), the
--- RestedXP / Zygor data (data/forever_spells, trainer_locations, world_import, zygor_npcs, zygor_talents), the guide-file
--- rxp_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
+-- the quest diagnostic come from LibForeverData. Removed: quest database (quest database.lua + data/quest database*), the
+-- the old guide / guide data (data/forever_spells, trainer_locations, world_import, an older data import, an older data import), the guide-file
+-- guide_* stubs and their dead callers, and the TBC pieces (data/tbc_spells, equip_tbc.lua, the TBC taxi rows).
 -- data/polestar_towns.lua regenerated from Polestar_Codex + LibForeverData. Untested in game: the runtime file reads
 -- (core.read_file under _forever_/Interface/AddOns/) are proven only against the real files with a mock host.
 -- 0.1.89 (2026-12-12, user: "Check the log files for 12/12/2026 ... Ensure ALL issues are addressed"; Polestar Party 0.2.70 logs,
@@ -569,12 +569,16 @@
 -- clams are never sold. A bag trip (free slots <= Vendor at Free Slots) with Repair ticked walks to the closest REPAIR vendor - in
 -- sight or the nearest Polestar Codex repairer (vendor.lua nearest_repairer) - and waits only for a guide repair stop; the sale
 -- keeps the Do Not Sell list. tests/test_polestar_clams_vendor_0195.lua. Mock tests only; untested in game.
+-- 0.1.96 / Polestar Party 0.2.79 (user 2026-12-13): no other addon's name in this product's code: functions, fields, log tags, files and the
+-- global namespace use neutral names (guide_trainer, guide_walk, step_objectives, from_db, MasterFarmer_Quest, trail tag
+-- "guide"). Saved files move to scripts_data/mf_quest (datafile.FOLDER); datafile.read falls back to the old folder until the
+-- file is saved again. The guide diagnostic now reads core.addons.polestar (it read another addon's namespace).
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.95",
+    version = "0.1.96",
     folder = "Polestar_Questing",
 }

@@ -649,7 +649,7 @@ W.WARLOCK = t({
     { "Drain Soul",             "execute", on = false, thp = 25 },
 
     { "Curse of Agony",         "debuff", on = true,  g = "curse", thp = 40 },
-    -- WoW Forever names (2.207.0, RXPGuides DB/forever/spells.lua): Curse of
+    -- WoW Forever names (2.207.0, the old guide DB/forever/spells.lua): Curse of
     -- Agony / Doom became Bane of Agony / Doom - a group of their own, so a
     -- bane and a curse can both be up.
     { "Bane of Agony",          "debuff", on = true,  g = "bane", thp = 40 },

@@ -541,7 +541,7 @@ local SUPPLIER_NAMES = {
     ["Adlin Pridedrift"] = true,      -- Coldridge Valley
 }
 
---- The nearest of those vendors in the Zygor database (npcdb), however far off.
+--- The nearest of those vendors in the guide database (npcdb), however far off.
 local function nearest_general_seller(player, me)
     local ok_db, db = pcall(require, "npcdb")
     if not ok_db or type(db) ~= "table" or type(db.world) ~= "function" then return nil end
@@ -590,7 +590,7 @@ function supplies.nearest_inn(player)
         end
         local sells, sells_d = nearest_needed_seller(player)
         if sells then return sells, sells_d end
-        -- No inn known here: Zygor's nearest food / drink seller (npcdb).
+        -- No inn known here: the guide's nearest food / drink seller (npcdb).
         local ok_db, db = pcall(require, "npcdb")
         if ok_db and type(db) == "table" and type(db.nearest) == "function" then
             return db.nearest(player, "food")
@@ -620,7 +620,7 @@ function supplies.nearest_inn(player)
     if seller and (best_d == nil or seller_d < best_d) then
         best, best_d = seller, seller_d
     end
-    -- 1.2.157: and whoever sells what is missing (water sellers: QuestieDB).
+    -- 1.2.157: and whoever sells what is missing (water sellers: quest database).
     local sells, sells_d = nearest_needed_seller(player)
     if sells and (best_d == nil or sells_d < best_d) then
         return sells, sells_d

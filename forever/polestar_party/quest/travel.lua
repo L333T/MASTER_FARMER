@@ -1,6 +1,6 @@
 -- ============================================================================
 -- Master Farmer - Polestar Questing
--- quest/travel.lua - flights: RestedXP ".fly" goals and far-goal flight trips
+-- quest/travel.lua - flights: the old guide ".fly" goals and far-goal flight trips
 -- ============================================================================
 -- Authors: BLIZZ - Anthonyk
 -- Version: see version.lua
@@ -16,8 +16,8 @@
 -- Public: TR.init, TR.in_flight (exported by the engine as quest.in_flight),
 -- TR.fly_goal, TR.far_travel, TR.reset_goal.
 --
--- 1.34.0 (user 2026-10-26: "Correct zygor_forever to correctly interact with taxi
--- flight paths"). The TBC guides have no "fly" lines - Zygor's travel router
+-- 1.34.0 (user 2026-10-26: "Correct the older quest product to correctly interact with taxi
+-- flight paths"). The TBC guides have no "fly" lines - the guide's travel router
 -- (LibRover) plans the flights and shows them on the arrow as a route leg titled
 -- "Talk to <npc>\nFly to <node>" at the flight master (data_common.lua
 -- point_context_templates). The bot walked past that leg, the whole way on foot.
@@ -28,8 +28,8 @@
 -- and walked instead for FM.RT.BLOCK_S s.
 -- Also: a "fly" goal's landing node is resolved from its waypoint's POSITION
 -- (data/taxi_nodes.lua, the in-game names) before its title; the bot dismounts
--- before taking a flight; no game UI reload on landing (that was RestedXP's step
--- refresh - Zygor completes a fly goal itself within 50 yd of the landing).
+-- before taking a flight; no game UI reload on landing (that was the guide's step
+-- refresh - guide completes a fly goal itself within 50 yd of the landing).
 -- ============================================================================
 
 ---@type izi_api
@@ -79,7 +79,7 @@ local function trail(tag, fmt, ...)
 end
 
 -- ============================================================================
--- FLIGHT (2.95.0) - RestedXP ".fly <destination>"
+-- FLIGHT (2.95.0) - the old guide ".fly <destination>"
 -- ============================================================================
 -- Walk to the flight master (found like any NPC goal), open its map - picking
 -- the taxi gossip option when it talks first - find the destination by name
@@ -92,7 +92,7 @@ end
 --     frame without a taxi option is closed and the NPC is talked to again.
 --   * The taxi option is found through izi.gossip (TAXI icon, "taxi" type,
 --     then the option text) and selected with the view's own :select().
---   * RestedXP colour tags (|cRXP_FRIENDLY_...|r) are stripped from the
+--   * the old guide colour tags (|cWORD_FRIENDLY_...|r) are stripped from the
 --     destination before it is matched against the flight map's node names;
 --     an exact node name wins, then the part before the comma.
 --   * The flight is tracked by position, not only is_flying (not proven true
@@ -115,7 +115,7 @@ local g_trip = nil             -- 2.115.0: flight trip toward a far goal (see fa
 
 local function clean_text(text)
     text = type(text) == "string" and text or ""
-    text = text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|cRXP_[%u_]-_", ""):gsub("|r", "")
+    text = text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|c%u+_[%u_]-_", ""):gsub("|r", "")
     return text
 end
 
@@ -301,7 +301,7 @@ function FM.log_gossip_options(who)
         #parts > 0 and table.concat(parts, "; ") or "no options listed")
 end
 
---- ZYGOR: the nearest living friendly NPC flagged flight master (0x2000)
+--- GUIDE: the nearest living friendly NPC flagged flight master (0x2000)
 --- within `range` of `center` (default: the player). Returns unit, distance.
 function FM.flat(a, b)
     local dx, dy = a.x - b.x, a.y - b.y
@@ -388,7 +388,7 @@ function TR.in_flight(player)
     end
     if g_flight.still_since and (now - g_flight.still_since) >= FLY_LANDED then
         trail("act", "landed at %s (%.0f yd from take-off)", tostring(g_flight.dest), dist3(here, g_flight.from))
-        -- RestedXP normally ticks the fly goal off on landing; close it if it
+        -- the old guide normally ticks the fly goal off on landing; close it if it
         -- has not, so the bot heads for the guide's next position.
         -- Not for a travel flight (2.115.0): that one only got the bot
         -- closer, the goal itself still has to be done.
@@ -400,22 +400,22 @@ function TR.in_flight(player)
         end
         g_flight = nil
         g_fly_fails = 0
-        -- 1.34.0: no game UI reload on landing (RestedXP's 2.107.0 step refresh) -
-        -- Zygor's own step state follows the player; a reload only cost seconds
+        -- 1.34.0: no game UI reload on landing (the guide's 2.107.0 step refresh) -
+        -- the guide's own step state follows the player; a reload only cost seconds
         return false
     end
     return true
 end
 
--- ZYGOR fly (user, 2026-10-17): LibTaxi:FindTaxi puts the landing node's
+-- GUIDE fly (user, 2026-10-17): LibTaxi:FindTaxi puts the landing node's
 -- coordinates and name on the goal - the API only shows them as the step
--- waypoint (title = taxi node name). Done within FM.ARRIVE (Zygor's dist 50)
+-- waypoint (title = taxi node name). Done within FM.ARRIVE (the guide's dist 50)
 -- of it; the flight master is the nearest flight-master NPC by the player.
 FM.ARRIVE = 50
 FM.NEAR = 120
 
--- 1.7.27 (user: "get all taxi NPCs from the Zygor addon"): no flight master in
--- sight - walk to the nearest of Zygor's (merchants.nearest_flight, the local
+-- 1.7.27 (user: "get all taxi NPCs from the guide addon"): no flight master in
+-- sight - walk to the nearest of the guide's (merchants.nearest_flight, the local
 -- import of its ["Flight master"] list: npc id, faction, map position). Within
 -- FM.ZY_THERE yd of it the flagged NPC (FM.nearest) takes over; when none is
 -- there (moved, dead, wrong phase), that npc id is skipped for the goal and the
@@ -423,7 +423,7 @@ FM.NEAR = 120
 -- through core.taxi (names every visit, REACHABLE nodes only, close).
 FM.ZY_THERE = 15
 FM.zy = { key = nil, skip = {} }
-function FM.zygor_walk(player, key, why)
+function FM.guide_walk(player, key, why)
     if FM.zy.key ~= key then FM.zy.key, FM.zy.skip = key, {} end
     local ok_m, merchants = pcall(require, "merchants")
     if not ok_m or type(merchants) ~= "table" or type(merchants.nearest_flight) ~= "function" then return false end
@@ -506,11 +506,11 @@ function FM.take(player, idx, dest, goal, travel, now)
     return true
 end
 
--- Zygor's route legs (see the header). key = the destination being flown to;
+-- the guide's route legs (see the header). key = the destination being flown to;
 -- block = destination -> time before which the leg is walked instead.
 FM.RT = { key = nil, block = {}, tries = 0, misses = 0, BLOCK_S = 300, AT_YD = 8, NEAR = 40, TRIES = 4 }
 
---- Zygor's arrow title of a flight leg -> npc name (or nil), destination node name;
+--- the guide's arrow title of a flight leg -> npc name (or nil), destination node name;
 --- nil for anything else (a walk, a boat, "Arrive at" / "Pass" while in the air).
 function FM.route_taxi(title)
     if type(title) ~= "string" or title == "" then return nil end
@@ -540,7 +540,7 @@ function FM.route_npc(player, pos, npc_name)
     return (FM.nearest(player, FM.RT.NEAR, pos))
 end
 
---- 1.34.0: Zygor's arrow is a flight leg - take it (see the header). True while it
+--- 1.34.0: the guide's arrow is a flight leg - take it (see the header). True while it
 --- owns the tick; false = not a flight leg / blocked / given up (the goal is walked).
 function TR.route_flight(player, goal, kind, label)
     if kind == "fly" or kind == "fpath" or kind == "hearth" or kind == "confirm" then return false end
@@ -635,7 +635,7 @@ end
 
 local function fly_goal(player, goal, wps, label)
     local now = izi.now()
-    -- the title is Zygor's English node name, a HINT: matched with ", ..." stripped
+    -- the title is the guide's English node name, a HINT: matched with ", ..." stripped
     local dest = (wps[1] and wps[1].title) or fly_destination(goal)
     if type(dest) == "string" then dest = (dest:match("^([^,]+)") or dest):gsub("%s+$", "") end
     -- 1.34.0: the in-game node name at the landing waypoint wins over the title
@@ -718,12 +718,12 @@ local function fly_goal(player, goal, wps, label)
         state.set_note("Quest", "Guide: " .. label)
         return true
     end
-    -- 3. Walk to the flight master and talk (Zygor: the nearest flight master,
+    -- 3. Walk to the flight master and talk (guide: the nearest flight master,
     --    not one at the destination waypoint).
     local unit = FM.nearest(player, FM.NEAR)
     if not unit then
-        -- 1.7.27: none in sight - the nearest of Zygor's flight masters (local import)
-        if FM.zygor_walk(player, tostring(guide.step_num()) .. "|" .. tostring(goal.index), "the flight to " .. tostring(dest)) then
+        -- 1.7.27: none in sight - the nearest of the guide's flight masters (local import)
+        if FM.guide_walk(player, tostring(guide.step_num()) .. "|" .. tostring(goal.index), "the flight to " .. tostring(dest)) then
             return true
         end
         state.set_note("Quest", "Guide: no flight master in sight for the flight to " .. tostring(dest))
@@ -1217,8 +1217,8 @@ local function far_travel(player, goal, kind, wps, label)
     return true
 end
 
--- ZYGOR fpath / ferry (user, 2026-10-17): discover a flight path / ferry -
--- Zygor completes it from its own taxi database once the node is known, so
+-- GUIDE fpath / ferry (user, 2026-10-17): discover a flight path / ferry -
+-- guide completes it from its own taxi database once the node is known, so
 -- the bot talks to the flight master there (at the goal's waypoint when the
 -- line has one, else by the player) and opens its map, then closes it.
 FM.DISCOVER_NEAR = 60
@@ -1241,8 +1241,8 @@ function TR.fpath_goal(player, goal, wps, label)
     local center = wps[1] and wps[1].pos or nil
     local unit = FM.nearest(player, FM.DISCOVER_NEAR, center)
     if not unit then
-        -- 1.7.27: a discover line with no waypoint - the nearest Zygor flight master
-        if not center and FM.zygor_walk(player, key, "discovering the flight path") then return true end
+        -- 1.7.27: a discover line with no waypoint - the nearest guide flight master
+        if not center and FM.guide_walk(player, key, "discovering the flight path") then return true end
         return false                                   -- walk the goal's route first
     end
     local gossip_open = safe(function() return core.quests.is_gossip_frame_shown() end) == true
@@ -1283,7 +1283,7 @@ function TR.fpath_goal(player, goal, wps, label)
 end
 
 --- A new goal: the flight-master bookkeeping of the last one is dropped.
--- 1.2.52 (user 2026-11-19, Zygor's pointer arrow showed the Hearthstone icon): Zygor's
+-- 1.2.52 (user 2026-11-19, the guide's pointer arrow showed the Hearthstone icon): the guide's
 -- travel router (LibRover, data_common.lua "Hearth to {name}") put a Hearthstone leg on its
 -- arrow and the bot walked 1270 yd instead. The leg is used: item 6948 out of combat, once
 -- the walk stands still. Not carried / on cooldown / the cast did not take = walk (never a

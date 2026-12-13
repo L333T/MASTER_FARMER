@@ -6,7 +6,7 @@
 -- Version: see version.lua
 -- Folder: Polestar_Questing
 -- ============================================================================
--- WHY (2.281.0). A dwarf in Coldridge Valley with the HUMAN RestedXP guide
+-- WHY (2.281.0). A dwarf in Coldridge Valley with the HUMAN the old guide guide
 -- loaded (step 3: accept "A Threat Within", Northshire, 2733 yd away) asked
 -- AXIOM for a path every few seconds - there is none on foot (Ironforge
 -- and the Deeprun Tram are in between) - and stood on "cannot reach" for good,
@@ -21,7 +21,7 @@
 --   * and the bot has not come GAIN yards closer for AFTER seconds.
 -- Then the bot stops walking and holds, with the note and one log line:
 --   "Guide mismatch: this step is in Elwynn Forest, you are in Dun Morogh -
---    load the RestedXP guide for your character's zone".
+--    load the old guide guide for your character's zone".
 -- It lets go by itself when the step changes (another guide loaded, a step
 -- skipped by hand), when the player is in the step's zone, or when the step
 -- comes within FAR yards. While held, the stall recovery is paused (it would

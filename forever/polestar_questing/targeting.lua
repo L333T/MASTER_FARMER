@@ -572,7 +572,7 @@ end
 
 -- 1.16.0 EVERY ATTACKER, ANY LEVEL (user 2026-10-24: "Attack low level
 -- enemies that are attacking the player"). The SDK's enemy list
--- (get_enemy_list_around) leaves some units out - restedXP 4.14.0's 22:57 log lost 18 %
+-- (get_enemy_list_around) leaves some units out - the old guide 4.14.0's 22:57 log lost 18 %
 -- health on "Guide: holding - combat not over" / "looting before the next
 -- pull": attackers() (the 360-degree object scan) counted an attacker that
 -- threats() / combat_scan() (the SDK list only) never saw, so nothing was
@@ -770,7 +770,7 @@ local function seg_dist2(px, py, ax, ay, bx, by)
 end
 targeting._seg_dist2 = seg_dist2
 
---- 1.9.2: the current Zygor step's "avoid" units (quest/guide guide.avoided -
+--- 1.9.2: the current guide step's "avoid" units (quest/guide guide.avoided -
 --- id set, name set); nil, nil when the guide module is not there.
 local function avoid_sets()
     local g = package.loaded["quest/guide"]
@@ -947,7 +947,7 @@ end
 -- 1.7.34: hostile enemies `levels`+ levels above the player within `range`
 -- yd, with their estimated aggro circle - for movement/nav (strong enemy
 -- groups are walked round). { { x, y, r, level, unit, w, listed } ... }
--- 1.9.2: a Zygor "avoid" unit (guide.avoided, step + stickies) is danger at
+-- 1.9.2: a guide "avoid" unit (guide.avoided, step + stickies) is danger at
 -- any level and weighs w = 2 (one counts as a group for ST.bad / ST.score),
 -- listed = true; a strong mob w = 1. Never a kill: path_threats skips it.
 -- No guide.avoided: as before.

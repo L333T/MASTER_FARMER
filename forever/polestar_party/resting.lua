@@ -86,7 +86,7 @@ local REST_DEFAULT = 50
 local REST_START = 50
 local REST_DONE = 99.5               -- 1.2.36: rest to full out of combat (1.7.8 stopped at 90)
 -- 1.27.0 FULL REST AFTER A RESURRECT (user: "after the player dies and resurrects,
--- eat / drink until health and mana are 100 % before resuming Zygor questing; if an
+-- eat / drink until health and mana are 100 % before resuming guide questing; if an
 -- enemy attacks, kill it and rest after"): death.lua calls request_full() when the
 -- player is alive again. Until then the stop line is FULL_LINE (not REST_DONE) and a
 -- rest starts above the usual start line; combat still ends a rest (the fight comes
@@ -1098,7 +1098,7 @@ function resting_mod.tick(player, opts)
             end
             local vendor_busy = state.vendor and state.vendor.active == true
             -- Out of water, health is fine, and one drink is not affordable
-            -- yet: stay on the RestedXP step. The run starts on its own once
+            -- yet: stay on the old guide step. The run starts on its own once
             -- gold or junk covers the water (2.171.0).
             local water_only = no_water and not no_food and hp >= eat_at
             -- 2.240.0: a mage who conjures water is never sent to buy it

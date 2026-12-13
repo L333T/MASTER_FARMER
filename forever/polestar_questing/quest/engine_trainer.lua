@@ -28,7 +28,7 @@ end
 
 -- PROFESSION TRAINER STEPS (2.191.0). "Train [Mining]" is a ".trainer" step
 -- too, but the class trainer does not teach it: the bot looked 20 s for a
--- class trainer, marked the goal, Zygor never moved on and it retried
+-- class trainer, marked the goal, guide never moved on and it retried
 -- every 30 s for good ("Train [Blacksmithing]" was even "done" at the rogue
 -- trainer). Now a profession step goes to a profession trainer (the
 -- waypoint's title, else the nearest unit flagged 0x40 profession trainer),
@@ -122,7 +122,7 @@ local function prof_service(prof)
     return nil
 end
 
--- NO WAYPOINT AND NO TRAINER IN SIGHT: walk to the nearest one of the Zygor
+-- NO WAYPOINT AND NO TRAINER IN SIGHT: walk to the nearest one of the guide
 -- database (npcdb). One reached with nobody there is skipped. The walk does not
 -- count against PROF_TIMEOUT, for up to IS.PROF_DB_WALK seconds.
 IS.PROF_DB_WALK = 600
@@ -138,7 +138,7 @@ function IS.prof_db_walk(player, prof, p, now, label)
     end
     if not p.db_since then
         p.db_since = now
-        trail("quest", "profession step: walking to %s (%.0f yd, Zygor database)", tostring(rec.name), d)
+        trail("quest", "profession step: walking to %s (%.0f yd, NPC database)", tostring(rec.name), d)
     end
     if (now - p.db_since) < IS.PROF_DB_WALK then p.since = now end
     walk_to({ x = rec.x, y = rec.y, z = rec.z }, label, TALK_ARRIVE)
@@ -268,19 +268,19 @@ local function prof_goal(player, goal, wps, label)
     return true
 end
 
--- ZYGOR TRAINER (1.3.0, 2026-10-17 log: "doesn't move to the NPC and train
--- mining"). A Zygor `trainer` goal names its NPC (npc_id / npc) but never the
+-- GUIDE TRAINER (1.3.0, 2026-10-17 log: "doesn't move to the NPC and train
+-- mining"). A guide `trainer` goal names its NPC (npc_id / npc) but never the
 -- profession, and trainer.lua buys CLASS spells only (a service with a
 -- profession cost is skipped) - at Gelman Stonehand it would learn nothing.
--- This visit walks to Zygor's trainer by id (its exact position, inside the
+-- This visit walks to the guide's trainer by id (its exact position, inside the
 -- building), opens its window and learns every service it offers that is
 -- available and affordable: no talent-cost rows; a row with a profession cost
 -- only when IS.prof.can_learn says a profession slot is free. Done when
--- nothing more can be learned (or ZT_TIMEOUT); Zygor ticks its own goals.
+-- nothing more can be learned (or ZT_TIMEOUT); guide ticks its own goals.
 IS.ZT = { key = nil, TIMEOUT = 90, BUY_GAP = 1.5 }
---- A trainer visit: a Zygor `trainer` goal with its NPC, or a `talk` goal
+--- A trainer visit: a guide `trainer` goal with its NPC, or a `talk` goal
 --- whose step also wants a skill learned (skill / skillmax unfinished).
-function IS.is_zygor_trainer(goal)
+function IS.is_guide_trainer(goal)
     if not goal.npc_id then return false end
     if goal.action == "trainer" then return true end
     if goal.action ~= "talk" then return false end
@@ -317,8 +317,8 @@ function IS.role_unit(player, npc_id, range)
     return nil
 end
 
-function IS.zygor_trainer(player, goal, wps, label)
-    if not IS.is_zygor_trainer(goal) then return false end
+function IS.guide_trainer(player, goal, wps, label)
+    if not IS.is_guide_trainer(goal) then return false end
     local zt = IS.ZT
     local now = izi.now()
     if zt.key ~= ES.g_key then
@@ -449,9 +449,9 @@ function IS.zygor_trainer(player, goal, wps, label)
     return true
 end
 
--- ZYGOR GOTO HAND-OFF (1.3.0). A goto is positioning for the step's other
+-- GUIDE GOTO HAND-OFF (1.3.0). A goto is positioning for the step's other
 -- goals (Stormwind 60,36 = the door of the mining trainer's building). The
--- bot stood within ARRIVE of the converted point and Zygor never ticked the
+-- bot stood within ARRIVE of the converted point and guide never ticked the
 -- goto (its own radius), so the step's trainer goal was never reached. Once
 -- at the point GOTO_SETTLE s, with another unfinished goal of the step to work
 -- on, the goto is counted done locally and that goal is next - an NPC goal
@@ -514,7 +514,7 @@ local function train_goal(player, goal, wps, label)
             if type(wps[i].title) == "string" and wps[i].title ~= "" then title = wps[i].title break end
         end
         -- 2.206.0: the guide file's ".trainer <npc>" id, when it names one.
-        -- ZYGOR: a trainer goal names its NPC (npc_id / npc)
+        -- GUIDE: a trainer goal names its NPC (npc_id / npc)
         local tid = goal.npc_id
         if goal.npc and goal.npc ~= "" then title = goal.npc end
         tr.quest_visit(false)
@@ -530,7 +530,7 @@ local function train_goal(player, goal, wps, label)
         guide.mark_goal_done(guide.step_num(), goal.index)
         return true
     end
-    -- 2.292.0: TRAINED ALL WE COULD, ZYGOR STILL ON THE STEP. A ".train"
+    -- 2.292.0: TRAINED ALL WE COULD, GUIDE STILL ON THE STEP. A ".train"
     -- step completes only when the spell is learned; with "1 more need more
     -- gold" (Train [Battle Shout] at Sten Stoutarm, 23:52 session) the bot
     -- re-opened the trainer every 30 s for minutes, the trainer NPC's quests

@@ -58,8 +58,8 @@ S.COL = {
     underline = color.new(240, 196, 135, 220),
 }
 
---- THE SHARED CONTROL THEME (2026-11-27, user: every product uses Zygor
---- Questing's theme). The colours Zygor Questing's ui.lua paints its rows,
+--- THE SHARED CONTROL THEME (2026-11-27, user: every product uses guide
+--- Questing's theme). The colours guide Questing's ui.lua paints its rows,
 --- checkboxes, sliders, tabs and buttons with (ui.default_theme, "BLIZZ
 --- gold"), for windows that draw their own controls. A fresh table each call.
 function S.theme()

@@ -38,7 +38,7 @@
 -- 2.104.0 - EVERY 3 LEVELS, EVERYTHING AFFORDABLE, VERIFIED
 --   * A trainer is checked once, then again only after 3 more levels
 --     (CHECK_EVERY). The level of the last check is saved per character, so a
---     restart does not send the bot back. A RestedXP ".trainer" step before
+--     restart does not send the bot back. an old guide ".trainer" step before
 --     that is skipped straight to the next goal.
 --   * Every available class spell is bought, cheapest first, until the list
 --     is empty or the purse is. Headers are expanded first so no rank hides
@@ -155,7 +155,7 @@ local function level_of(player)
     return safe(function() return player:get_level() end) or 0
 end
 
--- QUEST TRAINER STEPS (2.149.0). A RestedXP ".train" / ".trainer" step is
+-- QUEST TRAINER STEPS (2.149.0). an old guide ".train" / ".trainer" step is
 -- followed when questing: it asks for a visit now, whatever the every-3-levels
 -- check says. The visit walks to the class trainer in sight, trains what can
 -- be afforded, and reports done so the quest engine moves on.
@@ -437,7 +437,7 @@ end
 -- Northshire warrior trainer was listed as "Llane Beanshield" (he is Llane
 -- Beshere), so a quest ".train" step stood beside him finding nobody. In
 -- order of certainty:
---   1. the name a quest step's waypoint gives (RestedXP titles it);
+--   1. the name a quest step's waypoint gives (the old guide titles it);
 --   2. this class's names in TRAINERS;
 --   3. any unit flagged class trainer (get_npc_flags 0x20) that has not
 --      already refused us - another class's trainer offers no training, is
@@ -527,7 +527,7 @@ function trainer.travel_candidates(player, origin)
     local continent = safe(function() return core.get_instance_id() end)
     -- 0.1.79 / Party 0.2.59 (user 2026-12-11: "use Polestar Addon's and LibForeverData addon for all data sources"):
     -- the class trainers of the installed Polestar Codex (npcdb "class_<class>", world yards with heights). The hand-kept
-    -- city rows and the RestedXP-derived rows of data/trainer_locations.lua are gone.
+    -- city rows and the old guide-derived rows of data/trainer_locations.lua are gone.
     local CLASS_KEY = { "warrior", "paladin", "hunter", "rogue", "priest", [7] = "shaman", [8] = "mage",
         [9] = "warlock", [11] = "druid" }
     local catalog = {}

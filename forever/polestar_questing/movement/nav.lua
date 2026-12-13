@@ -6,7 +6,7 @@
 -- Product version: see version.lua
 -- ============================================================================
 -- 1.10.0 AXIOM PORT (docs/SENTINEL_PORT_GUIDE.md; the reference is
--- restedXP_questing 4.7.0 movement/nav.lua). Axiom Navigation / Axiom are
+-- an older quest product 4.7.0 movement/nav.lua). Axiom Navigation / Axiom are
 -- gone from this layer: no the Axiom client, no the Axiom UI (input driver,
 -- stuck window), no query.find_path(s), no exact 5 yd / 15 yd window walk
 -- (movement/guide_path is retired), no straight-line fallback walker. Every
@@ -47,9 +47,9 @@
 -- as a black point of movement/memory (bookkeeping kept from 1.9.x; it goes to
 -- this session's zones too, so the spot is refused at once).
 --
--- ZYGOR SURFACE (what movement.lua / quest/engine call), mapped on Axiom:
+-- GUIDE SURFACE (what movement.lua / quest/engine call), mapped on Axiom:
 --   waypoint_walk(dest, key)  1.20.0: a guide nav_to (key ignored, no per-key
---                             gate); the quest walker walks RestedXP's chain
+--                             gate); the quest walker walks the guide's chain
 --   step_into(pos)            the last yards into a portal: move_direct (doc)
 --   path_ahead(yards)         Axiom's get_current_path from get_path_index
 --   replan_fresh / rejoin     the current destination issued again (a fresh
@@ -617,7 +617,7 @@ end
 --   player (25 - 70 yd), not at the player: when the reply comes the running path up to the splice point is kept and the new
 --   plan continues from it, so the player never backtracks or stops. A failed splice leaves the running path alone.
 -- 1.2.77 PLAN LATENCY, HEDGED PLANS, NEXT-LEG PREFETCH (user: "watch the logs for the time Axiom takes to create paths; find a
--- quicker method of generating and regenerating paths to the Zygor waypoints").
+-- quicker method of generating and regenerating paths to the guide waypoints").
 --   LOGS (222 sessions, 983 plan requests, 2026-11-09..19): when the server answers it answers FAST - median 0.05 s, p90 0.10 s,
 --   independent of the path's length (0-400 points: 0.04-0.05 s). 55 requests (about 7 %) got NO reply in 3 s, and what followed
 --   was slow: 35 ended in a walk-loop blacklist after 12-105 s, 9 got a plan after 22-97 s, only 5 recovered at once. The cost

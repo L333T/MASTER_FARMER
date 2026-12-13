@@ -20,8 +20,8 @@ plugin["load"] = true
 -- LOADS ONLY ON WOW FOREVER: core.get_game_version() "Forever" (the Forever
 -- beta answers "Forever" too; its exact build is "wow_forever_beta_us"),
 -- read through gamever.lua - the one module that reads the game version.
--- Forever is not TBC. Not on Titan (Zygor is not released there:
--- core.addons.zygor.is_loaded() is always false).
+-- Forever is not TBC. Not on Titan (guide is not released there:
+-- core.addons.polestar.is_loaded() is always false).
 -- No HTTP to the navigation engine port; the load line is logged only.
 
 local function call(fn, ...)

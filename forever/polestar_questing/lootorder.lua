@@ -1,5 +1,5 @@
 -- ============================================================================
--- zygor_forever
+-- the older quest product
 -- lootorder.lua - the order a loot window's slots are taken in
 -- ============================================================================
 -- Authors: BLIZZ - Anthonyk

@@ -76,7 +76,7 @@ local AVOID_EXTRA  = 300     -- s per death past the third
 local AVOID_MAX    = 3600
 local KILLER_PAD   = 20      -- the killer npc is avoided this far past the radius
 local TICK_GAP     = 1.0
-local FOLDER       = "mfzb"
+local FOLDER       = require("datafile").FOLDER
 local FILE         = FOLDER .. "/death_zones.txt"
 
 local deaths = {}            -- { t, wall, map, x, y, z, npc, name }
@@ -160,7 +160,7 @@ end
 
 local function load()
     loaded = true
-    local body = safe(function() return core.read_data_file(FILE) end)
+    local body = safe(function() return require("datafile").read(FILE) end)
     if type(body) ~= "string" or body == "" then return end
     local w, t = wall(), now()
     for line in body:gmatch("[^\n]+") do
