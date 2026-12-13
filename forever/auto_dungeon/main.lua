@@ -1077,7 +1077,9 @@ end
 -- party members"): was 20 yd. The same 15 yd as the follow window's far edge (decisions.FOLLOW_MAX_YD).
 -- 0.65.0 (user: "Set the leash distance from tank to 8 yards"): was 15 yd; the follow window is 5 - 8 yd with it
 encounter.COMBAT_LEASH_YD = 15      -- 0.68.0 (user): 15 yd (was 8). 0.37.0: farthest a ranged / healer character stands from the tank in combat
-encounter.FOLLOW_SLACK = 0      -- 0.34.0: the 15 yd limit from the tank is hard (a walk starts the moment it is passed)
+-- 0.78.0 (user 2026-12-12: "Allow a 2 yard leash allowance, to keep player from having small jitter movements"):
+-- a standing character starts a follow walk only 2 yd past the follow range (0.34.0 had made the limit hard: 0)
+encounter.FOLLOW_SLACK = 2
 -- 0.50.0 (user 2026-12-06: "player movement jitters forward, allow the player to move within a range from
 -- the party"): the follow window is a band. A standing character starts a walk only past `maximum`; the
 -- walk aims near `minimum` and goes on (re-aimed as the tank moves) until we are within the hold distance,
@@ -1608,13 +1610,6 @@ function encounter.focus_target(me, tank, assisted, threats, origin, self_fighti
         encounter.focus_unit, encounter.focus_guid = marked, unit(marked, "get_guid")
         return marked
     end
-    if valid(encounter.focus_unit) and unit(encounter.focus_unit, "get_guid") == encounter.focus_guid then
-        -- 0.48.0: Casting tab "Switch when the focus leaves the fight" off = keep it until it dies
-        if opt.tune_focus_switch:get_state() ~= true or not left_fight(encounter.focus_unit) then
-            return encounter.focus_unit
-        end
-        note("focus", "Focus target left the party's fight - picking the next one.")
-    end
     local allowed = {}
     if valid(assisted) then allowed[#allowed + 1] = assisted end
     for _, row in ipairs(threats or {}) do
@@ -1622,6 +1617,19 @@ function encounter.focus_target(me, tank, assisted, threats, origin, self_fighti
             allowed[#allowed + 1] = row.unit
         end
     end
+    -- 0.78.0 (user 2026-12-12: "If lowest health target is out of range then attack another target"): the enemies
+    -- the tank holds that we can reach from here; while one is in reach, an out-of-reach one is not chosen (or kept)
+    local reachable = encounter.in_reach and encounter.in_reach(me, origin, allowed) or {}
+    if valid(encounter.focus_unit) and unit(encounter.focus_unit, "get_guid") == encounter.focus_guid then
+        local out_of_reach = #reachable > 0 and not encounter.reaches(me, origin, encounter.focus_unit)
+        -- 0.48.0: Casting tab "Switch when the focus leaves the fight" off = keep it until it dies
+        if not out_of_reach and (opt.tune_focus_switch:get_state() ~= true or not left_fight(encounter.focus_unit)) then
+            return encounter.focus_unit
+        end
+        note("focus", out_of_reach and "Focus target out of range - attacking one in range."
+            or "Focus target left the party's fight - picking the next one.")
+    end
+    if #reachable > 0 then allowed = reachable end
     -- 0.70.0 (user: "checking player position for target LoS"): a ranged character's NEW focus is one its spells
     -- can see (cast_view.read: the game's spell line of sight, rate-limited); none in sight keeps them all
     if encounter.ranged_role() and encounter.cast_view then
@@ -1643,6 +1651,29 @@ function encounter.focus_target(me, tank, assisted, threats, origin, self_fighti
     end
     encounter.focus_unit, encounter.focus_guid = best, unit(best, "get_guid")
     return best
+end
+
+--- 0.78.0: can this character attack `enemy` from `origin` now? Ranged: within the attack range of the Spells-tab
+--- spells (encounter.attack_reach, set every tick from decisions.spacing; 30 yd until known). Melee: within the
+--- game's melee reach (get_melee_reach) + REACH_SLACK_YD.
+encounter.REACH_SLACK_YD = 1.5
+function encounter.reaches(me, origin, enemy)
+    local pos = unit(enemy, "get_position")
+    if not origin or not pos then return false end
+    local reach
+    if encounter.ranged_role() then
+        reach = encounter.attack_reach or 30
+    else
+        reach = (unit(me, "get_melee_reach", enemy) or 5) + encounter.REACH_SLACK_YD
+    end
+    return distance(origin, pos) <= reach * reach
+end
+function encounter.in_reach(me, origin, list)
+    local out = {}
+    for _, enemy in ipairs(list or {}) do
+        if encounter.reaches(me, origin, enemy) then out[#out + 1] = enemy end
+    end
+    return out
 end
 
 --- 0.70.0: this character plays a ranged or healer role (casts from range)
@@ -2136,12 +2167,10 @@ function encounter.kick_due(row, now)
         seen = { at = now, left = row.remaining, roll = encounter.KICK_FROM + math.random() * (encounter.KICK_TO - encounter.KICK_FROM) }
         encounter.kick_seen[row.key] = seen
     end
-    if opt.tune_kick_delay and opt.tune_kick_delay:get_state() == false then return true end
-    if row.danger then return true end
-    local margin = tonumber(opt.tune_kick_ms:get()) or encounter.INTERRUPT_MIN_MS
-    if row.remaining <= margin + encounter.KICK_LATE_MS then return true end
-    if type(seen.left) ~= "number" or seen.left <= 0 then return true end
-    return (now - seen.at) * 1000 >= seen.roll * seen.left
+    -- 0.78.0 (user 2026-12-12: "interrupt without any hesitation"): every kick goes at once - the 0.67.0 random
+    -- point into the cast (KICK_FROM..KICK_TO, the Spells tab's "random delay" box) is gone. Party kick sharing
+    -- (kick_turn) still leaves a cast another party kicker owns to that kicker.
+    return true
 end
 -- 0.70.0 (user: "interrupts targets correctly"): several Auto Dungeon characters in one party share the kicks -
 -- one owner per cast (party_tactics.kick_owner), the others only back it up at the end of the cast
@@ -3221,6 +3250,13 @@ local function damage_allowed(me, role, target, wand)
     -- audit I2: about to pull the mob off the tank - let the tank's threat build
     if target and decisions.threat_hold(unit(me, "get_threat_situation", target),
         unit(unit(target, "get_target"), "get_guid") == unit(me, "get_guid")) then
+        -- 0.78.0 (user 2026-12-12: "when class is DPS then always deal damage"): a DPS role keeps attacking; a wand
+        -- class (Mage / Priest / Warlock) uses its wand (little threat) until the tank is ahead again
+        if role == "ranged" or role == "melee" or role == "hybrid" then
+            if current_class == 8 or current_class == 5 or current_class == 9 then opt.casting.threat_wand = true end
+            note("threat", "Close to pulling the target off the tank - DPS keeps dealing damage (wand if any).")
+            return true
+        end
         note("threat", "Holding damage: close to pulling the target off the tank.")
         return false
     end
@@ -3956,6 +3992,7 @@ local function update()
     -- spells with less range").
     local follow_min, follow_max, attack_min, attack_max = decisions.spacing(current_class,role,
         rotation(current_key,role == "healer" and "healing" or "rangedsingle",defaults))
+    encounter.attack_reach = attack_max             -- 0.78.0: the reach a target is chosen within (encounter.reaches)
     if encounter.enhancement() then follow_min, follow_max, encounter.spread = 3, 8, 0 end   -- 0.10.0
     if not melee then encounter.spread = 0 end        -- 0.21.0: casters keep the set distance behind the tank
     -- 0.65.0 (user: "Move player into range for spells like Arcane Explosion"): the area-spell dispatcher runs for
@@ -4272,7 +4309,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.77.0"
+local AD_VERSION = "0.78.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -4491,9 +4528,7 @@ menu:adopt("slider_int", "auto_dungeon_tune_kick_ms", opt.tune_kick_ms, { tab = 
 menu:adopt("slider_int", "auto_dungeon_tune_kick_danger", opt.tune_kick_danger, { tab = "spells", min = 10, max = 90,
     label = "Interrupts: Spells On Allies Below Health % First",
     tooltip = "A spell aimed at a party member at or under this health is interrupted before the others." })
-menu:adopt("checkbox", "auto_dungeon_tune_kick_delay", opt.tune_kick_delay, { tab = "spells",
-    label = "Interrupts: Random Delay Into The Cast",
-    tooltip = "On: an interrupt goes at a random point 35-75% into the enemy's cast (at once for heals, fears, polymorphs and other dangerous spells, and before the cast gets too late). A party member's earlier interrupt then makes ours unnecessary. Off: as soon as the cast is seen." })
+-- 0.78.0: the "Interrupts: Random Delay Into The Cast" box is gone - every interrupt goes at once (kick_due)
 menu:adopt("checkbox", "auto_dungeon_mage_aoe_rank1", opt.mage_aoe_rank1, { tab = "spells",
     label = "Mana-Saving Spell Ranks (Mage)",
     visible_if = function() return current_class == 8 end,
@@ -4511,7 +4546,7 @@ menu:adopt("checkbox", "auto_dungeon_tune_focus_switch", opt.tune_focus_switch, 
 do
     local limits = { "#Area Spells", "auto_dungeon_tune_aoe_threat", "auto_dungeon_tune_learn",
         "#Defensives And Interrupts", "auto_dungeon_tune_forecast",
-        "auto_dungeon_tune_kick_ms", "auto_dungeon_tune_kick_danger", "auto_dungeon_tune_kick_delay",
+        "auto_dungeon_tune_kick_ms", "auto_dungeon_tune_kick_danger",
         "#Targeting", "auto_dungeon_tune_focus_switch", "auto_dungeon_priest_wand",
         "#Positioning", "auto_dungeon_combat_leash_15",
         "#Health And Resource Limits", "auto_dungeon_health_limit", "auto_dungeon_heal_limit", "auto_dungeon_hybrid_limit" }
