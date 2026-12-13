@@ -41,6 +41,7 @@ M.LEGEND = {
     "#   blizzard.*  each Blizzard channel to its end: blizzard.full or blizzard.partial (elapsed s, reason)",
     "#   kick.*    interrupts: kick.sent (caster, spell, ms left, owner or backup)",
     "#   buff.*    buffs: buff.cast (spell, rank, target), buff.skip (a same-type buff at least as strong is held)",
+    "#   range.*   range.need: a cast attempt sent nothing, the target stood past every offered spell's range (walking in)",
     "#   target.*  target.switch when the attacked enemy changes, with the reason",
     "#   cancel    our own cast / channel cancel and why;  rate  game calls sent in the last window",
     "#   error     a code error (reported once per site);  log  session start / stop / summary",

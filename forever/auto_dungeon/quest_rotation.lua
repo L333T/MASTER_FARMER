@@ -426,6 +426,24 @@ function rotation.spell_rows(player)
     return read and type(rows) == "table" and rows or nil
 end
 
+-- 0.76.0 (user 2026-12-12: "Ensure player is in range to cast spells when a spell is attempting to be cast"): the
+-- ticked spells the engine casts AT an enemy (damage, DoT / debuff, wand / filler), re-read every 2 s. main.lua
+-- measures the target against their ranges when a tick cast nothing (opt.range_short).
+rotation.ATTACK_ROLES = { damage = true, dot = true, debuff = true, filler = true, finisher = true, execute = true }
+local attack_cache = { at = -1e9, ids = {} }
+function rotation.attack_ids(player, now)
+    if now - attack_cache.at < 2 then return attack_cache.ids end
+    attack_cache.at = now
+    local rows, ids = rotation.spell_rows(player), {}
+    for _, row in ipairs(rows or {}) do
+        if rotation.ATTACK_ROLES[row.role] and type(row.id) == "number" and rotation.row_state(row) == true then
+            ids[#ids + 1] = row.id
+        end
+    end
+    attack_cache.ids = ids
+    return ids
+end
+
 --- on, active for a row (active = the member of its group in use).
 function rotation.row_state(row)
     if not engine or type(engine.row_state) ~= "function" then return false, false end

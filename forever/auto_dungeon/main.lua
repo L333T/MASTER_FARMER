@@ -418,6 +418,8 @@ local function cast(ids, target, me, now, allow, keep_moving)
             end
         end
     end
+    -- 0.76.0: nothing went out - a target past the range of every spell offered is walked in on (opt.range_short)
+    if target ~= me and opt.range_short then opt.range_short(me, target, ids, now) end
     return nil
 end
 
@@ -1169,6 +1171,10 @@ function encounter.auto_rotate(me, target, origin, now, melee, pack, attackers)
     end
     local acted, err = encounter.rotation.tick(me, target, pack, false, attackers, true)
     if err then note("rotation", "Shared Zygor rotation could not load: " .. err) end
+    -- 0.76.0: the engine cast nothing - out of range of all its ticked attack spells? then the positioning walks in
+    if not acted and not melee and target then
+        opt.range_short(me, target, encounter.rotation.attack_ids(me, now), now)
+    end
     return acted
 end
 
@@ -4266,7 +4272,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.75.0"
+local AD_VERSION = "0.76.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -5578,6 +5584,37 @@ function opt.view_point(me, target, id, point)
 end
 --- 0.57.0: the range the positioning walk aims inside - the spell's own range while a recent cast at this
 --- unit was refused for range (cast_view need), else `maximum` (the role's spacing).
+--- 0.76.0 (user 2026-12-12: "Ensure player is in range to cast spells when a spell is attempting to be cast"): a cast
+--- attempt sent nothing. When the target stands beyond the range of EVERY learned, off-cooldown spell that was offered
+--- (the longest one decides - a shorter spell never pulls us in while a longer one could be cast), the need is kept in
+--- cast_view for NEED_S: opt.view_max then hands that range (less RANGE_MARGIN_YD) to encounter.position, which walks
+--- in (AXIOM, inside the tank leash). Returns the range walked in for, or nil. range.need logged once per target/range.
+function opt.range_short(me, target, ids, now)
+    if type(ids) ~= "table" or #ids == 0 or not alive(target) then return nil end
+    local here, there, guid = unit(me, "get_position"), unit(target, "get_position"), unit(target, "get_guid")
+    if not here or not there or not guid or guid == unit(me, "get_guid") then return nil end
+    local longest, spell_id
+    for _, id in ipairs(ids) do
+        local spell = safe(izi.spell, id)
+        if spell and safe(spell.is_learned, spell) == true and safe(spell.cooldown_up, spell) ~= false then
+            local okx, max = pcall(function() return tonumber(spell.maximum_range) end)
+            if okx and max and max > 6 and max > (longest or 0) then longest, spell_id = max, id end
+        end
+    end
+    if not longest then return nil end
+    local yards = math.sqrt(distance(here, there))
+    local margin = encounter.cast_view.RANGE_MARGIN_YD or 2
+    if yards <= longest - margin then return nil end
+    encounter.cast_view.need(guid, "range", longest - margin, now)
+    local mark = guid .. ":" .. longest
+    if opt.range_logged ~= mark then
+        opt.range_logged = mark
+        safe(encounter.log_event, "range.need", { spell = spell_id, target = unit(target, "get_name"),
+            yd = math.floor(yards * 10 + 0.5) / 10, range = longest })
+    end
+    return longest
+end
+
 function opt.view_max(me, target, maximum, now)
     local reason, max = encounter.cast_view.needed(opt.view_guid(me, target), now or core.time())
     if reason == "range" and type(max) == "number" and max > 6 and max < maximum then return max end
