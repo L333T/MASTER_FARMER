@@ -392,12 +392,21 @@
 -- Rebuke Elemental on an elemental >= 40 %; Confuse Beast only while the beast attacks the player; Imbue Spellbreak
 -- 277503 is a last-choice fire imbue. Liminal Passage and Khadgar's Unlocking are never used (no target the bot can aim).
 -- tests/test_polestar_scrolls_0197.lua. Mock tests only; untested in game.
+-- 0.2.81 / Polestar Questing 0.1.98 (user 2026-12-13, Mage combat): after Blink Away the Mage never runs back toward the enemy - the hold lasts
+-- while the blinked-from enemy lives and the player is in combat (a target out of every spell's range / sight may be closed on
+-- after 6 s), Polestar Party's follower walks wait too, and the rotation waits until the player really faces the enemy (logs
+-- 2026-12-12: Frostbolt refused for facing after the turn), then casts a spell in range. Fire Ward / Frost Ward (wards.lua)
+-- only when that damage is about to land (an enemy casting that school at the player, or a fire / water elemental fighting
+-- it). Frost: 1 Fingers of Frost charge or a frozen target -> Frostbolt with Ice Lance sent at 80 %+ of its cast (ice_lance.lua
+-- IL.tail); Arcane Missiles waits for Fingers of Frost; Cone of Cold at 5 Winter's Chill stacks; AoE - Arcane Explosion / Frost
+-- Nova on a packed pack first, then Flamestrike (if ticked), Blizzard, Cone of Cold. tests/test_polestar_mage_0281.lua.
+-- Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.80",
+    version = "0.2.81",
     folder = "Polestar_Party",
 }

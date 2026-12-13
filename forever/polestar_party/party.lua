@@ -1323,6 +1323,21 @@ local function act_follower(player, d, me, lead, members, now)
     -- 0.2.49 (log 2026-12-11 05:26: the leader died fighting 6 yd away while this follower, its target "out of sight - marked
     -- unreachable", sight-walked and never fought): a leader in combat whose enemy I cannot fight from here - walk to the
     -- leader (within GATHER_WITHIN), where its attackers are in my sight and reach
+    -- 0.2.81 (user 2026-12-13: after Blink "never run back toward the enemy target"): while the after-Blink hold runs
+    -- (movement/locks Lk.after_blink: the blinked-from enemy alive, the Mage in combat) no party walk - not to the fighting
+    -- leader, not the follow step - the fight goes on from where the Blink landed
+    do
+        local Lk = package.loaded["movement/locks"]
+        if type(Lk) == "table" and type(Lk.after_blink) == "function" and Lk.after_blink() then
+            stop_own_follow()
+            if qe and type(qe.party_fight) == "function" and qe.party_fight(player, "Party: after Blink - casting from here") == true then
+                owner.claim("combat", now)
+                return true
+            end
+            set_note("Party: after Blink - casting from here")
+            return true
+        end
+    end
     if in_combat(lead) == true then
         local x, y, z = position(lead)
         if x then

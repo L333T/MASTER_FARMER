@@ -926,6 +926,15 @@ local function on_update()
             end
         end
     end
+    -- 0.1.98 / PP 0.2.81 (user 2026-12-13, Shatter combo): Ice Lance is sent at 80-90 % of a Frostbolt cast (the client
+    -- queues it), so both land on a frozen / Fingers of Frost target (ice_lance.lua IL.tail)
+    do
+        local il = package.loaded["ice_lance"]
+        if type(il) == "table" and type(il.tail) == "function" then
+            local ok_t, sent = guarded("ice_lance.tail", il.tail, player)
+            if ok_t and sent == true then return end
+        end
+    end
     -- Polestar Party 0.2.45 (user 2026-12-10: "always instantly attack any enemy target that the other player is in combat
     -- with"): a party member fighting is helped BEFORE the sleeping bag, loot, conjure, rest, buffs, trainer, vendor and equip
     -- below (each returns from this update). party.urgent ends a rest / bag session only for an enemy it can attack.

@@ -101,6 +101,14 @@ local function off_angle(player, x, y)
     return math.deg(diff)
 end
 
+--- Degrees between the player's facing and `unit` (0 = straight ahead), nil when unreadable.
+function FA.off(player, unit)
+    if not valid(player) or not valid(unit) then return nil end
+    local x, y = R.xyz(safe(unit.get_position, unit))
+    if not x then return nil end
+    return off_angle(player, x, y)
+end
+
 --- Did the client refuse a swing / cast for facing in the last ERR_S seconds?
 local function face_refused()
     local EV = package.loaded["events"]

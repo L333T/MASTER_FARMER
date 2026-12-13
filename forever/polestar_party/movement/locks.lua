@@ -229,9 +229,71 @@ Lk.face_until = 0
 -- target - the walk is stopped and the rotation casts from where the Mage stands (spells out of range simply wait).
 Lk.AFTER_BLINK_S = 6.0
 Lk.after_blink_until = 0
+-- Polestar Party 0.2.81 / Questing 0.1.98 (user 2026-12-13: "after its cast never run back toward the enemy target once the
+-- player blinks away and faces target begin casting the rotation again using a spell that is in range"; logs 2026-12-12:
+-- "nothing cast for 4-5 s" after "blink away: done" - Frostbolt refused for facing while the 180 degree turn was still
+-- stepping, 0.3 s FACE_SETTLE was too short):
+--   * the hold no longer ends after 6 s: it lasts while the enemy the Mage blinked from is alive and the player is in combat
+--     (at most AFTER_BLINK_MAX s); movement/combat.lua walks toward a target only once it is out of every spell's range
+--   * the rotation waits until the player really faces that enemy (within FACE_OK_DEG; the turn is asked again every
+--     FACE_RETRY s), at most FACE_MAX s - then it casts the first spell in range
+Lk.AFTER_BLINK_MAX = 30.0
+Lk.AFTER_BLINK_RANGE = 30       -- yd: a target within this (Frostbolt / Fireball range) is cast at, never walked to
+Lk.FACE_OK_DEG = 25
+Lk.FACE_MAX = 1.5
+Lk.FACE_RETRY = 0.3
+Lk.blink_from = nil             -- { unit, until_t (hold end), face_end, face_t }
+
+local function blink_enemy_alive()
+    local b = Lk.blink_from
+    if not b or not b.unit then return false end
+    local ok, v = pcall(function() return b.unit:is_valid() == true and b.unit:is_dead() ~= true end)
+    return ok and v == true
+end
+
+local function player_in_combat()
+    local me = R.me()
+    local ok, v = pcall(function() return me:is_in_combat() end)
+    return ok and v == true
+end
+
 --- In the after-Blink window (no combat walk toward the enemy)?
-function Lk.after_blink(t) return (t or R.now()) < (Lk.after_blink_until or 0) end
-function Lk.blinking() return bp.mode == "blink" or R.now() < (Lk.face_until or 0) end
+function Lk.after_blink(t)
+    t = t or R.now()
+    if t < (Lk.after_blink_until or 0) then return true end
+    local b = Lk.blink_from
+    if not b then return false end
+    if t < b.until_t and blink_enemy_alive() and player_in_combat() then return true end
+    Lk.blink_from = nil
+    return false
+end
+
+--- Still inside the fixed AFTER_BLINK_S part of the window?
+function Lk.after_blink_fixed(t) return (t or R.now()) < (Lk.after_blink_until or 0) end
+
+--- After the Blink: is the player still turning toward the enemy it blinked from (FACE_MAX at most)?
+local function still_turning(t)
+    local b = Lk.blink_from
+    if not b or not b.face_end or t >= b.face_end then return false end
+    if not blink_enemy_alive() then return false end
+    local okf, fa = pcall(require, "movement/facing")
+    local off = okf and type(fa) == "table" and type(fa.off) == "function" and fa.off(R.me(), b.unit) or nil
+    if type(off) == "number" and off <= Lk.FACE_OK_DEG then
+        b.face_end = nil
+        return false
+    end
+    if t - (b.face_t or 0) >= Lk.FACE_RETRY then
+        b.face_t = t
+        local ok, ep = pcall(function() return b.unit:get_position() end)
+        if ok and ep then look(ep) end
+    end
+    return true
+end
+
+function Lk.blinking()
+    local t = R.now()
+    return bp.mode == "blink" or t < (Lk.face_until or 0) or still_turning(t)
+end
 
 local function blink_tick(t)
     if bp.mode ~= "blink" then return end
@@ -252,6 +314,8 @@ local function blink_tick(t)
         if ok and ep then look(ep) end                     -- face the enemy: the rotation goes on
         Lk.face_until = t + Lk.FACE_SETTLE
         Lk.after_blink_until = t + Lk.AFTER_BLINK_S          -- 0.1.80: no run back toward the enemy
+        -- 0.2.81: the hold lasts while this enemy lives (Lk.after_blink); the rotation waits for the turn (Lk.blinking)
+        Lk.blink_from = e and { unit = e, until_t = t + Lk.AFTER_BLINK_MAX, face_end = t + Lk.FACE_MAX, face_t = t } or nil
         blink.enemy, blink.away = nil, nil
         R.trail("move", "blink away: done - facing the enemy, no walk back for %.0f s", Lk.AFTER_BLINK_S)
     end
@@ -292,6 +356,7 @@ function Lk.clear()
     for reason in pairs(holds) do lift(reason) end
     Lk.backpedal_stop()
     Lk.after_blink_until = 0
+    Lk.blink_from = nil
     R.resting = false
     R.npc_until, R.npc_ev_t = nil, nil
 end

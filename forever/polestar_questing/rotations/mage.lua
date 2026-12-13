@@ -566,6 +566,108 @@ local function cast_cone(player, need, spellcheck, now)
     return false
 end
 
+-- ----------------------------------------------------------------------------
+-- 0.1.98 / PP 0.2.81 (user 2026-12-13, Frost Mage rotation as spells are available and enabled):
+--   * single target: Cone of Cold at 5 stacks of Winter's Chill on the target when it is in close range (in the cone)
+--   * AoE (the Area of effect slider, 3 by default): enemies packed on the Mage and not frozen - Arcane Explosion /
+--     Frost Nova (smart.lua's aoe / control roles) go first and Frost Nova's walk-back steps out; then Flamestrike
+--     (ticked and known) into the pack, then Blizzard, then Cone of Cold
+-- ----------------------------------------------------------------------------
+AOE.CHILL_STACKS = 5
+AOE.CHILL_NAME = "Winter's Chill"
+AOE.PACKED_YD = 8
+AOE.FREEZE_IDS = { 12494, 122, 865, 6131, 10230 }
+AOE.FLAME = { RANGE = 30, RADIUS = 8, GAP = 8.0, CAST_S = 3.0 }
+AOE.flame_t = -1e9
+
+--- Winter's Chill stacks on `u` (0 when absent / unreadable).
+function mage.chill_stacks(u)
+    local ok_a, auras = pcall(require, "auras")
+    local rows = ok_a and type(auras) == "table" and type(auras.debuff_rows) == "function" and auras.debuff_rows(u) or nil
+    if type(rows) ~= "table" then return 0 end
+    for i = 1, #rows do
+        local r = rows[i]
+        if type(r) == "table" and r.buff_name == AOE.CHILL_NAME then
+            local n = tonumber(r.count) or 0
+            return n > 0 and n or 1
+        end
+    end
+    return 0
+end
+
+local function frozen_unit(u)
+    local ok_a, auras = pcall(require, "auras")
+    if not ok_a or type(auras) ~= "table" or type(auras.debuff_up) ~= "function" then return false end
+    return auras.debuff_up(u, AOE.FREEZE_IDS) == true
+end
+
+--- Single target: Cone of Cold on a target with 5 Winter's Chill stacks within the cone's reach.
+local function cone_chill(player, target, spellcheck, now)
+    if not spell_on("Cone of Cold", nil) then return false end
+    if now - AOE.cone_t < AOE.CONE.GAP then return false end
+    if mage.chill_stacks(target) < AOE.CHILL_STACKS then return false end
+    local ok_d, d = pcall(function() return player:distance_to(target) end)
+    if not ok_d or type(d) ~= "number" or d > AOE.CONE.RANGE then return false end
+    if cast_cone(player, 1, spellcheck, now) then
+        trail("Cone of Cold at %d Winter's Chill stacks (%.0f yd)", mage.chill_stacks(target), d)
+        return true
+    end
+    return false
+end
+mage._cone_chill = cone_chill
+
+--- Enemies packed on the Mage (within PACKED_YD) and not frozen: Arcane Explosion / Frost Nova go first, when one of
+--- them can be cast (Arcane Explosion ticked and known, or Frost Nova ticked and castable).
+function mage.aoe_wait_for_nova(player, need, spellcheck)
+    local near = aoe_enemies(AOE.PACKED_YD)
+    local loose = 0
+    for i = 1, #near do if not frozen_unit(near[i].unit) then loose = loose + 1 end end
+    if loose < need then return false end
+    local ok_sb, sbk = pcall(require, "spellbook")
+    local ae = spell_on("Arcane Explosion", nil) and ok_sb and type(sbk.family) == "function" and sbk.family("Arcane Explosion") ~= nil
+    local nova_id = spellbook.best_id("frost_nova")
+    local nova = spell_on("Frost Nova", nil) and nova_id ~= nil and spellcheck.core_castable(nova_id, nil) == true
+    return ae == true or nova == true
+end
+
+--- Flamestrike (ticked and known) on the centre that covers the most enemies (the AoE count), FLAME.GAP s apart.
+local function cast_flamestrike(player, target, need, spellcheck, now)
+    local ok_sm, smart = pcall(require, "smart")      -- listed unticked by default: only when the player ticked it
+    if not (ok_sm and type(smart) == "table" and type(smart.is_enabled) == "function" and smart.is_enabled("Flamestrike", false)) then
+        return false
+    end
+    if now - AOE.flame_t < AOE.FLAME.GAP then return false end
+    local id = spellbook.best_id("flamestrike")
+    if not id then return false end
+    local mypos = pos_of(player)
+    if not mypos then return false end
+    local F = AOE.FLAME
+    local enemies = aoe_enemies(F.RANGE + F.RADIUS)
+    if #enemies < need then return false end
+    local pos, hits = find_best_aoe_position(F.RADIUS, enemies, mypos, F.RANGE)
+    if not pos or hits < need then return false end
+    local around = area_of(player, {})
+    for i = 1, #around do
+        local u = around[i]
+        local sp = sheeped(u) and pos_of(u) or nil
+        if sp and flat(sp, pos) <= F.RADIUS + AOE.BLIZ.SHEEP_PAD then return false end
+    end
+    local all = {}
+    for i = 1, #around do all[#all + 1] = around[i] end
+    for i = 1, #enemies do all[#all + 1] = enemies[i].unit end
+    local ok_ck, ck = pcall(require, "combatcheck")
+    if ok_ck and type(ck) == "table" and type(ck.breaks_cc_at) == "function" and ck.breaks_cc_at(pos, F.RADIUS, all) then return false end
+    if ok_ck and type(ck) == "table" and type(ck.unpulled_near) == "function" and ck.unpulled_near(pos, F.RADIUS, all, target) then return false end
+    AOE.flame_t = now
+    local sent = spellcheck.core_cast_position(id, pos, { stand = true })
+    if sent == true then
+        trail("Flamestrike (%d): %d enemies under it (need %d)", id, hits, need)
+        return true
+    end
+    return false
+end
+mage._cast_flamestrike = cast_flamestrike
+
 function mage.aoe(player, target, pack)
     if not player or not target then return false end
     -- never over a cast or a channel (Blizzard's own 8 s channel included)
@@ -578,6 +680,11 @@ function mage.aoe(player, target, pack)
         or type(spellcheck.core_cast) ~= "function" then return false end
     local need = aoe_need()
     local now = izi.now()
+    -- 0.1.98 / PP 0.2.81: Cone of Cold at 5 Winter's Chill stacks (single target, close range)
+    if cone_chill(player, target, spellcheck, now) then return true end
+    -- the pack is on the Mage and not frozen: Arcane Explosion / Frost Nova first, the walk-back steps out
+    if mage.aoe_wait_for_nova(player, need, spellcheck) then return false end
+    if cast_flamestrike(player, target, need, spellcheck, now) then return true end
     if cast_blizzard(player, target, need, spellcheck, now) then return true end
     return cast_cone(player, need, spellcheck, now)
 end

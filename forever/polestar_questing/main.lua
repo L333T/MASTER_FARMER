@@ -940,6 +940,15 @@ local function on_update()
             end
         end
     end
+    -- 0.1.98 / PP 0.2.81 (user 2026-12-13, Shatter combo): Ice Lance is sent at 80-90 % of a Frostbolt cast (the client
+    -- queues it), so both land on a frozen / Fingers of Frost target (ice_lance.lua IL.tail)
+    do
+        local il = package.loaded["ice_lance"]
+        if type(il) == "table" and type(il.tail) == "function" then
+            local ok_t, sent = guarded("ice_lance.tail", il.tail, player)
+            if ok_t and sent == true then return end
+        end
+    end
     probe("u:loot")
     if loot and loot.tick(player) then
         return

@@ -33,6 +33,15 @@ IL.FOF_NAME = "Fingers of Frost"
 IL.RANGE = 30
 IL.EXPIRING_S = 3
 IL.MELEE_YD = 8
+-- 0.1.98 / PP 0.2.81 (user 2026-12-13, Frost single target): 2 Fingers of Frost stacks -> Frostbolt (rule 5); 1 stack or a
+-- frozen target -> Frostbolt, and Ice Lance pressed at TAIL_PCT (80 %) or later of the Frostbolt cast bar with at most
+-- TAIL_MS left (the client's own spell queue takes it), so both spells hit as if the target were frozen (IL.tail).
+-- Frostbolt goes first only when it can start now and the freeze / charge outlasts its cast (FROSTBOLT_CAST + 0.5 s);
+-- otherwise (moving, Frostbolt on cooldown, the window too short) Ice Lance is cast at once, as before.
+IL.FROSTBOLT_CAST = 3.0
+IL.TAIL_PCT = 0.8
+IL.TAIL_MS = 450
+IL._tail = nil            -- { cast_id, first_rem, sent }
 
 local function safe(fn, ...)
     if type(fn) ~= "function" then return nil end
@@ -115,6 +124,16 @@ function IL.eligible(c)
     return nil
 end
 
+--- Does the shatter window outlast a Frostbolt cast?
+local function window_lasts(c, why, left)
+    local need = IL.FROSTBOLT_CAST + 0.5
+    if why == "fof" then return left == nil or left >= need end
+    local oka, auras = pcall(require, "auras")
+    if not oka or type(auras) ~= "table" or type(auras.debuff_expiring) ~= "function" then return false end
+    local ok, exp = pcall(auras.debuff_expiring, c.target(), IL.FREEZE_IDS, need)
+    return ok and exp == false
+end
+
 --- The decision: true only when the rotation should cast Ice Lance now.
 function IL.should_cast(c)
     local why, stacks, left = IL.eligible(c)
@@ -122,7 +141,63 @@ function IL.should_cast(c)
     if why == "fof" and stacks >= 2 and (left == nil or left >= IL.EXPIRING_S) and frostbolt_now(c) then
         return false          -- rule 5: plenty of charge left - Frostbolt first, Ice Lance after it lands
     end
+    -- 0.2.81: 1 charge or a frozen target - Frostbolt now, Ice Lance at the end of its cast (IL.tail)
+    if frostbolt_now(c) and window_lasts(c, why, left) then return false end
     return true
+end
+
+local function frostbolt_ids()
+    local sb = package.loaded["spellbook"]
+    local fam = type(sb) == "table" and type(sb.family) == "function" and safe(sb.family, "Frostbolt") or nil
+    local out = {}
+    if type(fam) == "table" then
+        if type(fam.ranks) == "table" then for _, id in ipairs(fam.ranks) do out[id] = true end end
+        if fam.id then out[fam.id] = true end
+    end
+    return out
+end
+
+--- Called every update while the player casts: during a Frostbolt at TAIL_PCT+ with TAIL_MS or less left, on a frozen /
+--- Fingers of Frost target, send Ice Lance once (spellcheck.core_cast with skip_casting). True when it was sent.
+function IL.tail(player)
+    if not player or not IL.busy(player) then IL._tail = nil return false end
+    local cast_id = tonumber(call(player, "get_active_cast_or_channel_id")) or 0
+    local rem = tonumber(call(player, "get_channeling_or_casting_remaining_ms")) or 0
+    if cast_id <= 0 or rem <= 0 then return false end
+    local st = IL._tail
+    if not st or st.cast_id ~= cast_id or rem > (st.last_rem or 0) + 50 then
+        st = { cast_id = cast_id, first_rem = rem, sent = false }
+        IL._tail = st
+    end
+    st.last_rem = rem
+    if st.sent or not frostbolt_ids()[cast_id] then return false end
+    local done = 1 - rem / math.max(st.first_rem, 1)
+    if done < IL.TAIL_PCT or rem > IL.TAIL_MS then return false end
+    local ok_sm, smart = pcall(require, "smart")
+    if not (ok_sm and type(smart) == "table" and type(smart.is_enabled) == "function" and smart.is_enabled("Ice Lance", true)) then
+        return false
+    end
+    local sb = package.loaded["spellbook"]
+    local id = type(sb) == "table" and type(sb.best_id) == "function" and safe(sb.best_id, "ice_lance") or nil
+    if not id then return false end
+    local target = call(player, "get_target")
+    if not target or call(target, "is_valid") ~= true or call(target, "is_dead") == true then return false end
+    local d = tonumber(call(player, "distance_to", target)) or 99
+    if d > IL.RANGE then return false end
+    local oka, auras = pcall(require, "auras")
+    local frozen_now = oka and type(auras) == "table" and type(auras.debuff_up) == "function"
+        and auras.debuff_up(target, IL.FREEZE_IDS) == true
+    if not frozen_now and IL.fof(player) < 1 then return false end
+    local ok_s, spellcheck = pcall(require, "spellcheck")
+    if not ok_s or type(spellcheck) ~= "table" or type(spellcheck.core_cast) ~= "function" then return false end
+    st.sent = true                        -- one try per cast, sent or refused
+    local sent = spellcheck.core_cast(id, target, { skip_casting = true }) == true
+    local okE, el = pcall(require, "errorlog")
+    if okE and type(el) == "table" and type(el.trail) == "function" then
+        pcall(el.trail, "act", "shatter: Ice Lance %s at %.0f%% of Frostbolt (%d ms left, %s)", sent and "sent" or "refused",
+            done * 100, rem, frozen_now and "frozen" or "Fingers of Frost")
+    end
+    return sent
 end
 
 --- The mage is walking away from a melee enemy (Frost Nova walk-back / Blink, or moving with one within 8 yd).
@@ -146,7 +221,8 @@ function IL.nova_waits(c)
     if not IL.grouped(c) or IL.kiting_melee(c) then return false end
     local stacks = IL.fof(c.player())
     if stacks < 1 then return false end
-    return IL.should_cast(c)
+    -- 0.2.81: the charge goes into Frostbolt + Ice Lance (IL.tail) or Ice Lance now - either way it is in use
+    return IL.eligible(c) ~= nil
 end
 
 return IL

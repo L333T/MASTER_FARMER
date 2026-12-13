@@ -425,11 +425,18 @@ function C.combat_engage(player, unit, yards)
     -- The "no way closer" clock is not run meanwhile.
     do
         local Lk = package.loaded["movement/locks"]
+        -- 0.2.81 (user 2026-12-13): the hold lasts while the blinked-from enemy lives (Lk.after_blink). Within the Mage's
+        -- spell range (Lk.AFTER_BLINK_RANGE, never less than this spell's) and in sight the player stays and casts a spell
+        -- in range; only a target out of every range / out of sight, after the fixed AFTER_BLINK_S, is closed on again.
         if type(Lk) == "table" and type(Lk.after_blink) == "function" and Lk.after_blink(t) then
-            if N.busy() and N.mode() == "combat" then N.stop("after blink - no walk back") end
-            st.best, st.best_t, st.pend0 = range, t, nil
-            F.face(player, unit)
-            return true
+            local cap = math.max(hold, tonumber(Lk.AFTER_BLINK_RANGE) or 30)
+            local fixed = type(Lk.after_blink_fixed) == "function" and Lk.after_blink_fixed(t)
+            if fixed or (los and range <= cap) then
+                if N.busy() and N.mode() == "combat" then N.stop("after blink - no walk back") end
+                st.best, st.best_t, st.pend0 = range, t, nil
+                F.face(player, unit)
+                return true
+            end
         end
     end
 

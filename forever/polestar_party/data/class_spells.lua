@@ -517,6 +517,15 @@ end
 local function lance_in_use(c)
     return c.ticked("Ice Lance", true) and c.known("Ice Lance")
 end
+-- 0.1.98 / PP 0.2.81 (user 2026-12-13): Fire Ward / Frost Ward only when that damage is about to land (wards.lua)
+local function ward(c, school)
+    local m = package.loaded["wards"]
+    if type(m) ~= "table" then
+        local ok, r = pcall(require, "wards")
+        m = ok and type(r) == "table" and r or nil
+    end
+    return m ~= nil and m.wanted(c, school) == true
+end
 -- 0.1.49 (user 2026-12-08, Frost Mage Ice Lance rules): ice_lance.lua decides Ice Lance and when Frost Nova waits
 local function ice_lance()
     local m = package.loaded["ice_lance"]
@@ -541,6 +550,12 @@ W.MAGE = t({
     { "Ice Block",              "defensive", on = true, hp = 15,
       when = function(c) return c.in_combat() and c.near(10) >= 1 end,
       tip = "Talent: at or below its Health % (Defensive Spell Cast %, 10-30%, default 15; or that forecast) with an enemy within 10 yards." },
+    -- 0.1.98 / PP 0.2.81 (user 2026-12-13): never in the normal rotation (a GCD and mana for no damage) - only when Fire /
+    -- Frost damage is about to land: an enemy casting that school at the player, or a fire / water elemental fighting it
+    { "Fire Ward",              "cbuff", on = true, when = function(c) return ward(c, "fire") end,
+      tip = "Only when Fire damage is about to land: an enemy casting a Fire spell at you, or a fire elemental fighting you. Never in the normal rotation." },
+    { "Frost Ward",             "cbuff", on = true, when = function(c) return ward(c, "frost") end,
+      tip = "Only when Frost damage is about to land: an enemy casting a Frost spell at you, or a water / frost elemental fighting you. Never in the normal rotation." },
 
     { "Counterspell",           "interrupt", on = true },
 
@@ -572,9 +587,14 @@ W.MAGE = t({
           return shatter_window(c)
       end,
       tip = "Frost Mage: a frozen target or Fingers of Frost (+300% damage, 30 yards, 8 s cooldown), after a Frostbolt in progress lands. With 2+ Fingers of Frost charges and 3+ s left Frostbolt goes first; 1 charge or under 3 s left, Ice Lance first." },
+    -- 0.1.98 / PP 0.2.81 (user 2026-12-13): Fingers of Frost before Missile Barrage - with Ice Lance in use and a Fingers of
+    -- Frost charge (or a frozen target) Arcane Missiles waits, so it does not use up the freeze charges
     { "Arcane Missiles",        "proc", on = true,
-      when = function(c) return c.buff_stacks("Missile Barrage") > 0 or c.buff_stacks("Arcane Blast") >= 3 end,
-      tip = "With Missile Barrage up, or at 3 Arcane Blast stacks." },
+      when = function(c)
+          if lance_in_use(c) and shatter_window(c) then return false end
+          return c.buff_stacks("Missile Barrage") > 0 or c.buff_stacks("Arcane Blast") >= 3
+      end,
+      tip = "With Missile Barrage up, or at 3 Arcane Blast stacks. Waits while Fingers of Frost / a frozen target can go into Ice Lance." },
 
     -- 0.1.12 (user 2026-12-05): cast by rotations/mage.lua (mage.aoe) - as many enemies within 10 yd in the 90 degree
     -- arc in front of the player as the "Area of effect at enemies" slider asks for (3 by default); no single-target cast
@@ -585,7 +605,9 @@ W.MAGE = t({
     -- 1.7.25: cast by rotations/mage.lua (mage.aoe); 0.1.12: centred on the enemy that puts the most enemies under it
     { "Blizzard",               "aoe", on = false, ground = true, r = 8, n = 3, module = true,   -- 1.9.2: 8 yd radius
       tip = "3 or more enemies (the Area of effect slider): centred on the enemy that puts the most enemies under it." },
-    { "Flamestrike",            "aoe", on = false, ground = true },
+    -- 0.1.98 / PP 0.2.81: cast by rotations/mage.lua (mage.aoe) into the pack after Frost Nova, before Blizzard
+    { "Flamestrike",            "aoe", on = false, ground = true, r = 8, module = true,
+      tip = "Frost AoE: after Arcane Explosion / Frost Nova grouped and rooted the pack, dropped on the centre that covers the most enemies (the Area of effect slider), before Blizzard." },
 
     { "Arcane Power",           "cooldown", on = false, self = true },
     { "Presence of Mind",       "cooldown", on = true, self = true },
