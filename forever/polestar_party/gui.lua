@@ -314,7 +314,7 @@ menu:slider_int("mfz_max_shards", 0, 40, 0, {
 menu:slider_int("mfz_bag_free", 1, 10, 5, {
     label = "Vendor at Free Slots",
     tab = "vendor",
-    tooltip = "Default 5. With Sell ticked: out of combat, at this many free bag slots or fewer, the bot walks to the nearest vendor from where you stand (one in sight, else the nearest known one), sells / buys / repairs with the settings on this tab, then goes back. No free slot at all always goes.",
+    tooltip = "Default 5. With Sell ticked: out of combat, at this many free bag slots or fewer, the bot walks to the closest repair vendor (one in sight, else the nearest from the Polestar Codex) - with Repair at Vendor unticked, the nearest vendor - sells (never the Do Not Sell list), repairs and buys with the settings on this tab, then goes back. No free slot at all always goes.",
 })
 menu:slider_int("mfz_repair_pct", 45, 50, 45, {
     label = "Repair at Durability %",

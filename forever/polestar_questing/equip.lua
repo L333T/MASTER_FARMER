@@ -823,18 +823,48 @@ end
 local loot_seen_t, loot_bag_until, loot_was_open = -1e9, -1e9, false
 local next_clam_scan = -math.huge
 
-local function open_clam(player, now)
+-- Polestar Questing 0.1.95 / Polestar Party 0.2.78 (user 2026-12-13: "when a player loots any clam and player is not in combat
+-- then always open all clams in the players inventory"): every clam in bags.CLAMS is opened, one at a time, out of combat
+-- (bag_tick's gates: no merchant window, no loot window open, not in combat, not dead, not casting). A loot window that just
+-- closed (a clam may have been looted) scans at once; then the next clam CLAM_NEXT_GAP s after each open, until none is left;
+-- with none, a scan every CLAM_IDLE_GAP s. A clam still in the same slot after CLAM_TRIES opens is skipped CLAM_SKIP s (it
+-- cannot be opened now; same bag, slot, item and stack count) so the bot never loops on it. Opened with bags.use (core.input.use_container_item with the
+-- inventory_helper pair, the stub's supported way).
+equip.CLAM_IDLE_GAP = 2
+equip.CLAM_NEXT_GAP = 0.8
+equip.CLAM_TRIES = 3
+equip.CLAM_SKIP = 60
+equip._clam_tries = { key = nil, n = 0, skip = {} }   -- a field, not a file-level local (the 60-upvalue release limit)
+
+local function open_clam(player, now, just_looted)
+    local clam_tries = equip._clam_tries
+    if just_looted then next_clam_scan = math.min(next_clam_scan, now) end
     if now < next_clam_scan then return false end
-    next_clam_scan = now + 2
+    next_clam_scan = now + equip.CLAM_IDLE_GAP
     if safe(function() return player:is_channeling_or_casting() end) == true then return false end
     for _, entry in ipairs(bags.list(player)) do
-        if entry.item_id == bags.THICK_SHELLED_CLAM then
-            local sent = bags.use(entry.bag, entry.slot)
-            return sent == true
+        if bags.is_clam(entry.item_id) then
+            -- the stack count is in the key: a stack of clams that got one smaller was opened, not stuck
+            local key = string.format("%d:%d:%d:%s", entry.bag, entry.slot, entry.item_id, tostring(entry.count))
+            if now >= (clam_tries.skip[key] or -1e9) then
+                if clam_tries.key == key then clam_tries.n = clam_tries.n + 1 else clam_tries.key, clam_tries.n = key, 1 end
+                if clam_tries.n > equip.CLAM_TRIES then
+                    clam_tries.skip[key], clam_tries.key, clam_tries.n = now + equip.CLAM_SKIP, nil, 0
+                    require("actlog").console(string.format("[Master Farmer] %s did not open after %d tries - skipped %d s",
+                        bags.CLAMS[entry.item_id], equip.CLAM_TRIES, equip.CLAM_SKIP))
+                else
+                    local sent = bags.use(entry.bag, entry.slot)
+                    next_clam_scan = now + equip.CLAM_NEXT_GAP
+                    if sent == true then state.set_note("Bags", "Opening " .. bags.CLAMS[entry.item_id]) end
+                    return sent == true
+                end
+            end
         end
     end
+    clam_tries.key, clam_tries.n = nil, 0
     return false
 end
+equip._open_clam = open_clam
 
 function equip.bag_tick(player)
     if not player then return false end
@@ -861,7 +891,7 @@ function equip.bag_tick(player)
     if safe(function() return core.inventory.can_merchant_repair() end) == true then return false end   -- audit 1.19.0
     if safe(function() return player:is_in_combat() end) == true then return false end
     if safe(function() return player:is_dead_or_ghost() end) == true then return false end
-    if not open and open_clam(player, now) then return true end
+    if not open and open_clam(player, now, closed) then return true end
     if now > loot_bag_until then return false end
     if equip_one_bag(player, BAG_LOOT_GAP) then
         loot_bag_until = now + BAG_LOOT_S                 -- another bag may follow

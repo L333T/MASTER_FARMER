@@ -564,12 +564,17 @@
 -- 13 %. movement/swim no longer samples the dry spot while dead or a ghost (the ghost walks ON the water: "dry ground 0 yd
 -- away"); with no dry spot >= 3 yd away, or after the 60 s swim back, resting waits in the water for natural regen to 80 %
 -- (150 s at most, no new pull; resting.water_plan). tests/test_polestar_water_rest_0194.lua. Untested in game.
+-- 0.1.95 / Polestar Party 0.2.78 (user 2026-12-13): every clam (bags.CLAMS: Small Barnacled 5523, Thick-shelled 5524, Big-mouth 7973,
+-- Soft-shelled 15874) is opened out of combat, all of them one after another, at once after a loot window closes (equip.bag_tick);
+-- clams are never sold. A bag trip (free slots <= Vendor at Free Slots) with Repair ticked walks to the closest REPAIR vendor - in
+-- sight or the nearest Polestar Codex repairer (vendor.lua nearest_repairer) - and waits only for a guide repair stop; the sale
+-- keeps the Do Not Sell list. tests/test_polestar_clams_vendor_0195.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.94",
+    version = "0.1.95",
     folder = "Polestar_Questing",
 }

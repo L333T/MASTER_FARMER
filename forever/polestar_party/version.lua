@@ -376,12 +376,17 @@
 -- no longer stops on a whispered status line (only a real MFParty addon line counts, wire.mfparty_fresh); the Do Not Sell list's
 -- bag reads moved out of the window callback (dns.tick); the GUI error line names Polestar Party.
 -- tests/test_polestar_party_attack_whisper_0277.lua. Mock tests only; untested in game.
+-- 0.2.78 / Polestar Questing 0.1.95 (user 2026-12-13): every clam (bags.CLAMS: Small Barnacled 5523, Thick-shelled 5524, Big-mouth 7973,
+-- Soft-shelled 15874) is opened out of combat, all of them one after another, at once after a loot window closes (equip.bag_tick);
+-- clams are never sold. A bag trip (free slots <= Vendor at Free Slots) with Repair ticked walks to the closest REPAIR vendor - in
+-- sight or the nearest Polestar Codex repairer (vendor.lua nearest_repairer) - and waits only for a guide repair stop; the sale
+-- keeps the Do Not Sell list. tests/test_polestar_clams_vendor_0195.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.77",
+    version = "0.2.78",
     folder = "Polestar_Party",
 }

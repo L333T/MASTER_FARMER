@@ -28,6 +28,20 @@ local inventory_helper = require("common/utility/inventory_helper")
 
 local bags = { THICK_SHELLED_CLAM = 5524 }
 
+-- Polestar Questing 0.1.95 / Polestar Party 0.2.78 (user 2026-12-13: "when a player loots any clam and player is not in combat
+-- then always open all clams in the players inventory"): every clam the bot opens (equip.bag_tick) and never sells.
+bags.CLAMS = {
+    [5523] = "Small Barnacled Clam",
+    [5524] = "Thick-shelled Clam",
+    [7973] = "Big-mouth Clam",
+    [15874] = "Soft-shelled Clam",
+}
+
+--- Is `item_id` a clam the bot opens?
+function bags.is_clam(item_id)
+    return type(item_id) == "number" and bags.CLAMS[item_id] ~= nil
+end
+
 local EQUIP_MIN, EQUIP_MAX = 0, 23
 
 local function equipped_set(player)

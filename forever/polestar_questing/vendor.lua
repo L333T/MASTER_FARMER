@@ -589,7 +589,7 @@ local function should_sell_item(player, item_id, greys_only)
         local kept, why = vendor.is_protected(player, item_id)
         if kept then return false, why end
     end
-    if item_id == bags.THICK_SHELLED_CLAM then return false, "openable clam" end
+    if bags.is_clam(item_id) then return false, "openable clam" end     -- 0.1.95 / 0.2.78: every clam in bags.CLAMS
     local keep = keep_ids(player)
     if keep[item_id] then
         return false, "keep list"
@@ -1207,7 +1207,10 @@ function vendor.guide_wait(player, reason)
     if not player or gui.is_on("use_quest") ~= true then GW[reason] = nil return nil end
     local ok, ps = pcall(require, "quest/polestar")
     if not ok or type(ps) ~= "table" or type(ps.town_ahead) ~= "function" then return nil end
-    local okc, hit = pcall(ps.town_ahead, player, GUIDE_CATS[reason] or GUIDE_CATS.bags)
+    -- 0.1.95 / 0.2.78: a bag trip with Repair ticked goes to a repairer (it sells too), so it waits only for a repair stop
+    local cats = GUIDE_CATS[reason] or GUIDE_CATS.bags
+    if reason == "bags" and gui.is_on("repair") then cats = GUIDE_CATS.repair end
+    local okc, hit = pcall(ps.town_ahead, player, cats)
     if not okc then
         local oke, es = pcall(require, "errsite")         -- reported once per site
         if oke and type(es) == "table" and type(es.report) == "function" then pcall(es.report, "vendor.guide_wait", hit) end
@@ -1898,6 +1901,31 @@ function vendor.tick(player)
                 trail("supply run: nearest inn %.0f yd away", d or -1)
             end
             state.set_note("Vendor", "Out of food / water - going to buy")
+        end
+        -- Polestar Questing 0.1.95 / Polestar Party 0.2.78 (user 2026-12-13: "If the players inventory is =< the set value on
+        -- the slider 'Vendor at free slots' then ensure the player navigates to the closest repair vendor using the polestar
+        -- addon data repairs and sells, respect the DO NOT sell list"): a BAG trip with Repair ticked walks to the closest
+        -- REPAIR vendor - one in sight, or the nearest one the Polestar Codex (npcdb via merchants.lua) or the bot's own book
+        -- knows (nearest_repairer) - so one stop repairs and sells. The sale keeps the Do Not Sell list, class reagents, quest
+        -- items, food / water and clams (should_sell_item -> vendor.is_protected). A route's own saved vendor still comes
+        -- first (path_merchant); with no repairer known the vendor in sight / nearest seller below is used as before.
+        if state.vendor.reason == "bags" and gui.is_on("repair") and not state.vendor.active and not path_merchant() then
+            local pick = nearest_repairer(player)
+            if pick then
+                state.vendor.active = true
+                supplies.reset()
+                state.vendor.repaired, state.vendor.sold = false, 0
+                state.vendor.wait_npc, state.vendor.tries = 0, 0
+                state.vendor.repair_tries = 0
+                state.vendor.book_pick = pick
+                local here = safe(function() return player:get_position() end)
+                local d = here and pick.x and math.sqrt((here.x - pick.x) ^ 2 + (here.y - pick.y) ^ 2) or -1
+                trail("vendor run (bags): closest repair vendor %s%s %.0f yd away, %d free slot(s) <= Vendor at Free Slots %d",
+                    tostring(pick.name), pick.npc_id and (" (npc " .. tostring(pick.npc_id) .. ")") or "", d, bag_free(),
+                    gui.slider("bag_free", 1))
+                state.set_note("Vendor", "Bags low - going to repair vendor " .. tostring(pick.name))
+                return true
+            end
         end
         -- NEAREST VENDOR IN SIGHT (2.159.0): any trip that is not a food /
         -- water run goes to the closest flagged vendor first.
