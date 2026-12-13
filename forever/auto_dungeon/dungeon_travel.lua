@@ -375,12 +375,27 @@ local function mark_learned(current)
     current.tried[current.learning] = true
 end
 
+-- 0.73.0 (user 2026-12-12: "ALWAYS pick-up closest flight path to the dungeon if not known."): the faction's flight
+-- point nearest the entrance is learnt on every trip it is still unknown, wherever the player starts - no 100 yd /
+-- on-the-way limit and not counted in MAX_LEARN. Once per trip (current.tried), so a master that never shows the
+-- map does not hold the trip.
+local function dungeon_stop(current)
+    local node = taxi_route.nearest(current.entrance, current.side)
+    if not node or known[node.name] == true or (current.tried or {})[node.name] then return nil end
+    local master = service_candidates("flight", node, current.side)[1]
+    if not master or master.distance > 200 ^ 2 then return nil end
+    master.label = "Flight master at " .. node.name .. " (learn the flight path nearest the dungeon)"
+    master.learn = node.name
+    return master
+end
+M.dungeon_stop = dungeon_stop
+
 local function learn_stop(current, origin)
     if not current.entrance or not origin then return nil end
     if M.continent() ~= current.entrance.map_id then return nil end
     local tried, count = current.tried or {}, 0
     for _ in pairs(tried) do count = count + 1 end
-    if count >= MAX_LEARN then return nil end
+    if count >= MAX_LEARN then return dungeon_stop(current) end
     local to = current.entrance
     local best, best_d
     for _, node in ipairs(taxi_route.unknown(current.entrance.map_id, current.side, known)) do
@@ -395,7 +410,7 @@ local function learn_stop(current, origin)
             end
         end
     end
-    if not best then return nil end
+    if not best then return dungeon_stop(current) end
     local master = best.master
     master.label = "Flight master at " .. best.name .. " (learn the flight path)"
     master.learn = best.name
