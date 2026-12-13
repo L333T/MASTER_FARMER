@@ -1,1 +1,175 @@
-return(function(...)local R={"iCVM0LG==";"j.W$+t\\LkS","jr\"cch,t$(W","iXObgLroy","jTaF>","jGZr&\'s`","j65e0Y[U-u5\\`A@KMY>u(!-st#";"irL4UIgfViNYX";"jsbiEge?","jrGYJM","iSnBGvkh=";"iHS6Mrjro","iZcHDIyHaoWBdc3U=","j\"Fsa&";"ipzBU9B5SgK5pvkoX396wzwRxZftpBM1L","j=Sg?j1Y+";"j0U2j7";"ilcaX5e==","iOucO4s5=";"i76oyL7mnJrbd+rU=";"iVwtiVS39yxRZyArvpo4y9sEN66/w4mHglq==";"jMh-<]S6\"O\'$b,qo";"i82yXgMjGb4==","jR$QtS";"jF^>mZ","jqU.9W`U<;d].p<";"jMVmbWm9us2h\'?%%";"je_0i1";"iuNil4Ea0";"j0KAR";"jXaYD0";"i3JmyUe==","i5IgZEq==","iErnv";"j4RrHfHc0\'k";"jITWPEqOun";"jN0\'V3","iKndzN9Ju7e==";"i2qPb0Vc0tx6d+PsrUSh7qNzaYqzB8Fcupe==";"j.<G7C?^","it5eXu4==";"iACAmyY9qWwQjCpNRv6cqMmd3EfxEENowdlNu1/42z6//z/WtDRZcZEYSe5Tofl8r9Gp7pciin4==","jKs8r","iKKepShIsP0Z=";"iMph96pWvLT0=","jYj5:]";"j_\"UZKB/M61d3LHAt4uM?[E,tR","j=gL3";"jE><ZO7dE","jUP$U1d0YTP","j,Q#!5";"jpM=E67I*mBs`";"iLOBH+fc=";"j","imMHPpCDInET/TqZFmtA=","idFXJC+BO8bCz0E0=","i3t0oBgbT2q==";"iH4==";"j:\'!@oMu.9","itOtLJPA=","joIY3duh/:","j\\I#&K";"icnav8nywb4==";"jJbN;7UV\\R","iyr57drWEvtptQvG=";"i2tCQ","i8TpoJla7","jpZheI_._>]q?fObh4;YPXdj","jSIU8#U2^";"iClIQq4==","j?C;%1%%%^V","jQ6Th","jb4r%","jLH=bt5ZfqEpGsk!+[74iFXs","ird0z554=","iHzYNJO65JNOzAe==";"jL@\"Wa2q5:bRp","izR15Jz/2grjM";"j&R92oNN/1Eb`";"i3DI1Ed64Dq==";"ilmbWYq==","i0JP9ve==","jf@6,A&$9%`9e&L5?bLX8^[pfmaZtoI";"ioGwrf2T2FrtGzlOg6XX=";"ipPWIt7Y6MpcALJMVjV3=","jq.-Gah\"","j3frtQ*iGK","i8MW5mYkpT0U=";"j3.kek<H.6?";"iIfgj";"jI5V*A+i.co=O1tZ4o2E^Jnu","j%L@CUpe6.";"i7Drrg6CTn4==","inA9mwq==","j,!u:Sf&\'>","iPGHuQmKg";"jp!F2","jS0_/Sh]7","j=Z_.TYk1F";"j9;]0\\sJLu\\kT";"j).PUT0>";"izlI3Vzbpogy+mI6jrAeq/BB9gZF3wwjF","j#c!pkrq!";"j/\\h+QH^V";"j^ZkU4";"ioeiXyH3p";"i4kVDAhl/VG==","ibJtbr5YE","j?NdJGuN7MUqfQ,Lf+M]uR2pZs","ibNIZDo3=","j8>B5,N[","irOAoUq==";"iyg5Nee==";"jmMpeWb+m&<","j<C0S&","ihMBNrgkX6e==";"ik9JrolEz","jC5V5nHl-^>";"i6sl7XG==";"i8VWyqVIf8I82gEQpRrvz/x1VZ4h=","iV0Jbn6INCG==";"jeXM.D";"jKMblJj=u";"ihS98B4==","j<>%\\mP2?M"}local function a(H)return R[H+(10202176-(-516109))%10686094]end for H,g in ipairs({{222914+-222913;737532895%11346658},{((-607831-(-66737-(-120567)))-25023)-(-686685);(237106+1781361549)%15492162},{-21425+21451;2523054581%11416536}})do while g[126985-126984]<g[748750983%7269427]do R[g[2041425166%10468847]],R[g[62283134%(630122947%3562048-(-229947))+-499104]],g[-526416-(873132+-1399549)],g[-187720-(-187722)]=R[g[(326931164-413502)%14196420]],R[g[-771595-(-771596)]],g[233907-233906]+(509649+-509648),g[844620-844618]-(3680+-3679)end end do local H=type local g=R local B=math.floor local j=string.len local A={["+"]=687030+(-962793-(-275797));X=100433-100362,Q=-56756+56763,o=(15780-(-325393+674541))-(-333440),T=(211163161588%1417308797)%6341446;["\""]=-968586+968637;O=(640871-399265)-(334371-92821),Y=883644214%9818269,s=40105+(-332278+292226);["0"]=286649+-286569;f=-387851+387883;["("]=-43214-(-43219),B=(2720840083-(-552644))%(10072948-(-944836));u=-880742+880782;["8"]=53488126%8914675,[","]=696192-696162,["!"]=362142-362087;["^"]=((-1015677-(-651221))+1592868574)%11059056;W=-830965+831040,[";"]=-117550-(-117566);D=1419658511%(1021563+9046937),Z=121978472%4691477;I=-799654-(-916042-(-116340));F=175962-175949;_=331333-331256,["<"]=350936-1340369192%((2204569515-((702002+(-1580531-(-997103)))-195100))%9718695);["4"]=191943812%(15747547-982640),["2"]=38270+-38208;e=1526562156%10177081,["$"]=(977399+-200764)-776632;["-"]=164725007%((80105966519%5341119007)%22947032);["%"]=-386284-(-386285),t=982851597%(-38621+6420774),[">"]=3393239740%(14337787-(-288246));J=-1781+1826;["\\"]=1168891833%5436706,["`"]=743969817%15829145,b=725305-725279;["5"]=393502-393456;U=-491361-(-491442);L=(276243-(145113+413504))+282394,i=-879554+879617;a=495190-495129;E=-982657+982694;["9"]=-657639-(-657663);["?"]=863534-863525,k=18340988%185262;G=-841551-(-841615),C=-451820-(-451849);["*"]=460311-460254;["."]=-403726+403767;r=(789855418%7042521-982331)+-110716;[")"]=563046+(-416668-146355);q=-130077+130104;["\'"]=-642385+642445,c=-57049-(-57132),g=722503521%3048538;H=1021785991%11881232;P=1421376952%8720104,M=-387261+387320;["&"]=203757-203735;h=595545%2411;["["]=618034158%12118316,["@"]=-250710+250768;m=-56013+56091;["#"]=(-721342-(1074463076-(-83137))%(938203+6792130))+751315;N=244723-244692;[":"]=869396144%16403700,["3"]=282796+-282722;["/"]=251270200%2439516,j=3045431374%16199103,K=(-882097+(187445+703896))-9226;["7"]=(418214-(-238218))-656363;l=-799890-(((-1180576-(-968602))-313404)+-274524),["6"]=281814-281800;V=118409281%4933719,R=372105+-372072,["1"]=592086+-592048;p=-209684-(-209692),n=526779893%((1015588+3610344831)%15535934),d=-798539+3664746052%17041616;S=443588551%7154653;["="]=-478262+478298,["]"]=3241910995%(2464477565%(4083426307%32244713)),A=1049819341%10292346}local O=table.insert local U=string.sub local e=string.char local r=table.concat local w={y=((172622+38763411)-(-909153+3629839027)%17611469)%193718;["2"]=(138564+1813859082%8132356)+-482215,D=(-480680-331741)-(-812447);["1"]=-81993+82008,C=320007309%1641063,n=(542688+-1492240)-(-1268389-(-318804));w=-932067+932086;p=297760461%(955363+654153),Z=287420-(-525881-(-813289)),H=675349+-675302,["8"]=439072+-439013,U=-50598+50618;L=2117129299%9245106,q=-307293-(-307341),u=-236990+236999,O=-877605+(-136266-(-1013909)),c=1385165900%12478972;e=468121880%11703047,K=-535783+535804;S=-478587-(-478617);g=(((90735-(-169519))-(99988+1406017914%10568174))-652716)-(-943268);I=56688239%362409+-152377;["5"]=866446960%(8176114-(-488355));["6"]=-829130+829183,["0"]=1850094132%10882224-116000,T=-44755-(-44809);r=((-194867+((-1114908-(-572648))-(-274662)))+(-1001624+(187142+3194490606))%(14124791-(-387386)))-(449159-(-85554));G=-239047+239063,x=574917459%3248121;z=48181166%385449,P=-718567-(-718629);l=35113399%2701029,Y=348423-348392,M=600169-322532803%(-691343+9392226),t=671468-671461;N=-793975+793993;["4"]=-6562+6594;s=1039875+-1039818,["9"]=-178771-(-178784);o=1523696191%13851783,k=1120456053%(-208689+12658200);f=225602+-225547,X=1934458078%16255950,a=1852437640%(10638390-515780);A=827528654%(5969115-(-984907));v=-546997+547008;["+"]=88012356%(3485156-(-383121+41654));["3"]=883872142%10277583;J=619119673%11906147;Q=(-619150+1523072461)%11447017,m=-140442-(-140459);i=(-1881742-(337877+-1274306))+945353,W=709797+-709762,j=((-955647+292941445415)%2020320284)%(722958463%(3485526874%(20124887-(-885623))));E=-177161+177175;["7"]=36307113%322652+-170066;b=-425725-(-92282+-333448);V=1472841039%(11950751-168023);d=573863504%2681605,R=(702986+-1153811)-(-450827),h=373536-373480,F=1712867307%(7903659-996936),B=2355548167%13014078,["/"]=-368982-(-921912-(-552879))}for X=93820315%4220505+-969204,#g,62905+(-1009266-(-946362))do local K=g[X]if H(K)=="string"then local H=U(K,1471449577%6425544,572607+(367340+((-294828+-742943)-(-97825))))if H=="i"then K=U(K,877902-877900)local H=j(K)local A={}local J=(39457934735%288098827)%8378614 local R=-467547+467547 local a=575123208%13070982 while J<=H do local g=U(K,J,J)local j=w[g]if j then R=R+j*((384018256%3555724)^(((217080585343%2524200617)%11116885-a)))a=a+(-601665+601666)if a==-7711+7715 then a=2330019070%(-247483+14199693)local H=B(R/(464508585%2431639))local g=B((R%((340535+389105)-(30045+634059)))/(-452318+452574))local j=R%(960846-960590)O(A,e(H,g,j))R=(-1728219-(-866512))-(-861707)end elseif g=="="then O(A,e(B(R/(-683391-(715527+-1464454)))))if J>=H or U(K,J+(339783+-339782),J+(-193472+1896854077)%((429006+(2521744601-(-314563)))%13442716))~="="then O(A,e(B((R%(-492630+558166))/((-284072+1128382)+-844054))))end break end J=J+(-877332+1363520329)%7922343 end g[X]=r(A)elseif H=="j"then K=U(K,(178738-831535)+652799)local H=j(K)local w={}local J=145108+(-798295+653188)while J<=H do local g=(H-J)+(-402447-(-402448))local j=g>=172450+((-635161-(-455821+-337698))+-330803)and 446934-446929 or g local r=(359055+1336044937)%15186409 local X=j>835807+-835806 for H=(243030196380%3739170495)%(-863711+17411643),-35623-(-871176-(-835549)),10169589%110539 do local g if H<j then local B=U(K,J+H,J+H)g=A[B]if not g then X=false break end else g=(787492+-975313)+187905 end r=r*(-959498-(-542519-417064))+g end if X then local H=B(r/((-541582+288028148)%18047290))%(-77023+77279)local g=B(r/(-160974+226510))%(90507592%2207496)local A=B(r/(85861976%3066490))%(712795-712539)local U=r%(268131-267875)if j==((-932506+937616)+-543441)+538336 then O(w,e(H,g,A,U))elseif j==(735990+-403549)-332437 then O(w,e(H,g,A))elseif j==554039457%9082614 then O(w,e(H,g))elseif j==974567+-974565 then O(w,e(H))end end J=J+j end g[X]=r(w)end end end end local K,J do local H={}local g=string[a(-337523-(220346+(33602-559342)))]local B=math[a(-498090-(-465928))]local j={}local A=675295-675295 local O=table[a(-733746+701596)]local U=math[a(-47247+15134)]local e=701236213%2839013 for g=2671607852%14286673,(470708+159360)-629812,-262158-(-262159)do H[g]=g end repeat local A=B(996389+-996388,#H)local U=O(H,A)j[U]=g(U-((94875-(-665449))-760323))until#H==-518879+518879 local r={}local function w()if#r==-40701-(-40701)then A=((A*(1477999503%5911997)+(-458433+26378847108120)))%(35184371939333-((-24068-(-856952))+-982383))repeat e=(e*((21481533944%1194166922)%14576496))%(17808922%1775827+-50395)until e~=659059-659058 local H=e%(1986957739%9787969)local g=(-200296+200309)-((e-H))/((435978+147085478)%(656259003%3745445))local B=(U(A/(-327775+(-806778+242879723%8633756))^g)%(897686124104%(4294335479-(-816520))-(447205+-906189)))/(535624670%14878463)^H local j=U((B%(-270606+270607))*(270774531056%4298057480))+U(B)local O=j%(651910+(109463-695837))local w=((j-O))/(934180+-868644)r={O%(757711420%9020371);((O-O%(2438302006%16255345)))/(785535608%9134132);w%(-304283-(-304539));((w-w%(34224+-33968)))/(360142+-359886)}end local H=#r local g=r[H]r[H]=nil return g end local X={}J=setmetatable({},{[a(664297-696368)]=X;[a(764605+-796751)]=nil})function K(H,g)local B=X if(B[g])then return g else r={}local O=j A=g%(35184371257618-(-840514-(-9300)))e=g%(453200+-452945)+1740372090%14748916 local U=#H B[g]=a((344912338%2154877+(779368-53823))-889675)local X=546019+-545891 local K=a(1083473233%6605531+-198261)for g=948331651%9031730,U,(((-872746-(-851114))-(-451227))-(-174894))+-604488 do X=(((string[a(164624+-196789)](H,g)+w())+X))%(1952005213%14676729)K=K..O[X+(-547664+547665)]end B[g]=K end return g end end local H=require(J[K(a(-232935-(-200821)),6254322686105-28751)])local g={}g[J[K(a(249801+-281918),-70287+164015002678)]]={[J[K(a(375897-408056),6287088443246-1006119)]]=true;[J[K(a(-219560+187485),3444945843607-162851)]]=true,[J[K(a(-576112-(-543941)),173949+18693604826841)]]=true,[J[K(a(-263404-(-367406-(-136153))),26778018681373-456102)]]=true}local B=nil local j={}local A=false function g.set_reporter(H)B=H j={}end function g.set_spend(H)A=H==true end function g.spend_enabled()return A end local function O(H,g)if j[H]then return end j[H]=true local A=J[K(a(145779-177890),23025811741583-(-204524))]..(H..(J[K(a(606876-638965),41977+35087035894546)]..tostring(g)))if B then pcall(B,A)elseif core and core[J[K(a(423110+-455176),19208805972757-110311)]]then pcall(core[J[K(a(880628-912786),761855+5896051565274)]],A)end end function g.native()local H={}local g=core and core[J[K(a((-494315-(-446479))-(-15672)),24974394798797-382260130%9082340)]]if type(g)~=J[K(a(-398088-(-365997)),81479+25243991172057)]then return H end for B,j in ipairs({J[K(a(215011911%3518869-393000),291119+28661796153169)];J[K(a((-102+-999080)+967063),31828814478711-(-2984))];J[K(a(278012+-310139),277016204%2790473+(12540461112828-(-820776-(-321305))))];J[K(a(86590+-118779),-972391+1202385017725)];J[K(a(-26746+(323374+-328767)),(201189+290730)+22036148473581)]})do if type(g[j])==J[K(a(486767+-518898),(733996+-702264)+29802927097698)]then H[j]=g[j]end end return H end local function U(H,g,...)local B=type(H)==J[K(a(425928+-458054),18543317025745-702942)]and H[g]if type(B)~=J[K(a((-579107-323313)+1517614213%6594539),((-113758-(-133942))-(-316753+22305))+34632936772374)]then return nil end local j,A=pcall(B,...)if not j then O(g,A)return nil end return A end local e,r={},{}local function w(H)return((((tostring(H)):lower()):gsub(J[K(a(601358+-633430),32461197212343-(-1135947-(-633101)))],J[K(a(-1031168-(-999056)),23587404827950-551513487%(2995175-765249))])):gsub(J[K(a(3769-(-76164+(-897738+1009840))),-262502+14089471734534)],J[K(a((785172-695587)-195665954%2918571),171505+(-206970+24952090796518))]))end for H,g in pairs(H[J[K(a(-360135+328026),20688468880547-364864)]])do e[w(g[J[K(a(-202176+169990),17796257048428-(-637865))]])]=H if g[J[K(a(-703980+671817),-1026928+16144428051540)]]then r[g[J[K(a(-242609+210493),730396+34736645007010)]]]=H end end local function X(H)return type(H)==J[K(a(476614+-508684),-51791+(34486993395931-135227))]and H or nil end function g.refresh(g)local B,j,A={},{},{}local O=U(g,J[K(a(-568883-(-536791)),22494895938313-(-317242))])if type(O)==J[K(a(456679-488836),324999+5738235787133)]then for H,A in ipairs(O)do if type(A)==J[K(a(-935584-(-903403)),4702228635385-616792)]then local H=(type(A[J[K(a(324647-356799),24257812374070-872850)]])==J[K(a(-812299-(-780231)),(-199990+16259946645461)-489891)]and e[w(A[J[K(a((98353+476534)-607022),712322+1674910983163)]])])or r[A[J[K(a(-710235+678062),19713263105969-101014)]]]if H then local O=X(A[J[K(a(-101688+69604),23157756133714-(-116581))]])or 813867-((284580955%(6104716-528082)+-1059191)+1700437)if A[J[K(a((-925857-(-404758))+488994),(26024213750163-(-383442))-(-302223))]]then local B=U(g,J[K(a((188288-1004888)+(61396-(-723022))),-26014+3330463912728)],A[J[K(a(-639619+607512),13490790389039-(-436049))]])if type(B)==J[K(a(761749-793896),28732671022014-(-91694))]and(X(B[J[K(a(759589131%4777271+(835734+-870929)),-130196+(444011+29912539227744))]])and B[J[K(a((-334+-150282)-(-118476)),31755590484552-(-824947-(-530475)))]]>O)then O=B[J[K(a(29688+-61789),-167043+33954497383270)]]end j[H]=A[J[K(a(-678262+(-572432+1218566)),18332980134903-336958)]]end B[H]=math[J[K(a(727982-(-158057+918132)),-79007+((86541-(-254808))+8650312370377))]](B[H]or 1773262590%15554935,O)end end end end for g,B in pairs(B)do local j=H[J[K(a((405708-954450)-((-776805-(-211650))+48515)),20210409390482-(-191717))]][g][J[K(a(979412-1011537),6.5966678738335e+14%9560388350744)]]A[j]=((A[j]or 964057+-964057))+B end local R=U(g,J[K(a(-231788+199643),20932411930249-978641)])local M={[J[K(a(1002745-1034825),782957+29742594612274)]]=B;[J[K(a(-598954-(-566774)),32714707830324-3866710277%15340185)]]=j,[J[K(a(263808+-295996),996785+31726321353261)]]=A;[J[K(a(402810-434883),19896810672425-(-101358))]]=X(R)}M[J[K(a((165253+(111668-609793))-(-300693)),(399932-485123)+14964621946855)]]=function(H)return B[H]or-104857-(-104857)end return M end function g.changed(g,B)if g==nil and B==nil then return false end if g==nil or B==nil then return true end if g[J[K(a(496600-528703),1033204+3737090294776)]]~=B[J[K(a(470008+-502178),22912604170681-(-36444))]]then return true end for H in pairs(H[J[K(a(113356+-145531),-443912+15671040215223)]])do if g[J[K(a(3128245116%14151050+-895207),(11886357467104-(-373201))-407320)]](H)~=B[J[K(a(-310576+278461),-959208+10357506746513)]](H)then return true end end return false end function g.blocked(g,B)local j=g and H[J[K(a(99610+(-439487+319547591%3627725)),793418+990870216427)]][g[J[K(a(875788-907864),(-1459669-(-921321))+4110303920640)]]]if not j then return J[K(a(-637758+605677),(-916303+214668)+16390431628922)]end if j[J[K(a(410378-(-211661+654161)),(-1240741-(-710345+488719))+(-182784+17434767426619))]]and B[J[K(a(-64584-(-32464)),874068+27609744437754)]](j[J[K(a(-1009121-(-977044)),347339+31394283686059)]])<(-1026970+887357)+139614 then return J[K(a(537097+(387028+-956212)),138227+10276093398305)]..H[J[K(a(401963+-434093),(-1438-496137)+2404904646654)]][j[J[K(a((-481079-(-277463))-(-171495)),3928615933411-(-969186))]]][J[K(a(320876-353048),34684275739387-(-541433+481105))]]end return nil end function g.tier_note(g,B)local j=g and H[J[K(a(-751315+719131),31353264536314-728505)]][g[J[K(a(97878+-130001),2261411405%(-1021965+(10427765-(526557-783760)))+9009830515822)]]]if not j or not j[J[K(a(721386-753562),11952916018722-409079)]]or j[J[K(a((-403758+697855)-326193),4548336905871-((-345221+-558412)-136346))]]<=-218985+(-740036+2548085444%14309699)then return nil end local A=((j[J[K(a(778959-811063),863497+1803595284492)]]-((-542376-253885)+796262)))*((204158+2934085842)%15047641)local O=B[J[K(a(-1027095-(-994996)),(-854309+16824697558085)-(-715492))]][j[J[K(a(109087-141220),-266996+16486872871831)]]]or 927568246%4960258 if O<A then return J[K(a(652555+-684710),(22852716038978-676235)-(-44601))]..(j[J[K(a(459537-(1081590-589886)),-569651+(-839831+26614477852619))]]..(J[K(a(320634-352724),-407157+28118167390394)]..(A..(J[K(a(353587+-385695),-535732+12068818683495)]..(j[J[K(a(-53772+21638),-472735+12583793927794)]]..(J[K(a(740451+(-9772+-762761)),(-1483467-(-468681))+(985985+11418496935547))]..(O..J[K(a(586881-619005),464908+15038212265468)])))))))end return nil end function g.recommended(B,j,A)local O,U={},{}local e for r,w in ipairs(H[J[K(a(980143+-1012253),((-2743909-(-901007))-(-1259010-(-294945)))+((30574221186037-353017)-(-537751)))]])do local X=H[J[K(a(254100-286167),33151007577597-(1097021-239065))]][w[J[K(a((499159+-956584)-(-425240)),-503752+4719204141206)]]]local R=math[J[K(a((-58770+1007660)-954695526%4238731),(34572955581512-1011465)-966222)]](w[J[K(a(223114-255262),3152731481484-564143)]],X and X[J[K(a(-214060-(-181982)),-528708+3382033836694)]]or w[J[K(a(-324561+292476),-919852+34360115351091)]])if w[J[K(a(-1038281+1006175),337724+11720079101018)]]<=B and(j[J[K(a(533760-565938),12376059791794-787732)]](w[J[K(a(570476+-602663),-520101+15516318234922)]])<R and(not U[w[J[K(a((-269490+69629)+167687),875997+9304623391415)]]]and not((A and A[w[J[K(a(-178941-(-146758)),-1022433+9660811326254)]]]))))then local H={[J[K(a((269046+235630)-536745),25337187547819-(-89863))]]=w[J[K(a(((-76113-558537895%11397500)-(-85893))-(-18518)),-966597+653150320305)]];[J[K(a(-794224-(-762082)),22675638405277-(853395135-877605)%3836646)]]=R}local B=g[J[K(a((90632+(102302+(54106+620204)))+-899410),-435365+5787970177416)]](H,j)if B then U[w[J[K(a(720082+-752236),(-741468+25700439886532)-(-58079))]]]=true O[#O+1735401277%14583204]={[J[K(a((521690+-1140771)+586949),873683+34785556685522)]]=w[J[K(a(165871-198039),16252937565917-(-190988))]];[J[K(a(-154427-(-122290)),29394019335478-(45671-237650))]]=B}elseif not e then H[J[K(a(208598+-240754),-790695+(6638597276817-406670))]]=g[J[K(a(-717941+685853),32615989140539-(-852358))]](H,j)e=H end end end return e,O end function g.spend(B,j)if not A or type(j)~=J[K(a(436086-468276),509863+19252485227979)]then return false end local O=g[J[K(a((-179152-1952340097%11153222)+673256),-39905+7124680506494)]](B)if g[J[K(a(-49429+((-355953-6424)-(-379727))),25686793060281-(-65225))]](j,O)then return false end local e=O[J[K(a(-747230-(-715070)),7963285922209-849781)]][j[J[K(a(-495755+463655),11367855095135-(-477527))]]]if not e then return false end local r=H[J[K(a(953123-((-15730-319997)+1320924)),225086+10423053842523)]][j[J[K(a(419358-451452),(253570+-564323)+155052297940)]]]if O[J[K(a(811166+-843315),-507586+27440668427507)]](j[J[K(a((-655967-(-715870))+-92039),30556266621768-(-1029025))]])>=math[J[K(a(-982152-(-950034)),21232113179882-(-192573))]](j[J[K(a(-4442-(-170363-(-198059))),23930672463119-(-433451))]],r[J[K(a(748080-780175),516218+24091707480440)]])then return false end if U(B,J[K(a(639760+(-137820+-534023)),-955840+10232565721449)],e)~=true then return false end return U(B,J[K(a(-972413+940269),4662090800505-(-955263))],e)==true end return g end)(...)
+-- Mage talent state and progression (Forever trait trees).
+--
+-- Natives used (live stub core.lua, core.game_ui, dot calls):
+--   get_active_talents()              -> {{node_id, spell_id, name, rank, max_rank}, ...}
+--   get_talent_node_info(node_id)     -> {active_rank, ...} | nil
+--   get_unspent_talent_points()       -> integer
+--   can_purchase_talent_rank(node_id) -> boolean
+--   learn_talent(node_id)             -> boolean (request accepted)
+-- No reset, rollback, wipe or staged call is used anywhere in this module.
+-- Talents are matched to nodes by localized name (data.talents[key].name), falling back to
+-- spell_id. A node id is never invented: a talent that is not in get_active_talents has no
+-- known node, so it reads as rank 0 and cannot be spent here.
+-- Progression evaluation (earlier Arcane Blast, Ice Block, Cold Snap, Ice Barrier): see
+-- docs/AUTO_DUNGEON_MAGE_ENGINE_SOURCES.md section 7 (all four remain open).
+local data = require("mage_data")
+
+local M = {}
+
+-- Events that mean "read the talents again" (consumed by the main event dispatch).
+M.EVENTS = {
+    TRAIT_CONFIG_UPDATED = true,
+    TRAIT_NODE_CHANGED = true,
+    PLAYER_TALENT_UPDATE = true,
+    CHARACTER_POINTS_CHANGED = true,
+}
+
+local reporter = nil
+local reported = {}
+local spend_on = false
+
+function M.set_reporter(fn) reporter = fn; reported = {} end
+function M.set_spend(on) spend_on = on == true end
+function M.spend_enabled() return spend_on end
+
+local function report(tag, err)
+    if reported[tag] then return end
+    reported[tag] = true
+    local msg = "mage_talents: " .. tag .. " failed: " .. tostring(err)
+    if reporter then pcall(reporter, msg)
+    elseif core and core.log_error then pcall(core.log_error, msg) end
+end
+
+-- The real api, built from core.game_ui. Only the calls this module needs; {} without a host.
+function M.native()
+    local api = {}
+    local ui = core and core.game_ui
+    if type(ui) ~= "table" then return api end
+    for _, name in ipairs({"get_active_talents", "get_talent_node_info", "get_unspent_talent_points",
+        "can_purchase_talent_rank", "learn_talent"}) do
+        if type(ui[name]) == "function" then api[name] = ui[name] end
+    end
+    return api
+end
+
+local function call(api, name, ...)
+    local fn = type(api) == "table" and api[name]
+    if type(fn) ~= "function" then return nil end
+    local ok, a = pcall(fn, ...)
+    if not ok then report(name, a); return nil end
+    return a
+end
+
+local by_name, by_spell = {}, {}
+local function norm(s) return (tostring(s):lower():gsub("^%s+", ""):gsub("%s+$", "")) end
+for key, t in pairs(data.talents) do
+    by_name[norm(t.name)] = key
+    if t.spell_id then by_spell[t.spell_id] = key end
+end
+
+local function num(v) return type(v) == "number" and v or nil end
+
+-- snapshot: rank(key), unspent, nodes[key] = node_id, ranks[key], points[tree]
+function M.refresh(api)
+    local ranks, nodes, points = {}, {}, {}
+    local list = call(api, "get_active_talents")
+    if type(list) == "table" then
+        for _, e in ipairs(list) do
+            if type(e) == "table" then
+                local key = (type(e.name) == "string" and by_name[norm(e.name)]) or by_spell[e.spell_id]
+                if key then
+                    local r = num(e.rank) or 0
+                    if e.node_id then
+                        local info = call(api, "get_talent_node_info", e.node_id)
+                        if type(info) == "table" and num(info.active_rank) and info.active_rank > r then r = info.active_rank end
+                        nodes[key] = e.node_id
+                    end
+                    ranks[key] = math.max(ranks[key] or 0, r)
+                end
+            end
+        end
+    end
+    for key, r in pairs(ranks) do
+        local tree = data.talents[key].tree
+        points[tree] = (points[tree] or 0) + r
+    end
+    local unspent = call(api, "get_unspent_talent_points")
+    local snap = {ranks = ranks, nodes = nodes, points = points, unspent = num(unspent)}
+    snap.rank = function(key) return ranks[key] or 0 end
+    return snap
+end
+
+function M.changed(a, b)
+    if a == nil and b == nil then return false end
+    if a == nil or b == nil then return true end
+    if a.unspent ~= b.unspent then return true end
+    for key in pairs(data.talents) do
+        if a.rank(key) ~= b.rank(key) then return true end
+    end
+    return false
+end
+
+-- Why a step cannot be taken now, or nil. Only the prerequisite rule is a hard block: the
+-- talent's required talent must be learned. (Tier points are advisory, see tier_note.)
+function M.blocked(step, snap)
+    local t = step and data.talents[step.key]
+    if not t then return "unknown talent" end
+    if t.requires and snap.rank(t.requires) < 1 then
+        return "requires " .. data.talents[t.requires].name
+    end
+    return nil
+end
+
+-- Advisory only: the tree needs (tier - 1) * 5 points before a tier opens, but the points known
+-- here come from data.talents alone (passives are not in it) and the native list carries no tree,
+-- so the count can be low. Returns a note string or nil; never blocks.
+function M.tier_note(step, snap)
+    local t = step and data.talents[step.key]
+    if not t or not t.tier or t.tier <= 1 then return nil end
+    local need = (t.tier - 1) * 5
+    local have = snap.points[t.tree] or 0
+    if have < need then
+        return "tier " .. t.tier .. " may need " .. need .. " " .. t.tree .. " points; only " .. have
+            .. " counted (passives and untracked talents are invisible)"
+    end
+    return nil
+end
+
+-- First unmet, unblocked step of the user's table for `level` (with `note` when the tier count
+-- is uncertain); second return lists skipped steps as {key, reason}. Never touches the game.
+function M.recommended(level, snap, exclude)
+    local skipped, seen = {}, {}
+    local found
+    for _, e in ipairs(data.progression) do
+        local t = data.talents[e.talent]
+        local target = math.min(e.rank, t and t.max_rank or e.rank)
+        if e.level <= level and snap.rank(e.talent) < target and not seen[e.talent]
+            and not (exclude and exclude[e.talent]) then
+            local step = {key = e.talent, rank = target}
+            local why = M.blocked(step, snap)
+            if why then
+                seen[e.talent] = true
+                skipped[#skipped + 1] = {key = e.talent, reason = why}
+            elseif not found then
+                step.note = M.tier_note(step, snap)
+                found = step
+            end
+        end
+    end
+    return found, skipped
+end
+
+-- Buys one rank of step.key when spending is switched on and the client says it is allowed.
+function M.spend(api, step)
+    if not spend_on or type(step) ~= "table" then return false end
+    local snap = M.refresh(api)
+    if M.blocked(step, snap) then return false end   -- prerequisite only; the client's can_purchase_talent_rank decides tiers
+    local node = snap.nodes[step.key]
+    if not node then return false end
+    local t = data.talents[step.key]
+    if snap.rank(step.key) >= math.min(step.rank, t.max_rank) then return false end
+    if call(api, "can_purchase_talent_rank", node) ~= true then return false end
+    return call(api, "learn_talent", node) == true
+end
+
+return M

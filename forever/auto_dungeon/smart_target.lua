@@ -1,1 +1,101 @@
-return(function(...)local u={"?X9QJAqwfsSGGf2aenZ==";"Oa!iBZ*e";"Oq1F7WFSuA9";"?5gRfo0cUFGUTTQDONncEqxp+5V8nyEyrj2kv4zLtHZT=","?j6kW7v4Y8eivXr+U","?Ay/c7HhRKDUy6V+w";"O;f\\Xoe,$#D","?ikzTMmxPvA==";"?SJA=","OV1A^[I\"","?lcbRMuqMKvRGq+ImU9+=","?9Con";"?";"O8Ql-\'H.dIB%Bd4","?QiT=";"Ol6u6jOr";"O_a#RH";"?m+bgBcxXeMO=","?q5Y98wpW","?NuYbMjmXWk4=";"Om.\\RRh\'IqY/c","?JQBUAcCyfM==","?wILewTY3";"?o8WvZbBk+Z==","?xmCu/KB7hDL=","?RVkgCAzPqM==","OJrBu^@X^#N","OLn^;6e0P[";"?kD6A88P6";"O,*+\"XCq=";"?EnkS2Z==","O:h!G,>l","O;#[gD<Y!=+Wa=*MT#\\f@`6f10";"Og%RAb","OLse*%","?e5yriSEflA==","O*GVeqT:7";"?xlIgQxgzjZ==","?kj6HEnt=";"Oi-I>o!(oL";"OG41SAZ`]_(h\'c[sG$a_+*Rng_r#bTSRF6Z5q6/Q8+_,_Z$2KY\"2EA2!2193a<JqbspGQ%`2L:P2kH-TkD1mhEX!r>j[BH@I(q\"&-UUJJlYS\'0DT.JB@1G;n","OgQM>G","O4c7J-,N";"O;L1;";"O?t%PlpJB";"OYn7;k>m]lt\"X";"?sVy1F8QHXqy9LhEI/A==";"O76lfq/e","O>,XdS9(Xi","O5,?(S","?rknb0dCDBJx0MIoPWEkr";"O+\'=pYh-Wq\\Yr";"OOEEn+YBCAR%f%_+os&","O5Qd&R/J`3\'g1qK";"OK&rZ_E%8T?MUuF+";"O]3Uh%,M\'R";"Os`$NU\'n:rGQ6;Gs";"?G5O=","Oc.5it0I";"O),^@MIcb","?QQaTbXBA";"OC0rk_!?","O[9ddXp_";"?k1Qhdq1tDcKsvASmREcSs8l1";"?AHTTPXDEpOrVvzrAUMsk757TkPrFofNXzDKsFk4YyLSVGXwyvXEAb3ncFWbbPQrts0/DiZJ8ogm9cwa8QAywnAMNj/u2mAQcRvzJvWYZe8zMBnvvrRHIqLg=";"OfU2/Wl4$S";"?xeSYaaOOhshgV3t=","OIE]!n!0?R";"?D2JKR+nK";"OU)>DP9=e";"?D3hWUyxBeA==","OTI.S)q+";"?j7fNzFo0X4==";"?7mI8opOu5qn=";"?k1FAvnfoRgpc";"O<4EiQ_CJ7";"?tFi9zv80"}local function C(X)return u[X+(60410505907%604211655)%7609499]end for X,e in ipairs({{434022+-434021,1517998577%10397250};{-878963-(-878964);(822644+28970)-851600},{-893836+893851;178160+(-344659-(870338+-1036914))}})do while e[(-826051+(1656423-1006424))-(-1195975-(-1019922))]<e[275672+-275670]do u[e[-724983-(-724984)]],u[e[608440002%3802750]],e[2096848771%(661090+13799936)],e[-146427-(-146429)]=u[e[-862825-(-862827)]],u[e[-854499+((166894428-565402)-(-378590))%(-993153+5245797)]],e[727419-727418]+(45816-45815),e[-590301+590303]-(181488+-181487)end end do local X=string.len local e=type local m=u local C={g=(296690-(715348-357016))+61686,["9"]=-867662+867707;j=271919273%10876770;C=(927044+-1627311)-(-1440555-(-740252)),T=816344-816320;["1"]=569255+-569252;S=6429047%6429021,k=-429845-(-429891);Z=(176860+-1203254)-(-1026442),X=-43232-(-43262),J=-215592-(-215631);m=((70128338415%279398413)%3611669-((432657+-1227371)+1790275))+358911;V=928018-927967;["6"]=968475+-968470;M=(-92553-54466)-(822362+-969413);h=-347187-(-347250);F=-625599-(-625637);y=648753+-648693,["8"]=354879-354854;z=6511-6484;U=660699-660659,f=((-347734+44366)-(-786015))+-482586,n=-526524-((-488456+-205583)+167507);K=-890700+890749,G=304514-961893929%6086009,a=((1776279-878991)-86148)+-811098;l=((247918-527087)+207332)+71838;R=(129848-15547)+-114244;e=(-501366+-524741)+1026165,t=2333038148%12679555;B=(81887985380%2099898413)%16342544,["/"]=177343+-177300;u=481081-481067;i=763977+-763956;["5"]=(-980493+994246)-13743;P=(796947+-821952)-(-679974-(-654956));s=610619-(-502780+1113366);E=797281-797272,["2"]=82416-2188506698%11108753;A=(292407498500%1962538335)%(4456089005%23507881),D=(570489+15777217)%16347650,W=310776+-310765,O=((117297+-377103)-(-351289))+(745650+(95666+-932747));p=175188-175141,H=-405496-(-405502);v=1240057820%14940455,["3"]=384200+-384178,o=-118591-(-118608),x=396801-396786,c=271053+-271035,N=382473+-382432;r=(18726306987%115687038)%7745680;["7"]=1656558709%13359344,d=-325792+325827,Y=((-2575415-(-872520))-(-880168))+822758;Q=-1030093+(1052259-22162),["+"]=154353-154333;b=232779218%4952748,["4"]=605966-605966,q=2627905946%((-165460+13332310)-832110)+(-291202-315105),L=138517-138505,w=2644450094%16223620;["0"]=815840733%5367373;I=(((-718529+1197531)+-1304893)+1668049)-842108}local Q=table.insert local h={A=171228+-171203,H=13950464%1992923;d=(114992014584%463717112)%11347197;[";"]=(-883662+-20756)-(-904491);["#"]=161200908%((-750077-(-894524))+(((344625349-207800)-(-46083+(40310-369624)))-387930)%2142716),O=693987+-693946;g=-876924-(-876955);["="]=310886+-310884;I=990671-990623,["\""]=1494826644%8036702,["4"]=381711-381679,c=350866243%5397941;["?"]=355155541%4439444;K=-715149-(-715200);j=((1942672010072%11773806878)%102400959)%7228673;[":"]=15650968%7825479,Z=185045+-184970;["%"]=(-928616-(-382441))-(-546255);["9"]=-507586-(-507651);["/"]=2997927563%16031698;[")"]=769725+((899704+-1490475)+-178878);["1"]=-234288+234341,["+"]=3013283481%13822401;n=1327425014%(3766878100%15923850),["5"]=(-628861-(-692535))+((1483448-479919)+-1067173),["!"]=(-944661+732260)-(-212421);["0"]=148625822%3302795,p=((-365596+974404)+-344282)-264464,["&"]=-990823+990879;["6"]=38107633%4763448;E=-150413+150484,L=3288059818%16039316;["@"]=446422+((-595042+142012)+6653),T=(911842+2436581280)%13928532;f=2212853203%13171745;[">"]=662187-662181;r=-290560-(-290599);["-"]=(-616734+1606227)+-989486,u=2069850602%13012783+(86931274%(380095404%10372502)+-839996),t=452235913%7933962;h=-181616+(602993-421362),["$"]=1963624291%13178686,S=-687291+687375;["^"]=690954562%11515908,k=-988057+988123;["2"]=(1385365-434642)-950664,Y=490454-490404,_=-138181-((329483-466177)-1516);F=-289466-(-289508),["]"]=-976274-(-976274),N=1253837349%14751027;X=995290579%12137689,m=851730727%(4395592525%19012508),["("]=360974432%(269609208%8566236),M=33762396%432851;V=2178012660%13872692;s=-678679+678737,o=2956309976%15725053;a=-705580+705584,i=743399+-743372;["\\"]=930113-930052,P=(390145-(-460173))-850272;R=725737789%5039140-101569;l=(-716468+518304)-(-198173),D=261949549%1138911;["."]=(111978+-264954)+152989;["<"]=461738438%2922395,G=-814151-(-994509-(-180347));B=(945802+1843125497)%8865727;q=2743839387%(1416648202%17795515),b=94011-((10032061336-(-1040137))%668916429)%5476865;["["]=(1184235-226802)-957381,["`"]=2000226378%10257571,[","]=2801561827%13800797;C=-299226+299261,["8"]=-671878+671948,U=735008+-734951;W=2333423874%11551603,["\'"]=685255+-685254;J=-250738+250772,Q=935317+-935262,["7"]=541576358%(-777184+((-781228+7758582)-1042300));["*"]=(-304239-(915771-388989040%3109399))+(-962477+1868386),e=(46289355057%492576622)%2551751;["3"]=-507652+507676}local g=math.floor local K=table.concat local o=string.char local t=string.sub for u=809919+-809918,#m,145248-145247 do local s=m[u]if e(s)=="string"then local e=t(s,2474206345%11454659,1032370171%5294206)if e=="?"then s=t(s,(-863996+932134)+-68136)local e=X(s)local h={}local N=(474955+411432423)%(3408329-606238)local w=536718+-536718 local M=39310+-39310 while N<=e do local X=t(s,N,N)local m=C[X]if m then w=w+m*((819316100%5320234)^((1257386601%6760143-M)))M=M+((567535+-1403041)-(991355+-1826862))if M==(-874426+1395831)-((6736923162%59695719)%7078632-(1024374-93565))then M=745146+-745146 local X=g(w/(600507-534971))local e=g((w%(500130+(161351+(5645-601590))))/(489138-488882))local m=w%((144304213047%(203118317266%2334776581))%(2828791755%14898434))Q(h,o(X,e,m))w=(78677-(-570943))-649620 end elseif X=="="then Q(h,o(g(w/(-507026+572562))))if N>=e or t(s,N+(-113509+113510),N+(-828228+828229))~="="then Q(h,o(g((w%(120444928%537408))/(121055+-120799))))end break end N=N+990784601%9526775 end m[u]=K(h)elseif e=="O"then s=t(s,2948048210%12930036)local e=X(s)local C={}local N=-556539+556540 while N<=e do local X=(e-N)+(67214+-67213)local m=X>=-492197-((242158+-586760)-147600)and 3765510037%15002032 or X local u=2072677509%(4015690889%16892114)-759310 local K=m>121496-121495 for X=(848839-(76262743168%2460304581)%12450175)+(-671070+743494),152043678%636166,972958209%3800618 do local e if X<m then local m=t(s,N+X,N+X)e=h[m]if not e then K=false break end else e=659206660%5885773 end u=u*(-6509+6594)+e end if K then local X=g(u/((240688+(-241242+6264678550))%27164786))%(2376536121%11370985)local e=g(u/(-77720-(-143256)))%(302101854%1924214)local h=g(u/(343576-343320))%((451912681-131655)%4302674)local K=u%(-355207-(-355463))if m==-691485-(-691490)then Q(C,o(X,e,h,K))elseif m==148696+(((-99980-(-234155))-(-662785))+-945652)then Q(C,o(X,e,h))elseif m==1096678655%5510948 then Q(C,o(X,e))elseif m==((-783825+(-505335+1660794))+-1169998)+798366 then Q(C,o(X))end end N=N+m end m[u]=K(C)end end end end local e,m do local X=math[C(715267+-726350)]local u={}local Q=string[C(-1044825-(-1033733))]local h=99294+-99294 local g=table[C(380897+-392023)]local K={}local o=(147517-959330)+811815 local t=math[C(-564730-(161601+-715235))]for X=(-1709555-(-979121))+730435,(3037596114-734501)%12813761,3505997461%16695226 do u[X]=X end repeat local X=t(-740182+740183,#u)local e=g(u,X)K[e]=Q(e-4056698290%16291961)until#u==737080-737080 local s={}local function N()if#s==-911383-(-911383)then h=((h*(-558701-(-558834))+(14040533367975-618604)))%(35184371818926-(-269906))repeat o=(o*(-938690-(-938853)))%(1812268289%14854656)until o~=762989-762988 local e=o%((330619-(-134179))-464766)local m=(559002+-558989)-((o-e))/((-556385+-56910)-(-613327))local u=(X(h/(-106387+106389)^m)%(4295603043-635747))/((-1414681-(-902235))-(334268+-846716))^e local C=X((u%(-110457-(-110458)))*(-436258+963464785993%(4301143371-(-64622))))+X(u)local Q=C%(1328788256%9770020)local g=((C-Q))/(((-903493+259908)+76345825)%363638)s={Q%(-391411+391667),((Q-Q%((1381326531-(335347+(-939443+2003909796%8106735)))%11503201)))/(417793+-417537),g%(1763676838%(6823096-(-346321)));((g-g%(1173924191%4995421)))/(22202768%1387657)}end local e=#s local u=s[e]s[e]=nil return u end local w={}m=setmetatable({},{[C(((-909786+347542)+1435365)-(841362+42889))]=w,[C(465592-(-964323+(442636607%(-838658+91111825)-(-605643)))%((192067+1402482)-(-395864+522984)))]=nil})function e(X,m)local u=w if(u[m])then return m else s={}local e=K h=m%(-925798+35184373014630)o=m%(-339830+340085)+(757836-757834)local Q=#X u[m]=C(-787109+775996)local g=-500550+500612 local t=C((-154311+-126696)+269894)for m=361481-361480,Q,(245323+-356863)-(-111541)do g=(((string[C((801705+-1296879)+484090)](X,m)+N())+g))%((579130-(-423994))+-1002868)t=t..e[g+(935341+-935340)]end u[m]=t end return m end end local X={}X[m[e(C(940807+-951878),1772830689270-(-88762))]]=m[e(C(414129-425268),(827001+(179771+11017422573528))-975814)]X[m[e(C((-14859+-738617)+742389),-325424+(13715486237193-(-1008062)))]],X[m[e(C(320106-331180),543706+8355623324979)]],X[m[e(C(-663101-(718430+-1370415)),225151+30725613511691)]]=-952827-(-952867),-98061-(-98069),322179-(334688-12512)X[m[e(C(-210316-(-199226)),1448579200328-(-647766))]]={{m[e(C(440164+(-269294-181977)),864024+30766989469635)],-664069+664071},{m[e(C((-471556-(-82579))+377884),22619095554632-14168)];929016979%13865925},{m[e(C((329451-(-351411+1174185793)%13967604)+(926013-710893)),-440971+5490521641473)];1616073825%13355982};{m[e(C(-937659+926595),400583+(332057+(1288177818322-431759)))];105174+-105173}}X[m[e(C(-270785+(2614597535-(-998271))%(12746937-(-665043))),538828827263-(-874942))]],X[m[e(C(-320151-(-309030)),-107625+8893382251830)]]=(((33958609955387%(2041264854748%((185570036170-(-266595))-473066)-295209))%1837244314-(-565800))%7938507+((745424+103762)+-1107130))-191312,((-871245+529575)+(-907010-(-884410)))+364271 function X.new(u)local Q={[m[e(C((-1696302-((348735+-439077)+(-1018018-(-455523))))-(-1032348)),12346191997932-(-535618))]]=nil;[m[e(C((1034091+-1666906)-(-621714)),52761+5226541779790)]]=nil,[m[e(C(-632548-(-621446)),-991199+10776914346082)]]=nil;[m[e(C(365810-2577796021%13782990),11134581516013-236913)]]=false}local function h(X)if u[m[e(C(((217904-(-72731))-56643)+-245074),-846083+5868313457095)]]then u[m[e(C(-526258+515144),376538+27843301361911)]](X)end end local function g()if Q[m[e(C(((441800+181888)+(265480-586085))+-314183),98858+14322152447950)]]then return true end if Q[m[e(C(751981+-763115),(297699368%(-357793+5966498)+34233783003182)-931264)]]then return false end local g,K,o=pcall(u[m[e(C(-227149-(-216054)),5693776668906-324372)]])if not g or type(K)~=m[e(C(756279-767357),(1492060-634316)+(202349+17272670263627))]or type(o)~=m[e(C(286139-297270),30196573855623-261058)]or type(K[m[e(C((1309183-(1680737-736337))+-375856),33809086057591-798980)]])~=m[e(C(778720+(-1298873-(-509030))),(-37762+-150677)+32753150033122)]or type(o[m[e(C(-688869-(-677733)),791267+21750993193938)]])~=m[e(C(726640-737739),336725+16476596017908)]then Q[m[e(C((1565262-974921)+-601474),275327+27670968054475)]]=true h(m[e(C(-377695+(442776573-238688)%11337725),-367161+28193777064361)])return false end local t,s=pcall(K[m[e(C(505936-517051),975372+4998806424548)]],K,X[m[e(C((1495404-805240)+-701284),((-12533+(-124435-(-75263)))-577130)+26709526271744)]])if not t or type(s)~=m[e(C(-32101+327269494%1983324),419278+22723791973364)]then Q[m[e(C(-588437+(95781+(23944305-(-172894)))%3376520),-553344+8537109354542)]]=true h(m[e(C(995330+-1006468),903181+9343049781685)])return false end Q[m[e(C(-27364-(-16253)),15632020292638-865662)]],Q[m[e(C(-95732-(-84613)),-961124+29372662261450)]],Q[m[e(C(-680593-(-669523)),14736312106519-(-816097))]]=K,o,s return true end function Q.tick(u)if not g()then return false end local K,o=Q[m[e(C(-1045098-(-1034030)),-175989+28487001253963)]][m[e(C(286510-297604),8593225720259-(-880021))]],Q[m[e(C(-775971-(-764885)),23956409954942-491631)]]local t,s=pcall(function()o:set_mode(K[m[e(C((199645+-402939)+192203),27681033698575-(-550625))]][m[e(C(-1008521-(((452068-783886)+278079)+-943670)),716914+30528756272733)]])o:set_damage_enabled(true)o:set_max_range_damage(X[m[e(C(683343+-694406),-34356+7905916654011)]])o:set_pull_mode(K[m[e(C(950243+-961348),-548432+26336428073129)]][m[e(C(404575+((-84403+-875144)-(-543892))),987413+17067290352852)]])o:set_pull_allowed(false)for X,u in ipairs(X[m[e(C(-685009-(-673891)),-964235+28896699631621)]])do local Q=K[m[e(C(1008215+-1019280),29972079952942-(-72996))]][u[981258+-981257]]if Q then o:set_weight(K[m[e(C(125792-(-630062-(-787499-(-20547)))),808580+34716778611057)]][m[e(C((421586+-892546)-(-459871)),24740931351847-(-401131))]],Q,true,u[-161916-(-310698+148780)])end end o:set_weight_multiple_hits(K[m[e(C(-45195+34107),119092+(294107+4848935122213))]][m[e(C(741556-752659),11054153125551-(1387045-758787))]],true,u and X[m[e(C(683381-694506),25211450795498-(-336473))]]or X[m[e(C(-352134+341065),4584023940794-(403971+-221296))]],X[m[e(C(((898046+-335624)+389871)+-963421),-61126+21267667372624)]])end)if not t then Q[m[e(C(-937641-(-926575)),(-474552+1135314)+13953789832225)]]=true Q[m[e(C(552654+-563758),9791245266389-730139)]]=nil h(m[e(C(572801+(479171+(((1508131056372%(838192470889%33528267186))%270357183)%10744349+-1750881))),-784219+14111157995141)]..tostring(s))return false end return true end function Q.pick(h)if not Q[m[e(C(327197-338274),9738851405431-1002427)]]or not Q[m[e(C(1035714-1046820),48164+10576625517618)]]or#((h or{}))==351691+-351691 then return nil end local g,K=pcall(function()return Q[m[e(C(((439555-(-494628))+-1136554)+(291575-100312)),13232615486310-911090)]]:get_targets(X[m[e(C((-429014+662564)-244660),(19094+-267265)+(1981731152285-(-121284)))]])end)if not g or type(K)~=m[e(C(217228-228352),1010237+(14085419633336-1002682))]then return nil end for X,Q in ipairs(K)do local g=u[m[e(C(-13088-(-1979)),((60830+516111)-999511)+(14948561962108-(-864779)))]](Q)if g then for X,Q in ipairs(h)do if u[m[e(C(468079-(-679464+1158619)),-149422+1440000424089)]](Q)==g then return Q end end end end end function Q.release()local X=Q[m[e(C(-388842+377705),-954376+((19831877345462-476493)-(135457-443334)))]]Q[m[e(C((-727515+(847844-624813))+493349),-614232+14946815163374)]]=nil if X and type(X[m[e(C(899971+-911098),(19720752217373-(-903503))-664059)]])==m[e(C(574516+-585645),-1039754+27240608193293)]then pcall(X[m[e(C(-507633+496501),(53005+-779674)+4685456932521)]],X)end end return Q end return X end)(...)
+-- Smart target selection (0.22.0): the Target Selector module ranks the enemies, Auto Dungeon
+-- decides which of them it may attack.
+--
+-- API (live stub common/modules/target_selector.lua, common/utility/ts_override_helper.lua):
+--   * ts:create_session(name) is the SESSION override: it sits on top of the user's own Target
+--     Selector settings, expires 500 ms after we stop refreshing it and never rewrites them.
+--     The permanent setters (ts:set_weight ...) are NOT used: they would change the user's
+--     settings for good. Only one session is active at a time (another plugin may hold it).
+--   * target_selector:get_targets(limit) returns up to 3 best targets (colon call).
+--
+-- Never pulls: pull is set to DONT_PULL, and a ranked target is only accepted when it is in the
+-- candidate list the caller built from the tank's fight (and what hits us), so an unpulled
+-- pack the selector likes is never attacked. No candidate ranked -> the caller's own rule.
+local M = {}
+M.SESSION_NAME = "BLIZZ Auto Dungeon"
+M.RANGE, M.SPLASH_YD, M.LIMIT = 40, 8, 3
+-- weight enum key, value. THREAT: less threat of ours = more weight (never pull from the tank);
+-- TEAM_TARGET_FOLLOWUP: the party's most-targeted enemy; HEALTH_DECREASE: lower % first (the
+-- 0.10.4 rule: finish the weakest); CLOSE: nearer first.
+M.WEIGHTS = { { "THREAT", 2 }, { "TEAM_TARGET_FOLLOWUP", 4 }, { "HEALTH_DECREASE", 3 }, { "CLOSE", 1 } }
+M.SPLASH_CASTER, M.SPLASH_MELEE = 3, 1
+
+--- host: load() -> ts_override_helper, target_selector (or nil, error); guid(unit); log(message).
+function M.new(host)
+    local self = { ts = nil, selector = nil, session = nil, failed = false }
+
+    local function report(message)
+        if host.log then host.log(message) end
+    end
+
+    local function ready()
+        if self.session then return true end
+        if self.failed then return false end
+        local ok, ts, selector = pcall(host.load)
+        if not ok or type(ts) ~= "table" or type(selector) ~= "table" or type(ts.create_session) ~= "function"
+            or type(selector.get_targets) ~= "function" then
+            self.failed = true
+            report("Smart target selection unavailable (Target Selector module not found); using the built-in rule.")
+            return false
+        end
+        local made, session = pcall(ts.create_session, ts, M.SESSION_NAME)
+        if not made or type(session) ~= "table" then
+            self.failed = true
+            report("Smart target selection unavailable (no Target Selector session); using the built-in rule.")
+            return false
+        end
+        self.ts, self.selector, self.session = ts, selector, session
+        return true
+    end
+
+    --- Refresh the session (every update tick while fighting; each call renews its 500 ms TTL).
+    function self.tick(caster)
+        if not ready() then return false end
+        local e, s = self.ts.enums, self.session
+        local ok, err = pcall(function()
+            s:set_mode(e.mode.SILENT_AUTO)
+            s:set_damage_enabled(true)
+            s:set_max_range_damage(M.RANGE)
+            s:set_pull_mode(e.pull_mode.DONT_PULL)
+            s:set_pull_allowed(false)
+            for _, row in ipairs(M.WEIGHTS) do
+                local name = e.weight[row[1]]
+                if name then s:set_weight(e.context.DAMAGE, name, true, row[2]) end
+            end
+            s:set_weight_multiple_hits(e.context.DAMAGE, true, caster and M.SPLASH_CASTER or M.SPLASH_MELEE, M.SPLASH_YD)
+        end)
+        if not ok then
+            self.failed = true
+            self.session = nil
+            report("Smart target selection stopped: " .. tostring(err))
+            return false
+        end
+        return true
+    end
+
+    --- The best-ranked of `candidates` (a list of units the caller may attack), or nil.
+    function self.pick(candidates)
+        if not self.session or not self.selector or #(candidates or {}) == 0 then return nil end
+        local ok, ranked = pcall(function() return self.selector:get_targets(M.LIMIT) end)
+        if not ok or type(ranked) ~= "table" then return nil end
+        for _, target in ipairs(ranked) do
+            local guid = host.guid(target)
+            if guid then
+                for _, candidate in ipairs(candidates) do
+                    if host.guid(candidate) == guid then return candidate end
+                end
+            end
+        end
+    end
+
+    --- Hand the Target Selector back to the user's own settings at once.
+    function self.release()
+        local session = self.session
+        self.session = nil
+        if session and type(session.destroy) == "function" then pcall(session.destroy, session) end
+    end
+
+    return self
+end
+
+return M

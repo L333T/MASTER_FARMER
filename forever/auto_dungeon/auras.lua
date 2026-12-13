@@ -1,1 +1,289 @@
-return(function(...)local r={"TWTd@RG>";"LB7YQV0fDMbbP","LGuW1/6q6K0Q1";"LvW07DC==","T2+L7tIFmdO/8","LZE47Hs2A","LNMNhyXk9","TB5>TUbTA","LfE/QRxYQl9cr";"T\'jQ!#<_Y","Td+If<6\\l\"V";"LlhOQ0gnrDWsw";"LWYbZZ+K+";"LBK4DH7056FRI";"Tc&=^eQ3\'phC#","Lger4/MwqDgTl","T-\'LS\"Yi_40&E","L";"T.12,ceTT","Ta4O7&","L/KoduNi=","TDe_4\\O-GWtY?","TYdr6Wn!:pHd]";"Lv2LLGz==";"LVmiVdTDI";"L0Ds6txKw","TS-Z.KrTt!kKu";"TnGQ4X:\"_8/aYeP","T@paKf","LGdxcD4aA";"Tc(.1Egk1Td","L1ZXY9hVMRSV=";"Ta%OXRNH^";"T[:7A#d#","LBYaoXdO0rV==","LxX5Q13VAGoIV";"L+JXPYkjBQxZa","Tm]ac(g@k","TEO8j2\"V#";"T7\"\"lV^?VX(O%","LcHJUUPTE","LoCKwoedJ2qvK","LDdNJX/6=","TJ5Z\\g<%nlS","LtGB9jmmv";"TCL(9h*-\"";"TU5o1PElK7ng1ELSF]\\";"LfjkTfjqWK5OF";"Lk47n/z==";"Tpj\"]!DY.J7?2","T,t-u$mI!Z","T#^glL1eA[^l1iTbo1%YoV8c,H<E0oP%<g^";"Tpa,MK","LY9AqSDSZ6Zoa";"TjdW%J:gnil";"LttwpRJ2sLzh/";"LothaR+Xv","TP?M0kp[.";"Lq1ZZsB2MQKnr","Tu\'Z<3";"LCqWOzalx9juq"}for X,M in ipairs({{-330580-(-330581);541558-541497};{((-941215-(-968990))-703025)+(341927+430210665%4622337),2221335987%11878802},{661904+(895257+-1557147),(-929550-76466)-(-190053-816024)}})do while M[1001510+-1001509]<M[-247217+247219]do r[M[3351487777%16112922]],r[M[666179-666177]],M[634774+-634773],M[1542592074%11775512]=r[M[839485314%(8682+6549797)]],r[M[99929485%11103276]],M[3003388521%(139355008%24709540)]+((480863+-157449)-323413),M[62088-62086]-((123984-162502)-(-38519))end end local function e(X)return r[X-(435537+(-1308165-(-887096)))]end do local X=r local M=string.sub local s={H=-208967+(221448+-12435);M=-396210+396292,["^"]=1170719541%4877998,["1"]=433373-433300,g=242229-242162;O=861592+-861553,m=698954+-698878,["2"]=796720-796703,N=(267759+-812628)-(-544901),T=2144386721%(375948+13919963);["+"]=2540196044%(235064+12791582);[">"]=84822299%1073699;["@"]=-623788-(-1130872-(375557-882612));h=666527-666517;S=-554126+554161;[":"]=91551-91514,A=66549-66487,["&"]=-193914-(-193982),V=-267967-(-631271+533673009%7017234),["0"]=918144-(-238622+1156750);[")"]=(-60011-757754)+817776,["5"]=2652405590%10915249,l=2718048482%12188558;Z=-100147-(-100170),D=653269-653243;p=((-19388-757126)+1235807)+(795321+(-252485+-1002117));a=801449+-801418,["["]=1142647108%(730182+6787233);J=677984-677970;f=143438+-143431;["?"]=2767104121%13432544;B=-40824+40885,d=(531428+803716556)%(-690461+6124569),["<"]=1083158177%14442108;t=(-1151177-(-549706))+601546;G=357212+((-479699-641741)-(-764283));["("]=-252033+252048;o=-988320-(-988323),["\""]=-582763+582797,Y=(27686280982%461576350)%11055519;F=-188319-(212506-400889);k=-685051+685064,[","]=-917538+917560;L=-813063-(-268913-544215),[";"]=-405089-(-1154244-(-749149));["/"]=1029908184%5753677,u=368523+(-1314663-(-946145)),["`"]=(272877+-1130301)-(-857466);s=-658192+658210,r=-788413-(-788472),I=-63252+(1101456-1038124);n=2237850351%(942740823%17913372),E=925229+-925163;e=-249041-(795572-1044682);c=1345872083%9281876,["!"]=3377773687%13620055,["\\"]=((((50514356334037-(67551849%2153337+-1308000))-588862)%304303421344)%2221150979)%15710637;["4"]=-473686-(-473742);["7"]=827343888%9401635,["*"]=-646415+646453,Q=1892111170%8085945,b=385052-385008;K=194869+-194826,["8"]=65409-65385;["]"]=-886620+886674;i=2167164928%9463602;U=277386579%1260848,W=-915888+(((128584+-1055189)+1189006)+592183189)%2538754;["$"]=59065-59015;X=-415564-(-415624),["9"]=1427987817%((871887+-1640195)+15643181);P=2059710979%11702903,["."]=-387965+388023;["-"]=350097-350093;["="]=-502586-(-502611),_=204175-204142,["3"]=20983+-20899;["#"]=521582+-521555;["\'"]=193149009%754488,["%"]=2302886322%13159350;["6"]=(143178+(-563512-79122))-(-499501);R=-137437+137486,q=(93833095461%(317825764181%((480937+416807952197)%(2495265611-(91273-761293)))))%12580133;j=438685-438683,C=84456626%8445659}local v=table.concat local R=table.insert local j=string.len local c=math.floor local b={D=877903+(-1066020-(-188142));u=((1888964-(-88608))-966577)-145631484%1185414;v=-430359+430383,K=314385-314363;J=-58741-((-293117+(564952958%6887056-(-945152-(-372482))))+-552707),h=252124085%1385297;n=(29101054592%1323506766)%15381323;T=247913+-247870,["5"]=-809468+196950880%1343434,["6"]=359705-359697;o=1965908847%7832306;c=1020935-1020889,E=231040-231019;["+"]=789067+(-390540+-398485);R=3336621017%13454117;["/"]=695134+-695079;["1"]=115566667%(-804929+3846157),C=(-1422449-(132734-601825))-(-953374),G=1147518768%6202804,["8"]=344847-344829;l=-866168-(-866179),z=67489896%1143896,A=358554405%14939765;["7"]=(415278137-789605)%11842528;N=1427867074%7322395,M=-595299+595325,L=534911433%7132152;["2"]=1249078402%11783758;P=-146346-(-146353),S=151075+(-561598+((-861423-(-872503))-(-941159+((1007821+209402294)%4275397+-373980))));Q=854473+-854460,a=-395401+395462,g=83620-83616;w=2263750610%13803357;Z=777515-777457;t=-565412+(364503-(-200919));r=16618+-16588,q=143226+(-108872-34352),["0"]=89853+-89816;x=1045973-1045968,["4"]=1816875642%15662721,O=(-286129+-320667)-(-606813);W=-98667-(-98706);j=-461158-(-461217);f=1029677495%7920596,b=593433030%2937787,s=798937+-798902,I=459909-459895;F=(207901641-(-942233))%7458708,p=75216+-75176;i=207073628%4930324;d=3315596549%(-450323+17111612);B=946989+-946966,k=840649-840589;V=(-103827+-715206)-(-819033);y=251428608%14789916,U=725770+-725707;H=847798+-847754,m=-136951+(85577+51383);Y=(-926293+(830376-120845))-(-216815),["9"]=-454689-(-454718);X=336844-336817,["3"]=988787-988730;e=200835-(-261573+462396)}local i=string.char local g=type for k=881501-881500,#X,48854765%1744813 do local P=X[k]if g(P)=="string"then local g=M(P,(-344265+951977)-121991941%735662,194435882%1887727)if g=="L"then P=M(P,(664577+-1326402)-(-661827))local s=j(P)local g={}local I=917791+-917790 local r=-321705-((-352166+-11865)+42326)local e=1151564040%(2472860840%22002953)while I<=s do local X=M(P,I,I)local v=b[X]if v then r=r+v*((260927+(-101236-159627))^(((796728-796725)-e)))e=e+(489301+-489300)if e==78180268%840648 then e=2066823444%(15882205-(-785726))local X=c(r/((1014761-630502)+-318723))local M=c((r%(206643256%2245410))/(258944185%(2055652176%13204665)))local s=r%(122074+-121818)R(g,i(X,M,s))r=-919049+919049 end elseif X=="="then R(g,i(c(r/(626521+-560985))))if I>=s or M(P,I+(459032673-(-729152))%15853856,I+369313264%(11754769-563458))~="="then R(g,i(c((r%(432105680%(1354520832%8897038)))/(-440677-(-440933)))))end break end I=I+(432766-432765)end X[k]=v(g)elseif g=="T"then P=M(P,-602525+(135993+466534))local b=j(P)local g={}local I=222122+-222121 while I<=b do local X=(b-I)+(171890-171889)local v=X>=998644-998639 and 54876-54871 or X local j=1016870+(-907583+-109287)local k=v>-800690-(-800691)for X=2038545180%(28754+(((590476+8414690)-(-663181))-(-10257))),702402-702398,(787191+-1649438)-(-862248)do local R if X<v then local v=M(P,I+X,I+X)R=s[v]if not R then k=false break end else R=1029084-1029000 end j=j*(756188167%9694719)+R end if k then local X=c(j/(194464425%25383887))%(-331362+331618)local M=c(j/(365958091%7467195))%(686414-686158)local s=c(j/(848975+(46808-895527)))%(229050+-228794)local b=j%(-7211-(-7467))if v==(-653635-(-400566))+253074 then R(g,i(X,M,s,b))elseif v==3965675476%16120632 then R(g,i(X,M,s))elseif v==1093599300%6877983 then R(g,i(X,M))elseif v==-1026942-(-422227-((1461739-51004)-806018))then R(g,i(X))end end I=I+v end X[k]=v(g)end end end end local I,P do local X=(780084-((358103+-309556)-(963293-861026)))-833804 local M={}local s=math[e(-862144-(-876668))]local v=math[e(972741+-958230)]local R=string[e((338270058213%1433379906)%12082761)]local j=438453930%2170564 local c={}local b=table[e(792829+-778302)]for X=842595+-842594,-83379+83635,631764-(-697791+(-106775+1436329))do M[X]=X end repeat local X=v(((91724597608-(-407752))%1292009844-255387)%6056891,#M)local s=b(M,X)c[s]=R(s-(766425+-766424))until#M==-34093+34093 local i={}local function g()if#i==-503532+503532 then X=((X*(-85682+85811)+(467538+(10822806050516-528151))))%(-686049+((35184373054222-248766)-30575))repeat j=(j*(-811207-(-811293)))%(-695358-(-1013897-(-318282)))until j~=310572605%4635412 local M=j%((901345-806553)-94760)local v=46312181%353528-((j-M))/(872845+-872813)local R=(s(X/((-62537-536761)+599300)^v)%(-500793+4295468089))/(1739696590%8876003)^M local c=s((R%(742967+((-488798-993382)-(-739214))))*(-810194+4295777490))+s(R)local b=c%(843114-777578)local g=((c-b))/((958179+822751477)%4550520)i={b%((511170+(2922107842-621804))%11595226);((b-b%(-36679+36935)))/(-593028-(227177+-820461)),g%((330041991-(-916585))%1378993),((g-g%(-306518-(-1164325-(-857551)))))/(2377930142%16287191)}end local M=#i local v=i[M]i[M]=nil return v end local k={}I=setmetatable({},{[e(-344571-(1034173+-1393260))]=k;[e(242255-227746)]=nil})function P(M,s)local v=k if(v[s])then return s else i={}local R=c X=s%((35184372455838-(-605290))-972296)j=s%(930325-930070)+(-483257-(-483259))local b=#M v[s]=e(839340419%5245787)local k=37452594%309524 local P=e(-256099+270598)for X=-782847-(-782848),b,1184602681%13162252 do k=(((string[e(378392635%15135126)](M,X)+g())+k))%(595135390%((-1553944-(-207692+-374478))+6983240))P=P..R[k+(-235536+235537)]end v[s]=P end return s end end local X=require(I[P(e(((-755210+282336)+(567138+(-514915-535757)))-(-970936)),239893+24715435647298)])local M={}local s=98834-(-534721-(-633355))local v={[I[P(e(1398394456%(-542818+9393324)),34845370245440-96060)]]=false;[I[P(e(57739+-43225),1179987746331-(-690341))]]=false;[I[P(e(758022+-743493),73883+6169430180901)]]=(-1696067-(-916521))+779546;[I[P(e(902051+(-1545637-(-658093))),-805681+906969401919)]]=-69718-(-69718),[I[P(e(108055284%1284173+-170239),(-491673+((669330+25641331851715)-563064))-((-149536+((-589433+1156189)-982586))+979847))]]=1026001+-1026001}local function R(X)local M,s=pcall(X)if M then return s end return nil end local j=nil local c=false local function b()if c then return j end c=true local X,M=pcall(require,I[P(e(513477-(-419691+918696)),(17516348722618-41963)-490003)])if X and type(M)==I[P(e(-309265+((-643463+858926)-(-108284))),887642+5777282160409)]then j=M else j=nil end return j end local function i(X)if type(X)~=I[P(e(374211399%(5476980979%23639616)+-914175),30090871801156-67063)]then return nil end local M=X[I[P(e(1203911826%13376637),30950362352067-(-92889-356726))]]if type(M)~=I[P(e(648344008%8206703),-823542+13512818170089)]then return nil end return{[I[P(e(-731174-(-745660)),-313067+(-167101+(1509142390%(4174978517%20135994)+27172219660241)))]]=M,[I[P(e(171465247%1648565),12552211760910-781343)]]=M;[I[P(e(776123-761649),-377863+34791709672479)]]=((tonumber(X[I[P(e(376147-(267640+94037)),4685440442933-708461)]])or 549464+-549464))/(-608805-(-609805)),[I[P(e(393189+-378698),17012307633720-(-126940))]]=tonumber(X[I[P(e(588636846%10702224),743969+28742432900698)]])or 1319663709%5971329,[I[P(e(-637334-(-651859)),1047350+8667939254587)]]=tonumber(X[I[P(e(-949009+963484),13179022559026-(-478890+1348235))]])or-527255-(-527255)}end local function g(X)if X then return{[I[P(e((269572983251%1996907173)%8145113),-201701+20997760202349)]]=true,[I[P(e((3805033279%17289343-953080)+-410245),(-836542+6155810036869)-((1143298-340193)+-1581402))]]=true,[I[P(e(2433867701%10628180),22181634501202-968129)]]=math[I[P(e(645460571%5516633),7477386316842-307002)]],[I[P(e(1135111013%(996333327%7276300)),111464+15745399497118)]]=(578327194212%2536547090-898657)%16218629;[I[P(e(129572+-115060),-153306+27039822452477)]]=-645470-(-645470)}end return{[I[P(e(1061613-1047115),750895+26296110676435)]]=false,[I[P(e(342491-328013),29492219847014-282306)]]=false,[I[P(e(1465759464%10469607),-213529+19112034594829)]]=((((211419-(-638185))+50240634330762)%492555311326)%1978161401)%15349289,[I[P(e((-303101+-510769)+828358),11697289174115-(-965966))]]=-640731+(-215447-(-856178)),[I[P(e(575734-561242),442330+640003515445)]]=354425292%6815871}end local function k(X)if type(X)==I[P(e(219826202%6465050),3714059103916-(-368973))]then return X end if type(X)==I[P(e(579721662%5915379),-56998+5506166970531)]then return{X}end return nil end function M.buff(X,M,j)if not X or M==nil then return v end local c=b()if c then local v=i(R(function()return c:get_buff_data(X,M,j or s)end))if v and v[I[P(e(788335+-773852),28642934673951-(-115376))]]then return v end local b=k(M)if v and not((b and R(function()return X:has_buff(b)end)==true))then return v end end local r=k(M)if not r then return v end return g(R(function()return X:has_buff(r)end)==true)end function M.debuff(X,M,j)if not X or M==nil then return v end local c=b()if c then local v=i(R(function()return c:get_debuff_data(X,M,j or s)end))if v and v[I[P(e((320470+-396116)+90149),(-1701549-(-1018093))+14640202622351)]]then return v end local b=k(M)if v and not((b and R(function()return X:has_debuff(b)end)==true))then return v end end local r=k(M)if not r then return v end return g(R(function()return X:has_debuff(r)end)==true)end function M.aura(X,M,j)if not X or M==nil then return v end local c=b()if c then local v=i(R(function()return c:get_aura_data(X,M,j or s)end))if v and v[I[P(e((366523-507760)-(-304519+148789)),30256280054039-817853)]]then return v end local b=k(M)if v and not((b and((R(function()return X:has_buff(b)end)==true or R(function()return X:has_aura(b)end)==true))))then return v end end local r=k(M)if not r then return v end if R(function()return X:has_buff(r)end)==true then return g(true)end return g(R(function()return X:has_aura(r)end)==true)end function M.buff_up(X,s,v)return(M[I[P(e(20383-5903),10237195869743-(-1196403-(-867448)))]](X,s,v))[I[P(e(-248983-(-263478)),2662382848844-15761)]]end function M.debuff_up(X,s,v)return(M[I[P(e(935490+-920990),(414945+-881721)+8542226165725)]](X,s,v))[I[P(e(-265369+279845),27721443477126-(-9625))]]end function M.aura_up(X,s,v)return(M[I[P(e(3191404239%15125070),((248441-(1271059-((-1675194-(-1007699))+1597356)))-(-933647))+3098935691074)]](X,s,v))[I[P(e(-768407+138245969%8591442),-820439+22728837723921)]]end function M.buff_expiring(X,s,v,R)local j=M[I[P(e(-329627-(-344128)),-153330+5161374828358)]](X,s,R)if not j[I[P(e(-549702-(-564181)),28858626586317-932332)]]then return true end if type(v)~=I[P(e(387537229%8807335),518367+5608642333465)]or v<=2277897278%10214786 then return false end return j[I[P(e(-745627-(-760144)),33088861029740-359462)]]<v end function M.debuff_expiring(X,s,v,R)local j=M[I[P(e(-106670+121192),868669+19178698577863)]](X,s,R)if not j[I[P(e(-8956+23474),634865+33816379516934)]]then return true end if type(v)~=I[P(e(-258834-(-941651-(-668311))),6394607495297-(-959244-(-69213)))]or v<=239299+-239299 then return false end return j[I[P(e((440428+-1158205)+732298),14906406422279-442521)]]<v end function M.aura_expiring(X,s,v,R)local j=M[I[P(e(494866963%9163935),-559805+14081543285943)]](X,s,R)if not j[I[P(e(-83795-(-98318)),81530922485962%4291101497516)]]then return true end if type(v)~=I[P(e(-584548+599067),-99496+32315788419428)]or v<=-781500-((1722358-926796)+-1577062)then return false end return j[I[P(e(693154539%14145715),(-93498+2103406141135)-(-128417+-393028))]]<v end function M.has_timings()return b()~=nil end return M end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- Aura queries - one implementation, used by every rotation
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Zygor_Forever
+-- ============================================================================
+-- Everything in this project asked about auras the same way:
+--
+--     if unit:has_debuff(CORRUPTION_IDS) ~= true then recast() end
+--
+-- which answers yes or no and nothing else. Two things follow from that, and
+-- both cost uptime on every single mob.
+--
+-- 1. A DoT is only ever refreshed AFTER it has fallen off. The bot notices on
+--    the tick after expiry, casts, and the mob spends that whole window with
+--    no DoT on it. The same is true of every self buff: Mana Shield came back
+--    a beat after it dropped, not before.
+--
+-- 2. Nothing could act on how long is left. "Refresh at three seconds" is not
+--    expressible when the only answer is a boolean.
+--
+-- common/modules/buff_manager answers with remaining, stacks and duration,
+-- and caches so that asking once per frame per unit is not a pile of game API
+-- calls. This wraps it so callers get a uniform table, and falls back to the
+-- old boolean calls when the module is not there.
+--
+-- WHY NOT A TIMER OF OUR OWN
+--   buffs.lua used to reason that a self-kept timer drifts, is wrong after a
+--   dispel it never hears about, and needs a duration table per rank. All of
+--   that is still true. `remaining` here is the GAME's number, read fresh, so
+--   it has none of those problems - it is the direct question, just with more
+--   than one bit of answer.
+--
+-- CACHING AND STALENESS
+--   A cached answer can be up to its cache duration old, which matters right
+--   after casting: read "not active" from a stale entry and the bot recasts
+--   something it just cast. Callers that act on the result are gated by their
+--   own cooldowns (buffs.lua holds 1.2s between casts), which is longer than
+--   the cache window used here. DEFAULT_MS is deliberately short for that
+--   reason rather than tuned for the fewest API calls.
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local auras = {}
+
+-- Short enough that a buff cast this second is not still reported missing on
+-- the next attempt, long enough that a rotation asking about six auras in one
+-- frame does not make six trips into the game.
+local DEFAULT_MS = 200
+
+local NONE = { is_active = false, active = false, remaining = 0, stacks = 0, duration = 0 }
+
+local function safe(fn)
+    local ok, res = pcall(fn)
+    if ok then
+        return res
+    end
+    return nil
+end
+
+-- The module is resolved once and remembered, including the failure. Retrying
+-- a require that has already failed, once per aura check per frame, is its own
+-- performance problem.
+local bm = nil
+local bm_tried = false
+
+local function manager()
+    if bm_tried then
+        return bm
+    end
+    bm_tried = true
+    local ok, mod = pcall(require, "common/modules/buff_manager")
+    if ok and type(mod) == "table" then
+        bm = mod
+    else
+        bm = nil
+    end
+    return bm
+end
+
+--- Normalise to the shape callers read, whatever the source gave us.
+local function shape(data)
+    if type(data) ~= "table" then
+        return nil
+    end
+    local active = data.is_active
+    if type(active) ~= "boolean" then
+        return nil
+    end
+    return {
+        is_active = active,
+        active = active,          -- both spellings, so call sites read naturally
+        -- audit 1.19.0: buff_manager answers remaining in MS (.api buff_manager.lua);
+        -- every *_expiring caller compares it with seconds
+        remaining = (tonumber(data.remaining) or 0) / 1000,
+        stacks = tonumber(data.stacks) or 0,
+        duration = tonumber(data.duration) or 0,
+    }
+end
+
+--- A result built from the old boolean calls, for a build with no buff_manager.
+---
+--- `remaining` is reported as a large number rather than 0 when the aura IS
+--- up. Zero would read as "about to expire" to every caller that compares
+--- against a threshold, and would turn a missing module into a permanent
+--- refresh loop. Unknown time left must not look like no time left.
+local function from_boolean(up)
+    if up then
+        return { is_active = true, active = true, remaining = math.huge, stacks = 1, duration = 0 }
+    end
+    return { is_active = false, active = false, remaining = 0, stacks = 0, duration = 0 }
+end
+
+local function ids_of(spec)
+    if type(spec) == "table" then
+        return spec
+    end
+    if type(spec) == "number" then
+        return { spec }
+    end
+    return nil
+end
+
+-- ============================================================================
+-- QUERIES
+-- ============================================================================
+
+--- Buff data for `unit`: { is_active, remaining, stacks, duration }.
+---
+--- `spec` is an array of spell ids (every rank of the same buff is fine - the
+--- first one present answers) or a buff_db enum key.
+function auras.buff(unit, spec, cache_ms)
+    if not unit or spec == nil then
+        return NONE
+    end
+
+    local m = manager()
+    if m then
+        local got = shape(safe(function()
+            return m:get_buff_data(unit, spec, cache_ms or DEFAULT_MS)
+        end))
+        if got and got.is_active then
+            return got
+        end
+        -- "Not active" is confirmed below before it is believed (2.40.0):
+        -- buff_manager answering false for ids it does not track made a buff
+        -- that WAS up read as missing, and it was re-cast every global.
+        local ids_c = ids_of(spec)
+        if got and not (ids_c and safe(function() return unit:has_buff(ids_c) end) == true) then
+            return got
+        end
+    end
+
+    local ids = ids_of(spec)
+    if not ids then
+        return NONE
+    end
+    return from_boolean(safe(function() return unit:has_buff(ids) end) == true)
+end
+
+--- Debuff data for `unit`. Same shape as auras.buff.
+function auras.debuff(unit, spec, cache_ms)
+    if not unit or spec == nil then
+        return NONE
+    end
+
+    local m = manager()
+    if m then
+        local got = shape(safe(function()
+            return m:get_debuff_data(unit, spec, cache_ms or DEFAULT_MS)
+        end))
+        if got and got.is_active then
+            return got
+        end
+        local ids_c = ids_of(spec)
+        if got and not (ids_c and safe(function() return unit:has_debuff(ids_c) end) == true) then
+            return got
+        end
+    end
+
+    local ids = ids_of(spec)
+    if not ids then
+        return NONE
+    end
+    return from_boolean(safe(function() return unit:has_debuff(ids) end) == true)
+end
+
+--- Either kind, for callers that do not care which it is.
+function auras.aura(unit, spec, cache_ms)
+    if not unit or spec == nil then
+        return NONE
+    end
+
+    local m = manager()
+    if m then
+        local got = shape(safe(function()
+            return m:get_aura_data(unit, spec, cache_ms or DEFAULT_MS)
+        end))
+        if got and got.is_active then
+            return got
+        end
+        local ids_c = ids_of(spec)
+        if got and not (ids_c and (safe(function() return unit:has_buff(ids_c) end) == true
+            or safe(function() return unit:has_aura(ids_c) end) == true)) then
+            return got
+        end
+    end
+
+    local ids = ids_of(spec)
+    if not ids then
+        return NONE
+    end
+    -- has_buff first, then has_aura: a build that has only one of them still
+    -- answers, and the project's own call sites already pair them this way.
+    if safe(function() return unit:has_buff(ids) end) == true then
+        return from_boolean(true)
+    end
+    return from_boolean(safe(function() return unit:has_aura(ids) end) == true)
+end
+
+-- ============================================================================
+-- CONVENIENCE
+-- ============================================================================
+
+--- Is this buff up at all? The straight replacement for has_buff.
+function auras.buff_up(unit, spec, cache_ms)
+    return auras.buff(unit, spec, cache_ms).is_active
+end
+
+--- Is this debuff up at all? The straight replacement for has_debuff.
+function auras.debuff_up(unit, spec, cache_ms)
+    return auras.debuff(unit, spec, cache_ms).is_active
+end
+
+--- Is this aura up at all, buff or debuff?
+function auras.aura_up(unit, spec, cache_ms)
+    return auras.aura(unit, spec, cache_ms).is_active
+end
+
+--- Should this buff be (re)cast - missing, or with less than `secs` left?
+---
+--- This is the whole point of the module. `secs` of 0 or nil means "only when
+--- it is actually gone", which is exactly the old behaviour, so a caller that
+--- does not want early refresh is not forced into it.
+function auras.buff_expiring(unit, spec, secs, cache_ms)
+    local d = auras.buff(unit, spec, cache_ms)
+    if not d.is_active then
+        return true
+    end
+    if type(secs) ~= "number" or secs <= 0 then
+        return false
+    end
+    return d.remaining < secs
+end
+
+--- Should this debuff be (re)applied - missing, or with less than `secs` left?
+function auras.debuff_expiring(unit, spec, secs, cache_ms)
+    local d = auras.debuff(unit, spec, cache_ms)
+    if not d.is_active then
+        return true
+    end
+    if type(secs) ~= "number" or secs <= 0 then
+        return false
+    end
+    return d.remaining < secs
+end
+
+--- Same, for an aura of either kind.
+function auras.aura_expiring(unit, spec, secs, cache_ms)
+    local d = auras.aura(unit, spec, cache_ms)
+    if not d.is_active then
+        return true
+    end
+    if type(secs) ~= "number" or secs <= 0 then
+        return false
+    end
+    return d.remaining < secs
+end
+
+--- True when the build has a real buff_manager behind these calls, so a caller
+--- can tell "lots of time left" from "we cannot see the clock".
+function auras.has_timings()
+    return manager() ~= nil
+end
+
+return auras

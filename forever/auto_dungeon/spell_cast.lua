@@ -1,1 +1,403 @@
-return(function(...)local r={"JblqF8Dr=","!#YLi>1.HBTAH)N","JrZcHQLIc0j3+zXlVaRb6u1fHUjL2Kz==","J/SDIwhHNEL5=","!m^(p,$4jr=QG^Xd3k_1E","!P1rtdW0U=mX,BI]uJ";"!3I_d0%-7f>rkS>;qhc,1P_[R";"JNnr=","!PWd>XO+=","JvqK466FH","!5;Uu]Mq","!dcn9W)bNZE[OMk";"!P>FnI";"Jiyu4Ykjwys6=";"JQtD=","!N0<!@igOs$Vd*F","JFt9OVMXF1dD=","JOJ8kTY7R0c++Q2MWm58tdhtPmAz=";"!<QgrWUSqM$PE","!P!*\"uPaJom!##,","JJ+gK8AKgAEosOONXPYMjB5m2";"J7OpZxeS=","JPwHKjLGILpUCUP/S","J6oVO5eEUxC9vHW7=","!g6r=u9l","!I*\\0oD&;s=O!OAj-8W","Jce2miaeCG8JC","JVPfaYaMXhlz=","!Kb_XSgp8*aWWKkk";"JEg7YU6RmnEjNLtlPCs/Hz7==";"!t9jjHliKW\\%LHg*\"6u","JQ76Hx6WxcDI/cciB77ja1n==","JR33HFms/cjM4","!tS6]=)1@miEqq!(00Trm";"!@7I0LB%!","JLh0K8B/QBvhT1s3Q";"JEn5YuxCfyB6BMVUWHCHKw7==";"JzxCOLn==","!GHj0T","JX9EUl1rLxjex0sb=";"!3/Aoh),5\'X";"JdhnUfXVhk7ARZjVRhso=","!Am";"!b<N!e+slh_N[p";"!jg)Eh**","JC0feuqaD";"JHqVejFgP9Qs1hX+K","J8tPyi2TQcojzz6zEMn==";"!L<B9#GQ\"<Z>]";"JC7AahhT8tp54fykO2xmdAmB=","!gTBh>-TA^G4S$+6W&/^*#SE";"J8rh54SyHuAnKRgib8MRVV7==";"JFtnmyyWXQdT=","JN3Oq5e4tNnVp3+MtXw7=";"J4xVn6ZrnLTD=","JBsRRV9Z5niof3Nv=","Jhbh5jZJLWeLZiJy3","J+WFGk7==","J3T5i16Eh","JkQOaropnCRVu","!>#M>I^pi@;8j","JS75QDMyHPlVX6CQWHwu9X3fLmD==";"!WtQ_^3Z165+/J/KNG1";"!HiXIfCprf\\";"!rQNOU","JIJ/byRTx4cy9ankX6TF8Lxfzbdcty5kPqYuj","JDyjJRIPS3tIKoL38wIprtXOnTTdgqcOwMy4B","!+!<^P`SubtNTZ/";"!AiX<Xo^M\\H!%T\\Rlb>uZ","!H:D^.\'&`,7QY","JUEDuwx9PdrH=";"!l(\'6nZ$i";"J6jRBEkSyPLLml191/MZ=","JwY7=","!WE?W!3qj:mb[d5","JrQGbApN8NvCj","!a$$Ru\"L)DY";"!QfEWPj=3GN";"JMYJTWV74","JcqzH0PTfyxSgS7==","JnPIvx+u1Apuiv1G1zXsVkYr=","!(?tNNf6*9^9\\\"A7>]";"!A4YO(L)i)E";"!]p+B0CK*^,&4RP@6f:qG34bGRPG3q";"!\'#(U><sP:L<mIkbooG+5,,uWtHCan","!+rFpt?.]3rC<3!Cm-VEP","!Wb/6X,]M^K,h8ZLKamul";"!6V7`tCTX:U!HXD=H+rI-/OD-";"JluVb1CiFGxvNH9b1HolfJD==","JkJBEM/CG";"JG1iKhhMv6ynAr7==","!rr5chO/r[$N94hjme+]lW#8I\\6R","JqV790cLcv27=";"JLEl2I9gR";"J6UjW0O1i","JNkUVD5cnfAOYKz==","JjD==","!Qq";"!,)7G$O]*k5Rb:9Jm,Za+4b2A%";"Jlc21G2AvZE+L";"!?B\',EEI&/";"JoY6pAz1IjH2BGbH=","JihfU3ifyTP5=";"!H\'9A4@!fRZf5HN9mT2","![r;";"!nGlgLq^tM`\"_6;","JIuKHlg7tGiSQmRIJDsB=","J2iFGM77Q","J1LY0Ps4QAJNKmQFO77cuMyA6n3HpNz==";"!###","!U!f\'.","J4HYT9TxHPJdQHacRPZ5=","J/XNLJVbfb4+P4VE9ED==";"J6yA5cTCq6h7MInqs";"JFAgVGEs4Cz==","!V]*p*Hq8Y5lIDD>!Qn!p","!1&<<?gY\'q^V_7\\s*VfE*`j0AK","Jnept6QIALAm5PDZ=","JF4nfi6ykXmh1y7CgnWh0bNHKID==";"JxxP907/2NgaM5vg1","!$T%EcZL[c%<H&j";"!uU@klojcR\'9OSpJC0YRm6_`td";"JM6ZkqXEGmAD=","J6QCqTPbP";"JVjc4d7==";"!\'0<8M";"!LfAZ?-D";"!#?,V,(g:Xku1e\\:Q7SE\'";"!T^P(c*,S#j";"!j5!RTW1mDiE^1mh$\'","JjJ15SPKgaSSI","JPTsbBrCvN2xu7qEXT4QRAK7RRz==";"!A+u2.n2u;?";"Jpj/tgpS8lV2a";"J1oNT27==";"JvwtSBJVGkSz=";"!I\'+,`BH9!P5Y","!QZs/p(Z&Bd0j";"!tADB6<esE)pD";"J5GLZByn=","!\'a<JC)K?1Y";"Jh7dn774aOWJvQKynxxzdSCWTRnCERD==","JmKLibdeoP6mtg76UcaxGFz0hPRv=","!\'u/P!#g^6";"JGOjQLuYaknD=";"J9H7Fa7==";"!\\Q<cLkW_^@`nu@\"[QL\\O2AaWH\\t@F","!2dd","J9QUK3n==";"J0LBg4fBrgY5=";"JY1frlYe1Mo3WXho=","JDUGIQ9o9";"JBTuLHU1pco+BM7==","!<%(`tq-O";"JmP6=";"!DTg";"JQFl+17==","J6LSZQGVS";"!K<1","JZbemcJot+qo=";"!U]\'iHrt","JS4Cks7==","JvRpW/Cq8";"JfXiNID==","!HcciAmt1&!Z1Trn-<(72eea.&","JSRXTChRTxF+0OmIs","!]gHin[U","!\\hl.u5Y";"!]#Q@q3p.","!sf(SfZOK","!thMqJ%u/","J2PpPB3a/AVzYuM8eS6l1Vz==","!XFE;$3^Dmg93%4f6BN)W","JjIsPQx/VstZ+iD==";"JFi0DlZM5LFBYLKIKK78F6AW5GU6RjWB3UsdP","J1IN6TWazJBFLyn==","!qOQ";"JqZJFtn==";"JeEXfFBztEMCQOTzFJEXWhZS=";"!K6uMu!i=";"JtjbRn3ibFlS=","!\')CNp","!8u*ljH3,","J/uz=";"J+aGnr5e97pB1","!)`drJpOQLBM;a?!Acs@;::=lr4u^n1d=[qSs+_](=!","JXVbSyTjk/vSAptr8VigVQ3nahcb5edv9aHb=";"!Jh`[T=Ik","JquakNlZp07==","JUl2Ghaf9y38s";"Jfz==","JY+hMRiVD3GB=","J+mHPO8SMe1T=";"!EB(9Qpa]\'\'6>4&fgWp(T?,";"JSf+U9B+/RHinMW6=","!SOsT\\Nr<d\\S0q\'_W8\'DAZ%","!Wj*\\-2lN","!e:lJ3a4a,u";"!Ggt9q","JNbCKuCS=","JOEbTumOP0vPqecj6VHCGoA3p4qJO72cZ2ab=","JE53rPAas";"!2o`0KN9.YInI?","J/HC/iCxT2EbE","JVq6U5oudUFZ3vWuShB58aW0N";"JMJlQNrfi3lT=","JATT=";"JHD==";"Jk19R4pnWdWQF18eUan==";"!R--S1Z#0uP?Su!N\"I[(hVY3W";"!#g><joi,=eG)m\"";"!\"k?dS5nt","!doCKSh]j";"JmO/oZVnkDyrRwyD=","!U6Wus-(502J6e*\'CK$";"!cF`MKNViY:","!D,0)5\'uldUOE","!UDViWl*";"!QUR<)D$oE","JpAHWKQ80BIdxyz==";"!";"!no2Goe11FMMd;h.ILh&6","!(J#h#RY5";"JUTwXZn==","JnHlIrYo=","JFH7sJz==";"J6q2cOlhDOtAV8oZ=","!E71oVq<[B$=l";"!C4J`2NF-";"!Iu","JgEwLB5dYPr5=";"!rEFPUU?9sR","Jdrs9h3Hsym6=";"Jw5WCctv="}local function l(o)return r[o-(1032759+-972774)]end for o,y in ipairs({{-720275+720276,726442+-726208};{870746-870745;170295+(214867-(171125337-287638)%1775548)},{(428791-680066)+251347,-1039210-(-1039444)}})do while y[-483286+483287]<y[-51436+51438]do r[y[-1000479+1000480]],r[y[834361+-834359]],y[(236483547929%(-141148+1231881161))%6355487+-951941],y[797881+-797879]=r[y[-29277-(-29279)]],r[y[-53535+53536]],y[732677+-732676]+129966670%977193,y[-680308+639513015%5555067]-(-279498+279499)end end do local o=string.len local y=table.concat local w={U=-360094-(-360149);W=(269520+(-668746+762713305))%((633736+((815714-(-263507-88747))-(-467793+(1237453-(937608+-1101013)))))+7328286),["2"]=1434759086%5880160;l=-596315-(-596320);["1"]=(-508391+481917)+26513,R=(50672583663%465001473)%2725449;f=-354983-(-354985),v=-175772-(-175776);T=-909854+909878;A=1019678+-1019625;K=(57913199660%257453843)%1803991,["6"]=(559557+292976)-852525;e=942347-(554374+1747567466%(12462431-329240)),P=-666879+1016665728%6818784,["8"]=(118374339698%799910629)%13815389,Z=((-1097121-(-111109))-(-321012))-(-665044),t=566623427%(-968877+2432735969%27516646);B=2439293135%15435666-313194884%4284069;m=1836865378%(3060125930%13199396);I=-28814+28839,["/"]=-784133+784180;r=-914622-(-323825-590853),["0"]=(-275591+2005564989)%10076831,["5"]=642312564%12119104;C=9875+-9845,Y=(-35545+-664896)-(-700490);D=834323+-834307,s=15587043%7793513,z=268908431%15818143,V=-487485+487526;H=490483872%4302490,a=-508669+508703,X=((22582240205-(-464234))%148588867)%8575616;p=897128+-897119;o=293453+-293433;["9"]=2192517084%8631957;h=-50785-(-50786),["4"]=-681450+681487,w=466256-(-812423+(-626063+1904723));E=((-781771-(-474712+487585))-(-570243))-(731528+-955967);x=353120127%5432617;k=-109572+(-715326-(-824961)),Q=-313006+313063;J=-368564-((-150408-543384)-(-325202)),["+"]=-956671+956706,G=752246+-752219;c=187926170%11745383;u=742959429%4920261,b=(606221235-(-148207))%11229063;d=-328821-(-328831),M=680228023%16195905,["7"]=588150793%(1223158868%12020895);i=2729171687%13248406,F=2755847071%(5154162278%(28352349-(2102247796-(-636296+1247211))%11000428)),g=-498699+810757516%17239548;["3"]=-611330+((-313120-(-359899))-(-564554));q=717117-717059,j=-226488+226519;n=(-163504-(-226004))+-62468;S=567734+-567698,O=686052765%13721055;N=128994+-128973;L=-524904-(-524932);y=-315420+315479}local v=r local e=type local N={["3"]=-686432+686445,I=164634+-164572,o=-332858-((-1354493-(-870827+461445))+612216);R=-505971+506052,["9"]=1734743110%12755464;["*"]=(269260+(40239+-699405))-(-389960),["/"]=542568+-542524,g=747643-747588;V=-710918-(-710926),Q=1427427077%(-118732+11184058);["1"]=(491762+-1307284)+815579,["@"]=-943489+657379788%3401224,Z=-1048323-(-1048361),k=-672456+672524,a=((56466-398286)+1010346)+-668444,["\'"]=-848997-(-849012),i=-524259-(-524293),p=12229658%3057403;S=1030230+-1030181;["("]=-551304-(-551369);A=((-737289+439212)+1272553246%14613427)-886962,[";"]=850214+-850130,["-"]=25897351%4316213,["7"]=941514+-941486,u=882051614%5654177;f=859089+-859012,n=371310+-371300,[">"]=234536035%4598745,["["]=-989306-(-989367),l=-493211-(-493247);["."]=1821255160%13902711,["%"]=353270665%1441921;m=371264-371195,J=68172428%6817238,c=1634503524%12197787,["2"]=-1047979-(-1048049),[":"]=45524+-45502;[","]=-895971+896004,["?"]=625927-625884,L=-366004-(-366046),["0"]=3154875241%13837172;["\""]=((-909574-(-615151))+-643693)+(-132378+1070545),C=945008-945008,["4"]=885888-885867;["="]=2227406616%8945408,D=301210270%2468936;["&"]=448729+(805795+-1254497);d=-893504-(-1818090-(-683744-(361630+-120833)));O=2113400727%15771647,b=16854-16782,t=788592+-788574,["$"]=55657704%2782885;G=(27440948-662437)%4463080;M=((-724861-(-676869))-302460859%2395420)-(-685990);T=115198966%543391,F=(1377000-337651)+-1039323;h=(-907893+2159641393)%10634155;["<"]=-750247+(775855-25552),["!"]=546904519%((-210959+(2814917573-558394))%20654329);e=1355003776%(177176631%(5124034528%25801677-(-774625))+5693785),N=-357327-(-357339);W=2831056432%12582473,U=358110753%4314587;["\\"]=(-403182+531980236)%7087693;["]"]=-4646+4660,["6"]=-621819+(86700+535128);r=191531853%3830637,X=1291945081%11042265,q=-140765+140776;j=263796547%3937261,Y=203311+-203272;B=-468663+(-342003-(-860712-(-50041)));H=972267+-972187,P=-310451-(-310498);_=-646016-(-646099);[")"]=1035512-(501738-(-533721));["^"]=171696-171632;["8"]=-126194-(-159766-(-33520));K=(1085103163-592755)%7916134,["5"]=2031194345%(630015+9949122),["+"]=3085180181%12644181;["`"]=-94956+95027,E=1015857-1015782,["#"]=526535806%5062844;s=(86494027744%336564213)%(285630+6664145)}local Z=string.char local d=math.floor local g=string.sub local R=table.insert for A=-136775+136776,#v,-369397-(-369398)do local W=v[A]if e(W)=="string"then local e=g(W,-791921+791922,107121-107120)if e=="J"then W=g(W,((2104367666-603632)-327307)%((15348236-569053)-662158))local e=o(W)local N={}local k=466172449%5549672 local j=496894-496894 local F=772498-772498 while k<=e do local o=g(W,k,k)local y=w[o]if y then j=j+y*((345007144%(3326972763%18271294))^((1366047379%10044466-F)))F=F+(84625-84624)if F==1771564632%7944236 then F=-664228+664228 local o=d(j/((1202206671%8439857)%1227147))local y=d((j%(560861-495325))/(-597767+598023))local w=j%(152232-151976)R(N,Z(o,y,w))j=202208396%3888623 end elseif o=="="then R(N,Z(d(j/(((1719990-869609)+-1611478)-(-826633)))))if k>=e or g(W,k+(1016737-1016736),k+(75208415-(-498181))%15141319)~="="then R(N,Z(d((j%(551810056%5409260))/((286647834862%1601434638)%6395458))))end break end k=k+471479641%7857994 end v[A]=y(N)elseif e=="!"then W=g(W,229655+(-154855+-74798))local w=o(W)local e={}local k=-625447-(724412+-1349860)while k<=w do local o=(w-k)+(23215+-23214)local y=o>=34167-34162 and-198046+198051 or o local v=414404-414404 local A=y>(-544329+614524303)%(818052+11220771)for o=1449622629%15929919,1063393270%13633247,673684-673683 do local w if o<y then local y=g(W,k+o,k+o)w=N[y]if not w then A=false break end else w=(1744738783%(4885346355%38251048))%14553382 end v=v*(3033825803%11991406)+w end if A then local o=d(v/(-896326+17673542))%(-156601-(-156857))local w=d(v/(861966-469311790%14641105))%(3640644843%16036164-435359)local N=d(v/(55193+-54937))%(-22148+((((74876-(-699542+(565207+403303)))+((627808+-1631472)+335470))-57759)-((202451+134502389)%6096071+-1533727)))local g=v%(465875-465619)if y==334839-(1033244-698410)then R(e,Z(o,w,N,g))elseif y==62623864%12524772 then R(e,Z(o,w,N))elseif y==562885-562882 then R(e,Z(o,w))elseif y==((1013576-750533)+-761702)-(-498661)then R(e,Z(o))end end k=k+y end v[A]=y(e)end end end end local I,C do local o=string[l(-215699+275794)]local y=math[l(204390430%1480655)]local w=-839732-(-839734)local v=table[l(258969278%1522995)]local e={}local N=math[l(276182500%5522447)]local Z=2427408557%13411097 local d={}for o=(389803-(-653032-(-59721)))+-983113,-783649+783905,916192+-916191 do d[o]=o end repeat local y=N(((-927691+1244775)-362816)+(-579306+(((-421069-462369)-(-907053))+601424)),#d)local w=v(d,y)e[w]=o(w-347744540%11991191)until#d==341885260%3975410 local g={}local function R()if#g==110575+-110575 then Z=((Z*(142294-142169)+(35096502945321-46614)))%(748568+35184371340264)repeat w=(w*(1720481324%14457825))%(147711-147454)until w~=-631467-(-631468)local o=w%((-56584-357442)+414058)local v=238702859%3269902-((w-o))/(834365-135737153%5188570)local e=(y(Z/(60346960%((516552-721661)+1955861483%13294721)+-389543)^v)%(4295588015-620719))/((-822893-((931572+-1986549)-(-686405)))-(-454323))^o local N=y((e%(812507+-812506))*((-865642-(-759777))+4295073161))+y(e)local d=N%(674676+-609140)local R=((N-d))/(479097-(-134569-(-548130)))g={d%(-421386+1071640522%8926824),((d-d%(((-916068+-830693)-(-921926))+(-122603+947694))))/(-110042+110298);R%(2167535738%13718579);((R-R%(42917136%((217887+-220051)+5366774))))/(576986152%3388278+-978636)}end local o=#g local v=g[o]g[o]=nil return v end local A={}I=setmetatable({},{[l(462986231%2012722)]=A,[l(441064-381031)]=nil})function C(o,y)local v=A if(v[y])then return y else g={}local N=e Z=y%(-405681+35184372494513)w=y%(184504847%2427692)+(989040+-989038)local d=#o v[y]=l(5401066%5341023)local A=984727958%9946746 local W=l(2122623655%13606177)for y=(2515506946-(-1159409-(-1417615-(-565873))))%11923292,d,-936034+936035 do A=(((string[l((989363+-1386475)+457133)](o,y)+R())+A))%((-911873+45005005)%347188)W=W..N[A+((-626150+(-5930-(-394630)))+237451)]end v[y]=W end return y end end local o={}local y=require(I[C(l(-147979-(-208172)),32194991471232-(-300775))])local w,v=pcall(require,I[C(l(-61057+121066),378334+(15758451604954-147292))])if not w or type(v)~=I[C(l(291591+-231513),1490375052176-700960)]then v=nil end local e={}local function N(o,...)local y,w,v=pcall(o,...)if y then return w,v end local N=tostring(w)if not e[N]then e[N]=true if core and core[I[C(l(-471059-(-531215)),14045277404171-587084)]]then pcall(core[I[C(l(855131+(276734+((-293735-531467)-246537))),(-115942+8544034960541)-566769)]],I[C(l(-52061+1961155466%(3141581219%19572981)),((555085+26913900827107)-970201)-(-343444))]..N)end end return nil end local Z=347743+-347742.75 local d,g,R=-math[I[C(l(-117624+2453506966%15144008),10055255157167-(-675860))]],-math[I[C(l((279530670-(-689218))%14007992),612954+28028705984175)]],nil local A,W,k,j function o.reset_wand()A,W=nil,nil end function o.reset_combat()o[I[C(l(-553435+(-22916+902440080)%(-152223+14242903)),460278+25605218506012)]]()y[I[C(l(-756231+816288),-648840+4891218216326)]]()end local function F(o,y)if not o then return y-d>=Z end if R then if N(v[I[C(l(29540-(-30585)),19908893493164-207597)]],v,R)~=false then return false end end return y>g end local function b(o)return o and N(o[I[C(l(248806976%12437338),201503+(550724+((6678302084473-(409344+-1114258))-(-360211))))]],o)==true end local function Y()local o=core[I[C(l(2064246004%(569039+1619565450%12397794)-974989),25738086221686-(-130492))]]and N(core[I[C(l(2441952990%15357817),5825812026313-187371)]][I[C(l(-787540+847584),3693945626244-(890472-515221))]])if o then return o end local y=package[I[C(l((150935+418959)-509759),34937502105470-(-865229))]][I[C(l(392892-332794),-843961+24060646647849)]]return y and(y[I[C(l(1092482544%13486698),-371040+6968669898118)]]and N(y[I[C(l(521200+-460989),28044241263215-(708371-277929))]]))end o[I[C(l((2638096787%10341606+-800687)-126446),(40272+6691235793183)-717655)]]=false function o.wand_mana(y)if not b(y)then return false end local w=N(y[I[C(l(((499445-(-695462))-251326)+-883387),-1001614+6640522190814)]],y)if w~=(593000+-159285)-433710 and w~=1204979857%6731731 then return false end if w==195856-195851 and o[I[C(l(-407141+467253),481079+20003223342647)]]==true then return true end if o[I[C(l(30599+29459),-890251+13046054657609)]]==true then return true end local v,e=N(y[I[C(l(956423227%(1535694909%((2755240618-(549057+-252825))%41337678))),63114893487632%3005471548646)]],y,918141450%(16748007-917982)),N(y[I[C(l(900721+-840690),(1040808+(-160785+13747902243549))-(310876-(469237+220666)))]],y,3098812268%15042778)return type(v)==I[C(l(958642-898591),431457+(-899993+24982138502699))]and(v>=((330592-535025)-(-132721))-(-812923-(-741211))and(type(e)==I[C(l((-237145-(-356676))-59526),-825727+17600523677439)]and(e>-382722+(1305825-923103)and v*((49731383464%629589302)%7992536)<=e*(354504-354499))))end local function h()local o,y=pcall(require,I[C(l(-922769-(84910+-1067687)),((24537767792008-(-97858))-(-307098))-711925)])if o and(type(y)==I[C(l(581526+(262702-784127)),23558018680107-628313)]and(type(y[I[C(l(154603-94433),22810014605303-(-1180292-(-723296)))]])==I[C(l((-875081+627634240)%14921405),(1297667-886197)+30291134950014)]and(type(y[I[C(l(157020+-96924),(433781596517%2126446695)%11542010+20060650084776)]])==I[C(l(-926129-(-986151)),27072343096080-(526880-637867))]and y[I[C(l(691869-631789),-935946+((-1190088-(-297070))+11612568806020))]][I[C(l((534752+-1408891)-(787965+-1722306)),94386384285302%9438639853551)]])))then return y end return nil end function o.wand_attacking(o)local y=h()if not y or not b(o)or type(y[I[C(l(-799768-(-513809+-345960)),-82884+33372209458580)]])~=I[C(l(2409894089%(13125294-(-566944))),34111953338339-532611)]then return nil end local w=N(y[I[C(l(-736213-(((-794609+-234539)-((54525677659%(-47865+443365922))%4444409+-1909074))-797943)),(-485606+33803439060142)-758551)]],y,o)if w==nil then return nil end return w==true end function o.wand_active(y)if not((A and(b(y)and N(y[I[C(l(-184021-(-244155)),359549+331288310645)]],y)==A)))then return false end if o[I[C(l(2080454632%12166050),30962992904630-1871542630%11270953)]](Y())==false then A,W=nil,nil return false end return true end function o.wand_start(o,y)local w=h()if not w or not b(o)or not b(y)then return false end local v=N(y[I[C(l((1967298450%((7319036954%106098139-(-452662))-725627))%3731510-(640462+-319456)),11658160300364-492392)]],y)if not v then return false end if N(w[I[C(l(-873035+933211),6.9208616696346e+14%27683447074436)]],w,y,w[I[C(l(434827-374759),14217517063360-670141)]][I[C(l(3968147135%16329576),19529768763131-(-306166))]])~=true then return false end A,W=v,y return true end function o.wand_stop()local o,y=W,h()A,W=nil,nil if not o or not y or not b(o)then return false end return N(y[I[C(l(-590788+650962),(859518413854-(-353408))-68660)]],y,o,y[I[C(l(-239384+299546),4529840003470-((502482+-688157)+-420116))]][I[C(l((706063+-190115)-455827),28140982331152-891562)]])==true end function o.wand_equipped()if not core[I[C(l(2045717169%14716958),911282+(-443868+28023387954636))]]or not core[I[C(l(2825647596%12447522),32644588002263-(-530701))]]then return false end local o=N(core[I[C(l(43018-(-17057)),13877890249546-(-605587))]][I[C(l(-182242+242445),16406132670932-(-660672))]],274203-274185)if type(o)~=I[C(l(156212668%2027954),6518+33813199997612)]or o==I[C(l(2485209771%15153352),17111242276000-952523)]then return false end local y=N(core[I[C(l(1044860635%5121571),-776248+7680912527845)]][I[C(l((-698491+132679)-(-625950)),477166+19128377190136)]],o)return type(y)==I[C(l((2219240756-474009)%10465597),(349267277211-(-866502-(-207234+(-930315-(490062+-1264396)))))-930992492%(1900784842%11256482))]and(y[I[C(l(817656+(203389-960856)),34072885049573-(-811961))]]==-715662+715664 and y[I[C(l(-556823-(-616899)),-825394+31445507398616)]]==486127569%3600070-118100)end local function V(o,y)return o and(y and(o[I[C(l((1853079040%12184806+-1922024)+993509),-182571+5669906975553)]]==y[I[C(l(-225523+285676),24491623142193-377497)]]and(o[I[C(l(-666331+((3180422034-(-108874))-837120)%15815758),((-902949-(-43531))-(-851584))+(-875151+17037830565124))]]==y[I[C(l(-688962-(-748992)),664984+(460767+30077880118702))]]and o[I[C(l(518564606%13644854),542089+17729516335198)]]==y[I[C(l(716061+-656009),-666458+256530896582)]])))end local function H(o,y,w)local e=N(v[I[C(l(778746-642605974%9302715),25778358767741-(-521540))]],v)if type(e)~=I[C(l(-116697+176687),(17362716010260-(-379985))-235057)]then return true end local Z=y and N(y[I[C(l(660646-37621426%1542536),10658108058270-852180)]],y)for y,v in pairs(e)do if v[I[C(l(164701+-104522),5434952542517-453269)]]==o and v[I[C(l(107530+-47516),30482090526247-(-646127))]]==-127462+127463 then if w and(o==k and V(v[I[C(l(557448-497375),11430966296225%2857742745176)]],j))then return true end if w and V(v[I[C(l(324776697%2597732),18240650605172-(-723998))]],w)then return true end if Z and(b(v[I[C(l(1037258667%7202767),17072953360077-(-913548))]])and N(v[I[C(l(-141020-(-201085)),29803706677425-(254673-(-360450)))]][I[C(l((856577+-1038736)-(-242298)),80673335991767%1415321767706)]],v[I[C(l(52478423%13104583),115553+12474535399685)]])==Z)then return true end end end return false end o[I[C(l(6122-(-53933)),1505402346%6873167+9408810584806)]]=588517921%3269544 local n=nil function o.settling(o,y)if not n then return false end y=y or N(core[I[C(l(455683-(999588+-604087)),681022+32191924246974)]])if type(y)~=I[C(l(((-61327-(-323276))-470499)-(-268595)),31284682903185-763284)]or y>=n[I[C(l(1021723+-961603),112911+18281593719587)]]or y<n[I[C(l(985108+-924942),96579+21830950812664)]]then n=nil return false end if b(o)and((N(o[I[C(l(1860690624%14766909),22286959912328-(2824425054%16319679-427976))]],o)==true or N(o[I[C(l(-218251-(-278424)),-309080+2101937371579)]],o)==true))then n=nil return false end return true end local function m(y,w,e,W,b,Y,h)local V=N(core[I[C(l(673977-613796),481185+29158374753773)]])if type(V)~=I[C(l(3325313231%15759493),((1442518-410980)+-297524)+7708040620151)]or not F(w,V)then return false end if w and(((not R or R==y))and V-g<Z)then return false end if not w and(not e and H(y,W,b))then return false end local m=N(function()if e then if w then v:queue_item_self_fast(y,712268329%4975309+-799141,Y)else v:queue_item_self(y,-698284+698285,Y)end elseif b then if w then v:queue_spell_position_fast(y,b,1133546249%4570751,Y,h)else v:queue_spell_position(y,b,459317+-459316,Y,h)end else if w then v:queue_spell_target_fast(y,W,((-150022-(((-610491-(-932759))+((-198294+852905)+177357))-((-79706-(-176462))-(-416190))))+543028)+((-360526+96398108425)%(12076889727%929900060)-(-726944))%9652314,Y,h)else v:queue_spell_target(y,W,188336+-188335,Y,h)end end return true end)if not m then return false end if w then g=V R=not e and y or nil else d=V if b then k,j=y,b end end if not e then A=nil end if not e and h~=true then n={[I[C(l(89526220%600444),22743091174402-(-107912))]]=V,[I[C(l(-787804+847915),34370671129072-(-305359))]]=V+o[I[C(l(1377055287%16392801),29317066809863-(-682912))]],[I[C(l(39004697%(1091778-263172)),-924396+484704470325)]]=y}end return true end local P local function M()if not P then P=N(require,I[C(l((-1012156+30306)-(-1041972)),14790274760768-985878)])end return P end function o.target_ready(o,y,w,e)if not v then return true end if not b(o)or not b(y)then return false end local Z=M()local d=N(o[I[C(l(53328946%375133),499262+5943592529150)]],o)local g=d~=nil and d==N(y[I[C(l(750890-690870),-18849+11685036408162)]],y)return Z and N(Z[I[C(l(750060+-689954),17821733080704-(688872+30492))]],Z,w,o,y,g or e==true,g)==true,g end local p function o.set_facing(o)p=o end function o.facing_ready(y,w,v,e)if not p then return true end if not b(y)or not b(e)then return false end if N(y[I[C(l(46949866%1267290),20078475575867-(-49922))]],y,e)~=true then return true end if not o[I[C(l(360467-300354),15732206988980-40110)]](y,e,v,true)or N(w[I[C(l((-612200-(-292692))+((177024+(533555-(-128205)))+(-1261655-(-802442)))),-9386+26907554684867)]],w,e,{[I[C(l(511597047%5683743),23781830130943-(-458866-(-318365)))]]=true;[I[C(l(-142301-(-202432)),276078438773-205734)]]=true})~=true then return false end return p(y,N(e[I[C(l(1050129487%6250413),12529252710891-710954)]],e),N(e[I[C(l((338891-761720)+483021),563565435856-(576263-993825))]],e))==true end local function s(y,w,e,Z)if not y or not e then return false end local d if w==(-75239+439460)+(173736+-532938)then local y=Y()if not b(y)then return false end local w=N(y[I[C(l(767933055%(1179202920%7520836)),962662+7392742899605)]],y)if((w==158162009%1189188 or w==-16717-(-16725)))and((not o[I[C(l(-335073+395205),-640667+11278817970964)]](y)or not o[I[C(l(2465495846%10187751),-76173+19338963892233)]]()))then return false end d=b(e)and N(e[I[C(l(131300+-71246),958673+15991491395506)]],e)if not d then return false end end if d and(d==A and o[I[C(l(913678969%4249390),-29790+32589196619302)]](Y())~=false)then return false end if not v then if d and(N(y[I[C(l(41056+(965370-946238)),(31843160250537-333942)-(-606389))]],y,e,{})==true and o[I[C(l((-1014702+1667898863%10485275)-(-334562)),404616+(16585233590929-(-492694)))]](Y(),e))then return true end local w,v=N(y[I[C(l(408415-348332),915946+18253172369504)]],y,e,Z)if w then A=d end return w==true,type(v)==I[C(l(1074372313%7512672),-707214+8799603585644)]and v[I[C(l((222949104-(1035136-85539))%1819176),-236250+11011275307467)]]or nil end local g=N(core[I[C(l(-172897-(-233060)),-151017+14592417645919)]][I[C(l((62663517056%673828604)%2695684),17745693229487-(-578578))]])local R,W=o[I[C(l(840533-780545),-151558+32020755781882)]](g,e,w)if not R then return false end if N(g[I[C(l(-68359+128433),20738463387938-(-292906))]],g)==true or N(g[I[C(l(486346+-426352),3320202562704-(-662662))]],g)==true then return false end local k=N(y[I[C(l(-851575-(-911634)),13648946425588-(-818817))]],y)==true local j,F=N(y[I[C(l((873059+-530927)+(-379078-(((-218774-(58031-(-965520-(-341713))))+-132679)-(-936170)))),5354532602075-881813)]],y,e,{[I[C(l(48235313%6021912),581841+10544997926523)]]=k,[I[C(l(90513685%(5261862-236660)),-248289+9577858615922)]]=W})if j~=true then return false,F end if d and o[I[C(l(528506-468406),21469704725713-294896)]](g,e)then return true end local h=m(w,N(y[I[C(l(162782+-102756),430958+13113658169459)]],y)==true,false,e,nil,Z,k)if h then A=d end return h end o[I[C(l(286121640%1845559),-353092+(-741660+14127686709764))]]=1808168944%13493798 local f=nil local function z(o,y)local w=o and o[y]if type(w)~=I[C(l(-843916+904043),(-770939+1396736084)%15853154+5525209776039)]then return nil end return N(w,o)end function o.note_sent(o,y,w)local v=b(y)and z(y,I[C(l(2032606866%8097796),(-1067638-(-657440))+6345040884996)])if not v or type(w)~=I[C(l(974401+-914391),5385+22014044312999)]then f=nil return end f={[I[C(l(18632-(-41580)),(-24629+-489209)+8207889856037)]]=o,[I[C(l((-1431529-(-587951))+903647),-270707+(8358067002036-412982))]]=y,[I[C(l(-939721+999939),395674+17530060123682)]]=v;[I[C(l(-453876+513905),-602520+13235050962698)]]=w}end function o.channel_target(y,w)if not f or not b(y)then return nil end if type(w)~=I[C(l((-694268+101137559)%8365275),((-2637025-(-963365))-(-1389029-(-345838)))+10700504149529)]then return nil end if w<f[I[C(l(-67708+127779),965590+29689698506848)]]or w-f[I[C(l(1421197706%6125593),(429278-1010779)+22383793926245)]]>o[I[C(l(505550+-445408),26926099251506-(-886105))]]then return nil end local v if z(y,I[C(l(((-409160+39096685693)%454628828)%13316647),16241399969384-(826827+-1441709))])==true then v=z(y,I[C(l(293126-233129),723213+32744020711082)])elseif z(y,I[C(l(96334717%16045776),9.047312322197e+14%7867228119516)])==true then v=z(y,I[C(l(158716-98684),22174990676854-781471)])else return nil end if type(v)==I[C(l(-711792+771811),-859781+30506659313395)]and(v>64144-64144 and v~=f[I[C(l(-611853+672014),476519+11617518687252)]])then return nil end local e=f[I[C(l(1702106830%11738254),((-82333-(-200684))+((1033610+-2064081)+(895491+6332317160087)))-888335)]]if not b(e)or z(e,I[C(l(2430092964%10000135),26877389100564-875555)])~=f[I[C(l(848177-788191),283299+18066349869467)]]or z(e,I[C(l((88619941853%392190484)%4488368),((1641605373%9887269+22511219457)%(326787621-437211))%13301410+(34950378354152-(-380758-(-167429))))])==true then return nil end return e end local function a()if not v then return true end local o=N(v[I[C(l(((707378+686907)-447128)+-887130),23059718001915-(2722496700-(-776023))%12209228)]],v)return type(o)==I[C(l(1043187547%15340110),31856106751172-(-85419))]and next(o)==nil end local function B(y,w,v,e)if o[I[C(l((491900264025%2225848361)%13334726),26127354293578-963472)]](y)or not o[I[C(l(((940044+34111282228)%203066277)%2062824),-616853+9730089995123)]](y,e,v)or w:is_castable_to_unit(e,{})~=true then return false end local N=(require(I[C(l(-446792-(-506921)),12176901322307-(-842978))]))[I[C(l(359779-299732),33234734218418-(-242306))]](((3668123948697%60133214052)%260309051)%5000227)if not N or N:is_learned()~=true or N:cooldown_up()~=true or not a()or N:is_castable_to_unit(y,{[I[C(l(-205147-(-265305)),(-1044104+(((-337281-202524)-(-830560+123557))-(-313503)))+16287165725634)]]=true})~=true then return false end return s(N,60002-47959,y,I[C(l((314870+(-369725-(228832212-582289)%5682565))+1062321),((516940+-1165182)+4077930816988)-(-1026949))])end function o.target(w,v,e,Z)if not w or not e then return false end local g if p or y[I[C(l(549642+(-744114+254483)),(746976+(28727040890059-(-94350)))-(-670308))]](v)then g=Y()if not o[I[C(l(-664980-(-725072)),956050+((((344103+-2118471)-(-945716))+28877225616218)-(-1543294-(-811111))))]](g,w,v,e)then return false end end if y[I[C(l(-863117+(674504-(-248813))),28462434689979-88397)]](v)then local o,Z=N(y[I[C(l(2532051364%15824945),332962+19071118539548)]],g,w,v,e,B)if o~=true then return false,Z end end if y[I[C(l(-608592-(-668749)),5471968496756-900801)]](v)then local e=N(core[I[C(l(625540-(906258-(336974658-826281)%2845826)),-905045+30256538193525)]])if type(e)~=I[C(l(2234170336%9885444),(108776870-(-646874))%(119958365%(18176650-(-305802)))+18663585628226)]or not F(false,e)or not a()or N(w[I[C(l(890040+-829888),1496264860%10177678+30558851087885)]],w)~=true or N(w[I[C(l(947894-887687),20248423616908-683984)]],w)~=true or N(g[I[C(l(587438+(-286896-240456)),-888911+24505436302471)]],g)~=false or N(g[I[C(l(177570+-117583),1040491+16622428634415)]],g)~=false or not o[I[C(l(45710767%(11347272-((-502856-(-1000124))-(996868-(-731278+1165478))))),-616379+23147325576788)]](g,g,v)or N(w[I[C(l(1053897718%5269188),520597+21108799246079)]],w,g,{})~=true or N(y[I[C(l(859349-799154),-134604+(((-30032+(214819+-566867))+-426687)+((793391+-302648)+(3382461262360-(-347898)))))]],g,v,M())~=true then return false end if N(core[I[C(l(-479719+539800),27968625246139-935422)]][I[C(l(973068-912931),964558+(641004+1869023360864))]],v,g)~=true then return false end d,A=e,nil return true end local R,W=s(w,v,e,Z)if R then y[I[C(l(-597571-(-657784)),(519335+(385522-249378))+3920247794758)]](v)local w=core and core[I[C(l(930096384%6940570),(-707948+33793426236096)-(376465+(((-565482+72996)-168512)+-292419)))]]o[I[C(l(1686643680%7495927),21854006633324-(-349284-326019))]](v,e,type(w)==I[C(l(((96077+94834234)-(434351-(-119600)))%15719387),399204+25128157561625)]and N(w)or nil)end return R,W end function o.position(o,w,e,Z,d,g)if y[I[C(l(2304115795%9721754),-315839+24341964675761)]]()then return false end local R={[I[C(l(274370+-214210),10560693732493-(-94002))]]=false,[I[C(l(-287843-(-348030)),817399883215-748790)]]=true;[I[C(l(639160-579016),-943457+20007331792714)]]=495821+-495821}if Z then R[I[C(l(1492611396%14925514),(22644799652589-319926)-(-107111))]],R[I[C(l(1176242959%((11171209-(-870652))-396487)),493973+(9597699650655-976566))]]=Z[I[C(l((387455934-950100)%1616928),5797215164283%113671112793)]],Z[I[C(l(592171+-532118),32799550789489-844486)]]end if not v then local y,w=N(o[I[C(l(319392455%6516986),9967910834148-(-377832+(223856-(981104+-1207527))))]],o,g,e,R)if y~=true then return false,{[I[C(l(-112103+172096),949700+27662209313244)]]=w}end if p and not p(Y(),e)then return false end local v,Z=N(o[I[C(l(162113-101927),-787702+5079657071647)]],o,e,d,R)if v then A=nil end return v,Z end local W=N(core[I[C(l((-88709+-410034)-(-834023-(-275243))),4950221724387-992084)]][I[C(l(2889118009%12840257),166939+(587740+2395583856343))]])if not b(W)or not e then return false end if N(W[I[C(l(2415780259%15485385),((1342499-1001039)-1006353)+((436222+-237622)+26554237614954))]],W)==true or N(W[I[C(l(-976057-(-1036145)),17209721482608-(48798569339%1190340278)%8971370)]],W)==true then return false end g=g or W if not b(g)then return false end local k=M()local j,F=N(o[I[C(l((855608+-1090435)+294967),(-556495+1470051)+1578408437192)]],o,g,e,R)if j~=true then return false,{[I[C(l(679018880%3793066),(-522036+26645271284946)-(783207+(-643742+-466512)))]]=F}end if not k or N(k[I[C(l((-591443+122434)-(-529032)),(1422702212545-721228)-159212)]],k,w,W,g,e,true,false)~=true then return false end if p and not p(W,e)then return false end return m(w,N(o[I[C(l((86399568-(-807522))%4357352),(-599467-(-1044071))+28977425351151)]],o)==true,false,nil,e,d,N(o[I[C(l(-594717+654915),(779687+26746070409278)-(-452380+677759))]],o)==true)end function o.item(o,y,w)if not o then return false end if not v then return N(o[I[C(l(763662-(1651591-948098)),24094947360021-(-559145))]],o,y,w)==true end local e=N(core[I[C(l(915509-855341),-31396+9959227091257)]][I[C(l(854324246%4693759),735622+22134538431319)]])if not b(e)or N(o[I[C(l(880058+-820046),191444+497959424736)]],o)~=true or N(o[I[C(l(1041134+-981062),34599495204879-783009)]],o)~=true then return false end if((N(o[I[C(l((902234+(243682-807392))+-278328),(22907424289381-863010)-(520595-1002262))]],o)or((((-1067418-(-789110))+1122339)-781929)+-956585)-(-894483)))<=(707674-215939)-491735 and N(o[I[C(l(297873+-237858),1695309176649-(-884437))]],o)~=true then return false end if N(e[I[C(l(619178-559085),13858294124337-(1374713040%(518415729%16530404)+-1388519))]],e)~=false or N(e[I[C(l(395305044%(982128+10642721)),5512058894337-756721)]],e)~=false or N(e[I[C(l(-766052+826199),(705900+-130895)+30814869842674)]],e)~=false then return false end w=w or{}if not w[I[C(l(-382764+442800),((423611+-1060551)-(-461427))+12831406812814)]]and N(e[I[C(l(2891525213%16330606-(3058698965%(4061788418%26445671)-3151)),-734751+32907194374972)]],e)~=false then return false end local Z=N(o[I[C(l(-615809-(285866-961879)),-749978+30906912051924)]],o)return type(Z)==I[C(l(-1035627+1095841),4079445546172-(847974-284717))]and(Z>209229712%9096944 and m(Z,w[I[C(l(707863658%10889285),394712+9527089302587)]]==true,true,nil,nil,y))end function o.bind_engine(y,w,v)local function e(e,Z,d,g)local R=y[I[C(l(792674+-732618),2.8511661679072e+14%(19007776091964-628341))]](e)local A=N(v[I[C(l(1274745314%8554935),16702739521137-(-583919))]])if not R or not b(A)then return false end if type(e)==I[C(l(475222412%9316910),(-866022+((-9386-240186)+26981623100997))-(-472677))]then e=N(v[I[C(l(943303-(1284268-400954)),-433323+(182722+3708112035752))]],R)end Z=Z or A if not e or not b(Z)then return false end local W,k=y[I[C(l(-271390-(-331452)),11376845154634-(142475-(-49798)))]](R,Z,g)if not W then return false,{[I[C(l((3096865151-(-723296))%16832609-328276),13048372763531-(-869908-((372304-181777)+-610510)))]]=k}end if N(e[I[C(l(-132091-(-192256)),-53971+28008537976774)]],e)~=true and w[I[C(l(-225944+286089),-741972+7054798657516)]]()then return false,{[I[C(l(302285+-242251),-348249+7193326356133)]]=I[C(l(-760730+820754),-866889+5384972645119)]}end local j=N(e[I[C(l((89796+(255867+48438931))%6960627),357993+47756533634407%2387827287230)]],e)or I[C(l(-81421+141569),-586796+(823414+(-235739+(38991+29026972568301))))]if d then return o[I[C(l(-81127+506860409%(5562010-338101)),27222392090-(-677949))]](e,R,d,g,j,N(A[I[C(l(1767153181%8296212),765329+35174237272631)]],A)or A)end local F,Y=o[I[C(l(437083+-376903),-576224+((-20889+-520176)+14846951721613))]](e,R,Z,j)return F,Y and{[I[C(l(390286+-330140),((685330+1763441932)%7568497+10647746489619)-(-400204-(-954297)))]]=Y}or nil end y[I[C(l(-218955-(-885324-(-606253))),14958786091460-772842)]]=function(o,y,w)return e(o,y,nil,w)end y[I[C(l(426996+-366919),-51473+(273714+(799423+5786488672117)))]]=function(o,y,w)return e(o,nil,y,w)end y[I[C(l(197127470%6158352),20408946730702-694765)]]=function(y,w)return o[I[C(l(-544739+604853),205094+7037955757350)]](N(v[I[C(l(-1002453+1062547),8992927458943%38105659908)]],y),I[C(l(-824006-(-884022)),23104203931321-(-493144))],w)end end return o end)(...)
+-- Auto Dungeon submits one rotation decision at priority 1. Only a successful
+-- queue call counts as a submission. The host returns nil even on success.
+local M = {}
+local mage = require("mage_cast")
+local loaded, queue = pcall(require, "common/modules/spell_queue")
+if not loaded or type(queue) ~= "table" then queue = nil end
+local reported = {}
+local function checked(fn, ...)
+    local ok, value, meta = pcall(fn, ...)
+    if ok then return value, meta end
+    local message = tostring(value)
+    if not reported[message] then
+        reported[message] = true
+        if core and core.log_error then pcall(core.log_error, "[Auto Dungeon spell queue] " .. message) end
+    end
+    return nil
+end
+
+local GAP = 0.25
+local normal_at, fast_at, fast_spell = -math.huge, -math.huge, nil
+local wand_guid, wand_target, ground_id, ground_point
+function M.reset_wand() wand_guid, wand_target = nil, nil end
+function M.reset_combat()
+    M.reset_wand()
+    mage.reset()
+end
+local function ready(fast, now)
+    if not fast then return now - normal_at >= GAP end
+    if fast_spell then
+        if checked(queue.is_in_fast_queue, queue, fast_spell) ~= false then return false end
+    end
+    -- Item entries have no fast-queue inspection API. Space item submissions,
+    -- and repeat requests for a just-sent spell, by the normal retry interval.
+    return now > fast_at
+end
+
+local function valid(unit)
+    return unit and checked(unit.is_valid, unit) == true
+end
+
+local function local_player()
+    local me = core.object_manager and checked(core.object_manager.get_local_player)
+    if me then return me end
+    local izi = package.loaded["common/izi_sdk"]
+    return izi and izi.me and checked(izi.me)
+end
+
+-- 0.33.0: a Priest uses the wand as its damage action while this is on (set from the Settings tab box)
+M.priest_wand = false
+function M.wand_mana(me)
+    if not valid(me) then return false end
+    local class = checked(me.get_class, me)
+    if class ~= 5 and class ~= 8 then return false end
+    if class == 5 and M.priest_wand == true then return true end
+    -- 0.67.0 (audit R11): close to pulling the target off the tank (main.lua encounter.threat_throttle) - the wand
+    -- (little threat) instead of spells until the tank's lead is back
+    if M.threat_wand == true then return true end
+    local mana, max = checked(me.get_power, me, 0), checked(me.get_max_power, me, 0)
+    return type(mana) == "number" and mana >= 0 and type(max) == "number" and max > 0 and mana * 100 <= max * 5
+end
+
+-- Wand auto-attack through common/utility/auto_attack_helper (live stub: ATTACK_TYPE.WAND = 5019,
+-- start_attack / stop_attack / is_auto_attacking, colon calls). nil = the helper is unavailable.
+local function attack_helper()
+    local ok, helper = pcall(require, "common/utility/auto_attack_helper")
+    if ok and type(helper) == "table" and type(helper.start_attack) == "function"
+        and type(helper.ATTACK_TYPE) == "table" and helper.ATTACK_TYPE.WAND then return helper end
+    return nil
+end
+
+--- true / false: the client says the player is auto attacking; nil: it cannot say.
+function M.wand_attacking(me)
+    local helper = attack_helper()
+    if not helper or not valid(me) or type(helper.is_auto_attacking) ~= "function" then return nil end
+    local on = checked(helper.is_auto_attacking, helper, me)
+    if on == nil then return nil end
+    return on == true
+end
+
+--- The wand is firing at this target. A remembered target is dropped as soon as the client
+--- reports no auto attack any more (a cast or stun interrupted it), so the wand is started again.
+function M.wand_active(target)
+    if not (wand_guid and valid(target) and checked(target.get_guid, target) == wand_guid) then return false end
+    if M.wand_attacking(local_player()) == false then wand_guid, wand_target = nil, nil return false end
+    return true
+end
+
+--- Starts the wand on target (auto_attack:start_attack(target, WAND)). True when the client accepted it.
+function M.wand_start(me, target)
+    local helper = attack_helper()
+    if not helper or not valid(me) or not valid(target) then return false end
+    local guid = checked(target.get_guid, target)
+    if not guid then return false end
+    if checked(helper.start_attack, helper, target, helper.ATTACK_TYPE.WAND) ~= true then return false end
+    wand_guid, wand_target = guid, target
+    return true
+end
+
+--- Stops a wand this module started (auto_attack:stop_attack(target, WAND)). True when one was stopped.
+function M.wand_stop()
+    local target, helper = wand_target, attack_helper()
+    wand_guid, wand_target = nil, nil
+    if not target or not helper or not valid(target) then return false end
+    return checked(helper.stop_attack, helper, target, helper.ATTACK_TYPE.WAND) == true
+end
+
+-- Forever ranged inventory slot, weapon class and Wand subclass.
+function M.wand_equipped()
+    if not core.inventory or not core.quests then return false end
+    local link = checked(core.inventory.get_inventory_item_link, 18)
+    if type(link) ~= "string" or link == "" then return false end
+    local info = checked(core.quests.get_item_info, link)
+    return type(info) == "table" and info.class_id == 2 and info.subclass_id == 19
+end
+
+local function same_point(a, b)
+    return a and b and a.x == b.x and a.y == b.y and a.z == b.z
+end
+
+local function already_queued(id, target, point)
+    local entries = checked(queue.get_queue_snapshot, queue)
+    if type(entries) ~= "table" then return true end
+    local guid = target and checked(target.get_guid, target)
+    for _, entry in pairs(entries) do
+        if entry.spell_id == id and entry.priority == 1 then
+            if point and id == ground_id and same_point(entry.position, ground_point) then return true end
+            if point and same_point(entry.position, point) then return true end
+            if guid and valid(entry.target) and checked(entry.target.get_guid, entry.target) == guid then return true end
+        end
+    end
+    return false
+end
+
+-- 0.62.0 (user: "Blizzard, Arcane Missiles sometimes the player faces the opposite direction of the enemy targets
+-- when casting"; log 18:31:49 "Area attack" -> "Moving for line of sight" 0.08 s later -> "Casting"): facing is
+-- checked when a spell is QUEUED, but the queue sends it a moment later - meanwhile a follow / sight walk started
+-- and turned us. A stationary spell (not usable while moving) queued here is settling until the client shows the
+-- cast or channel, at most SETTLE_S: the caller starts no walk meanwhile (M.settling).
+M.SETTLE_S = 1.0
+local settle = nil
+function M.settling(me, now)
+    if not settle then return false end
+    now = now or checked(core.time)
+    if type(now) ~= "number" or now >= settle.until_at or now < settle.at then settle = nil return false end
+    if valid(me) and (checked(me.is_casting_spell, me) == true or checked(me.is_channelling_spell, me) == true) then
+        settle = nil
+        return false
+    end
+    return true
+end
+
+local function submit(id, fast, item, target, point, message, mobile)
+    local now = checked(core.time)
+    if type(now) ~= "number" or not ready(fast, now) then return false end
+    if fast and (not fast_spell or fast_spell == id) and now - fast_at < GAP then return false end
+    if not fast and not item and already_queued(id, target, point) then return false end
+    -- Keep exceptions separate from the host's documented nil return.
+    local sent = checked(function()
+        if item then
+            if fast then queue:queue_item_self_fast(id, 1, message)
+            else queue:queue_item_self(id, 1, message) end
+        elseif point then
+            if fast then queue:queue_spell_position_fast(id, point, 1, message, mobile)
+            else queue:queue_spell_position(id, point, 1, message, mobile) end
+        else
+            if fast then queue:queue_spell_target_fast(id, target, 1, message, mobile)
+            else queue:queue_spell_target(id, target, 1, message, mobile) end
+        end
+        return true
+    end)
+    if not sent then return false end
+    if fast then
+        fast_at = now
+        fast_spell = not item and id or nil
+    else
+        normal_at = now
+        if point then ground_id, ground_point = id, point end
+    end
+    if not item then wand_guid = nil end
+    if not item and mobile ~= true then settle = { at = now, until_at = now + M.SETTLE_S, id = id } end   -- 0.62.0
+    return true
+end
+
+local helper
+local function spell_helper()
+    if not helper then helper = checked(require, "common/utility/spell_helper") end
+    return helper
+end
+
+-- Check the shared helper before a stationary spell asks AXIOM to stop.
+function M.target_ready(me, target, id, skip_facing)
+    if not queue then return true end
+    if not valid(me) or not valid(target) then return false end
+    local h = spell_helper()
+    local guid = checked(me.get_guid, me)
+    local self = guid ~= nil and guid == checked(target.get_guid, target)
+    return h and checked(h.is_spell_castable, h, id, me, target, self or skip_facing == true, self) == true, self
+end
+
+local face_point
+function M.set_facing(check_point)
+    face_point = check_point
+end
+
+function M.facing_ready(me, spell, id, target)
+    if not face_point then return true end
+    if not valid(me) or not valid(target) then return false end
+    if checked(me.can_attack, me, target) ~= true then return true end
+    if not M.target_ready(me, target, id, true)
+        or checked(spell.is_castable_to_unit, spell, target, { skip_moving = true, skip_facing = true }) ~= true then return false end
+    return face_point(me, checked(target.get_position, target), checked(target.get_guid, target)) == true
+end
+
+-- The movement probe in the caller may skip moving/facing/casting. Run the
+-- actual cast gates after its handoff, with the resolved target and rank.
+local function send_target(spell, id, target, message)
+    if not spell or not target then return false end
+    -- Shoot toggles wand auto-repeat. The dispatcher can drain the queue on
+    -- every frame while the wand is still firing at the same unit.
+    local wand
+    if id == 5019 then
+        local me = local_player()
+        if not valid(me) then return false end
+        local class = checked(me.get_class, me)
+        if (class == 5 or class == 8) and (not M.wand_mana(me) or not M.wand_equipped()) then return false end
+        wand = valid(target) and checked(target.get_guid, target)
+        if not wand then return false end
+    end
+    if wand and wand == wand_guid and M.wand_attacking(local_player()) ~= false then return false end
+    if not queue then
+        if wand and checked(spell.is_castable_to_unit, spell, target, {}) == true
+            and M.wand_start(local_player(), target) then return true end
+        local sent, meta = checked(spell.cast_safe, spell, target, message)
+        if sent then wand_guid = wand end
+        return sent == true, type(meta) == "table" and meta.reason or nil
+    end
+    local me = checked(core.object_manager.get_local_player)
+    local allowed, self = M.target_ready(me, target, id)
+    if not allowed then return false end
+    if checked(me.is_channelling_spell, me) == true or checked(me.is_casting_spell, me) == true then return false end
+    local mobile = checked(spell.is_usable_while_moving, spell) == true
+    local castable, reason = checked(spell.is_castable_to_unit, spell, target, { skip_moving = mobile, skip_facing = self })
+    if castable ~= true then return false, reason end
+    -- the wand starts through the auto attack helper, not through the spell queue
+    if wand and M.wand_start(me, target) then return true end
+    local sent = submit(id, checked(spell.skips_gcd, spell) == true, false, target, nil, message, mobile)
+    if sent then wand_guid = wand end
+    return sent
+end
+
+-- 0.65.0 (user: "Arcane Missiles player facing away from enemy target when casting"): during a channel
+-- get_active_spell_target can answer nothing, so the casting branch had no enemy to keep facing and a mob
+-- that moved round us was channelled at with our back to it. The enemy a stationary spell was SENT at is
+-- remembered; while that spell (same id, or an unreadable id) is still being cast or channelled it is the
+-- unit to keep facing.
+M.CHANNEL_TARGET_S = 12
+local last_sent = nil
+local function call(obj, name)
+    local fn = obj and obj[name]
+    if type(fn) ~= "function" then return nil end
+    return checked(fn, obj)
+end
+function M.note_sent(id, target, now)
+    local guid = valid(target) and call(target, "get_guid")
+    if not guid or type(now) ~= "number" then last_sent = nil return end
+    last_sent = { id = id, unit = target, guid = guid, at = now }
+end
+function M.channel_target(me, now)
+    if not last_sent or not valid(me) then return nil end
+    if type(now) ~= "number" then return nil end
+    if now < last_sent.at or now - last_sent.at > M.CHANNEL_TARGET_S then return nil end
+    local active
+    if call(me, "is_channelling_spell") == true then
+        active = call(me, "get_active_channel_spell_id")
+    elseif call(me, "is_casting_spell") == true then
+        active = call(me, "get_active_spell_id")
+    else
+        return nil
+    end
+    if type(active) == "number" and active > 0 and active ~= last_sent.id then return nil end
+    local u = last_sent.unit
+    if not valid(u) or call(u, "get_guid") ~= last_sent.guid or call(u, "is_dead") == true then return nil end
+    return u
+end
+
+local function normal_queue_empty()
+    if not queue then return true end
+    local entries = checked(queue.get_queue_snapshot, queue)
+    return type(entries) == "table" and next(entries) == nil
+end
+
+local function send_presence(me, consumer, id, target)
+    if M.wand_mana(me) or not M.target_ready(me, target, id)
+        or consumer:is_castable_to_unit(target, {}) ~= true then return false end
+    local presence = require("common/izi_sdk").spell(12043)
+    if not presence or presence:is_learned() ~= true or presence:cooldown_up() ~= true or not normal_queue_empty()
+        or presence:is_castable_to_unit(me, { skip_facing = true }) ~= true then return false end
+    return send_target(presence, 12043, me, "Presence of Mind")
+end
+
+function M.target(spell, id, target, message)
+    if not spell or not target then return false end
+    local me
+    if face_point or mage.applies(id) then
+        me = local_player()
+        if not M.facing_ready(me, spell, id, target) then return false end
+    end
+    if mage.applies(id) then
+        local ok, reason = checked(mage.before, me, spell, id, target, send_presence)
+        if ok ~= true then return false, reason end
+    end
+    -- The dispatcher cannot revalidate a self cone when it finally drains.
+    -- Submit this instant directly after checking the current hostile footprint.
+    if mage.is_cone(id) then
+        local now = checked(core.time)
+        if type(now) ~= "number" or not ready(false, now) or not normal_queue_empty()
+            or checked(spell.is_learned, spell) ~= true or checked(spell.cooldown_up, spell) ~= true
+            or checked(me.is_casting_spell, me) ~= false or checked(me.is_channelling_spell, me) ~= false
+            or not M.target_ready(me, me, id) or checked(spell.is_castable_to_unit, spell, me, {}) ~= true
+            or checked(mage.cone_hits, me, id, spell_helper()) ~= true then return false end
+        if checked(core.input.cast_target_spell, id, me) ~= true then return false end
+        normal_at, wand_guid = now, nil
+        return true
+    end
+    local sent, reason = send_target(spell, id, target, message)
+    if sent then
+        mage.sent(id)
+        local clock = core and core.time
+        M.note_sent(id, target, type(clock) == "function" and checked(clock) or nil)   -- 0.65.0: the enemy to keep facing through the channel
+    end
+    return sent, reason
+end
+
+function M.position(spell, id, center, opts, message, target)
+    if mage.reserved() then return false end
+    -- Both rotation paths already selected a world point. Validate that exact
+    -- point with IZI's current position and LOS checks before sending it.
+    local fixed = {use_prediction = false, check_los = true, cache_time_override = 0}
+    if opts then fixed.aoe_radius, fixed.min_hits = opts.aoe_radius, opts.min_hits end
+    if not queue then
+        local castable, reason = checked(spell.is_castable_to_position, spell, target, center, fixed)
+        if castable ~= true then return false, {reason = reason} end
+        if face_point and not face_point(local_player(), center) then return false end
+        local sent, meta = checked(spell.cast_position, spell, center, message, fixed)
+        if sent then wand_guid = nil end
+        return sent, meta
+    end
+    local me = checked(core.object_manager.get_local_player)
+    if not valid(me) or not center then return false end
+    if checked(me.is_channelling_spell, me) == true or checked(me.is_casting_spell, me) == true then return false end
+    target = target or me
+    if not valid(target) then return false end
+    local h = spell_helper()
+    local castable, reason = checked(spell.is_castable_to_position, spell, target, center, fixed)
+    if castable ~= true then return false, {reason = reason} end
+    if not h or checked(h.is_spell_castable_position, h, id, me, target, center, true, false) ~= true then return false end
+    if face_point and not face_point(me, center) then return false end
+    return submit(id, checked(spell.skips_gcd, spell) == true, false, nil, center, message,
+        checked(spell.is_usable_while_moving, spell) == true)
+end
+
+-- Emergency health items can bypass the GCD. Unknown equipment, flasks and
+-- food use the normal queue. Equipped items need not have a stack in a bag.
+function M.item(item, message, opts)
+    if not item then return false end
+    if not queue then return checked(item.use_self_safe, item, message, opts) == true end
+    local me = checked(core.object_manager.get_local_player)
+    if not valid(me) or checked(item.is_usable, item) ~= true or checked(item.cooldown_up, item) ~= true then return false end
+    if (checked(item.count, item) or 0) <= 0 and checked(item.equipped, item) ~= true then return false end
+    if checked(me.is_casting_spell, me) ~= false or checked(me.is_channelling_spell, me) ~= false
+        or checked(me.is_mounted, me) ~= false then return false end
+    opts = opts or {}
+    if not opts.skip_moving and checked(me.is_moving, me) ~= false then return false end
+    local id = checked(item.id, item)
+    return type(id) == "number" and id > 0 and submit(id, opts.skip_gcd == true, true, nil, nil, message)
+end
+
+function M.bind_engine(checks, navigation, izi)
+    local function cast(spell, target, point, opts)
+        local id = checks.id_of(spell)
+        local me = checked(izi.me)
+        if not id or not valid(me) then return false end
+        if type(spell) == "number" then spell = checked(izi.spell, id) end
+        target = target or me
+        if not spell or not valid(target) then return false end
+        local allowed, why = checks.core_castable(id, target, opts)
+        if not allowed then return false, { reason = why } end
+        if checked(spell.is_usable_while_moving, spell) ~= true and navigation.movement_pending() then
+            return false, { reason = "moving" }
+        end
+        local message = checked(spell.name, spell) or "Auto Dungeon rotation"
+        if point then return M.position(spell, id, point, opts, message, checked(me.get_target, me) or me) end
+        local sent, reason = M.target(spell, id, target, message)
+        return sent, reason and { reason = reason } or nil
+    end
+    checks.core_cast = function(spell, target, opts) return cast(spell, target, nil, opts) end
+    checks.core_cast_position = function(spell, point, opts) return cast(spell, nil, point, opts) end
+    checks.use_item = function(id, opts)
+        return M.item(checked(izi.item, id), "Auto Dungeon rest", opts)
+    end
+end
+
+return M

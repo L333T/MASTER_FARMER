@@ -1,1 +1,106 @@
-return(function(...)local A={"Os09gNiQt","Y)\\o7L","Y*H","OyX==";"YcP";"Y1lJO&^4&","YGIq-Csj6YWF/8";"Ol/hcak==";"Ya<>uiI\\l","Onk==";"OPNnr";"Y,f6LP";"YZs#","Y1:2\"N6l9hq^c%$","ON0SEble=";"Y7Zs","Y","O8xsWsyMaYxFJ","Y6#s@Q#1$","OzxnPrHwGm//VTk==";"Y42.s@,L&";"O+WbQyCFr8giROk==";"YE)#(C7_Ne";"YH=Q0oleZ";"YmA","YOuF(NJPJM-ZN";"Y1:2,<4RNo";"Ydj","Y^:[D@","OZrxmUhZ+kDD4","YfV";"Y^-NTb","YB&<Aa(;u","Y[(AJ%","Ys,7Eg*4","Osic2","OAC==","YMN","Oe6m=";"OLgsVfFEA08ub"}local function b(q)return A[q-(523674969%76670989)%2051564]end for q,m in ipairs({{863337-863336;640670+-640630},{(1300672-524773)+(-259136+-516762),-304452-(-304487)},{-728793-(-728829);338971+-338931}})do while m[-1000973-(-1000974)]<m[(-782662-(-609529))-(-761883+588748)]do A[m[((-798815-651380)-(262696-(1940351-1035501)))+808042]],A[m[-213371+((-801620+233904)-(319129+-1100218))]],m[377403-(1402823-1025421)],m[200435+-200433]=A[m[1066676102%10884450]],A[m[-769640+769641]],m[1908072188%11029319]+437921311%(12410941-886696),m[1017103-1017101]-921853801%12291384 end end do local q=A local m={["#"]=-654427+654466;N=(-616394-(-962409))+-345955,["1"]=340154-340124;[")"]=(991522+(1119470661%10264696+-1142281))-467977,V=546715830%11389912,A=335590613%12429281;B=1584973314%6495792,["="]=554379+-554301,K=(694332+-566491)+-127759;h=311077+-311053,s=898371040%((-553109+123996)+14040795);["9"]=-623621-(-623654);["$"]=-548840+548891;a=-459699+459735;L=490368133%5262591-947124,t=768218-768205,["2"]=628659+-628619,["\'"]=(((-914106+48984789481)%2578758474)%15932797+-1154873)-((((361878504412-645859)%2827187502)%12550713-946971)-300797),C=-21123-(-21171);["."]=-869218-(-869253);E=(105788685930%466035387)%9293768;["-"]=-736978+(3349332106-880220)%(4258877866%17527362),["`"]=1276236859%15756010;j=(-631743+(846920+1340478292))%(4618255281%20677855),["\""]=-162165-(-162221);o=888248-(-590605+1478769);M=-302702-(-302718),["6"]=(723907+(-359693+(980219+-521100)))-(461289+((484244-511581)-(-389344)));["8"]=-876774+((-108137-(-226113))-(-758869));O=212204438%8488175;n=3735236944%15563487;X=363042+-363015;f=653706+-653634;_=556808-556800;r=592162-592120,["?"]=-716367-(-716388);G=1010776+-1010756;D=453459-453453,[":"]=51523-51468,q=-917058-(-917059),["0"]=(747688243-(-1566090-(-655245)))%9849987,c=609070053%(7373909-452659);k=(336477+-138243)+-198159;["\\"]=-228178+228182,[";"]=-239119+239186;["("]=889706-889648,["%"]=-418894+418963;["3"]=63872-63853,["@"]=(609200018571%2476473992)%13537860,U=1376951916%7363379,T=(-1280774-(-861252))+419547;p=-247919-((90977+-783329)+444431),["*"]=1796602145%12563651;["&"]=-128173-(-128246),["/"]=1334020685%6948024,S=1514615857%12945434,F=461701-(-983482+1445126),I=1783617062%6967254;J=486240-486226,Z=517803-517733,u=435944661%13210444;["4"]=379925435%9741677;["["]=430453-430435;b=132239700%(4030780492%(-359544+23430101))-211034,P=-862480+862509,d=678393088%4583737,H=156137-679876929%4623951,g=-1040828+1040890;R=(731748+814328828)%(745746168%(1013768714%15837046+8121933));["7"]=-654476-(-654499);Y=(364611811674%(-862900+(41395961961490%636861133724)%2653582906))%15636238;["<"]=-137427-(-137492);["^"]=168788+-168757;["]"]=381886241%2545908;l=754330+-754296,["5"]=-45141-((-756788+-83627)+795257);e=-900835+900842,Q=166076257%7548917,m=((45103488778-(-912866))%455669808-570171)%3501486;["!"]=130115+-130115;["+"]=(792433+(572623+-1157353))+-207644;[">"]=81331+(-741566+660250),W=1614695778%(3782586479%20507956);i=43832437%1511463;[","]=-474454-(-474498)}local R=table.concat local x=table.insert local K=string.char local Z=string.sub local J=math.floor local i={d=-390671-(-390713);["7"]=1619191464%9305626+-12519;W=-759774-(-759785),e=67673-67665,["9"]=488675+-488670;g=(141731302747%(-437182+1446725132))%16377994+-108079;t=330790703%2468587,k=1429457040%10358384;["6"]=1105407164%12705829,v=-874460-(-874460),R=1865673952%8519059;u=20453+-20427;K=650194-650137;N=((-612096+(3184551535%13603947-326449))+-1025472)-(-736105),["2"]=-219277+219336,o=(371395+(-1166616-202902))-((-312971+-672585)-12574),U=-734009-(-734069),["8"]=2072101547%13543147;["/"]=(103557+140746)+-244294;p=-287726-(-287762);F=216867-(-397870+614736);H=128863+(319021+-447821),E=-93439-(-93486);T=(923999+(-950230-(-614780-(-854117))))+265572,h=((((-115680-504332)-(56420+-748494))+-527937)+-347412)-(-803306),G=-11241+(-896939+908209);b=353331087%4156836;I=1017232113%4365803,q=-217426-(-217477),z=257914-257860,Q=-149760-(-149821),Z=-375987-(-376017);m=498302+-498278,L=2754268042%(585093+1874391633%26556622);y=264507+-264484,a=2279067434%(-212908+11495420);["0"]=248864998%3110812,M=-505315+505328,["+"]=-710640+(835877-125175);Y=39569241%1884248,["1"]=613356+((((-1263817-11874)-(-683423))+-449724)-(-428676));P=(-925166-(-842778))-(-82431);B=1980045533%10532157;l=(492978+270559)+(-1358102-(-594620));X=-804609+804641;w=(19374431113%807823805-(-1665585-(-770073)))%3631868,J=852555-852553,C=-223847+(378728+-154865);i=-1073+(665819+-664740);n=(-875713-(-793940))-(-81825);f=(-1631320-(-725323))-(-906055);c=-16452-(-16496),O=(200615929%(-765533+1608602)+665991717)%4016869;D=152618950%908446,V=(427367+-982170)-(-554815),["5"]=-762119-(-762156);["3"]=51026923%2218561;S=-566819-(-566868),A=669438-669403;x=(((-1946795-(523841+-1200844))-(-59970))-(-1029794))+180062;["4"]=-409957-(-410010),s=193114052%1270487;j=(778515-(-218614))-98119294%(-591652+3081964);r=3172334343%14686733}local p=type local E=string.len for A=506678+(-166702-339975),#q,(575346-(-537937-(-625465)))+-487817 do local b=q[A]if p(b)=="string"then local p=Z(b,-168467+168468,(818074-985267)+(742150+-574956))if p=="O"then b=Z(b,841530-841528)local m=E(b)local p={}local a=(-133558-334583)-(2764420350%(4270374658%26587612)-599770)local C=939011+-939011 local y=759130245%5623187 while a<=m do local q=Z(b,a,a)local R=i[q]if R then C=C+R*(((540483458809%2179380640)%13518265)^(((199801-751492240%13912823)-y)))y=y+(302982-302981)if y==-48942-(-48946)then y=1063608854%13813102 local q=J(C/((237107-3009962894%12234564)-((606991-835556)-(-139986))))local m=J((C%(-776683+842219))/(965887+-965631))local R=C%(991143871%4290665)x(p,K(q,m,R))C=719482-719482 end elseif q=="="then x(p,K(J(C/(3576131028%14078998))))if a>=m or Z(b,a+(369382-369381),a+(-482551-(-482552)))~="="then x(p,K(J((C%(1494460789%12772609))/(1137609060%8184236))))end break end a=a+(927456+-927455)end q[A]=R(p)elseif p=="Y"then b=Z(b,((-370067+504663)+222304)+-356898)local i=E(b)local p={}local a=34567+-34566 while a<=i do local q=(i-a)+(141559-141558)local R=q>=-316922-(-316927)and-429641-((-1045779+1077488)-461355)or q local E=734418+-734418 local A=R>(170922+(-1347088-(-793093)))+383074 for q=1407775836%5722666,215524144%1105252,-321858+321859 do local x if q<R then local R=Z(b,a+q,a+q)x=m[R]if not x then A=false break end else x=1023632+-1023548 end E=E*(2640162949%10645818)+x end if A then local q=J(E/(5514193736%25931210))%(325246+-324990)local m=J(E/(141559+-76023))%(((341276-(-633520))+-1516597)-(-542057))local Z=J(E/((408432-781199)+373023))%(-1046780-(-233657-813379))local i=E%(985654+-985398)if R==-837856+837861 then x(p,K(q,m,Z,i))elseif R==(826329+4124831239)%16371657 then x(p,K(q,m,Z))elseif R==512618-512615 then x(p,K(q,m))elseif R==1912212519%8350273 then x(p,K(q))end end a=a+R end q[A]=R(p)end end end end local E,p do local q=math[b(221901109%3825009)]local m=814612344%(2193191403%12942535)local R=396338-(2914698074%(31755+974325898))%3771822 local x=table[b(-224836-(-675534+((-41425-922806)+1364374)))]local K=string[b(1354736986%((162616+(133008+433388437))%18550757)-472958)]local Z={}local J={}local i=math[b(-142223-(-192784))]for q=48947+-48946,(250153-1798)+-248099,-1027213+(1769143-741929)do J[q]=q end repeat local m=q(27869+-27868,#J)local R=x(J,m)Z[R]=K(R-(847767+(-800092-((304367+540882357)-(469689+-684632))%4877063)))until#J==596777-596777 local A={}local function a()if#A==559192+(302973-231024724%6974623)then m=((m*(11677171%228962)+(22550531733834-744815)))%(((651080731%7843664-223838)+35184371996230)-(-259821))repeat R=(R*((1893490446-364269)%8929840))%(431583881%3173409)until R~=104379502%1557903 local q=R%(1914056372%8986180)local x=2175780193%10360858-((R-q))/(886927872%7712416)local K=(i(m/(844429714%12418084)^x)%(193756741424%4305949412))/(762324+((-578815+-355774)-(-172267)))^q local Z=i((K%(-761667+761668))*(28692+4294938604))+i(K)local J=Z%(502594+-437058)local p=((Z-J))/(-755199+820735)A={J%(((-355280-(-503215-(-463706)))+715274)+(-14281-(194069263-251937)%(38702369%16933280))),((J-J%(158847-158591)))/(-760857+761113),p%(756780223%8137419),((p-p%(((163869136756%(-570138+1762644532))%11956733-980218)-(-327717))))/(204742866%7060090)}end local q=#A local x=A[q]A[q]=nil return x end local C={}E=setmetatable({},{[b(-879397-(-929970))]=C,[b(950695+-900135)]=nil})function p(q,x)local K=C if(K[x])then return x else A={}local J=Z m=x%(-279306+35184372368138)R=x%(462842132%3420901+-1020242)+23762178%742568 local i=#q K[x]=b(1874412547%9325184)local p=293999-293960 local E=b(17057-((158930+-494833)-(-302397)))for m=-497063+497064,i,-382233-(-382234)do p=(((string[b(233952-183377)](q,m)+a())+p))%(1987354157%8754863)E=E..J[p+((-708857-(-637499))-(-71359))]end K[x]=E end return x end end local q={}local m=658319488%2874705 local R={[(599654345722%2370192553)%11888554]=true;[-1030463-(-1038955)]=true,[431757-421598]=true,[(225081-853370)-(-638449)]=true;[179469890%714979]=true;[192136173%(-903004+8291815)]=true}local x={}for q,m in ipairs({(736544-747203)+10792;164137785%833186;364404525%2350996;3177869216%13131678;-798298-(-806698),(784794191-(-369458))%8094384,752924-744522,260787328%8676646-(-755742+1233542),832590589%10153420;2856934504%14213554,-136544+146695,303030-277724,-364768+(222535+169303);278899+-240207,1343748100%13853072;-328346+140073910%10749643,-607667+608504,-270686+278008,612759051%15711555,-460516+468923,183457-175049;566895+-556716,-164404+174584,(366307-(((-347952+2008984)-580933)-686085))+37888;(-432394-(524765+-156145))+826318;575743461%6773134,1698186924%16648626,446762+-408065,253583+-242217;-1001014+1013519;(-780359+-24028)-(-816909);92046739%10226024;-613907-(-626431),(1569842-554287)+-1003030,190214614%7291394+(-760541-(-134697)),3190996397%13077777;-311033-(-338165),(297364526390%(856070805370%3771268304))%16274184;903886+-900938;45013904%2647380;-656629+665074,684591254%13165054,-549549-(-559754),1040109-(1827612-797709);1421463142%7520915,819970781%15470636;1132231466%15725061,94235035%(-252128+1904840)})do x[m]=true end local K,Z=nil,-261781-(-261781)function q.reset()K,Z=nil,-815997-(-815997)end local function J(q)return q and(type(q[E[p(b(428671-539118590%(1096201774%4967894)),24605974388981-(-139182))]])==E[p(b(-475546-(-526125)),8662964110689-(341791518304%2177091974)%14053157)]and(type(q[E[p(b(98812824%395049),553887+(-900476+15342247938189))]])==E[p(b(417606600%4588528),17095745046512-36746)]and type(q[E[p(b(729276-678693),15465435332072-(-427578))]])==E[p(b(532010246%2440182),-864378+16672389057252)]))end local function i(q,m,R)if not J(R)then return false end local x,K,Z=R[E[p(b(888098-837527),9450807143470-81479)]]-q[E[p(b(-45502-(-96092)),975231+5346751875343)]],R[E[p(b((15757+(-1005455-(-745504)))-(-294783)),-950344+25798876984808)]]-q[E[p(b(-215512-(-266089)),11944394546900-((685176-(1481154-570442))-(-230346)))]],R[E[p(b(-579070-(-629654)),-743729+(4097148357154-(-197014)))]]-q[E[p(b((3267415494-454995)%14917397),13951660683864-278510)]]local i=x*x+K*K local A=x*math[E[p(b(-2794-(-53376)),58381+17217252786134)]](m)+K*math[E[p(b(72285099%(-164741-(-909427))),22712398849353-845994)]](m)return i+Z*Z<=1881692765%8289395 and(i>544492-544492 and(A>=-99321+99321 and((1625662953%14914339)*A)*A+1e-09>=i))end q[E[p(b(569676-((((((249024330%7512415-557794)+-1078349)+-140709)+37075)+574367)-(-569882))),((525986+-1007271)+(-67465+14375105737094))-(-143213-(-200089)))]]=i function q.cone_hits(q,m,R)if not q or not q:is_valid()or q:get_class()~=3663020028%16650091 then return false end local x,K=q:get_position(),q:get_rotation()if not J(x)or type(K)~=E[p(b(-325739+376306),-861870+32703232927064)]or not R then return false end local Z=q:get_target()if not Z or not Z:is_valid()or Z:is_dead()or not q:can_attack(Z)or not Z:is_in_combat()or Z:is_cc_weak()or not i(x,K,Z:get_position())then return false end local A=Z:get_guid()if not A then return false end local a=q:get_enemies_in_range_if(1316151405%6890845,false)if type(a)~=E[p(b(-60550-(-111131)),2042920295231-(-929143))]then return false end local C=false for Z,J in pairs(a)do if J:is_valid()and(not J:is_dead()and q:can_attack(J))then if i(x,K,J:get_position())and R:is_spell_in_line_of_sight(m,q,J)then if not J:is_in_combat()or J:is_cc_weak()then return false end if J:get_guid()==A then C=true end end end end return C end function q.applies(q)return K or q==m or R[q]or x[q]end function q.is_cone(q)return R[q]==true end function q.before(q,R,J,i,A)if J==m then return false end if not q or not q:is_valid()then return false end if not q[E[p(b(584293290%5124936),-499859+14981815369015)]]or q:get_class()~=982391-982383 then return true end local a=core[E[p(b(3855191330%15420563),26435022440710-(-112297-847017))]]()if K then if a>=K[E[p(b(-188044+238612),22363604701449-775572)]]then K=nil elseif J==K[E[p(b(2682426359%15872046),950448+124912011705)]]and(i:is_valid()and i:get_guid()==K[E[p(b(55927-(-977401-(-982740))),(20122761476515-(-97042-(-649668)))-(984986+-1742937))]])then if q:buff_up(m)~=true then return false,E[p(b(-753598-(-804162)),98413047194494%16402174921270)]end return true elseif R:skips_gcd()~=true then return false,E[p(b(2137639018%10582121),955397+28710387834325)]end end if not x[J]or a<Z or not q:is_in_combat()or q:buff_up(m)~=false or not i:is_valid()or not q:can_attack(i)or i:is_dead()or not R:is_learned()then return true end local C=R:cast_time_ms()if type(C)~=E[p(b(829367+-778802),(24904576210908-(-965379))-1725127162%8411534)]or C<=-667976-(-667976)or C>=(157295-596039)-(-448744)then return true end local y=i:get_guid()if y and A(q,R,J,i)then K={[E[p(b(842354+-791795),(-1199652-(-476647))+(15369762452955-1008290))]]=J,[E[p(b(402912+-352358),(-873208+32755811452437)-(530179147-369707087%11181840)%16036161)]]=y;[E[p(b(-343104-(-393657)),378558+82889256220824%1010844719710)]]=a+1928853560%15940938.5}Z=a+(-244570-(-244578))return false,E[p(b((-496690-71806)-(-619068)),(6263182122414-(-1209598-(-916365)))-((415796-(224058+-801997))+-1752771))]end return true end function q.reserved()if K and core[E[p(b((387798+-1107065)+769825),865287+17073344578281)]]()>=K[E[p(b(72678-22112),5764021304792-(-461022))]]then K=nil end return K~=nil end function q.sent(q)if K and K[E[p(b((-155724+-400649)+(-675179+(2280880-998766))),6551299321711-858400)]]==q then K=nil end end return q end)(...)
+-- Spell-specific checks shared by the automatic and saved rotations.
+local M = {}
+local PRESENCE = 12043
+local cone_ranks = { [120]=true, [8492]=true, [10159]=true, [10160]=true, [10161]=true, [27087]=true }
+local nukes = {}
+-- Fireball, Frostbolt, Pyroblast, Scorch and Arcane Blast in the Forever spell catalog.
+for _, id in ipairs({
+    133,143,145,3140,8400,8401,8402,10148,10149,10150,10151,25306,27070,38692,
+    116,205,837,7322,8406,8407,8408,10179,10180,10181,25304,27071,27072,38697,
+    11366,12505,12522,12523,12524,12525,12526,18809,27132,33938,
+    2948,8444,8445,8446,10205,10206,10207,27073,27074,30451,
+}) do nukes[id] = true end
+
+local pending, retry_at = nil, 0
+function M.reset()
+    pending, retry_at = nil, 0
+end
+
+local function point(p)
+    return p and type(p.x) == "number" and type(p.y) == "number" and type(p.z) == "number"
+end
+
+-- Self-target castability cannot tell whether the forward cone will hit.
+-- Check units in world space, including height and the mage's actual heading.
+local function inside(origin, facing, p)
+    if not point(p) then return false end
+    local x, y, z = p.x - origin.x, p.y - origin.y, p.z - origin.z
+    local flat = x*x + y*y
+    local forward = x * math.cos(facing) + y * math.sin(facing)
+    return flat + z*z <= 100 and flat > 0 and forward >= 0 and 2*forward*forward + 1e-9 >= flat
+end
+-- The same 10-yard, 90-degree frontal test, for the Mage engine's cone scoring (mage_engine).
+M.in_cone = inside
+
+function M.cone_hits(me, id, helper)
+    if not me or not me:is_valid() or me:get_class() ~= 8 then return false end
+    local origin, facing = me:get_position(), me:get_rotation()
+    if not point(origin) or type(facing) ~= "number" or not helper then return false end
+    local target = me:get_target()
+    if not target or not target:is_valid() or target:is_dead() or not me:can_attack(target)
+        or not target:is_in_combat() or target:is_cc_weak() or not inside(origin, facing, target:get_position()) then return false end
+    local guid = target:get_guid()
+    if not guid then return false end
+    local enemies = me:get_enemies_in_range_if(10, false)
+    if type(enemies) ~= "table" then return false end
+    local hit = false
+    for _, enemy in pairs(enemies) do
+        if enemy:is_valid() and not enemy:is_dead() and me:can_attack(enemy) then
+            if inside(origin, facing, enemy:get_position()) and helper:is_spell_in_line_of_sight(id, me, enemy) then
+                if not enemy:is_in_combat() or enemy:is_cc_weak() then return false end
+                if enemy:get_guid() == guid then hit = true end
+            end
+        end
+    end
+    return hit
+end
+
+function M.applies(id)
+    return pending or id == PRESENCE or cone_ranks[id] or nukes[id]
+end
+
+function M.is_cone(id)
+    return cone_ranks[id] == true
+end
+
+-- Only the preparatory cast may send Presence. The caller reports success
+-- for the selected damage spell only when that spell actually enters the queue.
+function M.before(me, spell, id, target, send_presence)
+    if id == PRESENCE then return false end
+    if not me or not me:is_valid() then return false end
+    if not me.get_class or me:get_class() ~= 8 then return true end
+    local now = core.time()
+    if pending then
+        if now >= pending.until_time then
+            pending = nil
+        elseif id == pending.id and target:is_valid() and target:get_guid() == pending.guid then
+            if me:buff_up(PRESENCE) ~= true then return false, "preparing" end
+            return true
+        elseif spell:skips_gcd() ~= true then
+            return false, "preparing"
+        end
+    end
+    if not nukes[id] or now < retry_at or not me:is_in_combat() or me:buff_up(PRESENCE) ~= false
+        or not target:is_valid() or not me:can_attack(target) or target:is_dead()
+        or not spell:is_learned() then return true end
+    local ms = spell:cast_time_ms()
+    if type(ms) ~= "number" or ms <= 0 or ms >= 10000 then return true end
+    local guid = target:get_guid()
+    if guid and send_presence(me, spell, id, target) then
+        pending = { id = id, guid = guid, until_time = now + 1.5 }
+        retry_at = now + 8
+        return false, "preparing"
+    end
+    return true
+end
+
+function M.reserved()
+    if pending and core.time() >= pending.until_time then pending = nil end
+    return pending ~= nil
+end
+
+function M.sent(id)
+    if pending and pending.id == id then pending = nil end
+end
+
+return M

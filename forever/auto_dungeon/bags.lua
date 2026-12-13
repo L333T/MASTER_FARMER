@@ -1,1 +1,440 @@
-return(function(...)local H={"r4yWBQiiH";"rJ0So/d==";"+)KDUn\\91NRd1[+L4O-";"rXVPX9qd=";"+gHl\\g`RNIbST","+&79bpZJ","+sh.Io=$A>";"+]>&0QNdeQ6J_b>%GW%";"ry/0ewGkt";"+]a=e_:0QHdYIoq=5J";"+b8b@KcGE";"+$Kr=TQos\'[";"rrFkvPUEMLj==";"+YGU3T=,","rW+X+vqSB";"rWfI8+nHKdUtSdeFxr/PyYy==","rgqcjvRI=";"r1pJRGyOJ";"r4PVxDzCn","+Ist5>","+;G3>\"-Ir","r3IPwTd==";"+?NtKs\\4","r3VqODtidQt==";"r3/G2ed==","rLG51sd==";"rpyGO82Hox+H2+8io4VP61pJWByRq/0LKz2TZh1eegt==","+d`p*Z";"r10noQU7QZ9WNZQosvkelR2zfEaFiPuu=";"+-Aa`9","rmODVpJWd","+]3)\\/&Eg";"rT/PyQ0dcMy==";"r6aR+O5d=";"+:?79";"rTJSLAjHn","+[2jTNkY";"+?D=&7T:r@r","+LtabhtJ2H\'@FK#am;s)Rf;iCD#DEW";"+@$D5]XE","+!\"sZ6R/\'d+A`M3";"rO2NQuad=","rZSsY/JB+EwT48e2VBvKNx06z/+xsrXVgeGQ=","+\\q\"F,";"+,uKpOF4fL2","+Wt(gU!be:j/d+r","+!p(>AQq4\'c";"rgLu8SZDP";"+tr","rWZlJh9mLMAH=";"+,f+]^SgE","+ZSWClu;%`GLir";"+,0","+2G+K7";"rPFBjzEPUQiH=","r7gbAhbLU";"+j=fk09V","+7Pl2&EFs_q","+n9KLE&_^ai;PuB";"+/lU^@";"+e1<4_s71";"+kP7FPI-HZEJh>es],kp+","+cY>$,","+\"P3Un";"+1mYb=";"+MN,m5p\"j","+Z>5TN%+2","ryyAvcEj=","rrkI=","rlUfO";"r5qjdLqFy","+hESht","rnR7h/RLzV47lPakKyIj=","rb8wVFqS=";"+m\\rZOE^rQ","rrJixdcunfj==","+;jAsV.[2","rMcFraRoS5j==";"+kF33$","r3m1pe8Q=","+_aXgmNDD=#75";"rpfqF","rOBdQmj==","rPDSIHjBDKy==";"+IUQ%n=T","rct==";"+/>H?D]r+cnO/\'`o6r","rqESO";"+\"AWpbCKR=`7P#d8N:u=bsN";"r0d==","+:U@p)Q$4]8>X@+#Z%4ikT)(","+q?7(2=4";"+LqMtV\'\\e?K&?h+";"rj1C2";"rMGiawL4T";"r5VhKMdIdpdj=";"+uc.Og^3.^3#.i;da-\\","rhy==","rX+Z/","+G6C`","+u/%sc%BA,;D^-k.]\'";"+0\\c6q:;N,J7%";"+,N","rGZoR0j==","+d8VT(e5","+-UDu,r)[e>";"r80993yUFxp1/","+iUq\\","rBneusgdJ";"rbtUYqC0exWxOpj==";"rSZ3Tb0e4mt==","rffHdQkc=";"+DQXnM%.(3W+Or8r/Y)cZ+\'1jK1IP","rkuISSy==","rQp0F+3epSLH=","rI4U6Wd==";"rbBibIjZEbyIXtU8fNXS=","rddxPQLe=","+%4qg$","rUt8lKHrP";"rrnyI47j=";"+!ZkI";"+@jW6&0+0";"r/Ta6hb0k";"r0YM2kP8+QtoI";"+2W,U9","+N6+Z";"rJd==";"rdoyt0rSJeb+U7HmO7j==","r/AMfder4aj6vit==","+q#gH)&aP.+&L";"rY0VuESDuoIVNn0kr4gr=";"rKxdLzr5y";"r3qzBrZjB";"+U7uVXTe/","+$0I(h";"+nu]KgTcqsphc?Qi$:[";"+O:";"+\"F-lB!)2KYp)8f";"rOPWogUyWA3Mg";"+_#GUg8:";"rOoMirsLM6uO6";"rC4NN";"+-:4il<7$t#?jN";"+97`(%";"r7kG2vCj=";"rMVe/Nt==";"rrDcLpt==";"re2V9Zy==","r+4Npgg2S","+lSD2Gd2";"rjmeOed==","+qR$a9<(8K2A5","rysUbSfVp";"rNvUJWRi6dd==";"rFaEw+JiCVj==";"+";"+tW)j#T\'dcj\'Z0;mM35a1a@X?7;:T?";"+U3n5R","+2i\\Jb`\'","+i<@!W";"rY4EPTewpmEW1td==";"rQASlyl2+W9fshuTGbm/=";"rd7TpTy==","+YoQLBG&","rmJf2+obC","+,Y:l#kbEL?=X6_","+[)PrUj:";"+%0DU$2A9L";"ryVw68yfd0a+5Jt==";"+5q`*^Q4e","+L_MJ`";"rHmiOn+DMMkxlVqm=","rIpx/Kj/=","ryXOvgbI=","rgg8GL5LY";"+9*(]6W4";"rucLD";"ra2k1sj==","+b\'hI","rqqOEeHe=";"r1kw1MaXY","+c,U1\"4W","+(;n0.^k120";"rmwzF/OJogfr=","+\'\\X$3^@W\'#";"+K@pfcuY.Q*`=","+/tsH\'";"+7<W#P/11,AM\\:A","+9m=1-7b*KJ..-@OAG7om[o*<e50";"rAc58zMy=";"+:[Bo";"+4QsAgs52P<oa:OWERQ","rdUhDwN4VOhkc8QSCCiS=","rRFe9lPcq";"+fQi[a";"rpyiXahaR";"rNwrCKLR4GA51tWJi";"+\\s2C";"+XX8rSksA","rcLCcaj==","+Z`Y3JMR\\ci#U<n";"rtKmJ7t==","r0HPtKvhVhJNHat==","r6rZ2msVh";"+(=<64lK";"r8J38iFr=";"+KSr<AO7","+gqKY`";"r7TchDEKKIPFJTxMlejDDVy==";"rdG8W4YeW";"rG5xa0d==","rDKdopCj=","rZR14MSI=","r9By3Sy+b";"rYkB5gdD6o7H=","rEh0i2s9pFw0kspJsWotK2jjr","rUsPTjgrk4DmpsDToVxzZOffQYYfi"}for O,R in ipairs({{355375329%11105479,-653615-(-653833)};{1030701+(-139698-891002),-310287-(-310417)};{-819312+819443;(-37122+3807186830)%14929998}})do while R[510019441%12750486]<R[777689+-777687]do H[R[101396+-101395]],H[R[-509881+509883]],R[1006880-1006879],R[7900154%((-822715+5125919)-353128)]=H[R[-572335-(-572337)]],H[R[706493-706492]],R[28121713%(-250930+364324)]+(-350407+350408),R[614640+-614638]-(-706901+706902)end end local function g(O)return H[O-(-946265+962590)]end do local O={x=521632309%4575722,R=-53866-(-53888),B=-607664-(-607706),W=1500507457%6124520,m=391237078%6310275,t=(1019960+(402897+-1604282))-(-181473);c=(-729767-(-620122))-(-109697);["2"]=(1718213259-418641)%(((-1183663-382154)-(-1609580-(-744989)))+16031700)-781485;v=-915627+915678;C=58555813%1829868;A=1043762904%6958419;["5"]=-207280+207313;a=905644+-905591,j=101568452%(1518701206%7895981),["0"]=21793298%111190,["4"]=1341189664%10729517;["+"]=157357536%7828492+(121958-909627);b=37808799%804442,h=(5643532175%21971558)%9406662,J=448577+-448539,y=786363521%8835545,O=(201664587666%1028930980)%4758356,D=(16090985605%447125716)%12987810;n=258462845%3271681;Z=834181132%3350125;z=963558971%4460921,E=1617058815%7122837+-174755;["6"]=194563+-194549;q=1005572+-1005529;U=-60847+60891,f=-895026+895047;["7"]=2130330231%(1621845981%11950044);["/"]=(2562634465-49497)%12561691,l=700077+-700062;Y=194114169%2396471,X=(148171066-377844)%7037771;M=1309816432%10075511;e=1041080468%9295361;i=(902452+844214855)%3674423;S=(384032-704858562%6291791)-206022;g=1513172416%14690994;F=((((802760+121520)-123087)+-1476943)-163506)-(-839279),["1"]=429839+(1021679+-1451512);u=77188-(271633253%(((782647+669219223825)%4814649988)%21682290-(-995724))+-916653);N=-615013-(-615063),Q=-1042752+1042808;["3"]=791405-791394;K=83189293%16637856,["8"]=(-1077281-(-797141-(-343940)))-(-624142),T=-607783-(-607793);H=-710829-(-710841),d=150045258%773429,P=((-961864+493950)+1216866865)%12412234,o=1170298129%(-783623+14235325),L=2351002165%9255914,I=922773-922749;p=845650400%9292861;G=198588-198559;r=-205923-(-205931),k=-9077+9136,["9"]=274706924%14458256,s=-274070+274117;V=-261427+261457;w=670471841%(4699375742%23197853)}local R=type local i=string.char local Z=table.insert local N=string.sub local T=math.floor local o=H local s=string.len local W={J=(-113805+532344)+(-1248140-(-829655)),["\""]=332258-332244,["6"]=1981612093%10057158-(-148379-(-423199-(76320+754))),["2"]=213406-213404,["?"]=753827134%16038875;["8"]=((-372523+1611611110)-181160)%6293193,B=(-803392+2839599574%317070733)%1746996,["\'"]=939811+-939800,o=(761158+-1394633)+633521,X=-94153-(-94197);g=(-22015+2499086172)%10725597,N=349598+-349517,["<"]=400223+-400208;["]"]=778692-2244749932%9508353,["."]=-591023+591044;["$"]=-587045+587050,n=707455-707443,["/"]=571352+-571321;["4"]=-147849-(-147866);["7"]=201312+-201234,U=196554508%12284653;["#"]=952610+-952594,l=2338425680%10439400;["^"]=2010088742%15113449,c=449697+-449648,["\\"]=265784-265709,Y=154732664%2344434;r=837501-837450;Q=(768862-926356)-(-748703-(-591209)),M=158810+-158797;["("]=1011076-1011036;T=3446+-3374;_=85166+-85108;["%"]=(-979126+1292060)+-312899;E=1092733399%(-1024800+6434371);k=-692246-(((-524706+-388451)-(-990408))+-769562);["3"]=((321991+-476761)-793408)+948261;d=(((-484468-(-428726))+907945)+613802748)%4298286,[">"]=520241+((78505+(-676813+273622))-(-169983-(-365474)));s=884691-(-1031302+1915975);K=743857429%13524680;["9"]=1858610013%((595229+-318140)+13094206),m=-622239+622277;C=1539269697%7620147,["="]=1002041122%12684064;a=(262860093-(729380-(-218190)))%((-212578+3270637546)%(149123+19976503)),R=995705+-995658;t=-438688-(-438743);D=-991368+991409,u=183954754%8759750;[","]=-588610-((583127-786861)+-384921),["`"]=430081448%5734419,V=101752534%(225768-(-781682)),W=187678634%(1574229372%16736776),b=579205504%2271394;S=(882274+587749202)%7007517,["@"]=1580579225%(856472702%15917405);[";"]=478596-478546;["5"]=494637128%7609801,i=(203321+180115)+-383414;I=-335760-(-335822),L=38644113%613398;["!"]=301793920%1807149,q=36447371%(((-949077+(((125771+-1139027)-31604)+(-767868+(2600758-(-7273)))))-424520)+(-430466+7083309)),G=((-11210+377156)+251697)+(((-199415-(-19767))+842694)+(-101526+-1179111));F=((261113+618837124180)%3796572220)%16707866,["1"]=703596+(30535-734052);["+"]=-374671+2221849090%14809829;[":"]=(-260029+3842764)%325701;Z=27492388%6873088,h=-601283+601344;[")"]=931924+-931848,H=349355-349349,P=896404-896377,O=(999482+-1860946)+2885726566%15850907,["0"]=-953857+953883;["&"]=447537682%2052925,p=((-248850-(-214831))+569623408)%5529994;["["]=776394475%(1360259638%(((6213139240-418683)-1001237)%31930750)),e=804648+-804615;f=(67529556-259238)%(576939-504509289%4386555);["-"]=510982-510912;["*"]=102722866%(931715+1301389),A=-996852-(-996894),j=108565+-108564}local f=table.concat for V=873296-873295,#o,(50596+-1085224)-(-1970560-(-935931))do local e=o[V]if R(e)=="string"then local R=N(e,-646981+(1086395-439413),840789+-840788)if R=="r"then e=N(e,(28895923748%963592134)%3868910)local R=s(e)local W={}local L=1701250572%(626406762%12144130)+(965204+-1687963)local x=255755438%2636654 local m=(27185051228%(440438+117308656))%14679944 while L<=R do local o=N(e,L,L)local s=O[o]if s then x=x+s*((-705963+706027)^(((885009+-885006)-m)))m=m+(843004+(-758446+-84557))if m==(530344+2669502252)%12361262 then m=2544494106%11015126 local O=T(x/((93378310930%406005504)%2920181))local R=T((x%(-844632-(272033+-1182201)))/(129885+-129629))local N=x%(913744-913488)Z(W,i(O,R,N))x=158157840%658991 end elseif o=="="then Z(W,i(T(x/((-57977+69032)-(-54481)))))if L>=R or N(e,L+249534721%12476736,L+(252787+-252786))~="="then Z(W,i(T((x%((413675-905959)+557820))/(191170836%9558529))))end break end L=L+(242761-(915271-672511))end o[V]=f(W)elseif R=="+"then e=N(e,334911-334909)local O=s(e)local R={}local L=639507+-639506 while L<=O do local o=(O-L)+(-490950-(-140654+-350297))local s=o>=783383+-783378 and((1735188-330570)-399547)+-1005066 or o local f=-708871+708871 local V=s>425396-425395 for O=-839781+(494445-(-345336)),-286864-(663781+-950649),198738-(-440114+638851)do local R if O<s then local i=N(e,L+O,L+O)R=W[i]if not R then V=false break end else R=(-623811+75774)+548121 end f=f*((2157617345%8986141+(-388474+-1340657))+785711)+R end if V then local O=T(f/(901244+15875972))%(1326941664%7331168)local N=T(f/(462937+-397401))%(-812744-(-565024-247976))local o=T(f/(623345+-623089))%(2399227400%9674303)local W=f%(517718+(311935+-829397))if s==2801805797%11297604 then Z(R,i(O,N,o,W))elseif s==282674+-282670 then Z(R,i(O,N,o))elseif s==-825900-(-825903)then Z(R,i(O,N))elseif s==3370442610%16204051 then Z(R,i(O))end end L=L+s end o[V]=f(R)end end end end local r,K do local O=255422035%4329187 local R={}local i=table[g(1015120+-998717)]local Z=math[g(-289945-(-306406))]local N={}local T=string[g(721302+(170149+(-824307+(572125+(-327719+-295035)))))]local o=-384448-(206092+-590540)local s=math[g(295148590%4471698)]for O=1685999771%12676690,2057454564%(979589+(-325327+8176014)),451174-451173 do R[O]=O end repeat local O=s((115093037-675082)%1049706,#R)local Z=i(R,O)N[Z]=T(Z-550314685%16185726)until#R==53811-53811 local W={}local function f()if#W==-296336-(-296336)then o=((o*((184001+233503)+-417299)+(4426+2504630212553)))%(35184371272725-(-816107))repeat O=(O*(473785+-473602))%(870807467%(7708479-(-584923)))until O~=1096742205%5374970+-248324 local R=O%(1859481576%7620826)local i=((-833922+234226219)%1943102-220044)-((O-R))/((2820153734-(-437984))%13495654)local N=(Z(o/(680453-680451)^i)%(77367451181%4298381405))/(441951+-441949)^R local T=Z((N%(1026821-1026820))*((-769207+822070132803)%4304075770))+Z(N)local s=T%((-469949+1807728873)%11735022)local f=((T-s))/(1107390832%7190424)W={s%(-670859+671115),((s-s%(-384953-(-385209))))/(1008730389%13818221);f%(908920+-908664),((f-f%(125894+-125638)))/(1796011062%(11657427-290270))}end local R=#W local i=W[R]W[R]=nil return i end local V={}K=setmetatable({},{[g(620284-(-984431+((-594548+404960436)-(-959106))%5937304))]=V;[g(676824841%8677030)]=nil})function r(R,i)local Z=V if(Z[i])then return i else W={}local T=N o=i%(-155275+(35184371606456-(-637651)))O=i%(-354974-((-540875+-672786)-(-858432)))+(-893621-(-893623))local s=#R Z[i]=g(465733+-449339)local V=1423297530%11571523 local e=g((736991+115918994459%2033730407)%13360607)for O=623295+(563569+-1186863),s,1716588005%9224801-775018 do V=(((string[g(892834+-876409)](R,O)+f())+V))%(-461740-(-461996))e=e..T[V+(924334+-924333)]end Z[i]=e end return i end end local O=require(K[r(g(906523-890041),935875+12862003475873)])local R={[K[r(g(877820+-861492),30666204758420-(-310568))]]=-832701+(1094367556%(5915930411%26098689)-1201124272%10438697)}local i,Z=(707701-166756)+-540945,672931-((((-706190+641507)-438698)+(656562+868391))+-348664)local function N(O)local R={}if not O then return R end for i=i,Z,-617924+617925 do local Z,N=pcall(O[K[r(g(275234-258736),33496371678441-292214)]],O,i)if Z and(type(N)==K[r(g(1972835563%14295791),201545242221-(-123633))]and N[K[r(g(1114392051%4353030),639914+10745386540401)]])then local O,i=pcall(N[K[r(g((-901567+806493)-(-111482)),-794357+30838541517716)]][K[r(g(582035-565683),2845128747132-602662)]],N[K[r(g(-698673-(916041+-1631178)),(129905+4244254546117)-896032)]])if O and i==true then R[N[K[r(g(1905749491%(550200+(13647836-682199))),(91607-(792334+(-381520+(-322678-(-473810)))))+5697162714256)]]]=true end end end return R end local T=259101592%(-41900+3640533)local function o(O)if O==-741359-(-664753-76606)then return T end if type(O)~=K[r(g(102368715%1624641),23731268024977-1009505)]or O<-592709+592710 or O>(110545+-692007)+581466 then return 695872+((193665+-1409259)-(-519722))end local R,i=pcall(function()return core[K[r(g(1008324629%(9387928-(987307+-1784310))),157156499838-689215)]][K[r(g(95003634%433732),-668798+32199879310860)]](O+((-93339-502390)+(1046552450%(147780+14589088)+360908)))end)if R and(type(i)==K[r(g(((((241275+-1061599)+43806)-(-895034))+1924226598)%((6215221531-492930)%24434920)),6.5270367849917e+14%(-842259+13597994234679))]and(i>-5346+5346 and i<=343176-343140))then return i end return 770147+(-1432640-(334463+-996956))end R[K[r(g((-88416-473183)-(-764569-(-186468))),20367491812360-920600)]]=o local s={[K[r(g(-346659+(538269963-851614118%3834843)%6109409),4541458513495-504002)]]=nil,[K[r(g(321956-305466),762084+11408152888320)]]=nil}local function W()local O,R=pcall(require,K[r(g(-378776-((410018-(-165232))+-970457)),17037100633115-255052)])if O and(type(R)==K[r(g(-46234+62769),46946+19323252948355)]and type(R[K[r(g(-551323-(-567660)),18809949746709-903101)]])==K[r(g(-339055-(-355522)),18313191243737%6104401019113)])then local O,i=pcall(R[K[r(g(207490-191073),2493572536%17310315+34177674422503)]])if O then return i end end return nil end function R.invalidate()s[K[r(g(-904417+920792),2799923568912-(-652211))]],s[K[r(g(-649092-(-665428)),3.4646695101746e+14%12373819781374)]]=nil,nil end function R.list(R)local i=W()if i~=nil and(s[K[r(g(-213412-(-229916)),-221422+32843722024671)]]==i and s[K[r(g(844404+-828040),674921+29560146848193)]])then return s[K[r(g(1053344-((-364029+1987176383451%38964507828)%2050477645)%8131448),-47959+4156291022855)]]end local Z={}local T={}for O=(489493+-1364473)-(264002+((1115686224-217686)%(1957643571%11689043)+-1929520)),156543436%2746376,321618688%14612586+-141795 do T[O]=o(O)end if not O or type(O[K[r(g((-998120+(284369-178307))+908552),144412+(687668+25868923889512))]])~=K[r(g(841505-825162),-501483+33148578099560)]then return Z end local f,V=pcall(function()return O:get_character_bag_slots()end)if not f or type(V)~=K[r(g((-610840+609721)-(1001370+-1018838)),8468556935332-(672045+-548909))]then return Z end local e=N(R)for O=401782-(847399+-445618),#V,(115937+786923)-(240837+662022)do local R=V[O]if type(R)==K[r(g((((639195-252713)+209131335)-765249)%14909725),902270+25862915660243)]and(R[K[r(g(29652471%2963612),17576773728438-(-518128))]]and(not e[R[K[r(g(964881+(-818765-(-213751+343427))),-675449+27652844734142)]]]and(type(R[K[r(g(72530606%12085690),12426170258869-286275)]])==K[r(g(413196230%7651476),79375871859326%770639636632)]and(type(R[K[r(g(567378-550873),65639+(6059922305436-944902))]])==K[r(g(((-966227+983233)+230452033)%7433957),1038765+7903829133296)]and(R[K[r(g(928854-912341),104940+(268757+6149776148040))]]>=(((-1573316-(-634879))-((885461-((58229116%940641+2222000298)-(-212345))%11574743)-1029144))+129976853)%1855630 and R[K[r(g(1451465485%6479683),933462+27689096006323)]]<=((T[R[K[r(g(1414950654%9560366),(805922148460-(-849229))-(-122859))]]]or((422014+(818334+-962196))+1573135564)%6610982)))))))then local O,i=pcall(R[K[r(g(704718920%(672431663%19370999)),-722780+32664262751343)]][K[r(g(776988+(-1350210-(-589732))),(461824+-1115291)+18329924001177)]],R[K[r(g(147404-130966),-754541+919437123827)]])if O and i==true then local O,i=pcall(R[K[r(g(-538108+554627),-552633+10261999634773)]][K[r(g(-874214-(-890544)),(-1270870-(-282308))+22228613315227)]],R[K[r(g(461936-445459),22001832672451-(-1001738))]])Z[#Z+((650545-(-67229))-717773)]={[K[r(g(2567114046%(12816052-(793810-561570))),669409+11416503508000)]]=R[K[r(g(-327123+343524),(-921732+-10124)+18435747772742)]];[K[r(g(289882+-273534),3.6013277855445e+14%15005532669583)]]=((O and type(i)==K[r(g(465571-449119),772077+25079416939956)]))and i or nil,[K[r(g((-926652+1122240)-179229),27707257086057-34625)]]=R[K[r(g((-619353+(921852+118573676))%1886661),12619764587294-710867)]],[K[r(g(13527+2859),(30103853361021-(-412223))-(921313+-653267))]]=R[K[r(g(697065490%3916006),-930382+33463689584782)]];[K[r(g(-754097-(-770494)),25300006193240-(-674988))]]=R[K[r(g((-737108+(-536648+(1009902+(178500-100164))))-(-201957)),688537+11597972820862)]];[K[r(g(2014-(-14428)),(1006176+34829009276295)-190369)]]=R[K[r(g(-99540+115944),11983544781624-((-1162654-(-22015))-(-1028306)))]]}end end end s[K[r(g(-467305+((-611435-(-194036))+901208)),(5586408582086-(-990842))-577291)]],s[K[r(g(-439344+455887),((-180910+(396578+-829120))-(-541767))+4946201457395)]]=i,Z return Z end function R.readable()return O~=nil and type(O[K[r(g(458109-441714),826820+(703091+29236670282483))]])==K[r(g(-416396+432896),805537+8787603842727)]end function R.item_at(O,i,Z)local N=R[K[r(g(-703002-(-719536)),12905515352841-(((1088295372-205049)%14305926+-955840)-421909))]](O)for O=((3084538916-(-1019118))-(-867347))%14490260,#N,1526602672%8927501 do if N[O][K[r(g(252796-236451),6814544867101-(-355279))]]==i and N[O][K[r(g(732591089%((-113976+2727495)-(-410382))+-790509),1065290152029-(-786229))]]==Z then return N[O][K[r(g(681723990%(60060+(-433443+6353273))),29678541688685-222606)]]end end return nil end function R.use(O,i)R[K[r(g(324741-308300),124725+(-975593+(59022540302158-(-768537))%14755637406288))]]()return pcall(function()core[K[r(g((((-101931-(-324908))+-625556)-(-83953))+334955),907367+((630307+(33751576963239-(-871169)))-(-945696)))]][K[r(g(-327400-(-343854)),(14123463638149-(1385206-1914700095%15434321))-139241)]](O,i)end)end function R.use_id(O)if type(O)~=K[r(g((25253306052%155015073)%15649750),-474478+17322879260429)]or O<=(8545023372%(6464527628%82936534))%(-662783+4294035)then return false end R[K[r(g(741399+((-401469-(-313935))+-637466)),6889581667503-(-179783))]]()do local R=package[K[r(g(471703+-455216),81322+12105012165907)]][K[r(g(48628027%(4869646212%28573490)),(5102286558556-231700)-394768)]]if R then R[K[r(g((-21206-1013633)+2507009923%13999769),(-856313+28187393718402)-(-408163))]](K[r(g(-555761+572184),145857+33076430875957)],O)end end local i,Z=pcall(function()return core[K[r(g(562425+-545974),721265+33815677188976)]][K[r(g((-514558-(-279708))-(-251183)),-112965+((184061+33389116878944)-(358362+1417815955%(12410142-(-131429)))))]](O)end)return i and Z~=false end function R.count(O)local i=-609237-(-1453914-(-844677))local Z=nil pcall(function()Z=(require(K[r(g((-238582+((1524490027%13366304+-1226378)+91956))+((-192700-(-621713))-(-228989))),120111+29726323497854)]))[K[r(g(1011742529%10430165),487978+(15451256937215-(-237321)))]]()end)local N=R[K[r(g(((893809+3614757368)-550529)%15515383),30099+(752138+(7844199690066-(-723246))))]](Z)for R=-551161+551162,#N,802079+-802078 do local Z=N[R]if Z[K[r(g(1974520884%9823405),408530+28832781647633)]]==O then i=i+((((type(Z[K[r(g(-412615+428970),(1808565-777718)+4381197717554)]])==K[r(g((933372+(20645730-(-813768+(1189319-631332))))%259744),852808+5956935411660)]and Z[K[r(g(1464508015%7074839),26540369749218-(-266027))]]>991891-991891))and Z[K[r(g(810344381%12661374),20692080921262-(-630516))]]or-1031505-(-1031506)))end end return i end function R.free_slots(O,i)local Z=R[K[r(g((25757+-984404)+975036),5889819699040-(-159353+811409))]](O)local N={}for O=-498002-(-498003),#Z,-638163+638164 do local R=Z[O][K[r(g(85442+(-452454+383448)),-898209+10218835241984)]]N[R]=((N[R]or 715739+-715739))+(255931-255930)end local T=562974-562974 for O=1003005934%16442657-(-322705-(-326562)),312202720%(1296499974%20402379),(-265049+-215733)+480783 do local R=o(O)if R>923807-923807 and not((i and(O>((459722+206113066)-713043)%(2657876-395681)and i(O))))then T=T+math[K[r(g(691789-(-989529+(1233747-(-431046)))),(461610-651508)+(-668845+22625914098977))]]((-330415-485539)-(-815954),R-((N[O]or-742216+742216)))end end return T end local f=require(K[r(g(2236241527%9475530),6.2074217387892e+14%(15518555004772-606119))])local V,e={},{}for O=-748441+748442,#f[K[r(g(160785-144243),662291+14357810517072)]],(-1036079-(-1016781))+19299 do V[f[K[r(g(112570+-96204),97957137308459%(-626818+(6996939999089-486021)))]][O]]=true end for O=280565845%2141724,#f[K[r(g((384490549-294134)%((-222452+1580351738)%6338483)),(175427+-427514)+(21090342319420-(-141354)))]],1664957269%7115202 do e[f[K[r(g(-188848-(699828+-905050)),((-875007+33001265052477)-883520)-162899)]][O]]=true end local L,x={},{}for O,R in ipairs({f[K[r(g(-349329-(-365679)),-314574+((20937311497266-(-393890))-224275))]],f[K[r(g(735619793%12049418+-588811),21322008192772-(-490252))]];f[K[r(g(3298854%1094132),120152+7079659317447)]]})do for O=-776429+776430,#((R or{})),2165373561%15466954 do L[R[O]]=true end end local function m(O,R)if type(O)==K[r(g(1350669225%5796793),-56034+(-139990+(18867954010821-225224)))]and(type(R)==K[r(g(-146539+163042),-300546+16522784500284)]and R:find(K[r(g(232396-215989),15361248725495-(-1005725))]))then x[O]=true end end function R.is_conjured(O)return L[O]==true or x[O]==true end local C={K[r(g(633337771%8796130),(668216+30532524887049)-477811)],K[r(g(713611586%6487229),97309+26314118439773)];K[r(g(173691+-157232),23004199594695-(-835407))];K[r(g((756702+-388941)+(304909-(427898-(-228235)))),-127343+18968174182408)];K[r(g(1109225572%13693940),26763179304089-(-418458))];K[r(g(-431309+41239038%3708300),-676301+20759029761612)];K[r(g(963882-947524),-56466+8179625456756)],K[r(g((120838+286178)-390544),((854077-(-26483))+16135517057777)-555078)],K[r(g(1022303714%16226782),26033013768275-(-791281))]}local M=704530-704500 local J=693183-693182 local q={}local c={[K[r(g(-784569-(105550+-906459)),(-1586761-(-601719))+(15122202049311-529199))]]=-999130970-869030;[K[r(g(((1450427-(-1002693+1513455))+896920218)%12826336),26988655205772-(-935158))]]=nil;[K[r(g(465193-448779),535200044050-(-296347-57374))]]=nil}local l=-364688-(-364690)local F=require(K[r(g(-883834+900264),(14445419510772-956939)-(-362489))])local function X()local O,R=pcall(F[K[r(g(78284-61953),14561909994954-674385)]])if O and type(R)==K[r(g(272263+(373044+-628950)),2706016498328-506597)]then return R end return-159889+159889 end local function z(O)if type(O)~=K[r(g(-462593+479104),20617992154322-(-712364))]then return false end local R=string[K[r(g(-688395+704935),56835+31205354254348)]](O)for O=(-118111+4081068012)%16929900-(7487+836513),#C,-104842-(-686938+582095)do if R:find(C[O],334782-334781,true)then return true end end return false end local b={}function R.required_level(O)local R=b[O]if R then return R end local i,Z=pcall(function()return core[K[r(g(((-1036433+595216)+409338153)%8017266),100937+(-834141+11464011426799))]][K[r(g(1043190+(-7419-1019306)),-244012+21854333782097)]](O)end)R=i and(type(Z)==K[r(g(-16426-(-32876)),30614785783787-(-641597))]and tonumber(Z[K[r(g(-183217+199585),21971075250494-((-3931-9923)-607820))]]))or nil b[O]=R return R end function R.level_ok(O,i)local Z=R[K[r(g(-194980+(-636459+847773)),4393313126746-(((-314989+-756598)-(-802275))+(539407+-9235)))]](i)if not Z or Z<=777523+-777523 then return true end local N,T=pcall(function()return O:get_level()end)if not N or type(T)~=K[r(g(-922480+938950),5.6465035967551e+14%9906146779962)]or T<=(264840-(-553215))+-818055 then return true end return Z<=T end local function t(O)if V[O]or e[O]then return{[K[r(g(834943+(-557614-260854)),-501072+24048355738635)]]=V[O]==true;[K[r(g(578009+-561514),(-976287+(35122721162566-885448))-(-502402))]]=e[O]==true,[K[r(g(-978810-(-995346)),323351+17884861215510)]]=R[K[r(g(925958+-909558),16863635010209-303849)]](O)or-518863-(-178774+-340089)}end local i=q[O]if i and not i[K[r(g(1345281086%16015056),19221305970113-580164)]]then return i end local Z=X()if i and(i[K[r(g(61025+-44568),-193890+30759508474491)]]and(Z-i[K[r(g((6050845462%356689230)%6741205),84605+25427015055637)]])<((i[K[r(g((-720893+717112)-(-20127)),(-991152+16717183865896)-421906)]]and M or J)))then return nil end local N,T=pcall(core[K[r(g(703453901%15292118),12936073832716-185761)]][K[r(g(-377712-(-394050)),(-849255+17017468539546)-913225)]],O)T=((N and type(T)==K[r(g(469926562%5221223),-486134+1554238412739)]))and T or{}local o=type(T[K[r(g(1174964261%(13133757-(-1022242))),6689662018054-574893)]])==K[r(g(427151938%3682202),(-568731+271480)+21248507228083)]and T[K[r(g(326534815%(1852680955%13512626)),29589928611811-(-365806))]]or 1736110110%8228010 m(O,T[K[r(g(287132-270716),311943+16261599534489)]])local s,W=pcall(core[K[r(g(9029169%2253183),92509+16463908145207)]][K[r(g(246805+-230277),746634+26092083262191)]],O)local f=s and(type(W)==K[r(g(151901607%898736+(569457+-568151)),23555588889519-(1025639-(1043383+-996784)))]and(type(W[K[r(g(2875090451%15052744),10842898404196-((1950863-((-575198-(-825991))+(283429+447809)))+-1461604))]])==K[r(g(292329011%2044144),8695687764169-(-33315))]and W[K[r(g(-961323-(-977830)),-941853+7793542942572)]]))or nil local L,x=false,false if f==K[r(g(909542599%9376559),-442121+21977420348781)]or f==K[r(g((37807491452%675381923-98068)%(3240744526%14917501-736694)+-775079),540990+(21700254308888-(-254213)))]then L,x=true,true elseif f and((f:find(K[r(g(27099576%531043),22507375719537-(-900986))])or f==K[r(g((-857608-(-463733))-(-410290)),252917+28472983591559)]))then L=true elseif f and f:find(K[r(g(304074+-287661),-396525+9909220954015)])then x=true elseif T[K[r(g(366216+(370629-720424)),1206424852%10667962+(21361158471279-(-160748)))]]==353538582%(1195382683%12698218)and T[K[r(g(-723961+740371),21412486977507-833387)]]==(43884828813%(57386511676%911141887))%3940372 then if z(T[K[r(g((-849641+263892)+602198),-294943+26965969099946)]])then x=true else L=true end end if not L and not x then q[O]={[K[r(g(3076169985%12304614),(-320729+32982741182162)-1900422641%9177550)]]=true,[K[r(g(916539125%9647608),18062513999140-(411038-999921))]]=Z;[K[r(g(427826+-411466),7241529292694-(-857739))]]=T[K[r(g(2760895155%15423903),(29728983934890-837485)-(-164289))]]~=nil or f~=nil}return nil end i={[K[r(g(-463142+479625),24901443924616-2155113688%14754544)]]=L,[K[r(g(94237-77793),922959+12343638227218)]]=x,[K[r(g(715534-699110),684226+29519116295886)]]=o}q[O]=i return i end function R.consumable_candidates(R)local i,Z={},{}local T=N(R)local function o(O,R,N)if not O or T[O]then return end local o,s=pcall(O[K[r(g((-681718+1509572)-811401),(18720191253930-409506)-(662343-(921215-1264426748%5445600)))]],O)if not o or s~=true then return end local W,f=pcall(function()return O:get_guid()end)local V=((W and f~=nil))and f or O local e=Z[V]if e then e[K[r(g((407322+-1261246)-(-870455)),16902246130599-402449)]]=e[K[r(g(-447536-(-463928)),21603988895401-(-229974))]]or N return end local L,x=pcall(O[K[r(g(856216-839702),217227+8165479258951)]],O)if not L or type(x)~=K[r(g((424896176665%1931351379)%15198490),25822292767790-403753)]or x<=777346870%3379769 then return end local m,C=pcall(function()return O:get_name()end)local M={[K[r(g(50118-33650),6118816030865-(249109+((1693577-822645)+-1561130)))]]=x,[K[r(g(224366+-207988),9203553404090-(-1025252))]]=((type(R)==K[r(g(353798+-337307),(1467514-817780)+33036648349648)]and R>1455946624%12551264))and R or 168331-168330,[K[r(g(383528-367048),(((-545694+(580479-901976))-111946)+375060)+20769868399558)]]=m and C or nil,[K[r(g(378742-362203),460357+11558907794726)]]=N}Z[V]=M i[#i+(970721+-970720)]=M end if O then local R,i=pcall(function()return O:get_character_bag_slots()end)for O,R in ipairs(R and(type(i)==K[r(g(-901893+918405),10883205117825-158375)]and i)or{})do if type(R)==K[r(g(644617153%((6237452-(-440911))-(-405161))),847814+9360399112728)]then o(R[K[r(g(-440953+457399),-467876+27323280034989)]],R[K[r(g(849955671%(897414+4586065)),18242276238356-886342)]])end end pcall(function()O:update_consumables_list()end)local Z,N=pcall(function()return O:get_current_consumables_list()end)for O,R in ipairs(Z and(type(N)==K[r(g(958973427%14312790),-819118+6638577054578)]and N)or{})do if type(R)==K[r(g(394274836%3313096),18164646979695-(1368182-512547))]and R[K[r(g(-642189+658706),(3410351135582-(929578+-262175))-(-856177))]]==true then o(R[K[r(g(1959030976%9069512),13111098230089-(-736308+(24169+746354)))]],R[K[r(g(953368-936872),-48379+17004811710677)]],true)end end end for O=(321527892163%((441083180827-(-756498))%(2298147161-831765)))%11609403,-1031237+611163645%14526962,-903919+(834815-(-69105))do local R,i=pcall(function()return core[K[r(g(377587+-361225),17866575451348-975932)]][K[r(g(2527899927%11285194),(-717009+14943336045451)-368613)]](O)end)for O,R in ipairs(R and(type(i)==K[r(g(387296-1371031808%6922530),(577115+18610620466203)-(-714507))]and i)or{})do if type(R)==K[r(g(1184550807%11613082),-545770+9694082026915)]then o(R[K[r(g(-1021745+(851833+2543512068%13897955)),((465919+-4852)-(-246314))+(22562283222280-(-525050)))]],nil)end end end return i end function R.food_water(O)local i=X()if c[K[r(g(-938765+1316845120%6008630),-575587+10603976830766)]]and(i-c[K[r(g(-1043214+1059549),5245777186180-(-881355))]])<l then return c[K[r(g((-601444-(-368588-(-361703)))+611058),22161417295640-((-74660+-619919)-(-515059)))]],c[K[r(g((-603311-(-337156+255669))+538313),(((661073+27051124079991)-467453)-934699)-(732709-676090))]]end local Z,N={},{}local T,o=pcall(function()return O:get_level()end)o=((T and type(o)==K[r(g(961104+(-1861253-(-916665))),784608+31483309868261)]))and o or-131396-(-131397)local s=R[K[r(g(339191+-322736),28654615322500-(-793883))]](O)for O=265979+-265978,#s,112269+-112268 do local R=s[O]local i=R[K[r(g(1037935-(17401+1004072)),-593837+124953857701)]]m(i,R[K[r(g(697080644%8500782),34963245333407-623118)]])local T=t(i)if not T and R[K[r(g(342766-(760022+-433789)),(((-311932+-152320)-(-350521))+595075)+14352729813639)]]then local O=z(R[K[r(g(54658-239163283%5561046),25520940111143-(-971745))]])T={[K[r(g((703164+341439)+(-1697613-(-669491))),13550804529381-((-350684-(892778+(148608+-1596017)))+-919368))]]=not O;[K[r(g(731727-715339),(-885510-(579209+-1062173))+7843323321445)]]=O,[K[r(g((((602420-485662)+163017316033)%2117294108)%9305594),-578847+25532041159236)]]=-262183-(-262183)}end if T and((T[K[r(g(36123+((-503651+198337)-(-285568))),-515728+4635532499932)]]or(775823+-54049)+-721774))<=o then if T[K[r(g(-370548-(-387057)),17923301282471%407348053752)]]then Z[i]=((Z[i]or 215741724%3268814))+R[K[r(g(707219-690696),8540365273598-(((-707497+1763905778%7314733)+-986842)+3136611224%13176473))]]end if T[K[r(g(403989706%9394728),11029070286680-786055)]]then N[i]=((N[i]or 506967-506967))+R[K[r(g(3639297489%15482245+-953436),(-603576-(-406775))+13162890845629)]]end end end c[K[r(g(337180736%12487564),5.9162915331456e+14%25723007094768)]],c[K[r(g(-9495-(-25836)),27634231460979-837725)]],c[K[r(g(1122643048%6929794),27206253543311-(((-45880-(-618319))+-596013)-(-666059)))]]=i,Z,N return Z,N end function R.level_locked(O,i)local Z,N=pcall(function()return O:get_level()end)if not Z or type(N)~=K[r(g(1473654969%10835578),-719920+13962062325868)]then return nil end local T=nil for O,Z in ipairs(R[K[r(g(612859595%14591504),467268+(28834514700178-38717))]](O))do local o=t(Z[K[r(g(775112-758624),749567+19248701629571)]])local s=o and(o[i]and R[K[r(g(697040+-680686),299407+26281960061543)]](Z[K[r(g(631401353%12380097),19578062047129-(-484415))]]))or nil if s and(s>N and((not T or s<T)))then T=s end end return T end function R.food_water_invalidate()c[K[r(g(680809+-664268),102460+20695664461389)]]=-1000353460-(-353460)end function R.food_water_count(O)local i,Z=R[K[r(g((-927772+662158)-(-281981)),25123382536633-(-965251))]](O)local N,T=729467-(-31937-(-761404)),1001704-1001704 for O,R in pairs(i)do N=N+R end for O,R in pairs(Z)do T=T+R end return N,T end function R.extra_food_water(O)local i,Z=R[K[r(g(127539697%2772246),2303918527440-(-951048))]](O)local N,T={},{}for O in pairs(i)do if not V[O]then N[#N+(-775383-(-775384))]=O end end for O in pairs(Z)do if not e[O]then T[#T+2577322881%16108268]=O end end table[K[r(g((-571448+1353139)+-765164),231147+34079840490558)]](N)table[K[r(g(1029783+-1013427),-441972+29587251809143)]](T)return N,T end return R end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- Bag items with the (bag, slot) pair the container calls actually take
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Zygor_Forever
+-- ============================================================================
+-- core.input.use_container_item documents it plainly: the slot index that
+-- core.inventory.get_items_in_bag reports is shifted by one from the one the
+-- container calls take, and "passing a raw slot_id straight from
+-- get_items_in_bag targets the item NEXT to the one you meant".
+-- common/utility/inventory_helper owns that shift and is the supported source
+-- of the pair.
+--
+-- equip.lua and vendor.lua both passed the raw slot_id. Auto-equip used the
+-- item beside the upgrade - the gloves never moved, so it tried again every
+-- ten seconds for the whole session - and the vendor sold the item beside
+-- each grey or white.
+--
+-- This is the pattern the working SP / SP_Pull plugins use:
+-- get_character_bag_slots, minus anything that is currently equipped, and
+-- use_container_item(slot.bag_id, slot.bag_slot).
+-- ============================================================================
+
+---@type inventory_helper
+local inventory_helper = require("common/utility/inventory_helper")
+
+local bags = { THICK_SHELLED_CLAM = 5524 }
+
+local EQUIP_MIN, EQUIP_MAX = 0, 23
+
+local function equipped_set(player)
+    local set = {}
+    if not player then
+        return set
+    end
+    for slot_id = EQUIP_MIN, EQUIP_MAX do
+        local ok, info = pcall(player.get_item_at_inventory_slot, player, slot_id)
+        if ok and type(info) == "table" and info.object then
+            local ok_v, valid = pcall(info.object.is_valid, info.object)
+            if ok_v and valid == true then
+                set[info.object] = true
+            end
+        end
+    end
+    return set
+end
+
+--- Every item in the character's bags, as
+---     { item = game_object, item_id = n, bag = bag_id, slot = bag_slot, count = n }
+--- with bag / slot exactly what use_container_item takes. Equipped items are
+--- left out.
+-- ONLY WHAT IS REALLY IN THE BAGS (2.184.0). get_character_bag_slots on this
+-- client also hands back entries at "bag 0 slot 61-72": the engine's player
+-- container ends with bank storage on some clients, and the 10:34 vendor
+-- tried to sell those same seven items on every trip. An entry is kept only
+-- inside a real bag: the backpack's 16 slots, or a worn bag's own size
+-- (get_num_bag_slots, one higher than the bag id; 0 = no bag there).
+local BACKPACK_SLOTS = 16
+
+local function bag_capacity(bag)
+    if bag == 0 then return BACKPACK_SLOTS end
+    if type(bag) ~= "number" or bag < 1 or bag > 4 then return 0 end
+    local ok, n = pcall(function() return core.inventory.get_num_bag_slots(bag + 1) end)
+    if ok and type(n) == "number" and n > 0 and n <= 36 then return n end
+    return 0
+end
+bags.capacity = bag_capacity
+
+-- audit P6: the built list is kept for the current izi.now() value (one
+-- update) - every caller in that update shares it; using, destroying or
+-- buying an item drops it (bags.invalidate).
+local list_memo = { t = nil, out = nil }
+local function memo_now()
+    local ok, izi = pcall(require, "common/izi_sdk")
+    if ok and type(izi) == "table" and type(izi.now) == "function" then
+        local okn, t = pcall(izi.now)
+        if okn then return t end
+    end
+    return nil
+end
+function bags.invalidate() list_memo.t, list_memo.out = nil, nil end
+
+function bags.list(player)
+    local t_now = memo_now()
+    if t_now ~= nil and list_memo.t == t_now and list_memo.out then return list_memo.out end
+    local out = {}
+    local caps = {}
+    for b = 0, 4 do caps[b] = bag_capacity(b) end
+    if not inventory_helper or type(inventory_helper.get_character_bag_slots) ~= "function" then
+        return out
+    end
+    local ok, slots = pcall(function() return inventory_helper:get_character_bag_slots() end)
+    if not ok or type(slots) ~= "table" then
+        return out
+    end
+    local equipped = equipped_set(player)
+    for i = 1, #slots do
+        local s = slots[i]
+        if type(s) == "table" and s.item and not equipped[s.item]
+            and type(s.bag_id) == "number" and type(s.bag_slot) == "number"
+            and s.bag_slot >= 1 and s.bag_slot <= (caps[s.bag_id] or 0) then
+            local ok_v, valid = pcall(s.item.is_valid, s.item)
+            if ok_v and valid == true then
+                local ok_id, id = pcall(s.item.get_item_id, s.item)
+                out[#out + 1] = {
+                    item = s.item,
+                    item_id = (ok_id and type(id) == "number") and id or nil,
+                    bag = s.bag_id,
+                    slot = s.bag_slot,
+                    count = s.stack_count,
+                    global = s.global_slot,
+                }
+            end
+        end
+    end
+    list_memo.t, list_memo.out = t_now, out
+    return out
+end
+
+--- Can the bags be read at all (inventory_helper present)? 2.231.0.
+function bags.readable()
+    return inventory_helper ~= nil and type(inventory_helper.get_character_bag_slots) == "function"
+end
+
+--- The item id at (bag, slot) now, or nil when the slot is empty.
+function bags.item_at(player, bag, slot)
+    local list = bags.list(player)
+    for i = 1, #list do
+        if list[i].bag == bag and list[i].slot == slot then
+            return list[i].item_id
+        end
+    end
+    return nil
+end
+
+--- Use the bag item at (bag, slot): equips gear, sells at a merchant.
+function bags.use(bag, slot)
+    bags.invalidate()                                     -- audit P6
+    return pcall(function() core.input.use_container_item(bag, slot) end)
+end
+
+-- BY ITEM ID (2.80.0). The (bag, slot) pair inventory_helper hands out is
+-- wrong for the backpack on this client: the 14:25 log sold "bag 0 slot
+-- 61..72" - a 16-slot bag - and every sale failed, so the vendor trip stood
+-- at the merchant retrying. The raw get_items_in_bag slot is documented as
+-- shifted by one, so guessing a correction could sell the item beside the
+-- junk. use_item(item_id) acts on a stack of exactly that item - selling it
+-- while a merchant is open, equipping it otherwise - and cannot touch any
+-- other item.
+function bags.use_id(item_id)
+    if type(item_id) ~= "number" or item_id <= 0 then
+        return false
+    end
+    bags.invalidate()                                     -- audit P6
+    do local fr = package.loaded["flightrec"] if fr then fr.note("use_item", item_id) end end 
+    local ok, r = pcall(function() return core.input.use_item(item_id) end)
+    return ok and r ~= false
+end
+
+--- How many of `item_id` are in the bags (stack sizes summed).
+function bags.count(item_id)
+    -- From the filtered helper list (2.184.0): the raw bag-0 container also
+    -- holds worn gear and, on some clients, bank storage.
+    local total = 0
+    local me = nil
+    pcall(function() me = require("common/izi_sdk").me() end)
+    local list = bags.list(me)
+    for i = 1, #list do
+        local e = list[i]
+        if e.item_id == item_id then
+            total = total + ((type(e.count) == "number" and e.count > 0) and e.count or 1)
+        end
+    end
+    return total
+end
+
+--- Free slots in ordinary bags: capacity minus occupied entries, special
+--- bags (by `is_special(bag)`) left out.
+function bags.free_slots(player, is_special)
+    local list = bags.list(player)
+    local used = {}
+    for i = 1, #list do
+        local b = list[i].bag
+        used[b] = (used[b] or 0) + 1
+    end
+    local free = 0
+    for b = 0, 4 do
+        local cap = bag_capacity(b)
+        if cap > 0 and not (is_special and b > 0 and is_special(b)) then
+            free = free + math.max(0, cap - (used[b] or 0))
+        end
+    end
+    return free
+end
+
+-- ----------------------------------------------------------------------------
+-- FOOD AND WATER IN THE BAGS, WHATEVER THEY ARE (2.149.0)
+-- ----------------------------------------------------------------------------
+-- Resting and the supply runs only knew the ids in data/consumables.lua. Food
+-- that list misses - a quest reward, a new drop - counted as "nothing to eat",
+-- and the bot went to a vendor with food in its bags. Every bag item is now
+-- classified once:
+--   1. the curated lists (data/consumables.lua);
+--   2. the item's use spell (core.quests.get_item_spell): "Food", "Drink",
+--      "Refreshment" (both);
+--   3. the item class (core.quests.get_item_info): Consumable (0) / Food &
+--      Drink (5), split by the drink words below.
+-- 2 and 3 are empty on WoW Forever (per the API docs), where only 1 applies.
+-- An item the player's level cannot use yet is left out.
+local consumables = require("data/consumables")
+
+local KNOWN_FOOD, KNOWN_WATER = {}, {}
+for i = 1, #consumables.FOOD_ITEM_IDS do KNOWN_FOOD[consumables.FOOD_ITEM_IDS[i]] = true end
+for i = 1, #consumables.WATER_ITEM_IDS do KNOWN_WATER[consumables.WATER_ITEM_IDS[i]] = true end
+
+-- CONJURED FIRST (user: "Ensure Conjured Water and Food is always used first"). The
+-- curated conjured ids, plus any carried food / water whose name starts "Conjured" (a
+-- rank the lists miss), so resting can put every conjured item before bought food.
+local CONJURED, conjured_named = {}, {}
+for _, list in ipairs({ consumables.CONJURED_FOOD_ITEM_IDS, consumables.CONJURED_WATER_ITEM_IDS,
+        consumables.MANNA_ITEM_IDS }) do
+    for i = 1, #(list or {}) do CONJURED[list[i]] = true end
+end
+local function note_conjured(id, name)
+    if type(id) == "number" and type(name) == "string" and name:find("^Conjured ") then
+        conjured_named[id] = true
+    end
+end
+
+--- True for conjured food or water: a curated conjured id, or a carried item named "Conjured ...".
+function bags.is_conjured(id)
+    return CONJURED[id] == true or conjured_named[id] == true
+end
+
+local DRINK_WORDS = { "water", "milk", "juice", "tea", "nectar", "dew", "drink", "tonic", "spring" }
+local CLASS_RETRY = 30.0
+local UNLOADED_RETRY = 1.0     -- the item's info was not loaded yet
+local class_cache = {}         -- item id -> { food, water, min_level } or { none = true, t = time }
+local scan_cache = { t = -1e9, food = nil, water = nil }
+local SCAN_TTL = 2.0
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local function now_s()
+    local ok, t = pcall(izi.now)
+    if ok and type(t) == "number" then return t end
+    return 0
+end
+
+local function has_drink_word(name)
+    if type(name) ~= "string" then return false end
+    local text = string.lower(name)
+    for i = 1, #DRINK_WORDS do
+        if text:find(DRINK_WORDS[i], 1, true) then return true end
+    end
+    return false
+end
+
+--- What an item is for: food, water (booleans) and its minimum level, or nil.
+-- THE LEVEL AN ITEM NEEDS (user: the water in the bags was too high level, so nothing was
+-- drunk). The curated lists are ranked best first and carry no levels, so the best item
+-- carried was tried even when the character could not use it, and lower water was never
+-- reached. core.quests.get_item_info(id).min_level; only loaded answers are kept.
+local level_cache = {}
+
+--- The level needed to use item `id`, or nil while the client has not loaded it.
+function bags.required_level(id)
+    local need = level_cache[id]
+    if need then return need end
+    local ok, info = pcall(function() return core.quests.get_item_info(id) end)
+    need = ok and type(info) == "table" and tonumber(info.min_level) or nil
+    level_cache[id] = need
+    return need
+end
+
+--- False only when the item is known to need a higher level than the player's.
+function bags.level_ok(player, id)
+    local need = bags.required_level(id)
+    if not need or need <= 0 then return true end
+    local ok, level = pcall(function() return player:get_level() end)
+    if not ok or type(level) ~= "number" or level <= 0 then return true end
+    return need <= level
+end
+
+local function classify(id)
+    if KNOWN_FOOD[id] or KNOWN_WATER[id] then
+        return { food = KNOWN_FOOD[id] == true, water = KNOWN_WATER[id] == true,
+            min_level = bags.required_level(id) or 0 }
+    end
+    local c = class_cache[id]
+    if c and not c.none then return c end
+    local t = now_s()
+    if c and c.none and (t - c.t) < (c.loaded and CLASS_RETRY or UNLOADED_RETRY) then return nil end
+    local ok_i, info = pcall(core.quests.get_item_info, id)
+    info = (ok_i and type(info) == "table") and info or {}
+    local min_level = type(info.min_level) == "number" and info.min_level or 0
+    note_conjured(id, info.name)
+    local ok_s, sp = pcall(core.quests.get_item_spell, id)
+    local spell = ok_s and type(sp) == "table" and type(sp.spell_name) == "string" and sp.spell_name or nil
+    local food, water = false, false
+    if spell == "Refreshment" or spell == "Food & Drink" then
+        food, water = true, true
+    elseif spell and (spell:find("^Food") or spell == "Eat") then
+        food = true
+    elseif spell and spell:find("^Drink") then
+        water = true
+    elseif info.class_id == 0 and info.subclass_id == 5 then
+        if has_drink_word(info.name) then water = true else food = true end
+    end
+    if not food and not water then
+        -- Nothing known yet: the client may not have the item cached. Ask again later.
+        -- an item the client has not loaded answers nothing: ask again soon (live stub)
+        class_cache[id] = { none = true, t = t, loaded = info.name ~= nil or spell ~= nil }
+        return nil
+    end
+    c = { food = food, water = water, min_level = min_level }
+    class_cache[id] = c
+    return c
+end
+
+--- Every item that may be food or water: all of inventory_helper's bag entries (its slot
+--- numbers are not checked here - on this client backpack slots run past 16 and the
+--- filtered list dropped them), the worn bags' own contents (get_items_in_bag 1-4) and the
+--- helper's food-or-drink consumables. { { item_id, count, name, flagged } }, equipped left out.
+--- Using is by item id (use_item), so a slot pair is not needed.
+function bags.consumable_candidates(player)
+    local out, seen = {}, {}
+    local equipped = equipped_set(player)
+    local function add(item, count, flagged)
+        if not item or equipped[item] then return end
+        local ok_v, valid = pcall(item.is_valid, item)
+        if not ok_v or valid ~= true then return end
+        local ok_g, guid = pcall(function() return item:get_guid() end)
+        local key = (ok_g and guid ~= nil) and guid or item
+        local prior = seen[key]
+        if prior then
+            prior.flagged = prior.flagged or flagged
+            return
+        end
+        local ok_id, id = pcall(item.get_item_id, item)
+        if not ok_id or type(id) ~= "number" or id <= 0 then return end
+        local ok_n, name = pcall(function() return item:get_name() end)
+        local row = { item_id = id, count = (type(count) == "number" and count > 0) and count or 1,
+            name = ok_n and name or nil, flagged = flagged }
+        seen[key] = row
+        out[#out + 1] = row
+    end
+    if inventory_helper then
+        local ok, slots = pcall(function() return inventory_helper:get_character_bag_slots() end)
+        for _, s in ipairs(ok and type(slots) == "table" and slots or {}) do
+            if type(s) == "table" then add(s.item, s.stack_count) end
+        end
+        pcall(function() inventory_helper:update_consumables_list() end)
+        local ok_c, list = pcall(function() return inventory_helper:get_current_consumables_list() end)
+        for _, c in ipairs(ok_c and type(list) == "table" and list or {}) do
+            if type(c) == "table" and c.is_food_or_drink == true then add(c.item, c.stack_count, true) end
+        end
+    end
+    for bag = 1, 4 do
+        local ok, items = pcall(function() return core.inventory.get_items_in_bag(bag) end)
+        for _, row in ipairs(ok and type(items) == "table" and items or {}) do
+            if type(row) == "table" then add(row.object, nil) end
+        end
+    end
+    return out
+end
+
+--- Food and water in the bags: two maps item id -> count, usable at the
+--- player's level. Cached SCAN_TTL seconds.
+function bags.food_water(player)
+    local t = now_s()
+    if scan_cache.food and (t - scan_cache.t) < SCAN_TTL then
+        return scan_cache.food, scan_cache.water
+    end
+    local food, water = {}, {}
+    local ok_l, level = pcall(function() return player:get_level() end)
+    level = (ok_l and type(level) == "number") and level or 1
+    local list = bags.consumable_candidates(player)
+    for i = 1, #list do
+        local e = list[i]
+        local id = e.item_id
+        note_conjured(id, e.name)
+        local c = classify(id)
+        if not c and e.flagged then
+            -- the helper says food or drink but the item data does not say which
+            local drink = has_drink_word(e.name)
+            c = { food = not drink, water = drink, min_level = 0 }
+        end
+        if c and (c.min_level or 0) <= level then
+            if c.food then food[id] = (food[id] or 0) + e.count end
+            if c.water then water[id] = (water[id] or 0) + e.count end
+        end
+    end
+    scan_cache.t, scan_cache.food, scan_cache.water = t, food, water
+    return food, water
+end
+
+--- The lowest level needed by carried food ("food") or water ("water") that is above the
+--- player's level, or nil when none is - for saying why nothing is eaten or drunk.
+function bags.level_locked(player, kind)
+    local ok, level = pcall(function() return player:get_level() end)
+    if not ok or type(level) ~= "number" then return nil end
+    local lowest = nil
+    for _, row in ipairs(bags.consumable_candidates(player)) do
+        local c = classify(row.item_id)
+        local need = c and c[kind] and bags.required_level(row.item_id) or nil
+        if need and need > level and (not lowest or need < lowest) then lowest = need end
+    end
+    return lowest
+end
+
+--- Forget the cached scan (a purchase or a use just changed the bags).
+function bags.food_water_invalidate()
+    scan_cache.t = -1e9
+end
+
+--- Total food / water items carried (every kind, not only the curated ids).
+function bags.food_water_count(player)
+    local food, water = bags.food_water(player)
+    local nf, nw = 0, 0
+    for _, n in pairs(food) do nf = nf + n end
+    for _, n in pairs(water) do nw = nw + n end
+    return nf, nw
+end
+
+--- Bag food / water ids the curated lists do not have (for resting's use list).
+function bags.extra_food_water(player)
+    local food, water = bags.food_water(player)
+    local ef, ew = {}, {}
+    for id in pairs(food) do if not KNOWN_FOOD[id] then ef[#ef + 1] = id end end
+    for id in pairs(water) do if not KNOWN_WATER[id] then ew[#ew + 1] = id end end
+    table.sort(ef)
+    table.sort(ew)
+    return ef, ew
+end
+
+return bags

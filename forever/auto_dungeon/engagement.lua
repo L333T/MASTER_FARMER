@@ -1,1 +1,77 @@
-return(function(...)local W={"I";"Wb.T%-pli";"IZAvob4dO9Y1qrBNWOUL6WoqnQGd=";"I0Es94PrAjsJz3I==";"I7znMwpSx","Wk`_k\"FVVVL;Od\\I","W0=_Gk","WNnhT\"K?,";"IXkqqCBPLvxt8Wgg1wgCRwu==";"WtrRCn5pt;P","Ienbb40==","IhJyr2ZuNf+S=","W>d7B%LS^r9","W%lM7mEtW","WEqWaT\'?LCd","W;PI%@@G";"WBqgn0j#p@O";"I5brWFmOJdf7YKI==","ITrh5laJ=";"I4rCWTHzw","IMszwTMqbBHCRlHS=","W)EsAfU:,C)Y4U%d";"I+zWy0ToH";"Iv+QMsKnh5bkoQE==";"WB6^b(@P\'eD8_g6Y.tN","IBqHPZcsy2A4=","IMszclrqPku==";"ITx0t3RE=";"WG!M7fsH:O%qIsgS4D26jN>D>kFrQ3";"I8MKy5yVKZXJ=","WuKXt\\"}local function v(A)return W[A-(-393464+398910)]end for A,J in ipairs({{3052264254%13212503+-176060,-89935-(-89966)};{3120513445%(2135262032%16202878),2123330763%9035450};{78891-78877;(-1057602-(-537033))-((1263674-861433)-922841)}})do while J[951937851%5145610]<J[(((9423-(-1043170))-(-634249+(487702-(-326001))))+37703863)%918500]do W[J[(((((-1353739-(-726309))-(278927+-1270902))+187128)+-587279)+-178546)-(453516-667669)]],W[J[171177-171175]],J[-319650+319651],J[(-1147009-(-527792))-(-619219)]=W[J[830819-830817]],W[J[-510339+510340]],J[272085-(-742588-(-948918+-65754))]+(-671194-(-671195)),J[((-775294+-86918)+737818214)%5895648]-255189133%7733004 end end do local A={["2"]=665310242%8421648,O=-865792-(-865818),g=159105-159092;v=-109775-(-109831);["3"]=794799+-794777,L=461247+-461229;["8"]=322216+-322153,h=1620911299%15437250,S=245978388%6648064;c=720055-720014;Q=1040664-1040629,r=-729839+729877,G=-569004-(-569016);["+"]=233256-233204,["/"]=2387720938%(513622151%13896748);C=(1958880790-(-840528))%9376657;Y=(531312+-394141)-(-805175-(-942284));j=399548926%(970915+3729660),o=-511384-(-511415),T=2047719809%9020792;B=23691+(857742-(-366799+1248203));l=((-229764-681176)-(-711751+460122))+659338,["5"]=(249075306036%1617410685)%7098992,V=(648838-(-365157+982728))-1851497985%7980460,u=269654+-269654,R=-233184+233218;t=557635496%4978888;k=1287221658%16717164,E=935343-935327;P=432073737%2454941+-4084;M=(190558346195%1019112066)%6118914,y=510857+-510818,N=-102651-(-102710);J=4687320%292957,["7"]=601307+-601306;d=231385-231349;e=-98114+98138,b=793697-793664;K=365632+-365589;["0"]=481928+-481896,["1"]=(952294+74224790)%393597,a=(508011958-(-977904+1477692))%5126385,f=-368023-(-368033),q=70478+-70461,x=725162-725148,z=(696882+138110)-1127267891%17600515;["6"]=-261498-(-261501);U=-1000135-(-1000193),n=320508+-320454;H=1194919520%16147561;Z=554521-554514,X=-672040-(-672055);["4"]=(-329875+1172138)-(27867+((-594702-(-668284))+740786));I=(-576378-(-683499))-107073;["9"]=421433-421422;s=(((605891+965472)-(-260774+880910))+(739969+-2117049))-(-425906);i=43067-43048;W=367007425%1645773,A=550250682%(8994483-(-26019)),w=141317767%10870594,m=3117793694%14501366;F=-1038204+(-107104+1145350);p=-646162-(-646171);D=-685083-(-685127)}local J=table.insert local V=W local Z=string.len local b=math.floor local i=table.concat local v=string.sub local l=type local E=string.char local t={m=((-566727-218883)+559325)-(-226315);["+"]=(467054-709593)+242610;M=(-7515-(-87721))+-80169,J=411296+-411224;s=3366993122%16504868;L=102988-102943,["="]=104618+-104563,u=-175697-(-175770),f=13492470%101447;h=1339943208%5338419,Z=-85703-(-345157+259405),["7"]=626090-626033,_=112338364%6608138;T=-309804+309819;t=-765495+765524;["`"]=-624574+((1827819-1010931)-(1009800-817545)),D=369152+-369076;K=(-676032+((-893226+851074)+467977992))%1869039;["@"]=488615+-488608,q=809652-809620,V=902093-902012,["8"]=10798+-10728;["*"]=-621547-(-621591),["("]=-384756+384781,F=-979707+979758;i=501710-501676,U=(1948209887-336385)%12985823;["\""]=-927428+927475,I=138626109%710903;["."]=590963449%8690638;["<"]=364668050%6180813,["^"]=210371+-210368,["-"]=2316570730%14478567;[";"]=(-1557479-(-346495-398689))+812335;[">"]=463038+-463025,["5"]=(782988-934541)+151621,["6"]=-599552+599619,["?"]=1792333505%10013036;k=2504023193%(295198+9761120);c=-786024-(-786088);b=-521850-(-521886);S=847377-847331,["["]=2675058408%10874221;d=1706711054%7262600,["/"]=664572-664546;["%"]=-121386-(-723508+715290413%14293766),n=((371074-1005079)+516797138)%2620117;B=2824703387%12281319;P=32963396%8240835,N=-924073-(-1187049-(-262962)),["#"]=596228-596208,C=-401368+(-758805+1160242);["\\"]=313625-(-735947+286376984%2525022);l=240975716%15060982,A=-684104-(-684120);W=-163909+(-329974+493931);[")"]=407743872%(3189047-(-897248+1349759));g=26227654%8519593-668832;E=((-447009+(1306748-660334))-160036)+-39290;["3"]=(-435415+359269)-((-147569-(-883037-(-509202)))+-302492),G=477914-(-408019-(-885927));j=529181-529176;["!"]=2128237009%(13616294-((-672681+((141106-359857)+3747221804)%16876796)+464780));["2"]=-220372+220435,X=1039805+-1039777;O=-339800+3640542355%(14556947-(-854509+(1360404-(-187273+873883))));o=(183211+(-117790+225418760))%3523190,["\'"]=193235+-193173,[":"]=671223+-671145;R=766448918%9701884,r=560072+(-684783+1119649876%5042906),e=107859004%3719276,["1"]=-1023453-(-1023519);[","]=471361-471286,["&"]=467197+-467185;["4"]=558009+(825433+-1383389);a=-901192+901215;["0"]=375693+-375662;H=1057572529%(3296058631%13363374);Q=-342509+342569,["9"]=6370796%3185387,["$"]=(237242-48621)-188619;Y=441943236%16368267;p=1005083+-1005045;["]"]=-917700+(((-315414+241195109%3493534)-853300)+1945152)}for W=745184-745183,#V,223996186%6399891 do local w=V[W]if l(w)=="string"then local l=v(w,(2022753218-827770)%8531331,2001692971%10318005)if l=="I"then w=v(w,214966-214964)local l=Z(w)local t={}local x=-629564+511720703%(6267265-(-639372))local a=729809+-729809 local B=774358+-774358 while x<=l do local V=v(w,x,x)local Z=A[V]if Z then a=a+Z*((-640167+640231)^(((777729+((132772-415097)+(1022528+-1517929)))-B)))B=B+(324091+-324090)if B==(3147316877-(44350-(-103160)))%15975479 then B=554506372%3509534 local A=b(a/(11887-(-53649)))local V=b((a%(450866761%2003561))/(34910105%1176779+(746784+-1530042)))local Z=a%(-753372-(535099+-1288727))J(t,E(A,V,Z))a=846322-846322 end elseif V=="="then J(t,E(b(a/(-959008-(-1024544)))))if x>=l or v(w,x+(492292+-492291),x+(991609-991608))~="="then J(t,E(b((a%(-295171-(-360707)))/(2215975776%13849847))))end break end x=x+29919792%183557 end V[W]=i(t)elseif l=="W"then w=v(w,(74670489-(-538115))%3581362)local A=Z(w)local l={}local x=24282-24281 while x<=A do local V=(A-x)+2295057217%11953423 local Z=V>=(-725062-158716)-(-883783)and 2205662894%14900785+-346709 or V local i=269697892%4349966 local W=Z>902724+-902723 for A=-774462-(-774462),654890735%(19373+15210644),(-951727+1459055)+-507327 do local J if A<Z then local V=v(w,x+A,x+A)J=t[V]if not J then W=false break end else J=-406344-(-406428)end i=i*(296794+(-504793+208084))+J end if W then local A=b(i/(-856565+17633781))%((450606+-1420601)-(-970251))local V=b(i/(-453807+519343))%((929552-572840)-356456)local W=b(i/(830990-830734))%(3661068288%14301047)local v=i%(1658408632%7470308)if Z==(757168+25102896695%597841808)%(3839388894%22013098)then J(l,E(A,V,W,v))elseif Z==988568184%5955230 then J(l,E(A,V,W))elseif Z==532708+-532705 then J(l,E(A,V))elseif Z==-332510-(-332512)then J(l,E(A))end end x=x+Z end V[W]=i(l)end end end end local b,i do local A=math[v(228603327%5714947)]local J=math[v(-426638+432086)]local V=1088317492%16004669 local Z=table[v(-677495-(-682956))]local W={}local l={}local E=string[v(959154-(104038+849646))]local t=-4384+4386 for A=-495261+(-288899-(-784161)),-162132+162388,922755+-922754 do l[A]=A end repeat local A=J(2359502289%13406263,#l)local V=Z(l,A)W[V]=E(V-(236118+(1040901+-1277018)))until#l==(-726637-230223)+956860 local w={}local function x()if#w==-487149-(-487149)then V=((V*(-220220-(-220393))+(431472+7547210382023)))%(341234+35184371747598)repeat t=(t*(-166600-(-166656)))%(-806256-(-806513))until t~=158133907%2510062 local J=t%(43806+-43774)local Z=((124710+(-456940-139129))-(-471372))-((t-J))/(747817+-747785)local b=(A(V/(2312842106%((-322647-(-311803))+9979991))^Z)%((18997+1012979946633)%4310619651))/(-306931-(-306933))^J local i=A((b%(-268539+268540))*(4295578965-611669))+A(b)local W=i%(826060+(-1322298-(-561774)))local v=((i-W))/(-412530+478066)w={W%((297462+-591546)+294340),((W-W%(-935871+936127)))/(684861+-684605),v%(-893759+894015),((v-v%(-320319-(-320575))))/((7867338-(-311964))%(3839341438%16513631))}end local J=#w local Z=w[J]w[J]=nil return Z end local a={}i=setmetatable({},{[v(124871+-119416)]=a,[v((55994245071%((43456+862025408)-455456))%14672095)]=nil})function b(A,J)local Z=a if(Z[J])then return J else w={}local b=W V=J%(35184371451550-((1040667-260520)+-1417429))t=J%(533535367%12125798)+2439070130%(10582702-(-114974))local i=#A Z[J]=v(-512962+518422)local l=-370011+(-106033-(-476277))local E=v(922493431%6315493+-425993)for J=374523802%6570593,i,(1236437-937163)-299273 do l=(((string[v(351145-345679)](A,J)+x())+l))%(1810874068%13122274)E=E..b[l+(-996027-(-830802+-165226))]end Z[J]=E end return J end end local A={}local function J(A,...)if type(A)~=i[b(v((442179+-311338)+-125367),(-616789+522913)+2298028381379)]then return end local J,V=pcall(A,...)if J then return V end end local function V(A,V,...)if A and J(A[i[b(v(86211+-80757),278606+16564466493894)]],A)==true then return J(A[V],A,...)end end local function Z(A)return V(A,i[b(v(686408-680940),16072722510436-801984)])==false end function A.tank_attacking(A,J)if not Z(J)or V(J,i[b(v(1820541873%(2958475124%24772190)),726057+18873598965247)])~=true then return false end local W=V(A,i[b(v(-804095-(-809567)),(-1037004+965453)+14868235907196)])if not W then return false end local l=V(V(J,i[b(v(442441237%13407145),19047557552749-1045781)]),i[b(v((((-740536+1355551)+(63399+((-537390+-1286782)-(-368632))))+689853238)%6321749),(24392957997236-(-653677))-(-245728))])if l~=nil then return l==W end local E=V(A,i[b(v(369974-(683191-318679)),85915861492719%1867736290639)],J)if type(E)~=i[b(v(((539781-752913)+625485806)%5633038),547266+25586873766808)]then return false end return E[i[b(v(-656895-(-662372)),7.4121547070847e+14%16113379947105)]]==true or E[i[b(v(-397523-(-402974)),-880554+33559965472608)]]==149952+-149950 or E[i[b(v(1043349+-1037885),-545990+11551409930967)]]==(((-1572399-(-305156))-9126)-(-926895))-(-349477)end function A.party_engaged(A,J)if not Z(A)or V(A,i[b(v(145141070%7256781),229770+16288953472794)])~=true then return false end local W=V(V(A,i[b(v(853269-(1284454-436648)),-891723+10056940429526)]),i[b(v((906270+-1141023)+240222),414875+13761772049694)])if W~=nil then return J[W]==true end local l=V(V(A,i[b(v(171158-165701),808990+31968724413226)]),i[b(v(447784-442326),1485438004622%((24758637715-442706)-(1265714-(-572425+2357140074)%12945304)))])return l~=nil and J[l]==true end function A.tank_attacker_count(J,Z)local W,l=1693727744%13232248,{}for Z,E in ipairs(Z or{})do local t=V(E,i[b(v(640780+-635304),-313225+30324138605653)])if t and(not l[t]and A[i[b(v(-849056+854509),3214781778219-138841)]](J,E))then l[t]=true W=W+(-435462+435463)end end return W end function A.mode(A)A=tonumber(A)or 911483-911483 if A<=-990008+990008 then return i[b(v(3119780534%15218415),20987064077347-(-684304))]end if A==(248934+237578)+-486511 then return i[b(v(697892-2834777981%15921829),50341122392736%653780849156)]end if A==(1640667447-407721)%13227901 then return i[b(v(2058937230%13114215),-820645+8242846932946)]end return i[b(v(885034201%14274657),71834194835268%845108330539)]end return A end)(...)
+-- ============================================================================
+-- Auto Dungeon - engagement.lua: who the tank is actually fighting, and who
+-- the party is actually fighting - stricter than field.lua's broad "engaged"
+-- (used for the pack, the interrupt scan and the assist target, which keep
+-- their existing, looser semantics; see field.observe_enemies). DPS rotation
+-- prompt, 2026-12-01.
+-- ============================================================================
+local M = {}
+local function safe(fn, ...)
+    if type(fn) ~= "function" then return end
+    local ok, value = pcall(fn, ...)
+    if ok then return value end
+end
+local function unit(u, method, ...)
+    if u and safe(u.is_valid, u) == true then return safe(u[method], u, ...) end
+end
+local function alive(u)
+    return unit(u, "is_dead_or_ghost") == false
+end
+
+--- The tank currently holds this enemy's aggro. Prefers the enemy's current victim; when
+--- that is unavailable, corroborates with get_threat_situation (is_tanking, or a documented
+--- status of 2 or 3). A current victim known to be someone else is decisive either way - the
+--- tank having selected the enemy, a nonzero threat percentage, or a spell aimed at the tank
+--- are none of them, by themselves, enough.
+function M.tank_attacking(tank, enemy)
+    if not alive(enemy) or unit(enemy, "is_in_combat") ~= true then return false end
+    local tank_id = unit(tank, "get_guid")
+    if not tank_id then return false end
+    local victim = unit(unit(enemy, "get_target"), "get_guid")
+    if victim ~= nil then return victim == tank_id end
+    local threat = unit(tank, "get_threat_situation", enemy)
+    if type(threat) ~= "table" then return false end
+    return threat.is_tanking == true or threat.status == 2 or threat.status == 3
+end
+
+--- The enemy is fighting a party member right now: its current victim or active spell
+--- target is in the roster (`member_ids`, a set of GUIDs). A known victim outside the roster
+--- is decisive - no fallback to threat against some other member - and a generic combat
+--- flag or a nil victim is not evidence by itself.
+function M.party_engaged(enemy, member_ids)
+    if not alive(enemy) or unit(enemy, "is_in_combat") ~= true then return false end
+    local victim = unit(unit(enemy, "get_target"), "get_guid")
+    if victim ~= nil then return member_ids[victim] == true end
+    local cast_victim = unit(unit(enemy, "get_active_spell_target"), "get_guid")
+    return cast_victim ~= nil and member_ids[cast_victim] == true
+end
+
+--- How many currently confirmed hostiles are attacking the tank. Deduplicated by GUID -
+--- the same enemy can appear twice in a caller's snapshot (e.g. field.observe_enemies'
+--- pack rebuilt mid-list), and counting it twice would push a 2-attacker pull over a
+--- threshold it never actually reached (audit 2026-12-01, item 3).
+function M.tank_attacker_count(tank, enemies)
+    local n, seen = 0, {}
+    for _, enemy in ipairs(enemies or {}) do
+        local guid = unit(enemy, "get_guid")
+        if guid and not seen[guid] and M.tank_attacking(tank, enemy) then
+            seen[guid] = true
+            n = n + 1
+        end
+    end
+    return n
+end
+
+--- The DPS mode a tank-attacker count selects: 0 or unknown -> "none" (existing combat
+--- only - no configured AoE, no new pull); 1 -> "single"; 2 -> "multi" (an eligible area
+--- spell needs at least 2 safe hits); 3+ -> "multi3" (as "multi", and an AXIOM reposition
+--- for a player-centered spell that would reach at least 3 may be worth it).
+function M.mode(count)
+    count = tonumber(count) or 0
+    if count <= 0 then return "none" end
+    if count == 1 then return "single" end
+    if count == 2 then return "multi" end
+    return "multi3"
+end
+
+return M

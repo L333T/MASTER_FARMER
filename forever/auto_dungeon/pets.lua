@@ -1,1 +1,543 @@
-return(function(...)local x={"q==IN\"","oFBBuc9nY";"q*q8TA3+4/\\";"omXvRIPiw","oLO6aoQdBltC=","qOL","ofeC=","q6S\"tDI.:k\'","q)OSihEQdDt","qK<@C))DVAA^$kMu=Q:a`87","od6wd8C==","ojC==","q\'H","qCoqDZTt,";"qFVj>c$^9IH","qILD<,I+W","oMGw=";"qAbQe","otzrUT4lM3WWstC==","qUdslI\'re";"q";"q*ntZ3";"ovXJDnC1H","oeBIEHxkX2VC=","qj.q/^1;N8","oI0/fs5r=";"qj2IH/!;MM4D!uq:o5R6)-u.MS";"ou49Oh5MoT/vg";"ovedLiwf4Ix+cqULCVCV5i5ceD60pxpuCdypy0VmhJwiILi7YCC==";"oUxmpnVzquT==";"q=6D0dL#PhM";"o105kxsDAJuL/EASccjzr";"qAntJo";"qT/_43LN";"oP72lgdJUBYO=","q:5Cgd:-%\'-6F%?";"q_E8XN","qY;%fWf5Z";"qi$D#","q%#Aog.$6JS<o>iYW$6]<:.XpKY]OK=/LY";"qH4J\\0ec?EqO_2","oN7ecoLWRIGk0Pv==","ojov2dyfoVuW=";"q+N-r%OMA";"q1<KD@S:";"opv==","oCdXkuJE3";"q5(WbMh2?";"qcmk[o^F","oiFd6LDv=";"qQ;Y>Y)\'t1>jO","onPaH3fX5BU5uminSRuC=";"o1S65CHsLT0zzPr3V0hstshO=","q:d-@toE","owjNgovBNVv==","o8voT7o31vB8Vbv==","oG/RaaEC=","qhe-T6JAW","q+X?>:rd","q-GAgm","qi_5h`9X5";"oXDeH5bS40T==";"oFYxOj7SeHT==";"qI0J9q/(+";"oFk5EVMmqr5f=";"oytJAy80u";"oeUusxDpT","oBiji8pC/uQPo";"obSJRUoA9","q6@*`*","qF$tDUi.","qbt=0d#3","om2jLV6jUWq5J";"qmG>KG","qVD<","q3K:UgQMn1:","oPNit1VW=";"oazvUhCgGREqXATov";"qGVQX1I4","qJN";"onr8C3Lq3nhWfcT==";"omCyEJr==","orjXbAFRPdfg=";"q0s,($";"oxRlqNzmc7KkO","ql.+_9","oFbSL/0ih","q+kB+";"q)FZg","oymJI/UEVU/QP1iAS","o6rcWtrzfp1om","oImgV","qpnMd";"oVS/9m/Gwj3PO/is=","o/G+UqHr=","o4UUWCJ/rCp8L","q[,Fs_K0n","ofYgq5pj/qQ5zQbC=";"ouFew";"qBVH>Ga`\"";"owHGGjvg=";"ojboOy9L2tMtDyC==","qOYqDV_Eo;QCe])cWd","qF;kM+\'H","ozjAoEv==","q$Bol<r:q^C";"ohnqvPwXVW3xxnWr0fv==";"qQ*eBgu6","oPDmK+1RybH0F9v==","oEOzPmC==","qV/Uo5`N)$]","oz4tvAal=";"oszwzqgT=";"o2T==","q=V";"oDFWDXEg/";"qhLcU%p#";"ozXjLdCxN","oEHXAw3vowVuTLmZlhkO=";"o29iUC0G/UY0igLOu","ouBiYUYsH","qN=lC&AW";"o7u0t9v==";"oBm12","q%\"$\"o";"q1[cAF/Ye","oiV4bnd7q","qm/Qh^`A";"qHi?h";"qc%#b";"qDP*#:U\'";"oZHL5e9ciXZoBh6ycLT==","o0SBzrBF=","ob/jWxkwB","ql[KV","oZC==","oWUJV4v==";"qWo\'<TX^OQD";"oFL+CP4l40ryApl8oU6wOh0CrwdDPPuCF","oVdvxAqOJupg=","o0cI8//r1","qR7@>>RDj07","qQC;ClNZl=(";"qWp2`K","o5fq1oSi=","oTl+Zwv==","ql6p);9jZ","o7V32ndj=","qg$\\t?<VV","q;3McXFGe","oHrO=","q/0a3u","om9Gm2nNF";"q#3";"qn>&&)4=BMs";"omgKzUx/Q","qr^#2Dt9@=s7)bM\"";"q;*m9D","ooSE2","o5WDbHwv=";"oZqJgkdHm","o3cVmlXj=";"o6A6TiAVVibGKzT==","qNOg!W","owr==";"oVRQP03qN+YVdoC==";"q4J&g5","oJtQw0OwtPmG8JLy/aqmf";"qtiebdcu!";"qR/$X;Co";"q1q[F)Z?3+oe]!#HC7","qg.4t";"oEi6V5KXr";"qM;EcOW!.";"q3_JFR%4";"oha/d5OMHBW3w","qa\\O^[p6mEkcTR";"q`B<rP";"qib5;pQp^_DhVf","q#p-+X+i5]Rl&(";"q))3t";"ovRb4++JN","ou/B/7v==";"o/Byfj/g=";"o8fY/","oeuBNB1rHUMvyCWVq65C=";"oPzwJPr==","o2G4te/g=";"oZ3KlyENk";"o9y1q";"q%N)c5M,";"qpFdf&";"q%7QRki.","qJQANl?d8*L";"o9M3UrUv=","q/T>HOP\\e`Z","ovn0qIjbsj2zGQql=","q0I_9A&+R\"?-L!4";"q4,G&-R$*9;\\A","q*o";"oYvHqyvLf","oPRY/","qOOon/#9+U0","oXLO4XYusQ7AbZV0l6DWQ0T==","otHN2jv==";"qh;F&Ht./Miu\"","q[Js.Q-I\"(?";"oFWVk6nb5";"oRhqf7C==","oGVJXccFI"}local function X(h)return x[h-((905505+-1175028)+306867)]end for h,A in ipairs({{((178568-(-495455+1491742))+1059099)-241379;239603488%3864569};{548984+-548983,-1807-(-183672-(-181704))},{333479307%1407085,738376242%6257424}})do while A[232756876%1989375]<A[1008478+-1008476]do x[A[-466113-(-466114)]],x[A[903372583%10884007]],A[-443006+443007],A[946369-946367]=x[A[(12218065957%(552674+72175514))%(166018293%(-760534+4996058))]],x[A[-546524+546525]],A[-502266-((-888195+973436)-587508)]+(535053+-535052),A[(-548529+114641)-(-433890)]-(-76247+76248)end end do local h={o=(-1029414+1831910)+-802494,x=-517357-(652656+-1170066),M=-410017-(-410075),G=-303400+303405;["+"]=907106-907099,v=44219720%789637,m=-596196+596257;a=-933448-(-933466);L=((298539-(-193417))+(793068+-1096824))+-188178;C=-306213+306229,D=(424459+1579667904)%8681826,n=(-731339-(-565062))+166304,["5"]=((953850+-2436856)-(-827576))-(-1319465-(-664009));["3"]=-683424+683473;I=683692+-683649;["2"]=-961548-(-961595);k=1134963377%6005097;p=73566-73525,B=((-939886+-1045857)-(-994459))-(-991326);N=-521035-(-521054),P=(612269+-355054)-1267990154%(14244172-(309033693%2830317-((252196+-459158)-(-271636)))),J=(1480802727-(-76710))%8609764,["0"]=660312086%(826921367%6957395);e=795458-795396;u=-899431+899461,["4"]=87482+-87461,U=(-51385+1006481)+-955073,K=322064+(115983-438038),["7"]=941704-941679,j=732290-732282,F=(-739623+-12124)-(-751767);T=-630252+630252,Y=-468224+468278,b=-119683+((43727920112277%307943113988)%3207744259)%16353141,i=463269+-463241;E=947514463%16336456;l=1016599668%((451879+632733657)%(2878185022%24201986)),["1"]=822803+-822770,Z=-283637-(-283643);["8"]=1392609420%14356798,t=1125256605%(((532844+167404)+3909624)-(-826150)),R=881428834%17609970-930310;W=650727268%4929752,V=549800-549762,d=-954580-(-470565-484070);X=-804857-(-804860);A=(-683786+996035)-312203;w=(112974421-922100)%2605867;s=966365-966305;["/"]=748552+(-1194354-(-445865)),c=1807952759%16740303,y=(447353497-(-45402))%6484042,r=-466985-(796127+-1263144);h=866771-866732,["6"]=143408+-143358,g=402309+-402297,S=387618+(991364+(-338047+-1040925));z=321522+-321505;O=1015815+-1015759,f=(196455-(-284001))+(-859460+379056);H=1763343604%8201598;["9"]=(38459-(-487664+1493182))+967070;q=(432719-930130)-(-497448);Q=2387710297%14923189}local A={U=(823058-707712)-115305,Z=(-569796+-106375)+(-1008284+(((55560401008%817117326)%3214875+703101)-(-804586))),["`"]=(730377620-(-693989+977396))%15871612,V=269804+-269786;["!"]=2552194627%13223806;["2"]=370820787%11588147,["]"]=(602107395%11785626+(-1092321-166644))-(193372-411943),[">"]=-264423+(192131-(266791+(-1191987-(((171019+(-1749552-(-555929)))+105050486969%(308336+(35136+744775283)))%8041650+-1901381)))),q=239264+-239214;C=(331541918741%(1928391690-746061))%9868640,["+"]=-1037738+1037772;S=965883-965821;i=25475986%12737989,H=(-709452+112397212188%1441180927)%10482142;D=627579227%5144092;n=((-455992+1120070)+-500573)+(185763-349214),a=-833415+833482;X=539241-539231;["*"]=-363766+363815,["\""]=816414-816390;M=177265449%1515089,O=-590260-(-590341);["("]=-258195-(-258221),L=129837-129784,["9"]=477095220%2963324;["\'"]=-137122-(851416+-988577);["4"]=638781324%((3328+5001066)-829353),l=822485-(226157-(-596308)),d=-303226-(840989+-1144299);e=1190933985%9842429;["?"]=-12752-(-12753);T=(64156857835%388889865)%15156799;F=-486825-(-998040+511167);["3"]=398799546%16616645,R=246503-246470;["&"]=255354-255317,W=-400827-(-400862),["1"]=739388063%2945769;["="]=-539993+540014;["<"]=33974344%1998490,["$"]=1467432076%11464313,["/"]=-559161+559193;["."]=12357127%(570411+11786714),["#"]=1432496837%13774008,P=2268885399%10960799,["7"]=1920175890%9649125,["%"]=379891+-379818,[":"]=836622+-836593;A=3824015337%(386900+15545216)-(634114+(-795229-(-468552)));g=557758+(367426-925159);t=1029564+-1029521,E=472974+-472911;["\\"]=-451428+451435,B=-539784+875771600%11078883,["["]=-466454+466467;r=(55164505-182938)%(2076182495%11919930);["6"]=(-336887+(24727+2575033854))%11097938,o=(-953283+59199)+894126,s=(-1046036+109819143)%7769502,m=-448723+448797;["-"]=1029860455%4152663,[";"]=-457464+457528,Y=3728017308%14735246,f=676919-676872;K=310067549%4697992,Q=(3269887-(-543984))%1271281,["5"]=((13805825385199%55445134728)%(1351633984-(349383+-1118860)))%16094388,I=1009434-1009379,["0"]=1998658809%12570181,G=-991792-(-23377-968495);j=-491388+(4263+(896592-(((192270+-149416)-233106)+599710)));p=535865+-535813,[","]=-838115+838142;_=1017325+-1017285,h=443073-443015,k=-813885+813967;c=9639469%9639397;J=252546+-252475;b=638195+-638179;["8"]=578993-578989,[")"]=447183+-447115;["^"]=154642+-154577;u=-868509-(-868528);["@"]=725522-725476,N=886605+-886548}local Y=string.char local g=type local C=table.insert local F=math.floor local S=x local p=string.sub local D=table.concat local T=string.len for j=-978988-(-978989),#S,2479146242%13849979 do local f=S[j]if g(f)=="string"then local g=p(f,40003-262587642%4449960,880869751%11744930)if g=="o"then f=p(f,64330074%(-37343-(-543879)))local A=T(f)local g={}local t=-336091+(-720522+870309932)%5467002 local Z=-728607-(-728607)local s=1048406-1048406 while t<=A do local S=p(f,t,t)local D=h[S]if D then Z=Z+D*((487184042%(-282789+13103420))^((2431489646%9610631-s)))s=s+3015558609%15624656 if s==-824803+824807 then s=(159310-245723)+1933722073%8555910 local h=F(Z/((345518166-(-290180))%(-286602+1868339)+-924144))local A=F((Z%(1884421864%(597286+(-69077+2563199367%15080066))))/(-580888-(-581144)))local S=Z%((698885+-873956)-(-175327))C(g,Y(h,A,S))Z=(-459565+1072808)+-613243 end elseif S=="="then C(g,Y(F(Z/(593782-(52062+476184)))))if t>=A or p(f,t+(35324612201%619909600)%2594360,t+(-249101+249102))~="="then C(g,Y(F((Z%(758297-692761))/((-984362-(-899409))-(-85209)))))end break end t=t+2522373881%10212040 end S[j]=D(g)elseif g=="q"then f=p(f,3300779935%((12624613-(-384462+-37050))-(-436)))local h=T(f)local g={}local t=665824+-665823 while t<=h do local S=(h-t)+(-561741-(-561742))local D=S>=-802997+803002 and 251072993%1146452 or S local T=597953+-597953 local j=D>157839+(331711-489549)for h=-268182-(-268182),-288280-(-288284),2186747194%9985147 do local Y if h<D then local g=p(f,t+h,t+h)Y=A[g]if not Y then j=false break end else Y=(950792+(-103457+-916251))-(-69000)end T=T*(459248-((960831317%4976698+2320377406)%16114909+300050))+Y end if j then local h=F(T/(-111972+16889188))%(277628+-277372)local A=F(T/(141783454%638369))%(1159477016%11148815)local S=F(T/(-1035423+1035679))%(1006601756%(4689372540%23752825))local p=T%(891942-891686)if D==718733885%9982415 then C(g,Y(h,A,S,p))elseif D==693799-693795 then C(g,Y(h,A,S))elseif D==838657+-838654 then C(g,Y(h,A))elseif D==-56936+56938 then C(g,Y(h))end end t=t+D end S[j]=D(g)end end end end local B,n do local h={}local A=math[X((-871452-(-656723))+252172)]local Y=string[X((2216781412-(-322797+-305930))%9811384)]local g=table[X(2436339762%12959055)]local C={}local F=58013+-58013 local S=-608408-(-608410)local p=math[X(144419-106950)]for A=-406751-(-406752),1309707156%15229150,-622733+622734 do h[A]=A end repeat local A=p(((691543+-1554164)+1690441580%15931732)+-815366,#h)local F=g(h,A)C[F]=Y(F-(437663-437662))until#h==(-2004699-(-996392))-(-1008307)local D={}local function T()if#D==-180517-(-180517)then F=((F*(458892113%5883230)+(21210358323174-(-600043))))%((-661616+149958)+35184372600490)repeat S=(S*(-256222+256291))%(124661970%1700288-540689)until S~=(-10493-550008)+560502 local h=S%(546811017%15623171)local Y=((97854-2181265667%15037528)+477177922%7006642)-((S-h))/(-983060+(424137-(-558955)))local g=(A(F/(211774-((646898253059-(-1032779))%(((-62638+(-392688+810587029%11250040))+((70309+2813360617)-994411))-(-49520)))%14485936)^Y)%(976267880574%(681583489631%4313902704)))/(961337+(687198+-1648533))^h local C=A((g%(695359+-695358))*(-662169+4295629465))+A(g)local p=C%(1979061032%13936588)local T=((C-p))/((36722+1963499910%15702825)-113692571%11307460)D={p%(((-700105+662638)+692884185)%8998006);((p-p%(164437788%9672796)))/(-737717-(-737973)),T%(1185401932%4818706),((T-T%((-740561+923584)+-182767)))/((553341+124906986)%11405461)}end local h=#D local Y=D[h]D[h]=nil return Y end local j={}n=setmetatable({},{[X(2522887249%16382141)]=j,[X(3839482336%15296593)]=nil})function B(h,A)local Y=j if(Y[A])then return A else D={}local g=C F=A%(-867498+35184372956330)S=A%(-198261-(-198516))+1197429920%11739509 local p=#h Y[A]=X(298727547%(-10553+1799116))local j=(-1356919-(-346346))-(-1010654)local f=X(249129221%1137405)for A=(288554645941%1568263930)%12498774,p,1985777223%8205691 do j=(((string[X(455003+-417499)](h,A)+T())+j))%(((178715-(-788380))-304306)+(-767032+104499))f=f..g[j+(911892136-138840)%7067855]end Y[A]=f end return A end end local h=require(n[B(X(-66778-(-104259)),505673+23461021495334)])local A=require(n[B(X(818524-781036),8545288066868-(-669991))])local Y={}local g=1879570466.5%(8848566.5-676521)local C=nil local F=false local function S()if F then return C end F=true local h,A=pcall(require,n[B(X(-47725-(-902833-(-76627-740936))),736389611601-645647)])if h and(type(A)==n[B(X((783216+-1367422)-(-621623)),-433960+21606321311489)]and type(A[n[B(X(-609024+646426),851627+28070422477661)]])==n[B(X(((1009190+618629393094)%2610269622)%10511024),32300421394644-(-116646))])then C=A else C=nil end return C end local function p(h)local A=S()if not A or type(A[n[B(X(1597730593%10176390),33768169148856-181921)]])~=n[B(X((244599+362090)-569340),878589+20796893181016)]then return nil end local Y=A[n[B(X((-321100+1283789)-925195),-245533+28795239389934)]][h]if type(Y)==n[B(X((406245553826%((-854748+2349418593)-(1351785-1036482)))%9657478),((-919117+5787463169409)-(-533351))-(-178239))]then return Y end return nil end local D=1045517-1045516 local T=117562-117552 local j={[n[B(X(-570900+(924985929%4645130-(-3216))),29628939852071-456654)]]=266651+-1000266651,[n[B(X(524200-486754),(2218576474456-515015)-864719)]]=false}local function f()local h,A=pcall(require,n[B(X(803832-766380),31333813208432-(-188473-(-74983-(-894130))))])if h and(type(A)==n[B(X((788139+-1206679)+455980),(12283716830928-(-51200))-(196864+(-203411+-391217)))]and type(A[n[B(X(813881729%13126520),-905794+(-41405+18566729662387))]])==n[B(X(729563+-692009),(19587601989820-((-1019847+(1079807-235639))-(-142422)))-407622)])then return A[n[B(X(-794927+832364),16527648300758-(-351577))]][n[B(X(-23274-(-60730)),-352961+33979472618720)]]end return nil end function Y.handler_allowed(A)local g=h[n[B(X((-462782+572999224)%14679462),104150+2716124548796)]]()if(g-j[n[B(X(-340001-(-823147-(-445736))),(1012437+-1588667)+19225749410438)]])<D then return j[n[B(X(809987-772617),2241960027301-(-487297))]]end j[n[B(X(245472631%1278308),2027223538713-(-512413))]]=g if not A then local Y,g=pcall(h[n[B(X(9024620%172829),31712843349254-266716)]])A=Y and g or nil end local C=false if A then local h,g=pcall(function()return A:get_class()end)local F=f()if h and(F~=nil and g==F)then local h,g=pcall(function()return A:get_level()end)C=h and(type(g)==n[B(X(106905142%841478),(38432-(-448558+339892))+(31021836243413-(-500826)))]and(g>=T and Y[n[B(X(-32751-((749102-413564)+-405656)),-6987+33980052237103)]](A)==true))else C=true end if C then C=S()~=nil end end j[n[B(X(216037+(-852072+673557)),799186+16717412319127)]]=C return C end local function t(h)if not Y[n[B(X(-653198-(-690735)),7916192170600-(130330-200484))]](h)then return nil end return S()end function Y.set_state(h,A,Y)local g=t(h)local C=p(A)if not g or C==nil then return false end local F=pcall(function()if type(Y)==n[B(X(-511014-(-548409)),-20274+(17345532912901-538924))]and Y>114978293%(6725620-(-37809))then g:set_pet_state(C,Y)else g:set_pet_state(C)end end)return F end function Y.move_to(h,A,Y,g)local C=t(h)if not C or type(C[n[B(X(1148610685%12621683),11565758061792-(-1540293-(-692047)))]])~=n[B(X(1594056203%7554591),579762+31959302126633)]or type(A)~=n[B(X(760749-723341),769614+7808747300367)]and type(A)~=n[B(X(842599+(811500+-1616585)),559526+25572352863881)]then return false end local F,S,p,D=pcall(function()return A[n[B(X(-215355-(-252815)),-373594+17541514082177)]],A[n[B(X(-428378-(395270-861159)),31859041031994-(-80535))]],A[n[B(X(616264+-578713),81508928073004%(460502015727-(-403001)))]]end)if not F or type(S)~=n[B(X(-552744-(-590165)),(-158885+6698787867580)-428955)]or type(p)~=n[B(X(728976822%((-80411+1158352161)%8580565)),374536+32537653469774)]or type(D)~=n[B(X(-234162+271671),(468420+33870562758206)-(-480598))]then return false end local T,j=pcall(require,n[B(X(328292-((411811-678214)-(-1118292-(-561031)))),140119773623-957358)])if not T or type(j)~=n[B(X(-224216+261673),1382723921061-(-139849))]then return false end local f=j[n[B(X(164166-126681),-75341+20207223656811)]](S,p,D)local Z=((type(Y)==n[B(X((322218+411274005)%12861210),588983+24026612338441)]and Y>468889+-468889))and Y or 650450+-650450 local s=pcall(function()if type(g)==n[B(X(188444+-151080),-20073+1271168439311)]and g>-873062+873062 then C:move_pet_to_position(f,Z,g)else C:move_pet_to_position(f,Z)end end)return s end local function Z(h,A)return Y[n[B(X((((-593+(-302851+2705791919)%16496048)+-521082)-339135)+((-575815+671430482%(-761450+10486257))+918010)),-665213+24451916836762)]](h,A)end function Y.on_render()local h=t(nil)if h and type(h[n[B(X(-233563+270909),-300326+33114063930678)]])==n[B(X(-157357-(-194717)),-4621+(17460516452079-(-531710)))]then pcall(function()h:on_render()end)end end function Y.has_handler()return S()~=nil end local function s(h)local A,Y=pcall(h)if A then return Y end return nil end function Y.get(h)if not h then return nil end local A=s(function()return h:get_pet()end)if A and s(function()return A:is_valid()end)==true then return A end return nil end function Y.alive(h)local A=Y[n[B(X(851009-813533),25021663702641-(-386016))]](h)if not A then return false end if s(function()return A:is_dead_or_ghost()end)==true then return false end if s(function()return A:is_dead()end)==true then return false end return true end function Y.exists(h)return Y[n[B(X(-586111+623530),20439881711913-(-873250))]](h)~=nil end function Y.health_pct(h)local A=Y[n[B(X(-444564-(-482108)),-628287+14793878800570)]](h)if not A then return nil end local g=s(function()return A:get_health()end)local C=s(function()return A:get_max_health()end)if type(g)==n[B(X(235488-198126),73775552954861%8197284610145)]and(type(C)==n[B(X(148209588%1975629),(533265+-1018370)+(-326300+10242089220231))]and C>-836037-(-836037))then return((g/C))*(570342+-570242)end local F=s(function()return A:get_health_percentage()end)if type(F)==n[B(X(((-745778+1207606)+-491000)+66623),11739882536359-(-803645+776764))]and F==F then return F end return nil end function Y.happiness()local h,A=pcall(require,n[B(X(-327762-(-365119)),14290185547421-(-655932))])if h and(type(A)==n[B(X(407861090%1706375),9734019950150-(-976596))]and A[n[B(X(-689711-(-727257)),19486021115948-(-831885))]]())then return nil end local Y=s(function()return core[n[B(X((-91958+1452699503)%13086217),(-966206+28813738092310)-(-906948+436439))]][n[B(X(-543368+580716),922159+32273138302759)]]()end)if type(Y)==n[B(X(650689+-613221),((-512218+-418314)+4716959243250)-886669)]then return Y end if type(Y)==n[B(X(876721966%10436720),372319+21403149410348)]and type(Y[n[B(X(664614-627223),4955391978476-(-131338+((419160-882827)+-70413)))]])==n[B(X(-457401-(134598+-629358)),837751+21195473000379)]then return Y[n[B(X(-29776+67144),271079+1510754546308)]]end return nil end local i=2208694055%14068115 local E=-189659+-999810341 local q=nil local R=678960-678954 local function w(h)local A=Y[n[B(X(719063+(926227+-1607896)),(-1143050-(-796482))+5941119523419)]](h)return A~=nil and s(function()return A:is_in_combat()end)==true end function Y.passive(A)if not Y[n[B(X(305469760%2135890),340112784069-(254615+-824709))]](A)then return false end local C=h[n[B(X(-413807-(-451191)),(-1563275-(-669996))+30186049577721)]]()if(C-i)<g then return false end if(C-E)<R or w(A)then return false end i=C q=n[B(X(1685534020%12965359),244031+20570867475657)]if not Z(A,n[B(X(805338+-767808),3479234022860-(-905120+82641))])then pcall(function()core[n[B(X(1068473-1031083),-88111+((-242508+20435815495276)-216787))]][n[B(X((589395+-229308)-322624),(691605+21118465869624)-(-8909))]]()end)end pcall(function()core[n[B(X(-212342-(-249745)),-238652+17534677394210)]][n[B(X(818295-1204935417%8191527),-802716+3498931236940)]]()end)return true end function Y.attack(A,C)if not C or not Y[n[B(X(974621550%3898336),16284878943608-172506)]](A)then return false end local F=h[n[B(X(-285105-(-322530)),-276073+2884312497180)]]()if(F-E)<g then return false end local S=Y[n[B(X(407116-(241640+(7020+121026))),(((9464264428865-895082)-132867)-(-691435))-572698)]](A)local p=s(function()return S:get_target()end)if p and(q==n[B(X(86068+(769521+(-1095649-(-277609)))),(364141+-108603)+12054335444614)]and w(A))then local h=s(function()return p:get_guid()end)local A=s(function()return C:get_guid()end)if h~=nil and h==A then return false end end E=F q=n[B(X(-1001350+1038875),(54356+520479)+32542421580011)]if not Z(A,n[B(X(106864644%3560906),-459172+5301197457046)])then pcall(function()core[n[B(X(-251396+288803),961745903456-(-1247950-(-647257)))]][n[B(X(-800209-(-837623)),333203+31372029410594)]]()end)pcall(function()core[n[B(X(398241-(247633-(-113236))),-710558+13465345403656)]][n[B(X(-223372+(2493485182%16891692)%10145571),-607063+23620582282803)]]()end)end pcall(function()core[n[B(X((-961445-10028)+1008827),19219619200863-340273)]][n[B(X((-1482177-(-561152))-(-958401)),-911082+(4244658269799-(-204913-(-635632+298534))))]](C)end)return true end function Y.maintain(h,g)if not h or type(g)~=n[B(X((-796854+(479590+(229028-696204)))-(-821852)),12772464002050-(482170-(-245994)))]then return false end local C=g[n[B(X(991502-954144),16970827173317-114366)]]local F=g[n[B(X(53509743%1724910),(352799+31872345893079)-(-1017561-(-618381)))]]if type(C)~=n[B(X((-762547+1097585)-297603),28089451874411-(-6437))]or type(F)~=n[B(X(475472-438071),216901+9157951851372)]then return false end if type(g[n[B(X(1198860129%13939798),795333+28915057885650)]])==n[B(X(614423-576916),988902+(-432600+11757248375025))]then local A=s(function()return h:get_level()end)if type(A)==n[B(X(-1005042-(-1042547)),-337792+6409728417061)]and A<g[n[B(X(-83587-(-121058)),30563476658439-795795)]]then return false end end local S=Y[n[B(X(784517+-747073),11506488626583%3835498851884)]](h)local p=Y[n[B(X(364623707%10416753),4345948459560-883820)]](h)if S and not p then if g[n[B(X(1123316596%12621115),244225605%8403409+17956674627286)]]and C(g[n[B(X(354488808%((84960+-286601)+5572117)),1044448+472351013171)]])then A[n[B(X(-280408+317921),31873610341216-(83723+-913693))]](n[B(X(-839626-(-877013)),25421888783795-(1022039+-1758188))],n[B(X(4539+32846),30271750238598-(-45699))])return F(g[n[B(X((92531-668414)-(-613328)),87302+33712945212069)]],h,n[B(X(557018+-519494),10884219489009-(-918065))])end end if not S or not p then if g[n[B(X(94316209%11784857),30095660537280-(-680103))]]and C(g[n[B(X(1083314151%5443601),15576248991178-435970)]])then if type(g[n[B(X(1911883977%(659513356%6788299+12607694)),-208239+20658751185216)]])==n[B(X(12272366%6117494),34456496206481-294049)]and g[n[B(X(548723958%7219559),27750290167838-610515)]]()~=true then return false end A[n[B(X(95538672%1164648),14990094000224-(-743697))]](n[B(X(943139+-905616),11884053688500-(-467601-(-899923)))],n[B(X((1031879+(-888376+-378236))-(-272160)),-573879+33133250551843)])return F(g[n[B(X((-706402-(-810505))+-66582),20217545862139-980460)]],h,g[n[B(X((-1199645-(-582019))+(900881-245840)),11255227841207-(-926903))]]or n[B(X(817058-779583),-690213+3106651901097)])end return false end if g[n[B(X(-124494-(-161994)),210383+((7441488368582-(-47581))-(-756241)))]]and C(g[n[B(X(3149575526%16489728),8304907310927-(-313684))]])then local C=Y[n[B(X(770821028%9286549),21533899682092-(-30809-32917))]](h)local S=g[n[B(X(443793030%1864519),12024247264455-160884)]]or 111871+(-238848-(-127027))if type(C)==n[B(X(843481225%10040997),(25561988274954-(-311890))-(-257462))]and C<S then local C=Y[n[B(X(591060+-553672),25259313257664-(-343869-317413))]](h)local S=false if g[n[B(X(-716946+754379),23127033979052-689961)]]and C then S=s(function()return C:has_buff(g[n[B(X((28593714-(-93090))%1364253),2439991260592-(-382636-505347))]])end)==true end if not S then A[n[B(X(428689+-391141),-358003+34829797152179)]](n[B(X(763034026%8293441),13404445715171-209173)],n[B(X(1015874+-978485),19898623845381-(-800669))])return F(g[n[B(X(((-172410+-738681)+879357504)%10844556),26282000018084-936458)]],h,g[n[B(X(3251103337%(187919370%14516816)),33634346697533-(-39037))]]or n[B(X((723832167-(-1333935-(-444764)))%10657116),34752980249889-133265)])end end end return false end Y[n[B(X(3838529545%(3996732181%26019189)),(175340+53837)+17057779416003)]]=219633-218750 Y[n[B(X(-493392-(-530790)),30010594942933-(-745952))]]=-118682-(-119664)local c=(-734971+-173905)+908879 local N=((128481316649-(-187073))%904859941)%8701476 local k=-75033+75093 local v=-793947+((984912+-1202858)-(-1011918))local m={[n[B(X(412605285%4853739),398851+(-745672+(4979127579087%31714255223-(-778667))))]]=nil,[n[B(X(-150003+187384),(-788909-(-443479))+15655661732261)]]=270898089%1172719,[n[B(X(1997136510%(-972120+16217151)),100981552102-(-350904))]]=-758383+758383,[n[B(X(879311+-841805),472207+16106605164494)]]=-224250-(635199-(1364807-505358));[n[B(X(326996-289486),-371597+7895878018756)]]=nil,[n[B(X((-1031290-(-623637))+(-110182-(-555264))),(-881190+27887141125790)-165287)]]=2238305409%10507673+-1000171060,[n[B(X(2740325635%13770292),(8255789686221-(182951-(-292782)))-(-913971))]]=false}local function G(h)if s(function()return core[n[B(X(110310819%13784159),19699326144313-670247)]][n[B(X(2373010028%12967063),(825036+((1770698-942714)+34895291164630))-(-624429))]](h)end)==true then return true end return s(function()return core[n[B(X(-211747+(-85956-(124911+(-615300-(-155282))))),89797+(1265670789%6391273+2691683002164))]][n[B(X((-258322-(-274519))-(-21189)),22984861221830-604045)]](h)end)==true end function Y.hunter_pet(g,C)if not g or type(C)~=n[B(X(-1001148+(48479+2797451432%12946580)),30715330740123-(-960265))]or type(C[n[B(X(844094+-806578),-916002+(4628003998855-(-540075)))]])~=n[B(X(744203868%5028151),(251821047%15720272-448995)+25176349345252)]then return false end local F=h[n[B(X(623245+-585765),35854+24704147096586)]]()local S=Y[n[B(X(1649442605%13519714),-982468+27965955438095)]](g)if S and Y[n[B(X(1651669259%13537604+-44226),23444098624769-174606)]](g)then m[n[B(X(580694286%8295098),513746+27622720722941)]],m[n[B(X(959333-(2715059155-52807)%16549295),-598284+16276932170965)]],m[n[B(X(3598602131%16660022),-70172+23902653216628)]],m[n[B(X((-248709-41443)-(225705-553399)),29785220575771-(-424169))]]=nil,299679376%3367184,false,(1014802-(-8649))+(-210437-813014)m[n[B(X((-364723+417144672)%7311863-(-812925-(-779277))),-661113+32547964677098)]],m[n[B(X((-262932+626732345)%((35138733325%433889768)%16221215)),1046815+(((133085-866998)-127112)+(2811315085278-(-302634))))]]=Y[n[B(X(1042565-1005093),272061+22176831230992)]](g),F return nil end if S then m[n[B(X((-427303-(-900373))-435631),24806511004079-(-493362))]]=true end if not S and(m[n[B(X(35628+1771),700285+3382497762897)]]==nil and(m[n[B(X(1002412-965041),983762+25958220691948)]]and((F-m[n[B(X(((267272+(-351075-775115))+497571)+398758),14373952214048-(-884745))]])<165445035%15040455 and m[n[B(X((2856948449-(-1010520))%15448224),10525154457608-(-507976))]]<=v)))then m[n[B(X(((-95740+907855566%11328342)-(72742-(-941074)))+-441250),2359111805498-(-314400))]]=true end if F<m[n[B(X(980443-942984),12544866619596-(-145613+-218015))]]then return false end if s(function()return g:is_channeling_or_casting()end)==true then return m[n[B(X(-802590+840069),23742921046015-(-95498))]]~=nil end local p=G(Y[n[B(X((-637026+360475438)%10582380),-71528+22622963330521)]])local D=G(Y[n[B(X((-103897+1088108)-946745),((538358-(753946+153787))+34599515654128)-146666)]])if not p and not D then return false end if m[n[B(X(((422916-(-927544))-319049)+-993956),-3324+29589221523952)]]==nil then if m[n[B(X(43576683%263874),-969952+1469986894531)]]or S then m[n[B(X(237995-200456),473963+18924573581871)]]={n[B(X(2546512143%(980921+11751452)),17048725009647-666249)];n[B(X((-1499404-(-840293))-(-696529)),6311687559202-875002)]}else m[n[B(X(1610755784%8706586),1972463148537-(-769286))]]={n[B(X(538638445%7181347),832529+10795435411286)];n[B(X(((114142+2793475249)-996691)%(1790353381%21929007)),20906436859232-(-487886))]}end m[n[B(X(-529206-(-566693)),925511+21838778531409)]],m[n[B(X(2314372220%(1404598669%19277102)+(274684+-631212)),735342+22279977066487)]]=(196967257-(873991784%4317017-1004613))%12251095,-689841+-999310159 end if m[n[B(X(356585308%5845047),(-688791-(-686633))+22020759091714)]]>594414+-594414 then local h=(m[n[B(X(1051087152%4713227),-62638+31464426667907)]][m[n[B(X(3359613574%15201702),39707+(682134+7469401279014))]]]==n[B(X(2418010272%13285565),(19506706343363-(-323035))-(-982208))])and N or c if(F-m[n[B(X(243378-1433274781%11373562),691592+11405108343003)]])<h then return true end end local T=m[n[B(X(1139391182%8631467),446580+21081111474376)]]+339392061%(3092692085%14440504)while m[n[B(X(((77907000824-616453)%623321418)%(7098+11587074)),863327+14892306351329)]][T]do local h=m[n[B(X(-245166-(-282594)),(-752938-(-636449))+21178676333433)]][T]if(h==n[B(X(-215984+(267814114027%4057970492)%16927944),401630+7776682008330)]and(p and not S))or(h==n[B(X(-885729-(-923225)),(29556029016415-(-550108))-102672)]and D)then break end T=T+(58253+(169467380-(-804219)))%1113267 end local j=m[n[B(X(1013744-976378),(-144370-753049)+12550838724100)]][T]if not j then m[n[B(X(146887272%8638228),-980829+(15848762660993-940102))]],m[n[B(X(1718677821%(2796800734%11293721)),15755652036905-931711)]],m[n[B(X(15228965%15191512),17897150437386-(-315244))]]=nil,-926412-(-926412),F+k A[n[B(X((-773670+(-218919-(-821196)))-(-208891)),13197191308869-(-100676-(-979399+1409334)))]](n[B(X(-543535-(-581002)),-267626+(15776264174676-(-648930)))],n[B(X(422176-384642),822285+((115212+20748210924134)-(-706859)))])return false end m[n[B(X(583604-((-343484-28860)-(-918579))),13127509719656-1796925903%17268241)]],m[n[B(X(648868+-611350),-706387+26960148263491)]]=T,F A[n[B(X((106083656%844366-(-1018714-(-875855)))-1442890159%10015603),6274105270955-(-462517-(-240673+(116174-547168))))]](n[B(X(-906360-(-943743)),822604+19012334746864)],j==n[B(X(754576710%15398759),(14257240360037-710175)%2851449890276)]and n[B(X((1804230112-(-563170+112020))%7880541),3606345353545-(-827465))]or n[B(X(370724-333183),(18514952825889-(-442158-(-181712)))-276804)])if not C[n[B(X(776471305%((-439683-3361)+6461911)),(21476138209044-(-888311-(-390543)))-297448)]](j==n[B(X(1020374118%((-317970+6616367965)%31581772)),576421+21960303529972)]and C[n[B(X(1750608447%7509972-747615),764448+5613954998213)]]or C[n[B(X(642231-604826),20386524050936-922644)]])then local h=(j==n[B(X((197389180-(249684-992752))%2358271),28933464934462-689507)])and N or c m[n[B(X(318768+-281337),-762572+18287355481721)]]=(F-h)+3387665386%16525197 end return true end return Y end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- pets.lua - shared pet handling for Hunter and Warlock
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Zygor_Forever
+-- ============================================================================
+-- Shared on purpose. Hunter and Warlock both need summon / revive / heal /
+-- attack / stance, differing only in spell ids and in whether summoning costs a
+-- reagent. Duplicating that in two rotation files is how the two copies drift.
+--
+-- API (confirmed present in the reflected reference):
+--   unit:get_pet()                        the pet object, or nil
+--   unit:is_pet()
+--   core.spell_book.get_pet_happiness()   Hunter only; Warlock pets have none
+--   core.input.pet_attack / set_pet_passive / set_pet_defensive / set_pet_follow
+--
+-- THE ORDERING RULE THAT MATTERS
+--   Out of combat the pet is set PASSIVE. The reference bot does this too, and
+--   it is not cosmetic: an aggressive pet wanders into neighbouring packs while
+--   the bot is pathing and pulls everything. Combat sets it back to attack.
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local state = require("state")
+
+local pets = {}
+
+local ACT_GAP = 1.5
+
+-- ----------------------------------------------------------------------------
+-- PET HANDLER
+-- ----------------------------------------------------------------------------
+-- common/utility/pet_handler drives the pet through a state enum - PASSIVE,
+-- DEFENSIVE, ASSIST - rather than one-shot key presses, and ASSIST is the
+-- interesting one: the pet follows whatever the player is attacking on its
+-- own, so a grinding bot that changes target every few seconds stops having
+-- to re-issue an attack command (and stops resetting the pet's swing timer
+-- every time it does).
+--
+-- IT MAY NOT BE THERE
+--   The reflected API dump for this TBC build enumerates twelve
+--   common/utility modules and pet_handler is not among them, while
+--   core.input.set_pet_passive / set_pet_defensive / set_pet_assist /
+--   pet_attack all are. So the handler is resolved optionally and every
+--   call falls back to core.input, which is what this file used before and
+--   is confirmed to exist. Nothing here depends on the handler being
+--   present.
+--
+-- DELAYED COMMANDS NEED on_render
+--   set_pet_state and move_pet_to_position take a delay, and a delayed
+--   command only fires if pet_handler:on_render() is pumped every frame.
+--   pets.on_render does that, and main.lua calls it from its update
+--   callback. Nothing here passes a delay today, but a delay that silently
+--   never fires is a nasty thing to leave for whoever adds one.
+local handler = nil
+local handler_tried = false
+
+local function pet_handler()
+    if handler_tried then
+        return handler
+    end
+    handler_tried = true
+    local ok, mod = pcall(require, "common/utility/pet_handler")
+    if ok and type(mod) == "table" and type(mod.set_pet_state) == "function" then
+        handler = mod
+    else
+        handler = nil
+    end
+    return handler
+end
+
+--- One of the handler's state constants, or nil when it cannot be reached.
+local function pet_state(name)
+    local h = pet_handler()
+    if not h or type(h.pet_state) ~= "table" then
+        return nil
+    end
+    local v = h.pet_state[name]
+    if type(v) == "number" then
+        return v
+    end
+    return nil
+end
+
+-- HUNTER GATE (2.223.0)
+--   A Hunter uses the pet handler only at level 10 or higher and only with a
+--   live pet out; at level 9 or lower (no pet yet) the handler is ignored -
+--   not resolved, not pumped. Other classes (the Warlock) use it as before.
+--   The answer is cached GATE_TTL s, since on_render asks every frame.
+local GATE_TTL = 1.0
+local HUNTER_PET_LEVEL = 10
+local gate = { t = -1e9, ok = false }
+
+local function hunter_class_id()
+    local ok, enums = pcall(require, "common/enums")
+    if ok and type(enums) == "table" and type(enums.class_id) == "table" then
+        return enums.class_id.HUNTER
+    end
+    return nil
+end
+
+--- May `player` (default: the local player) drive the pet handler now?
+function pets.handler_allowed(player)
+    local now = izi.now()
+    if (now - gate.t) < GATE_TTL then return gate.ok end
+    gate.t = now
+    if not player then
+        local okm, me = pcall(izi.me)
+        player = okm and me or nil
+    end
+    local allowed = false
+    if player then
+        local okc, cid = pcall(function() return player:get_class() end)
+        local hunter = hunter_class_id()
+        if okc and hunter ~= nil and cid == hunter then
+            local okl, lvl = pcall(function() return player:get_level() end)
+            allowed = okl and type(lvl) == "number" and lvl >= HUNTER_PET_LEVEL
+                and pets.alive(player) == true
+        else
+            allowed = true
+        end
+        -- Resolved only once allowed: a level 1-9 Hunter never loads it.
+        if allowed then allowed = pet_handler() ~= nil end
+    end
+    gate.ok = allowed
+    return allowed
+end
+
+--- The handler when this player may use it, else nil.
+local function handler_for(player)
+    if not pets.handler_allowed(player) then return nil end
+    return pet_handler()
+end
+
+--- Set the pet state through the handler: "PASSIVE", "DEFENSIVE" or
+--- "ASSIST", optionally after `delay` s (needs pets.on_render pumped).
+--- Returns false when the handler is absent or not allowed, so the caller
+--- falls through to core.input rather than assuming it worked.
+function pets.set_state(player, name, delay)
+    local h = handler_for(player)
+    local v = pet_state(name)
+    if not h or v == nil then
+        return false
+    end
+    local ok = pcall(function()
+        if type(delay) == "number" and delay > 0 then
+            h:set_pet_state(v, delay)
+        else
+            h:set_pet_state(v)
+        end
+    end)
+    return ok
+end
+
+--- Send the pet to a world position (optionally after `delay` s, staying
+--- `duration` s). Position is copied into a fresh vec3. False when the
+--- handler is absent, not allowed, or the position is bad.
+function pets.move_to(player, pos, delay, duration)
+    local h = handler_for(player)
+    if not h or type(h.move_pet_to_position) ~= "function" or type(pos) ~= "table" and type(pos) ~= "userdata" then
+        return false
+    end
+    local okp, x, y, z = pcall(function() return pos.x, pos.y, pos.z end)
+    if not okp or type(x) ~= "number" or type(y) ~= "number" or type(z) ~= "number" then
+        return false
+    end
+    local okv, vec3 = pcall(require, "common/geometry/vector_3")
+    if not okv or type(vec3) ~= "table" then return false end
+    local v = vec3.new(x, y, z)
+    local d = (type(delay) == "number" and delay > 0) and delay or 0
+    local ok = pcall(function()
+        if type(duration) == "number" and duration > 0 then
+            h:move_pet_to_position(v, d, duration)
+        else
+            h:move_pet_to_position(v, d)
+        end
+    end)
+    return ok
+end
+
+local function set_state(player, name)
+    return pets.set_state(player, name)
+end
+
+--- Pump the handler's delayed-command queue. Called once per frame from
+--- main.lua's update callback; a no-op when there is no handler, or for a
+--- Hunter below level 10 / without a live pet.
+function pets.on_render()
+    local h = handler_for(nil)
+    if h and type(h.on_render) == "function" then
+        pcall(function()
+            h:on_render()
+        end)
+    end
+end
+
+--- Whether the richer pet control is actually available on this build.
+function pets.has_handler()
+    return pet_handler() ~= nil
+end
+
+local function safe(fn)
+    local ok, r = pcall(fn)
+    if ok then return r end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- STATE
+-- ----------------------------------------------------------------------------
+--- The live pet object, or nil. A dead pet still returns an object, so callers
+--- that need "usable pet" must also check `pets.alive`.
+function pets.get(player)
+    if not player then
+        return nil
+    end
+    local pet = safe(function() return player:get_pet() end)
+    if pet and safe(function() return pet:is_valid() end) == true then
+        return pet
+    end
+    return nil
+end
+
+function pets.alive(player)
+    local pet = pets.get(player)
+    if not pet then
+        return false
+    end
+    if safe(function() return pet:is_dead_or_ghost() end) == true then
+        return false
+    end
+    if safe(function() return pet:is_dead() end) == true then
+        return false
+    end
+    return true
+end
+
+function pets.exists(player)
+    return pets.get(player) ~= nil
+end
+
+function pets.health_pct(player)
+    local pet = pets.get(player)
+    if not pet then
+        return nil
+    end
+    -- 2.306.0 (audit IZI-2): exact first, then get_health_percentage as is
+    -- (1..100); the old x100 rescale read a pet at 1% as 100% (no Mend Pet)
+    local cur = safe(function() return pet:get_health() end)
+    local mx = safe(function() return pet:get_max_health() end)
+    if type(cur) == "number" and type(mx) == "number" and mx > 0 then
+        return (cur / mx) * 100
+    end
+    local pct = safe(function() return pet:get_health_percentage() end)
+    if type(pct) == "number" and pct == pct then
+        return pct
+    end
+    return nil
+end
+
+--- Hunter pet happiness, 1 unhappy .. 3 content. nil for classes without it.
+function pets.happiness()
+    -- WoW Forever (2.123.0): the core returns a placeholder table there
+    -- (happiness 0, damage 100%, loyalty 0), not the pet's real state.
+    local ok_g, gamever = pcall(require, "gamever")
+    if ok_g and type(gamever) == "table" and gamever.is_forever() then
+        return nil
+    end
+    local h = safe(function() return core.spell_book.get_pet_happiness() end)
+    if type(h) == "number" then
+        return h
+    end
+    if type(h) == "table" and type(h.happiness) == "number" then
+        return h.happiness
+    end
+    return nil
+end
+
+-- ----------------------------------------------------------------------------
+-- CONTROL
+-- ----------------------------------------------------------------------------
+local last_stance = 0
+local last_attack = -1e9
+
+--- Park the pet. Out of combat an aggressive pet pulls packs the bot never
+--- chose to fight, which is the single biggest source of unattended deaths.
+-- PET MODE (2.225.0): what the pet was last told - "passive" or "assist".
+local pet_mode = nil
+local ATTACK_HOLD = 6.0      -- no recall this soon after sending the pet in
+
+local function pet_fighting(player)
+    local pet = pets.get(player)
+    return pet ~= nil and safe(function() return pet:is_in_combat() end) == true
+end
+
+function pets.passive(player)
+    if not pets.alive(player) then
+        return false
+    end
+    local now = izi.now()
+    if (now - last_stance) < ACT_GAP then
+        return false
+    end
+    -- Not during a pull (2.225.0): the hunter sends the pet in before its own
+    -- first shot puts it in combat, and the out-of-combat upkeep then called
+    -- the pet straight back. Nor while the pet is still fighting.
+    if (now - last_attack) < ATTACK_HOLD or pet_fighting(player) then
+        return false
+    end
+    last_stance = now
+    pet_mode = "passive"
+    if not set_state(player, "PASSIVE") then
+        pcall(function() core.input.set_pet_passive() end)
+    end
+    -- Follow is not part of the handler's state enum, and parking the pet
+    -- means bringing it back as well as telling it to stop.
+    pcall(function() core.input.set_pet_follow() end)
+    return true
+end
+
+--- Send the pet at the current target.
+function pets.attack(player, target)
+    if not target or not pets.alive(player) then
+        return false
+    end
+    local now = izi.now()
+    if (now - last_attack) < ACT_GAP then
+        return false
+    end
+
+    -- Only re-issue when the pet is not already attacking this target:
+    -- pet_attack resets its swing timer, so spamming it lowers pet damage.
+    -- ATTACKING, NOT TARGETING (2.225.0): a pet parked passive keeps its old
+    -- target, so "same target" alone skipped the command and the pet stood
+    -- by while the hunter fought. Skip only when it was sent in (assist) and
+    -- is in combat on this target.
+    local pet = pets.get(player)
+    local pet_target = safe(function() return pet:get_target() end)
+    if pet_target and pet_mode == "assist" and pet_fighting(player) then
+        local a = safe(function() return pet_target:get_guid() end)
+        local b = safe(function() return target:get_guid() end)
+        if a ~= nil and a == b then
+            return false
+        end
+    end
+
+    last_attack = now
+    pet_mode = "assist"
+
+    -- ASSIST means the pet tracks the player's target by itself, which is
+    -- what a grinding bot wants: the target changes constantly and every
+    -- re-issued attack command resets the pet's swing timer.
+    if not set_state(player, "ASSIST") then
+        pcall(function() core.input.set_pet_assist() end)
+        pcall(function() core.input.set_pet_defensive() end)
+    end
+
+    -- Still sent explicitly. ASSIST decides what the pet picks up next; this
+    -- is what puts it on THIS target now rather than at its own pace.
+    --
+    -- core.input.pet_attack(target) takes the target. It was being called
+    -- with no argument, inside a pcall, so the pet was never actually sent
+    -- in and nothing said so - it only fought what hit it first.
+    pcall(function() core.input.pet_attack(target) end)
+    return true
+end
+
+-- ----------------------------------------------------------------------------
+-- MAINTENANCE
+-- ----------------------------------------------------------------------------
+--- Out-of-combat pet upkeep shared by both classes.
+---
+--- `spec` supplies the class's spells and rules:
+---   summon        spell   cast when there is no pet
+---   revive        spell   cast when the pet is dead        (Hunter)
+---   heal          spell   cast below heal_pct              (Mend Pet / Health Funnel)
+---   heal_ids      table   buff ids proving the heal is already ticking
+---   heal_pct      number  threshold, default 50
+---   can_summon    fun()   extra gate, e.g. Warlock soul shard check
+---   learned       fun(sp) spell-known test from the calling rotation
+---   cast_self     fun(sp,label) cast helper from the calling rotation
+---   min_level     number  do not try below this (Hunter pets start at 10)
+---
+--- Returns true when it acted, so the rotation can hold the cascade.
+function pets.maintain(player, spec)
+    if not player or type(spec) ~= "table" then
+        return false
+    end
+    local learned = spec.learned
+    local cast_self = spec.cast_self
+    if type(learned) ~= "function" or type(cast_self) ~= "function" then
+        return false
+    end
+
+    if type(spec.min_level) == "number" then
+        local lvl = safe(function() return player:get_level() end)
+        if type(lvl) == "number" and lvl < spec.min_level then
+            return false
+        end
+    end
+
+    local exists = pets.exists(player)
+    local alive = pets.alive(player)
+
+    -- 1. dead pet -> revive (Hunter). A Warlock has no revive; it re-summons.
+    if exists and not alive then
+        if spec.revive and learned(spec.revive) then
+            state.set_note("Pet", "Reviving pet")
+            return cast_self(spec.revive, player, "Revive Pet")
+        end
+    end
+
+    -- 2. no pet at all -> summon
+    if not exists or not alive then
+        if spec.summon and learned(spec.summon) then
+            if type(spec.can_summon) == "function" and spec.can_summon() ~= true then
+                return false
+            end
+            state.set_note("Pet", "Summoning pet")
+            return cast_self(spec.summon, player, spec.summon_label or "Summon Pet")
+        end
+        return false
+    end
+
+    -- 3. wounded pet -> heal, but only if the heal is not already running.
+    --    Re-casting a channelled pet heal clips it for no gain.
+    if spec.heal and learned(spec.heal) then
+        local pct = pets.health_pct(player)
+        local threshold = spec.heal_pct or 50
+        if type(pct) == "number" and pct < threshold then
+            local pet = pets.get(player)
+            local ticking = false
+            if spec.heal_ids and pet then
+                ticking = safe(function() return pet:has_buff(spec.heal_ids) end) == true
+            end
+            if not ticking then
+                state.set_note("Pet", "Healing pet")
+                return cast_self(spec.heal, player, spec.heal_label or "Mend Pet")
+            end
+        end
+    end
+
+    return false
+end
+
+-- ----------------------------------------------------------------------------
+-- HUNTER: CALL PET / REVIVE PET (2.222.0)
+-- ----------------------------------------------------------------------------
+-- Hard-coded ids: Call Pet 883, Revive Pet 982. A dismissed pet and a dead
+-- one can look the same from here - player:get_pet() answers nil for both
+-- once the corpse is gone - and Call Pet on a dead pet fails ("Your pet is
+-- dead"), which used to set the 15 s fail gap and never revived it. So:
+--   * a pet object that is dead           -> Revive Pet
+--   * no pet, and it was last seen dying  -> Revive Pet first
+--   * no pet otherwise (dismissed)        -> Call Pet first
+-- When the first spell has not brought a pet up within its wait, the other
+-- one is cast. Both tried and still no pet (none tamed, stabled) -> wait
+-- NO_PET_HOLD s before trying again.
+pets.CALL_PET_ID = 883
+pets.REVIVE_PET_ID = 982
+
+local CALL_WAIT = 3.0        -- Call Pet is instant: a pet within this, or it failed
+local REVIVE_WAIT = 13.0     -- Revive Pet casts 10 s
+local NO_PET_HOLD = 60.0
+local DYING_PCT = 25         -- a pet last seen this low that vanishes is taken as dead
+
+local hp = { order = nil, step = 0, t = 0, hold = 0, last_pct = nil, last_t = -1e9, died = false }
+
+local function hunter_knows(id)
+    if safe(function() return core.spell_book.is_spell_learned(id) end) == true then return true end
+    return safe(function() return core.spell_book.has_spell(id) end) == true
+end
+
+--- Hunter pet presence. `spec`:
+---   call, revive  spell entries for the caller's cast (ids 883 / 982)
+---   cast          fun(entry):boolean
+--- Returns true when it cast or is waiting on its own cast (hold the
+--- cascade), false when there is nothing to do or it cannot act, and nil when
+--- the pet is up and alive (the caller goes on to the heal).
+function pets.hunter_pet(player, spec)
+    if not player or type(spec) ~= "table" or type(spec.cast) ~= "function" then return false end
+    local now = izi.now()
+    local pet = pets.get(player)
+    if pet and pets.alive(player) then
+        hp.order, hp.step, hp.died, hp.hold = nil, 0, false, 0
+        hp.last_pct, hp.last_t = pets.health_pct(player), now
+        return nil
+    end
+    if pet then hp.died = true end                      -- a dead pet object
+    if not pet and hp.order == nil and hp.last_pct and (now - hp.last_t) < 30
+        and hp.last_pct <= DYING_PCT then
+        hp.died = true                                  -- vanished while dying
+    end
+    if now < hp.hold then return false end
+    if safe(function() return player:is_channeling_or_casting() end) == true then
+        return hp.order ~= nil                           -- Revive Pet still casting
+    end
+    local knows_call = hunter_knows(pets.CALL_PET_ID)
+    local knows_revive = hunter_knows(pets.REVIVE_PET_ID)
+    if not knows_call and not knows_revive then return false end
+
+    if hp.order == nil then
+        if hp.died or pet then
+            hp.order = { "revive", "call" }
+        else
+            hp.order = { "call", "revive" }
+        end
+        hp.step, hp.t = 0, -1e9
+    end
+    -- The current step gets its wait before the next one is tried.
+    if hp.step > 0 then
+        local wait = (hp.order[hp.step] == "revive") and REVIVE_WAIT or CALL_WAIT
+        if (now - hp.t) < wait then return true end
+    end
+    -- Skip what cannot work: an unknown spell, or Call Pet with a dead pet object.
+    local nxt = hp.step + 1
+    while hp.order[nxt] do
+        local k = hp.order[nxt]
+        if (k == "call" and knows_call and not pet) or (k == "revive" and knows_revive) then break end
+        nxt = nxt + 1
+    end
+    local which = hp.order[nxt]
+    if not which then
+        hp.order, hp.step, hp.hold = nil, 0, now + NO_PET_HOLD
+        state.set_note("Pet", "No pet answered Call Pet / Revive Pet")
+        return false
+    end
+    hp.step, hp.t = nxt, now
+    state.set_note("Pet", which == "revive" and "Reviving pet" or "Calling pet")
+    if not spec.cast(which == "revive" and spec.revive or spec.call) then
+        -- Refused here (not usable: Call Pet with the pet dead, say): the
+        -- next spell after 1 s rather than the full wait.
+        local wait = (which == "revive") and REVIVE_WAIT or CALL_WAIT
+        hp.t = now - wait + 1.0
+    end
+    return true
+end
+
+return pets

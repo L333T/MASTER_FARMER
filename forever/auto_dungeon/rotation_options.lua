@@ -1,1 +1,132 @@
-return(function(...)local I={"b1=j].S*NP]Bl%";"dANGZ";"b40oc";"b/KPP!lI";"dkouZ8KcEY2IWTqzwLvRw9/RQYmWTrGLnvegfF70fBPtWs8or+nu4GBIRilkSHg6=","b&5fl";"b:$YJ0o^%i7,+XUXohrLj@^AX)5BhBC]^,h-pGnIKHL=:$iCh";"dGgRuumifTm==","b#gE02Fa","bos_d34bo","dNE8Kku==";"d9FWVzwQ4oqeHORm=","b:PO%";"dzylaSOLPZ81FdWhcP7A5zoRw+jxO1/fDk2esWGMj17E9TTL1hbbwe/E2j38z61IE8uopI5HvJR1aQcRpVuw8yrFIKtcvh7sKPPrXBk6MP3c6VsY0V9SJt+3wIlBK7LqntGEkFcbnatXGGx9oh9O1iMznIg/gTdEe7OBTsHC9qflaJIoSp78M6fZKkOEaQOSHyg4od/TIiYxE7JqAx+tE2/k27Rw=";"dKdle";"dZCw3";"b!8Oq+k!tg\\";"djqac/dnM/m4CDD4i7prf","bQ2UlD(&,bPos_cZ","dsWYuXAdPAh==";"b%eEkGdM\")","dZP5OV+0NgYs=";"dREAG";"bg81lCff";"dT2gRAm==";"dAV10Hyp=","b327F";"dqVXSA4dZ";"b<rlN";"dCtAQIaTnHu==";"dFT40dP1P";"b5Kd;\"#M*a/";"dpmQy/7jztAbKXfgw","b,\"q*R%PE","dlZ7R";"b$sq:4";"d8FfSv0WV";"dMpWp2Rt+ZJOapm==","dStfgpqbN";"b%eE5\"Du3(T1c[+","b9`uoe-sGV1VJd0c1nh";"dWMdR4h==";"dSGvCU+TbwiTekmzF04VauS00hHzV8714lH6=";"b:TnL>","b?M=U,R]","dFjURWnx9cir4";"dj6yd8d2a";"d16TGDSm4";"dlFpbEJ82Xm==";"bmGCAt!bu","dNfSqzvQbTHLayj/13Mt+Fh5+pVMI+aWHNZwVdIWRDjjOd1mZEvFEE61YE2jtJo+15SQITow8ypPiuNX1tWQT9navddYzm+ZsB8roxXmrAc31hAGpZgeIisXkdM1NoSO/SMlJVpXS64Cqtk+u8OBA+XIpj6nqafK9CeKsqEN+kzjc/8rsJ0gyvgO1FMmdhR/jbRsERx3ncqU/ZQ+xBMb2mcxJrqZ3cVN8k7N9hzuXmkfZuHrJDY27lTkLKBK+Mmn1RAj+","dJyUql/c=";"dF2Cuq+++fJP=";"dLljt+Nkreqe+xww=","bf[CF","dTeCDUXeRl76=";"dS76Eaxr=","bP7I#?07!/C^D(FG";"dt6ciZjFx/3GX0Ui/","b0IRg\"i>YG2!o8Rcc<=sNh1g";"bA1FW6-`q.2h(q9a,>V";"dA3Fi";"bVtrrF$Q:ha-N","bS+JkV/Fhk_5h+`Hl\"r";"d3M3zHey7QwEBLdp=";"dhAh3hvVtZYKTdou=","bpX*J4m^]?l";"dY59LbelyFUqHMcB7XWbCSLu2oET+8elWBn6PR9Xs4WslPawskK5qfT9WcxNDSJId6579dDF3u1h7xj5wWVq8C4f95OemYc/IERZAXpfPEOfK0Nos63Ids/1UixEzdkT=","b1p\"S7","b";"dUBPrU3+kbzmJv36x";"dZskpuV+GoU1Onjc=";"dQwxK8DihaOtXruM6";"d2UWy36==";"bo(Z%B4g@-)\\\"";"b%JXcr?FPDq5#q"}for n,y in ipairs({{-27916+74136017%1089825,895701-2127595421%15870894};{-415871-(-415872);785199936%4846913},{1658962406%6771275;965301376%(593275900%11746345)}})do while y[782896215%3448882]<y[788049+(312112+(-1054229-45930))]do I[y[650169-650168]],I[y[150866+-150864]],y[-313164+313165],y[1516899722%14446664]=I[y[-791564+831360286%(2751261932%16691580)]],I[y[278253241%4637554]],y[272530231%2290170]+(13390372913%(205023939-(-1036285)))%11251032,y[799234+-799232]-(-675664-(-675665))end end local function W(n)return I[n+(306280-(-837235+2502673879)%9887707)]end do local n=table.insert local y=I local T=string.sub local b=string.len local u=math.floor local q={l=-478997-(-258490+((1829945449%12530520-((-768374+(-215434+1700045))+-135937))-2445739478%15577132));["]"]=2169609156%11727617,["/"]=341785+-341713,["@"]=407835+-407790;["("]=1041451274%8331610,W=508037+-508035,P=1059200560%6342518,[";"]=824436-824422,a=(-239611-(-56246))-(460039+-643430),["9"]=(-321432+951180)+-629701,E=21378070%(902382+9786633),["4"]=-144859+144862;p=602609+-602529;i=-196872+196901;R=649528-929819828%4839429,["&"]=(580628+19466281517%153290931)%12683736,Z=(433866+215411)-649228,["2"]=1422163451%6837324;o=412916-412881,["0"]=497969-497949;["#"]=612012+-611939;[","]=1170467388%12585670;I=-264761+937685493%13991353,["^"]=-231005+231017;["%"]=-203370-(-203400),["["]=333362535%1371862;["\'"]=-1003875+1003883,e=22867-22812,r=(41377896-574362)%13601171;Q=341349266%1440292;[">"]=3712257884%15090479,D=801380197%6360160;["<"]=(-581794+235722)+346129;_=813966-813920,j=359626471%8173328;["\\"]=(-508655+1323725)-815009,m=2856474096%(13463226-((-360412-602224)+(((635505-775563)-(-66115+-976572))+3302827360)%14676836));["+"]=-448534-(-448585);s=823935+-823858,U=721542806%(-513178+3792918),["6"]=472362594%2609738;d=1166841952%(15438559-853035);K=-374176+(-41731-(-415974));A=-483482-(34600+-518091);["`"]=-253066+253141,g=476703-476675;G=((1719945839117%7610425494)%87538992)%475881-367440,S=(45117328874%(-11828+230217876))%942529;L=1382601769%5530407,["-"]=(-1477859-(-546695))+931205;O=581539483%8679693,b=-210970-(99717-310691),h=-1008390-(-1008466),C=38524567%253451;["*"]=(-825144-(-330301))+((-1796386-(-1005615))+1285631);c=-657237+657290,N=-328641-(-328707),X=-833511-((546966-711981)-668566),J=749270-749188;q=-611230-(-611301);F=612232+-612169,["3"]=24722+-24689,k=898463848%4583999;["$"]=25040+-25027;f=262721249%4766178-581432,n=-386125+386183,H=-748501+100456776%2932594,T=-689256+689257,["="]=165954-165871,["\""]=1358496705%(7914524-(-318789));B=-584852-(251892-(-95494+932261));["."]=466000374%5547623,u=472619+((-504001+-90160)-(-121576)),["5"]=880146960%4835972,["!"]=958750+-958712;Y=1030896-1030853,V=(((-1584832-(-679210))-(-1025302))-673792)+554112;M=-207101-(-207123);["?"]=-72194-(-72258);["1"]=182439+-182408;["8"]=(((274490+274843137)-(-205066))-(-40950))%(42512700%1030282+3496390)+-334051;[":"]=2365137149%14599612,["7"]=454736258%4289964;t=24857+-24847;[")"]=920593-920509}local r=table.concat local x=type local s=string.char local P={n=346789+-346748,U=-674822+674885;s=(169186+-770925)+601759;v=989651-989593,W=-1011145+1011189;X=-708764+(-443620+1152389);c=725273-725213,z=-923596-(-923599);["+"]=512654-512619;D=547462+-547433,E=249228+-249221;m=154131620%3502991;A=168357865%8417892;d=729545361%16580575;C=634056547%16234824+(-1044301+145930);M=-743523+743549,L=(341204-(-178434))-519584,H=2199330459%10573704,o=1321503845%(801455734%15470367),Y=633211+-633177,["7"]=756886+-756824;b=47845+(630645-678481);R=762430+-762378,Z=512703+-512658,["9"]=-406803-(-406818);["5"]=3509926942%(4850892429%22808633);G=125938-125885,w=(-228638+750333)+-521659,y=326763+-326708;q=206871328%4137426;["1"]=-303674-(-303723),["2"]=3848008463%15516163,["/"]=(-735118+1741294)+-1006153,Q=-785856-(-461609+-324280),O=378948316%4565642;V=-469222+469260;S=-1028329-(-1028375);x=-717491+(1419970-702465);f=2545541042%14971711-533103296%7103375,u=884013+-883965;B=((1198009-1004791)-995885)-(-451853-350816);k=(1024399654%8125830-907616)-(-496655+134082);e=607727+-607668,["6"]=634454384%5664771;i=-203461+203511;p=1692809570%8771034;r=(138652+463444492)%2294966;T=960516933%9702191;P=301650-301594,a=(219023973942%(-628802+1451167364))%(547259581%15756296),["8"]=125333-125315;j=2038070434%(15837883-(-337279)),["0"]=782825843%14496774,h=-877384+877384;I=2103561208%12230007;t=83163255%5940231;g=3895885195%16438334,N=-681480+681490;["4"]=604346534%15903856,K=(-134908+-855301)+990220,l=873281783%4720442;["3"]=(1068993-(221167-(-127954)))-719815;F=946255+-946236,J=392805-392763}for H=(880435385-(-226596))%16012036,#y,431456900%10523339 do local X=y[H]if x(X)=="string"then local x=T(X,-808281+808282,(497725+(-1110404-(-48104)))-(-564576))if x=="d"then X=T(X,13144244%13144242)local q=b(X)local x={}local V=307897013%(2247193-(-276553))local w=846293+-846293 local I=425227-425227 while V<=q do local y=T(X,V,V)local b=P[y]if b then w=w+b*((660938+-660874)^(((503759270%12914108+(-187477-(-78422)))-I)))I=I+(-82271+82272)if I==((788950+2123055350)-973049)%(15200573-759272)then I=473436+-473436 local y=u(w/(599311813%5035683))local T=u((w%(-545595-(-611131)))/(-688177+688433))local b=w%(486625+-486369)n(x,s(y,T,b))w=(269278705200%1191545285)%(3517041918%17078803-140422)end elseif y=="="then n(x,s(u(w/(16807-(-48729)))))if V>=q or T(X,V+((772241+-783371)-(-11131)),V+(-604580+(1243896-639315)))~="="then n(x,s(u((w%(1548600626%9800855))/(-15661-(-559035-(-543118))))))end break end V=V+((2854994347%14412184-337511)+-1044403)end y[H]=r(x)elseif x=="b"then X=T(X,(652170+312365124)%2524333)local x=b(X)local P={}local V=(-697466+371436)-(-326031)while V<=x do local y=(x-V)+48079165%8013194 local b=y>=(1482729-789552)-693172 and 294922151%6411351 or y local r=335127399%2724613 local H=b>168422+-168421 for n=867489-(1064463722-639655)%6521206,-194105-(-487359-(-293250)),534023+(329508-863530)do local y if n<b then local b=T(X,V+n,V+n)y=q[b]if not y then H=false break end else y=632942+-632858 end r=r*((-660772+-142516)-(-803373))+y end if H then local y=u(r/(6091685874%((305144972348%5449153015)%36296496)))%((-1022007+(734851+2030173112))%8825590)local T=u(r/(149405362%16593314))%(448615+-448359)local q=u(r/(339423+-339167))%(544443-544187)local x=r%(-148163-(16309-164728))if b==-629445+629450 then n(P,s(y,T,q,x))elseif b==531243-531239 then n(P,s(y,T,q))elseif b==399600-399597 then n(P,s(y,T))elseif b==871245-871243 then n(P,s(y))end end V=V+b end y[H]=r(P)end end end end local V,w do local n={}local y=math[W(-27881+-31568)]local T={}local b=math[W((506491973%(1044424+1421814)+(120207-(-3085)))+-1095926)]local u=table[W(878938-938441)]local q=-104455+104457 local r=string[W(735513-794997)]local x=-413552-(-428719-(-15167))for n=(-128046-(-986274))-858227,-944083-(-944339),-463631+463632 do T[n]=n end repeat local b=y(451802+(-1017195-(-565394)),#T)local q=u(T,b)n[q]=r(q-(339098+-339097))until#T==(1355737-984818)+(275251+-646170)local s={}local function P()if#s==-996244-(-996244)then x=((x*(328422330%4265225)+((960937+-490418)+4820517808348)))%(-1029245+35184373118077)repeat q=(q*((-311870+286564)-(-25354)))%(972702-972445)until q~=((1162256-471089)+2017451242)%8137671 local n=q%(((-66174+927420)+1480076786)%(317396+10571854))local y=(592458-592445)-((q-n))/(415691-415659)local T=(b(x/(372099-372097)^y)%((25806893250-(-690181))%((4302780889-(-864100+312633075609%1872084385)%10478926)-(-697109))))/(520099+-520097)^n local u=b((T%(176166901%9787050))*(-914490+4295881786))+b(T)local r=u%(-969282-(-1034818))local P=((u-r))/(-860502-(-926038))s={r%(192035+-191779);((r-r%(1790218709%7683341)))/(-55811+(-875337-(((-383072+-2349660)-(-762979))-(-1038349)))),P%((-796511-143291)-(-940058)),((P-P%((210084+-940897)+731069)))/(-309234-(-309490))}end local n=#s local y=s[n]s[n]=nil return y end local H={}w=setmetatable({},{[W(-503293+443837)]=H,[W((-1001416-(-780554))-(-161425))]=nil})function V(y,T)local b=H if(b[T])then return T else s={}local u=n x=T%(351110+35184371737722)q=T%(725683-725428)+(865535+-865533)local r=#y b[T]=W(282884+-342367)local H=-685026+685183 local X=W(-62449-(-2966))for n=-8381-(-8382),r,372088949%8456567 do H=(((string[W(694447-((-783006-(-142804))+1394101))](y,n)+P())+H))%(-341960-(-126668+-215548))X=X..u[H+45442741%1514758]end b[T]=X end return T end end local n={}n[w[V(W(-935191-(-875724)),641019+27963611257761)]]=w[V(W(768741+-828234),2611007445975-254435)]n[w[V(W(777657-(556881-(-280255))),311105+(17674982019933-482559))]]={{w[V(W(-573499+(-818042+(591706+740341))),(838896-749740)+32731658896622)];w[V(W(-750757-(-691281)),803540+33816899407598)];540723+-540713;3156123984%(14861204-580100);395574251%2887403;w[V(W(-782451+722979),101014+8939760129033)],w[V(W(505895+-565358),25199525531195-(-682318))]},{w[V(W(661224-720705),41216073114937%206080410704)];w[V(W(-381654+(-462233+(-465287+1249714))),4127156066979-1008127)];false,nil,nil,w[V(W(-141163-(-81698)),10009088419346-586013)];w[V(W(118365+-177867),24564050699205-(-370589))]}}n[w[V(W(755654+(834688758%9817314+-1032214)),5209611308253-((950448+-1357153)-446941))]],n[w[V(W(103676+-163134),6682281527967-(518375-967393))]]=((1095720-291054)-872083)+(-496079-(-563498)),373337+-373307 local y=nil local T={}local b={}local u,q,r=740290850%11940175,{},false local x,s,P={},{},{}for n,y in ipairs(n[w[V(W(444737+-504172),(26059846598992-(101565-(-775986)))-699021)]])do x[y[10598321%10598320]],s[y[(((1942267-879784)-((1264906-(71913+775554))+(-528702+692728)))-877021)+396004]],P[y[1349471425%(16332608-267472)]]=y[(974302+-1577228)+(-220583-(-1218988-(-395477)))],y[-294136+(3970-(-290169))],y[1959878687%(997475288%10750091-(-564783))]and{y[589787641%((630389+1731657)-(-932857))];y[-492741-(-492746)]}end local function H(n)n=w[V(W(-627690-(-188358+-379873)),7093546254849-(671207+-1594368))]..tostring(n)if b[n]then return end b[n]=true local y=T[w[V(W((-664273-(-306672))-(-298096)),12167631913006-93057)]]or(type(core)==w[V(W(585008-644461),5228398504876-777319)]and core[w[V(W(234742+-294232),25586622964074-1090528377%(1045413+3592763))]])or nil if y then pcall(y,n)end end function n.options(T)y={}for b,u in ipairs(n[w[V(W(308075+-367508),-140546+30392519216946)]])do local q=n[w[V(W(669141-728647),33199076225458-706264348%4803927)]]..u[(1508825-863465)+-645359]if u[-735549-(-735551)]==w[V(W(485262-544759),86096152819-612718)]then y[u[-253393-(-253394)]]=T[w[V(W(-241892+182392),(433012+315345)+28980742346305)]](u[112696563%((((-1036906+1733693179%(12597934-(-620414)))-1039473)+1079385523)%7949169)],q)else y[u[91738373%((-137150+1110856)+-567784)]]=T[w[V(W(-1003843-(-944366)),-759044+21589642340771)]](u[233992-233988],u[-838505+838510],u[744662+(-634893+-109766)],q)end end return y end function n.adopt(T,b,u)for q,r in ipairs(n[w[V(W(-1042198+(-297437+(-386766+1666960))),-899032+12722372376495)]])do local x={[w[V(W(-958518+899027),(-868429+-86955)+11994709980618)]]=b,[w[V(W(424558-484054),-425938+30729694699560)]]=r[925404224%9162418],[w[V(W(-323179-(-263732)),6064273410612-900938)]]=r[3823425145%15479454],[w[V(W(601758+(-817303+11190307%2758554)),-1015912+9110186759715)]]=r[(-194368-230526)+(136828-(-288070))];[w[V(W(-566389+(811360-304421)),33433605799305-741949)]]=r[473105+-473100]}if r[-285854-(139501-425356)]==w[V(W((-171444-(382438+(-1823771-(-458918))))+((-2168956-(-710019))-(-588467))),23774857370567-(-2518))]then x[w[V(W(-820198+(-444947+1205706)),13888966843810-(-1296933-(-899658)))]]=function()local n,y=pcall(u)return n and y==true end end T:adopt(r[676488650%((4898076736-(-894214))%21464237)],n[w[V(W((-574742-(-383088))-(-132216)),24526345959072-(-873613))]]..r[-701515-(-701516)],y[r[2225602549%(-27252+10236438)]],x)end end function n.init(n)T=n or{}end function n.value(n)local T=y and y[n]local b if T then local y,u if x[n]==w[V(W(-133616-(-74161)),29444133592853-(-395469))]then y,u=pcall(T[w[V(W(887523-1585617744%14276313),(502332+9252)+32384016956396)]],T)else y,u=pcall(T[w[V(W(-397449+337951),(-580137+6232388786188)-(351430+-750312))]],T)end if y then b=u end end if x[n]==w[V(W((1364979-412696)-1011769),(-1010408+((829807+-1734622)-(-981746)))+32259340673200)]then if b==nil then return s[n]==true end return b==true end b=tonumber(b)or s[n]local u=P[n]if u and b then b=math[w[V(W((-1043390-(-583043))+(-325170-(-726053))),413182+28523359101191)]](u[-897156-(-897157)],math[w[V(W(-841316-(-781874)),-558110+22800842264756)]](u[-894005+(-497862+(2272611-880742))],b))end return b end local function X(n)if n==nil then return nil end local y,T=pcall(function()return n:is_valid()end)if not y or T~=true then return nil end local b,u=pcall(function()return n:get_class()end)return b and u or nil end function n.learn_talents(y,b)if not n[w[V(W((((925696+-877853)-(-792429+(1396100984%11724901+(-558201+615088))))+-137208)-(-132087)),(-551836+11872400980457)-(-107841))]](w[V(W(((64519-(-800666))-(462193-(-104376)))+(220877+-578981)),7295187133383-563704)])or X(y)~=(1402136-710063)+(-852410+311456785%(388185+1607305))then return false end b=tonumber(b)or 333057532%3872762 if b<u then return false end u=b+n[w[V(W(363186+(-651363+228741)),440116+15362735223940)]]local x,s=pcall(function()return y:is_in_combat()end)if not x or s~=false then return false end local P,I=pcall(require,w[V(W((-817350-(-468462))+289406),-398780+6658938533773)])if not P or type(I)~=w[V(W(-622593-(-563161)),951170+610026651489)]then H(w[V(W(284618+-344107),962675+3832731736346)]..tostring(I))return false end if not r then r=true if type(I[w[V(W(-169718+110274),-694756+8006683367109)]])==w[V(W(-1099230-(-1039785)),-410017+2010023663940)]then I[w[V(W(-70362-(-10882)),12261881349297-566073)]](T[w[V(W(730975+-790421),15333227778664-(1378067-551587))]]or H)end end I[w[V(W(-761079+701648),7045924417683-809308)]](true)local N=I[w[V(W(558784-618227),1020594+17295991615117)]]()local B=I[w[V(W(556077+(308877-(-556385+1480808))),(244022+-555182)+535095249712)]](N)if type(B)~=w[V(W(-1045181+985708),11372989716549-319610)]or(B[w[V(W(-185316+125812),16843033938412-(655782-472554))]]~=nil and B[w[V(W(872688+(170893+-1103038)),-435890+8534075718895)]]<=427648599%7502607)then return false end local G,h=pcall(function()return y:get_level()end)h=G and tonumber(h)or nil if not h then return false end local E={}for n,y in pairs(q)do if b<y then E[n]=true else q[n]=nil end end local M=I[w[V(W(-324719-(-265232)),902418+14850132411419)]](h,B,E)if not M then return false end if I[w[V(W((552183-(-427611))-1039262),(924616+30611241146141)-(-352508))]](N,M)then if T[w[V(W(62902+-122373),469878+33847434192668)]]then pcall(T[w[V(W(170335+(-984345-(-1011166-(288722+(-1060676-(-515323)))))),18791607707205-(-995867))]],w[V(W(202763-262233),(-229166+8987650596896)-(101958447-(-501844))%785198)]..(tostring(M[w[V(W(-261037-(-201563)),15828082101128-((-519305+1080214)+-1242587))]])..(w[V(W(517804-577244),311748+(2122345145667-(-1012321)))]..tostring(B[w[V(W(898988-958454),-773630+2112257922850)]](M[w[V(W(581802+-641264),-817267+30350767074387)]])+(167893813737%1104666636)%7779655))))end return true end q[M[w[V(W(450088+-509549),16432631321162-916471)]]]=b+n[w[V(W((7071-(-525744))+-592310),(-303416+33086058687093)-43894)]]H(w[V(W((-1006894-((-1046592+807233)+-213279))-(-494822)),201373+15225117472987)]..(tostring(M[w[V(W(-794926+735478),-183987+33937956560765)]])..w[V(W(-947131+(-945586+1833232)),516791+28389778199586)]))return false end return n end)(...)
+-- ============================================================================
+-- Auto Dungeon - rotation_options.lua (0.64.0)
+-- ============================================================================
+-- User: "Remove Mage Engine logic, Move any logic that is not wired to Mage
+-- Engine to the Rotation tab." The Mage engine (mage_wire / mage_engine and
+-- their modules) is gone. Of its settings, two never needed the engine and
+-- stay, under their saved ids, in the Spells tab's Rotation group:
+--   threat_delay  every class: no area spell until the pull is this old
+--                 (encounter.tune_values / cast_tuning learn on top of it)
+--   set_talents   Mage only: buys the recommended talents out of combat
+--                 (mage_talents.lua, levels 30-60 table)
+-- ============================================================================
+local M = {}
+
+M.PREFIX = "auto_dungeon_mage_"          -- the saved ids are kept
+-- key, kind, default, min, max, label, tooltip
+M.ROWS = {
+    {"threat_delay", "slider_int", 10, 0, 40, "Area Spells: Wait After The Pull Starts (0.1 s)",
+        "Every class: no area spell until the pull is this old, so the tank builds threat first. "
+        .. "Learn From Aggro Taken (Spells tab, Settings) can add to it for the session."},
+    {"set_talents", "checkbox", false, nil, nil, "Set Talents",
+        "Mage only: buys the recommended talents (levels 30-60 table) while out of combat. Never resets or unlearns a talent. "
+        .. "A talent the game does not list for this character is skipped and logged once."},
+}
+M.TALENT_SECONDS, M.TALENT_RETRY = 2, 30
+
+local opt = nil
+local host = {}
+local reported = {}
+local talent_at, talent_skip, talent_ready = 0, {}, false
+local KIND, DEFAULT, RANGE = {}, {}, {}
+for _, r in ipairs(M.ROWS) do KIND[r[1]], DEFAULT[r[1]], RANGE[r[1]] = r[2], r[3], r[4] and { r[4], r[5] } end
+
+local function report(msg)
+    msg = "[Auto Dungeon] " .. tostring(msg)
+    if reported[msg] then return end
+    reported[msg] = true
+    local fn = host.report or (type(core) == "table" and core.log_error) or nil
+    if fn then pcall(fn, msg) end
+end
+
+--- The saved elements, created once at file scope.
+function M.options(menu_api)
+    opt = {}
+    for _, r in ipairs(M.ROWS) do
+        local id = M.PREFIX .. r[1]
+        if r[2] == "checkbox" then opt[r[1]] = menu_api.checkbox(r[3], id)
+        else opt[r[1]] = menu_api.slider_int(r[4], r[5], r[3], id) end
+    end
+    return opt
+end
+
+--- The rows on `tab` (Set Talents only for a Mage).
+function M.adopt(menu, tab, is_mage)
+    for _, r in ipairs(M.ROWS) do
+        local o = { tab = tab, label = r[6], tooltip = r[7], min = r[4], max = r[5] }
+        if r[1] == "set_talents" then
+            o.visible_if = function() local ok, v = pcall(is_mage) return ok and v == true end
+        end
+        menu:adopt(r[2], M.PREFIX .. r[1], opt[r[1]], o)
+    end
+end
+
+function M.init(t) host = t or {} end
+
+--- A setting's value (checkbox: boolean; slider: number clamped to its range).
+function M.value(key)
+    local e = opt and opt[key]
+    local v
+    if e then
+        local ok, got
+        if KIND[key] == "checkbox" then ok, got = pcall(e.get_state, e) else ok, got = pcall(e.get, e) end
+        if ok then v = got end
+    end
+    if KIND[key] == "checkbox" then
+        if v == nil then return DEFAULT[key] == true end
+        return v == true
+    end
+    v = tonumber(v) or DEFAULT[key]
+    local range = RANGE[key]
+    if range and v then v = math.max(range[1], math.min(range[2], v)) end
+    return v
+end
+
+local function class_of(me)
+    if me == nil then return nil end
+    local ok, valid = pcall(function() return me:is_valid() end)
+    if not ok or valid ~= true then return nil end
+    local okc, c = pcall(function() return me:get_class() end)
+    return okc and c or nil
+end
+
+--- Set Talents ticked + Mage + out of combat: one recommended talent point, at most every TALENT_SECONDS.
+--- A talent it cannot buy is set aside for TALENT_RETRY seconds and reported once.
+function M.learn_talents(me, now)
+    if not M.value("set_talents") or class_of(me) ~= 8 then return false end
+    now = tonumber(now) or 0
+    if now < talent_at then return false end
+    talent_at = now + M.TALENT_SECONDS
+    local okc, combat = pcall(function() return me:is_in_combat() end)
+    if not okc or combat ~= false then return false end
+    local okt, talents = pcall(require, "mage_talents")
+    if not okt or type(talents) ~= "table" then report("mage_talents: " .. tostring(talents)) return false end
+    if not talent_ready then
+        talent_ready = true
+        if type(talents.set_reporter) == "function" then talents.set_reporter(host.report or report) end
+    end
+    talents.set_spend(true)
+    local api = talents.native()
+    local snap = talents.refresh(api)
+    if type(snap) ~= "table" or (snap.unspent ~= nil and snap.unspent <= 0) then return false end
+    local okl, level = pcall(function() return me:get_level() end)
+    level = okl and tonumber(level) or nil
+    if not level then return false end
+    local exclude = {}
+    for key, retry_at in pairs(talent_skip) do
+        if now < retry_at then exclude[key] = true else talent_skip[key] = nil end
+    end
+    local step = talents.recommended(level, snap, exclude)
+    if not step then return false end
+    if talents.spend(api, step) then
+        if host.log then pcall(host.log, "[Auto Dungeon] Set Talents: asked for " .. tostring(step.key) .. " rank "
+            .. tostring(snap.rank(step.key) + 1)) end
+        return true
+    end
+    talent_skip[step.key] = now + M.TALENT_RETRY
+    report("Set Talents could not buy " .. tostring(step.key) .. " (not in the active talent list, "
+        .. "a prerequisite, or the client refused); trying the next talent")
+    return false
+end
+
+return M

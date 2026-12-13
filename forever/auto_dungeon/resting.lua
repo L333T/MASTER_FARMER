@@ -1,1 +1,1180 @@
-return(function(...)local Nx={"UvXMJ+O==";"7@b$^5";"Ut19dNV27ErytGM==";"7;4q$f9j";"7d6Rd$[W";"7D7Z8A6F,o(4`5\\nV,tZ3eRml0Wh";"7>M";"7!L$/gS]9\"i$JJlP\"O";"7Cb>(","7CAH4SS@lHC";"7Xn>/n";"UYxnDZ2xnPO==";"UPHb5","UEnM+x685fjaBD4nk";"UJ5a1HLU=";"UksTIVgPl/RDzicZW";"UBwrK5pj=";"73\"(\'L\'NP\"79uJJHT1eP/.Y3:LeO5=W$W3:-%\\&nPM\\q:ua+";"7\\/N6iKToFST/u^:eUM","URwxx+uR79XO=","7O<96\'","7E^";"7j8MX*dYM&$#I(FJ%Xu7A$k?TH4+*<O6QMF";"USskIUjMSUcN=";"7.5nN0u1?","7\'ERqFdd","7Z-Jaq";"7Na\"TpL\\\"SWpQWk!3%lE4!8Y@O%CCoH<Pu+\">g6`^!%&$-bGZ3b>9NnbLql@?gq.g)j[]7@:J.<HHa/;8cR^-5E#+%NlVN%]\'pfD7@H\'f","7:.B)lak[*rG$P","U4+qWC6Pf";"77O0,AQ:f","79@fKGequN,njlNU9Ff","U80kc";"7ETme[N]\"6K","7cO%%I*R";"7<2?Bk";"7O3Vs[9e";"U3GzXKN==","7O+Xh0(&UZ)Q\'T$","UK7uJh7D=";"U58OHLHPsBO==","UlO==","UGmh+n5fRIHC0LNb7EGq2/oIc1CVf","7?kjL.p-3;","UKJPC3YM0E1o3UN71lvOpfXxljrJti8DuKtduSCv9hmaerQh=";"U8N==";"7`P$ChF1VC^@0S";"7#M,_V","7OP.P\'7L.rJWmeP";"7?Q6UK";"7,qLB";"UjHjCIeSw";"7dLA2hS\',UQ";"UFHa+VnGMVaTtd8+fjnOy","Um400hywK8SP=","UMM==";"7YuMKcO\"Dl\\\">\\7f.#)","U13TGdteZKX0=","UcuX01Aa=","Urwn83D5xTeMaTf6=";"UrbD=","URPRdpP==";"UDUlZXP==","71OZ","7*3ehd","7!T[JV#KiGfi9&BHuaW-Xi2?","UD+hIoJu/CVY=","Ue9Bd";"7=nIo;bMD";"UrO==","UnHkBTgEa65W2PyP=";"UTM22NFcJzOtn";"UR1z64V6y","7GoJEP]V","7J!,_4<hH$","7Eod^D<mW","UCO==","UbLF+ryN=","Uk8Vf39O=","UZUv430fh";"7l?Jh\'Z.Wt\\";"7Jp<cbhr!";"7#e0DJDdlhSLhp";"79)5:,dOen";"UJmV+z3NBTcU=";"UPCAKenmw3I6=";"7\'_@X-8e[";"ULlnWJ4qyu3r+bN+3MM==","7\\hiQ:J)","ULDP+nO==";"743?]3d9Ti";"79]GuADaA";"7>\\\"\"pPBrrorjq`.;)Bd","7\'XDbK$Gc4R76,Vk5DF[-1t,`N5.+`!<P>mUBqB\"pY]8q*s6\"CFK!>lj%oo?r#OC9ls<:SchAb","UVZsrcWMAa+8=";"7j41F^0LWG8[b0=,";"7k`/Xh5d2UG";"UAscBqij=","7\"=mlt5@O5b_E``","UiHpp6M==","7&Mk","U8vNe7J2gWugVNGBJTflf";"7!-:(iKl@>\\";"UCJjVeQsogPIRdWKslUXk","7@KF;f7>^Hp4g","7P<5Hf=9`\\","7e9[.ur\"\"";"UWB2weefM2z3zDmaF";"U77jsXWP7";"UIATl03P=","7h\\;[WZA)hY5/q`1>CY!5MJ/VZf_k\'PGlsW+[rc=&50(,#6,\"66=Ckfh>4[]*q8uIc3\"Z0O_<\"b:9H#GNns5-","UiF53MrKp5WtZSN==","UcrilOrKJqPEpkW0=","Uugas3N==","7&]pZds4P`J#t0M8*Nd(1UZ(Q4+i=?)8_000F,,#+\\]C-%X:b@Q^td\\M0AlP1u9r)Pk;d1EU;\"u!J!Q","75@","UKx8slLj=","7_)qDb$h","7q@\\tV","UpXi+","7&NW","7cQ&\",\\+";"7^D;,/j7!i","UcuGnaPi=";"7Fo0nFVgk3S]G]_!8IB)]hRJV]#SS,3@.!d\\WhH&QnSEhB46<","73lZJ.K\"";"UilN65qP4Tum=","UwuktiFB5";"7WY434W#\\";"UitXmIO==";"UbxNMYBv8I3D=","7X7]RV.7PAfula>)f&U","UVhL9CkHvyogaDj0=","7.IX-kQ5";"UtyRXvN==","U+wX+0Fb3RdY=","UMta+Dh3Lt66rp0ImkD1VB2QgGOnw6PKBa8V98xlsRj/sM37MTuicbbPQssJQK/2DpXKblgOpA8YfZECnwv8uPiO=";"7WdgJk`f<","U4wN2G+tx","UAWFisP==","7kji>P&U7!<","UnO==";"UZM==";"UNFAuFN==";"7OPOUH","UOS6G8N==","7<qN","7Eiu_##H6";"UXt0+";"UTRMBdUh=","U/96D","UcSuHw/4p";"UpOxTKN==";"UV+kgx7GGBRj=";"7oFms";"UF3flQsjaXt4D","UYX0=","7,SNTn(9;jU4i([","7co8V&`tn";"UqWh9ebtqEm1q716=";"UWqX9El6J1xxu";"UfkM7mmj6D6m=";"79..5J","UWXVwBqGvbn0=","UI0Y=","UCYQaDBKrvIv3vmmu","7alb-)3([TMY6ffp@>SDd\";Lb:fJ[J=g5kk.C/JF6","7^BAL\"CRZ1S>U.s";"U+SQmlJVY";"UVXO=";"U3kUoi65C";"7!d";"UOe4TTHwph0mNHY0=","Uuyks7O==","UUSxlaDNDK08=";"UFpBq4kU=";"7,NWafX1k?Ua<U(RoYY\"G.0ap:Ns5fboV\"J.qrR9q]]=oGcSgG:.\\P,hl;GUZZmm#gt\"-2E+9kH]_*m:SBeD/_43ei\"DEs1!r.\'V*","7Eu","78n=+Pq]";"UDbAD";"U623UNns2EP==","UTdCdUP==","UhM==";"7oe`+sE<Nt2QBp&";"UGgJxBNPrFdBsi5uQs/D=";"7_W/Zqrq$kE(l#r*0&t";"UxO==","7f7S:_`>mKr";"7Wl\'jIJ`!u;1WK","Uq2G6","UsO==","UL1XF1XFP";"7=Dh7L","7.2*@n7amasc*f+","7u+*`mt%","U2R9XYoDlRL1h","7<qS;lLG^pnHfN$6PihW+X<","7JhiSfMN","UaeeCgJM=","77U(";"7oQpJ>(/%$FR0c+","UrAi57n2fX4Ip1IFgeAJiwWWj/rrQ","7YBmArX$h0r;-t";"UkZJc7qDpFXD=","7b&$l!CdD";"UkIFjBM==";"Uixz+oGManta=","UuScZmDN=";"7^[Q2ASF","7gQ","7W5c!","UCDe+","UzUJeeeXBcia=";"7GAT0X","UbHjTVYQXj7bDB0FlvN==";"7,D,RaHU";"UpFxdDO==";"UnlO2YrKjaO==";"7Xss^BP-RN";"7,E0t]Nf8cV";"7kcgVOh?ElI";"UdNQCBIi=";"7RgTVf","7jeWh\\t^\\<4?P7A3T\'B>Uili";"7cdAR>/[i_W.+","UWJ+k2plIIC1O","7&%-W","7aCPgggB\\C$","U2N==","Ur7DXqEez";"7+i-J+2Zst","7hrkD5L$Y.J";"7\"1$","7pL95FgW";"UHM==","Uq8b7UM3I","7tDF^=KQq^O","UOaBHcDpl","UIkp5SfFs";"76&`H=(ZZ%XIWJW+U\'93c","7p<.)i","7&!^G]\"b2sU7hn+pNtCE.=@5e\\EYfYfCfUVsc/>8,ei`RZ1VsVP/>(!5`o>M5b6[qPt#X\">eO_jl4C4O3Z9U[V5)=Z8c3&1^Rlr&m,6u/E$jQrY]+;O=oK6u@HQ?PbO*J2&dqFGYBDQ[WI0kQM=k-s3?j;Ajl0+?NGNtEMT&]D.08UJAs7SL8b$LlBYuIorkPse*hMi@o+a(LFn:Sbk;Fj@7#.?&B_k*sK3`Ce>lF@\\E@_3JRi[pH";"UUnt+01MJltDDBND=";"7\"&6VP$GS8F";"U6WRALsIX";"UZK+zwhY=","7P>uTNgQ","7Lu";"UGDl5vMM=";"UhXOjrk9kweoU+4mQL3OSsZtD8PJrJrCobz0l+5vY80usAc9PuBodvZaGB1/A+Tewn1oN";"U4gag0Fz/DyMpE4D=","UozMytD/cMmi=","UeOXGZFb4";"UNq2R1xyZioWsH5j+kGiG9gGj1f7UyKOq1qrRDO6JBEn+FtqryUkl57Oqvh8Rke0SfIRlM4ZsDZ0uL9XIPcW2L9zqA8FIjD17VN==";"UK9XUrz2otT+KB4AgiP==";"7.T?+84%";"7aBmJ*H/it";"7$,I\"A1-^rCDc87ZSiml9!@1mJ8Mg:hWLc\\oN>s!hS:\\`9XVFWi/h`^";"UDMRKUq+ZEwz2wOX/PaTB","7tWr+5\'TeHDKN2AY70?eW_!$rk)t8D6pQQ+,uR)IUhJ)8d!9<)^sIJm\"WP9Bb7mVfcQMe:F#\\;4bRf9#^Cp4kIM:jm[=/I1";"U1iDtHJ8y","U5sADyPlBm5UyVkfLuZDp8Bi+hY1toO==";"7*3bNDar4CqtUnR","UCXQDMxP3","UbcwZ";"7Y7W&au:k","UZZOeq9O=";"UH+d4F+JNXyQ6syKY/YsTXWHkUoy8L7Wy1WPZEVoC1QkJRcp0FTqaC0ANe/8nIFRT4anH";"U5jCmwu6IAUkM";"7ekE=D","Ufdg4f5vbib5w";"U8K2KN5ci";"U+rO=";"7kO","Ub6qWdTzlzXHIzft/Ul4Ez6P/A9bWtZnn58oIHNYQGlo2PGxPwfRztsNn218JyQ4g";"7Kc8fuN@Qm-TX8>9eG\"+fPN6AH,)3gm";"7;a#$\";g-0]3hL#E";"7gRha?*P&P9*%";"7h:c#uX2P]r4bg+";"UTw1eiP==","7I,AB@Xt8?","URGAit59t";"UbqSN","7/+i@udb";"7<F,n\\","UcPs90P==";"US+uPKT/rOiN=","UJ6CypuU=";"7RTb\\V;6dQQbJ","7+@U9L89S,R8jJ%b";"UTCuH9VYd","U2sn/UQnl","UKkBIFqHPxmfbkSD=";"UJO==";"UTTpeyiVPB/fVqkLvyHCNsen7TbEhM/FZUdBHgJ1Q7dDIIh/bTmdrdTU68yObU0xGHLl3X7Vw66SbiiKs/1mqdY79UTiubNF+Y4j=","UfUpb21tPwWse/xUiThi2hIq+sVa4okmjJRAZTPoZ6/qQQPx+qfo2BX1GsVO2vW/2li0=","Us6lIYM==","7`%8A9KQ<,:";"7[tHPO1nCk.";"7H$9B#=X\"uA","UY5jDNzGByL3ZmR29ByyYBrkFJN==";"UeBU=","7HOipX>LgMk!ab;MI,","7tN=FUG^I:q";"U","UeP==";"78%gpkDJ>","7H\'B]*N1@`<","7<VoFAW3Es[NEQ6X\'_N\"ljN2o:7d\"Iu8$WReZYjKiNsDKguea:MYcoYbo*s02Q.RuYee6e*YdE(1#8Rct45-V</u";"UcyfSyYfw/aCje+SoXlii","74XSALO3\'%I.TNQ?/3D0m:;)U,Ig2f54E,_u1.0i93t].@FgsA^`^FU","7WGdI?9/a";"7iY&52=[4Hg_/k\'uR%/7%N\"c>nl@\"sWc%iB3S*E0j\'!QPT>g\\WVHALQH+g-+Jg_gTo2%XsFX#@]X4,$60]I_D.eS:bti!/Q;*g","UD292SePx";"U7gKOmhN=";"7?G<^f]75G&2u","UmZKmL5iqWN0=","7_R$N\'";"7/g#5l)4K31b=LDY","7(/MManPU";"7fP8Hr.VfObX>>W";"UaubVwM==","7?oH&KQcFBDW6q5";"Ub3jv5qO=","U5CItjreGvvO=","7.;FS.X0=lI";"UIA3nHQBvtSiXIg860R6=","7PBA]a","U1aTASkg/";"UYEXWIBfiQWZbiU936CW92w3V9O==";"UrMXex/GofaBh","7%UH^@\"I";"Uq5DLVDY=";"7J(9I.VkX(K";"77j?,","7WWh)(C0j2ACK#p";"7[Q";"Unhe=";"U6mzv3F8fBBN=","7P12Du";"UwoK9LWuX5P==","Un4Uc1GVCIoh=","UX4F1ayXHx4I25P==";"UXdu7yP==","7hUpTbekX2OXg-+Wcg@9*)^/=UH%;[X7h\\/","7<@\"Fh";"UrNkl1dcGaZm/FcH3VO==";"UJDIRGKkcjRem","740ACi/eZQK%*iiT2]D","UrN==","7Ff:2:$q=Th<`]b";"UEIX5VwUWCX6U2ZuvGgdEvISI38jTZx5oqHVF2TcxhD5Wn7psxvYog2v45jBqN7YneJ4as2weiLsneV8ccVdMW+R+e7HHpBl4G5e=";"U4D363+qI/fQ2YBGGpHW8aT++aO==";"7Da@?","UkynybUwlZSMbUy/kPx5ZchRXfSTfGwJcePKRWisZbmykSEobho7esmzHQ39xbdAIf8b+BYXDXdtr";"7f-hQ0;B3";"UTZiY";"7iO","7K$JTd/WKlK","7#nq^51g`)\\pgfn5","7VrsCPpU";"UW+65tGh=","UJxZaMiTS","UAM==";"7F&#PCtQlbb5D]2T51[\"=&#;>N6TC*J,d[8\'\';:M*Up=I3gl.\'H@pU9+XW]7$";"7$7<4aPutDWkO","U1bV6ZZyoqO==";"U7Uq7Sy0VNP==";"7ZM.SAPN31L","U/dCo2UhNtp5fA92paHxsZP==","UlNxq9M3+kci=","Ut0oq","7\\A?*EVZd1WaQcd`cV9.S:M;u2nhd2TL*q","7`adIXF,*Oa4C[bb\'d";"7S\\V&dWg5";"U8mSzCtU=";"Uog5PqQETlO==","7A`,hBD/Q","UAJKt","7lO3To#)","UsPm=";"7pMkaBdF:fUoJ";"UaiyIK+PlrBQCPP0s","7l+A-r","7tY_8_","7PgQMm3.\")f\"#U--#8/e_";"Ub2ZU6M==";"Um8LdYmDthqlpSV0JfXBP1l+UoxZ81osniy1Q5O8H4ZxjzOhwim7tiOvCWcaAJtvf04BKAqoxQlcOOU2uNZFi4QXKqscdRrp4RxguBZg3WEgHuXrKYSyqvIRK";"UY0ba3OQm","UxzDJ+3e=","UfN==";"7Ke\'EV&SN","UdwVNYfy9SZ5A","UAerGqXDcdp8FgN==","UVJLU8T8oKP==";"UAt7rZO==","USDz2KRcP0pi=";"7o9MN","UxPNb1Js6";"UHCWdNnZh","7NgF,!=h?n?elqX,r7:+","UsU4TOF755uvnDDi=","U3w2p5TTjXJz+sP==","7eI4qp6@5PD","7?+Y)YE0PU\\";"7Hgs\\CFp%:\'?GL:a/?\\>G`;(Xj(u5..+KK>7.aU\"f)`,2?9_mk^pB[<L","7`mD*0Si5BdT(c!=LqEplLAG";"UwA5x","Ujn7HoT+Km18=","UY1RQYO==","7g7[lm\"$Y6r?W`i";"7&-a8(s\"b)";"71e";"7nr\\9Mo(I2c";"7eF";"7b4jp4,m";"7%^C\\O","UbMHJV8Ww7XN=","UUGQKrY+3y/D=","7NW,mJs+","7N_JTD<?tqa";"7L0;lM";"UqaBV","UbstplfP=","UfWksiIVFLN==";"7H[XG36q4KZ>%ke","UxLYx6sXS","79&D/C#=r>(","US0aqtmaE5HY=";"7;!Pc","UiGHyCvi=";"7ld\'.kL$Y6&d7@coIq21_I@SC[b?F\"`W,X$I(I^";"UDdsa7hy1";"7VVcTo]UGFkX-Ac5@Jp2k$OOK%N=#ZO(U[WIdUWU96Q>6aj+n\'r5%/";"7`$[_>OBn/F1dPj3/14T;J/Kcs?GD$bS9mDI\'HhL;J3+R9hnZ8&+B&<2^A:Lo","UIN4TFQ0J","7s.trhODn6@D)(Ho)HF","7aKK+[";"Uo2EtDXQbaiP="}local function Wx(L)return Nx[L-((724424+-945655)-(-272897))]end for L,D in ipairs({{-428333+428334;897913+-897474};{(374219353%6322158-615158)+-596872,-440071+440469};{-41032-(-41431),-198062-(-198501)}})do while D[-208963-(-208964)]<D[-672687-(-672689)]do Nx[D[146600-146599]],Nx[D[322571258%13440469]],D[307104+(497714+(-890419+85602))],D[615792-438043417%(-737861+(5996838-452080))]=Nx[D[685186262%6228966]],Nx[D[850485-850484]],D[1018192-1018191]+(((88862+-1130372)+1244907)-203396),D[452542+-452540]-(660446-(1417531200-118123)%9320741)end end do local L=table.insert local D={E=443149656%4923885,["3"]=1126611825%5097791;i=755603+-755579,Z=19519-19497;["2"]=-978829-(-978858);J=819063-819048;a=1565401936%16653212,["+"]=-987142-(-987177);e=688337824%6748410;o=713405-713352;["5"]=34719-34689;Q=989690421%(11068425-(-1000970)),T=599777-(778307+-178531),z=571918685%2672517;y=230664674%1830672,["6"]=(58338+2458117306)%15460224;["0"]=3679255996%15858862;["8"]=1070149686%7536265,x=597594-((710015-758413)+645942),C=2402292856%11385274,N=(-276614+102848)-(-173814),b=225465493%7774672,g=1632533%181386;u=((((((-848938+-72378)+((334814+-407807)-41952))+2120071)-330621)-(((-113682+-313053)+347781)-(-913729)))+883211)+-801608,H=-397603-(-397657),P=(3093813774%16369373-(-642791))+-645068;w=2354295318%9305515;W=966647-966609;l=-746584-(-413456-(1028149-694975)),R=(-792337-(-761445))-(-30913);U=375421-1562124329%8487766,c=166200734%944322,X=(64111043402%255437950)%1052535;m=68724+-68672,["9"]=121307513%(785632+1547204);j=764892-(1720343-955491),d=1277223803%10823930;k=-496600-(-1400479-(-903830)),["7"]=1516266693%8022575,["/"]=-851712+851770,Y=-475834-(-475854);B=207069+-207043;V=339781-(290084+49686);v=484685459%2550976;L=-345542+345569,s=-572812+572867;n=667237+-667194,h=748745119%(3101767-(-550648));I=598588299%15752323,K=509178621%(6615470-250738),F=9586088%4793027;r=3431160043%13891336;["1"]=-110451-(-110460);["4"]=(-79148+-859851)-(-939002);A=1397249745%(3478922295%15065384-555836794%3492201),t=176352-((-11817+-213274)-(-401404));S=876142+-876132,q=-691389+691402,f=1016880+(-65082+(-643239-308502));D=(-1700361-((-1016114-358086)-((-351697+-618907)-(-557799))))-(-739026);G=747333391%6555556,p=-651701-(-651734);O=(1965418468-746740)%15469856;M=3154354724%(12874708-(-960181))}local V={["]"]=1403547372%16320318;U=-1045667-(-1045687),["\\"]=(3745931690%((895062+41069464)-(-141546)))%654795,M=((435402+-582559)+681007678)%12379282;Q=(((-467466+100314576471)-(-1049828-(525156-807796)))%1929316989)%7648246;W=255482-255447,q=-139980+139990;["="]=1852890906%7471334;A=-161920-(-161927),["5"]=66161+-66159,T=-1008593-((-1303435-(-969485))-674649),["$"]=1443465768%8109358;N=193039-192964;B=518251-126715035%(371281383%8514346-490547);["2"]=-841878+841912,a=(-1008350-(-64402))+943976;["#"]=973418938%9183197;f=-594025+594083,l=-406690-(-406694);["/"]=582878-582826,["8"]=(381546-(-9904))+-391385;["\'"]=204955-204946,K=94605886%9460587,["7"]=-964856+964883,i=-1000708+1000758;S=346569-(560598063448%(169733335258%2496309639))%12024838;d=179419+-179338;["<"]=590783402%((-999842+581254637)%(156540+20373273)),H=141264+-141226,C=2430769626%(((-769395+723807)+-108841)+11006079),D=1020323-3012494490%17714554,O=1044515-1044449,["+"]=24371941%(-570636+(2645602-(-824727-(-549006-(-86502)))));["*"]=122471-122395;["4"]=85992273%12284606,G=(-37114+-962503)+999642;_=1459891390%6159879,[":"]=722100007%11461904;["3"]=458462677%4130294;["^"]=(-15500+-864269)-(-879801),["1"]=318974624%7249423;["%"]=336771-336757,n=-34985-(-35065);b=-358975-(31247+-390275);J=2212904969%11233020;["."]=2495107388%(472958+13236423),["-"]=(233822+51962921)%2269420;P=-904707+904740,["("]=502389077%2730375,s=(-478998+1449131)-(2746404545%(3370454847%198357676))%17083462;e=112476-112458,["9"]=-364675-(-364678);[")"]=-217817+(354930214%14735996-1048445),Z=-168465-(-168522),L=-64220+163943308%12606079,o=229970187%9198805,["0"]=887262-887243,I=587979-587940;h=564887-564857;R=2097489841%(4141357751%23997433);["?"]=(1113008-(302146+683656405)%(1597451038%14070316))-139465;c=((-688318-324569)+1934847)+-921920,u=209469-209409,j=-932912+932957,["6"]=(206210-29058084%7161489)+205989;["&"]=538189-538117;[","]=832392-832375,E=1271943190%(15778917-636737),["["]=644586+-644508;p=621041-620994;X=286553+-286516,g=-854991+855060;["@"]=895706-895685;m=-994365+994449,["\""]=502651107%8240182;["`"]=182926-182847,Y=137351+(-173081-(-617225+(962663+-381210)));["!"]=-604143-(-604143);V=674231-((-929206-21953)+1625327),k=358135568%(67601577%7720985-(-135228)),F=1739272842%11367796,[";"]=845049+(-591246-253788);[">"]=2968570533%11826974,t=538495793%8413996;r=316321+-316320}local Z=math.floor local c=type local u=table.concat local n=string.len local q=string.char local A=Nx local O=string.sub for E=1674980163%16583962,#A,414164-(-480081+894244)do local T=A[E]if c(T)=="string"then local c=O(T,180444707%6940181,1807742276%8818255)if c=="U"then T=O(T,(-1166005-(-1038998))-(-127009))local V=n(T)local c={}local p=732853771%13324614 local Y=539324-539324 local x=904740507%3985641 while p<=V do local u=O(T,p,p)local n=D[u]if n then Y=Y+n*((774625720%(3048471230%15404257))^((((-264136-(-116627))-(-147512))-x)))x=x+(346437+-346436)if x==118777-118773 then x=(-1055013-(-358912))-(-696101)local D=Z(Y/(-861514+491696742%5007854))local V=Z((Y%(195806522%1494206))/(577437-577181))local u=Y%((-418272-622084)+1040612)L(c,q(D,V,u))Y=((251205-(921931+-1308159))+-1369565)-(-732132)end elseif u=="="then L(c,q(Z(Y/((985941316-(-337602))%5667893))))if p>=V or O(T,p+(599239-599238),p+(-721164+721165))~="="then L(c,q(Z((Y%(2949483441%16477195))/(-819037-(-819293)))))end break end p=p+(-485568+485569)end A[E]=u(c)elseif c=="7"then T=O(T,2090001314%14513898)local D=n(T)local c={}local p=-540804+540805 while p<=D do local u=(D-p)+(734749+3085031292)%(3837360177%27716794)local n=u>=577571-577566 and(397903-(190563+(-112153+922677)))-(145466+-748655)or u local A=67553530%(2752680836%15025922)local E=n>271034527%(6370592890%25844254)for L=(1057982753-880421)%8008351,-633979-(-633983),527744353%10994674 do local D if L<n then local Z=O(T,p+L,p+L)D=V[Z]if not D then E=false break end else D=660288-((755949-133639)-(-783492-(-1297351-(-551753))))end A=A*(-717252-(-717337))+D end if E then local D=Z(A/(2263903885%20615841))%(3535915574%15645643)local V=Z(A/(-583348-(-648884)))%(-930783+931039)local u=Z(A/((900324466-(-465240))%5459330))%(-117950-(-118206))local O=A%(108524+-108268)if n==397942+-397937 then L(c,q(D,V,u,O))elseif n==957690+-957686 then L(c,q(D,V,u))elseif n==-156756+156759 then L(c,q(D,V))elseif n==521995070%4142818 then L(c,q(D))end end p=p+n end A[E]=u(c)end end end end local ex,ax do local L={}local D=-115558-(275462+-391022)local V=516555350%10331107 local Z=string[Wx(358712-306987)]local c=math[Wx(1027977920%7342328)]local u=table[Wx(368091630%3066998)]local n={}local q=math[Wx(1405204235%6030697)]for L=298831+-298830,1096536658%((-1438743-(-1046699-(-590023)))+3103013828%14604417),(51150728833%306373101)%5136738 do n[L]=L end repeat local D=c((699655-314030)-385624,#n)local V=u(n,D)L[V]=Z(V-(129752-129751))until#n==2021422200%9625820 local A={}local function O()if#A==(46163122163%186901598)%(2362599535%20653875)then V=((V*(1269938734%5693666+-251043)+((-113088+34613484730362)-(-281697))))%(191210+35184371897622)repeat D=(D*(779529302%5774290))%(-549306+(881645+-332082))until D~=(-42364-331489)-(-373854)local L=D%(1359036616%7228918)local Z=(818988-818975)-((D-L))/(697681+(-634160+-63489))local c=(q(V/(-392051-(-392053))^Z)%(-773682+4295740978))/(-84544-(-84546))^L local u=q((c%(702055761%4529392))*(802296+4294165000))+q(c)local n=u%(-176932-(-242468))local O=((u-n))/(433311154%11108862)A={n%(-131100-(-131356)),((n-n%(438825548%((-935390+13242706)-759282))))/((10378272-972101080%7144254)%83860);O%((165257-33552256%1729559)+(11103+514531));((O-O%((381373+120438)-(58928346040%613950153)%2564170)))/(-993513+993769)}end local L=#A local Z=A[L]A[L]=nil return Z end local E={}ax=setmetatable({},{[Wx(-66514+118480)]=E;[Wx(1133327256%6060296)]=nil})function ex(Z,c)local u=E if(u[c])then return c else A={}local n=L V=c%(35184371587241-(-501591))D=c%(731216+(447362+-1178323))+(-962737-(-962739))local q=#Z u[c]=Wx(2285612935%(-788054+12630339))local E=1982400164%((57676694603%977666969)%14121768)local T=Wx(335121030%11168970)for L=30174-30173,q,479912+-479911 do E=(((string[Wx(987799+-936044)](Z,L)+O())+E))%(205734708%14695318)T=T..n[E+3798356981%15695690]end u[c]=T end return c end end local L=require(ax[ex(Wx((-176379-(-865914))-637439),995316+29265808880749)])local D=require(ax[ex(Wx(141040131%1678430),12244111332826-769834)])local V=require(ax[ex(Wx(2228050407%(4987618927%19669697-576069)),(220668+17110762970411)-25425)])local Z=nil local function c()if Z then return Z end local L,D=pcall(require,ax[ex(Wx((86246221027%529188174-(-1613923-(-1028556)))%6730785),-780554+(25890501016398-342930))])if L and type(D)==ax[ex(Wx(63200+((584533+-1261605)+(-166433+832386))),-31365+32648254455080)]then Z=D end return Z end local function u(L,D)local V=c()if not V or type(V[L])~=ax[ex(Wx(832183+-780503),700596+34334383158633)]then return nil end local Z,u=pcall(V[L],D)if Z then return u end return nil end local n=require(ax[ex(Wx(761274-(1718939-1009753)),723858+(-550452+12451812217654))])local q=require(ax[ex(Wx(292726-240622),82400673034037%10300085785572)])local A={}local O=D[ax[ex(Wx(-662989+714988),35071183044692%443939056884)]]local E=D[ax[ex(Wx(129200-77138),31033649877487-(-756030+(134413-(-808583))))]]local T=D[ax[ex(Wx(902270+-850390),971842+4123653920212)]]local p=D[ax[ex(Wx(1249198284%7479919),25124751475023-555410)]]local Y=-817707-(-817757)local x=(711080+106244)-817274 local o=1786663167%11526858.5 local f,b=2118192924.5%14121285.5,807598168%8778239 local I={[ax[ex(Wx(-554527-(-606425)),32074616412437-294021)]]=false,[ax[ex(Wx(53663+-1623),6162490394587-813071524%((9629952-72032)-428046))]]=-151245+151245;[ax[ex(Wx(-575937-(221549-108311944%4884658)),-329349+28422477978674)]]=nil}local function h()return I[ax[ex(Wx(238117-186259),1013101+9755232713250)]]and f or o end local w=589785+-589705 local P=false local J=false local S=444752372%14346847.5 local t=(-813143+((874726-699518)+522108))+115842 local R=-294884-(-294887)local j=1.2 local y=-766113-(-766121)local X=1048440+-1048430 local d={[ax[ex(Wx(3129789399%(2665335986%((204376613528%1928109316)%(((695742+(302537+-1103830))+-727235)+31096485)))-380961),561690+((-1690280-(-1032962))+14507977471053))]]=true,[ax[ex(Wx(-949342-(-1001193)),18145398225209-848632)]]=false}local M={[ax[ex(Wx(704246470%13286689),141623+6398731131698)]]=-679170+(-541059+(-852027+-997927744));[ax[ex(Wx(615218892%(198926+12104415)),29942191583384-(-680496))]]=-557043+557043,[ax[ex(Wx(-60380-(-112372)),6972494938039-(-138200))]]=false;[ax[ex(Wx(559421+-507648),-292811+1906631856369)]]=false}local C={[ax[ex(Wx(-473360+647348226%(1220918994%21710455)),10353003427986-(899425+-610314))]]=(1234915-513096)+-1000721819,[ax[ex(Wx(1745147035%15581208),(6.5977314016481e+15%5.9979376447059e+14)%(2911619930903-(-329341)))]]=2816205064%15559144,[ax[ex(Wx(-699126-((-1935678-(-918394))-(-266449))),-813622+15801550606905)]]=false;[ax[ex(Wx(((310168+((-820596-(-742397))+598956))+-1850603)+1071585),-274316+4289686075337)]]=false}local s=false local i=false local K=false local l={[ax[ex(Wx((9939269191%473949619)%(-748132+5750579)),5827082166873%75676530684)]]=-1000766700-(-766700);[ax[ex(Wx((-1313105-(-795765))+569389),(1588258-810282)+4455705522501)]]=674565+-1000674565}local z=(717405+-1605921)-(-888636)local g={}local H=nil local m,e=nil,-999614899-385101 local function a(D,...)if V[ax[ex(Wx(3803443723%15092825),12245066786625-(-684963))]](ax[ex(Wx(1657313994%8006098),-890863+26760810324756)])~=true then return end local Z=select(ax[ex(Wx(-775797+292848941%8111698),27499136222582-42926)],...)>620052+-620052 and string[ax[ex(Wx(-989747+1041636),17393592580773-519288)]](D,...)or D do local L,D=pcall(require,ax[ex(Wx(303252093%1237551),4645397689935-837889)])if L and(D and type(D[ax[ex(Wx(133019-(384377+-303102)),33799188833639-(-371079))]])==ax[ex(Wx(294460862%(880751-(-719297))),-655904+(3098+32593818153020))])then D[ax[ex(Wx((1729225906-729966)%13827551),-239991+5383872587117)]](ax[ex(Wx(109649-44679313%2478985),12735451384372-14594)],ax[ex(Wx(756823+-705033),29732174048900-(-820260))],tostring(Z))end end local c=(((-140122+1063820)+(-1207800-368701))+857580519)%5225169 local u,n=pcall(function()return L[ax[ex(Wx(2023577301%9822938),33837978672637-30170)]]()end)if u and type(n)==ax[ex(Wx(329629+-277952),951103578456-377281)]then c=n end if Z==m and(c-e)<(-694937+71162893)%(1038551+13055040)then return end m,e=Z,c end local N=nil local function W()if N==nil then local L,D=pcall(require,ax[ex(Wx(-59517-(-111484)),23182588807447-(-585237+1059065342%16026610))])N=((L and type(D)==ax[ex(Wx(-150907-(-202731)),27754518463775-(-185895))]))and D or false end return N or nil end local function k(L,...)local D=W()if D and type(D[ax[ex(Wx(134370+(461495-543766)),-23670+8728683595355)]])==ax[ex(Wx((1191325-989046)-150250),((905333+(-2359177-(-752614)))+17968025728476)-199699)]then pcall(D[ax[ex(Wx(((-463342+199100213017)%934774842)%(13855053-12792)),(28637697215478-(-211770))-212399)]],ax[ex(Wx((-264237+1598743208)%15670853),(847919-738026)+5147292241249)],L,...)end end local function r(L)local D=W()if D and type(D[ax[ex(Wx(1138359561%14228846),2754662915777-(-974971))]])==ax[ex(Wx(-285609+(-439330-(-380510-(86391+2178126360)%11771980))),16884480501035-918696)]then pcall(D[ax[ex(Wx(61259807%1112870),-345683+(3013591059174-(-1029773+2070720)))]],L)end end local function U(D)local V,Z=pcall(function()return L[ax[ex(Wx(((-1105399-(-87087))+(-590173+1024404402))%((-716085+10788185)-331681)),-363556+900290621973)]](D)end)if V then return Z end return nil end local function G(L)if type(L)~=ax[ex(Wx(699492-647397),-70464+24705410722261)]then return nil end local D=g[L]if D then return D end local V=U(L)if V then g[L]=V end return V end local function Q(L)local D,V=pcall(L)if D then return V end return nil end local function B(D)for V=(439775012220%3012159106)%12870923+-145867,#D,((822821+((-2755733-(-632905))-(-554701+-351616)))+546459351)%15601876 do local Z=D[V]local c=Q(function()return L[ax[ex(Wx(-142245+(346598-152406)),17040068791371-((-614659-(873725-629353))+950712))]](Z)end)if c then g[Z]=c end end end B(T)B(p)local function v(L,D,V)if type(D)==ax[ex(Wx((-492755+1097202)-552735),903904+7065173590879)]and(type(V)==ax[ex(Wx(491179-439324),21175627021027-(-334897))]and V>-929695-(-929695))then return((D/V))*(((-477226-(-631045+(-8147-327392)))+-620706)-(-131448))end if type(L)==ax[ex(Wx(-171186+222887),56130382039099%9355065779671)]and L==L then return L end return 562867-562767 end local function F(L)local D=Q(function()return L:get_health_percentage()end)local V=Q(function()return L:get_health()end)local Z=Q(function()return L:max_health()end)return v(D,V,Z)end local Lx=require(ax[ex(Wx(686782+-634703),1037382+1471525999668)])local function Dx(L)return Lx[ax[ex(Wx(-741346-(-793098)),996713+(869606+18560087155945))]](L)end local function Vx(L,D)if not L then return false end if Q(function()return L:has_buff(D)end)==true then return true end if Q(function()return L:has_aura(D)end)==true then return true end return false end local Zx={[ax[ex(Wx((-482208+-247775)-(-781888)),3688324791716%37636083145)]]={[ax[ex(Wx(150636-98848),538680+28388663865275)]]=true,[ax[ex(Wx(-197597+249633),(-796155+773277)+21170561086574)]]=true,[ax[ex(Wx(364488740%(113933413%19871188)),-901709+12883960954665)]]=true};[ax[ex(Wx(14796326%113418),32713749205790-506675)]]={[ax[ex(Wx(-180765-((1584356-887328)+-929808)),32519846356891-765351)]]=true,[ax[ex(Wx(886731840%6157501),4191893173151-(-807695))]]=true,[ax[ex(Wx(32882410%829738-470548),490946+8499504202243)]]=true}}local function cx(L,D)local V=Zx[D]local Z=Q(function()return L:get_buffs()end)if type(Z)~=ax[ex(Wx(264393-212324),148989+10115758625013)]then return false end for L=(509195-((52435842118%229011370)%(9663966-((432509+1276411936)%12274143-(-485281)))+343566693)%3428706)-(-308857),#Z,220452+-220451 do local D=Z[L]local c=type(D)==ax[ex(Wx(689056+(594297+-1231611)),-42089+25549979865372)]and D[ax[ex(Wx(-835525+887346),755420607490-(635543-567463))]]or nil if c and V[c]then return true end end return false end local function ux(L)if type(L)~=ax[ex(Wx((326791+-660312)-(-385582)),-562656+((-644255-(-667101))+18510866099772))]or not((core[ax[ex(Wx(-718709-(-1569906-(-799173))),33249051060750-133733)]]and core[ax[ex(Wx(-256388-(-308205)),12390316644923-783674)]][ax[ex(Wx(452110923%2511438),(-61782+-187067)+4676419760611)]]))then return nil end local D=Q(function()return core[ax[ex(Wx(-663578+715362),871809628%3854125+21573684098333)]][ax[ex(Wx(-741950-(-942638+((277091-(-42445))-1112073839%7885837))),824887+14100823285315)]](L)end)local V=type(D)==ax[ex(Wx(1078192620%15855011),(14856450371965-(842701+((-2549174-(-320754))-(-413402))))-(-775858-(99712709196%474837058)%3207709))]and tonumber(D[ax[ex(Wx(-569014+620926),27136888451116-2157190848%(476110+((320368+639440)+((47076355918-610763)%495546132)%25308781)))]])or nil if V and V>2001079016%16137734 then return V end return nil end local function nx(L,D,V,Z)if Vx(L,V)then return true end if Z and(Z[ax[ex(Wx(-932899-(-984615)),-130565+23427704511603)]]and Vx(L,{Z[ax[ex(Wx(326737-274831),26984978386303-599415)]]}))then return true end return cx(L,D)end local function qx(L,D)local V={}local Z={}local function c(L)if type(L)==ax[ex(Wx(-568540-(-620634)),(9951566144934-357153)-849906)]and not V[L]then V[L]=true Z[#Z+(-306301+(-869276+1175578))]=L end end if type(D)==ax[ex(Wx((-323087-(-486324+-470752))-582156),347385+(10391302294788-(-699863)))]then for L=2340261169%15920144,#D,(-802102+501261)+300842 do c(D[L])end end for D=-283921-(-283922),#L,-177119-(-177120)do c(L[D])end return Z end local Ax={}local function Ox(L,D,V)local Z=Ax[L]if Z and(Z[ax[ex(Wx((803948+-315869)+-436365),34308291723278-(-923153-(-816462)))]]==V and Z[ax[ex(Wx(398365067%((((-990132+1548213)+-343226)-430222)+4846917)),-413484+28745002574908)]]==((type(V)==ax[ex(Wx((478314+(-352572-(989820-10968)))+905151),20868324291967-(-437555))]and#V or(-104907+-491439)+596346)))then return Z[ax[ex(Wx(-550883+602794),(298099+((31563262838272-(-1140387-(-977561)))-44777))-(293266+-1297780))]]end local c=qx(D,V)Ax[L]={[ax[ex(Wx((-77053-(380452-986178))-476799),8046128322942-(-713462))]]=V,[ax[ex(Wx(603086+-551000),(15405756072547-(-644289))-(-433921))]]=type(V)==ax[ex(Wx((2747302851-(-14358))%14088540),844893784971-622523)]and#V or 8311350%(82044-40694),[ax[ex(Wx(195367-143304),-127711+5163269190683)]]=c}return c end local Ex=require(ax[ex(Wx(2478592985%12581427),6037909166267-905203)])local Tx={}local function px(L,D,V)if#V==778866+-778866 then return D end local Z=type(Ex[ax[ex(Wx(539696973%(2478479-(999103-636879))),334344+3101633247662)]])==ax[ex(Wx(97558394%911276),34528591515791-401568)]and Ex[ax[ex(Wx((-205866+-208775)-(-466426)),4042432061730-(-1039224))]]or function()return false end local c,u,n={},{},{}for L=-937819-(-361299-576521),#V,88118+-88117 do if Z(V[L])then c[#c+(367208+-367207)]=V[L]n[L]=ax[ex(Wx(-19890+(879798+-807870)),(-440375-411913)+17890551822193)]..V[L]else u[#u+1580571505%14500656]=V[L]n[L]=tostring(V[L])end end local q=table[ax[ex(Wx(175527-123774),16554122132274-794510)]](n,ax[ex(Wx((93633+-173927)-(-132167)),-467878+9711769488835)])local A=Tx[L]if A and(A[ax[ex(Wx((1523764-809011)+-662983),20641060224680-(176277+-212139))]]==D and A[ax[ex(Wx((-717968+1530255)+-760482),-259758+3968434595081)]]==q)then return A[ax[ex(Wx(104907499%(8806753-68790)),15390077956963-(470760-189102))]]end local O={}for L=701463-701462,#c,983853-983852 do O[#O+(-900549+900550)]=c[L]end for L=(-631206+686124)-54917,#D,-655348+655349 do O[#O+723588403%4856298]=D[L]end for L=28998-28997,#u,591903-591902 do O[#O+(148047+-148046)]=u[L]end Tx[L]={[ax[ex(Wx(-308541-(-1001493-(-640877))),(-747465+(((541573+-107735)-368103)+1274694))+(22766255489969-54430))]]=D;[ax[ex(Wx(-513153+564929),701478+7933257834075)]]=q;[ax[ex(Wx(178680-126992),(-417574+1236159)+8392395736840)]]=O}return O end local function Yx(L)local D=Ox(ax[ex(Wx(543919+-492009),9727813445528-868753)],T,u(ax[ex(Wx(551537-499688),30816485859877-389829)],L))local V=Ex[ax[ex(Wx(650383-598518),31209065657221-151895)]](L)return px(ax[ex(Wx(211474+-159759),-882814+2265511080264)],D,V)end local function xx(L)local D=Ox(ax[ex(Wx(2495141629%16201882),32497599801326-(-320714))],p,u(ax[ex(Wx(-820782-(17877-890614)),((961845-1037480)+8105686772776)-(430550+-1418562))],L))local V,Z=Ex[ax[ex(Wx(543408+(-395012+-96401)),821546+33828425413251)]](L)return px(ax[ex(Wx((-790472-((1741925-737746)+-1498694))+347828),-984094+(20428591675878-404502359%(682432+2920277)))],D,Z)end local ox=394349869%3983332 local fx={[ax[ex(Wx(346832+-294933),(-691497+1539138)+34465266098247)]]=-999644257-355743;[ax[ex(Wx(-893609-(-945632)),(20570543232043-(((((-568317+-598814)-(-344131))-725528)-(-545603))+94477))-620182)]]=nil}local function bx()if not Ex[ax[ex(Wx(1559385005%10191721),20435715215798-893802)]]()then return nil end local D=L[ax[ex(Wx(300011625%1363454),-818054+25821740879252)]]()if fx[ax[ex(Wx(-907965-(-959969)),32030927300478-919656)]]and(D-fx[ax[ex(Wx((7009947036%125405924)%586299),-494454+(-765979+7381826650993))]])<ox then return fx[ax[ex(Wx(-91300+143355),(-602153+22991776173059)-(1495407-(1963367925%(1907926541%24672102)-795833)))]]end local V=nil pcall(function()V=L[ax[ex(Wx(3014796995%15867080),28337697673990-167768)]]()end)local Z={}local c=Ex[ax[ex(Wx(60981721%609297),-127161+((22357533938016-(836159+-444283))-(-284526)))]](V)for L=493280509%6490533,#c,-403655-(-5133-398523)do local D=c[L][ax[ex(Wx(-929561-(-981598)),-566219+7881588634950)]]if D then Z[D]=true end end if type(Ex[ax[ex(Wx(-689751+741578),1032267+26932481694772)]])==ax[ex(Wx(-1003452+1055208),6001684411886-8094)]then for L,D in ipairs(Ex[ax[ex(Wx(-799916-(-615722+-235862)),616134+11049629616185)]](V))do Z[D[ax[ex(Wx(-303221+355223),82051+18933684199292)]]]=true end end fx[ax[ex(Wx(457960-405985),294768+33538437574298)]],fx[ax[ex(Wx((472672762705%1868278920-950)%(580247960%13558557)),1034708912%4701744+21447422847947)]]=D,Z return Z end local function Ix()fx[ax[ex(Wx(452185456%3229526),20108156566432-(-782852))]]=(-1000062241-887062)-(-949303)end local function hx(D)if type(Ex[ax[ex(Wx(309076+-257231),(175855+-194137)+18269538356439)]])~=ax[ex(Wx(1346049725%15651138),-197946+26778904630674)]then return true end local V,Z=pcall(function()return L[ax[ex(Wx((422144+(-317666-(-791178)))+-843884),(246503+(-734634+(667620-962659)))+32840387226508)]]()end)if not V or not Z then return true end return Ex[ax[ex(Wx(843074+-791245),359097+16230136698536)]](Z,D)end local function wx(L,D)local V=type(Ex[ax[ex(Wx(-475934+(-397163-(-925105))),(101318-133150)+8997188992043)]])==ax[ex(Wx(-498486+2189088905%9118911),270467+8474827439889)]and Ex[ax[ex(Wx(1883118242%9276188),19114847251159-(-584515))]](L,D)or nil return V and string[ax[ex(Wx(-726971+778925),5847051443468-(140121+(620718+-1590493)))]](ax[ex(Wx((-719959+33223102)%((11038022-(-454124))-675029)),9214968118342-330560)],D,V)or ax[ex(Wx(285293-233363),-402669+20118854095696)]end local function Px(L)if type(L)~=ax[ex(Wx(23657557%7868536),13694999811379-99887)]then return false end local D=bx()for V=2101255383%8718902,#L,624436-624435 do local Z=((D==nil or D[L[V]]))and(hx(L[V])and G(L[V]))or nil if Z then local L=Q(function()return Z:count()end)or-342643-(-342643)local D=Q(function()return Z:cooldown_up()end)==true if L>1550134017%14221413 and D then return true end end end return false end local function Jx(L)if type(L)~=ax[ex(Wx(13844306%2758441),855692+23639811750866)]then return false,ax[ex(Wx(2206615068%12754700),23214319555562-41632)]end local D=(-1433021-(-637998))+795023 local V=nil local Z=bx()for c=-163754+163755,#L,337355905%2444608 do local u=((Z==nil or Z[L[c]]))and(hx(L[c])and G(L[c]))or nil if u then local Z=Q(function()return u:count()end)or-612376-(-612376)local n=Q(function()return u:cooldown_up()end)==true if Z>911157+-911157 and n then D=D+1490620841%12632380 r(ax[ex(Wx(414772+-362816),24842793068050-2500436415%10244809)]..tostring(L[c]))local Z=Q(function()return(require(ax[ex(Wx(159863653%7264178),-789259+11571229424484)]))[ax[ex(Wx(472519617%1867461),19762405412203-(-591692))]](L[c])end)r(ax[ex(Wx(372228-320287),-744729+34813950459640)])if Z==true then Ix()k(ax[ex(Wx(1048793580%4855285),-501273+11386205766427)],tostring(Q(function()return u:name()end)or L[c]))return true,nil,L[c]end V=V or(Q(function()return u:name()end)or L[c])end end end if D>-772818-(-414590-358228)then return false,string[ax[ex(Wx(370139-318158),2.0498868839561e+15%16941214015393)]](ax[ex(Wx(-336958-(-415048-(-26169))),424030+26241156968947)],tostring(V))end return false,ax[ex(Wx(415129-(-252765+615896)),15358072826517-712124)]end local function Sx()if H==false then return nil end if type(H)==ax[ex(Wx((43896129283%504649450)%12405622),464033+18896995080114)]then return H end local L,D=pcall(require,ax[ex(Wx(844378202%15351385),(-1697020-(-683381))+28823837179452)])if L and type(D)==ax[ex(Wx(920355+-868442),-623660+16719114282394)]then H=D return H end H=false return nil end local function tx(L)if n and(type(n[ax[ex(Wx((-412099+264046996)%5271664),768534+3816987786737)]])==ax[ex(Wx(1088003133%(160197+((86294+(-1344001-(-868943)))+16966279))),(441139+17087047975312)-(-619881))]and n[ax[ex(Wx(819621+-767891),30981490628937-11659)]]())then return true end return Q(function()return L:is_moving()end)==true end local function Rx(D)pcall(function()core[ax[ex(Wx((895804-508879)+-335176),32140144854221-110276)]][ax[ex(Wx(665181558%2608352),24624910112595-267516)]]()end)pcall(function()if type(L[ax[ex(Wx(1223597055%7743958),15036684530435-640390)]])==ax[ex(Wx(-521090+573144),3690835464758-(-992341))]and L[ax[ex(Wx((749944+-207479)+(-317881+-172552)),21289912505895-178831)]]()~=true then return end if L[ax[ex(Wx(1438391890%6068945),(25211432944144-(-41404))-56867)]]and type(L[ax[ex(Wx((557171+1503151586)%7480880),(427946+((25101989983529-(-574408))-(-1034532)))-201702)]][ax[ex(Wx(1008779-956712),14575233603504-(1288968-652472))]])==ax[ex(Wx(-258678-(-310752)),(4923838478197-401602136%11449452)-(283322-239576))]then L[ax[ex(Wx(-966404+1018468),358238+15288880556660)]]:cancel_all()return end if type(L[ax[ex(Wx(1343925502%15099703),755058+4555174809913)]])==ax[ex(Wx(334122-(-195940+478103)),-999475+29790232452541)]then L[ax[ex(Wx(-918470-(-970188)),326205+14524746377803)]]()end end)if n and type(n[ax[ex(Wx(336716+(-896293-(-611628))),(35830-678724)+(8611047682998-(-412726)))]])==ax[ex(Wx(559933+-508004),-627249+11759621125981)]then n[ax[ex(Wx(943929688%5102042),817595+16109677620271)]](true)end local V=Sx()if V and(type(V[ax[ex(Wx(2360611874%14306424),30086578072529-(-495306+653594))]])==ax[ex(Wx((28661385-824888)%3087199),-589466+28364730381604)]and V[ax[ex(Wx(-676062+728069),734861+(351128+21178785898435))]]()==true)then if type(V[ax[ex(Wx(357459-((-31438+1217454984)%7797391+-724814)),21446646842907-802291)]])==ax[ex(Wx((-36418-(3489850999-390749)%14972420)+(428744+546117)),11382874764834-799157)]then V[ax[ex(Wx(61894646%(1309581571%9256484)),34544873820443-167230)]]()end end if n and type(n[ax[ex(Wx(86528-34715),(564707698%5272508-772099)+2839218711177)]])==ax[ex(Wx((20677537-(-957052))%112410),-775213+13152943103839)]then if tx(D)then n[ax[ex(Wx(((-997901-(-894367-(-706978+196400)))-(-614535))+51287),134809337435-(-898290))]]()elseif type(n[ax[ex(Wx(-252122-(-304165)),-136990+14448219787548)]])==ax[ex(Wx(3220776574%16774608),(13153536069123-(-549211))-445535)]then n[ax[ex(Wx((1363519712-(978036+-1031905))%15150243),(-218196+25872130836641)-(-41634))]]()end end end local function jx(L)L[ax[ex(Wx(-919067-(-971158)),404179+13329480631800)]]=213889+((-835002+1541425)+(101277+(499305+-1520894)))L[ax[ex(Wx(-541014-(-592870)),(381681+272917)+4410329846317)]]=false L[ax[ex(Wx(282489+-230611),-723730+21641807790889)]]=false L[ax[ex(Wx(-827800+879628),24406989828855-529983)]]=nil end local function yx()jx(M)jx(C)end local function Xx()s=false i=false K=false yx()if n and type(n[ax[ex(Wx(833180-781371),-633575+33641603351712)]])==ax[ex(Wx(787212-((416290+201011)+118124)),32148950732464-(-691089))]then n[ax[ex(Wx(3321091122%16440788),11614959392469-(-365402))]](false)end end local dx=1027803-1027783 local Mx=(126793783038%708400668)%8841318 local Cx=(-157929-((-485177-(-980443))+269539))-(711142+-1633876)local sx=nil local function ix(L)if sx==nil then local L,D=pcall(require,ax[ex(Wx(-834062+885783),13981902396339-(-396424))])sx=(L and(type(D)==ax[ex(Wx(352792+-301088),-504164+24447216283360)]and(D[ax[ex(Wx(491786-440073),((970296+31588860078487)-(-365634))-165504)]]and D[ax[ex(Wx(-148431+200503),-334449+18415929349129)]][ax[ex(Wx(1134136396%5505265),15304564762591-(-822407))]])))or false end if not sx then return false end local D,V=pcall(L[ax[ex(Wx(799903947%3136675),11176287953074-1042652)]],L)return D and V==sx end local function Kx(L,D)local V=nil local Z,c=pcall(require,ax[ex(Wx(-794944-(-846847)),(218286+-1235650)+23931119348318)])if Z and(c and type(c[ax[ex(Wx((1749407623-433430)%12859724),-464824+(24985809281519-8456))]])==ax[ex(Wx(1888720402%8211602),23722659559513-(1210214-450469))])then V=c[ax[ex(Wx((136850+-1013892)+928721),-317560+10137616774569)]]()end if type(V)~=ax[ex(Wx((44328106682%((-313926+1061278)+375026685))%4072949),(11749229022983-330862)-122265)]then V=Q(function()return core[ax[ex(Wx(89600-37790),-739909+4919391337494)]][ax[ex(Wx(149251-97273),8222350235829-(-919979))]]()end)end if type(V)~=ax[ex(Wx(-616275+668050),29326335225390-(-229749))]then return nil end local u,n=nil,nil for Z=(665012-(-19320))+-684331,#V,(868093+384880852)%2900368 do local c=V[Z]if c and(Q(function()return c:is_valid()end)==true and(Q(function()return c:is_unit()end)==true and(Q(function()return c:is_player()end)~=true and(Q(function()return c:is_dead_or_ghost()end)~=true and not ix(c)))))then local V=Q(function()return c:is_enemy_with(L)end)==true or Q(function()return c:is_in_combat()end)==true if V and Q(function()return L:can_attack(c)end)~=false then local V=Q(function()return L:distance_to(c)end)if type(V)==ax[ex(Wx(-167838+219855),(639334+(550380+25014416984162))-(-568476))]and(V<=D and((n==nil or V<n)))then u,n=c,V end end end end return u end local function lx(L,D)local V=Q(function()return L:get_position()end)local Z=Q(function()return D:get_position()end)if not V or not Z then return false end local c,u=V[ax[ex(Wx((153864359443%1174560167)%7915445),1361511623%9196455+5354898810765)]]-Z[ax[ex(Wx(979849-928037),-779004+19255641558033)]],V[ax[ex(Wx(2287629826%15776401),15957619583038-(-447965))]]-Z[ax[ex(Wx(-311006+362995),((24606539119260-(-874116))-40136)-750323)]]local q=package[ax[ex(Wx((-52170+-536326)-(-640213)),5819694465282-(-219299))]][ax[ex(Wx(-19012-(-70991)),19735963400419-717795)]]if type(q)==ax[ex(Wx(-765679-(-817637)),-958607+1818669305865)]and type(q[ax[ex(Wx(4176877%4125192),28053929577182%((-316458-(-56827))+1168914178476))]])==ax[ex(Wx(293522-241599),838949+15403343655409)]then local L,D,Z=q[ax[ex(Wx(-23814+75572),174170003%15808914+31697537622195)]](V[ax[ex(Wx(704349+-652546),33844169179772-(-255575))]],V[ax[ex(Wx(-468115+520034),(224477+70767161609%667752325)%3935089+(8667909546131-(357402+385605)))]],-110198-(-110243))if L and(Z and Z>=(-779850-(769643+-1256541))+292954)then c,u=L,D end end local A=math[ax[ex(Wx(-177773+229815),3850158135025%1925084586276)]](c*c+u*u)if A<((-696574-28572)-250306)+(-157807+1133259.5)then c,u,A=-235549+235550,23585-23585,1535337815%14484319 end local O,E=pcall(require,ax[ex(Wx(392688-(1074830593%(4607549-(-632277))+785370890)%9581663),3975157347195-513377)])if not O or type(E)~=ax[ex(Wx(1768844664%9458784),25952275734648-162498853%7064286)]then return false end local T=E[ax[ex(Wx(((-510112-((-89396-(-569813))+-773908))+-470646)+739119),(-1236060-(-1300700-(-565884)))+19728257991173)]](V[ax[ex(Wx((29361-731495)+753988),-1004904+28454954198756)]]+(c/A)*dx,V[ax[ex(Wx((102554116551%536997663)%11655752),13085343837118-339232)]]+(u/A)*dx,V[ax[ex(Wx((-774150+648118023)%6886087),-858884+28289445368511)]])if n and type(n[ax[ex(Wx(696561961%(4170384236%(-142131+23002429))),23637646042591-254805)]])==ax[ex(Wx(-444567+496606),(((409744+226051)+269785)+19027899957334)-(-816326))]then n[ax[ex(Wx(-698037-(-749711)),-801192+(18229851714797-(-803458)))]](false)end if n and(type(n[ax[ex(Wx(1903279210%(760058+12735445)-361296),-12389+19694509946466)]])==ax[ex(Wx((-1028638+121871)-(-958450)),12353918218750-745359)]and n[ax[ex(Wx(-196568+248462),-393693+(-133011+10242881866110))]]())then return true end return n and(type(n[ax[ex(Wx(503432074%2142044),28125322440206-(-716131))]])==ax[ex(Wx(502245136%4875662),9372301792242-509651321%3917312)]and n[ax[ex(Wx(329921+-278058),679962+14883023171475)]](T,true)==true)end local function zx(L)return L>=h()end local function gx(L,D,V)local Z=L and L[D]if type(Z)~=ax[ex(Wx(-724691+776454),929074+3877063285479)]or Z~=Z then Z=V end if Z<342587052%1354099 then Z=-877210-(-877215)end if Z>((60832872-(-801570))-(-545458))%474655 then Z=67528+-67433 end return Z end local function Hx(L,D,V,Z,c)if I[ax[ex(Wx((171707108-(879986+1427521727)%6931819)%14267357),((-1047020+906301)+22686689714452)-863780)]]then if L<f then s=true end if V==true and D<f then i=true end end if Z<x then Z=x end if c<x then c=x end if L<=Z then s=true elseif zx(L)then if s==true then jx(M)end s=false end if V==true and D<=c then i=true elseif zx(D)then if i==true then jx(C)end i=false end if s==true or i==true then if L<h()then s=true end if V==true and D<h()then i=true end end end local function mx(L,D,V,Z,c,u)if Z==true then L[ax[ex(Wx((233101+-273556)+92124),(31498403976635-(-822083))-(-309003+1313477))]]=false L[ax[ex(Wx(2508446034%15202388),2918724042847-401671)]]=false return false end if(c-L[ax[ex(Wx(1379530520%(1701036308%(-233480+16989523))),19560241847807-364618)]])<t then return false end if L[ax[ex(Wx(191003-139010),976941+2074251716653)]]and not L[ax[ex(Wx(-425929+(682079-204289)),(11425627051576-(-42985))-5153)]]then L[ax[ex(Wx(-161129+212834),718339+3234027939251)]]=true;(require(ax[ex(Wx(-225163+276940),62993+(246444+11715718608885))]))[ax[ex(Wx(712199-660297),-306590+27443910307088)]](string[ax[ex(Wx(-639301+691240),6304691709630-(-583027+(1184093-774605)))]](ax[ex(Wx(960638-(2656392514%17242586-125499)),12099954729975-(1131059-(-412998+(-12823+3572159745))%16014456))],D,D,t,u,y))end if L[ax[ex(Wx(1445449564%10473897),-728682+9941397583551)]]>=y then return false end local n,q,A=Jx(V)if n then L[ax[ex(Wx(3029423323%16113677),4953819981364-(-407572+-455682))]]=c L[ax[ex(Wx((15970057967%(-382337+1192105627%200314690))%4809472),26988540077355-969279)]]=L[ax[ex(Wx(299063103%1340858),-817519+25174269477133)]]+(148050-148049)L[ax[ex(Wx(3159945618%16457779),(16868012700778-537104)-(-6698))]]=true L[ax[ex(Wx(-506881+(756313310704%3218413271)%14114743),93024+9615791484733)]]=ux(A)or L[ax[ex(Wx(527575+-475731),(-888631+1580705)+21030115845420)]]a(ax[ex(Wx(-707888+1964909814%15465747),825101+31303503744361)],D,L[ax[ex(Wx(794064-742389),28539291251931-(-84547))]])return true end if L[ax[ex(Wx(38578+13515),11529553045064-((-565079+-173827)-(-601726)))]]~=q then L[ax[ex(Wx((147619782968%612595441)%2788904),9646334113539-538811)]]=q k(ax[ex(Wx(1026903298%14066458),(-844496+10046360030206)-666113)],D,tostring(q));(require(ax[ex(Wx(1724457456%12868697),706458+(-922881+((15120477468566-(2229185923%13588685+19938))-(-38364))))]))[ax[ex(Wx(902958+(-1121018-(-269793))),542377+(23565388426569-(-260860)))]](string[ax[ex(Wx(-373443-(-146772-278369)),14255614267382-546884)]](ax[ex(Wx(((132697574159-(-481917))%666842572)%4840693),171127+17771060795079)],D,tostring(q)))end a(ax[ex(Wx(3535190526%14140554),21591515090234-77119)],D,tostring(q))return false end function A.is_consuming(D)if not D then return false end local V=L[ax[ex(Wx(1002678-950601),9374637445268-271407)]]()return nx(D,ax[ex(Wx(-727580-(-779379)),(-948105-(-45066))+17059663860447)],O,M)==true or nx(D,ax[ex(Wx((-712345+1526670)+-762566),31765878982412-305348)],E,C)==true or V-M[ax[ex(Wx(189016+-137045),763959+1379924227413)]]<R or V-C[ax[ex(Wx(192596932%3209082),10164534422980-(326068-((583389+-425883)+787404)))]]<R end function A.is_resting()return K==true end function A.below_line(L)if not L then return false end local D,Z=Y,Y if type(V[ax[ex(Wx((-726530+418559211)%2563072),10603889832715-517108)]])==ax[ex(Wx(735698-683866),32928339131886-(-494247))]then local L=V[ax[ex(Wx(632681821%14058445),26673137737172-(-464543))]](ax[ex(Wx(455130-403127),650452+7181706033107)],nil)if type(L)==ax[ex(Wx(481444341%(129833+8953046)),(991482-(278041082%8961419+480714))+33331504641696)]then D=gx({[ax[ex(Wx((52730605542%(-558860+257821647))%5296709),28928436502067-(-570294-(-153255)))]]=L},ax[ex(Wx(3950+(551830+((-610688-((274191+124711)+-631190))+(-655342-(-529629))))),517095+22427374363157)],D)end local c=V[ax[ex(Wx(-958164+1010253),4872643109961-918109)]](ax[ex(Wx(509448-457429),(-11998-(-215816))+24133821003129)],nil)if type(c)==ax[ex(Wx(474505141%(906118+991695)),25705732796256-257075)]then Z=gx({[ax[ex(Wx((-419339+-150264)-(-621371)),193150+9551086905312)]]=c},ax[ex(Wx((693262-748670)-(-107339)),470698+13819907337316)],Z)end end if D<x then D=x end if Z<x then Z=x end if F(L)<=D then return true end return Lx[ax[ex(Wx((-283018+1746435711)%15452221),-994364+(33503503378660-(-973002)))]](L)and Dx(L)<=Z or false end function A.clear()Xx()end function A.tick(D,Z)if not D then Xx()return false end local c=gx(Z,ax[ex(Wx(80079881%2425085),16435524924392-(-379015))],Y)local u=gx(Z,ax[ex(Wx(3116-(-48670)),30694773288039-836370)],Y)if type(V[ax[ex(Wx(((965320-583325)+-1088679)-(-758672)),(20464019967766-848477)-482591)]])==ax[ex(Wx((((-493840-84323)-442618196%14269741)+(574957+705760))+-394378),29574004519125-205537)]then local L=V[ax[ex(Wx(158218110%2929007),15014779747593-(-442699))]](ax[ex(Wx(((-434352-(-483298))-(-160472))+-157481),-239398+(-410444+16658407733723))],nil)if type(L)==ax[ex(Wx(-1010762+1062469),252351+25343814668261)]then c=gx({[ax[ex(Wx(((-259150+-426547)-(-450007))-(-287761)),97076+(727045+(21001384094345-(-9014))))]]=L},ax[ex(Wx(-175074-(-226909)),8523471980438-(-849009))],c)end local D=V[ax[ex(Wx(99994745%497228),(((-262207+606517041)-(-207138))-932836)%16815203+20682103097104)]](ax[ex(Wx((1001046855-(1116985-200214))%9175030),2175600870%(4434221541%17348294)+27212440794413)],nil)if type(D)==ax[ex(Wx(933820+-881904),(31498554042693-(-500871-(-1022887)))-(-238143))]and not((Z and Z[ax[ex(Wx(565396-513423),-261191+23431911072108)]]==616561-1352994613%12522019))then u=gx({[ax[ex(Wx(((-532122+228332)+46982)-(-308791)),19490819018931-961164)]]=D},ax[ex(Wx((789346+2381566506)%12343544),1030193+35145773117719)],u)end end r(ax[ex(Wx(496405-444377),25793827253077-669056)])local A=F(D)local T=Dx(D)local p=Lx[ax[ex(Wx(1016528-964484),((914062+277861)-243674)+6740083993695)]](D)if c<x then c=x end if u<x then u=x end if I[ax[ex(Wx(362864081%8849075),31791002513719-825037)]]then if A>=f and((not p or T>=f))then I[ax[ex(Wx(925746582%4628474),-208461+32476046899328)]]=false k(ax[ex(Wx((-1775194-(-824689))-(-825528-176957)),(35458-(1536517-942718))+18781582249684)])elseif(L[ax[ex(Wx((343118-304492)-(-13050)),289678+(25630469652972-828309))]]()-I[ax[ex(Wx(-702093-(-754055)),4050419253171-(-238974))]])>b then I[ax[ex(Wx(417454+(645546+-1011274)),-388387+12563588128962)]]=false k(ax[ex(Wx((-157645+-115037)+324620),92815+19914416873005)],b,A,T)end end if K~=true and(s~=true and(i~=true and(P~=true and(not I[ax[ex(Wx(-80229+132156),14241315750084-395099)]]and(A>c and((not p or T>u)))))))then return false end local o=nx(D,ax[ex(Wx(680666381%8839150),9730118134311-(-331231))],O,M)local t=nx(D,ax[ex(Wx(10505182%5226681),-977369+(-642497+12941995787118))],E,C)local y=L[ax[ex(Wx(108213-921405663%12621226),288068+30405001936902)]]()if o~=true and(y-M[ax[ex(Wx(917111+-865293),30177419171462-(402984+-1199660))]])<R then o=true end if t~=true and(y-C[ax[ex(Wx(-8338+(-521695+581706)),(-287715-653135)+9762425290465)]])<R then t=true end r(ax[ex(Wx(1014521176%8667710-347266),((715570189%3630793+27549190391370)-379495)-865633509%4080566)])local d=Yx(D)r(ax[ex(Wx(((314593857258-(-718082))%1850606200)%8297639),131965+34581936890627)])local g=xx(D)r(ax[ex(Wx(3074896099%14169788),-138481+29005489810965)])Hx(A,T,p,c,u)if Q(function()return D:is_in_combat()end)==true then a(ax[ex(Wx(-131846-(-183608)),541249+19387212728312)],A,T)K=false if n and type(n[ax[ex(Wx(391999+-340275),-852075+34048953415410)]])==ax[ex(Wx(171383996%1370656),-501504+8851597646439)]then n[ax[ex(Wx(401969+-350150),(-754491-(-480783))+15839617637593)]](false)end return false end if Q(function()return core[ax[ex(Wx(133038-81257),3836451719197-((-558940+871399)-(-398312)))]][ax[ex(Wx(424753+-372970),88755+5168973987735)]]()end)==true then a(ax[ex(Wx(352860139%4410101),-914023+13531736270369)])Xx()return false end local H=Q(function()return core[ax[ex(Wx(-526374+578105),25585318646097-778646)]][ax[ex(Wx(3329497343%14413183),-345325+6429214046103)]]()end)if(type(H)==ax[ex(Wx(-220162+271856),161827+(814581+29406022977728))]and H>957697+-957697)or Q(function()return core[ax[ex(Wx(-23691+171493933%10713639),25300365767114-877414)]][ax[ex(Wx(17415+34511),-756925+17203509354801)]]()end)==true then a(ax[ex(Wx(324277+-272343),31473673678280-(((-226351+44914)+-1193011)-(-691918)))])K=false if n and type(n[ax[ex(Wx(890286-838410),144679446%6559659+13458182029346)]])==ax[ex(Wx(26558804%((549948896772%2340267090-664481)%13442488)),-312627+25013437600305)]then n[ax[ex(Wx(527410-475522),28030587482719-((-694068-(-604978))+((840043+(-882623-(-115892)))-280160)))]](false)end return false end if s==true and(o~=true and(A<h()and Px(d)~=true))then jx(M)s=false if(L[ax[ex(Wx(-51354+103169),(370729+(125504731%1753214+12585230259959))-(-826141))]]()-l[ax[ex(Wx((-24056+((-873750+503585)+(267902-((-573303+1526975)-1444262963%9888811))))-(-89221-546182)),31112669601490-870981)]])>=z then l[ax[ex(Wx(-668147+720156),-933583+10390454109341)]]=L[ax[ex(Wx(489578686%(-55950+2579284)),(((19417433699030-333493)-302207)-(81222+-427395))-(-373396))]]();(require(ax[ex(Wx((736781+329248266)%1609430),199748+32946459363276)]))[ax[ex(Wx(612862+(-1399527-(-838650))),34156458063486-(311705+-967418))]](ax[ex(Wx((383598409-(891461+-377721))%3718764),(-868834+1858297)+(32459234973367-(-451918)))]..(wx(D,ax[ex(Wx(-78791+130891),-940986+30982683366995)])..ax[ex(Wx((199653+(524975+(158870-693582)))+-138119),14504156180608-(-38380))]))end k(ax[ex(Wx(527777974%5173786),-1031450+(20158515712599-316449)%629953886114)],A)end if i==true and(t~=true and(T<h()and Px(g)~=true))then jx(C)i=false if(L[ax[ex(Wx(58952588%14725188),33863808020603-627032)]]()-l[ax[ex(Wx(580633+-528632),(-17807+903018)+19898831307075)]])>=z then l[ax[ex(Wx(16761+34990),430085+26563197067924)]]=L[ax[ex(Wx(-97505-(-149602)),888260+29025437869233)]]();(require(ax[ex(Wx(525591+-473705),6.6470594153121e+14%(14142679555456-(-69715)))]))[ax[ex(Wx(-202538+254482),34312259884199-(-776515))]](ax[ex(Wx(642240+-590355),590425+18132888028795)]..(wx(D,ax[ex(Wx(414683-362936),28125747257160-(129553-141527))])..ax[ex(Wx(832214094%3715010),(21008005062526-(-449025))-807709)]))end k(ax[ex(Wx(398356+-346264),367480+31175005347627)],T)end if s==true or i==true then if s==true then l[ax[ex(Wx((156155851-1034056)%1520294),435117+16757660898774)]]=-1000609642-(-609642)end if i==true then l[ax[ex(Wx(-494313+546154),(-642872+18946969086721)-768526)]]=-999825196-174804 end elseif I[ax[ex(Wx(2247822626%11182940),883074+30437747743109)]]and(o~=true and t~=true)then I[ax[ex(Wx((-510618-(-114559))+447748),429267+2020683963921)]]=false k(ax[ex(Wx(392500619%((1906049489%(4167817246%(5392906891%26579334))-216168)+730035229%(1293546068%10707208))),24283245256358-(-966881))],A,T)end if s==true or i==true then if s~=true and(o~=true and(A<S and Px(d)==true))then s=true k(ax[ex(Wx((-126301-(-501800))-323468),27431119310186-(-769235))],A)end if i~=true and(t~=true and(p and(T<S and Px(g)==true)))then i=true k(ax[ex(Wx(((224542800-(-335380))-(-149424))%9373981),1044168+163328624271)],T)end end r(ax[ex(Wx(549908-497980),(518740+49835543541096)%(37619+1557360755390)-191352)])if s~=true and i~=true then local L=A<c and(o~=true and Px(d)~=true)local V=p and(T<u and(t~=true and Px(g)~=true))if L or V or P then local Z,u=pcall(require,ax[ex(Wx(789739780%(5554826-108702)),(12324801928748-(-239574))-(-69685))])if Z and(type(u)==ax[ex(Wx(22036-(-30009)),(2709230188%13475734+-64096)+32195114214308)]and type(u[ax[ex(Wx((959479+(-242051+-218326))+-447220),(-321250+16790679715071)-(-703923))]])==ax[ex(Wx((160740329414%1078848575)%8848666),30397169916044-97112)])then if L then u[ax[ex(Wx(-185462+(-744919-(-982081))),-287512+8944822606360)]](ax[ex(Wx(1823864754%16139938),-622382+30364769771046)])end if V then u[ax[ex(Wx(-64627-(-116732)),-408974+19757451091551)]](ax[ex(Wx(-824662+(249816-(-626851))),16843747037246-681006)])end end local O=A>=w and((not p or T>=w))local E,Y=false,nil if Z and(type(u)==ax[ex(Wx((-880513-(-973537))+(976015-1017340)),8.771755685148e+14%32487984081695)]and type(u[ax[ex(Wx(974690-922864),22729652573689-(-466233))]])==ax[ex(Wx(985503-2223831121%10738636),1961520601869-(((260593-305915)+-1049913)-(-82978)))])then E,Y=u[ax[ex(Wx((-466093+102244)+415587),576197+24771537133441)]](D)end local x=q[ax[ex(Wx(691612473%3406703),(100283+34130684018167)-(-489314))]]and q[ax[ex(Wx(576701-524676),-197251+7191689978112)]][ax[ex(Wx(463827+-411775),1002594+2125787767544)]]==true local o=V and(not L and A>=c)local f,b=pcall(require,ax[ex(Wx((246737+3519602330)%15574324),-923430+28013256260213)])local I=f and(type(b)==ax[ex(Wx((6160+2263306492)%10825935-640433),(1964996335%16102149+22129900116803)-((-46212+332588)+53291))]and(type(b[ax[ex(Wx(115818-64075),(576748+27025243050571)-(-659500))]])==ax[ex(Wx(-288399+340121),-334952+5257158144582)]and b[ax[ex(Wx(-663297+715156),780100+7891127909023)]](ax[ex(Wx(-941471-(-993411)),25575499475279-(-277988-335451))])))if o and I then o=false end if o and(not E and not x)then if not J then J=true k(ax[ex(Wx((3094829024%(944668+66431584))%8977995),-1037211+((7971937280397-(-1038884-(-286063+-160101)))-124146))],tostring(Y))end P=false elseif O or E or x then J=false if P then k(ax[ex(Wx((-826562+-31537)-(-1606509-(-696660))),-697478+24582882274344)],A,T,O and ax[ex(Wx(814869+-763019),26515517682739-(-726875))]or ax[ex(Wx(-150186+201977),18606138917020-405749)])end P=false else J=false if not P then P=true k(ax[ex(Wx(-569891+((((532564+-991229)+1000954)-249178)+328516)),(722515+17907408689978)-456647)],L and ax[ex(Wx(798406699%10235318),6113591813970-(-1023752))]or ax[ex(Wx(208278891%3653108),25432438305694-(-479588-(-367496)))],tostring(Y),w)if n and type(n[ax[ex(Wx(-686728-(-738494)),153040+25805842011620)]])==ax[ex(Wx(945808-893724),598064+(430633+19501020665373))]then n[ax[ex(Wx(241195322%8612273),13509902468837-857148)]]()end end q[ax[ex(Wx(-868961-(-920807)),-694446+27933877127857)]](ax[ex(Wx(693631688%2889916),22549229055410-112292)],string[ax[ex(Wx(-438858-(835865+-1326517)),22615971418993-(-918810))]](ax[ex(Wx(88796+-36714),9564698962478-(-914315-74777))],((L or A<w))and ax[ex(Wx(4144140873%16777689),(-1279237-(-728373))+8806254846761)]or ax[ex(Wx(((-985479+1423487797)-(-227129))%(193393160%(-830611+18571413))),(-1524569-(-1028882))+22048641904048)],A,p and T or-731048+731148))return true end end end r(ax[ex(Wx((-918766+64651)-(-905908)),19655550751295-666198)])if s~=true and i~=true then a(ax[ex(Wx(((-25264-(-735552))+(-721630+(-934861+133806708115%708017790)))%(8062736-471805)),-346039+10079331743089)],A,c,T,p and u or(1426581931%7585550-256535)-241996)if K then k(ax[ex(Wx((1650451167%14100003+45559)+-744488),26569425487092-(-929565))],A,T)yx()if n and type(n[ax[ex(Wx(((312625+159158745115)%686057434)%9185657),679068+(31313253197373-522669))]])==ax[ex(Wx(1410301753%12053417),281731+27920150642234)]then n[ax[ex(Wx((2669133132-(-286732))%13481656),30198253966509-853002)]](false)end end K=false return false end local m=((o or t or K))and nil or Kx(D,X)if m then local V=L[ax[ex(Wx(-886081+937989),3148303391524-101977)]]()if Cx==251082+-251082 then Cx=V end if(V-Cx)<Mx then local L=Q(function()return m:get_name()end)or ax[ex(Wx(1029116484%11828330),11694795546720-(-622800))]a(ax[ex(Wx(-540018-(-1025561-(-433553))),355540+14526084100543)],tostring(L),X)q[ax[ex(Wx(-1001319+1053365),27767999000371-451689)]](ax[ex(Wx(182433-(-595905+726567)),-711889+27121477261272)],string[ax[ex(Wx(984485686%8789588),12924912998690-(608291+-1404172))]](ax[ex(Wx(788693+(-670242-66364)),-289797+20364393048281)],tostring(L)))k(ax[ex(Wx((274067792-(-814947))%((541611+746707)-202030)),5130954302350-(-241756))],A,T,tostring(L))r(ax[ex(Wx((150875021436%(50716712375%1749375139))%6873463-(610930+(-156227+472762))),15391180512117-291407)])lx(D,m)return true end a(ax[ex(Wx(503863255%12288082),11326891842366-(-488739))],Mx)end Cx=101718805%3507545 if not K then k(ax[ex(Wx(146828-94892),289550+11050411544547)],A,tostring(s),T,tostring(i))end K=true r(ax[ex(Wx(-995586-(-1047482)),19638092692020-445569)])a(ax[ex(Wx(6817-(-45103)),-923695+14487289634206)],A,T,tostring(s),tostring(i),#d,#g)Rx(D)q[ax[ex(Wx(631261684%5585927),519499+(-475502+113921973984))]](ax[ex(Wx(306775788%5288341),343263+15182720136163)],string[ax[ex(Wx(2287939532%15252584),25472973049340-(-478265))]](ax[ex(Wx(1279045514%11025809),389625+21076876486281)],A,T))if Q(function()return D:is_mounted()end)==true then local D=L[ax[ex(Wx(2472709825%14049192),33041146919706-(-880023))]]()if(D-((q[ax[ex(Wx((-587857-(-1022888))-383147),322359+9324159263596)]]or(-999169460-(-141081))-971621)))>=252337996%(((190873897-(-504760))-(437477+-290934))%9024549)then q[ax[ex(Wx(-475594+527321),-964072+((-245014+-156268)+30390362748732))]]=D a(ax[ex(Wx(369373872%(16637519-(874161+-294116))),-970995+1179403998973)])pcall(core[ax[ex(Wx(1372524534%6760948),779381+27875071443580)]][ax[ex(Wx(1975841292%15680868),27491820894864-848412)]])end return true end if tx(D)then a(ax[ex(Wx(-105927-(-1130913-(-973086))),23165533500034-1173772823%16068478)])return true end local e=L[ax[ex(Wx(-623674+675367),17438700480678-(-838826))]]()local N=false if i and T<h()then N=mx(C,ax[ex(Wx(136979+-85132),25397639165335-(-336978))],g,t,e,ax[ex(Wx((520860295-661457)%5194706-676286),6.0622836960598e+14%(3425019709903-((-361662-(-1015605))-40773)))])end if s and(A<h()and(not N and(e-C[ax[ex(Wx(108423649%1371796),709917+8745014591823)]])>=j))then mx(M,ax[ex(Wx(710695-658660),390206+27615858807749)],d,o,e,ax[ex(Wx(490967+(65139+-504134)),(-14762+17085114300839)-748629)])end return true end function A.request_full(D)I[ax[ex(Wx((-676950+627950)+100963),22495431235546-446180)]],I[ax[ex(Wx(341309-289607),-964961+29748050241379)]],I[ax[ex(Wx(944445-892485),25622165215607-98482)]]=true,L[ax[ex(Wx(((535428-(515273-(-750146-(-820786))))+-14148)-24867),(79112-(440117-(-357669)))+11706472822509)]](),D k(ax[ex(Wx(904125-(459128+393114)),23809349532487-223144)],tostring(D))end function A.full_requested()return I[ax[ex(Wx(139755+-88009),11628+4092803268192)]]end function A._test_latch(L,D,V,Z,c,u)if u then s,i=false,false end Hx(L,D,V,Z,c)return s==true,i==true end return A end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- resting.lua - the eat / drink implementation every rotation drives
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Zygor_Forever
+-- ============================================================================
+-- WHY THIS IS SHARED AND NOT COPIED NINE TIMES
+--   Each class owns its resting decision - when to sit down, and at what
+--   percentage - but the machinery underneath is identical for all of them and
+--   has been wrong three times already: the aura-latency double-drink (1.4.6),
+--   the use counter that never reset (1.4.8), and the global cooldown refusing
+--   consumables silently (1.4.9). Nine copies means nine places for the next
+--   one to hide, so the rules live here and the rotations supply the policy:
+--
+--       function mage.rest(player)
+--           return resting.tick(player, { eat_pct = 30, drink_pct = 30 })
+--       end
+--
+--   A class that wants to rest earlier, later, or not at all changes its own
+--   numbers; nothing else has to move.
+--
+-- WHAT IT GUARANTEES  (carried over unchanged, each one earned)
+--   * one consumable at a time, with a 5s commit window covering the delay
+--     between using an item and its aura appearing
+--   * separate food and drink timers, because both auras run at once in TBC
+--   * a per-rest use cap that RE-ARMS when the rest ends
+--   * skip_gcd on the item use, because food and drink do not use the global
+--     cooldown but use_self_safe gates on it by default
+--   * every refusal is reported once per rest instead of stalling in silence
+-- ============================================================================
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local consumables = require("data/consumables")
+local gui = require("gui")
+-- rotation is required LAZILY and deliberately.
+--
+-- rotation.lua requires the nine class rotations, each of which requires this
+-- module, so a top-level require here would close the loop: Lua only records a
+-- module in package.loaded after its chunk returns, so a circular require
+-- re-enters the half-built chunk instead of getting the finished table.
+local rotation_mod = nil
+
+local function get_rotation()
+    if rotation_mod then
+        return rotation_mod
+    end
+    local ok, mod = pcall(require, "rotation")
+    if ok and type(mod) == "table" then
+        rotation_mod = mod
+    end
+    return rotation_mod
+end
+
+--- The class's preferred consumable ids, or nil when it has no opinion.
+local function preferred(which, player)
+    local rotation = get_rotation()
+    if not rotation or type(rotation[which]) ~= "function" then
+        return nil
+    end
+    local ok, ids = pcall(rotation[which], player)
+    if ok then
+        return ids
+    end
+    return nil
+end
+local movement = require("movement")
+local state = require("state")
+
+local resting_mod = {}
+
+local FOOD_AURAS = consumables.FOOD_AURA_IDS
+local DRINK_AURAS = consumables.DRINK_AURA_IDS
+local FOOD_ITEM_RANK = consumables.FOOD_ITEM_IDS
+local WATER_ITEM_RANK = consumables.WATER_ITEM_IDS
+
+-- Rest at or below this, unless the rotation says otherwise.
+local REST_DEFAULT = 50
+-- 1.7.8 (user: "eat and drink when health or mana is below 50 %, resume once
+-- mana and health are above 90 %"): a rest starts at REST_START or lower (the
+-- Resting tab's sliders can only raise that line); once a rest runs, both
+-- health and mana are topped up to REST_DONE before the bot walks on.
+local REST_START = 50
+local REST_DONE = 99.5               -- 1.2.36: rest to full out of combat (1.7.8 stopped at 90)
+-- 1.27.0 FULL REST AFTER A RESURRECT (user: "after the player dies and resurrects,
+-- eat / drink until health and mana are 100 % before resuming Zygor questing; if an
+-- enemy attacks, kill it and rest after"): death.lua calls request_full() when the
+-- player is alive again. Until then the stop line is FULL_LINE (not REST_DONE) and a
+-- rest starts above the usual start line; combat still ends a rest (the fight comes
+-- first) and the request stays, so the rest takes up again after it. Cleared at full,
+-- after FULL_MAX_S s, or when nothing in the bags can fill what is missing.
+local FULL_LINE, FULL_MAX_S = 99.5, 180
+local full_req = { on = false, t = 0, why = nil }
+local function done_line() return full_req.on and FULL_LINE or REST_DONE end
+local REGEN_DONE = 80            -- 2.139.0: no food / water - wait for this much HP and MP
+local regen_wait = false
+local water_stay_logged = false
+local REST_TOPUP = 99.5         -- 2.99.0: the other resource is topped up in the same rest below this
+
+-- Seconds a use is committed for before another of the same kind is
+-- considered - eat or drink for this long before reaching for another item.
+--
+-- It also covers the delay between using an item and its aura becoming
+-- visible; that alone wanted 5s, because a 3s window still double-consumed
+-- when the aura took 4.5s to register. Fifteen is the eating time asked for,
+-- and it subsumes the aura delay.
+--
+-- This only bites when NO aura is up: a meal that is actually ticking is left
+-- alone by the first check in consume_one however long it runs.
+local USE_COMMIT = 15.0
+local JUST_USED = 3.0          -- 2.110.0: seconds an item use counts as eating / drinking
+local FOOD_AFTER_DRINK = 1.2   -- 2.240.0: seconds between the drink and the food (one use per tick)
+-- Worst-case bound per rest session if aura detection is broken entirely.
+local MAX_USES = 8
+
+-- How close a hostile mob may be before sitting down is a bad idea.
+--
+-- Being out of combat is not the same as being safe. A mob that has not
+-- aggroed yet is still standing there, and eating in front of it means
+-- taking the first hit sitting down, at the health that made the bot stop to
+-- eat in the first place. The rest waits until nothing hostile is inside
+-- this radius.
+local REST_CLEAR_YARDS = 10
+
+-- Gates use_self_safe applies by default, and why one of them is turned off.
+--
+-- use_self_safe refuses while the global cooldown is running. Food and drink
+-- do not trigger or respect the GCD in TBC, so that gate is simply wrong for a
+-- consumable - and it bites constantly, because a rest is entered the moment a
+-- kill finishes, while the rotation's last cast still has the GCD spinning.
+--
+-- The other gates (usable, cooldown, moving, mounted, casting, channelling)
+-- are left on: halt_for_rest has already stopped the bot, and they are real.
+local USE_OPTS = { skip_gcd = true, check_los = false }   -- 2.311.0: no LoS ray
+
+local food_state  = { last = -1e9, uses = 0, pending = false, warned = false }
+local drink_state = { last = -1e9, uses = 0, pending = false, warned = false }
+local rest_eat = false
+local rest_drink = false
+local resting = false
+local miss_warned = { food = -1e9, water = -1e9 }     -- one warning per kind per MISS_GAP s (log 2026-11-15: 8 a second)
+local MISS_GAP = 120
+local item_by_id = {}
+local path_runner_mod = nil
+
+-- ----------------------------------------------------------------------------
+-- DIAGNOSTIC
+-- ----------------------------------------------------------------------------
+-- Every gate below this point can stop a rest, and most of them were silent.
+-- mfz_rest_debug names the one that is actually holding, once per second and
+-- only when it changes, so a stalled rest can be read straight off the log
+-- instead of guessed at.
+local dbg_last_msg, dbg_last_t = nil, -1e9
+
+local function rest_debug(fmt, ...)
+    if gui.is_on("rest_debug") ~= true then
+        return
+    end
+    local msg = select("#", ...) > 0 and string.format(fmt, ...) or fmt
+    do
+        local ok_d, dbg = pcall(require, "debuglog")
+        if ok_d and dbg and type(dbg.line) == "function" then
+            dbg.line("rest", "%s", tostring(msg))
+        end
+    end
+    local t = 0
+    local ok, now = pcall(function() return izi.now() end)
+    if ok and type(now) == "number" then t = now end
+    if msg == dbg_last_msg and (t - dbg_last_t) < 1.0 then
+        return
+    end
+    dbg_last_msg, dbg_last_t = msg, t
+end
+
+-- The session log (2.67.0). rest_debug only reaches the in-game console,
+-- and only with the Rest debug box ticked, so a rest that never started - no
+-- water in the bags, a threat nearby, the client refusing the item - left
+-- nothing in scripts_log. These go to MASTER_FARMER_ERRORS as TRAIL lines
+-- (written only when they change), and the item use itself is probed, so an
+-- armed flight recorder names it if the game dies there.
+local errorlog_mod = nil
+local function elog()
+    if errorlog_mod == nil then
+        local ok, m = pcall(require, "errorlog")
+        errorlog_mod = (ok and type(m) == "table") and m or false
+    end
+    return errorlog_mod or nil
+end
+
+local function rtrail(fmt, ...)
+    local el = elog()
+    if el and type(el.trail) == "function" then
+        pcall(el.trail, "rest", fmt, ...)
+    end
+end
+
+local function rprobe(tag)
+    local el = elog()
+    if el and type(el.probe) == "function" then
+        pcall(el.probe, tag)
+    end
+end
+
+local function pcall_item(id)
+    local ok, item = pcall(function() return izi.item(id) end)
+    if ok then return item end
+    return nil
+end
+
+local function item_of(id)
+    if type(id) ~= "number" then
+        return nil
+    end
+    local cached = item_by_id[id]
+    if cached then
+        return cached
+    end
+    local item = pcall_item(id)
+    if item then
+        item_by_id[id] = item
+    end
+    return item
+end
+
+local function safe(fn)
+    local ok, result = pcall(fn)
+    if ok then
+        return result
+    end
+    return nil
+end
+
+-- Prewarm the item cache. Every call is guarded: this runs at module load over
+-- ~250 ids, and an unguarded throw on any one of them would abort the whole
+-- chunk. main.lua bails out entirely when `healing` is missing, so one bad id
+-- would take the whole bot down rather than just one food.
+local function prewarm(list)
+    for i = 1, #list do
+        local id = list[i]
+        local item = safe(function() return izi.item(id) end)
+        if item then
+            item_by_id[id] = item
+        end
+    end
+end
+prewarm(FOOD_ITEM_RANK)
+prewarm(WATER_ITEM_RANK)
+
+local function as_percent(value, current, maximum)
+    -- 2.306.0 (audit CORE-B-3): health / max first (exact); then
+    -- get_health_percentage as is - it is 1..100 (izi_sdk.lua:72), and the old
+    -- "0..1.5 is a fraction, x100" read the player at 1% HP as 100% (no potion,
+    -- no meal before the next pull)
+    if type(current) == "number" and type(maximum) == "number" and maximum > 0 then
+        return (current / maximum) * 100
+    end
+    if type(value) == "number" and value == value then
+        return value
+    end
+    return 100
+end
+
+local function health_pct(player)
+    local pct = safe(function() return player:get_health_percentage() end)
+    local cur = safe(function() return player:get_health() end)
+    local maxh = safe(function() return player:max_health() end)
+    return as_percent(pct, cur, maxh)
+end
+
+local power = require("power")
+
+local function mana_pct(player)
+    -- power.lua (2.202.0): izi mana_* first, native get_power / get_max_power (mana 0) when
+    -- they read nothing - on WoW Forever a Mage read as having no mana and never drank.
+    return power.mana_pct(player)
+end
+
+local function has_any_aura(player, ids)
+    if not player then
+        return false
+    end
+    if safe(function() return player:has_buff(ids) end) == true then
+        return true
+    end
+    if safe(function() return player:has_aura(ids) end) == true then
+        return true
+    end
+    return false
+end
+
+-- 2.240.0: the Food / Drink aura by NAME as well as by id. The id lists
+-- missed the Conjured Sweet Roll's Food (1131), so the food was re-used every
+-- USE_COMMIT seconds mid-meal, and "not eating" also let the threat check walk
+-- the character off its meal. Names: Food, Drink, Refreshment, Food & Drink.
+local AURA_NAMES = {
+    food  = { ["Food"] = true, ["Refreshment"] = true, ["Food & Drink"] = true },
+    drink = { ["Drink"] = true, ["Refreshment"] = true, ["Food & Drink"] = true },
+}
+
+local function has_named_aura(player, kind)
+    local names = AURA_NAMES[kind]
+    local list = safe(function() return player:get_buffs() end)
+    if type(list) ~= "table" then return false end
+    for i = 1, #list do
+        local b = list[i]
+        local n = type(b) == "table" and b.buff_name or nil
+        if n and names[n] then return true end
+    end
+    return false
+end
+
+--- The aura spell an item casts when used (core.quests.get_item_spell), or nil.
+local function item_aura_id(item_id)
+    if type(item_id) ~= "number" or not (core.quests and core.quests.get_item_spell) then return nil end
+    local info = safe(function() return core.quests.get_item_spell(item_id) end)
+    local id = type(info) == "table" and tonumber(info.spell_id) or nil
+    if id and id > 0 then return id end
+    return nil
+end
+
+--- Eating / drinking right now: the listed ids, the used item's own spell,
+--- or an aura named Food / Drink.
+local function consuming(player, kind, ids, st)
+    if has_any_aura(player, ids) then return true end
+    if st and st.aura_id and has_any_aura(player, { st.aura_id }) then return true end
+    return has_named_aura(player, kind)
+end
+
+local function ranked_ids(base, extra)
+    local seen = {}
+    local out = {}
+    local function add(id)
+        if type(id) == "number" and not seen[id] then
+            seen[id] = true
+            out[#out + 1] = id
+        end
+    end
+    -- Class preference first (2.173.0): a mage's conjured water and food are
+    -- what the rest drinks and eats while any are in the bags.
+    if type(extra) == "table" then
+        for i = 1, #extra do
+            add(extra[i])
+        end
+    end
+    for i = 1, #base do
+        add(base[i])
+    end
+    return out
+end
+
+-- Ranked lists cached per class preference (2.145.0): they were rebuilt -
+-- four new tables - on every 0.1 s rest check.
+local ranked_cache = {}
+
+local function cached_ranked(key, base, extra)
+    local c = ranked_cache[key]
+    if c and c.extra == extra and c.n == (type(extra) == "table" and #extra or 0) then
+        return c.list
+    end
+    local list = ranked_ids(base, extra)
+    ranked_cache[key] = { extra = extra, n = type(extra) == "table" and #extra or 0, list = list }
+    return list
+end
+
+-- Bag food / water the curated lists miss (2.149.0, bags.food_water): a
+-- quest reward or a new drop is eaten after every ranked item, instead of the
+-- rest calling it "no usable food" and sending the bot to a vendor.
+local bags = require("bags")
+local extra_cache = {}
+
+-- A conjured extra (a "Conjured ..." item the lists miss) goes before the whole
+-- list instead: conjured food and water are always used first.
+local function with_bag_extras(key, list, extras)
+    if #extras == 0 then return list end
+    local conjured = type(bags.is_conjured) == "function" and bags.is_conjured or function() return false end
+    local front, back, marks = {}, {}, {}
+    for i = 1, #extras do
+        if conjured(extras[i]) then
+            front[#front + 1] = extras[i]
+            marks[i] = "c" .. extras[i]
+        else
+            back[#back + 1] = extras[i]
+            marks[i] = tostring(extras[i])
+        end
+    end
+    local sig = table.concat(marks, ",")
+    local c = extra_cache[key]
+    if c and c.base == list and c.sig == sig then return c.list end
+    local out = {}
+    for i = 1, #front do out[#out + 1] = front[i] end
+    for i = 1, #list do out[#out + 1] = list[i] end
+    for i = 1, #back do out[#out + 1] = back[i] end
+    extra_cache[key] = { base = list, sig = sig, list = out }
+    return out
+end
+
+local function food_ids(player)
+    local list = cached_ranked("food", FOOD_ITEM_RANK, preferred("preferred_food_ids", player))
+    local ef = bags.extra_food_water(player)
+    return with_bag_extras("food", list, ef)
+end
+
+local function water_ids(player)
+    local list = cached_ranked("water", WATER_ITEM_RANK, preferred("preferred_drink_ids", player))
+    local _, ew = bags.extra_food_water(player)
+    return with_bag_extras("water", list, ew)
+end
+
+-- WHAT IS IN THE BAGS (2.231.0). has_usable walked every known food / water
+-- id (~380) and asked izi.item(id):count() for each - a bag scan per id. With
+-- no food in the bags nothing ended the loop early, and the rest tick asks up
+-- to four times: after every kill at low health, 30-40 ms and 4-6 MB a
+-- check, every 2 s (SPIKE u:healing 60-76 ms, heap +8.7 MB, 19:24 and 19:30
+-- sessions). Now the bags are read once per PRESENT_TTL and only ids
+-- actually carried are asked about. nil = bags unreadable: the old full walk.
+local PRESENT_TTL = 1.0
+local present = { t = -1e9, set = nil }
+
+local function bag_present()
+    if not bags.readable() then return nil end
+    local now = izi.now()
+    if present.set and (now - present.t) < PRESENT_TTL then return present.set end
+    local me = nil
+    pcall(function() me = izi.me() end)
+    local set = {}
+    local list = bags.list(me)
+    for i = 1, #list do
+        local id = list[i].item_id
+        if id then set[id] = true end
+    end
+    -- every food / water item found, also where the slot filter above drops it
+    if type(bags.consumable_candidates) == "function" then
+        for _, row in ipairs(bags.consumable_candidates(me)) do set[row.item_id] = true end
+    end
+    present.t, present.set = now, set
+    return set
+end
+
+local function present_reset()
+    present.t = -1e9
+end
+
+--- False for an item that needs a higher level than the character has.
+local function level_ok(id)
+    if type(bags.level_ok) ~= "function" then return true end
+    local ok, me = pcall(function() return izi.me() end)
+    if not ok or not me then return true end
+    return bags.level_ok(me, id)
+end
+
+--- " (the water carried needs level 45)", or "" when level is not the reason.
+local function level_note(player, kind)
+    local need = type(bags.level_locked) == "function" and bags.level_locked(player, kind) or nil
+    return need and string.format(" (the %s carried needs level %d)", kind, need) or ""
+end
+
+local function has_usable(ids)
+    if type(ids) ~= "table" then
+        return false
+    end
+    local carried = bag_present()
+    for i = 1, #ids do
+        local item = (carried == nil or carried[ids[i]]) and level_ok(ids[i]) and item_of(ids[i]) or nil
+        if item then
+            local count = safe(function() return item:count() end) or 0
+            local ready = safe(function() return item:cooldown_up() end) == true
+            if count > 0 and ready then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+--- Use the best consumable in `ids`.
+---
+--- Returns (true) on success, or (false, reason) so the caller can say what
+--- went wrong. Before 1.4.9 a refused use returned a bare false and the bot sat
+--- in the rest state consuming nothing and logging nothing, for ever - which is
+--- indistinguishable from "eating and drinking do not run at all".
+local function use_first(ids)
+    if type(ids) ~= "table" then
+        return false, "no id list"
+    end
+    -- The first one carried wins, because the lists are ordered best first.
+    --
+    -- 2.6.0 sorted by a level table instead, which was the right fix for the
+    -- list as it stood then: it was ordered by item id, so a character with
+    -- Tough Jerky and Roasted Quail could sit down to the jerky. The lists in
+    -- data/consumables are now genuinely best first and cover drops and quest
+    -- food too, so position IS the ranking. A second, sparser ranking on top
+    -- of it could only disagree with it - an item missing from the level
+    -- table scored zero and lost to a level 1 vendor roll.
+    local held = 0
+    local refused = nil
+    local carried = bag_present()
+    for i = 1, #ids do
+        local item = (carried == nil or carried[ids[i]]) and level_ok(ids[i]) and item_of(ids[i]) or nil
+        if item then
+            local count = safe(function() return item:count() end) or 0
+            local ready = safe(function() return item:cooldown_up() end) == true
+            if count > 0 and ready then
+                held = held + 1
+                rprobe("rest:use " .. tostring(ids[i]))
+                -- 2.312.0: core.input.use_item (the Slave Pens drink-crash
+                -- correction), not izi's use_self_safe / use_self
+                local ok = safe(function()
+                    return require("spellcheck").use_item(ids[i])
+                end)
+                rprobe("rest:used")
+                if ok == true then
+                    present_reset()          -- the last one may just have gone
+                    rtrail("used %s", tostring(safe(function() return item:name() end) or ids[i]))
+                    return true, nil, ids[i]
+                end
+                refused = refused or (safe(function() return item:name() end) or ids[i])
+            end
+        end
+    end
+    if held > 0 then
+        return false, string.format("%s is in the bags but the client refused to use it", tostring(refused))
+    end
+    return false, "nothing usable in the bags"
+end
+
+local function get_path_runner()
+    if path_runner_mod == false then
+        return nil
+    end
+    if type(path_runner_mod) == "table" then
+        return path_runner_mod
+    end
+    local ok, mod = pcall(require, "path_runner")
+    if ok and type(mod) == "table" then
+        path_runner_mod = mod
+        return path_runner_mod
+    end
+    path_runner_mod = false
+    return nil
+end
+
+local function is_moving_now(player)
+    if movement and type(movement.is_moving) == "function" and movement.is_moving() then
+        return true
+    end
+    return safe(function() return player:is_moving() end) == true
+end
+
+local function halt_for_rest(player)
+    pcall(function()
+        core.input.stop_attack()
+    end)
+    pcall(function()
+        if type(izi.is_sequence_active) == "function" and izi.is_sequence_active() ~= true then
+            return
+        end
+        if izi.sequence and type(izi.sequence.cancel_all) == "function" then
+            izi.sequence:cancel_all()
+            return
+        end
+        if type(izi.cancel_sequence) == "function" then
+            izi.cancel_sequence()
+        end
+    end)
+    if movement and type(movement.set_resting) == "function" then
+        movement.set_resting(true)
+    end
+    local pr = get_path_runner()
+    if pr and type(pr.is_active) == "function" and pr.is_active() == true then
+        if type(pr.pause) == "function" then
+            pr.pause()
+        end
+    end
+    if movement and type(movement.nav_stop) == "function" then
+        if is_moving_now(player) then
+            movement.nav_stop()
+        elseif type(movement.nav_stop) == "function" then
+            movement.nav_stop()
+        end
+    end
+end
+
+--- One rest of this kind is over: clear its per-rest use budget.
+---
+--- MAX_USES caps how many consumables a SINGLE rest may burn while waiting for
+--- an aura to appear. It is not a lifetime allowance, so it has to be cleared
+--- every time the latch drops - on reaching full, on running out of food, and
+--- on a hard reset. Before 1.4.8 only the hard reset cleared it, so the counter
+--- accumulated across rests and the bot stopped eating and drinking for good
+--- after eight consumables.
+local function end_kind(st)
+    st.uses = 0
+    st.pending = false
+    st.warned = false
+    st.use_failed = nil
+end
+
+local function reset_use_state()
+    end_kind(food_state)
+    end_kind(drink_state)
+end
+
+local function clear_rest()
+    rest_eat = false
+    rest_drink = false
+    resting = false
+    reset_use_state()
+    if movement and type(movement.set_resting) == "function" then
+        movement.set_resting(false)
+    end
+end
+
+-- ----------------------------------------------------------------------------
+-- A CLEAR SPOT TO REST (2.41.0)
+-- ----------------------------------------------------------------------------
+-- The rest used to be cancelled outright while anything attackable stood
+-- within REST_CLEAR_YARDS - rabbits and neutral mobs included - and the tick
+-- fell through to the quest engine, which pulled the next mob at 30% health.
+-- Quest objectives sit in camps, so there nearly always was something close.
+--
+-- Now only a real threat counts (hostile to the player or already in combat,
+-- not a critter), and instead of giving up the bot walks REST_STEP yards
+-- straight away from it and rests there, holding the tick so nothing else can
+-- start a fight. After REST_MOVE_MAX of that it sits down regardless: eating
+-- next to a mob is still better than fighting at low health.
+local REST_STEP = 20
+local REST_MOVE_MAX = 12.0
+local move_since = 0
+
+local CRITTER = nil
+local function is_critter(u)
+    if CRITTER == nil then
+        local ok, enums = pcall(require, "common/enums")
+        CRITTER = (ok and type(enums) == "table" and enums.creature_type and enums.creature_type.CRITTER) or false
+    end
+    if not CRITTER then
+        return false
+    end
+    local ok, t = pcall(u.get_creature_type, u)
+    return ok and t == CRITTER
+end
+
+--- The nearest real threat within `yards`, or nil.
+local function rest_threat(player, yards)
+    -- The shared object-list cache first (2.145.0); the raw call built a
+    -- fresh table of every object on each check and was then thrown away.
+    local list = nil
+    local ok_t, targeting = pcall(require, "targeting")
+    if ok_t and targeting and type(targeting.visible_objects) == "function" then
+        list = targeting.visible_objects()
+    end
+    if type(list) ~= "table" then
+        list = safe(function() return core.object_manager.get_visible_objects() end)
+    end
+    if type(list) ~= "table" then
+        return nil
+    end
+    local best, best_d = nil, nil
+    for i = 1, #list do
+        local u = list[i]
+        if u and safe(function() return u:is_valid() end) == true
+            and safe(function() return u:is_unit() end) == true
+            and safe(function() return u:is_player() end) ~= true
+            and safe(function() return u:is_dead_or_ghost() end) ~= true
+            and not is_critter(u) then
+            local hostile = safe(function() return u:is_enemy_with(player) end) == true
+                or safe(function() return u:is_in_combat() end) == true
+            if hostile and safe(function() return player:can_attack(u) end) ~= false then
+                local d = safe(function() return player:distance_to(u) end)
+                if type(d) == "number" and d <= yards and (best_d == nil or d < best_d) then
+                    best, best_d = u, d
+                end
+            end
+        end
+    end
+    return best
+end
+
+--- Walk REST_STEP yards straight away from `threat`. True when a move is on.
+local function move_away_from(player, threat)
+    local me = safe(function() return player:get_position() end)
+    local tp = safe(function() return threat:get_position() end)
+    if not me or not tp then
+        return false
+    end
+    local dx, dy = me.x - tp.x, me.y - tp.y
+    -- 1.2.74 ESP (resting): away from ALL the hostiles around (nearer ones count more), not only from the nearest one -
+    -- walking away from one mob into the next camp is what sat the character down beside a pack
+    local es = package.loaded["esp"]
+    if type(es) == "table" and type(es.away_vector) == "function" then
+        local ax, ay, an = es.away_vector(me.x, me.y, 45)
+        if ax and an and an >= 2 then dx, dy = ax, ay end
+    end
+    local len = math.sqrt(dx * dx + dy * dy)
+    if len < 0.5 then
+        dx, dy, len = 1, 0, 1
+    end
+    local ok_v, vec3 = pcall(require, "common/geometry/vector_3")
+    if not ok_v or type(vec3) ~= "table" then
+        return false
+    end
+    local spot = vec3.new(me.x + dx / len * REST_STEP, me.y + dy / len * REST_STEP, me.z)
+    if movement and type(movement.set_resting) == "function" then
+        movement.set_resting(false)   -- the rest lock would refuse the walk
+    end
+    if movement and type(movement.is_moving) == "function" and movement.is_moving() then
+        return true
+    end
+    return movement and type(movement.nav_to) == "function" and movement.nav_to(spot, true) == true
+end
+
+local function resource_full(pct)
+    return pct >= done_line()                -- 1.27.0: FULL_LINE after a resurrect
+end
+
+--- Threshold for this kind, as a percentage.
+---
+--- Supplied by the calling rotation rather than read from a slider, so a class
+--- can rest earlier or later than the default without a second GUI control.
+--- Clamped so a bad profile cannot make the bot rest at 0% or at full health.
+local function start_pct(opts, key, fallback)
+    local n = opts and opts[key]
+    if type(n) ~= "number" or n ~= n then
+        n = fallback
+    end
+    if n < 5 then
+        n = 5
+    end
+    if n > 95 then
+        n = 95
+    end
+    return n
+end
+
+local function latch_rest(hp, mana, has_mana, eat_at, drink_at)
+    -- 1.27.0: after a resurrect both are filled to the top, from any level
+    if full_req.on then
+        if hp < FULL_LINE then rest_eat = true end
+        if has_mana == true and mana < FULL_LINE then rest_drink = true end
+    end
+    -- 1.7.8: never later than REST_START
+    if eat_at < REST_START then eat_at = REST_START end
+    if drink_at < REST_START then drink_at = REST_START end
+    if hp <= eat_at then
+        rest_eat = true
+    elseif resource_full(hp) then
+        if rest_eat == true then end_kind(food_state) end
+        rest_eat = false
+    end
+    if has_mana == true and mana <= drink_at then
+        rest_drink = true
+    elseif resource_full(mana) then
+        if rest_drink == true then end_kind(drink_state) end
+        rest_drink = false
+    end
+    -- 1.7.8: a rest in progress tops BOTH up to REST_DONE (resume above 90 %
+    -- health AND mana) - the other kind joins while it is under the line
+    if rest_eat == true or rest_drink == true then
+        if hp < done_line() then rest_eat = true end
+        if has_mana == true and mana < done_line() then rest_drink = true end
+    end
+end
+
+--- Use exactly one consumable of this kind, then leave it alone.
+---
+--- Order matters. The aura check comes first so a working consumable is never
+--- stacked; the commit window comes second so a consumable that is working but
+--- has not registered yet is not stacked either. Only when both say "nothing is
+--- happening" does another get used.
+local function consume_one(st, kind, ids, aura_up, now, aura_list)
+    -- 1. It is working. Leave it.
+    if aura_up == true then
+        st.pending = false
+        st.warned = false
+        return false
+    end
+
+    -- 2. Used recently. The aura may simply not have landed yet.
+    if (now - st.last) < USE_COMMIT then
+        return false
+    end
+
+    -- 3. Committed, waited, and still no aura: the aura ids do not cover this
+    --    item. Say so once - silently working through the whole stack at one
+    --    item per tick is what this guard exists to prevent.
+    if st.pending and not st.warned then
+        st.warned = true
+        require("actlog").console_warn(string.format(
+            "[Master Farmer - Zygor Forever] Used %s but no %s aura appeared within %.1fs. "
+            .. "consumables.%s is probably missing this item's aura id - "
+            .. "capping at %d uses this rest instead of consuming the stack.",
+            kind, kind, USE_COMMIT, aura_list, MAX_USES))
+    end
+
+    if st.uses >= MAX_USES then
+        return false
+    end
+
+    local ok, why, item_id = use_first(ids)
+    if ok then
+        st.last = now
+        st.uses = st.uses + 1
+        st.pending = true
+        st.aura_id = item_aura_id(item_id) or st.aura_id
+        rest_debug("used one %s (use %d this rest)", kind, st.uses)
+        return true
+    end
+
+    -- Nothing was consumed and nothing is on cooldown or committed, so the rest
+    -- is stalled. Say so - once per rest, naming the reason.
+    if st.use_failed ~= why then
+        st.use_failed = why
+        rtrail("%s: %s", kind, tostring(why))
+        require("actlog").console_warn(string.format(
+            "[Master Farmer - Zygor Forever] Tried to use %s and nothing happened: %s.", kind, tostring(why)))
+    end
+    rest_debug("%s blocked - %s", kind, tostring(why))
+    return false
+end
+
+
+-- ----------------------------------------------------------------------------
+-- PUBLIC
+-- ----------------------------------------------------------------------------
+--- Detect active food/drink auras and the brief item-use confirmation window.
+function resting_mod.is_consuming(player)
+    if not player then return false end
+    local now = izi.now()
+    return consuming(player,"food",FOOD_AURAS,food_state)==true
+        or consuming(player,"drink",DRINK_AURAS,drink_state)==true
+        or now-food_state.last < JUST_USED or now-drink_state.last < JUST_USED
+end
+
+--- Is the bot sitting down right now?
+function resting_mod.is_resting()
+    return resting == true
+end
+
+--- 2.240.0: HP or mana at or under the Resting tab's lines (the same sliders
+--- the rest starts on). healing.lua holds the tick on it during the loot hold,
+--- so questing does not start a walk at 1% mana a moment before the rest.
+function resting_mod.below_line(player)
+    if not player then return false end
+    local eat_at, drink_at = REST_DEFAULT, REST_DEFAULT
+    if type(gui.slider) == "function" then
+        local e = gui.slider("eat_hp", nil)
+        if type(e) == "number" then eat_at = start_pct({ v = e }, "v", eat_at) end
+        local d = gui.slider("drink_mana", nil)
+        if type(d) == "number" then drink_at = start_pct({ v = d }, "v", drink_at) end
+    end
+    if eat_at < REST_START then eat_at = REST_START end          -- 1.7.8
+    if drink_at < REST_START then drink_at = REST_START end
+    if health_pct(player) <= eat_at then return true end
+    return power.has_mana(player) and mana_pct(player) <= drink_at or false
+end
+
+--- Drop every latch. Called when the owner changes or the bot stops.
+function resting_mod.clear()
+    clear_rest()
+end
+
+--- Rest if this character needs to. Returns true while resting, so the caller
+--- holds the rest of the tick.
+---
+--- `opts.eat_pct`   sit and eat at or below this health percentage
+--- `opts.drink_pct` sit and drink at or below this mana percentage
+--- Both default to REST_DEFAULT.
+function resting_mod.tick(player, opts)
+    if not player then
+        clear_rest()
+        return false
+    end
+
+    local eat_at = start_pct(opts, "eat_pct", REST_DEFAULT)
+    local drink_at = start_pct(opts, "drink_pct", REST_DEFAULT)
+    -- The Resting tab's sliders win over the rotation's built-in numbers
+    -- (2.41.0): every rotation hard-coded 30%, so "Eat Below HP %" did
+    -- nothing. A rotation that passes drink_pct 0 (no mana) keeps it off.
+    -- `gui` is this module's own top-level require (2.193.0: no
+    -- pcall(require) on every rest tick).
+    if type(gui.slider) == "function" then
+        local e = gui.slider("eat_hp", nil)
+        if type(e) == "number" then
+            eat_at = start_pct({ v = e }, "v", eat_at)
+        end
+        local d = gui.slider("drink_mana", nil)
+        if type(d) == "number" and not (opts and opts.drink_pct == 0) then
+            drink_at = start_pct({ v = d }, "v", drink_at)
+        end
+    end
+
+    -- REST PROBE (2.193.0): u:healing was the only multi-millisecond stage
+    -- (1.4-1.7 ms) and lined up with the 31 MB heap spike. These marks split
+    -- it in the PERF line, and errorlog's SPIKE line names the slow part.
+    rprobe("rest:auras")
+    local hp = health_pct(player)
+    local mana = mana_pct(player)
+    local has_mana = power.has_mana(player)
+    -- NOTHING TO DO (2.240.0): not resting and both above their lines - no
+    -- aura reads, no food / water lists (they were built every 0.1 s at full
+    -- health and mana: two bag scans, table sorts and a signature per tick).
+    if eat_at < REST_START then eat_at = REST_START end          -- 1.7.8
+    if drink_at < REST_START then drink_at = REST_START end
+    -- 1.27.0: the full-rest request after a resurrect - done at full, or too old
+    if full_req.on then
+        if hp >= FULL_LINE and (not has_mana or mana >= FULL_LINE) then
+            full_req.on = false
+            rtrail("full health and mana after the resurrect - questing again")
+        elseif (izi.now() - full_req.t) > FULL_MAX_S then
+            full_req.on = false
+            rtrail("full rest after the resurrect: %d s passed (HP %.0f MP %.0f) - questing again", FULL_MAX_S, hp, mana)
+        end
+    end
+    if resting ~= true and rest_eat ~= true and rest_drink ~= true and regen_wait ~= true
+        and not full_req.on and hp > eat_at and (not has_mana or mana > drink_at) then
+        return false
+    end
+    local eating = consuming(player, "food", FOOD_AURAS, food_state)
+    local drinking = consuming(player, "drink", DRINK_AURAS, drink_state)
+    -- JUST USED (2.110.0): the aura lands a moment after the item is used.
+    -- Eating the LAST piece of food left the bags empty before the aura
+    -- showed, and the check below read "no usable food - not resting" 0.3 s
+    -- into every such rest. An item used in the last JUST_USED s counts as
+    -- eating / drinking.
+    local now_u = izi.now()
+    if eating ~= true and (now_u - food_state.last) < JUST_USED then eating = true end
+    if drinking ~= true and (now_u - drink_state.last) < JUST_USED then drinking = true end
+    rprobe("rest:food_ids")
+    local foods = food_ids(player)
+    rprobe("rest:water_ids")
+    local waters = water_ids(player)
+    rprobe("rest:checks")
+    latch_rest(hp, mana, has_mana, eat_at, drink_at)
+
+    -- Combat ends a rest outright. Potions are handled by healing.lua, which
+    -- still owns everything that happens while fighting.
+    if safe(function() return player:is_in_combat() end) == true then
+        rest_debug("in combat - HP %.0f MP %.0f - resting is suppressed until it ends", hp, mana)
+        resting = false
+        if movement and type(movement.set_resting) == "function" then
+            movement.set_resting(false)
+        end
+        return false
+    end
+    if safe(function() return core.character.is_swimming() end) == true then
+        rest_debug("swimming - cannot sit down to eat or drink")
+        clear_rest()
+        return false
+    end
+    -- audit 1.19.0: a merchant window is open - core.input.use_item on food /
+    -- water there SELLS it (bags.use_id), and healing runs before vendor in the
+    -- cascade. Stand down (latches kept, as in combat) so the vendor trip can
+    -- finish and close the window; the rest carries on after.
+    local n_vendor = safe(function() return core.game_ui.get_vendor_item_count() end)
+    if (type(n_vendor) == "number" and n_vendor > 0)
+        or safe(function() return core.inventory.can_merchant_repair() end) == true then
+        rest_debug("merchant window open - not eating / drinking (it would sell the item)")
+        resting = false
+        if movement and type(movement.set_resting) == "function" then
+            movement.set_resting(false)
+        end
+        return false
+    end
+
+
+    if rest_eat == true and eating ~= true and hp < done_line() and has_usable(foods) ~= true then
+        end_kind(food_state)
+        rest_eat = false
+        if (izi.now() - miss_warned.food) >= MISS_GAP then
+            miss_warned.food = izi.now()
+            require("actlog").console_warn("[Master Farmer - Zygor Forever] Eat/drink skipped - no usable food in bags"
+                .. level_note(player, "food") .. ".")
+        end
+        rtrail("HP %.0f is at the eat line but there is no usable food in the bags - not resting", hp)
+    end
+    if rest_drink == true and drinking ~= true and mana < done_line() and has_usable(waters) ~= true then
+        end_kind(drink_state)
+        rest_drink = false
+        if (izi.now() - miss_warned.water) >= MISS_GAP then
+            miss_warned.water = izi.now()
+            require("actlog").console_warn("[Master Farmer - Zygor Forever] Eat/drink skipped - no usable water in bags"
+                .. level_note(player, "water") .. ".")
+        end
+        rtrail("MP %.0f is at the drink line but there is no usable water in the bags - not resting", mana)
+    end
+    if rest_eat == true or rest_drink == true then
+        -- a kind that is usable again may warn again at once
+        if rest_eat == true then miss_warned.food = -1e9 end
+        if rest_drink == true then miss_warned.water = -1e9 end
+    elseif full_req.on and eating ~= true and drinking ~= true then
+        -- 1.27.0: nothing in the bags fills what is missing - the normal rules again
+        full_req.on = false
+        rtrail("full rest after the resurrect: nothing to eat / drink for HP %.0f MP %.0f - questing again", hp, mana)
+    end
+
+    -- EAT AND DRINK TOGETHER (2.99.0). A rest used to consume only what had
+    -- crossed its own line: a mage sitting down at 20% mana with 70% health
+    -- drank, stood up at 100% mana with 70% health, and sat down again to eat
+    -- a fight later. Once a rest is on for either reason, the other resource
+    -- is topped up in the same sit-down when it is under REST_TOPUP and there
+    -- is something usable for it; both are used on the same tick and the rest
+    -- ends when both are full.
+    if rest_eat == true or rest_drink == true then
+        if rest_eat ~= true and eating ~= true and hp < REST_TOPUP and has_usable(foods) == true then
+            rest_eat = true
+            rtrail("also eating (HP %.0f) while resting for mana", hp)
+        end
+        if rest_drink ~= true and drinking ~= true and has_mana and mana < REST_TOPUP
+            and has_usable(waters) == true then
+            rest_drink = true
+            rtrail("also drinking (MP %.0f) while resting for health", mana)
+        end
+    end
+
+    -- NOTHING TO EAT OR DRINK (2.139.0). This used to log "no usable food -
+    -- not resting" and carry on at low health / mana. Now the rest asks for a
+    -- food / water run (supplies.request); when one can happen (a seller
+    -- known and gold or junk to pay) the cascade is released so vendor.lua
+    -- runs it. When none can, the character stands and waits until health
+    -- and mana have come back to REGEN_DONE by themselves. A mage keeps
+    -- conjuring meanwhile (conjure.tick runs first, as soon as the mana is
+    -- there), and the moment something usable is in the bags the normal rest
+    -- takes over.
+    rprobe("rest:supplies")
+    if rest_eat ~= true and rest_drink ~= true then
+        local no_food = hp < eat_at and eating ~= true and has_usable(foods) ~= true
+        local no_water = has_mana and mana < drink_at and drinking ~= true and has_usable(waters) ~= true
+        if no_food or no_water or regen_wait then
+            local ok_s, supplies = pcall(require, "supplies")
+            if ok_s and type(supplies) == "table" and type(supplies.request) == "function" then
+                if no_food then supplies.request("food") end
+                if no_water then supplies.request("water") end
+            end
+            local recovered = hp >= REGEN_DONE and (not has_mana or mana >= REGEN_DONE)
+            local run, why = false, nil
+            if ok_s and type(supplies) == "table" and type(supplies.trip_wanted) == "function" then
+                run, why = supplies.trip_wanted(player)
+            end
+            local vendor_busy = state.vendor and state.vendor.active == true
+            -- Out of water, health is fine, and one drink is not affordable
+            -- yet: stay on the RestedXP step. The run starts on its own once
+            -- gold or junk covers the water (2.171.0).
+            local water_only = no_water and not no_food and hp >= eat_at
+            -- 2.240.0: a mage who conjures water is never sent to buy it
+            -- (supplies.missing), so "stay on the quest" left one questing
+            -- under the drink line with too little mana to conjure. It waits
+            -- for the mana instead; conjure.tick conjures as soon as it can.
+            local ok_cj, cj = pcall(require, "conjure")
+            local conjurer = ok_cj and type(cj) == "table" and type(cj.knows) == "function" and cj.knows("water")
+            if water_only and conjurer then water_only = false end
+            if water_only and not run and not vendor_busy then
+                if not water_stay_logged then
+                    water_stay_logged = true
+                    rtrail("no water and cannot buy it yet (%s) - staying on the quest", tostring(why))
+                end
+                regen_wait = false
+            elseif recovered or run or vendor_busy then
+                water_stay_logged = false
+                if regen_wait then
+                    rtrail("regen wait over - HP %.0f MP %.0f (%s)", hp, mana,
+                        recovered and "recovered" or "going to buy")
+                end
+                regen_wait = false
+            else
+                water_stay_logged = false
+                if not regen_wait then
+                    regen_wait = true
+                    rtrail("no %s and no way to buy it (%s) - waiting for HP / MP to reach %d%%",
+                        no_food and "food" or "water", tostring(why), REGEN_DONE)
+                    if movement and type(movement.nav_stop) == "function" then
+                        movement.nav_stop()
+                    end
+                end
+                state.set_note("Rest", string.format("No %s - waiting  HP %.0f%%  MP %.0f%%",
+                    (no_food or hp < REGEN_DONE) and "food" or "water", hp, has_mana and mana or 100))
+                return true
+            end
+        end
+    end
+
+    rprobe("rest:decide")
+    if rest_eat ~= true and rest_drink ~= true then
+        rest_debug("no rest needed - HP %.0f (eat at %.0f) MP %.0f (drink at %.0f)",
+            hp, eat_at, mana, has_mana and drink_at or 0)
+        if resting then
+            rtrail("done - HP %.0f MP %.0f", hp, mana)
+            reset_use_state()
+            if movement and type(movement.set_resting) == "function" then
+                movement.set_resting(false)
+            end
+        end
+        resting = false
+        return false
+    end
+
+    -- A rest is needed. Out of combat is not the same as clear: find a spot
+    -- with no real threat within REST_CLEAR_YARDS first.
+    -- 2.260.0: once sat down the rest is not broken off to walk away (the
+    -- 17:12 log stood up at 82% HP mid-meal when the food aura read missed);
+    -- a mob that attacks ends the rest through combat anyway.
+    local threat = (eating or drinking or resting) and nil or rest_threat(player, REST_CLEAR_YARDS)
+    if threat then
+        local now_m = izi.now()
+        if move_since == 0 then
+            move_since = now_m
+        end
+        if (now_m - move_since) < REST_MOVE_MAX then
+            local name = safe(function() return threat:get_name() end) or "mob"
+            rest_debug("hostile %s within %d yards - moving away to rest", tostring(name), REST_CLEAR_YARDS)
+            state.set_note("Rest", string.format("Moving away from %s to rest", tostring(name)))
+            rtrail("rest needed (HP %.0f MP %.0f) - moving away from %s", hp, mana, tostring(name))
+            rprobe("rest:move_away")
+            move_away_from(player, threat)
+            return true               -- hold the tick: no new pull at low health
+        end
+        rest_debug("no clear spot after %.0fs - resting where it stands", REST_MOVE_MAX)
+    end
+    move_since = 0
+
+    if not resting then
+        rtrail("start - HP %.0f (eat %s) MP %.0f (drink %s)", hp, tostring(rest_eat), mana, tostring(rest_drink))
+    end
+    resting = true
+    rprobe("rest:halt")
+    rest_debug("resting - HP %.0f MP %.0f - eat=%s drink=%s - %d food / %d water ids known",
+        hp, mana, tostring(rest_eat), tostring(rest_drink), #foods, #waters)
+    halt_for_rest(player)
+    state.set_note("Rest", string.format("Eating / drinking  HP %.0f  MP %.0f", hp, mana))
+
+    if safe(function() return player:is_mounted() end) == true then
+        -- One dismount per second (2.217.0), not one per tick.
+        local now = izi.now()
+        if (now - (state.rest_dismount_t or -1e9)) >= 1.0 then
+            state.rest_dismount_t = now
+            rest_debug("mounted - dismounting first")
+            pcall(core.input.dismount)
+        end
+        return true
+    end
+    if is_moving_now(player) then
+        rest_debug("still moving - waiting for the character to stop")
+        return true
+    end
+
+    local now = izi.now()
+
+    -- ONE ITEM PER TICK, DRINK FIRST (2.240.0). Food and drink used in the
+    -- same tick: the client dropped the second use while use_self_safe still
+    -- said true - 13:08 session, MP 3 -> 17 in 30 s (base regeneration), then
+    -- 17 -> 89 in 31 s once the drink was used on its own. Rests with both took
+    -- 52-60 s, drink-only ones 37-40 s. Food follows FOOD_AFTER_DRINK s later.
+    local used_drink = false
+    if rest_drink and mana < done_line() then
+        used_drink = consume_one(drink_state, "drink", waters, drinking, now, "DRINK_AURA_IDS")
+    end
+    if rest_eat and hp < done_line() and not used_drink
+        and (now - drink_state.last) >= FOOD_AFTER_DRINK then
+        consume_one(food_state, "food", foods, eating, now, "FOOD_AURA_IDS")
+    end
+    return true
+end
+
+--- 1.27.0: rest until health and mana are full (death.lua, on resurrect).
+function resting_mod.request_full(why)
+    full_req.on, full_req.t, full_req.why = true, izi.now(), why
+    rtrail("rest to full health and mana requested (%s)", tostring(why))
+end
+function resting_mod.full_requested() return full_req.on end
+
+--- Test hook (1.7.8): the start / stop latch alone.
+function resting_mod._test_latch(hp, mana, has_mana, eat_at, drink_at, fresh)
+    if fresh then rest_eat, rest_drink = false, false end
+    latch_rest(hp, mana, has_mana, eat_at, drink_at)
+    return rest_eat == true, rest_drink == true
+end
+
+return resting_mod

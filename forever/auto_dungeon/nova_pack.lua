@@ -1,1 +1,217 @@
-return(function(...)local o={"*9+UEWcHnuvRC8Q==";"XP3;3`#E","*xNlWcl0=","*r8JPH/vbinaPyR==","XVt";"*DQ==","*X1YZ/46=";"X$/A>t*kfQC","X_,k/36]r;gM^9";"*l4ofoKg7eG==";"XM)sLf8qf#\'EDs+8h]1QDXac3s&FdQLTr/V]I?!p#4I#!HQDTiF";"X<6PXT:!\'O";"X4)&QjKot`[0Q=*E","X<=ImoanjDd:Ct","XGY";"*gh79t0a3p5TlCQ==","*udXjnTD+","*nnJkMxz1HR==";"*YyYRqzm=";"XPS8R[\"+A<b";"XT\"5i^","*Q6kUxXBJDpRKfjmZ","Xq2";"*I/HlxovqMB1D7O8=";"*YEklZdfrtQ==";"*Jy/t4Tbs";"Xjt","*vMG+TnWzDjNRgG==";"*OXjXmG==";"XCu)5T","*Bh7ptpG=","XAm","X7Z8Ri\')B[(gbM","*3O2PSkTt";"XX-6)8!cLPVJ\"1";"XR-\\$4c!l6/DN5O6","XUX";"*d9VTXSRLyy1+Mwk0D5F=";"XF0";"*d0pwWmP4rR==";"XT!l!>q^1";"*tp3m","*G0nZAZ7zNo==";"*ho==","*ihrV7nFP/OU/0iHXIupn76ey","X\\(<7es16";"*SHUIP9GT+k3y9EN=";"*k/VDYLX=";"*4EbpB1a/";"XdVLKU;:";"Xc?FGLF0";"XcWQ#ur$\'";"*sCYuToWBr+Kr";"*u9PbLal4Sbth50AX","*+o8KGMWIpkcL/qDRJIn4e+GoT/n5wCoC90xbVU/s3C+nHl84rBSZQR==";"Xsg";"*rD/LPnedzKoZydN=";"*o5qYXfq/l/u=";"XW/&G?nLh<Y","*+G==","Xr[kC9%PJP";"*dT2qYqYMttLefk31","*JS2p5fMal1Kp0d6=","X$\'1+(fOU","X\\U6$`A`XB","*PW/a","*CE+tHSX=";"*No==";"*x8oygdvdiiA=";"XHUoP\'ht";"*6G==","XrX@%!V\'2+[";"Xk-";"Xf7*Fmq$)p";"*vsKfCo==";"*sP1RyAW=";"X\'\'\"9KOu\"a`)E";"*cqgRBXGu";"*ivtWHO60","XRaZ<q0Rk$PA;$r","*0oh6IvKK3n8=","XDS\'FN^=1Cl/?<H6";"XKr`q/,1gtl6>4XB","*NG==","*TgrotlFoJjiwMR==","*SQ==";"*7B0ht+SEMR==","Xdc";"*z17vnwIvuR==";"*drglBR==","*FrOOMwFOeYF=","XdVWYu","*CCf2zL2O/Q==","Xhu`VJB(P","*3axzo36=","X.q[ma";"*f0e4f4ZAEM91vk8=";"XX<?\\gFf)P+KOA`3uA>-*&q89_o]KY,","X?c";"Xi4/O/$e_8","*rR==";"*2R==","*UtPzhsdAEe0=";"X,I4Ht","*AsZtalyrAP5t3se6+fdAMStHueDkrmBK","XA5`@0r$mQ";"XTG","XIm$:dQ6tE&^&_]";"XQI3u_NdLH$","Xj^","X\'Qco/IA5Vc";"X?fSuGr=c?";"*jQ==","*BAcq+yDBsqkqdyJE";"*HbC3rAC=";"*+0n/cA+UHDQp/DexqS4aUYW=";"XDq@,8";"X[[U11,4eH";"*zUpZP3D+hR==";"Xu%0.7Mc","X(k1$*he8eS+4a2U7Ql","*lCb8I6RtRG==";"X$31mt";"Xr@TKK#Cq/";"*eo==";"X1^8I1VWP$3";"*Ro==";"X";"*vf5TdMWk4pF4+G==","*Mo==";"XC?t9_?\\PDR","X&hGEBTXb87N]1","*EciS3JjwzQ==","XXGl5-qq>","XM&t\\3[mR","*Vsar9F+7UURv","X)(e8uefc#","XhnX&^+[*";"*AD3ZKSP6rQ==","X&tmn3";"*tuJY";"X-i","Xjf3F\\/#HeS*l";"*3/Q3wTFIaZJZBEnKGo==","*8EqVsdz8","X9^4;e(FhmR";"X%L7,[(6>Z8_pG<";"*JYG8i24byc9iPo==";"*QwwdFG==";"Xul";"X,-";"Xt%1f";"*CKlVcHWYjSu=";"*VUV1zyLYe3ty","X%ZBDG@u$";"XgBoY.^?sWWWn&`";"X+2","*iFnmYOAz+KLP2jUb","*+TFpLmHarDW=","XCj";"*+PcpMCaHoQ==","XaJ->/G);:G";"Xch","XT\\-#c","*R18=","X*ISkY","XCn\'-Au,ont9=((Dl.)ijX*k:>scX";"*qbI58L+4d4+/ree/Yhfk0LubF7vaFIlMsAw8Z99vxh5h";"Xi*\'W%kH","*cR==","X@o","XH0","*v6mLWZRGRaDfvRh8lwaI/iTJUO591imNHh6O68JqsBSh";"XubfS+-0";"*P8Japdew58o=","X&[RU!";"*FL+8bQ==","X&iip&_J\"4k";"X4P6G2/I[(","*uQ==","*QjkqpNe1UQ==";"*0o==","*37Zv78l1cN/67O5T","X]d1%@?P!WKDp[c","X!XqbNGY";"X!Wkd.]F\"";"XAM-b4r:.s","X!`SHV[$_Td0G2K/"}local function q(S)return o[S+(722150+-683283)]end for S,K in ipairs({{-48149-(-48150);955890+-955702},{-494472-(-494473);-571600+571649};{(439485336814%1710084398-(-333044))%8192615,1096754042%4458349}})do while K[-13322-(-13323)]<K[1017038-1017036]do o[K[174352234%9659471-481755]],o[K[221792330%9241347]],K[2432963089%11263718],K[517327+-517325]=o[K[106375-106373]],o[K[213986133%11262428]],K[418394-745431540%6834983]+1463604233%5998378,K[(567383010570%2602710598)%14179294]-(-390013+(493691+(-655614+551937)))end end do local S=table.insert local K=type local x=string.sub local e=string.len local m={z=-867758+867781,X=-1011170+1011190,K=293959-293897;o=950305292%10329405,["8"]=986144+(-1074106-(-88014));n=8655478%141893,q=1703701351%12906828;J=(1122687-1001707)-120937,D=914569-914552,Z=393970-393929,H=786304+-786254;B=901067895%4597285;P=267877467%(639537+(11384332-862309)),r=612492+(-1043111+430629),y=119256+-119225;S=((-1072157-(-233093))+818452)-(-20652);N=1290252164%8717920,["5"]=-614394+614420;T=(146905+613417)-760304;U=((40684750341-(-259260))%(23262148333%237511005))%7229202;["6"]=((418288+(136560290-(-304878)))-230013)%1945585+(597739+(426430+-1886634)),j=(-580194-(-502409))+77832,t=963918624%14604827,k=575050+-575043,u=901802740%10247758,["7"]=-998239-(-538343+-459941);p=1033272+-1033211,O=-625712+625725,["1"]=((462416-620952)+-386572)-(-545171);I=609945078%(796227+(466660+5668307));C=2459474660%13222982,e=1083874051%11409200,a=562492904%7922435;d=(182241+-575049)+392810,W=11696696%73104;i=-704570-(-704599),F=171544-171520,["0"]=734425812%14688516,b=-973744-(-973769),v=1749280663%9354442,V=7950119%50317;m=901887+-901843;Y=137136777%(278589+4995902),h=969660-969630,["4"]=(10768407599%117159023-993082)%11771485;E=(-12953-817812)-(-830823);s=-329715-(-329761);R=465851-465851;x=34160+-34145;M=-761923+761926,["/"]=22162782%(1370064806%14516214);["2"]=(-341029+(495327+283329532585%2698435559))%12350407;["9"]=-300620+300677;A=(989262470-((-1726824-(-414702))-(-977976+82185)))%12527579,g=-295185-(-295199);["3"]=207620-207582;l=952021-(750680+201340);["+"]=-979476-((-1425586-235031)-(-681104)),c=-786678+786712,Q=-124746+124762,f=2545082742%(13714170-(-912742));L=-38706-(-38745);w=536567-(617095-80577),G=24151944%(-600483+1775604507%11832112)}local Z=math.floor local A={["\'"]=-883491+(-161555-(-1045053));["0"]=872208-872142;g=2933806613%15944601;K=344237+-344236;["2"]=958881+-958824,A=-1041970+1042047;b=((1088115970461%37521620952)%1071821913)%15051250;a=845875+-845832;["="]=635238-635155;r=-235902+235975;["<"]=997063+-997011,["$"]=(-247565+13944)-((-184209+-64054)-(-565126+550563)),C=631385-631367,q=612201224%(2952476-(-203200));[":"]=588317+-588272,i=-687611-(-687650);n=691067364%5711300,["["]=1282257499%7866610,["]"]=133265156%3506977,["`"]=1060108965%6235935;X=2151739037%13972331,m=(-1542891-(137079+-1172718))+507263,[")"]=383305-383256,[","]=((96436+-337212)+(1667991310-(-959263)))%9701801,F=-451273-(202673854%6533133-598054);["8"]=913563+-913489;["\""]=(-1219783-((-25500+-605799)+289183))-(-877684);I=-937660+937728,["+"]=-822461-((1102375-377220)+(1047703+-2595354)),["4"]=(-386098+856934)-(-170073+((-652095+50235)+(2295324665-(-705736))%(485336+8767840))),T=-428566-(-982902+554289),j=163327+((301008-(-422661))+-886969),["5"]=(47122-872577)-(-825476);["%"]=(((-106966-(-169904))-(-90655))+1186426129)%6858842;["1"]=640994-((2452511-909215)-902342);["!"]=-777740+777773;["*"]=847635-370095487%1837054;W=242652507%4400099+-647038;G=893212-893137,["."]=-407668+407709,[";"]=970622-970619,["\\"]=-888442-(-1882583-(-994129)),B=1092214194%(((-1595913-(-950839))-1145234203%5204577)+12744230),Z=-982311-(-982378),["("]=(-353421-(987273+-1289224))-(381089+-432563),M=265383-265355;["#"]=2367646886%(14289155-836616),E=-407326-(-407368);R=(1531765-585269)-946450;u=599945981%5037319+-504955;p=-626028-(-626081),S=385508926%7854596+-633661;P=1354161986%(8432870-(513115+(282162-56509))),h=(1358467-19356962%9424776)+-851021;D=-604180+604211;t=-973744-(-973798),N=641467+-641447;["3"]=2233555663%11002625-22704,O=637628849%(-979440+14546010);J=36108131%5158303,l=1762259032%(2872127742%11543363),U=80502-80424,["9"]=2591550811%11833565;Y=326936264%5448937,V=1452145266%13571451;["-"]=-572233-(-572238),L=(-543559+457411961)%(7206557-(-407915));Q=-156881+156904,["?"]=-264571-(-264608),["&"]=275030708%1536484,o=(23427-247797)+224378;c=(518737+(-170930-752671))-(-404915);f=114539120%812334;["6"]=252215205%1528577;s=1041410+-1041348,["@"]=(-459668+1045020)-253808938%1229241;["/"]=-539302+(-827588+1366948);k=608368456%(7406270-332219),["^"]=((1204170-884548)+671061169)%4249245;_=839720749%4539031;[">"]=21813781%4362742,H=1783427%356679,e=2936761459%(3496831472%(2175234714%(552989+28474566))),["7"]=650992790%5516888;d=123793753%2947469}local W=o local v=string.char local n=table.concat for o=-994359-(-994360),#W,(49994206641%322624360)%12402208 do local q=W[o]if K(q)=="string"then local K=x(q,145945-145944,264486+-264485)if K=="*"then q=x(q,1922407670%11866714)local K=e(q)local A={}local d=-229911-(210088-440000)local t=(-54464+138210)+-83746 local X=255429-255429 while d<=K do local e=x(q,d,d)local W=m[e]if W then t=t+W*((48400+-48336)^(((-957401+306305093%1785659)-X)))X=X+(-783198-(-783199))if X==-4234+4238 then X=(-67680+326803188)%(1905235-(-570034))local K=Z(t/(-13243+2123190371%16850092))local x=Z((t%(65690631%305233))/(-118433-(-118689)))local e=t%(167175-166919)S(A,v(K,x,e))t=385638-385638 end elseif e=="="then S(A,v(Z(t/(1059508128%15812576))))if d>=K or x(q,d+514855039%((-927237+8836957)-(112262+-1079353)),d+850552633%3730494)~="="then S(A,v(Z((t%(245658-180122))/(333819-333563))))end break end d=d+(315840-315839)end W[o]=n(A)elseif K=="X"then q=x(q,-395089-(-395091))local K=e(q)local m={}local d=791078+-791077 while d<=K do local e=(K-d)+(453746-(705673+-251928))local W=e>=((371778+1023113856)-586092)%5497630-(146649+193708)and 2920631810%11729445 or e local n=919419894%10690929 local o=W>285990-285989 for S=-369747-(-390257+20510),(113660583825%1291776127)%8076334,448810+-448809 do local K if S<W then local e=x(q,d+S,d+S)K=A[e]if not K then o=false break end else K=-114509+114593 end n=n*(15560-15475)+K end if o then local K=Z(n/((-904648+5696195224)%27300545))%(398179706%8656075)local x=Z(n/(-83485-(-205432-(-56411))))%(364957-364701)local e=Z(n/(49669606%993387))%(629964031%7589925)local A=n%(10094809%3364851)if W==(1762406032-455642)%9035643 then S(m,v(K,x,e,A))elseif W==(452676-(-361039))+-813711 then S(m,v(K,x,e))elseif W==375812+-375809 then S(m,v(K,x))elseif W==326310-1765623250%12699978 then S(m,v(K))end end d=d+W end W[o]=n(m)end end end end local v,n do local S=math[q(500508+-539188)]local K={}local x=table[q(-424262-(-679033+293495))]local e={}local m=-720910+720912 local Z=string[q((1340493334%8219370+186739)-(546389-(-415075)))]local A=1120839434%7838038 local W=math[q(-803914-(-1265027-(-499861)))]for S=940595+((507017-640920)-806691),2116106028%12982244,-1038167-(-1038168)do K[S]=S end repeat local m=S(((1189353917-(-938005))%((805950-820424)+8337702)-(((-388625-276998)-590119)-(-1576257-(-974146))))+-723948,#K)local A=x(K,m)e[A]=Z(A-(-15298-(-15299)))until#K==1142441472%5950216 local o={}local function d()if#o==(133259843214%1049420929)%9563020 then A=((A*(-1044491-((642519+-1423796)-263419))+((134807+(6802958644229-(-353754)))-195841)))%(907688+35184371181144)repeat m=(m*(694637-694531))%(-824408-(-824665))until m~=960629-(-624106+1584734)local S=m%(143212-143180)local K=(3132654363-(-688114))%(460389+15859103)-((m-S))/(133766-(970511+-836777))local x=(W(A/(-658336-(-658338))^K)%(395874325557%4303069871))/((-1495320-(-818589))+(122401069891%2225592409)%9204992)^S local e=W((x%(762070-762069))*(4294056982-(-910314)))+W(x)local Z=e%(1826037067%14845297)local v=((e-Z))/(658409418%4949954)o={Z%(660233133%5197186-190255);((Z-Z%(743767+-743511)))/(-388021+388277),v%(-1045120-(286294+-1331670)),((v-v%(-996699-(-996955))))/(-297459+((1374150-(593104-(-193395)))-472912060%(-836395+7685991)))}end local S=#o local K=o[S]o[S]=nil return K end local t={}n=setmetatable({},{[q(76656-115355)]=t;[q(952345-991167)]=nil})function v(S,K)local x=t if(x[K])then return K else o={}local Z=e A=K%(2254955141%16702065+35184371912466)m=K%(1132952300%11925811)+315057062%2333756 local W=#S x[K]=q(739283-(1454546-676573))local v=142251844%790287 local n=q(437319-(1299342-(1527821-(1479724-775236))))for K=-836208-(-836209),W,811385-811384 do v=(((string[q(-910286-(-871457))](S,K)+d())+v))%(516156+(-804322+288422))n=n..Z[v+(-799564-(-799565))]end x[K]=n end return K end end local S={}S[n[v(q(-240461-(-201752)),(595979+-1590725)+12632372709473)]]={2055901120%9606888;-363300+373530;-284060+290191;-165782-(-166647);((-2574997-(-590667))-(-356089-611028))+1017335}S[n[v(q(686458-(523006-(-202137))),2906534838890-(-148753-758932))]]=210735+(471973+-682700)S[n[v(q(863362+-902181),-161735+(14241409712224-(55381-(-607982))))]]=2357536680%15209914 S[n[v(q(-606804+(-295758+863816)),4988044418596-298242)]]=117187-117185 S[n[v(q(387904-426675),3197569560396-(-560022))]]=(1730786150-(-774731))%(-303568+15763933)S[n[v(q(1021919+-1060608),-933177+24266422554388)]],S[n[v(q(((-201197-(-597066))+-637371)-(-202758)),452461+(-957514+34972822189192))]]=-130720+130724,474168+-474162 S[n[v(q(298715-337464),21088650750683-348382)]],S[n[v(q(1009140-1047999),129521673%(1867106-297089)+22339097620377)]],S[n[v(q(21583-60312),23761941856275-((((-791131+1080430)-486052)+106272)-957798))]]=(-937299+970831063)%4127207.5,(2094599792.75-191859)%(1343460981.25%13901151.25),3705938624.5%14647978.75 S[n[v(q(967169-1005907),3668319108043-(-999987))]]=((34684+413697500)-((24527583-928217)%2358222-2966355359%(3880161075%26293755)))%10620784 S[n[v(q((1018286-608392)+-448676),31396607889726-(-524515))]]=461142+-461137 S[n[v(q((768505131%9840132+-1610202)+596657),(-77815+23185615826485)-411155581%6412752)]]=(-1102277-(-886261))-(-216019)local K,x=nil,-208053-(-208053)function S.reset()K,x=nil,709528434%3512517 end function S.backpedaling()return K~=nil and K[n[v(q((((-419694-899106)-(-803541))+1521123)-1044606),2193830503466-318635)]]==n[v(q(871299-910162),30382754069552-408183)]end function S.halt(x)if S[n[v(q((((18083+(-1822113-(-99265)))-(-971197))+((428838-(-563549))+589656))+(-871617-15681)),((-892972+7163112832914)-(-53012))-(-508862))]]()and type(x)==n[v(q(1011653+-1050500),816620+26107627646866)]then pcall(x)end K=nil end function S.watch(x,e)if S[n[v(q(476566-(153111-(-362190))),3240781689754-587410)]]()and x>=K[n[v(q(958988+-997819),(-697616-(-243737))+27147814400425)]]+((-1100752-(-476711))+624041.5)then S[n[v(q(493833-532630),897948+11482469932796)]](e)end end function S.active()return K~=nil end function S.stage()return K and K[n[v(q(151998-190819),10192773537499-(-707481))]]or nil end local function e(S,K)return(((S[n[v(q(334295-373025),19774536686043-(-4091))]]-K[n[v(q(435750+(-311319-163122)),-154017+21944104517564)]]))^(-140114+((178407-(-536797-469510))-1044598))+((S[n[v(q(-595523-(-745794+189021)),614468+27554475971794)]]-K[n[v(q(296298-334986),15622187531211-(325823+-299007))]]))^(584304+-584302))+((S[n[v(q(308482-347337),25845+33475142578200)]]-K[n[v(q(-182292+(-578766-(-722255))),(922494+(494541+-1906954))+19737083761660)]]))^(-1043905+1043907)end function S.pack(K)local x=K[n[v(q((-841159-136507)+938826),28648591931487-((23333+416824)+-1101621))]](K[n[v(q(-812689-(-773946)),(331357+21827942541173)-211035)]],n[v(q((((397853+-187453)+-955110)+537610)-(-168344)),804576+16442275644868)])if type(x)~=n[v(q((806150+479620668)%9989668+-961452),-165853+28979014136500)]then return nil,n[v(q(240399-279111),972206236%6394732+1642599057734)]end local m,Z,A,W={},937314700%9373147,2619886304%11695921,185899062%1441078 for o,d in ipairs(K[n[v(q(-1024957+986263),-521461+23932261927086)]]or{})do local t=K[n[v(q(-1010873+972057),(22642626379257-(-352622+28879))-(-627673))]](d)and K[n[v(q(932920-971648),513805+(25497607524649-647847))]](d,n[v(q(472400+-511218),(30293348220172-(-133831))-799348)])if type(t)==n[v(q(-588397-(-549565)),-292753+10799870880496)]and e(t,x)<=((S[n[v(q(-88296-(-49571)),13039251109272-421551)]]+S[n[v(q((-844230+-24259)+829789),(-486245-372844)+4600933827514)]]))^(-782950-(-782952))then if K[n[v(q(278375+-317184),15069740699304-(-212976))]](d)then return nil,n[v(q((-797556+150718)+(-931310+142418661%1548125)),28625792483250-744487)]end if not K[n[v(q(170897-(4162512237%16513564-884515)),(-1302243-(-285507))+13442052297538)]](K[n[v(q(-1046618-(-1007752)),8115825330667-437456)]],d)then return nil,n[v(q((-12982+(474751+(-675424+-379354)))+(-326529-(-880678))),((105848-(-296389))-(-402840))+(17476+19224945706840))]end if e(t,x)<=S[n[v(q(-577199+538518),(-45703+-455031)+20823551089356)]]^(639282877%((3057684352%(16517996-22188810%2443339)-112661)-502247))then m[#m+(-145502-(-145503))]=d Z,A,W=Z+t[n[v(q(-627734-((-577660+((-340099+1558793)-429668))+-800276)),192918+5806603387407)]],A+t[n[v(q(396295-((271873-(16050053%151959-338161))+-80586)),(-46947-(-424317))+30459760013368)]],W+t[n[v(q(((794964+594138)-826541)-601374),31353608987991-(-36335))]]end end end if#m<S[n[v(q(-819068+780224),361935+(27945620678230-801549))]]then return nil,n[v(q(-468173-(-429365)),29255347639578-564297)]end local o=#m return{[n[v(q(((-439668-(-1526363-(769060+-1735542)))+-83948)+-75066),-438787+15471096895422)]]={[n[v(q((196003+-849993)+615144),8888137596634-(-155961))]]=Z/o,[n[v(q(581603-620446),30388771967844-36986)]]=A/o;[n[v(q(2766325006%13428036-(-782732-(-971134))),-966919+11342041823791)]]=W/o},[n[v(q(508267+-546998),30857690940676-866374)]]=m,[n[v(q(-871072-(280996+-1113257)),5395194227922-(-769340))]]=o}end function S.in_reach(K,x,m)local Z=1990064285%10642055 for x,A in ipairs(x[n[v(q(-321555-(-282802)),952883946%6307347+31448510129550)]])do local W=K[n[v(q(-808499-(-769711)),655231+24529210934856)]](A,n[v(q(-481818-(191594+-634607)),20914156459864-(-105203))])if type(W)==n[v(q((1181221-591915)-628121),8278545127791-872895)]and e(W,m)<=S[n[v(q(((1801438-634538)-697240)+-508505),-300292+13314581379094)]]^(444423817%8080433)then Z=Z+((-128937+-565056)-(-693994))end end return Z end local function m(S,K,x,e)local m=math[n[v(q(-784845+746075),6207799561476-355621)]](x[n[v(q(-98574-(-59858)),24293913117785-801121)]]-K[n[v(q(-262668-(-223936)),8260034466457-416310)]],x[n[v(q(336360-1600821882%14682997),8247055437423-580844)]]-K[n[v(q(-940640+901791),27572975049326-(((1849250-608914)-(-309959))-1008349))]])if x[n[v(q(504652+-543371),722069+7362035290336)]]==K[n[v(q(485454+-524147),-678346+30791253337008)]]and x[n[v(q((337569+(255316-471571))-160088),5249666333788-623658)]]==K[n[v(q((-75263-964660)+1001067),-179905+(30535922006243-(-523846+406574)))]]then m=-929664+929664 end for x,Z in ipairs({(289301+-1240328)+951027;-82154+82154.5;93675+-93675.5,(660723+-1215258)+554536;-237529-(-489044+251516);380411+-380409.5,205574.5-205576;math[n[v(q(-561042+522201),(1583617-739306)+8628788521473)]]})do local A=m+Z local W={[n[v(q(-546658+507824),171399+517360061395)]]=K[n[v(q(-905949-(-867123)),31180573857275-987756)]]+math[n[v(q(-780284-(-645412-96120)),25492651560583-(-639274+1954646635%13960283))]](A)*e;[n[v(q(-300711+261920),1035044+(26632659517833-(-455498)))]]=K[n[v(q(358901+-397736),10146965986862-(-854571))]]+math[n[v(q(-221739-(-182963)),15018350830180-861200)]](A)*e;[n[v(q(-348759-(126665+-436633)),22053586208704-(-803430))]]=K[n[v(q(-227790+188987),39727+2679479416779)]]}if S[n[v(q(638147+(265692-942653)),28245828821176-716193)]](W[n[v(q(844799-883533),9478720313987-(-320415))]],W[n[v(q(-277833-(-239088)),345026+6007244023499)]],W[n[v(q(-406406-(-367620)),22274713575321-576137)]])and((not S[n[v(q(-347741-((163527014064%3406817160)%15552981+-813686)),670317+18386803271770)]]or S[n[v(q(-917841-(-879043)),-339539+(16553+25925042137529))]](W)))then return W end end return nil end local function Z(e,m,Z)if K and K[n[v(q(-666877-(-628193)),791915+33137555285909)]]then e[n[v(q(110896+-149696),20273353829162-2145984539%(3125628821%23077115))]]()end if S[n[v(q(893057-931853),906377678297-(-942107))]]()then e[n[v(q(-19302-19463),979858+26032801944451)]]()end K=nil if Z then x=m+S[n[v(q(-913192-(-874496)),(476935+3716817527131)-(974961+(-508206-305110)))]]end end local function A(K,x,e)local m,Z=K[n[v(q(-800611+761864),55693552804%(836856794293%9298560669))]]-x[n[v(q(((-489871-(-651960))+((798243-407695)+-434230))-157188),815273+26021534925566)]],K[n[v(q(501933-2050822520%8437374),522610+3037655941000)]]-x[n[v(q(498694+-537473),34099556811846-(-423183))]]local A=math[n[v(q(610240+-649070),29967610734217-467723)]](m*m+Z*Z)if A<.05 then return nil end e=e or S[n[v(q(81129+-119893),7696356191134-221518)]]return{[n[v(q(1021115+-1059979),981482+4166838690448)]]=K[n[v(q((143447+-1063406)+(1515370-634173)),863916+26665990398329)]]+(m/A)*e,[n[v(q(-355894-(-317058)),30487384019430-(-800843-(-967080)))]]=K[n[v(q(-870740+(833755-1723)),-851620+(((31993069775358-733250)-626932)-447215))]]+(Z/A)*e;[n[v(q(190931-229642),30542197120477-600423)]]=K[n[v(q((298176426-299670)%(593813-(-618897))-801564),33489020243805-(-460079))]]}end S[n[v(q(65598-104364),9181318156039-(-416562))]]=A local function W(K,x,e)local m=K[n[v(q(358012-396802),-51013+24213739042792)]]or K[n[v(q(-58369+19682),((-267941-589499)+364916754)%(2272365804%(3421730084%24160514))+20409363381556)]]for S=S[n[v(q(-815512+776664),33428567519406-685080)]],S[n[v(q(-601954-(-563199)),29996535280183-(-919074))]],1027254-1027255 do local Z=A(x,e,S)if not Z then return nil end if K[n[v(q(827995-866853),29714757379191-1006457)]](Z[n[v(q(88002-126793),(-492131-((-643879+817820)-444650))+4111870265790)]],Z[n[v(q((-1231203-(-492737))-(416882+-1116631)),592522+27372176221477)]],Z[n[v(q(-16797-22067),16878219044596-(-597531))]])and((not m or m(Z)))then return Z,S end end return nil end S[n[v(q(112488+-151170),17552674991441-218871)]]=W function S.tick(e)local A,o=e[n[v(q(943719-1132605806%16889899),16299127415415-714825)]],e[n[v(q(-687835+649063),-112597+(1007554+20572984143621))]]if type(o)~=n[v(q(-465526+426775),3923590856541-344309)]then return nil end if K and K[n[v(q(-472826+434123),6633539321876-634825)]]==n[v(q(540510-579302),(21284132341309-234435)-908505982%(9277170-1024602))]then if not e[n[v(q((-641038+910042)+-307730),(33994860924149-(-1827704-(-837536)))-19367)]]()then if A-K[n[v(q((152027+-964993)+774260),9487850835953-(-292469))]]>S[n[v(q(488308-527067),((407224-((-934906-(-924159))-78497))+-548581)+617524138868)]]then Z(e,A,false)return nil end e[n[v(q((-170630+(-969033+1201603))-100733),15297339099399-(-610730))]]()return n[v(q(548873+-587711),25147773225176-(-270744))]end local x,m=W(e,o,K[n[v(q(421874-460694),220216784566-(-733027))]])if not x then Z(e,A,false)return nil end if e[n[v(q(-920095+881409),8.3006975939523e+14%(798548+20245603383094))]]then local m=e[n[v(q(282733+-321518),22755701927815-973284)]](x)if m==false or(m==nil and A-K[n[v(q(864828-903634),123728+23796892220203)]]>S[n[v(q((226064+150113111%(381087+(505180-(-856108))))-795554028%(844063852%4355859)),619019+25833313638634)]]+S[n[v(q(-889414+850620),35116809933904-(-182943))]])then Z(e,A,false)return nil end if m==nil then return n[v(q(-749773-((-652153+252374)-311161)),579349+82665589964380%2431341137287)]end end e[n[v(q((430544-(-383241))+-852602),(-1485734-(-684387))+15599220095861)]]()local d=(S[n[v(q(-1041574+1002853),4088098037426-(-980768))]]*m)/S[n[v(q((502145+-672808)-(-131927)),721232+9672848207367)]]K={[n[v(q(997159-1035946),-352643+27487963700094)]]=n[v(q(832546+-871287),-100414+22349459013092)];[n[v(q(864435+-903142),17491061464761-(-85158))]]=A+d,[n[v(q(424849+(-363794-99880)),(202505+-450187)+30990427160691)]]=A+math[n[v(q(-948882+2003748684%11065407),24026533425106-(-138717-((((2185966-796969)-427034)+-2121149)-(-230243))))]](S[n[v(q(-602351+(542307-(-21326))),(12989508151363-324072)-506667)]],d/(89275-89273));[n[v(q(249563+-288414),-176101+32444972400194)]]=false}return n[v(q(926286+-964999),-159915+(17522974375403-(132409-(-517004+592818))))]end if K and K[n[v(q(-110772+72004),295126+33896825936418)]]==n[v(q(-996646+957794),-574742+13542991156419)]then local S=e[n[v(q(-438001+399268),14096253781149-(-965203+754124))]]or e[n[v(q(427154-(977582+-511736)),-615771+18292617982622)]]if A>=K[n[v(q(608702-647417),(-3647+-842420)+7276134979578)]]or(S and not S(o))then Z(e,A,false)return nil end if not K[n[v(q(-833490+794706),1204847320862-(-707152))]]and A>=K[n[v(q(-629994-(-591219)),31183722283984-174817)]]then K[n[v(q(38857-77611),-999809+((-3672+(689961+3018505138286))-1038267))]]=true e[n[v(q(263989+-302711),8641471883622-(-584744))]]()end return n[v(q(-696595+657875),438723544174-(679268-1022374))]end local d,t=S[n[v(q((1320424565%13888918+-1986767)+970555),(1336531286-(-900797+1665184))%9142069+7511770654211)]](e)if not d then if K then Z(e,A,true)end return nil,t end if not K then if A<x then return nil,n[v(q(276388+-315155),360276+25999904436850)]end if not e[n[v(q(1018737+-1057451),28290395634611-(-579987))]]()then return nil,n[v(q(565145-603925),(-220752-(-128805))+32337610518880)]end K={[n[v(q(142826+-181549),15537144575235-(-908171))]]=n[v(q(673278+-712005),10155389934441-(-849179))];[n[v(q(396989+-435767),-39180+(372847+((-746785+806595)+13229313091887)))]]=A}end if A-K[n[v(q(-747966+569125527%2800080),1192539242506-(-11290+-288134))]]>S[n[v(q(-718120+679337),21435595051116-865220)]]then Z(e,A,true)return nil,n[v(q(((371878+((((736069-(-351718))-971888)+-1512306)-(-445146)))+(2043670258-(-963072))%11818425)-(-494805)),1039391+10526498095282)]end if S[n[v(q(-289149-(-250412)),4377599062410-(-493568))]](e,d,o)>=S[n[v(q(-570118+531308),((1102531-((849977+-623090)-(-430088)))+-1406983)+33799526535945)]]then if e[n[v(q(-43110+213865981%14257445),255951+17896106148410)]]and not e[n[v(q(-910965+872163),24257394220509-(-319241))]](o)then Z(e,A,true)return nil,n[v(q(-663443-(-624682)),28567817713068-169163)]end local S,x=e[n[v(q(921034-959876),45683822274741%11420957013398)]]()if S and e[n[v(q(911426+((213292+491403)+-1654816)),(1246419887%14651623+34390684881675)-(-750482))]](S,x)then if K[n[v(q(149627-188396),29847095228651-(-370920))]]then e[n[v(q(-395585+356758),239438+30561721461889)]]()end K={[n[v(q(-481472-(-442673)),-223621+7106184545357)]]=n[v(q(384529+-423212),24397+8142583880665)],[n[v(q(-73454+34697),391625+813270619908)]]=A,[n[v(q(3506242687%14486236-612352),-590051+2375748783284)]]=d[n[v(q((1315290-535483)+-818668),1021459+28784358244405)]]}return n[v(q(546103-584942),((-959826+-458715)-(-804975))+499404094983)]end Z(e,A,true)return nil,n[v(q((((-209661+721052)-((920316+-1709310)-(-205940)))-347372)+-785777),383011+34826309217299)]end local X=m(e,d[n[v(q(-488199-(-449459)),31129948814452-1045406)]],o,S[n[v(q(71249-110099),55498+31975702321303)]])if not X then Z(e,A,true)return nil,n[v(q(1028119+-1066821),19741754849848-828403)]end if e[n[v(q(1020079+-1058868),-705472+(44583+(-177452+9334643909410)))]](X,function()return K~=nil and K[n[v(q(-998482+(230606+729039)),-583258+7224987220898)]]==n[v(q(-171411-(-132558)),-1045261+35145505480707)]end)then K[n[v(q(-987083-(-1666660-(-563455+(-174205-(-19344))))),23223695137748-836160)]]=true return n[v(q((-1177679-(-994814))+144102),(837646+25813383473742)-(-683953))]end return n[v(q((-489342+-419946)-(-870481)),590362+(-419493+5744308431425))]end return S end)(...)
+-- Auto Dungeon 0.54.0 NOVA PACKS (user 2026-12-06: "Create a GUI checkbox to enable/disable 'Nova Packs' and
+-- implement logic that will run up into Frost Nova spell range of an enemy mob pack that the tank has threat on,
+-- cast Frost Nova then move the player back performing a jump at the same time; only use this logic when the
+-- tank has threat on the enemy targets when enabled").
+--
+-- One pass, decided here and carried out by the host (main.lua) through ctx:
+--   approach  walk (AXIOM, a re-aimed chase walk) toward the pack's centre until MIN_PACK of its enemies stand
+--             within NOVA_YD of us - at most APPROACH_S seconds;
+--   cast      Frost Nova (instant, no facing) the moment they do;
+--   0.56.0 (user: "For Nova Packs mage action use logic similar to the Mage logic in the Zygor Questing and
+--   Polestar Questing for moving the player") - their movement/locks.lua backpedal after Frost Nova:
+--   settle    our walk is released and seen to stop (AXIOM idle and not moving) - at most SETTLE_S, else the
+--             pass ends without a back-off;
+--   backpedal the backward key (core.input.move_backward_start, live stub core.lua 4264) for BACKPEDAL_S, one
+--             jump JUMP_AT s in (core.input.jump), then move_backward_stop (core.lua 4270). The approach walk
+--             left us facing the pack, so backward is away from it. Not started when the spot BACKPEDAL_YD
+--             behind us (away from the pack) is unsafe or outside the party leash; ended early when we leave
+--             the leash. M.watch() releases the key if the host stops ticking the pass.
+-- Travel stays on AXIOM; the back-off is the short local combat step the questing products take after a Nova.
+-- The pack is the enemies within PACK_YD of the tank that the tank holds (engagement.tank_attacking: their
+-- current victim is the tank, else the tank's threat situation). Any enemy near the pack that the tank does
+-- not hold, or one under a crowd control Frost Nova's damage would break, and nothing starts (a pass under way
+-- is dropped). A dropped approach waits RETRY_S before the next try. Travel is AXIOM only (ctx.walk); the jump
+-- is core.input.jump (live stub core.lua: "Makes the player character jump").
+local M = {}
+
+M.NOVA_IDS = { 27088, 10230, 6131, 865, 122 }   -- Frost Nova ranks, highest first (main.lua NOVA_IDS)
+M.NOVA_YD = 8          -- an enemy counts as in range within this (Frost Nova's radius is 10 yd: 2 yd margin)
+M.PACK_YD = 10         -- the pack: held enemies within this of the tank
+M.MIN_PACK = 2         -- a pack is at least this many held enemies
+-- 0.67.0 (audit S2): 1 yd (was 4) - AXIOM ends a walk up to 5 yd short of its goal, so a goal 4 yd short of the
+-- centre could stop 9 yd out, past NOVA_YD, and the pass timed out after APPROACH_S with nothing cast
+M.APPROACH_YD = 1      -- the approach aims this far short of the pack's centre
+M.APPROACH_S, M.RETRY_S = 4, 6
+-- 0.68.0 (user: "Move player less distance backward"): 1.25 s for 5 yd (was 2.5 s for 10 yd), jump still at 0.75 s
+M.SETTLE_S, M.BACKPEDAL_S, M.JUMP_AT = 1.5, 1.25, 0.75   -- 0.56.0: Zygor / Polestar Frost Nova backpedal
+M.LINE_WAIT_S = 1.0   -- 0.64.0: how long the wall check of the way back may take before the backpedal is skipped
+M.BACKPEDAL_YD = 5     -- the spot this far behind us (away from the pack) must be safe and leashed
+-- 0.67.0 (audit T1): the back-off is checked against ctx.back_leash (wider than the 8 yd combat leash, which a spot
+-- 14 yd from the pack's centre almost never met) and shortened down to MIN_BACK_YD to fit it
+M.MIN_BACK_YD = 3
+
+local state, retry_at = nil, 0
+
+function M.reset() state, retry_at = nil, 0 end
+--- True while the backward key is held by us.
+function M.backpedaling() return state ~= nil and state.stage == "backpedal" end
+--- Ends the pass; `stop_key` releases the backward key when it is held.
+function M.halt(stop_key)
+    if M.backpedaling() and type(stop_key) == "function" then pcall(stop_key) end
+    state = nil
+end
+--- Watchdog, every frame of the host: the key never outlives BACKPEDAL_S (+0.5 s) when ticks stop.
+function M.watch(now, stop_key)
+    if M.backpedaling() and now >= state.until_at + 0.5 then M.halt(stop_key) end
+end
+function M.active() return state ~= nil end
+function M.stage() return state and state.stage or nil end
+
+local function d2(a, b) return (a.x - b.x) ^ 2 + (a.y - b.y) ^ 2 + (a.z - b.z) ^ 2 end
+
+--- The held pack: { center, members (units), count }, or nil with a reason.
+function M.pack(ctx)
+    local tank_pos = ctx.unit(ctx.tank, "get_position")
+    if type(tank_pos) ~= "table" then return nil, "no tank" end
+    local members, sx, sy, sz = {}, 0, 0, 0
+    for _, enemy in ipairs(ctx.enemies or {}) do
+        local pos = ctx.alive(enemy) and ctx.unit(enemy, "get_position")
+        if type(pos) == "table" and d2(pos, tank_pos) <= (M.PACK_YD + M.NOVA_YD) ^ 2 then
+            -- near the pack: every one of them must be the tank's and free to be hit
+            if ctx.controlled(enemy) then return nil, "crowd control" end
+            if not ctx.tank_attacking(ctx.tank, enemy) then return nil, "not held" end
+            if d2(pos, tank_pos) <= M.PACK_YD ^ 2 then
+                members[#members + 1] = enemy
+                sx, sy, sz = sx + pos.x, sy + pos.y, sz + pos.z
+            end
+        end
+    end
+    if #members < M.MIN_PACK then return nil, "no pack" end
+    local n = #members
+    return { center = { x = sx / n, y = sy / n, z = sz / n }, members = members, count = n }
+end
+
+--- How many of the pack stand within NOVA_YD of `at`.
+function M.in_reach(ctx, pack, at)
+    local n = 0
+    for _, enemy in ipairs(pack.members) do
+        local pos = ctx.unit(enemy, "get_position")
+        if type(pos) == "table" and d2(pos, at) <= M.NOVA_YD ^ 2 then n = n + 1 end
+    end
+    return n
+end
+
+--- A point `yards` from `center` toward `from` (the side we stand on), else round the circle; safe and leashed.
+local function point_from(ctx, center, from, yards)
+    local base = math.atan2(from.y - center.y, from.x - center.x)
+    if from.x == center.x and from.y == center.y then base = 0 end
+    for _, turn in ipairs({ 0, 0.5, -0.5, 1, -1, 1.5, -1.5, math.pi }) do
+        local a = base + turn
+        local p = { x = center.x + math.cos(a) * yards, y = center.y + math.sin(a) * yards, z = center.z }
+        if ctx.safe_point(p.x, p.y, p.z) and (not ctx.in_leash or ctx.in_leash(p)) then return p end
+    end
+    return nil
+end
+
+local function drop(ctx, now, wait)
+    if state and state.walked then ctx.release() end
+    if M.backpedaling() then ctx.back_stop() end
+    state = nil
+    if wait then retry_at = now + M.RETRY_S end
+end
+
+--- The spot `yards` (default BACKPEDAL_YD) from `origin`, straight away from `center`.
+local function behind(origin, center, yards)
+    local dx, dy = origin.x - center.x, origin.y - center.y
+    local l = math.sqrt(dx * dx + dy * dy)
+    if l < 0.05 then return nil end
+    yards = yards or M.BACKPEDAL_YD
+    return { x = origin.x + dx / l * yards, y = origin.y + dy / l * yards, z = origin.z }
+end
+M.behind = behind
+
+--- The farthest safe back-off spot (BACKPEDAL_YD down to MIN_BACK_YD) inside the back-off leash, or nil.
+local function back_spot(ctx, origin, center)
+    local leash = ctx.back_leash or ctx.in_leash
+    for yards = M.BACKPEDAL_YD, M.MIN_BACK_YD, -1 do
+        local spot = behind(origin, center, yards)
+        if not spot then return nil end
+        if ctx.safe_point(spot.x, spot.y, spot.z) and (not leash or leash(spot)) then return spot, yards end
+    end
+    return nil
+end
+M.back_spot = back_spot
+
+--- One tick. Returns a status label while Nova Packs acts (the caller does nothing else this tick), else nil.
+function M.tick(ctx)
+    local now, origin = ctx.now, ctx.origin
+    if type(origin) ~= "table" then return nil end
+    if state and state.stage == "settle" then
+        if not ctx.idle() then
+            if now - state.cast_at > M.SETTLE_S then drop(ctx, now, false) return nil end
+            ctx.release()
+            return "Nova Packs: stopping to back away"
+        end
+        local spot, yards = back_spot(ctx, origin, state.center)
+        if not spot then
+            drop(ctx, now, false)
+            return nil
+        end
+        -- 0.64.0 (user: "avoid running into walls"): the backward key walks a straight line, so it goes only when
+        -- AXIOM says the straight line to the spot behind is the walk (no wall, door frame or pillar in the way)
+        if ctx.line_clear then
+            local clear = ctx.line_clear(spot)
+            if clear == false or (clear == nil and now - state.cast_at > M.SETTLE_S + M.LINE_WAIT_S) then
+                drop(ctx, now, false)
+                return nil
+            end
+            if clear == nil then return "Nova Packs: checking the way back" end
+        end
+        ctx.back_start()
+        -- a shortened back-off is backed for its share of BACKPEDAL_S
+        local seconds = M.BACKPEDAL_S * yards / M.BACKPEDAL_YD
+        state = { stage = "backpedal", until_at = now + seconds, jump_at = now + math.min(M.JUMP_AT, seconds / 2), jumped = false }
+        return "Nova Packs: backing away"
+    end
+    if state and state.stage == "backpedal" then
+        local leash = ctx.back_leash or ctx.in_leash
+        if now >= state.until_at or (leash and not leash(origin)) then
+            drop(ctx, now, false)
+            return nil
+        end
+        if not state.jumped and now >= state.jump_at then
+            state.jumped = true
+            ctx.jump()                                   -- once, while backing away
+        end
+        return "Nova Packs: backing away"
+    end
+    local pack, why = M.pack(ctx)
+    if not pack then
+        if state then drop(ctx, now, true) end
+        return nil, why
+    end
+    if not state then
+        if now < retry_at then return nil, "retry" end
+        if not ctx.nova() then return nil, "nova not ready" end
+        state = { stage = "approach", started = now }
+    end
+    if now - state.started > M.APPROACH_S then
+        drop(ctx, now, true)
+        return nil, "approach timed out"
+    end
+    if M.in_reach(ctx, pack, origin) >= M.MIN_PACK then
+        -- 0.67.0 (audit S3): Frost Nova's circle is around US - a sheep or an unpulled mob within its reach (not only
+        -- near the tank) would be broken / pulled
+        if ctx.nova_clear and not ctx.nova_clear(origin) then
+            drop(ctx, now, true)
+            return nil, "nova unsafe"
+        end
+        local spell, id = ctx.nova()
+        if spell and ctx.cast(spell, id) then
+            if state.walked then ctx.release() end
+            state = { stage = "settle", cast_at = now, center = pack.center }
+            return "Frost Nova on the pack"
+        end
+        drop(ctx, now, true)
+        return nil, "cast refused"
+    end
+    local goal = point_from(ctx, pack.center, origin, M.APPROACH_YD)
+    if not goal then drop(ctx, now, true) return nil, "no approach point" end
+    if ctx.walk(goal, function() return state ~= nil and state.stage == "approach" end) then
+        state.walked = true
+        return "Nova Packs: moving into Frost Nova range"
+    end
+    return "Nova Packs: moving into Frost Nova range"
+end
+
+return M

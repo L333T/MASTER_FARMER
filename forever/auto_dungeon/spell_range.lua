@@ -1,1 +1,187 @@
-return(function(...)local K={"GMGe";"GTB8Vlt*=","GL*uOM";"GPjQihK(ms36QQnI9k";"+l4u=";"+RTuqZNmt","G^R;H=noP","+tvT5cgd=";"+g4Od+09a";"+ETax73sD","+V8IRq74Y","+xlUINht7fa==","GL%;Q$";"+t+0G3oKFAclPAOUPCh+=","+McunH+P0","+yMkZ/+/W6h==";"+Jg6merzN";"+VDvqegyNO5==","GHeGdN\',","G","+vag+xE2BLa==","+r63Z6AMq","+mlA71Mgm","+zzvNHOhLqB==","+VDvmzVyYtblIebu=";"+BCwxvYWB","+Jglczbvm"}for J,j in ipairs({{300231355%(659797367%(((82269653612501%(702042+478311320669))%(1960865619-583208))%26480722));(147368+(-1263803-(-341490)))-(-774972)};{929670226%(5396747-771522),642536261%6693086};{(202471+3644005377%36504616)%1375039;2042672462%10583795}})do while j[203376118%3987767]<j[-342070-(-342072)]do K[j[(-445843-(-984330))-538486]],K[j[609431348%(12047+(11381218-885828))]],j[-269934-((-725483-32188)+(133498+354238))],j[(-838208+2551863310)%13082180]=K[j[-687560+1133050893%6256151]],K[j[191243546%1318921]],j[2000361181%16131945]+(-583093-(-583094)),j[-721149-(-721151)]-((-890998-59983)+(204394607678%(2106811312-(443603+-837333)))%(1003380+(-910011+((-752947+(75672-(-1025938)))+13760486))))end end local function Q(J)return K[J+(-366251+(-593757-(-1000104)))]end do local J=string.len local j=table.concat local B=string.char local t={[";"]=-279899-(-279917);C=368707-368672;["3"]=2005739835%8427478;U=-1010379+1010391,V=503998-503915,K=150650321%(1485444-519737),["*"]=102120+-102040,n=-55429+55434,m=(151240-(510782+-910295))-550704;P=1855612898%8671088;S=-877748+877818;t=-654788-(-654829),["5"]=(-104862-(-1038743))+-933820,["\\"]=815194+(76947-892122);d=1273786625%10704089,["]"]=324254255%3117829;["$"]=-754194-(-754205);["<"]=-431124+50138021%6213355;h=405185+-405181,["8"]=(70238663115%798229931)%6392412,Y=-493950-(-494029);["."]=(-303204-(32200+-792988))+-457568,[":"]=-562726-(((-543772+891192)+(-269909+-1614311))-(-974036)),i=162837+-162800,l=1658533285%7211014;["#"]=((524798+-622821)-208080)+306147,["^"]=-664204+664224;F=513691+(1031557+(35530+-1580769)),_=-198572-(-276966+78313),["-"]=((1245003342%6765825-813674)+696042)-(-26130),[","]=-909630+909684,R=608878+-608810,["\""]=-335291-(478924+-814279),u=682905+-682845;["`"]=604924+-604896;["%"]=523302355%(1568230398%16226712),["/"]=1140620976%(5088682-150929),["9"]=-583839+583860;["7"]=129604837%10800403;["["]=127078548%(9691545-(87644-985976));["?"]=492736+(-1384161-(-1615855-(-873163-(-148792))));M=((119014-(-556529+295318))-222431)+-157720,E=1106751415%6434601,q=26619995%5139305+-923414,["0"]=(2556979933-(-144969))%(2741310005%(63197+16590234));r=111372+-111349;N=-456424+456431,[")"]=((((435614-(1159784-798912))+10501873771160)%(-1016010+44126570076))%596276224)%15928861,I=(-217561+117289960)%1104456;O=996917-996892,["@"]=696002+-695926;Z=510103+-510030;A=-23601+23618,["="]=-298437-(-298483),o=410159674%2950789;p=51841-51757;["\'"]=750968+-750932,["1"]=398395890%5042985,b=1003849-1003791;j=-828061+828123;["4"]=397736061%3370644;L=-279609-(-279640),f=277623899%2119266,k=53564-53519;X=267991+-267924,Q=175303-175297;["+"]=((-414355+-421830)+-150100)-(-986327),G=377501251%3528049;a=-1015328+1015342,J=(-711469+(-369524+231778))+849237,c=((-619452+224859)-301915)-(-696508);W=(270898+-542475)+271627;T=416838973%3932443,["&"]=2338933623%16356179,[">"]=-174301-(-174314);e=-601221-(-601299);B=-656891+(1972836980-153943)%15903436,["6"]=2930154310%15669274;["2"]=1668578017%7414487+-318395;D=958039+-957987,H=556484-556452,s=669599-(242085016%(1962376453%10212541)+417968928%(((2645386211-966566)-(259367705%((973786-273970)+15497467)-1012711))%11847454)),["!"]=-693491+693568,g=231600398%1362355;["("]=(-962725-(-15929))-(-946823)}local p=string.sub local Q=K local u={N=(-837275+676580)-(42925355%916589-922993),D=(896977+(324028+(-3047070-(-838216))))+987902;X=503101976%10267387;z=(66893001-246592)%2380228;["3"]=1008852+((-222100-(-274259))+-1060972),b=1709947646%(137350+10289160);x=-533334-(-533353);h=1133144298%4532577,a=638648+-638616;W=485431-485421;e=46672-46645;f=2199721959%9242529;F=-720338-((-378685+143940)-(-648595+1134197)),["+"]=719520-719512,V=-914326-(-914349);Z=(-398968+-374610)-(-773641);k=1372437558%5624744;p=-875003-(-875014),["7"]=25190397%1095234;C=791240091%3177671;E=-328239+328279,["1"]=-617056-(-617099),I=110897315%(-202501+(-609248+10893320)),B=1105124411%(((-658757+549030)-425027)+((416960058301-(-774976))%(629860490151%3705153357-(-365538)))%16861512);s=581680318%9233020;U=753346-753284;["0"]=1028318+-1028276;q=-181754-(-621813-(-440018));Y=2542840800%(43038890%27438766)+(-835092+814537),t=(((-1531645-(-711236))-(-40710))-(-208778))+570950,J=3036231908%13801054,A=859600+-859565,P=877763-877759,R=1402768848%(-68370+15483412);M=-42942+42943;Q=(-1251416-(-616629))-(-634794),c=-932888+932934,T=-574873-(-574925);j=(-635880+324730)-(-311153),S=133246-(-754042-(1014078+-1901317)),u=694058-1978852344%((2814898513-(-499535))%24827058),["2"]=135911531%(825381387%15978954),O=-993533-(-993563);g=(333887-(-981770))%12773,L=319149+-319099,["8"]=208750+(753790+-962496);v=726434-(179220-(-547153));["/"]=(-1027119-(-380197))+646973,n=((922708+-1482005)-(-454871))+(112013-7573),H=506582+-506522;["6"]=47944+-47923,i=-643306+643324,w=2967872071%(1048934226%32263939);d=75330-75274,G=749824706%7730151;l=-163600+163605,m=(3799831640-299582)%15765693,["9"]=672887-672863,["5"]=-803677-(-803677);r=833453-833398,["4"]=-439465+439519;o=-896987+897023;K=1285193219%8134134,y=1078272775%5558107}local X=math.floor local k=type local x=table.insert for K=499349809%3467707,#Q,69283-(595736-526454)do local e=Q[K]if k(e)=="string"then local k=p(e,-128162+1781327555%9087752,-685478+685479)if k=="+"then e=p(e,-966488-(-966490))local t=J(e)local k={}local l=-195604-(-195605)local E=2038835000%((31494497-1056431117%5050611)%20525659-(-78755))local h=933271848%(7819850-(-821556))while l<=t do local J=p(e,l,l)local j=u[J]if j then E=E+j*((-12369+12433)^(((-886171+886174)-h)))h=h+1548752701%7039785 if h==47698484%2981155 then h=987359-987359 local J=X(E/(738733+-673197))local j=X((E%(678797656%(4827426-(-314484))))/((-372519+348433)-(84965-(1025917-916610))))local t=E%(848700304%(981722900%19150414))x(k,B(J,j,t))E=1309840290%11907639 end elseif J=="="then x(k,B(X(E/(604552364%7651732))))if l>=t or p(e,l+(-156045-(57815+(-575851+((((-156143-(-318688))-782624)+1250138)+-268069)))),l+1845710375%(10446798-932827))~="="then x(k,B(X((E%(2797945698%16172947+(533425+-493756)))/(-317432-(-317688)))))end break end l=l+1322183397%6418366 end Q[K]=j(k)elseif k=="G"then e=p(e,-898984+898986)local u=J(e)local k={}local l=610675239%16070401 while l<=u do local J=(u-l)+(-130953+(-348555+70893547375)%(958903973-844631))%(4083374488%18254012)local j=J>=865102-(215559+(15483040-717892))%14115610 and 511-506 or J local K=-383036+383036 local Q=j>-689256+689257 for J=234746-234746,683163+-683159,375021641%1768970 do local B if J<j then local j=p(e,l+J,l+J)B=t[j]if not B then Q=false break end else B=-299276-(-299360)end K=K*(523095+(-238-522772))+B end if Q then local J=X(K/(2815504018%20280629))%(223650816%5591264)local t=X(K/(1082573-1017037))%((93167+(630932323-417842))%(296322+((984427+(1040133+6835980))-398426)))local p=X(K/(43899736%1829145))%((17080142151%(65774887964%747491392))%(-179638+16426993))local Q=K%(-46294+46550)if j==-471030+471035 then x(k,B(J,t,p,Q))elseif j==-313978+313982 then x(k,B(J,t,p))elseif j==(-285729+(((-221519-(-790983))+1469067737)-((-889503-1897858618%15425438)-(-675910+7545))))%7387449 then x(k,B(J,t))elseif j==(192473-542779)-(-350308)then x(k,B(J))end end l=l+j end Q[K]=j(k)end end end end local p,t do local J=946380-946380 local j=table[Q(1015526+(402176+-1457776))]local B=665341+-665339 local K={}local u=math[Q(582816-622888)]local X={}local k=string[Q(-993256-(-953168))]local x=math[Q(-921335-(-554389-326855))]for J=285534-(224119+61414),-849658-(-849914),255464881%(5565339-(-821283))do X[J]=J end repeat local J=x(41117201%2569825,#X)local B=j(X,J)K[B]=k(B-(-790196+790197))until#X==((-12872+255036)+61719)-303883 local e={}local function l()if#e==-907470+907470 then J=((J*(-120922-(-120935))+((-732980+14071915770204)-(-555315))))%(35184372049691-(-39141))repeat B=(B*(404099704%2886425))%(73690217%2456332)until B~=1325682515%12158147+-444491 local j=B%(1404566819%11059581)local t=429818393%2401220-((B-j))/(1039209-1039177)local p=(u(J/(1136717102%12630190)^t)%(-648961+(4296421200-804943)))/(876826359%5799982-1029075)^j local K=u((p%(-278308+278309))*(546343450636%(4301091753-(-880337))))+u(p)local Q=K%(126777+-61241)local X=((K-Q))/(439871-374335)e={Q%(-1016003+1016259);((Q-Q%(-898278+898534)))/(-180914-(-181170)),X%(767154748%3278438);((X-X%(-70998+71254)))/((-1350676-((-630305+-381006)+-26429))+(783624+-470432))}end local j=#e local t=e[j]e[j]=nil return t end local E={}p=setmetatable({},{[Q(581118+-621191)]=E,[Q(-214300+174207)]=nil})function t(j,p)local u=E if(u[p])then return p else e={}local t=K J=p%((35184370876043-(-388385))-(-824404))B=p%(164154-163899)+(-643141-(-1037479+394336))local X=#j u[p]=Q((453085-783185)+290029)local k=193251-193176 local x=Q(724836+-764907)for J=217377-217376,X,561422-561421 do k=(((string[Q(492564-3935496017%16061075)](j,J)+l())+k))%(1741322704%16123356)x=x..t[k+(252279-(793574+-541296))]end u[p]=x end return p end end local J=require(p[t(Q(927259-967336),29424142996255-(-51302))])local j={}local function B(J)local j,B=pcall(J)if j then return B end return nil end function j.to(J,j)if not j then return nil end if J then local K=B(function()return J:distance_to(j)end)if type(K)==p[t(Q(-126283-(432693+-518907)),34903492538070-(-482394))]then return K end end local K=B(function()return j:distance()end)if type(K)==p[t(Q(725036-765117),26955022975682-(-647193))]then return K end return nil end function j.melee(J,K)if not J then return false end K=((type(K)==p[t(Q(595864-635949),814988+4177459456031)]and K>624377+-624377))and K or-492145-(-492150)local u=B(function()return J:is_in_melee_range(K)end)if type(u)==p[t(Q(358016+-398086),(840759-784647)+24010438362907)]then return u end local X=B(function()return J:is_in_range(K+3503105650%16143344)end)if type(X)==p[t(Q(-156538+(-276990-(-393453))),8135888269494-935183)]then return X end local k=j[p[t(Q(-402892-(-362806)),305458+25624158863233)]](nil,J)if type(k)==p[t(Q(846397-(1680814-794341)),(621547-((147144+-844685)-(110986+-608347)))+35001758800132)]then return k<=(K+(-196931+196933))end return true end function j.within(J,K)if not J then return false end if type(K)~=p[t(Q(-465205+425116),309182+33244870322971)]or K<=-207562-(-159518+-48044)then return true end local u=B(function()return J:is_in_range(K)end)if type(u)==p[t(Q(481397-521476),19992859020914-561388)]then return u end local X=j[p[t(Q(-941969-(-112505-789374)),(-646275+(30280339847998-80603))-245088)]](nil,J)if type(X)==p[t(Q(495582142%2661508-581734),34886601803951-185026)]then return X<=K end return true end function j.spell(J,K,u)if not J then return false end if not K then return j[p[t(Q(-162487+(269023349304%1992831616)%13776322),3733568567152-15745)]](J,u)end local X=B(function()return J:is_spell_in_range(K)end)if type(X)==p[t(Q((358186+-358088)-40192),(-692705-(-154446))+15290722027570)]then return X end local k=u local x=B(function()return K[p[t(Q(-480220-((166880+301165)+-908178)),26375821435871-305006)]]end)if type(x)==p[t(Q(245728-285810),95208073663947%1641518716003)]and x>(2581301418-(-585976))%10164911 then k=x end if type(k)==p[t(Q(-241792-(-201708)),(879643+(384849+18325362571170))-940935)]and(k>3493701888%13647273 and k<=26792-26786)then return j[p[t(Q(794963+(-1581-(-279942+1113407))),-23351+(31886538625648-(-415524)))]](J,k)end return j[p[t(Q(-1016273+976181),28636521541994-(-293499))]](J,k)end return j end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- Spell range checks - one implementation, used by every rotation
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Version: see version.lua
+-- Folder: Zygor_Forever
+-- Not to be confused with movement/range.lua, which answers navigation
+-- questions - facing, line of sight, whether a point is reachable. This file
+-- answers one question only: can this spell reach this unit right now.
+-- ============================================================================
+-- Every rotation used to answer "can I reach this?" with
+--
+--     local dist = player:distance_to(target)
+--     if dist > combat_range(player) then return false end
+--
+-- which is wrong in three ways that all show up in normal grinding.
+--
+-- 1. distance_to is CENTRE TO CENTRE. The client measures to the target's
+--    hitbox, so a large mob is reachable from further away than its centre
+--    distance suggests. On a kodo or an ogre the melee rotations stood next to
+--    the mob reading eight yards and refused to swing.
+--
+-- 2. combat_range is ONE number for the whole rotation, taken from the main
+--    nuke. A mage gets 30 yards from Frostbolt and then gates Fire Blast (20),
+--    Cone of Cold (10) and Arcane Explosion (10) on that same 30. Everything
+--    short-ranged fired from too far away, was rejected by the server, and the
+--    rotation retried it on the next tick.
+--
+-- 3. There is no minimum range anywhere in it. A hunter inside the five to
+--    eight yard dead zone cannot shoot, and nothing in the old maths knew
+--    that, so a hunter that got run down kept trying to Auto Shot.
+--
+-- unit:is_spell_in_range(spell) is the client's own answer to the exact
+-- question, per spell, hitbox aware, and it accounts for minimum range too.
+-- It is what greys the button out on the action bar. Preferring it fixes all
+-- three at once, and it means we no longer keep a table of spell ranges in
+-- step with the game's.
+--
+-- NO PLAYER ARGUMENT
+--   Every call here is a method on the TARGET and is already measured from
+--   the local player, so these take the unit to reach and not the unit doing
+--   the reaching. Only range.to, which returns a scalar for callers that want
+--   one, takes the player - and only to use distance_to when it is there.
+--
+-- WHEN A CHECK CANNOT ANSWER
+--   Unknown is treated as IN range, not out. These are gates in front of a
+--   cast that is itself gated - cast_safe still refuses an impossible cast -
+--   so a permissive unknown costs one rejected cast on an exotic build, while
+--   a strict unknown would mean a build missing one method never attacks at
+--   all. Silence should not disarm the bot.
+
+---@type izi_api
+local izi = require("common/izi_sdk")
+
+local range = {}
+
+--- pcall wrapper: the API surface differs between client builds and a missing
+--- method must degrade, not raise, inside a combat tick.
+local function safe(fn)
+    local ok, res = pcall(fn)
+    if ok then
+        return res
+    end
+    return nil
+end
+
+-- ============================================================================
+-- DISTANCE
+-- ============================================================================
+
+--- Centre-to-centre distance in yards, or nil when it cannot be read.
+---
+--- Kept for the things that genuinely want a scalar - leashing, pull distance,
+--- picking the nearest of several mobs. It is the wrong tool for "can I cast
+--- this", which is what range.spell is for. `player` may be nil.
+function range.to(player, target)
+    if not target then
+        return nil
+    end
+    if player then
+        local d = safe(function() return player:distance_to(target) end)
+        if type(d) == "number" then
+            return d
+        end
+    end
+    -- distance() is already measured from the local player.
+    local d = safe(function() return target:distance() end)
+    if type(d) == "number" then
+        return d
+    end
+    return nil
+end
+
+-- ============================================================================
+-- RANGE TESTS
+-- ============================================================================
+
+--- Is `target` within `meters`, counting its hitbox?
+---
+--- The melee form: is_in_melee_range adds the target's radius, which is the
+--- whole point - five yards from a kodo's centre is still inside the kodo.
+function range.melee(target, meters)
+    if not target then
+        return false
+    end
+    meters = (type(meters) == "number" and meters > 0) and meters or 5
+
+    local hit = safe(function() return target:is_in_melee_range(meters) end)
+    if type(hit) == "boolean" then
+        return hit
+    end
+
+    -- No hitbox-aware call on this build. Fall back to a plain radius test and
+    -- allow a couple of yards for the hitbox we can no longer measure, or the
+    -- large-mob case this function exists to fix comes straight back.
+    local plain = safe(function() return target:is_in_range(meters + 2) end)
+    if type(plain) == "boolean" then
+        return plain
+    end
+
+    local d = range.to(nil, target)
+    if type(d) == "number" then
+        return d <= (meters + 2)
+    end
+    return true
+end
+
+--- Is `target` within a flat `meters`?
+function range.within(target, meters)
+    if not target then
+        return false
+    end
+    if type(meters) ~= "number" or meters <= 0 then
+        return true
+    end
+
+    local hit = safe(function() return target:is_in_range(meters) end)
+    if type(hit) == "boolean" then
+        return hit
+    end
+
+    local d = range.to(nil, target)
+    if type(d) == "number" then
+        return d <= meters
+    end
+    return true
+end
+
+--- Can `spell` reach `target` right now?
+---
+--- The one to call from a rotation. `fallback_yards` is consulted only when
+--- the client will not answer for the spell itself; pass the rotation's
+--- combat_range, or a melee ability's reach, or leave it nil.
+function range.spell(target, spell, fallback_yards)
+    if not target then
+        return false
+    end
+    if not spell then
+        -- Nothing to ask about: fall back to whatever the caller knows.
+        return range.within(target, fallback_yards)
+    end
+
+    -- The client's own per-spell answer. Hitbox aware, and it knows about
+    -- minimum range, so a hunter in the dead zone reads false here.
+    local hit = safe(function() return target:is_spell_in_range(spell) end)
+    if type(hit) == "boolean" then
+        return hit
+    end
+
+    -- The spell object may carry its own maximum, which is still per spell and
+    -- so still better than the rotation-wide number.
+    local max_yards = fallback_yards
+    local own = safe(function() return spell.maximum_range end)
+    if type(own) == "number" and own > 0 then
+        max_yards = own
+    end
+
+    -- A short reach is a melee reach, and melee is the case where the hitbox
+    -- matters most, so shape the fallback accordingly.
+    if type(max_yards) == "number" and max_yards > 0 and max_yards <= 6 then
+        return range.melee(target, max_yards)
+    end
+    return range.within(target, max_yards)
+end
+
+return range

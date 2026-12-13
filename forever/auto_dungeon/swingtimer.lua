@@ -1,1 +1,259 @@
-return(function(...)local T={"FVbXca6G=";"FVK==";"j4<+>)fU";"FetkdYGQ9","FY6w/","Fj5288ui+kA9=","jE$so%","j-^/.;<D";"FGfsCtd9=";"j,ei=CbW#a[;_?jI","jkbW!5";"j%j";"F/P9D91fg";"j??bD","jn=0)D<c","FNnI/T6gdedDEc7==","jL2sRU)(MFIFD4","j=\"i>/";"j&NIG)*c","j20Gt$!E";"j!)\\*","jr3t0gZl","jc:)7\\ZOu","F6asa","Fs1zJ","j\"j";"FIWz1G7==";"jep\"<-u?";"ju\"_^IB>";"jDj&\\!","FYQfbgn3zzae0c2iVQ/6RdXOC";"jk`YD";"F57==","j9&-LGBU+6S?=\'";"j?1f,50p=9K";"jU9,WXi/";"FS2JHJG==";"FPK==","FXuTo","Fy5d8WyXuiDnAxD4=","ji?9j?%ebNk/rY%_f+upt:a";"FIC6feMXEn5+5sK==";"Fs2mlYDkU8svUbG==","FmaCfjG==";"jD8";"FaYXEjG==","FRw08xQWj";"j6=RT@Zoo]LFtL";"FQYlPyt7YXcOTTMlCU7==";"FoWTuAdeYnq9=","FuxjG";"FqMlY8G==";"FvnCgXK==";"FEoTNRZ==","Fx+w+6x3=","j";"F4rSq","F8acMc7==";"Fx8BusG9=";"jX?","jHl","FSK==","jWGOr";"jCMt>3p0Z*";"jm1\'i";"Fu9XuA1ToZ1p=";"F8Oj33Xq3lbaUGCzMvoCtBpkl";"jK.\'6?FXsE","FJpylPK==","j]`\\`RF<nRiag%";"FJsm4XK==","jVsN8rPKfeWUuK","jaXgE6","FRG==";"j!H5IN","j#E";"F+7+3","jJp<Xn,MfPTB_F9$0IK$%sFZ)[r`t#gOD";"jjj8ADjVl4.+G_\\","j!r,*W";"F4jh7";"j,)ca","ju9(_7FNp";"jsbapEV(1J?Y$i=7j)";"FGH8rqG==","FKtItcG==","FVK2wvyg=","FB7==";"j*P3.";"FtbzUnJZRxJ4pD7==","jB7(@","FZnXt687=","FBKZKp9JR8UdncgiZ";"j5-LN0aJ&","FPf5T";"FMK==";"jr,)DqKX#\'<PmkJ<";"F/f5ncB4ekVh1vm1ie2LxmmTI","jI9PH","jQr%qB+ks";"j1=n^u\'%h!`34&","FfZC7";"FpsdYFZ==","FMUbv4xJ=","FJgkjUlm9";"jF#DJW]&&_G","jmZJcAKT2d";"FRDwMJQO=","FbyVYNpMHG86=","j.!_7?/%aO:T%Yl`","FQUClRp8XbOEd57==","F91oi","F6jBgqG==";"FJ53zhTKtLBGoj5jXYfW975lafNqxtT8FTtHyX4tXTRxdB/ymF3Q2V2p9KsYpnNaKouBj","j!rW\"c3/`O","j`5.OQ";"F/B1VQSIlipMUoMQVgHvQ/ggK0Ta//K4HDPNASK==";"j>S1D\'SBiIIVt","F29hw1YK=";"FyVbcqRmrLw8Zc6P/cHNmi1/xO8n2BF9=";"FAqxbXybK+JukI32D","j?7","FGgcqWJnUcTMVfSXAwpYAajh5ryH206s5FURHS3naB+kj";"FG8bfPqG=";"jfn1u","Fcer7NGay9l4T7z28/48pMTPPyW6zcKiG","F0nuczeexBrD87TV7iH+uk9U6slG1/mLQ4G==";"F7Z==";"FN1X6vZ==";"jRTQ/7`,Pa7Ba\"+";"j+8";"Fy5dPxwXjFK==","jHA";"FR0naR7==","F/59qX23=";"jfR^q+","j`Ip3","FEBPhjK==","jOZ","FZG==";"FQaNZj9GDwzvioBImtOMqre9=";"jZ#gL","FT8Dp";"ja_Tk","jR])qO21f!LR4G";"jQ<<5Sq8h3!r2!<YB7)i","j%a","FWw/sxQg=";"FDwU1";"Fxm0v","FRNL91WK=","FBK=="}for t,C in ipairs({{-152981-(-152982);1045480+-1045328},{884665423%(15932081-411635),-500055+(14678-(-485476))};{1417373961%15925549,1081468952%5407344}})do while C[-68488-(-68489)]<C[810817-810815]do T[C[852885+-852884]],T[C[116835-(1369779322-867204)%9571995]],C[1145448607%(2484402285%23130966)],C[-145033-(-145035)]=T[C[-709532-(-709534)]],T[C[-387250+720853139%(4001892-603468)]],C[-460204-(-460205)]+(960118614%6953696-508565),C[-7388-(-7390)]-(59598701194%557041658)%5813531 end end local function U(t)return T[t-(749673+(-652926+-84612))]end do local t=table.insert local C=string.char local h={G=1552602982%(726494198%((241287+193679)+25109443));T=814778-814774;[")"]=301857355%9737332,h=280667-280614,["3"]=-73314-(-73341);["["]=-475718-(-475774),["\""]=1625517055%((582523367-506693)%16430572);k=1259320639%6770541;X=49237493%317661;["!"]=-1031070-(12402+-1043503),o=-977502+977584,U=(-286450+769838254)%4964850;Q=895862+-895789,[">"]=322760+-322755,O=340404-340335;D=23270-23262,["&"]=-860109+860121;s=576859728%2262195;["*"]=(-872347+1167718)-295365;["^"]=637081-637044;_=-469121+469171,A=930316-(-3530+933789),l=63749820%885413,J=2196766019%10510842;m=-831543-(-831601);["2"]=263790-263770;["5"]=-973628-(-48452-925236);["="]=-634046-(-634063);c=176315684%2754932,["\'"]=826048-826005;I=469397849%4191052;["7"]=519412-(422248837253%2345828552)%9650235,P=(882610+2071325599)%(15933272-(-778084));["8"]=(76994117203%583299683)%9697645,["/"]=(-1100360-(-616012))-(-484423);["4"]=384703+(2825+-387467);N=864262997%(294757919%(20155085-747669)),i=876517+-876470,["+"]=1233452330%6229557,[":"]=2864220436%16182036,S=-580966+1466466050%8572427;B=-755546+755625,e=832130+((1024564+-1911026)-(-54377)),["?"]=((-2606560-(-1010504-(-58862)))-(-777579))-(-877387),R=((-109998+6998849994%33829883)%7149664-956146)-229289,a=474243492%3985239,["1"]=1477459135%((939231112780%3929878371)%20485032)-1004443,["]"]=437058652%(-710203+2486864),["#"]=1989426280%13815460;["\\"]=-1022851-(-1022932);["-"]=885848+-885809;[";"]=338969933%8920261,L=-996647+996648,g=871549+-871521;q=74167+-74151,["."]=(-1194391-(-180230))+1014232;F=-32738+32808;M=941309084%16514193,Z=880389480%14921855,[","]=(-677064-((-383388+2241049438%13997991)+-1035594))+628978,K=18580-18551;f=687826-(1397602-709785),Y=675959+-675891,["$"]=1096563232%10543877;W=855523-82045692%8119018;u=-547583-(-547585);d=568193323%(816781263%8909194),["6"]=190344+(((419848-(-314744))-375463)+(-465860-144937187%1187325));b=310134197%1762126,["9"]=(-151358+(-752622-65416))+969428;["<"]=971950+-971917,["@"]=(-698047+((-1133099-(-188429))+3192568080))%13463820,j=1184738919%11967059;["0"]=251001345%2024204,H=200163054%9098317;n=(-654948+845678676)%3718601-(376809-(-524440));["%"]=268233625%1849887,p=-231298+(-445702+677066);["("]=(1209547039-330789)%4836865,r=-10494-(-10549),t=-1008004+1008046,E=620864+-620850;V=(38887959245%525545803)%15851988,["`"]=3336168130%17018270-587184;C=-731558-(-731617)}local H=string.sub local K=math.floor local e={a=126151918%621438;z=632655+-632601;f=843930-(1095469-251542);u=530233528%9640609;i=(((970851+-437427)+-1434043)-(-954627+919362))-(-865383);x=-530979+531006,w=(53939+-407492)+353591,["2"]=-894070-(-894109);s=1978918981%16220647,E=-597429+597486;["+"]=700515+-700503;W=66770539%1236491,n=-800874+800879,M=(-947153-(-819755))+127408,L=-160960-(-219971+58996),g=284368-284360;["0"]=649194945%5846451-1447303663%7235324;U=-150696-(-745136+594397),["8"]=-811096+811141,D=732094285%10300178+-781641;q=-800377+800412,k=(479493-616919)+137445;C=-85589-(-85639);e=(-684082-(-181901))+502190;["1"]=-438766+438818;T=666280-666221,["5"]=-896447+896500,Q=1056783355%7657850;c=308334628%5054666;y=408223+((((-1964426-(-854939-84799))+(1016501-722259))+1489223)+-1166977),r=-453034-(-453048);O=-471549-(-471609),v=880233+-880211,V=-941256+941267,j=612520069%(3762839402%(571817+25837187));["7"]=38970711%7794139;["3"]=895569+-895513,["6"]=-60922-(-60962);t=112620+-112569;N=(-1395647-(-839818))-(-1113389-(-557529));Z=(-810771+(1180931-(-487680)))-857808,I=((751640152-(-356347))-391092)%14453950,P=-298876-(-298917),l=239450+-239404;S=76780303%301099;d=185412+-185351;A=322534+-322500,J=408223-408199,X=2045867057%16237040,o=40830+-40768;F=-1021192+1021222,G=768025+-767977,B=(-1025470+217873451)%12047110,K=858879+-858879,m=-664567+664585;H=-570447+570473,h=2551621050%17591116-909167;p=352523-352487,R=639583518%3514195,["4"]=3222620318%(148474+13449080);Y=913041-912999;b=383819+-383806;["9"]=-90761-(-90805),["/"]=3076355909%16363595}local g=T local m=type local R=string.len local f=table.concat for N=(914574445-(-1081832-(-525092)))%13865624,#g,((-479592+972831)+-1051397)+558159 do local i=g[N]if m(i)=="string"then local m=H(i,((-899741+422907)-262536)-(-739371),286380235%4545718)if m=="F"then i=H(i,150950193%695623)local h=R(i)local m={}local J=-624648+624649 local I=-379130-(-379130)local w=2670945820%16286255 while J<=h do local g=H(i,J,J)local R=e[g]if R then I=I+R*((201886+-201822)^(((-21448+21451)-w)))w=w+(23283641576%970607959)%10545698 if w==957093400%(762348981%19761974)then w=(((642852-(-84991))-(-125089))+484196938)%(2722471-(-717599))local h=K(I/(343800-278264))local H=K((I%(3770958972%16184092))/(-222291-(-222547)))local e=I%((192758-197485)+4983)t(m,C(h,H,e))I=889820-889820 end elseif g=="="then t(m,C(K(I/(270275-(-765049+969788)))))if J>=h or H(i,J+(-581665+((18506+-123125)+686285)),J+(-870025+870026))~="="then t(m,C(K((I%(1065910-1000374))/(709409-3820122169%16825608))))end break end J=J+(266821+-266820)end g[N]=f(m)elseif m=="j"then i=H(i,612451-612449)local e=R(i)local m={}local J=((1097555-705808)-446556)-(-54810)while J<=e do local g=(e-J)+(779709-779708)local R=g>=220374-220369 and-478637+(1143793733%10893267+477944)or g local f=330759750%2080250 local N=R>-138449+138450 for t=-311399-(-311399),(709291+-1193362)+484075,-98901-(-98902)do local C if t<R then local K=H(i,J+t,J+t)C=h[K]if not C then N=false break end else C=((-439740+120363)-(-716720+(-1001250+375425534%6572599)))-611118 end f=f*(1063313311%(8328615-(-998694)))+C end if N then local h=K(f/(16021253-(-747332+-8631)))%(781231+-780975)local H=K(f/(82159936%(19791807%5457069)))%(-926418+228038790%8111147)local e=K(f/(((1690543-624510)-933998)+-131779))%((833609+-839051)-(-5698))local g=f%(562741+-562485)if R==(-149043+-832618)+981666 then t(m,C(h,H,e,g))elseif R==-1116+1120 then t(m,C(h,H,e))elseif R==((-56165+-722096)-(-65488))-(-712776)then t(m,C(h,H))elseif R==1848304782%13202177 then t(m,C(h))end end J=J+R end g[N]=f(m)end end end end local I,w do local t=math[U(941970714%5200320+-700564)]local C=math[U(-287259+299516)]local h=406625+-406625 local H=string[U((10221658343%40097610)%2167838)]local K={}local e=603117+-603115 local g={}local m=table[U((227423269-(-142012-649478))%16300177)]for t=55728-55727,-127500-(-127756),-861293-(-861294)do K[t]=t end repeat local t=C(-882520+882521,#K)local h=m(K,t)g[h]=H(h-46315545%1052626)until#K==346728-346728 local R={}local function f()if#R==((-484763+(442926+-71137))+1024658728)%(7784542-908396)then h=((h*(232186227%((4472993-(-481985))-(405014+-849714)))+(1034556+6900330920173)))%(29039+35184372059793)repeat e=(e*((141754677%2872666-233331)-760560))%(1571449252%12672819+-19439)until e~=((-866197+((128751+3153123355)%211024933-(-999673-(-461932)))%780628)-(-539667))-54114 local C=e%(159962612%(1419824-(-61311)))local H=(287053979%3817420+-747466)-((e-C))/((((646600+-358253)-688554)-(-26955))+373284)local K=(t(h/(3296982536%13794906)^H)%(4295021161-53865))/(951855-951853)^C local g=t((K%(1717273053%12626412-81020))*(4294839152-(-128144)))+t(K)local m=g%(991150+-925614)local f=((g-m))/(982443133%5488143)R={m%(-521119+521375);((m-m%(((354265-513271)+453929512)%2927550)))/((1043270+-1699203)-(-656189)),f%(1004586-(651861+(2306994202%1154746430)%9845259));((f-f%(832761+-832505)))/(-851938-(-852194))}end local C=#R local H=R[C]R[C]=nil return H end local N={}w=setmetatable({},{[U(-905689-(-917903))]=N;[U(-810730-(-823004))]=nil})function I(t,C)local H=N if(H[C])then return C else R={}local K=g h=C%(35184372240842-152010)e=C%(966468-966213)+(813103+-813101)local m=#t H[C]=U(1014977430%7689131)local N=-173106+(-699283+872514)local i=U(1762782333%13057557)for C=817712299%10483491,m,-287427+287428 do N=(((string[U((-721824+2917114978)%13019558)](t,C)+f())+N))%(903861+-903605)i=i..K[N+(-923127-(-923128))]end H[C]=i end return C end end local t={}t[w[I(U(708685+-696441),-457841+5715131686641)]]=.9 t[w[I(U(1619696200%10943811),25570925883021-(-503456))]]=.4 t[w[I(U(-910572-(-922765)),7922242028487-(-498925+842171))]]=.1 t[w[I(U(575628+(-23851-539534)),743850+30387619727423)]]=-752937+952914883.5%13602313.5 local C={[w[I(U(-139821+152107),(-698097+-96575)+((829407+21928929597762)-867235))]]=nil;[w[I(U(-53085+65269),(544620+383366)+34911412800330)]]=nil,[w[I(U(-32574+44730),27162824273902-767812)]]=971169878%9076354,[w[I(U(-792226-(-804481)),(1153438032%5515707+(10658015725703-(-56107)))-(-366826))]]=nil}local h={[w[I(U(1228574739%16165297),-610637+8373567793062)]]=nil,[w[I(U(138707-126562),-13099+(-108919+30361628167563))]]=nil,[w[I(U(452812+-440591),17078+6927277430484)]]=974572+-974572}local H=nil t[w[I(U(-275569+287742),12672651824090-(-960302+(435252+371373)))]],t[w[I(U(136576067%4709098),25713750684042-(-794764))]]=C,h local function K()local t,C=pcall(function()return core[w[I(U(-886878-(-899073)),3379877859562-(-793129))]]()end)return(t and tonumber(C))or-559229+559229 end local function e(t)local C,h=pcall(t)if C then return h end return nil end local g=nil local function m()if g==nil then local t,C=pcall(require,w[I(U(241611-229406),312619+6488936706394)])g=((t and type(C)==w[I(U(164567936%1935950),979260+31888954718118)]))and C or false end return g or nil end local function R(t,C)if t[w[I(U(137052864%(1266497-704855)),33619867358498-444136)]]then local h=C-t[w[I(U(106180005%5308388),12138388189020-(-963239))]]if h>.8 and h<777832775%3988886 then t[w[I(U(786463+-774316),-264123+7764856474380)]]=t[w[I(U(-137065-(-709707+560394)),11992894918926-595819)]]and(t[w[I(U(279793+-267569),-841824+22784892937946)]]*.7+h*.3)or h end end t[w[I(U(-489890-(-502030)),31596421063188-(-409260))]],t[w[I(U(236982-224804),713779+33700979899317)]]=C,t[w[I(U(1283124118%7089016),356045+13943962072045)]]+(-363111-(-363112))end function t.tick(t)if t then local C=e(function()return t:get_guid()end)if type(C)==w[I(U(591872010%4384147),(712006+(-266738+17294206236340))-(-21189-(-609378)))]and C~=w[I(U(457028+(-506344+61454)),1462687654993-(-729270))]then H=C end end end function t.on_combat_log(t)if type(t)~=w[I(U(-825495-(-837664)),31742074304624-624446)]or not H then return end local e=t[427422+(813370+(896329+-2137119))]if e~=w[I(U(-109015+121207),(-418283+1107217)+(-329570+(21828161928719-840217)))]and e~=w[I(U(-649419-(-661622)),-725995+25299816905490)]then return end if t[-882904+(-586113+(913546+555475))]~=H then return end local g if e==w[I(U(2058601915%9574836),28136176730208-160844)]then g=t[685476+-685455]else g=t[871113-871100]end R(((g==true or g==3678804361%(1661781019%16959373)))and h or C,K())end local function f(t)local C=e(function()return core[w[I(U(-128896-(-141078)),149037+(-571699+34240620533303))]][w[I(U(-700642+712854),92994030369274%(((-741518+1197084)+1859880394101)-1823514849%10187233))]]end)if type(C)~=w[I(U(814265833%7335618),7871641406279%3935827957254)]and type(C)~=w[I(U(-352045+364233),24589737495890-57016)]then return nil end if e(function()return C[w[I(U(1365187183%10418330+-373753),130853+13711388651533)]]()end)~=true then return nil end local h if t==w[I(U(2146062339%(11410417-(-512084))),8.0849731300046e+14%3313513634766)]then h=e(function()return C[w[I(U(-537100+549302),-572483+(-997756+5107246229414))]]()end)else h=e(function()return C[w[I(U(89705240%606034),(30691766020301-(714833+-1562394))-196217)]]()end)end if type(h)~=w[I(U((692206-702508)+22503),24032701616080-744415)]and type(h)~=w[I(U(-930093-(-942241)),260353+4.7518757430703e+14%(15839585148103-(-722195)))]then return nil end local H=tonumber(e(function()return h[w[I(U(((147266+86303974260)%(118910897991%757438490))%12062009),5420851364612-372963161%16172738)]]end))local g=tonumber(e(function()return h[w[I(U(753749+-741521),811710+25415785901395)]]end))local m=tonumber(e(function()return h[w[I(U(1953791293%11359181),-818653+7858795803666)]]end))local R=K()if g and math[w[I(U(1679569406%9173379-828868),17166853152183-((-129724+930430)-594534))]](g-R)>-666701+666711 then return nil end if H and((H>R+((1045733+((-1957241-(-89745))-(-534550)))+287214)or R-H>(909053+-1348680)+440227))then H=nil end return{[w[I(U(((972787-899537)-1031347)+970233),-202542+7.9018172155105e+15%(-601008+(-879313+32121209674195)))]]=H,[w[I(U(-1752-(-14037)),6663364567251-546578)]]=g,[w[I(U((-272634+2342434396)%10793316),12534072574678-(-20043-7325))]]=m}end function t.speed(t)local h=t and tonumber(e(function()return t:get_attack_speed()end))or nil if not h or h<=532035163%7493453 or h>-908683+(292061+616632)then local t=f(w[I(U(-30597-(-773235+(366604-(-649772-(-285949))))),29054226790247-(-317241))])h=t and t[w[I(U(763135+-750879),16100638075124-996226)]]or C[w[I(U(-875021+887228),28011421088941-(-157267))]]or 2.6 end return h end function t.offhand_speed()local t=f(w[I(U((756457+-1774807)-(-1030623)),336299+32708593278348)])return(t and t[w[I(U(((100765-(-1111416-(-831733)))+504854)+(85891-(322100+636956))),(257507-(-212579))+3558732602835)]])or h[w[I(U(317959501%1413099),26212061926427-(454325-1035566))]]end local N={[w[I(U(-535770+548037),32989786780665-(-657279+1511749))]]=false,[w[I(U(775941267%4334799),(20270099912834-536296)-875950)]]=-1000558087-(-558087)}function t.dual_wield(C)local h=K()if h-N[w[I(U((((1005646+(39895+-1121800))+3200262415)-(-597324))%16330466),25857188703943-(-189809))]]<705001-1907922090%10537111 then return N[w[I(U((1869620-964368)-893031),102398+((14944305586788-(-552518))-(-801929)))]]end N[w[I(U(-100135-(-112414)),992753+10568705645805)]],N[w[I(U(2179534343%10683932),(1191790596%5203889+-93483)+23688479236130)]]=h,false if t[w[I(U((1320996-347580)+-961133),12190439190544-(-54639))]]()then N[w[I(U((1954255038-(630311+(802704+-2448131)))%9052120),318212+8812863962714)]]=true return true end local H=C and e(function()return C:get_item_at_inventory_slot(228358+-228341)end)local g=type(H)==w[I(U(16380253%15395332-972668),937016+32182705026796)]and H[w[I(U((-1464440-(-920312))-(-556304)),-49026+28645008593554)]]or(type(H)==w[I(U(1033700+-1021431),-778981+8024024304889)]and H or nil)local m=g and tonumber(e(function()return g:get_item_id()end))if not m or m<=733290-733290 then return false end local R=e(function()return core[w[I(U(88678-(237671784%2027101+-424476)),34171081558945-(-294210-379633))]][w[I(U(1050218-1038052),(6972769025883-885972)-46404)]](m)end)if type(R)==w[I(U(-80816-(-92957)),(9473520373840-322901)-(-5847))]and R[w[I(U(-763286-(-775570)),147945+19321071800369)]]==826249702%(1047590+(252824+7680561))then N[w[I(U(850843+-838701),33638393552640-669672)]]=true elseif type(R)~=w[I(U(441-(-11801)),-366740+31338117012)]then N[w[I(U(1197861084%10416077),6138627015008-665797)]]=887083+-1000887083 end return N[w[I(U(((349303-320805)-111375)+95113),(-864723+11110540155535)-(736734+-1525820))]]end function t.last_swing(t)local h,H=C[w[I(U(587597+-575336),688915+5218698560329)]],C[w[I(U(1900024876%16521849),940734+18907255441681)]]and w[I(U((1096520-51131)-1033138),-923485+(-83055+28287978906555))]or nil local K=f(w[I(U(78929563%456170),16896651816793-(-538913))])if K and(K[w[I(U(-578289-(-590487)),18741579637477-(103804-(-62591)))]]and((not h or K[w[I(U((322954+146701771)%1814970),918399+28107840396001)]]>h)))then h,H=K[w[I(U(-185357+197637),452335+8803982365332)]],w[I(U(1123487323%8511175),20126486854808-(-1022549))]end if not h then local C=m()local K=C and(t and tonumber(e(function()return C:get_last_attack_core_time(t)end)))or nil if K and K>-163258+163258 then h,H=K,w[I(U(1724478781%7307062),9057957454156-(-1032434))]end end return h,H end function t.next_in(C)local h=K()local H=f(w[I(U(-762371-(-774658)),7470545713376-(-200265))])if H and(H[w[I(U(-143618-(-679+-155133)),156805935%(-885744+12058518)+(-192048+27991761451435))]]and H[w[I(U(3270241325%14035318),(((-449545-437672)+223075)+1466625)+(31961333175260-(-29010)))]]>h-t[w[I(U(-626455-(-638629)),17125655017304-(-1006282))]])then return math[w[I(U((-122208+1644986491)%13707101),6944001108543-((-2016155-(-1019758+620693))-(-631505)))]](310187-((-629169+12801104642)%1600549446)%14780733,H[w[I(U(-821359-(-833618)),705492206%5385079+22344171180850)]]-h),w[I(U(-198855+211130),33911305038077-(-912674))]end local g,R=t[w[I(U(700596+-688314),(-775030+114560)+19787393342860)]](C)if g and R~=w[I(U(-964634+976899),16770387266922-(-701045+-67177))]then local H=(g+t[w[I(U((616767+74538010)%4696410),13691122154276-(-257652))]](C))-h if H>-t[w[I(U(2657744975%(5901639838%23179440)),589011+(8786055607258-402956))]]then return math[w[I(U((97443-(-289457))+(-790439+415703)),(198432+(470770+((-1234492-(-272549))+16492447394895)))-707946)]](999818550%11109095,H),R end return nil end local N=m()local i=t[w[I(U(-237769-(-644715+394670)),(16729347677680-411368)-768689)]](C)and 327959296%12613819 or-125178-(-125179)local J=N and(C and tonumber(e(function()return N:get_next_attack_core_time(C,i)end)))or nil if J and J>h-t[w[I(U(862439+-850190),-861970+30801536984527)]]then return math[w[I(U(-117077-(-317557+188309)),9485705965434-(-492037))]]((-1097725-(-731663))+366062,J-h),w[I(U(-265022-(-277202)),137160+17365049441076)]end return nil end local function i(t)return t~=nil and e(function()return t:is_auto_attacking()end)==true end local function J()local C=K()local H=f(w[I(U(652788369%5099814),-34140+29610905126961)])local e=H and H[w[I(U(-536723+548862),28176148548541-959)]]or(h[w[I(U(799555+-787387),-716637+15352797101067)]]and(h[w[I(U(((391542+585237)+-790251)-(-675253-(303755+-1153317))),387980+6489854400500)]]and h[w[I(U((944181+190068704)%4340925),((-1759480-(-746657))+(473101407071-722540))-237497)]]+h[w[I(U(702530772%8264924),-206828+20142740968861)]]))if e and e>C-t[w[I(U(562759+-550496),27774658649849-574628)]]then return math[w[I(U(1305222538%6727888),(-650800-(-12703))+23480547560316)]](899049-899049,e-C)end end function t.melee_filler_ok(C,h)if h<=2707338308%15740339 then return true end local H=t[w[I(U(725384-(447322-(-265916))),8524081695334-(-542247))]](C)if not H or H<h+t[w[I(U(-48717-(-60944)),-519907+(747215431506-415362))]]then return false end local K=J()return not K or K>=h+t[w[I(U(454198477%9083724),5572733615552-839484)]]end t[w[I(U(978820-966580),387534+13194517226435)]]={[-614234-(-614239)]=true;[2022313769%13217737]=true,[-1040990+(((717839-106758)-(-250423))+179495)]=true}function t.cast_ok(C,h)h=tonumber(h)or 1047967422%(742891+(7016959-226301))-804111 if h<=792098+-792098 or not i(C)then return true end local H=e(function()return C:get_class()end)if H and t[w[I(U(1257584301%7397483),2263537545731-(-918174))]][H]then return true end local g=t[w[I(U(885184-872987),961851+(-995914+30991865292556))]](C)if not g then return true end local m=t[w[I(U(-730004+742187),25989523454144-((948616+-1595872)+508145))]](C)if m and(K()-m)<=t[w[I(U(-399874+412026),(16891302333930-463298)-(-512603))]]then return true end if g>=h+t[w[I(U(1299657916%6130404),480739+3157349913907)]]then return true end if g>t[w[I(U(870546-197835019%(((4176957923%16507834+-596544)+1854125)-(-619519-(-646195+695329)))),807703+32516366389435)]](C)+t[w[I(U(575491+((196693-290314)-(-824829+1294437))),(875318-413586)+34767135285770)]]then return true end return false end function t.queue_ok(C,h)local H=t[w[I(U(560470-((-986283+503981)+1030522)),((-238747+14734325356731)-(-608736))-(-795132))]](C)if h and(H and h>H)then return false,w[I(U(-863246+875406),-514249+4607360432086)]end if h and(not H and(K()-h)<t[w[I(U(1856898923%7339473),2786630893691-724901)]](C))then return false,w[I(U((28417596219%(568757598-210668))%(9167871-(-145203))),27517821459384-(1132576-564102))]end local e=t[w[I(U(-512952-(-711008-(-185906))),(3457952547138-1017304)-261086)]](C)if e and(e>t[w[I(U((1303893995-(-594930))%10605502),29511710696992-971003)]]and i(C))then return false,w[I(U(857863+-845664),687138+14695998537622)]end return true end function t.swung_since(t)if C[w[I(U(13332548%1210936),-694762+20248376721565)]]and C[w[I(U((-1048056-(-482341+((850941+-352984)-951660)))+124290),(21390818409957-234713)-(-62136-962162))]]>=t then return true end local h=f(w[I(U(159719263%6654463),32699906880742-400955)])return h~=nil and(h[w[I(U(56646870%475921),27189061675045-((684679+-774244)-764238))]]~=nil and h[w[I(U(150438578%7163160),((3908761380289-702424)-(-1038243))-(-44902))]]>=t)end function t.describe(H)local K,e=t[w[I(U(((-979187+923094)+-243587)+311869),15580395818775-(-772165-(-760868)))]](H)return string[w[I(U(339615438%3612800),15239134423505-798564)]](w[I(U(246394388%5028208),21734877980308-(-1745607-(-763021)))],t[w[I(U(293930+-281724),30248244296666-(-304126))]](H),tostring(e or w[I(U(1569238665%6852517),608274747771-(-274189))]),K and string[w[I(U((-180350+1063685)-871088),26717100839787-(3328360246%13694177+-403179))]](w[I(U(1167398974%6787132),(-1047597+319029)+(-1011429+18220626950184))],K)or w[I(U(-842808+854978),20567894926595-(-964342))],C[w[I(U(920183-907973),35148522825558-702843)]],h[w[I(U(1371894630%(-129987+15041753)),20346109151236-(-646200))]])end function t._reset()C[w[I(U(280107-267843),134790+24511554909357)]],C[w[I(U(602832868%2587213),10433910205858-(-940669))]],C[w[I(U(2341192593%(9825398-(-309582))),-903676+(-763810+(20552275361927-488221)))]],h[w[I(U(571657114%7724931),31888172104057-(-551704))]],h[w[I(U(1208593071%(7074207-(-825014))),15585115558007-((175224031-(-560407))%(1214553-(-675022))-396554))]],h[w[I(U(-992886+1005146),242559+(585705+12502224744225))]],H=nil,nil,-43608+43608,nil,nil,718448+-718448,nil N[w[I(U(244847124%2225772),809883+12382655338788)]],N[w[I(U(-684328+696471),25441759625440-(-14773))]]=false,-1000552841-(-552841)end function t._set_guid(t)H=t end return t end)(...)
+-- ============================================================================
+-- Master Farmer - Zygor Forever
+-- swingtimer.lua - the player's melee swing timer
+-- ============================================================================
+-- Authors: BLIZZ - Anthonyk
+-- Product version: see version.lua
+-- ============================================================================
+-- 1.9.2 (ported from Forever 1.0.9; user: "Create intelligent Swingtimer code to ensure Melee classes
+-- attack correctly").
+--
+-- WHERE A SWING IS SEEN, best first:
+--   1. the COMBAT LOG - SWING_DAMAGE / SWING_MISSED with the player as the
+--      source (core.register_on_game_event_callback: COMBAT_LOG_EVENT_UNFILTERED
+--      args are CombatLogGetCurrentEventInfo() flattened - [2] sub event,
+--      [4] source guid; the off-hand flag is [21] on SWING_DAMAGE, [13] on
+--      SWING_MISSED). Every real swing, main and off hand. The event handler
+--      (events.lua) only stores the time - nothing is clicked from it.
+--   2. the Swing Timer addon (core.addons.swing_timer.get_player_mainhand_info /
+--      get_player_offhand_info: last_swing, expiration_time, swing_speed), used
+--      when it is loaded and its times are on core.time()'s clock (checked).
+--   3. auto_attack_helper:get_next_attack_core_time / get_last_attack_core_time
+--      - on this client its "last attack" also moves when the Attack command
+--      goes out (2.293.0), so it is the last resort.
+-- The weapon speed is game_object:get_attack_speed() (main hand); the off hand
+-- is learned from its own swings (or the addon's swing_speed).
+--
+-- WHAT THE ROTATION ASKS:
+--   ST.next_in(player)        s to the next main-hand swing (nil = not known)
+--   ST.cast_ok(player, ct)    a cast of ct s now does not push a swing back:
+--                             right after a swing, or it ends before the next
+--   ST.queue_ok(player, t)    a next-swing ability (Heroic Strike, Cleave, Maul,
+--                             Raptor Strike) last pressed at t may be pressed:
+--                             once per swing, in the QUEUE_WINDOW before it
+--   ST.swung_since(t)         a real main-hand swing seen after t (the melee watch)
+-- ============================================================================
+
+local ST = {}
+
+ST.QUEUE_WINDOW = 0.9       -- s before the next swing a next-swing ability is queued
+ST.JUST_SWUNG = 0.4         -- s after a swing a cast-time spell goes out at once
+ST.CAST_SLACK = 0.1         -- s a cast must end before the next swing
+ST.STALE = 1.5              -- s past the expected swing that the timer is stale
+
+local MH = { last = nil, obs = nil, n = 0, src = nil }
+local OH = { last = nil, obs = nil, n = 0 }
+local guid = nil
+ST._mh, ST._oh = MH, OH
+
+local function now()
+    local ok, t = pcall(function() return core.time() end)
+    return (ok and tonumber(t)) or 0
+end
+
+local function safe(fn)
+    local ok, r = pcall(fn)
+    if ok then return r end
+    return nil
+end
+
+local helper = nil
+local function aa()
+    if helper == nil then
+        local ok, h = pcall(require, "common/utility/auto_attack_helper")
+        helper = (ok and type(h) == "table") and h or false
+    end
+    return helper or nil
+end
+
+local function record(h, t)
+    if h.last then
+        local dt = t - h.last
+        -- a learned interval: one swing to the next, a sane weapon speed
+        if dt > 0.8 and dt < 5.0 then h.obs = h.obs and (h.obs * 0.7 + dt * 0.3) or dt end
+    end
+    h.last, h.n = t, h.n + 1
+end
+
+--- The player's guid, read on the update tick (ST.tick) - never from the event.
+function ST.tick(player)
+    if player then
+        local g = safe(function() return player:get_guid() end)
+        if type(g) == "string" and g ~= "" then guid = g end
+    end
+end
+
+--- COMBAT_LOG_EVENT_UNFILTERED handler body (events.lua): store the swing time.
+--- `args` may have nil holes: only fixed indexes are read.
+function ST.on_combat_log(args)
+    if type(args) ~= "table" or not guid then return end
+    local sub = args[2]
+    if sub ~= "SWING_DAMAGE" and sub ~= "SWING_MISSED" then return end
+    if args[4] ~= guid then return end
+    local off
+    if sub == "SWING_DAMAGE" then off = args[21] else off = args[13] end
+    record((off == true or off == 1) and OH or MH, now())
+end
+
+--- The Swing Timer addon's hand info when it is loaded and on core.time()'s
+--- clock: last_swing, expiration_time, swing_speed.
+local function addon_hand(which)
+    local sw = safe(function() return core.addons.swing_timer end)
+    if type(sw) ~= "table" and type(sw) ~= "userdata" then return nil end
+    if safe(function() return sw.is_loaded() end) ~= true then return nil end
+    local info
+    if which == "off" then
+        info = safe(function() return sw.get_player_offhand_info() end)
+    else
+        info = safe(function() return sw.get_player_mainhand_info() end)
+    end
+    if type(info) ~= "table" and type(info) ~= "userdata" then return nil end
+    local last = tonumber(safe(function() return info.last_swing end))
+    local exp = tonumber(safe(function() return info.expiration_time end))
+    local spd = tonumber(safe(function() return info.swing_speed end))
+    local t = now()
+    -- the clock check: an expiration more than 10 s away is another clock
+    if exp and math.abs(exp - t) > 10 then return nil end
+    if last and (last > t + 1 or t - last > 600) then last = nil end
+    return { last = last, exp = exp, speed = spd }
+end
+
+--- Main-hand weapon speed (s).
+function ST.speed(player)
+    local s = player and tonumber(safe(function() return player:get_attack_speed() end)) or nil
+    if not s or s <= 0 or s > 10 then
+        local a = addon_hand("main")
+        s = a and a.speed or MH.obs or 2.6
+    end
+    return s
+end
+
+--- Off-hand weapon speed (s), or nil when there is no off hand seen.
+function ST.offhand_speed()
+    local a = addon_hand("off")
+    return (a and a.speed) or OH.obs
+end
+
+--- Is a weapon (item class 2, not a shield or a held item) in the off hand? Read at most
+--- every 2 s.
+local dual = { v = false, t = -1e9 }
+function ST.dual_wield(player)
+    local t = now()
+    if t - dual.t < 2 then return dual.v end
+    dual.t, dual.v = t, false
+    if ST.offhand_speed() then dual.v = true return true end
+    local slot = player and safe(function() return player:get_item_at_inventory_slot(17) end)
+    local obj = type(slot) == "table" and slot.object or (type(slot) == "userdata" and slot or nil)
+    local id = obj and tonumber(safe(function() return obj:get_item_id() end))
+    if not id or id <= 0 then return false end
+    local info = safe(function() return core.quests.get_item_info(id) end)
+    if type(info) == "table" and info.class_id == 2 then dual.v = true
+    elseif type(info) ~= "table" then dual.t = -1e9 end               -- not read yet: ask again
+    return dual.v
+end
+
+--- The last main-hand swing time (core.time) and where it was seen.
+function ST.last_swing(player)
+    local best, src = MH.last, MH.last and "combat log" or nil
+    local a = addon_hand("main")
+    if a and a.last and (not best or a.last > best) then best, src = a.last, "swing timer addon" end
+    if not best then
+        local h = aa()
+        local l = h and player and tonumber(safe(function() return h:get_last_attack_core_time(player) end)) or nil
+        if l and l > 0 then best, src = l, "auto attack helper" end
+    end
+    return best, src
+end
+
+--- s to the next main-hand swing (0 = due now), nil when not known.
+function ST.next_in(player)
+    local t = now()
+    local a = addon_hand("main")
+    if a and a.exp and a.exp > t - ST.STALE then return math.max(0, a.exp - t), "swing timer addon" end
+    local last, src = ST.last_swing(player)
+    if last and src ~= "auto attack helper" then
+        local nx = last + ST.speed(player) - t
+        if nx > -ST.STALE then return math.max(0, nx), src end
+        return nil                                   -- stale: no swing for a while
+    end
+    local h = aa()
+    -- the helper predicts over both hands when dual wielding (weapon_count 2)
+    local count = ST.dual_wield(player) and 2 or 1
+    local nx = h and player and tonumber(safe(function() return h:get_next_attack_core_time(player, count) end)) or nil
+    if nx and nx > t - ST.STALE then return math.max(0, nx - t), "auto attack helper" end
+    return nil
+end
+
+local function attacking(player)
+    return player ~= nil and safe(function() return player:is_auto_attacking() end) == true
+end
+
+local function next_offhand()
+    local t = now()
+    local addon = addon_hand("off")
+    local expires = addon and addon.exp or (OH.last and OH.obs and OH.last + OH.obs)
+    if expires and expires > t - ST.STALE then return math.max(0, expires - t) end
+end
+
+--- For melee-first rotations, an unknown or imminent timer is not an opening.
+--- Check both hands when off-hand timing is available.
+function ST.melee_filler_ok(player, ct)
+    if ct <= 0 then return true end
+    local main = ST.next_in(player)
+    if not main or main < ct + ST.CAST_SLACK then return false end
+    local off = next_offhand()
+    return not off or off >= ct + ST.CAST_SLACK
+end
+
+-- 1.2.161: priest, mage and warlock never wait. Their damage is the cast; a mage
+-- in melee reach stood 3 s with nothing cast, "waiting for the swing".
+ST.NO_WEAVE = { [5] = true, [8] = true, [9] = true }
+
+--- May a cast of `ct` s go out now without pushing the next melee swing back?
+--- A caster class, not auto attacking, an instant, or the timer unknown: yes.
+function ST.cast_ok(player, ct)
+    ct = tonumber(ct) or 0
+    if ct <= 0 or not attacking(player) then return true end
+    local class = safe(function() return player:get_class() end)
+    if class and ST.NO_WEAVE[class] then return true end
+    local nx = ST.next_in(player)
+    if not nx then return true end
+    local last = ST.last_swing(player)
+    if last and (now() - last) <= ST.JUST_SWUNG then return true end     -- just swung: the whole window is free
+    if nx >= ct + ST.CAST_SLACK then return true end                     -- ends before the next swing
+    if nx > ST.speed(player) + ST.STALE then return true end            -- a stale answer: do not wait on it
+    return false
+end
+
+--- May a next-swing ability (last pressed at `pressed_t`, core.time) be
+--- pressed now? Once per swing: not again until a swing has landed since the
+--- press; and in the QUEUE_WINDOW before the next swing when the timer knows it
+--- (a press long before the swing just holds the rage).
+function ST.queue_ok(player, pressed_t)
+    local last = ST.last_swing(player)
+    if pressed_t and last and pressed_t > last then return false, "queued for the next swing" end
+    if pressed_t and not last and (now() - pressed_t) < ST.speed(player) then return false, "queued for the next swing" end
+    local nx = ST.next_in(player)
+    if nx and nx > ST.QUEUE_WINDOW and attacking(player) then return false, "waiting for the swing window" end
+    return true
+end
+
+--- A real main-hand swing seen after `t` (the combat log or the addon).
+function ST.swung_since(t)
+    if MH.last and MH.last >= t then return true end
+    local a = addon_hand("main")
+    return a ~= nil and a.last ~= nil and a.last >= t
+end
+
+--- One line for the log / GUI.
+function ST.describe(player)
+    local nx, src = ST.next_in(player)
+    return string.format("swing %.2fs (%s), next in %s, main %d / off %d seen", ST.speed(player), tostring(src or "-"),
+        nx and string.format("%.2fs", nx) or "?", MH.n, OH.n)
+end
+
+function ST._reset() MH.last, MH.obs, MH.n, OH.last, OH.obs, OH.n, guid = nil, nil, 0, nil, nil, 0, nil
+    dual.v, dual.t = false, -1e9 end
+function ST._set_guid(g) guid = g end
+
+return ST

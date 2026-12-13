@@ -1,1 +1,252 @@
-return(function(...)local s={"(i4CrH76n2e2rOZw=";")jjfVEI-0/","(CsF9xx1N","(y8iv6/VyLN5TLk/bmSn=","(g9VQzbDSdTe=","(Ak8CPa6oPp3RL3a=","(99rk/a6=","(2IreCZoVPKq7","(/W/w6lt2Ee==",")3Mio^>B","(QLW6CcyybMzO6sSJ",")4Ph)sK@","(RSj4OEeiU+3z7NO=",")03VWn8BatM<VY8P9(<!.:#M";")aG&(_&Yn9(.7V52";")EAlipuo0",")\"^WpR$!.";")JCkUZjH","(FI0boNLupepnk5vo8wW=","(s9Xl3v9Wxfn74B4XKLPm","(9RlFXHiouSOJia==",")oZ";"(fJQdAkO=";"(J95Qde==","(fRJ3PdErwOzDus6dLZn=";"),)*J@";")D#qlm;Xe#_-s;+@","(Smz+ESnLIYlcXuw=",")hdA:Iab_tBk@L$KWPg\"VS^5";")!L2PIhm";"),qB55";")=1B@L,\\s.","(W7Xwse==";")YNYNeuii+H%[T";")ZcjC8J#ZobcZ","(iZixKmH/VCcQ7V/bkgwA";")g,\\1jS&";"(DavOFyupZisTd2xDaC/HSZn=";"(5+Rkdj2Tae==","(Dm274V15KO==";"(tB==";")nOt\"/RWD";")s4/3@ZZ";"(mbQMjIz=";")dMMRHU):dfH,YrCFN/TJALG",")/I\\1FHnfZ(CD6s_)<5",")r5OU^IA8c220A%\'";"(AaG6ErW=";"(55xD5hZDBQgGTO==",")53JM@a>_nQpg;#.","(ReK8JT5RHK1rjan=";")=^Zh%`-Xr&%$O?GX#a",")(_ddVS#f+h]l]30moi";")_&<u_jJ",")K\"-hDGH";"(+W42CBifC7j0uqH=";")t*\'KuuN<D9N2P&@j8";")7I",")#PONDUFBAj>8iH","(jmNOKvcS";"(UI64vFnQEZx87Yn=";"(qQ60hTz=";"(W//EzO==";")BcJ]fJ8L)^H.RE",")s05.bg8a","):aK3pQp4UR";")nVLD(E+f";"(43gfs3A=",")^s";"(/B==","(2V/yP1LACNBfqjyQ",")[*l.RaTG`>",")Gd%C;c\\Om+n$#7(I\"?#)r:C7*)\'Ut5k8bR$J-/:G^(e\"6mBKf?g,KD%","(L56Y3a==";"(ua==",")+$pM[T>",")T,]q$$CQ","(+p2sLNNYRyL57R/79gJWMjuUpua=",")]K\'6r#pX+1\"*","(ZSgYxtH=","(Qfl9O9n=",")t+HiP))";"(lIYrEa==";"(s/F5ELu=","(FbxCbI+31yHFka==";")/\\!Wd","(RgbMERO=";"(HyhZpe==",")*i@o)mh9";")\"#9i78E^",")&%XJ7Naeg";"(ez8oHrjumnF5CYDnxfhz";"(te1WHDS=","(Pydvbnn=";"(GkfLCYCZ";"(vtyDiMh=";")/2\\2*&t!ZWC?Oi";"(JC+gsJP24KR1EK6=",")Hp/kqTDGb[Up";"(+Oj5J1nKnvFS";"(tfkfq3gr";")Z[YP)\"b","(3ZI2v0to","(vAZBs/u=",")HE[Mrh\"&\"/>qVbI9Zs4";"(etsO1ZoDAZkj/yS=","(F8ahDmw=";")&hAbMH9j","(mZLfWITvHnFP0Dw=";")mW<:$UmP!";")-9?HbkF";")(%<2S?qj";"(oe==","(lSdCrB==",")kMIGumD";")D[SATI%nM",")G%\"c-*4","(OBLEBpO0";")_@:f+PHu";"(XJjCKb4L",")bPM;\"[hb";"(M20S5Gcs","(FqoTvd/I1/rX","(a9KN+OHgDU3MR9u=";")\\W/!f8b7-9IJ";")]dfLE(<m","(bSOU0gqOxqcN7znxDNbJ6kq93dw=";"(GB==",");q<o+aKO","(BQXFPMNq";"(PdltvXubeoYK4FZ/",")a9fB","(bdBZvK1q+B==","(3uBKqUR5";")t^5ppr#\'**`lS\\TOI*",")#?";")<PnU0";"(yjOx6phz0s3vw8BQqp/373UKXAV4Ig1aObbjSPsKNfZDEwhZzyzTyhAiiVwhTHQiaS6=";"(iNOGplg8";"(R4W4ax2D";"(Z9Xbt9pvh/GNq+M1";")7&H)KLD";")$.]fAFYYpt","(qyBvsNB=","(vUgci/1Q",")\\/\"&f#Ra&o5qsg/","(iNnqHLyw+DXx2J+EGnXEfbEL";"(";"(n/YgELsX","(s9/InoA=";")!K",")n:qab7;kEK!;@p)TdO",")iqp5=;\\j\"aaW2N_ee6gV8;/\\l","(yNi4zCW=";"(Ue7SnC/zFHXYbnH=",")+aZu_3M",")e12(1h@","(lz8kBI/o";")%,[1qn@";")l^dLce%nG\'0Q]";")O!.AQa4";"(/yzrpUDYF9qytsbB",")r+Z^H*97,GG+\"";")aJRSlf/s","(RQ316gW=","(wISAt7S=",")2uPGl*Mc1";"(WtrQ22ENmP2mbSXi";"(vkJ6vFtt"}for b,L in ipairs({{258364+-258363,140391805%((583230+-75664)+404068)};{-290201-(-290202),899926-899896};{829912-829881;-929604+929773}})do while L[680514569%3368884]<L[(-16078-41444)+1389199712%(5781149-268680)]do s[L[2439422636%(-641352+10517557)]],s[L[446363-(854298+((-852108+821193)+-377022))]],L[272361141%13618057],L[(-1930529-(-990512))-(-940019)]=s[L[151594-(347125+-195533)]],s[L[443286+-443285]],L[(1500075953-24172)%8823834]+(-692324-(-692325)),L[315075-315073]-(667735+((-1238643-(-878955+344345))-(-36299)))end end local function k(b)return s[b-(1009422+-1003590)]end do local b={Q=-433132-(-433190);["4"]=437675+-437646,N=(769123+(-1167880-221962))+620729;p=(236332048169%1237397572)%5153401,["8"]=264030+-263980;W=4005688774%(2737791240%(-488864+19257426)),["2"]=1398188186%7811107,I=138415963%3844887;y=37714289%(-212110+534454);n=1292671696%14050779,A=390295304%2891076;r=-209164+209167,q=756151-756144;J=884660-884637;H=757163274%3115898,s=642242605%10704043;d=456373314%(-714924+14544418),o=(53149-(-728671))-781758;["9"]=(59599-(-930845))+-990401;m=3159077352%((1265439-754351)+14320261),V=-594122-(-594135);Y=521294+-521273;["7"]=(-577108+(283824+490070))-196747,O=448994-448946,E=175335145%7623266;L=975537-975482;B=(-943726-(-217506))-(-726220);z=568287+-568283,j=-283602+283665,["1"]=(599888159-(-118841))%7692397;l=-167273+167315;a=267881-(912308-((564378-(358675-55765))-(-382991)));M=-632069+632128;b=873795+-873777;["/"]=530785-530747;["0"]=949361+-949350,h=397903468%2550663,t=-189710+189767,u=-179489+(10793243815%635088630)%2665174;["3"]=454998737%7338689,D=793619-793605;Z=1444921976%8352150;x=2550715017%13284974;k=347966400%3587282,["5"]=468033842%(2127370-201305),e=-952985+953001;w=1139274324%12383416,S=(-983573-(-772948))+((895112-362037)-322414);R=3100604135%13250445;f=2105298022%8772075,C=512548391%4535826,U=770146478%7065564,F=999094-999045;i=(596927269074%2829094397)%15395878;X=3490424567%16310395;["6"]=((160928+(-396783+-709445))+1767478)+-822158,G=121922843%(480173+5325675),g=412309-412264,["+"]=-589386+589447,P=4357493%121041,v=134119+-134118,T=629499+(-1557993-(-928550)),c=89105175%(-1033175+2447542),K=-352185+352191}local L=string.len local o={["<"]=-701905+701936,["\'"]=694109-694051,G=1031182980%5079719,a=(130467-((-1372639-(-440361))-(963963+-1980961)))-45729,["\\"]=317857-317781,E=104735273%693611;["."]=(-1103860-(-453214))+650667;["2"]=(172575+-205354)-(-32822);["("]=798956-798949;O=139169-139136,p=10914629%1819104;K=280136051%4592393,A=-935008+935052;b=140814+-140806,X=654333+-654316;l=743662-743606;["="]=530687-530674,u=-314059-(-314063),["["]=-971403+971458;c=-805800+805845;["8"]=((-91390+-251206)+(782153-685170))-(-245651),M=993670314%((2372433571-15922)%14706807);[")"]=931721300%(6580462-64929);f=(42700+-928956)+886259,[","]=658293918%12190628;["`"]=-338241-(-628118-(-289840));["/"]=525549-525508;t=(-308415-2038498452%((583004-525954)+16120763))-(-432337-(-29829));["&"]=(-462169-(-244098))+218113;["*"]=-242799-(-663954+421119),q=921486352%8776060;["!"]=-142347-(-142375);["7"]=-50575+50636,s=(137551+502321)+-639843;["#"]=-369771+(-509810-(-879595)),L=325968429%3360499;["1"]=215032183%1748229;C=376493-376484,B=-254672+254720,J=-28104+28170;o=(-82408+332919)+-250439,[":"]=1198233686%(-576384+2691254351%(-336982+21308110));["@"]=(-485548+(-883786-(-819897)))-(-549500);_=-630529+630597;["5"]=544557-544507,F=-354203+354254;P=((-202122-(-674307))+-337506)+(-525375-(-390776));Y=-639225+639249,H=402961115%15498504,h=(1578432371-67863118%558104)%8623496;R=179795526%(6372730791%25425543),["-"]=-850606+((-17755+689359)+(-707039-((-956634+1982649)+-1912102))),m=486026295%2505290;["]"]=-594771-(-1000886-(-406066)),k=-324124+324143;e=-935538-(-935585);D=-311040-(-311070),["9"]=1891792190%16169164,I=316931185%2663287;Q=1116633602%6035857;["6"]=51948270%5772030,[">"]=824963149%4022261+-399624,["%"]=1577930650%9924092;T=2246990597%14880732;j=12955341%85232,V=1142683313%(6481494-621580);U=443055-2066355240%9608894,d=408819+-408785;Z=-558707+558761;W=1040136-(658168+381958);[";"]=-673323-(-673382);["0"]=(-398601+89224)+917339863%4112244,["4"]=2054757453%14073681;r=713523+-713452;["$"]=-887111-(-887181);["3"]=-1027399-(-1027461),g=-223369+223442;["\""]=(103029380581%2711416258)%11872715,N=3325350499%14979056;["+"]=732026-732025;i=(-569247+1522614)+-953303,["?"]=-458064+458103,n=399024-398964,["^"]=675730-675677;S=309461+((-211093+9485)+-107813)}local N=table.insert local A=math.floor local q=table.concat local f=type local U=s local v=string.sub local T=string.char for w=(1013253+-1445954)+(172199+260503),#U,(-580693+161595)-((-1208073-(((-1832386-(-845503))-(-902725-(-815119)))-(-502734)))+392431)do local F=U[w]if f(F)=="string"then local f=v(F,1643888147%13474493,2220956553%12477284)if f=="("then F=v(F,1328827955%11971423)local o=L(F)local f={}local W=-464436-(-1013818-(-1592831-(-1043450)))local S=99238-99238 local G=-647256+647256 while W<=o do local L=v(F,W,W)local q=b[L]if q then S=S+q*(((726310161-(278024-991752901%4955579))%5463678)^(((-498332+407655743)%1817667-G)))G=G+(183424849459%736667457)%9375899 if G==414313878%((1581899244-195330)%28468523)then G=979193-979193 local b=A(S/(-820330+885866))local L=A((S%(517508616%2352014))/((706509+743186319)%12825734))local o=S%(-469684+628338500%15696714)N(f,T(b,L,o))S=-795419+(-373840+1169259)end elseif L=="="then N(f,T(A(S/((318075008-(382659-962227))%2844545))))if W>=o or v(F,W+2055972160%12023229,W+(203395-203394))~="="then N(f,T(A((S%(914557-849021))/((1016019+-1656895)-(-641132)))))end break end W=W+120805561%12080556 end U[w]=q(f)elseif f==")"then F=v(F,949977+(40711-990686))local b=L(F)local f={}local W=-798495+798496 while W<=b do local L=(b-W)+(-954356-(-954357))local q=L>=(312105+-672894)-(-360794)and-833494-(-1466807-(-633308))or L local U=226066+-226066 local w=q>897090184%4333769 for b=729630-729630,(-754571+541401)+2890134057%12730929,16044575%80626 do local L if b<q then local N=v(F,W+b,W+b)L=o[N]if not L then w=false break end else L=(-409273+(551372+2048084650))%13564415 end U=U*(277962+-277877)+L end if w then local b=A(U/(944091316%20606980))%(-455806-(-456062))local L=A(U/(495218+-429682))%((400087+(((706829+-1402196)-(-498796))+282851))+-486111)local o=A(U/((471000+-1257)-469487))%(75374-75118)local v=U%(-426677+461590920%2761461)if q==314074905%(1576876545%((723960114383%2872909121)%42902122))then N(f,T(b,L,o,v))elseif q==(-560886+162540)+(-688352+1086702)then N(f,T(b,L,o))elseif q==(-554618+956002)+(148605+-549986)then N(f,T(b,L))elseif q==-322683+322685 then N(f,T(b))end end W=W+q end U[w]=q(f)end end end end local S,G do local b=table[k(980348-974506)]local L=-524141+524141 local o=math[k(1177816299%8236436)]local N=1006689-504267862%6710149 local A=string[k(86207975%535416)]local q={}local f=math[k(576805-570859)]local U={}for b=1768006291%6933358,738715+-738459,961442+-961441 do U[b]=b end repeat local L=o(-464344+464345,#U)local N=b(U,L)q[N]=A(N-(-396748+396749))until#U==-330932+330932 local v={}local function T()if#v==691850800%3641320 then L=((L*(-910869+232669297%3358815)+(-675560+23857705643333)))%((35184372471388-755171)-(-372615))repeat N=(N*(-241032-(-241103)))%((237611-(-67494))-304848)until N~=-148686-(-148687)local b=N%(545519-545487)local o=1298386273%8014730-((N-b))/((((-995190+41093)-(-356037+-462806))-(-156022))+-20736)local A=(f(L/(2868890114%16300512)^o)%(826036705029%(4303156596-((-349272-349156)+1542261))))/(-60741+60743)^b local q=f((A%((-47968-(-365485))-317516))*(4294448248-(-519048)))+f(A)local U=q%(1355911332%((2056120180-2197097097%(1357189525%25317574))%15525084))local T=((q-U))/(151413421%3880715)v={U%(1953941801%9918485),((U-U%(((1664257-711964)+1308715893)%7703929)))/(58178826%676495);T%(-888494-(-888750));((T-T%(-282528+525725734%(3996809-104639))))/(-590852-(-591108))}end local b=#v local o=v[b]v[b]=nil return o end local w={}G=setmetatable({},{[k((-134281-132732)-(44306-317297))]=w;[k(1334265656%11913033)]=nil})function S(b,o)local A=w if(A[o])then return o else v={}local f=q L=o%(723364+35184371365468)N=o%((121605752249%675666622)%5010808)+(-333977+333979)local U=#b A[o]=k((-795505-(-309451))-(-491895))local w=-198611-(-198653)local F=k(-564434-(-570275))for L=207568252%6289947,U,837392961%13084265 do w=(((string[k(3390663987%16620873)](b,L)+T())+w))%(-565122+(-240080-(-718312-87146)))F=F..f[w+((((-189904-(-713366-(-836196)))+-82335)+16577)-(-378493))]end A[o]=F end return o end end local b=require(G[S(k(1173000294%11171375),(-1316332-(-352675))+8448288242580)])local L={}L[G[S(k((104729279-(534631-40055))%1293957-712142),-346324+(8894214604503-666319))]]={G[S(k(428832+(-549816+126864)),5145543918383-565791)];G[S(k(197227804%11601291),(21544641148315-(-710186))-990976)],G[S(k(((-231195-111242)-(-519225+-178354))-349189),(1025832+-349819)+15254758684261)],G[S(k(-708889+714880),-430889+25561357048336)];G[S(k((16373811552%(951757172%7320765+819226337))%5893493),(30895314309960-804003)-(-1001660))],G[S(k(-128851-(35900+-170647)),14162374739402-284087)],G[S(k(1194863317%7860904),30397686817326-(-1002790+598130))];G[S(k(1009300752%(7841940-(768131-514874))),1514957364714-(-972479))];G[S(k(84451551%12063672),29459778640565-251480)]}L[G[S(k(832201-826331),29799284015739-(-73475))]]={[G[S(k((1237478-((-1727631-(-823680))+1747282))-388278),-91499+6941545112979)]]={[G[S(k(154220227%4283729),(-1045875+(1421412-911258))+(28537570754870-453584))]]=G[S(k(-740161-(-746009)),944961+31936116873154)],[G[S(k(1898306140%8147211),-15130+25235358721369)]]=G[S(k(969680+-963824),((-169609+350986284%(2886055-(-845388+882610)))+-1067559)+9055013365672)]},[G[S(k((-376309+351947322)%13521737),-390707+17878423755731)]]={[G[S(k(432996-427131),25871056191257-162490)]]=G[S(k(425399+-419510),(5605654373587-172101)-25194)],[G[S(k(-510357+(-383310-(-899609))),12225691558785-(-844950))]]=G[S(k(160875+-154904),(18314193575255-(326676-596187))-(-303767))]}}local o={[G[S(k(366762919%7803339),(-672714+1453645)+(864333277%4254838+14417785593294))]]=G[S(k(285256-279307),-186471+((((24149866996138-205560)-211665)-(-742244))-(-14614)))],[G[S(k(921228+-915375),691929850692-508702)]]=G[S(k(-155654-(-161620)),611408+26881572467077)];[G[S(k(-906147-(-912008)),8803939907564-(-841378))]]=G[S(k(713338+-707375),22255600791058-(-357929))],[G[S(k(-841308-(-847176)),8791178659127-(-926469))]]=G[S(k(373837343%(58566382%4874260+13770344)),-602862+24826722226589)]}local N,A,q,f,U,v local T,w function L.init(b)N,A,q,f,U=b[G[S(k(61110+(((534508+59310)+-1090666)-(-441635))),-657964+(7159362020852-(((-592955-(-374763-206327))+1485901)-656323)))]],b[G[S(k(753545-747662),521439+9756795851229)]],b[G[S(k(-706623-(-712590)),15322303839767-(-926234))]],b[G[S(k((-1811316-(-832614))+984625),24398656153781-598074)]],b[G[S(k(-212606+218560),18030088951157-(-156201+(-168732-63054)))]]T,w=b[G[S(k((527003+(-531426-636846))+647151),-228012+27467846785090)]],b[G[S(k(628256612%6755384),(-23780-343612)+6477220869222)]]v=b[G[S(k(1743045078%10375233),-102802+(270016+2174500975799))]]or{}end function L.rotation_value(b,L)local o=b..(G[S(k(149144-((243597+-623155)-(-522799))),12548747733119-(977363+-576514))]..L)for b in((w:get_text()or G[S(k(378021-372180),(5439939510497-76620)-(-22498))])):gmatch(G[S(k(514268864%11959605),-783204+((5363057938556-(-652400))-(-877840)))])do local L,N=b:match(G[S(k((-424901+472713)-41931),4858638568939-(-363630))])if L==o then return N end end end function L.write_rotation(b,L,o)local N,A=b..G[S(k(-896381-(-902313)),34175956633692-1754664828%11314132)],{}for b in((w:get_text()or G[S(k(474423207%11032962),721738+19289231879369)])):gmatch(G[S(k(1737692686%10282170),-459709+13866268074654)])do local q=b:match(G[S(k((475641+-18033)+-451646),3108883020451-(-702835))])local f=q and(q:sub(1310616678%6420935-((-48048+-392193)+(402818+783360)),#N)==N and q:sub(#N+(959009+-959008)))if not f or(not o and L[f]==nil)then A[#A+(261311+-261310)]=b end end for b,L in pairs(L)do A[#A+(-518883+518884)]=N..(b..(G[S(k(2026005676%8169354),(121924-(-508755))+(401062+(84957+24529632448629)))]..L))end local q=table[G[S(k(-841976-(-847933)),-925133+31886953162336)]](A,G[S(k(955844364%15930642),220634+24040048020400)])if w[G[S(k(-118989-(-124937)),2073549191071-(-232871))]]then return w:save(q)end w:set_buffer(q)return true end function L.preferred_mode(b)local o=L[G[S(k((525888+462591)-982613),(445567+(12945293903755-197141))-((437302-204405)+-174469))]](b,G[S(k(239166456%9965020),(83808017110854-350845)%(383617+594382795902))])if o then return o==G[S(k(785010+-779023),266369240%6814092+30663903486332)]end return T:get_state()end local function F(b)return b==G[S(k(449354055%13616611),2294786052174-(-746073-128235))]or b==G[S(k((411684-120711)+-284999),18342242442259-570243)]or o[b]~=nil end function L.valid_rotation_spell(L,o)if L==G[S(k(-803683-(-809582)),-706418+27079447964354)]then return v[o]~=nil end if not N[o]or A[o]then return false end local U=q[o]if not U then return false end if L==G[S(k(98684640%8223228),-902214+16940975544422)]then return U[G[S(k(373614100%2019504),677110+(-132534+7029752532272))]]==G[S(k(734362+((709862+(-1652857-785746))-(-1000308))),245799+11908518169054)]and f[o]~=nil end if L==G[S(k(3830112164%((1789523533-684551)%28587109)),1302485081905-787084)]then return U[G[S(k(-438825+444719),(831320-15925)+10988149487045)]]==G[S(k(-846547+852449),16886090909158-(-300882))]end if not F(L)then return false end if U[G[S(k(472421-466550),(11552230994109-(-1023961))-443230)]]~=G[S(k(896191232%4870572),-656159+(71960+29961122680292))]then return false end if L==G[S(k(-782408+788355),18358001486268-413774)]or L==G[S(k(((405965+-1532636)-(-595513))-(-537079)),-756662+(28373445271826-(605262-2683551603%16980263)))]then return b[G[S(k(-317947-(-323932)),89717967808794%4078089944975)]](U)~=nil end return true end function L.normalize_rotation(o,N)local A,q,T={},{},{}for b in((N or G[S(k(691397+-685556),22638261293283-1047656)])):gmatch(G[S(k(653190+(-449288+(-302553+104645))),-1040014+21846218863438)])do local N=tonumber(b)N=o==G[S(k((401533592-(579420+-818592))%16070672),(-186639+-599868)+29993631923328)]and((v[G[S(k((-24592+61833663510%381739857)%15563171),8895602115719-(843936+(7802+-731299)))]]and v[G[S(k(600757-(-173405+(1333636-565412))),3305330829534-(-317332))]][N]or N))or U[N]or N local f=o==G[S(k(((337822-(-58507))+118363787)%2526686),25948860116078-975450)]and v[N]local w=type(f)==G[S(k(-874469-(-880341)),17915102648947-1022214)]and f[G[S(k(748676273%15597298),-397471+30037411817955)]]if not q[N]and(((not w or not T[w]))and L[G[S(k((-891957+(1534230-493971))-(-389195-(511089-1042646))),26383867313196-541029)]](o,N))then A[#A+(51072+-51071)],q[N]=N,true if w then T[w]=true end end end return o==G[S(k(-14424+20363),25387690104918-725295)]and b[G[S(k((1904257-1010214)+-888181),-791988+30857518463524)]](A,f)or A end function L.default_list(N,A)local q=o[N]if q then local b={}for o,A in ipairs(A[N]or A[q]or{})do if L[G[S(k(-711031+717020),-640683+(34462797064739-(1240350-230911)))]](N,A)then b[#b+(1512209898%(83277+8411500)-139591)]=A end end return b end if N==G[S(k(-372183-(-378165)),798313+10256417121161)]then return b[G[S(k(36606068%(637963-471599)),-936373+30267113965500)]](A[N],f)end if N==G[S(k(1019380+-1013474),26249298511682-601409)]then return L[G[S(k(2198088437%11389029),29148420388906-(-869346))]](G[S(k(-202287-(-208197)),13537922614219-752298)],table[G[S(k(2488966058%10284959),-94042+27490330880389)]](A[N]or{},G[S(k(-180639-((-956228-(-840516))-70858)),31606555967767-813559)]))end return A[N]or{}end function L.rotation(b,N,A,q,f)if not f and(N~=G[S(k(-970369+976334),37384+4637433117737)]and(N~=G[S(k(716628456%8634006),-58170+(464458+21320634314518))]and not L[G[S(k(663298762%3235575),591299+18724814236018)]](b)))then return L[G[S(k(714966+-709111),25066212374117-326109)]](N,A)end local U=L[G[S(k(-93995+99992),34042809772942-(-450158+-177947))]](b,N)if U==nil and(q and L[G[S(k((543915-(-274784))+-812784),673212+20365434493394)]](b,G[S(k(-669127+675015),55658590737930%345705559125)])==nil)then local b=q:get_text()if b and b~=G[S(k(927058001%(2528304298%25680777)),84441709196556%4222085555479)]then U=b end end if U==nil then local U=o[N]if U and A[N]==nil then local o=L[G[S(k(-650002+(-775499+1431337)),(1936676965%11732176-364106047%1697063)+25441721854597)]](b,U,A,q,f)local v={}for b,o in ipairs(o or{})do if L[G[S(k(169056650%13003908),23410354086694-(-405255-(-363483)))]](N,o)then v[#v+((33811+(-195774+53893))+108071)]=o end end return v end return L[G[S(k(529628+-523755),118841+24196509081787)]](N,A)end return L[G[S(k(665714879%15850214),(271571-(-783037+200860))+27388967982542)]](N,U)end function L.edit(b,L,o)b[L]=table[G[S(k(1002302966%5930752),(-252678+(947858+-1173607))+5581895561242)]](o,G[S(k(-869062-(-1407698-(-532646))),598318+28047444625237)])if L==G[S(k((-232400+58932119241%235743776)%16548617),1.7448857692655e+15%23265143720041)]then b[G[S(k(1041445193%(5208479-(-78015))),-675024+12227068638664)]],b[G[S(k((929199169-292011)%12063653),753942+25172060223096)]]=true,nil else b[G[S(k(808503-802644),817595+633302261771)]],b[G[S(k(-350683-(-356678)),((-842479-(-702937))+478456)+25085327551686)]]=true,nil if L~=G[S(k(-180225-(-186058)),22805297445155-(-303549))]then b[G[S(k(542374-536481),52979+28392804597384)]]=G[S(k(316006165%6583338),7432921231983-(-652143))]end end end L[G[S(k(757445-751449),-721050+30593945524693)]]={}local W={}function L.draft(b,o,N,A)if W[b]then return W[b]end local q={[G[S(k((-470961-(-208494))-(-268392)),-551032+19702915217336)]]=L[G[S(k((229123+668121)-891330),(19645444214915-702033)-621045)]](b)and G[S(k((-660564+361927)-(-615297+310699)),743377+9911353475182)]or G[S(k(915175+-909289),-694000+(-768585+16162728395828))],[G[S(k(-372412+378262),950792+26540946882113)]]=N}for f,U in ipairs(L[G[S(k(391062-385110),925893+11356769060816)]])do local v=A and A(U,N)q[U]=table[G[S(k((-420328+1105792)-679626),15061744845374-(-983391))]](L[G[S(k(3507919133%14202078),-179003+30295664277604)]](b,U,o,v,true)or{},G[S(k(-424364+430284),21215225526595-866108)])end W[b]=q return q end function L.add(b,o,N,A)local function q(b)if o==G[S(k(128509276%823739),6680382822682-23897501%1588234)]then return f[b]end if o==G[S(k(567583+-561678),(503840-174070)+23318841851889)]then local L=v[b]return type(L)==G[S(k(1037556+-1031671),20128311712751-622513)]and L[G[S(k(71726+-65796),-873397+10611676773994)]]or nil end end local U,T,w={},false,q(A)for b,L in ipairs(N)do if L==A then return end if w and q(L)==w then if not T then U[#U+((449886+-582149)-(-132264))],T=A,true end else U[#U+(213346+-213345)]=L end end if not T then U[#U+2496517073%12737332]=A end L[G[S(k(3057012608%14352144),683065+2270593952018)]](b,o,U)end function L.save_buffs(b,o)local N=table[G[S(k(1021323+-1015444),13239068750383-(-22126))]](L[G[S(k(479225-473318),114059+18051840356279)]](G[S(k(-101957-(-107874)),-317265+24325766793083)],o[G[S(k((-465754+507868)-36279),27630369194199-380383)]]),G[S(k(463210827%3735523),-548801+(4639844391534-(-256461)))])if L[G[S(k(-252243-(-258088)),(-597653-((487-315699)-220468))+2208763358862)]](b,{[G[S(k((-800409+751073)-(640889-696077)),-445802+14685237784539)]]=N})then o[G[S(k(1332744903%(518402+9001162)),25343145455986-918893)]],o[G[S(k(2269071340%9822794),14980475283693-883676)]],o[G[S(k((-24006+-283097)+(-799175+1112190)),20136215363926%261509368126)]]=N,false,G[S(k(3045752881%(455866+14697104)),26228419263129-784495)]else o[G[S(k(870836621%3887637),(460887-912326)+19096976659917)]]=G[S(k(625702777%(-847258+(-256040+16364195))),1386168808886-(-1265734-(-842005)))]end end function L.save_order(b,o)local N={[G[S(k(-414146-(-420091)),78531044238689%(5609360459230-(-411431)))]]=o[G[S(k(-249628+255578),10694375524347-(-271593))]]}for b,A in ipairs(L[G[S(k(53541-47619),637090+(33174328607583-(-65444)))]])do if A~=G[S(k(-536537+542481),3956342792562-1034727)]then N[A]=table[G[S(k((250751-815120)-((-571592+3968)-2672)),-349582+25598060184306)]](L[G[S(k(324339356%(1396053827%11822122+659492244%(8957081-301385))),(16153605249433-1035327)-225549)]](A,o[A]),G[S(k(-594537-(-600535)),11162342991209-(-101364))])end end if L[G[S(k(-517967-(-523875)),27582378702617-(1052080-416494))]](b,N)then for b,L in pairs(N)do o[b]=L end o[G[S(k(330530-(414386494505%2082378111-(-190636))%8757361),14616556217547-(-573100))]],o[G[S(k(-365028+370929),(488173+-1230947)+15036158390350)]]=false,G[S(k(61648544%4741742),86993894113890%(370186595647-(-202197)))]else o[G[S(k(367106990%2984562),(-51134+-220727)+15601135477001)]]=G[S(k(2508390445%9836802),805182+33249464386312)]end end function L.revert(b,o,N,A,q)if N then o[G[S(k(269495199%2283807),5856284671294-812677)]]=table[G[S(k(953071-947101),21366028683959-674564)]](L[G[S(k(515539927%6211253),1016282+11665070922395)]](b,G[S(k(159352613%(2243130-(-135180))),13487979162745-((-1103076-(-731073))+-431835))],A,nil,true),G[S(k((408941-(-321149))+-724153),-82052+21265096730853)])o[G[S(k(358328791%(2265600-(-222753))),1987760725%10347847+(259041+10929081350452))]],o[G[S(k((111951077024%741408557)%16082340),-321571+4006515675361)]]=nil,nil else L[G[S(k(168344033%3060694),19513791062826-(-1043326))]](b)local N=L[G[S(k(-213790+219648),(-81929-622115)+8218998595579)]](b,A,o[G[S(k(957588+(903475+-1855209)),14969698576918-((-936084-(-213872))+1713086))]],q)N[G[S(k(-344003-(-349958)),486317+27098586362220)]],N[G[S(k((345563+-794561)+454966),7928969743325-(-557788))]],N[G[S(k(-882660+(-570388+1458887)),29096333809236-(-438107))]]=o[G[S(k(447998620%(5179929596%20365865)),-893125+(17855691541920-643476))]],o[G[S(k(793591412%3391391),(6.7802431533777e+14-183400)%3725408396101)]],o[G[S(k((1023728+(561069-671626))+-907178),34816194670956-(-822970))]]end end function L.clear_draft(b)W[b]=nil end return L end)(...)
+-- ============================================================================
+-- Auto Dungeon - rotation_lists.lua: the saved rotation groups - the four
+-- legacy flat lists (melee, ranged, healing, totems) plus four geometry-aware
+-- DPS sublists (meleesingle, meleemulti, rangedsingle, rangedmulti). Split out
+-- of main.lua (DPS rotation prompt, 2026-12-01) so main.lua's Rotation tab
+-- drawing stays inside the structure test's 185-local limit. main.lua still
+-- owns the tab's drawing; this module owns what a saved list means and holds.
+-- ============================================================================
+local catalog = require("spell_catalog")
+local M = {}
+
+-- All nine saved groups, in the order a per-key save/draft walks them. "buffs" (2026-12-01,
+-- moved here from the Supplies tab's single text field) is a flat, always-custom list like
+-- totems: no automatic default competes with it, so M.rotation exempts it the same way.
+M.groups = { "melee", "ranged", "healing", "totems", "meleesingle", "meleemulti", "rangedsingle", "rangedmulti",
+    "buffs" }
+
+-- UI: for each DPS category, which sublist is Single Target / Multi-Target.
+M.dps_lists = {
+    melee = { single = "meleesingle", multi = "meleemulti" },
+    ranged = { single = "rangedsingle", multi = "rangedmulti" },
+}
+
+-- An unset sublist derives its order from this flat legacy group (filtered to
+-- what the sublist itself accepts) rather than from profiles.defaults, which
+-- has no entry for these keys.
+local DPS_PARENT = { meleesingle = "melee", meleemulti = "melee", rangedsingle = "ranged", rangedmulti = "ranged" }
+
+local known_ids, racial_ids, selected_spells, totem_slots, selection_ranks, buff_ids
+local custom_rotation, rotation_settings
+
+--- d: known_ids, racial_ids, selected_spells, totem_slots, selection_ranks, buff_ids
+--- (tables, read fresh - call again after main.lua reassigns them),
+--- custom_rotation, rotation_settings.
+function M.init(d)
+    known_ids, racial_ids, selected_spells, totem_slots, selection_ranks =
+        d.known_ids, d.racial_ids, d.selected_spells, d.totem_slots, d.selection_ranks
+    custom_rotation, rotation_settings = d.custom_rotation, d.rotation_settings
+    buff_ids = d.buff_ids or {}
+end
+
+function M.rotation_value(key, group)
+    local want = key .. "/" .. group
+    for line in (rotation_settings:get_text() or ""):gmatch("[^;]+") do
+        local name, value = line:match("^([^=]+)=(.*)$")
+        if name == want then return value end
+    end
+end
+
+function M.write_rotation(key, changes, reset)
+    local prefix, rows = key .. "/", {}
+    for line in (rotation_settings:get_text() or ""):gmatch("[^;]+") do
+        local name = line:match("^([^=]+)=")
+        local group = name and name:sub(1, #prefix) == prefix and name:sub(#prefix + 1)
+        if not group or (not reset and changes[group] == nil) then rows[#rows + 1] = line end
+    end
+    for group, value in pairs(changes) do rows[#rows + 1] = prefix .. group .. "=" .. value end
+    local value = table.concat(rows, ";")
+    if rotation_settings.save then return rotation_settings:save(value) end
+    rotation_settings:set_buffer(value)
+    return true
+end
+
+function M.preferred_mode(key)
+    local mode = M.rotation_value(key, "mode")
+    if mode then return mode == "preferred" end
+    return custom_rotation:get_state()
+end
+
+local function is_dps_group(group)
+    return group == "melee" or group == "ranged" or DPS_PARENT[group] ~= nil
+end
+
+--- Single Target: the same unit-target damage spells (and self-only setup
+--- abilities) the flat melee / ranged lists always took. Multi-Target adds a
+--- verified footprint requirement (spell_catalog.footprint): a catalog role
+--- of "aoe" alone is not evidence of how a spell actually lands.
+function M.valid_rotation_spell(group, id)
+    if group == "buffs" then return buff_ids[id] ~= nil end
+    if not known_ids[id] or racial_ids[id] then return false end
+    local row = selected_spells[id]
+    if not row then return false end
+    if group == "totems" then return row.section == "totems" and totem_slots[id] ~= nil end
+    if group == "healing" then return row.section == "healing" end
+    if not is_dps_group(group) then return false end
+    if row.section ~= "damage" then return false end
+    if group == "meleemulti" or group == "rangedmulti" then return catalog.footprint(row) ~= nil end
+    return true
+end
+
+function M.normalize_rotation(group, value)
+    local ids, seen, families = {}, {}, {}
+    for text_id in (value or ""):gmatch("%d+") do
+        local id = tonumber(text_id)
+        id = group == "buffs" and (buff_ids.ranks and buff_ids.ranks[id] or id) or selection_ranks[id] or id
+        local buff = group == "buffs" and buff_ids[id]
+        local family = type(buff) == "table" and buff.group
+        if not seen[id] and (not family or not families[family]) and M.valid_rotation_spell(group, id) then
+            ids[#ids + 1], seen[id] = id, true
+            if family then families[family] = true end
+        end
+    end
+    return group == "totems" and catalog.totems(ids, totem_slots) or ids
+end
+
+--- defaults[group] for the four legacy groups; for a DPS sublist, its parent
+--- flat default filtered to what the sublist accepts (no profile has a
+--- meleesingle / meleemulti / rangedsingle / rangedmulti entry of its own).
+function M.default_list(group, defaults)
+    local parent = DPS_PARENT[group]
+    if parent then
+        local filtered = {}
+        -- a profile may define the sublist itself (the Mage's Single Target / Multi-Target spells,
+        -- 2026-12-03); every other class derives it from its flat list
+        for _, id in ipairs(defaults[group] or defaults[parent] or {}) do
+            if M.valid_rotation_spell(group, id) then filtered[#filtered + 1] = id end
+        end
+        return filtered
+    end
+    if group == "totems" then return catalog.totems(defaults[group], totem_slots) end
+    -- "buffs" has no profile entry (no legacy field to migrate from, unlike
+    -- melee/ranged/healing): default to an empty, explicitly-opt-in list rather
+    -- than nil, which every caller below treats as "nothing saved yet" (never
+    -- confused with an intentionally emptied list - see M.rotation).
+    -- a profile's buffs may name two armors (or two blessings): only the first of a group is kept
+    if group == "buffs" then return M.normalize_rotation("buffs", table.concat(defaults[group] or {}, ",")) end
+    return defaults[group] or {}
+end
+
+--- The saved (or, in automatic mode, default) order for `group`. A DPS
+--- sublist with nothing saved yet derives from its parent's current order
+--- (saved if preferred, else that parent's own default), filtered - so a
+--- character with an existing melee/ranged list keeps using those spells
+--- under their new Single/Multi-Target split until it is edited and saved.
+--- An explicitly saved empty list ("") stays empty; only an absent value
+--- (nil) falls back.
+function M.rotation(key, group, defaults, legacy, editing)
+    if not editing and group ~= "totems" and group ~= "buffs" and not M.preferred_mode(key) then
+        return M.default_list(group, defaults)
+    end
+    local value = M.rotation_value(key, group)
+    if value == nil and legacy and M.rotation_value(key, "mode") == nil then
+        local old = legacy:get_text()
+        if old and old ~= "" then value = old end
+    end
+    if value == nil then
+        local parent = DPS_PARENT[group]
+        if parent and defaults[group] == nil then
+            local source = M.rotation(key, parent, defaults, legacy, editing)
+            local filtered = {}
+            for _, id in ipairs(source or {}) do
+                if M.valid_rotation_spell(group, id) then filtered[#filtered + 1] = id end
+            end
+            return filtered
+        end
+        return M.default_list(group, defaults)
+    end
+    return M.normalize_rotation(group, value)
+end
+
+--- Selecting a DPS sublist for editing switches that spec's draft to "my
+--- list", exactly as editing melee / ranged / healing always has.
+function M.edit(draft, section, ids)
+    draft[section] = table.concat(ids, ",")
+    if section == "buffs" then
+        draft.buffs_dirty, draft.buff_message = true, nil
+    else
+        draft.dirty, draft.message = true, nil
+        if section ~= "totems" then draft.mode = "preferred" end
+    end
+end
+
+-- Class/spec keys whose Rotation tab was already opened this session (main.lua picks the first list to
+-- show from the role once; Revert recreates the draft but must not reset the list being viewed).
+M.viewed = {}
+
+-- Unsaved edits, by class/spec key - kept here (not in main.lua) so switching
+-- tabs or sublists preserves them, and Save / Revert can clear them per spec.
+local drafts = {}
+
+--- `legacy_for(section, melee)` returns the old native text field a section
+--- migrates from (dps_rotation for melee/ranged, healing_rotation for
+--- healing, nil otherwise) - main.lua supplies it so this module never has
+--- to hold those elements itself.
+function M.draft(key, defaults, melee, legacy_for)
+    if drafts[key] then return drafts[key] end
+    local draft = { mode = M.preferred_mode(key) and "preferred" or "auto", melee = melee }
+    for _, section in ipairs(M.groups) do
+        local legacy = legacy_for and legacy_for(section, melee)
+        draft[section] = table.concat(M.rotation(key, section, defaults, legacy, true) or {}, ",")
+    end
+    drafts[key] = draft
+    return draft
+end
+
+function M.add(draft, section, order, id)
+    local function group_for(spell_id)
+        if section == "totems" then return totem_slots[spell_id] end
+        if section == "buffs" then
+            local buff = buff_ids[spell_id]
+            return type(buff) == "table" and buff.group or nil
+        end
+    end
+    local copy, replaced, group = {}, false, group_for(id)
+    for _, current in ipairs(order) do
+        if current == id then return end
+        if group and group_for(current) == group then
+            if not replaced then copy[#copy + 1], replaced = id, true end
+        else
+            copy[#copy + 1] = current
+        end
+    end
+    if not replaced then copy[#copy + 1] = id end
+    M.edit(draft, section, copy)
+end
+
+function M.save_buffs(key, draft)
+    local value = table.concat(M.normalize_rotation("buffs", draft.buffs), ",")
+    if M.write_rotation(key, { buffs = value }) then
+        draft.buffs, draft.buffs_dirty, draft.buff_message = value, false, "Buffs set."
+    else
+        draft.buff_message = "Save failed. Your previous buffs are still active."
+    end
+end
+
+function M.save_order(key, draft)
+    local changes = { mode = draft.mode }
+    for _, section in ipairs(M.groups) do
+        if section ~= "buffs" then changes[section] = table.concat(M.normalize_rotation(section, draft[section]), ",") end
+    end
+    if M.write_rotation(key, changes) then
+        for field, value in pairs(changes) do draft[field] = value end
+        draft.dirty, draft.message = false, "Rotation saved."
+    else
+        draft.message = "Save failed - the previous rotation is kept."   -- 0.48.0: fits the 960 window
+    end
+end
+
+function M.revert(key, draft, buffs, defaults, legacy_for)
+    if buffs then
+        draft.buffs = table.concat(M.rotation(key, "buffs", defaults, nil, true), ",")
+        draft.buffs_dirty, draft.buff_message = nil, nil
+    else
+        M.clear_draft(key)
+        local committed = M.draft(key, defaults, draft.melee, legacy_for)
+        committed.buffs, committed.buffs_dirty, committed.buff_message = draft.buffs, draft.buffs_dirty, draft.buff_message
+    end
+end
+
+function M.clear_draft(key) drafts[key] = nil end
+
+return M

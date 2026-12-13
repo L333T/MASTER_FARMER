@@ -1,1 +1,100 @@
-return(function(...)local J={";zvUqMNpEjkjrd9HoTTtJvYPrtk2VLfoG1XHjyR==";";zA9ByCOV";"r2[dOQK$O#7<G","r1de2+Pa=XViA<bjt7B\'-sOT4F*ga6tOsRec1gb_=";";oet=",";CT47dOXkNJO2xNBg",";EmhBOE+DsIgjyI/=";"rr</$Aj%C8bN(",";OEbSQfK4+2==";"r2CWf/T?-","r;\"Hh","r";";nka4rK==","rKZlDmd5)_hG[+8N>;GAE-%Jqa<,D$u";";1+blNNb=";"r%d3AV",";tongjOyZjF==",";zAgdOIhB";"rJ_YjU(uc","r!Ts$#gcU]#%H";";V2aPMkT=";";dYT=";";eDfv7Fw=","r#Oh",";6bGHLK==";"r%oBP_P\'hcRT>G^-r^0Lq]MS;",";nL0ObkAK","riH\"?7%t";";UF5DE8UXgfItBv83+mAaaSaJ1R==";";Dp4W";"rPT)Tl`r","rBmdW";";mkiHdK2=",";OA3iyCw=";"r%9h>]","r?!Cd&?jtNj$aP2$>uV@)5*Ki-hXEs&ae";"rbM*!cYs3A","r0<b@=G%X#%";"rKdEZh#U+cJQN";"r]O1B1*?[^KdT?ET)7O\\Cle8S&IgTW\'g62hHaWubR\"q[","r=9b,^qU3_","rL&?";"r0&c0hP/aR";"r<?ap-\\$didC+A>UC#_VQG1";";UuulfDlK";"r<a5C?d_","r]=Cl1!@","rF6nopkE.K`"}local function r(A)return J[A-(74929+-53439)]end for A,H in ipairs({{407973-407972,(-127076+(354267-661074))-(-433931)},{-388866-(1044550+(((-799336-(-660574))-(-934261-(-82702)))+-2146214)),(-168920-(-741859))-572911};{884978+-884949;2541189072%10457568}})do while H[-477354+477355]<H[(-670108+-234145)+904255]do J[H[730200+(-349797-380402)]],J[H[(354371+-936254)-(-581885)]],H[551088+-551087],H[(26723-444990)-((-2143682-((-1094999-8261)-(-303536+-138)))-(-925827))]=J[H[(-552323+716169085)%3766404]],J[H[570199437%13260452]],H[601290-601289]+(-71160-(-590115-(-518954))),H[-738275+738277]-(-37900-(-37901))end end do local A=string.char local H=table.concat local L={V=-728147+728184,C=2087619027%9034155+-729167,n=2091728185%8501538+-349811;N=238494072%1892810;c=487965951%((-65662+-743258)+8316088),e=(-13232-(-395805))-(363966122%2314105-269103);B=-489582+489627,a=177404+((-1688705-(-951298))+560054);["5"]=207982+-207920;Y=-443351+(251771+276728063%1256984);K=2527992609%13814167,["1"]=(711888+-1371399)-((-591009-(1006912+-1724508))+(-826946+40805));F=-629301-((60007-57047)+(-401242+-231035)),p=-259051-(-259092),b=154528612%5150952;["3"]=-248817-(-592810+343944);R=227745014%1997763,W=-627625+627688;Q=633477-633470,["7"]=-43528+43538;v=-516971-(-517015),E=-369286-(-369309);o=273271-(773086-499850),["8"]=435173902%15526640+-427925,q=-484231+484287,h=519559-519498;I=-712224+712230;X=595047-595011,k=-46998+46999,m=-973922-(-57130-916845);H=-795162-(-795216),S=2538098951%12882046-335874,s=221967+-221938,r=-896209-(-896228),["9"]=(439119368643%2014341245-(-310463))%12167448;x=695264+-695246;j=41255+-41221,["0"]=-631585+631643;g=-321660+321665;L=(-435087-(-403049))-(-32040),["2"]=(-1445258-(-568557))-(-528105+-348596),T=-28240-(-28280),["/"]=793009+-792989;P=347354-347332,y=(-814703-(-212574))-(-602156),D=169038429%4695511;u=786537-786523;w=(-672947-(-267769))+405186,A=452160+-452122,z=-512459-(-154247+(-986289+628049)),["+"]=441454+(-810093+368656),G=(754414676-(1149272-522733))%3988297;i=1570571921%9404622,["4"]=61844123%1874064;t=(17316872856%753518226)%4740204,O=3549805581%14668618,f=(129480346765%1187978043)%15308027;M=1003401-1003371,l=2141938721%10052744-704199,U=986278+-986269,Z=-223956+(1179782-955813),["6"]=803819-803795;d=97740-97694,J=(159327-673816)-(-514548)}local v=math.floor local i={["%"]=550653+-550622,R=40781339%424805,P=889191+(730965+-1620107);U=-782409+782431;["#"]=461568-461530,I=(-557044-(-260994))-(-319365+23287);u=2429234481%13202361;L=1983052708%(2408776929%(435750+11802043));j=1030237700%12412502;m=1414778503%((960715+-1774932)+7245028),Y=-980918+980939,["["]=-983993+984075;["9"]=944857+(-199478-745324);["6"]=(-1042681+1554490)-511764,F=161759313%(7313397-293819)+-309000;["."]=100652+-100574,r=(-1924211-(-943000))+981225,Z=(-1770634-((181934+-1617523)-(-617096)))-((-728644+1126161)+-1349699),["?"]=(319604+1403554744)%((14287322-(-610962))-274593),d=-435748-(-435828),S=931987+-931951,k=95416-95377;["2"]=1754646792%(9554976-(-471577)),H=1040415+-1040346,[")"]=(13881050-(-364662-(((938934+498399756433)%4701933983)%44358402)%1370005))%((-193331+-622164)+(1267730220%9454297-(-1246992-(-817839))));l=694610+((-382546-(93598+-443279))+(-1544182-(-882472))),["&"]=2824772184%16423094;f=867584-867547;["("]=-401511+401577,["5"]=((-101457-511692)+371111)-(-242109);c=201197-201173,T=-147927+147928;["8"]=(170902504-2121767368%10660681)%(812144428%7110946),b=-476073+476113,["^"]=(-981709+(-678992+1649944))+10822,G=645779+-645728;["`"]=-57000-(-57067),["7"]=-382492+382568;O=(216954+(-320581-(201741+(-410830+-278652))))-384046,s=1235102224%11228202,["\\"]=(98025941-123684)%5152747,B=872548+-872495;["/"]=89400864%12771544;_=-736082-(-736166),["]"]=370955486%6744645,["4"]=(1059045-236215)+-822768,E=543897+-543824;["!"]=323047+-323014;q=-523938-(-523970),V=-742184+(869434-127176);["$"]=273861702%1669888;C=(-182672+613894)-431170,[";"]=30099737%668882,["1"]=-113161+113169,["3"]=-268368+268428;Q=-853498-(-853544),D=326971565%10217859,o=-739317-(-739365);["@"]=7412467%46180-((727280+(816883637058-(773392+((-232165+(-1470391-(-317756+-228725)))-186909))))%3927381324)%16389022,t=539986+-539944,["+"]=326184+-326126;["\""]=313957-313930,i=(-1481370-(-830711))-(-650674),["="]=83147652%1807557;p=111627+-111625;[">"]=522733442%6374798;["0"]=260776535%5548436,X=545393075%3518665;h=2271078449%12687589,["*"]=(-499775+307086650)%4443287;W=423814170%((-520575-522469)+6407780),["<"]=688379593%7912409;e=405518-405443;A=(115581636954%2752084303)%13594953,g=120590+(-232652+112067);a=898549-898529;J=369335403%3517480;["-"]=(3054479475-840226)%15987640,M=739310-739249;n=-593040-(-593090),["\'"]=(357223+110894160)%1545158,N=-416701-(-416724);K=174658-174604;[":"]=-556476+556557,[","]=932890652%7973424}local Y=type local S=J local B=string.sub local p=table.insert local f=string.len for R=143988-143987,#S,173829-173828 do local U=S[R]if Y(U)=="string"then local Y=B(U,177166+-177165,-373719+373720)if Y==";"then U=B(U,622238-622236)local i=f(U)local Y={}local P=(-718967-1118874243%(-260359+9741992))-(-975721+(-564013+(1830753591%13170490+723736)))local J=1134035769%5875833 local r=((-772820+736732833%14151134)+588750)-689795 while P<=i do local H=B(U,P,P)local S=L[H]if S then J=J+S*((257615-257551)^((179515534%13808887-r)))r=r+((-320971-603224)+924196)if r==-513738+513742 then r=(-228152-(-916452))+(-779340+91040)local H=v(J/(1784925688%16680936))local L=v((J%((-544801+231596)+(953190-574449)))/(141557-141301))local i=J%(-232897+233153)p(Y,A(H,L,i))J=111871695%2792298+-179775 end elseif H=="="then p(Y,A(v(J/(111483-45947))))if P>=i or B(U,P+(370805-370804),P+(398221+-398220))~="="then p(Y,A(v((J%(287967-(432082-209651)))/(2945495648%13149533))))end break end P=P+((1019095-944139)-74955)end S[R]=H(Y)elseif Y=="r"then U=B(U,1054199318%5297484)local L=f(U)local Y={}local P=233940232%11140011 while P<=L do local H=(L-P)+(534385+3369888252)%13374693 local S=H>=-726302+726307 and 1175919840%13834351 or H local f=-39806-(-39806)local R=S>-91653-(-91654)for A=499442-499442,1007251+(645185+(-628317-1024115)),899205-899204 do local H if A<S then local L=B(U,P+A,P+A)H=i[L]if not H then R=false break end else H=817849039%((-867430+128284244224%(855550907881%3381645297))%17599177)end f=f*(-709604-(-709689))+H end if R then local H=v(f/((-774757+17867551)-315578))%(744297667%5204877)local L=v(f/(179607-202238186%(8269440-(-518565))))%(999292606%5710242)local i=v(f/(-199058+199314))%(310248336%15512404)local B=f%((15102722695%368509179)%2533953)if S==(-456274+-357644)+813923 then p(Y,A(H,L,i,B))elseif S==-300412-(-300416)then p(Y,A(H,L,i))elseif S==3225041433%16538674 then p(Y,A(H,L))elseif S==218060570%((120811280827%1830633699)%14217783+3611456)then p(Y,A(H))end end P=P+S end S[R]=H(Y)end end end end local P,U do local A={}local H=math[r(1046162464%4670272)]local L=string[r(((-596457+287409)+(-696121-(-232572)))+794131)]local v=2207302538%10125241 local i=math[r(204872+-183368)]local Y=-244888+244890 local S=table[r(65282660%(((440860+-1294549)+(1950088183-445231))%7887139))]local B={}for A=485971+-485970,-261686-(-261942),558809635%2472609 do B[A]=A end repeat local v=H(-640070-(-640071),#B)local i=S(B,v)A[i]=L(i-(-647695+647696))until#B==2008784464%(110997286%16237403)local p={}local function f()if#p==849522135%12311915 then v=((v*(1748098709%(3356851641%18662936))+(20743299841830-(-523811))))%(35184372544488-455656)repeat Y=(Y*(((25733-930267)+579201)-(-325409)))%(900915+-900658)until Y~=600517-(831753469-431293)%(1963162815%17809915)local A=Y%(-818270+818302)local H=(55034+-55021)-((Y-A))/(-602871-(-602903))local L=(i(v/(((-1113781-(-546422))-(-347829))+219532)^H)%(-889492+(4294862044-(-994744))))/(-883960-(-883962))^A local S=i((L%(940069+(1013230+((-934555-(-473164))+-1491907))))*(4295946859-979563))+i(L)local B=S%(-144817+(676547+-466194))local f=((S-B))/(-604331+669867)p={B%(-993075+993331),((B-B%(824050-(1055686-231892))))/(-561632-(-561888)),f%((-100966-(806571+-400038))+507755);((f-f%(971973+-971717)))/(-845640-(-845896))}end local A=#p local H=p[A]p[A]=nil return H end local R={}P=setmetatable({},{[r((-1002737+1904220)+-879972)]=R,[r(799296+-777771)]=nil})function U(H,L)local i=R if(i[L])then return L else p={}local S=A v=L%(-1010216+35184373099048)Y=L%(-86037+86292)+(-23246+23248)local B=#H i[L]=r(-670114-(-691644))local R=564110412%8814225 local U=r(296529203%(14618884-499471))for A=269603-((541378-(((634509007%6812544+-1468216)-((-895078+701207)-218083))+3219612436)%(16868919-529656))-(-392002)),B,-994204-(-994205)do R=(((string[r(535089142%(((-1273822-(-792730))+(734603+(13260895-(-45887))))-(-159390)))](H,A)+f())+R))%(-139133-(-139389))U=U..S[R+2919775%71214]end i[L]=U end return L end end local A={}A[P[U(r((-1298239-(-669439))+650303),26097178499822-(-73969))]]={P[U(r(-558613-(-580137)),3986981835395-403812)],P[U(r(-835621+857130),(28916-(2969785166%16314758+-991724))+(-947008+19542644941550))];P[U(r(61010-39481),-267449+(-534470+25671899273049))]}A[P[U(r(-814594+836101),31005046598421-575472)]]=(41299737022.25%409062543.25)%5786510.25 local H={}local L,v,i,Y=nil,nil,false,false local S,B={},405723-405723 A[P[U(r(-688485-(-710006)),25110080804767-(-151382))]]=855788-(1877588-2287857868%11047516)function A.configure(A)for A,L in pairs(A or{})do H[A]=L end end function A.reset()L,v,i,Y,S,B=nil,nil,false,false,{},-1000641-(-1000641)end local function p(A)local L=H[P[U(r(499515-477987),2936876066059-(-866288))]]or(type(core)==P[U(r(-75185-(-96678)),(165313+550141)+6662381271275)]and core[P[U(r(476716218%6441820),-938703+25076153825225)]])or nil if L then pcall(L,P[U(r(1053096-(-955669+98940593013%875597625)%3677940),34897359176351-1046259)]..A)end end local function f()local A=H[P[U(r(1382767268%13169007),16293274448535-510712)]]or(type(core)==P[U(r(1950119241%7800391),33900317476533-(-1013390+341345))]and core[P[U(r(368928666%2816085),952144+3227383574932)]])or nil if not A then return nil end local L,v=pcall(A)return L and(type(v)==P[U(r(259922917%1144940),3706574958376-167812)]and v)or nil end local function R()if i then return L end i=true local Y=H[P[U(r(-334999-(-356494)),-232920+30763105457610)]]or function()return require(P[U(r(-205468-(-226974)),-10503+23425858665314)])end local S,B=pcall(Y)if not S or type(B)~=P[U(r(-36097-(-931665+874067)),8613448014108-(-200014+591022))]or type(B[P[U(r(520335-498839),-83413+6468816595351)]])~=P[U(r(1392379789%16568762-582263),-853303+19557943018932)]then return nil end local f=B[P[U(r(2581104562%13035773),-425565+(2728617127%16433176+17263820401001))]]local R={}if type(f)==P[U(r(71510-50012),23162188482644-453162)]then for A,H in ipairs(A[P[U(r(620220+-598704),((252316-(-736364))+18275819704273)-(-218634))]])do if type(f[H])==P[U(r(663042115%6027460),355381+21868035602906)]then R[#R+(-259545-(-259546))]=f[H]end end end if#R==95519859%5027361 then p(P[U(r((246582-221246)+-3814),-375530+8376854620689)]..(table[P[U(r(-291671-(-313168)),23281931481006-9512)]](A[P[U(r(919573+((-583035-(-454234))-769255)),928446+67695921678125%428455300745)]],P[U(r(1009345-987822),27377891788261-766500)])..P[U(r(1099291894%7908420),(404602-449101)+31422604866067)]))return nil end L,v=B,R return L end function A.breakable(L,i)if Y or(H[P[U(r(-518623-(-540136)),-29024+13181831019521)]]and H[P[U(r(816263-794728),-672144+6019493736350)]]()~=true)then return false end local J=R()if not J or L==nil then return false end local X=f()local q=i and S[i]if q and(X and(X-q[P[U(r(-454697-(375933-(1524547-672425))),11926986457027-(-528580))]]<A[P[U(r(1066772-1045245),393807+7218818667384)]]and X>=q[P[U(r(612121+(-117938+-472671)),20001856146224-(-709111))]]))then return q[P[U(r((196870704626%1312523424)%8697953),-435221+32839167143918)]]end local K=false for A,H in ipairs(v)do local v,i=pcall(J[P[U(r(-751974+773473),-429389+19205707422361)]],J,L,H)if not v then Y=true p(P[U(r(183181044%(763306+(-590621+2269442))),27618462177570-(-460523))]..(tostring(i)..P[U(r(680386-658876),4468518697635-(-29061))]))return false end if i==true then K=true break end end if i and X then if not S[i]then B=B+(-674746+674747)if B>A[P[U(r(-635500-(-657026)),-985674+23998150707560)]]then S,B={},-716257-(-716258)end end S[i]={[P[U(r(879145-857651),16147587264029-(-146247))]]=X;[P[U(r(-39813-(-61315)),-139896+23764658775274)]]=K}end return K end return A end)(...)
+-- Crowd-control cross-check (audit 2026-12-05, item 6). The product's own aura list
+-- (decisions.controlled + profiles.breakable_control) stays the first rule; this adds the
+-- Sylvanas pvp_helper's CC database as a second opinion, so a Polymorph, Sap, Blind or other
+-- damage-breakable control the list does not name is not broken by our target pick or AoE.
+--
+-- API (live stub common/utility/pvp_helper.lua, colon calls):
+--   pvp_helper:is_crowd_controlled(unit, type_flags?, min_remaining_ms?, source_filter?)
+--       -> is_cc, cc_flag, remaining, is_immune, is_weak
+--   pvp_helper.cc_flags (common/enums.lua cc_flags): INCAPACITATE, DISORIENT, SAP (numbers).
+-- Only those three flags are asked, one call each (cc_flags.combine's argument contract is not
+-- used): ROOT is NOT asked - the Mage's own Frost Nova must never mark its targets "controlled".
+-- The stub notes that Forever answers from the MoP database.
+-- Loaded on first use, never from header.lua; a missing module, missing flags or a throwing call
+-- turns the check off for the session (reported once) and leaves the product's own rule alone.
+local M = {}
+M.FLAGS = { "INCAPACITATE", "DISORIENT", "SAP" }
+M.CACHE_S = 0.25
+
+local deps = {}
+local helper, flags, tried, broken = nil, nil, false, false
+local cache, cache_n = {}, 0
+M.CACHE_MAX = 256
+
+function M.configure(t)
+    for k, v in pairs(t or {}) do deps[k] = v end
+end
+
+function M.reset()
+    helper, flags, tried, broken, cache, cache_n = nil, nil, false, false, {}, 0
+end
+
+local function report(message)
+    local fn = deps.report or (type(core) == "table" and core.log_error) or nil
+    if fn then pcall(fn, "[auto_dungeon cc_check] " .. message) end
+end
+
+local function now()
+    local clock = deps.clock or (type(core) == "table" and core.time) or nil
+    if not clock then return nil end
+    local ok, t = pcall(clock)
+    return ok and type(t) == "number" and t or nil
+end
+
+local function load()
+    if tried then return helper end
+    tried = true
+    local loader = deps.load or function() return require("common/utility/pvp_helper") end
+    local ok, h = pcall(loader)
+    if not ok or type(h) ~= "table" or type(h.is_crowd_controlled) ~= "function" then return nil end
+    local cf = h.cc_flags
+    local list = {}
+    if type(cf) == "table" then
+        for _, name in ipairs(M.FLAGS) do
+            if type(cf[name]) == "number" then list[#list + 1] = cf[name] end
+        end
+    end
+    if #list == 0 then
+        report("pvp_helper.cc_flags has none of " .. table.concat(M.FLAGS, ", ") .. "; cross-check off")
+        return nil
+    end
+    helper, flags = h, list
+    return helper
+end
+
+--- true when pvp_helper reports a damage-breakable crowd control on `unit`. enabled() false,
+--- an unloaded helper or no GUID answers false (no opinion).
+function M.breakable(unit, guid)
+    if broken or (deps.enabled and deps.enabled() ~= true) then return false end
+    local h = load()
+    if not h or unit == nil then return false end
+    -- 0.70.0 (API audit): a stored unit that is gone is no opinion - a throw from the helper on it switched the
+    -- cross-check off for the whole session
+    local valid = (type(unit) == "table" or type(unit) == "userdata") and unit.is_valid
+    if type(valid) ~= "function" then return false end
+    local ok_valid, is_valid = pcall(valid, unit)
+    if not ok_valid or is_valid ~= true then return false end
+    local t = now()
+    local hit = guid and cache[guid]
+    if hit and t and t - hit.at < M.CACHE_S and t >= hit.at then return hit.yes end
+    local yes = false
+    for _, flag in ipairs(flags) do
+        local ok, is_cc = pcall(h.is_crowd_controlled, h, unit, flag)
+        if not ok then
+            broken = true
+            report("is_crowd_controlled failed: " .. tostring(is_cc) .. "; cross-check off for this session")
+            return false
+        end
+        if is_cc == true then yes = true break end
+    end
+    if guid and t then
+        if not cache[guid] then
+            cache_n = cache_n + 1
+            if cache_n > M.CACHE_MAX then cache, cache_n = {}, 1 end
+        end
+        cache[guid] = { at = t, yes = yes }
+    end
+    return yes
+end
+
+return M
