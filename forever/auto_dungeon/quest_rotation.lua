@@ -13,6 +13,8 @@ local adaptive_on = true       -- 0.63.0: the Spells tab's Adaptive Rotation box
 -- Unticked on the Spells tab it is never cast. pack_size / in_tick: the pack of the running tick.
 rotation.BLAST, rotation.BLAST_PACK = "Arcane Blast", 2
 local pack_size, in_tick = 0, false
+-- 0.71.0: spell names the engine leaves to Auto Dungeon's own area dispatcher (rotation.set_owned_area)
+local owned_area = {}
 -- 0.67.0 (audit R1): the engine's damage order is one list for every Mage (Ice Lance, Fire Blast, Frostbolt,
 -- Fireball...) and the adaptive order sorts it by damage per second. The Mage's talent tree now sets tiers; the
 -- adaptive order (and Arcane Blast's lead) only decide inside a tier. Unlisted spells come last.
@@ -142,6 +144,8 @@ local function load_engine()
             -- 0.67.0: in a combat tick only (the Spells tab still shows the stored tick)
             if in_tick and rotation.OWNED_INTERRUPTS[name] then return false end
             if in_tick and not aoe_ok and rotation.area_spell(name) then return false end
+            -- 0.71.0: area spells Auto Dungeon casts itself (aoe_dispatch, Rank 1 to save mana) are held in the engine
+            if in_tick and owned_area[name] then return false end
             if name == rotation.BLAST then return rotation.blast_on(picks.state(name)) end
             return is_enabled(name, ...)
         end
@@ -205,6 +209,11 @@ end
 --- 0.9.8: false while an area spell would hit something not yet fighting.
 function rotation.set_aoe(ok)
     aoe_ok = ok ~= false
+end
+
+--- 0.71.0: names (set) of area spells cast by Auto Dungeon's aoe_dispatch (mage_aoe ranks); the engine skips them.
+function rotation.set_owned_area(names)
+    owned_area = type(names) == "table" and names or {}
 end
 
 --- 0.10.7: false while Lightning Bolt / Chain Lightning are not to be used.

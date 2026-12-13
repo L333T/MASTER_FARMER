@@ -243,11 +243,12 @@ end
 -- AXIOM ends a walk within 5 yd of its goal: stand ARRIVE_YD + 1 inside the spell's range,
 -- and never inside the area itself (radius + 3), on the side we already are.
 local ARRIVE_YD = 5
-local function stand_point(ctx, center, radius, range)
+--- 0.71.0: `reach` given = a step OUT of the circle to that distance from its centre (the Mage stood in it)
+local function stand_point(ctx, center, radius, range, reach)
     local o = ctx.origin
     local d2 = (o.x - center.x)^2 + (o.y - center.y)^2
-    if d2 <= (range - 2)^2 then return nil end              -- already in range: not a distance problem
-    local reach = math.max(radius + 3, range - ARRIVE_YD - 1)
+    if not reach and d2 <= (range - 2)^2 then return nil end    -- already in range: not a distance problem
+    reach = reach or math.max(radius + 3, range - ARRIVE_YD - 1)
     local heading = math.atan2(o.y - center.y, o.x - center.x)
     local best, best_d
     for i = 0, 7 do
@@ -288,7 +289,14 @@ local function cast_at(ctx, spell, center, opts, id, label)
     return true
 end
 
-local function ground_cast(ctx, spell, center, radius, minimum, id)
+-- 0.71.0: a structured session-log event (ctx.log(event, fields)); absent in a mock host
+local function log(ctx, event, fields)
+    if ctx.log then ctx.safe(ctx.log, event, fields) end
+end
+M.log = log
+
+M.STEP_OUT_YD = 4      -- 0.71.0: a Mage in its Blizzard circle steps this far past the edge (mage_aoe.CLEAR_YD is 3)
+local function ground_cast(ctx, spell, center, radius, minimum, id, hits)
     local opts = { use_prediction = false, aoe_radius = radius, min_hits = minimum }
     local safe, nav = ctx.safe, ctx.nav
     local stationary = safe(spell.is_usable_while_moving, spell) == false
@@ -308,6 +316,34 @@ local function ground_cast(ctx, spell, center, radius, minimum, id)
         end
         if safe(spell_helper.is_spell_castable_position, spell_helper, id, ctx.me, ctx.target, center, true, false) == false then return end
     end
+    -- 0.71.0 (user: "DO NOT waste mana by casting a partial blizzard"): a channel starts only when it can run to the
+    -- end (mage_aoe.blizzard_gate, main.lua's ground_gate); a Mage inside the circle steps out of it first
+    if ctx.ground_gate then
+        local ok, why = ctx.ground_gate(id, center, radius, minimum)
+        if not ok then
+            log(ctx, "aoe.wait", { spell = id, reason = why, hits = hits })
+            if why == "inside_circle" and nav and ctx.safe_point then
+                -- a short exact step (AXIOM move_direct, nav.direct: only on a line it says is clear) to STEP_OUT_YD
+                -- past the edge; a routed walk ends up to ARRIVE_YD short of its goal, so it aims ARRIVE_YD further
+                local range = tonumber(spell.maximum_range) or MAX_RANGE
+                local near = safe(stand_point, ctx, center, radius, range, radius + M.STEP_OUT_YD)
+                if near and nav.direct then
+                    local stepped, step_why = nav.direct(native_point(near))
+                    if stepped or step_why == "pending" then
+                        log(ctx, "aoe.step_out", { spell = id, to = near, how = "direct" })
+                        return true, "moving"
+                    end
+                end
+                local out = safe(stand_point, ctx, center, radius, range, radius + M.STEP_OUT_YD + ARRIVE_YD)
+                if out and nav.move(ctx.origin, out, ctx.safe_point, ctx.now, ctx.world_key, ctx.clock, ctx.world_fn,
+                    nil, nil, ground_valid(ctx, id, center, radius, minimum)) then
+                    log(ctx, "aoe.step_out", { spell = id, to = out, how = "walk" })
+                    return true, "moving"
+                end
+            end
+            return
+        end
+    end
     local our_walk = nav and ((nav.owns_movement and nav.owns_movement())
         or (nav.movement_pending and nav.movement_pending()))
     if stationary and our_walk then
@@ -324,6 +360,8 @@ local function ground_cast(ctx, spell, center, radius, minimum, id)
     if cast_at(ctx, spell, center, opts, id, "Blizzard / area spell") then
         -- 0.67.0 (audit S4): remembered so a channel (Blizzard) is re-checked every tick while it runs
         M.ground = { id = id, center = center, radius = radius, at = ctx.now }
+        log(ctx, "aoe.cast", { spell = id, kind = "ground", hits = hits, min_hits = minimum, radius = radius, center = center })
+        if ctx.on_ground_cast then ctx.safe(ctx.on_ground_cast, id, hits) end
         return true, "cast"
     end
 end
@@ -331,11 +369,20 @@ end
 --- 0.67.0 (audit S4): a ground channel under way (Blizzard, 8 s) is stopped when its circle would now hit a
 --- crowd-controlled or unengaged enemy, or one whose threat on us is high, or no enemy at all. ctx as try_aoe
 --- (unit, alive, safe, controlled, tank, member_ids, hostiles, me). True = cancel it.
+-- 0.71.0: an EMPTY circle is kept EMPTY_GRACE_S (enemies walking through, the tank turning the pack) - the channel's
+-- mana is already spent, so stopping it at once saved nothing. An unsafe circle (nil) still stops at once.
+M.EMPTY_GRACE_S = 2.0
 function M.ground_channel_veto(ctx)
     local g = M.ground
     if not g then return false end
     local count = hit_count(ctx, g.center, g.id, g.radius)
-    return count == nil or count == 0
+    if count == nil then return true, "unsafe_circle" end
+    if count > 0 then g.empty_since = nil return false end
+    local now = tonumber(ctx.now)
+    if not now then return true, "empty_circle" end
+    g.empty_since = g.empty_since or now
+    if now - g.empty_since >= M.EMPTY_GRACE_S then return true, "empty_circle" end
+    return false
 end
 function M.ground_done() M.ground = nil end
 
@@ -374,11 +421,14 @@ function M.try_aoe(ctx)
     local low_mana = M.low_mana(ctx)
     if not point_ok(ctx.origin) then return false end
     ctx.origin = native_point(ctx.origin)
-    for _, id in ipairs(ctx.order) do
+    for _, listed in ipairs(ctx.order) do
+        -- 0.71.0: the rank actually cast (mage_aoe.cast_rank: Rank 1 Blizzard / Arcane Explosion to save mana); the
+        -- Spells tab row (radius, hits) stays the listed id's
+        local id = ctx.rank_of and ctx.rank_of(listed) or listed
         if not ctx.allow or ctx.allow(id) then
             local spell = safe(izi.spell, id)
             if spell and safe(spell.is_learned, spell) == true then
-                local row = ctx.selected_spells[id]
+                local row = ctx.selected_spells[listed] or ctx.selected_spells[id]
                 local footprint = row and catalog.footprint(row)
                 -- An explicit, verified radius is required for every family (audit
                 -- 2026-12-01, item 2): a spell with a ground/self flag but no catalog
@@ -400,7 +450,7 @@ function M.try_aoe(ctx)
                     local found = safe(best_center, ctx, candidate and candidate.cast_position, id, radius)
                     local center = found and found.center
                     if center and found.hits >= min_hits then
-                        local acted, action = ground_cast(ctx, spell, center, radius, min_hits, id)
+                        local acted, action = ground_cast(ctx, spell, center, radius, min_hits, id, found.hits)
                         if acted then return true, action end
                         -- not castable from where we stand: walk to the right distance for
                         -- the best spot (range minus the walk's 5 yd arrival), then cast
@@ -421,6 +471,8 @@ function M.try_aoe(ctx)
                         if safe(spell.is_castable_to_unit, spell, ctx.me, {}) == true
                             and casting.target(spell, id, ctx.me, "Area spell on self") == true then
                             M.last_self_cast = ctx.now        -- 0.67.0: main.lua steps back out (ae_step_out)
+                            log(ctx, "aoe.cast", { spell = id, kind = "self", hits = safe(hit_count, ctx, ctx.origin, id, radius),
+                                min_hits = min_hits, radius = radius })
                             return true
                         end
                     elseif (mode == "multi" or mode == "multi3") and ctx.nav then

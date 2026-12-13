@@ -93,6 +93,8 @@ local opt = {
     -- the 0.65.0 value: user "Set the leash distance from tank to 8 yards")
     tune_kick_delay = core.menu.checkbox(true, "auto_dungeon_tune_kick_delay"),
     mage_poly = core.menu.checkbox(false, "auto_dungeon_mage_poly"),
+    -- 0.71.0 (user: "Manage the players Mana Pool by using Rank 1 Blizzard and Arcane Explosion"): on by default
+    mage_aoe_rank1 = core.menu.checkbox(true, "auto_dungeon_mage_aoe_rank1"),
     -- 0.68.0 (user: "Edit Leash distance from tank to 15 yards"): new id, so a saved 8 does not keep the old leash
     combat_leash = core.menu.slider_int(5, 30, 15, "auto_dungeon_combat_leash_15"),
     -- 0.53.0 (user: "if party is in combat but player health or mana is =< 20% then eat/drink before starting DPS")
@@ -864,6 +866,7 @@ encounter.rotation_options = require("rotation_options")
 encounter.supplies = require("mage_supplies")
 encounter.wand_pick = require("wand_pick")
 encounter.enemy_scan = require("enemy_scan")
+encounter.mage_aoe = require("mage_aoe")            -- 0.71.0: Rank 1 area spells, complete Blizzard channels
 encounter.tactics = require("party_tactics")      -- 0.70.0: shared kicks, enemy prediction, sight-aware picks
 encounter.rotation_options.options(core.menu)
 -- 0.13.0 (user: "a Navigation tab with the same logic as Zygor Forever's"): destinations.lua
@@ -2130,6 +2133,7 @@ end
 function encounter.kick_turn(row, me_id, caster_pos, now)
     local due = encounter.kick_due(row, now)
     local owner = encounter.kick_owner(me_id, caster_pos, row.key)
+    row.share = owner == nil and "solo" or (owner == me_id and "owner" or "backup")    -- 0.71.0: kick.sent field
     if owner == nil or owner == me_id then return due end
     local seen = encounter.kick_seen[row.key]
     local allowed = encounter.tactics.share_allows(owner, me_id, row, seen and seen.at, now,
@@ -2342,10 +2346,13 @@ function encounter.utility(me, target, pack, now)
                 local preempt = casting and remaining and remaining <= 1000
                     and (channelling or unit(me,"can_attack",unit(me,"get_active_spell_target")) == true)
                     and not (type(mine_left) == "number" and mine_left < remaining - (encounter.KICK_AFTER_OWN_MS or 200))
+                    -- 0.71.0: our Blizzard channel (paid in full) is broken only for a dangerous cast
+                    and not (row.danger ~= true and encounter.mage_aoe and encounter.mage_aoe.protects_channel(channelling))
                 if casting and not preempt then return end
                 -- 0.10.18: no melee-only hold (encounter.range_held) for an interrupt
                 if not frozen and eligible(spell, enemy, true, preempt) then
                     if preempt then
+                        if channelling and encounter.mage_aoe then encounter.mage_aoe.cancelled("kick_dangerous_cast") end
                         if nav.release() then opt.cancel_spells("interrupt hook") end
                         return true
                     end
@@ -2360,6 +2367,7 @@ function encounter.utility(me, target, pack, now)
                             encounter.after_interrupt = { unit = previous, guid = previous_guid,
                                 until_t = now + encounter.RESTORE_S }
                         end
+                        if encounter.log_kick then encounter.log_kick(id, enemy, row) end     -- 0.71.0: kick.sent
                         return act("interrupt", "Interrupting " .. (unit(enemy, "get_name") or "a caster"))
                     end
                     if sent then return true end         -- holding still for it
@@ -3276,6 +3284,137 @@ function encounter.travel_defend(me, now)
     return true
 end
 
+-- ============================================================================
+-- 0.71.0 SESSION LOG EVENTS AND MAGE AREA SPELLS (session_log.lua format v2, mage_aoe.lua)
+-- (user 2026-12-12: "use better logging for debugging, format to get the best claude ai results"; "Rank 1 Blizzard
+-- and Arcane Explosion ... DO NOT waste mana by casting a partial blizzard spell")
+encounter.LOG_STATE_S, encounter.LOG_STATE_IDLE_S, encounter.LOG_WAIT_S = 2, 10, 5
+encounter.log_throttle = {}
+--- one structured event (session_log.event); spell ids get their name and Mage rank; aoe.wait (decided every tick)
+--- is written when its reason changes or every LOG_WAIT_S
+function encounter.log_event(name, fields, level)
+    fields = type(fields) == "table" and fields or {}
+    if name == "aoe.wait" then
+        local key = tostring(fields.spell) .. ":" .. tostring(fields.reason)
+        local t = safe(core.time) or 0
+        local last = encounter.log_throttle[name]
+        if last and last.key == key and t - last.at < encounter.LOG_WAIT_S then return end
+        encounter.log_throttle[name] = { key = key, at = t }
+    end
+    if fields.spell then
+        fields.name = fields.name or safe(core.spell_book.get_spell_name, fields.spell)
+        local _, rank = encounter.mage_aoe.family_of(fields.spell)
+        if rank then fields.rank = rank end
+    end
+    safe(opt.log.event, name, fields, level)
+end
+--- mana in percent (power type 0), nil when unreadable
+function encounter.mana_pct(me)
+    local maximum, current = unit(me, "get_max_power", 0), unit(me, "get_power", 0)
+    if type(maximum) ~= "number" or maximum <= 0 or type(current) ~= "number" then return nil end
+    return math.floor(current * 100 / maximum + 0.5)
+end
+--- the rank aoe_dispatch casts for a listed area spell: a Mage's Rank 1 Blizzard / Arcane Explosion (Spells tab box)
+function encounter.aoe_rank(id)
+    if current_class ~= 8 then return id end
+    return encounter.mage_aoe.cast_rank(id, function(rank_id)
+        local spell = safe(izi.spell, rank_id)
+        return spell ~= nil and safe(spell.is_learned, spell) == true
+    end, opt.mage_aoe_rank1:get_state() == true)
+end
+--- the engine's copies of the area spells aoe_dispatch owns (quest_rotation.set_owned_area)
+function encounter.owned_area()
+    if current_class ~= 8 or opt.mage_aoe_rank1:get_state() ~= true then return {} end
+    return { [encounter.mage_aoe.NAMES.blizzard] = true, [encounter.mage_aoe.NAMES.arcane_explosion] = true }
+end
+--- may a ground spell start now? Only Blizzard is gated (mage_aoe.blizzard_gate: it must channel to the end)
+function encounter.ground_gate(me, tank, origin, pack, id, center, radius, minimum)
+    if encounter.mage_aoe.family_of(id) ~= "blizzard" then return true end
+    local me_id = unit(me, "get_guid")
+    local near, covered = 0, {}
+    local escape2 = encounter.mage_aoe.ESCAPE_YD ^ 2
+    for _, enemy in ipairs(pack or {}) do
+        local p = unit(enemy, "get_position")
+        if p and alive(enemy) then
+            if unit(unit(enemy, "get_target"), "get_guid") == me_id and distance(origin, p) <= escape2 then near = near + 1 end
+            if (p.x - center.x) ^ 2 + (p.y - center.y) ^ 2 <= radius ^ 2 and math.abs(p.z - center.z) <= radius + 1 then
+                covered[#covered + 1] = hp(enemy)
+            end
+        end
+    end
+    local tank_id = unit(tank, "get_guid")
+    local tank_pos = unit(tank, "get_position")
+    local leash_ok = tank_id == nil or tank_id == me_id or not tank_pos
+        or distance(origin, tank_pos) <= encounter.COMBAT_LEASH_YD ^ 2
+    return encounter.mage_aoe.blizzard_gate({
+        tank_moving = tank_id ~= me_id and unit(tank, "is_moving") == true,
+        attackers_near = near, leash_ok = leash_ok, radius = radius, min_hits = minimum, covered_hp = covered,
+        center_yd = math.sqrt((origin.x - center.x) ^ 2 + (origin.y - center.y) ^ 2),
+    })
+end
+function encounter.blizzard_started(me, id, hits, now)
+    if encounter.mage_aoe.family_of(id) ~= "blizzard" then return end
+    encounter.mage_aoe.started(id, now, hits, encounter.mana_pct(me))
+end
+--- every tick: a Blizzard of ours that ended is logged as full or partial (with the reason)
+function encounter.blizzard_tick(me, now)
+    local channelling = unit(me, "is_channelling_spell") == true
+    local ended = encounter.mage_aoe.tick(now, channelling, channelling and unit(me, "get_active_channel_spell_id") or nil)
+    if not ended then return end
+    if ended.never then
+        return encounter.log_event("blizzard.never", { spell = ended.id, hits = ended.hits, reason = ended.reason }, "WARN")
+    end
+    encounter.log_event(ended.full and "blizzard.full" or "blizzard.partial", { spell = ended.id,
+        elapsed_s = ended.elapsed, hits = ended.hits, reason = ended.reason, mana_start = ended.mana_pct,
+        mana_now = encounter.mana_pct(me) }, ended.full and "INFO" or "WARN")
+end
+--- who and where: at the first instance tick and on every map change
+function encounter.log_context(me, key)
+    safe(opt.log.context, { version = encounter.version, class = current_class, spec = current_spec,
+        level = unit(me, "get_level"), map = key, instance = safe(core.get_instance_type),
+        role = profiles.select(current_class, current_spec), rank1_aoe = opt.mage_aoe_rank1:get_state() == true,
+        leash_yd = encounter.COMBAT_LEASH_YD })
+end
+--- a GUID's last 6 characters: enough to tell two enemies of the same name apart in the log
+function encounter.short_guid(u)
+    local guid = unit(u, "get_guid")
+    return guid and tostring(guid):sub(-6) or nil
+end
+--- kick.sent: the interrupt that went out, at whom, how late, and whether we owned the cast (party_tactics)
+function encounter.log_kick(id, enemy, row)
+    encounter.log_event("kick.sent", { spell = id, caster = unit(enemy, "get_name"), caster_id = encounter.short_guid(enemy),
+        ms_left = row.remaining, danger = row.danger, share = row.share,
+        enemy_spell = unit(enemy, row.channel and "get_active_channel_spell_id" or "get_active_spell_id") })
+end
+--- target.switch when the attacked enemy changes
+function encounter.log_target(target)
+    local guid = unit(target, "get_guid")
+    if guid == encounter.logged_target then return end
+    encounter.logged_target = guid
+    if not guid then return end
+    encounter.log_event("target.switch", { target = unit(target, "get_name"), id = encounter.short_guid(target),
+        hp = math.floor(hp(target) * 100 + 0.5), marked = unit(target, "get_target_marker_index"),
+        fleeing = encounter.fleeing(target) or nil, focus_kept = (encounter.focus_guid == guid) or nil })
+end
+--- STATE snapshot: every LOG_STATE_S in a fight, LOG_STATE_IDLE_S otherwise
+function encounter.log_state(me, now, s)
+    local gap = s.fight and encounter.LOG_STATE_S or encounter.LOG_STATE_IDLE_S
+    if encounter.state_at and now >= encounter.state_at and now - encounter.state_at < gap then return end
+    encounter.state_at = now
+    local origin, tpos, lpos = s.origin, unit(s.target, "get_position"), unit(s.leader, "get_position")
+    safe(opt.log.state, {
+        hp = math.floor(hp(me) * 100 + 0.5), mp = encounter.mana_pct(me), role = s.role, phase = encounter.phase or "idle",
+        target = unit(s.target, "get_name"), target_id = encounter.short_guid(s.target),
+        target_hp = s.target and math.floor(hp(s.target) * 100 + 0.5) or nil,
+        target_yd = (origin and tpos) and math.floor(math.sqrt(distance(origin, tpos)) * 10 + 0.5) / 10 or nil,
+        pack = #(s.pack or {}), tank = unit(s.leader, "get_name"),
+        tank_yd = (origin and lpos) and math.floor(math.sqrt(distance(origin, lpos)) * 10 + 0.5) / 10 or nil,
+        moving = unit(me, "is_moving") == true, combat = unit(me, "is_in_combat") == true,
+        casting = unit(me, "get_active_spell_id") or (unit(me, "is_channelling_spell") == true and "channel" or nil),
+        walk = nav.owns_movement() and "ours" or (nav.movement_pending() and "pending" or "none"),
+        act = activity.kind, pos = origin })
+end
+
 local function update()
     local now = core.time()
     encounter.nova_pack.watch(now, encounter.nova_back_stop)    -- 0.56.0: the backward key never outlives the pass
@@ -3387,6 +3526,7 @@ local function update()
     end
     local origin = unit(me, "get_position")
     if not origin then nav.release() return end
+    encounter.blizzard_tick(me, now)               -- 0.71.0: each Blizzard of ours logged to its end (full / partial)
     -- 0.10.17: dungeon walks hop obstacles, take drops by health and bend round idle mobs
     local max_health = unit(me, "get_max_health")
     nav.set_policy(in_instance, max_health and max_health > 0 and hp(me) or nil, unit(me, "is_in_combat") == true)
@@ -3406,6 +3546,8 @@ local function update()
         encounter.last_tank = nil
         encounter.rest_latched, encounter.opener, encounter.recall_until = false, nil, nil
         encounter.poly.reset()                     -- 0.67.0: a sheep of the old map is gone
+        encounter.mage_aoe.reset()                 -- 0.71.0: a channel of the old map is over
+        encounter.log_context(me, key)             -- 0.71.0: the session log says where we are
     end
     local flying = unit(me, "is_on_taxi")
     if flying then return act("travel", "On a flight") end
@@ -3491,6 +3633,9 @@ local function update()
     end
     local role = profiles.select(current_class, current_spec)
     view.role = role
+    encounter.log_target(target)                   -- 0.71.0: target.switch / STATE lines of the session log
+    encounter.log_state(me, now, { origin = origin, target = target, leader = leader, pack = pack, role = role,
+        fight = party_fighting or self_fighting })
     -- Standing in a hazard comes first, even mid-meal (audit D6).
     if not field.area_safe(origin.x,origin.y,origin.z) then
         escape_danger(leader, origin, danger, safe_point, now, key)
@@ -3553,12 +3698,18 @@ local function update()
         -- 0.67.0 (audit S4): a ground channel of ours (Blizzard) whose circle now holds a sheep, an unpulled enemy or
         -- an enemy about to come off the tank - or nothing - is stopped
         if unit(me, "is_channelling_spell") == true and aoe_dispatch.ground then
-            if now - aoe_dispatch.ground.at <= encounter.GROUND_CHANNEL_S and aoe_dispatch.ground_channel_veto({
-                unit = unit, alive = alive, safe = safe, controlled = encounter.controlled, me = me, tank = tank,
-                member_ids = ids, hostiles = safe(izi.enemies, 40) or {}, aoe_threat_pct = (encounter.tune_values()) }) then
+            local vetoed, why = false, nil
+            if now - aoe_dispatch.ground.at <= encounter.GROUND_CHANNEL_S then
+                vetoed, why = aoe_dispatch.ground_channel_veto({
+                    unit = unit, alive = alive, safe = safe, controlled = encounter.controlled, me = me, tank = tank,
+                    member_ids = ids, hostiles = safe(izi.enemies, 40) or {}, aoe_threat_pct = (encounter.tune_values()), now = now })
+            end
+            if vetoed then
+                encounter.mage_aoe.cancelled(why or "area_channel_unsafe")      -- 0.71.0: the partial channel's reason
                 aoe_dispatch.ground_done()
-                opt.cancel_spells("area channel unsafe")
-                return act("cast", "Stopped the area channel: it would hit a controlled or unpulled enemy")
+                opt.cancel_spells("area channel unsafe: " .. tostring(why or "?"))
+                return act("cast", why == "empty_circle" and "Stopped the area channel: no enemy left in it"
+                    or "Stopped the area channel: it would hit a controlled or unpulled enemy")
             end
         elseif aoe_dispatch.ground and now - aoe_dispatch.ground.at > 1.5 then
             aoe_dispatch.ground_done()          -- not channelling (an instant / cast-time ground spell): nothing to watch
@@ -3697,6 +3848,7 @@ local function update()
         unit = unit, me = me, pack = pack, now = now, pull_since = encounter.fight_started,
         aoe_delay = gate_delay, aoe_threat_pct = gate_pct })))
     safe(encounter.rotation.set_interrupts, encounter.interrupts_on())
+    safe(encounter.rotation.set_owned_area, encounter.owned_area())          -- 0.71.0: Rank 1 area spells are ours
     safe(encounter.rotation.set_shocks_held, encounter.shocks_held(now))
     safe(encounter.rotation.set_spells, not (target and encounter.SPELL_CLASSES[current_class]
         and decisions.spell_immune(target)))
@@ -3734,6 +3886,13 @@ local function update()
             end,
             face_point = function(point) return encounter.face_position(me, point, 60) end,
             range_of = function(id) local r = safe(core.spell_book.get_spell_range_data, id) return type(r) == "table" and r.max or nil end,
+            -- 0.71.0: Rank 1 Blizzard / Arcane Explosion, the full-channel gate, the channel tracker and the log
+            rank_of = encounter.aoe_rank,
+            ground_gate = function(id, center, radius, minimum)
+                return encounter.ground_gate(me, tank, origin, pack, id, center, radius, minimum)
+            end,
+            on_ground_cast = function(id, hits) encounter.blizzard_started(me, id, hits, now) end,
+            log = encounter.log_event,
         })
         if acted then
             if action == "holding" then return act("cast", "Stopping for an area cast") end
@@ -4018,7 +4177,8 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.70.0"
+local AD_VERSION = "0.71.0"
+encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
 local color = require("common/color")
@@ -4239,6 +4399,10 @@ menu:adopt("slider_int", "auto_dungeon_tune_kick_danger", opt.tune_kick_danger, 
 menu:adopt("checkbox", "auto_dungeon_tune_kick_delay", opt.tune_kick_delay, { tab = "spells",
     label = "Interrupts: Random Delay Into The Cast",
     tooltip = "On: an interrupt goes at a random point 35-75% into the enemy's cast (at once for heals, fears, polymorphs and other dangerous spells, and before the cast gets too late). A party member's earlier interrupt then makes ours unnecessary. Off: as soon as the cast is seen." })
+menu:adopt("checkbox", "auto_dungeon_mage_aoe_rank1", opt.mage_aoe_rank1, { tab = "spells",
+    label = "Rank 1 Blizzard And Arcane Explosion (Save Mana)",
+    visible_if = function() return current_class == 8 end,
+    tooltip = "Mage: Blizzard and Arcane Explosion are cast at Rank 1 to keep your mana pool for the whole dungeon (they still slow and hit the whole pack). A Blizzard starts only when it can channel all 8 seconds: the tank stands still, nothing is attacking you, you stand outside the circle and within the tank's leash, and enough of the pack has health left. Off: the highest learned rank." })
 menu:adopt("checkbox", "auto_dungeon_mage_poly", opt.mage_poly, { tab = "spells",
     label = "Polymorph Adds (Mage)",
     tooltip = "Keeps one Polymorph on an add the tank is not fighting: healers and casters first, then an enemy attacking a party member. Humanoids, beasts and critters only; never the tank's target, a skull / cross, a boss or an immune enemy; only with 2 or more enemies and no other crowd control up. Re-casts when it breaks. Area spells never hit it." })
@@ -4261,7 +4425,7 @@ do
     for slot = 1, 19 do limits[#limits + 1] = "auto_dungeon_use_slot_" .. slot end
     -- 0.65.0: the old Combat tab's rows follow the Spells tab's own Rotation group
     local spell_rows = { "#Rotation", "auto_dungeon_adaptive", "auto_dungeon_active_racials",
-        "auto_dungeon_mage_threat_delay", "auto_dungeon_nova_packs", "auto_dungeon_mage_set_talents", "auto_dungeon_mage_poly" }
+        "auto_dungeon_mage_threat_delay", "auto_dungeon_nova_packs", "auto_dungeon_mage_set_talents", "auto_dungeon_mage_poly", "auto_dungeon_mage_aoe_rank1" }
     for _, id in ipairs(limits) do spell_rows[#spell_rows + 1] = id end
     menu:set_layout("spells", spell_rows)
     local settings_rows = {}
