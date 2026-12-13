@@ -385,12 +385,19 @@
 -- global namespace use neutral names (guide_trainer, guide_walk, step_objectives, from_db, MasterFarmer_Quest, trail tag
 -- "guide"). Saved files move to scripts_data/mf_quest (datafile.FOLDER); datafile.read falls back to the old folder until the
 -- file is saved again. The guide diagnostic now reads core.addons.polestar (it read another addon's namespace).
+-- 0.2.80 / Polestar Questing 0.1.97 (user 2026-12-13): the Mage Comprehension scrolls are used smarter (scrolls.lua). The player level each scroll
+-- needs is read from the game (quest_item_info.min_level, the higher of it and the table level); imbues are ranked by the
+-- Mage's school (frost / fire talent spells known), school damage first in a tier, then crit / hit / Arcane Missile;
+-- Saber / the Blade / Wit upgrade their base weapon when it is equipped; Cryoblast only on an enemy >= 30 % or 2+ in 5 yd;
+-- Rebuke Elemental on an elemental >= 40 %; Confuse Beast only while the beast attacks the player; Imbue Spellbreak
+-- 277503 is a last-choice fire imbue. Liminal Passage and Khadgar's Unlocking are never used (no target the bot can aim).
+-- tests/test_polestar_scrolls_0197.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.79",
+    version = "0.2.80",
     folder = "Polestar_Party",
 }
