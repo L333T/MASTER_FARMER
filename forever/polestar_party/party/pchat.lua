@@ -1,22 +1,31 @@
 -- ============================================================================
 -- Master Farmer - Polestar Party
--- pchat: the party's own data over party chat, in place of the MFParty addon (required as "party/pchat")
+-- pchat: the party's own data by whisper to each party member, in place of the MFParty addon (required as "party/pchat")
 -- ============================================================================
 -- Phase 3 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md. User 2026-12-12 (D7): "Implement a Extra source that is coded into
 -- the Polestar Party Questing ... instead of relying on a separate addon"; chat status: "On by default, with each client posting
 -- a compact status line in party chat as needed, Out of range and other commands. Visibility in party chat is NOT a concern."
 --
--- SENDING  core.input.send_chat_message(text, "PARTY") (core.lua.txt:4830; true = the call was reached, not that the line
---          arrived). One line per GAP s per client, at most MAX bytes. Every line starts with TAG; the body is an MFParty line
---          (party/wire's format) with "|" written as "~" (a "|" starts an escape in chat):
+-- 0.2.77 (user 2026-12-13: "Use whisper instead of party chat. Get the Leader and Followers names to whisper from party"):
+-- SENDING  core.input.send_chat_message(text, "WHISPER", name) (core.lua.txt:4830: target = the player name, a realm suffix is
+--          kept; true = the call was reached, not that the line arrived). The recipients are the other ONLINE members of the
+--          party roster (party/roster from core.object_manager.get_party_members: name, realm "" on the same realm), whispered
+--          as "Name" or "Name-Realm". A line is queued once and whispered to each recipient in turn, one whisper per GAP s; a
+--          command addressed to one member ("C come Name") is whispered to that member only. Status, quest and step lines are
+--          NOT whispered to a member when this client AND that member both run MFParty (a fresh MFParty line from each:
+--          wire.mfparty_fresh) - the addon's hidden channel carries them already; commands always go. At most MAX bytes.
+--          Every line starts with TAG; the body is an MFParty line (party/wire's format) with "|" written as "~":
 --            [MF] U~<lvl>~<xp%>~<class>~<map>~0~0~<dead>~<mana%>~<lead>   while a member is out of object range, every U_GAP s
 --                                                                         (positions come from get_party_members at any range)
 --            [MF] Q~D~<quest>:<cur>/<max>,...;...   quest changes, Q_DEBOUNCE s after the first; Q~S~ a full snapshot
 --            [MF] G~<guide id>~<live step>          the live Polestar step on change
 --            [MF] C <command> [name]                the leader's commands: come, wait, go, rest, sync, stop
---          Nothing is sent while "Post status in party chat" is off; commands go out only from the leader.
--- READING  CHAT_MSG_PARTY / CHAT_MSG_PARTY_LEADER: args[1] text, args[2] sender "Name-Realm" (the whisper-event-args note: the
---          sender is args[2]); my own echo is ignored. A [MF] data line goes to wire.on_line (the same record as an MFParty
+--          No status line is sent while "Enable Party Logic" is off; commands go out only from the leader.
+-- READING  CHAT_MSG_WHISPER (0.2.77, pchat.on_whisper, routed by events.lua BEFORE Auto Reply): args[1] text, args[2] sender
+--          "Name-Realm" (the whisper-event-args note: the sender is args[2]). A [MF] whisper is always consumed (Auto Reply never
+--          answers it) and read only when its sender is a member of the current party roster (a stranger's "[MF] C stop" does
+--          nothing). CHAT_MSG_PARTY / CHAT_MSG_PARTY_LEADER: [MF] lines of an older client and Polestar's own lines; my own
+--          echo is ignored. A [MF] data line goes to wire.on_line (the same record as an MFParty
 --          message, so plan / quests / assist need no change). A command is queued; tick acts on it only when its sender is
 --          the leader and "Accept party commands" is on.
 --          Polestar's own party lines (Polestar/Quests/PartyChat.lua: "{rt1} Polestar: [Quest] obj x/y, ...", "... is ready to
@@ -33,7 +42,7 @@ local wire = require("party/wire")
 local M = {}
 
 M.TAG = "[MF] "
-M.GAP = 1.5
+M.GAP = 0.6             -- 0.2.77: seconds between two whispers (one line to three members takes 1.8 s)
 M.MAX = 255
 M.U_GAP = 30
 M.Q_DEBOUNCE = 3
@@ -63,7 +72,8 @@ local S
 function M.reset()
     S = { queue = {}, last_send = -1e9, last_u = -1e9, u_sig = nil, g_sig = nil, q_last = nil, q_pending = {}, q_first = nil,
         q_read = -1e9, need_snapshot = true, in_cmds = {}, cmd = nil, push = nil, far_since = {}, come_at = {}, me_key = nil,
-        sent = 0, read = 0, ps_read = 0, results = 0, last_line = nil, last_cmd = nil, reported = {} }
+        sent = 0, read = 0, ps_read = 0, results = 0, last_line = nil, last_cmd = nil, reported = {},
+        recipients = {}, member_keys = {}, whispered = 0, skipped_mfparty = 0, stranger = 0 }
 end
 M.reset()
 
@@ -104,31 +114,81 @@ end
 
 -- ---- sending ------------------------------------------------------------------------------------------------------------
 --- Queue one line (an MFParty-format line or a "C ..." command); `tag` replaces a waiting line of the same tag.
+--- Each entry is whispered to every recipient (pump picks them when the entry reaches the head of the queue).
 function M.queue(line, tag)
     if type(line) ~= "string" or line == "" then return false end
     local text = M.TAG .. line:gsub("|", "~")
     if #text > M.MAX then return false end
     for i, e in ipairs(S.queue) do
-        if tag and e.tag == tag then S.queue[i] = { text = text, tag = tag } return true end
+        if tag and e.tag == tag and not e.started then S.queue[i] = { text = text, tag = tag } return true end
     end
     if #S.queue >= M.QUEUE_MAX then table.remove(S.queue, 1) end
     S.queue[#S.queue + 1] = { text = text, tag = tag }
     return true
 end
 
+--- A member's whisper name: "Name" on my realm, "Name-Realm" across realms (party_member.realm is "" on the same realm).
+function M.whisper_name(m)
+    if type(m) ~= "table" or type(m.name) ~= "string" or m.name == "" then return nil end
+    if type(m.realm) == "string" and m.realm ~= "" then return m.name .. "-" .. m.realm end
+    return m.name
+end
+
+--- The recipients of my lines: the other online members of the roster, { name = whisper name, key = roster key }.
+local function recipients_of(members, me_key)
+    local out = {}
+    for _, m in ipairs(type(members) == "table" and members or {}) do
+        if type(m) == "table" and m.is_self ~= true and m.online ~= false and type(m.key) == "string" and m.key ~= me_key then
+            local n = M.whisper_name(m)
+            if n then out[#out + 1] = { name = n, key = m.key, bare = m.name } end
+        end
+    end
+    return out
+end
+
+--- Does the MFParty addon carry my data lines to `key`? Both this client and that member sent a fresh MFParty line.
+local function mfparty_carries(key, now)
+    if type(wire.mfparty_fresh) ~= "function" or not S.me_key then return false end
+    return wire.mfparty_fresh(S.me_key, now) and wire.mfparty_fresh(key, now)
+end
+
+--- The whisper targets of a queue entry: a command to one member -> that member; a data line -> every recipient that
+--- MFParty does not already reach; a command to everyone -> every recipient.
+local function targets_of(e, now)
+    local out = {}
+    for _, r in ipairs(S.recipients) do
+        if e.to ~= nil then
+            local t = tostring(e.to):lower()
+            if r.bare:lower() == t or r.name:lower() == t or r.key:lower() == wire.key(e.to):lower() then out[#out + 1] = r end
+        elseif e.tag == "cmd" or not mfparty_carries(r.key, now) then
+            out[#out + 1] = r
+        else
+            S.skipped_mfparty = S.skipped_mfparty + 1
+        end
+    end
+    return out
+end
+
 local function pump(now)
     if not S.queue[1] or now - S.last_send < M.GAP then return false end
     local input = type(core) == "table" and core.input or nil
     if type(input) ~= "table" or type(input.send_chat_message) ~= "function" then
-        if not S.reported.send_api then S.reported.send_api = true trail("party chat: core.input.send_chat_message is missing - no status lines") end
+        if not S.reported.send_api then S.reported.send_api = true trail("whisper: core.input.send_chat_message is missing - no status lines") end
         S.queue = {}
         return false
     end
-    local e = table.remove(S.queue, 1)
-    local ok, v = pcall(input.send_chat_message, e.text, "PARTY")
+    local e = S.queue[1]
+    if not e.started then
+        e.started, e.targets, e.next = true, targets_of(e, now), 1
+    end
+    local r = e.targets[e.next]
+    if r == nil then table.remove(S.queue, 1) return false end     -- nobody (left) to whisper: the line is done
+    e.next = e.next + 1
+    if e.targets[e.next] == nil then table.remove(S.queue, 1) end
+    local ok, v = pcall(input.send_chat_message, e.text, "WHISPER", r.name)
     if not ok then report("send", v) end
     S.last_send = now
-    if ok and v == true then S.sent = S.sent + 1 S.last_line = e.text end
+    if ok and v == true then S.sent = S.sent + 1 S.whispered = S.whispered + 1 S.last_line = e.text end
     return true
 end
 
@@ -281,6 +341,42 @@ function M.parse_polestar(text)
     return { quest = q, ready = text:find("is ready to turn in", 1, true) ~= nil }
 end
 
+--- One [MF] body from `key` (`sender` as the event gave it): a command is queued for tick, a data line goes to wire.
+local function take_mf(body, key, sender, now, source)
+    local cmd, rest = body:match("^C%s+(%a+)%s*(.*)$")
+    if cmd then
+        cmd = cmd:lower()
+        if not M.COMMANDS[cmd] then return false end
+        S.in_cmds[#S.in_cmds + 1] = { kind = cmd, from = key, to = rest ~= "" and rest or nil, at = now }
+        if #S.in_cmds > 8 then table.remove(S.in_cmds, 1) end
+        return true
+    end
+    if wire.on_line((body:gsub("~", "|")), sender, now, source) then S.read = S.read + 1 return true end
+    return false
+end
+
+--- CHAT_MSG_WHISPER (0.2.77; event callback: decode and queue only). true = the line is the party's [MF] data and was consumed
+--- (events.lua then skips Auto Reply), whether or not it was read; false = an ordinary whisper.
+function M.on_whisper(args, now)
+    if type(args) ~= "table" then return false end
+    local text, sender = line_text(args), args[2]
+    if not text or text:sub(1, #M.TAG) ~= M.TAG then return false end
+    if type(sender) ~= "string" or sender == "" then return true end
+    now = type(now) == "number" and now or clock()
+    local key = wire.key(sender)
+    if key == "" or (S.me_key and key == S.me_key) then return true end
+    if not S.member_keys[key] then
+        S.stranger = S.stranger + 1
+        if not S.reported["stranger:" .. key] then
+            S.reported["stranger:" .. key] = true
+            trail("whisper: [MF] line from %s, who is not in the party - ignored", key)
+        end
+        return true
+    end
+    take_mf(text:sub(#M.TAG + 1), key, sender, now, "chat")
+    return true
+end
+
 --- CHAT_MSG_PARTY / CHAT_MSG_PARTY_LEADER (event callback: decode and queue only).
 function M.on_party(args, now)
     if type(args) ~= "table" then return false end
@@ -290,17 +386,7 @@ function M.on_party(args, now)
     local key = wire.key(sender)
     if key == "" or (S.me_key and key == S.me_key) then return false end
     if text:sub(1, #M.TAG) == M.TAG then
-        local body = text:sub(#M.TAG + 1)
-        local cmd, rest = body:match("^C%s+(%a+)%s*(.*)$")
-        if cmd then
-            cmd = cmd:lower()
-            if not M.COMMANDS[cmd] then return false end
-            S.in_cmds[#S.in_cmds + 1] = { kind = cmd, from = key, to = rest ~= "" and rest or nil, at = now }
-            if #S.in_cmds > 8 then table.remove(S.in_cmds, 1) end
-            return true
-        end
-        if wire.on_line((body:gsub("~", "|")), sender, now, "chat") then S.read = S.read + 1 return true end
-        return false
+        return take_mf(text:sub(#M.TAG + 1), key, sender, now, "chat")
     end
     if not opt("read_pschat") then return false end
     local p = M.parse_polestar(text)
@@ -355,7 +441,7 @@ function M.command(kind, to)
     local text = M.TAG .. line
     if #text > M.MAX then return false end
     if #S.queue >= M.QUEUE_MAX then table.remove(S.queue, 1) end
-    table.insert(S.queue, 1, { text = text, tag = "cmd" })
+    table.insert(S.queue, 1, { text = text, tag = "cmd", to = to })
     S.last_cmd = { kind = kind, to = to, sent = true }
     if kind == "sync" then S.need_snapshot, S.u_sig, S.g_sig = true, nil, nil end
     return true
@@ -412,7 +498,7 @@ local function auto_come(ctx)
                 if ctx.now - S.far_since[m.key] >= M.COME_AFTER and ctx.now - (S.come_at[m.key] or -1e9) >= M.COME_GAP then
                     S.come_at[m.key] = ctx.now
                     M.command("come", m.name)
-                    trail("party chat: %s is %.0f yd away - asked to come", tostring(m.name), d)
+                    trail("whisper: %s is %.0f yd away - asked to come", tostring(m.name), d)
                 end
             else
                 S.far_since[m.key] = nil
@@ -427,6 +513,13 @@ function M.tick(ctx)
     if type(ctx) ~= "table" or type(ctx.now) ~= "number" then return false end
     local now = ctx.now
     if type(ctx.me) == "table" then S.me_key = ctx.me.key end
+    S.recipients = recipients_of(ctx.members, S.me_key)          -- 0.2.77: the whisper targets, from the party roster
+    local keys = {}
+    for _, r in ipairs(S.recipients) do keys[r.key] = true end
+    for _, m in ipairs(type(ctx.members) == "table" and ctx.members or {}) do
+        if type(m) == "table" and type(m.key) == "string" and m.is_self ~= true then keys[m.key] = true end
+    end
+    S.member_keys = keys
     take_commands(ctx)
     if now - (S.state_at or -1e9) >= M.STATE_GAP and opt("chat_status") then
         S.state_at = now
@@ -450,7 +543,8 @@ end
 
 function M.status()
     return { sent = S.sent, read = S.read, ps_read = S.ps_read, results = S.results, last_line = S.last_line,
-        last_cmd = S.last_cmd, cmd = S.cmd, waiting = #S.queue }
+        last_cmd = S.last_cmd, cmd = S.cmd, waiting = #S.queue, whispered = S.whispered, recipients = #S.recipients,
+        skipped_mfparty = S.skipped_mfparty, stranger = S.stranger }
 end
 
 function M._state() return S end

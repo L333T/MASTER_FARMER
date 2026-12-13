@@ -534,6 +534,86 @@ function targeting.forget_attackers()
     attackers_cache.t = -1e9
 end
 
+-- 0.1.36 (user 2026-12-08: the "Attack within 5 / 3 levels" boxes are replaced by built-in rules).
+-- Which enemy levels the bot picks on its own (find_mobs, not the defensive or travel scans):
+--   * no XP, no pull: a mob at or under the grey level (gray_level, the Classic XP table) or
+--     classified trivial (unit:get_classification() 5) is taken only when a quest wants it - the
+--     step's npc ids, or unit:is_quest_unit() (the nameplate quest icon, Forever cores since 2026-10-10);
+--   * at or under the player's level (and above grey): always;
+--   * a quest's own mob: up to QUEST_UP_MAX above;
+--   * any other mob: up to LEVEL_UP_MAX above, and LEVEL_UP_HEALTHY above only while the player
+--     has at least HEALTHY_HP health and nothing is attacking the player or the pet;
+--   * an unknown level (lvl <= 0, a skull) never.
+-- LEVEL_CAP, the elite rule (too_strong), death zones, taps and reach still apply on top.
+targeting.LEVEL_UP_MAX = 2
+targeting.LEVEL_UP_HEALTHY = 3
+targeting.QUEST_UP_MAX = 3
+targeting.HEALTHY_HP = 70
+targeting.CLASS_TRIVIAL = 5         -- game_object:get_classification(): 5 = trivial (game_object.lua stub); a field, not a
+                                    -- file-level local (the 60-upvalue release limit)
+
+--- The highest mob level that gives the player no experience (Classic's grey level).
+function targeting.gray_level(my_level)
+    my_level = tonumber(my_level) or 1
+    if my_level <= 5 then return 0 end
+    if my_level <= 39 then return my_level - math.floor(my_level / 10) - 5 end
+    if my_level <= 59 then return my_level - math.floor(my_level / 5) - 1 end
+    return my_level - 9
+end
+
+--- Is a mob of level `lvl` worth and safe to pick? `wanted`: a quest asks for it.
+function targeting.level_fit(player, unit, my_level, lvl, wanted)
+    my_level, lvl = tonumber(my_level) or 1, tonumber(lvl)
+    if not lvl or lvl <= 0 then return false end
+    if indexable(unit) and call(unit.get_classification, unit) == targeting.CLASS_TRIVIAL then return wanted == true end
+    if lvl <= targeting.gray_level(my_level) then return wanted == true end
+    local diff = lvl - my_level
+    if diff <= 0 then return true end
+    if wanted then return diff <= targeting.QUEST_UP_MAX end
+    if diff <= targeting.LEVEL_UP_MAX then return true end
+    if diff <= targeting.LEVEL_UP_HEALTHY and player then
+        local hp = call(player.get_health_percentage, player)
+        if type(hp) ~= "number" or hp < targeting.HEALTHY_HP then return false end
+        -- Polestar Party 0.2.77: a living party member close by shares the fight, so only the health rule applies
+        return targeting.attackers(player) == 0 or targeting.party_near(player) > 0
+    end
+    return false
+end
+
+-- Polestar Party 0.2.77 (user 2026-12-13: "remove the 'Attack Any Level', 'Attack within 5 levels' and 'Attack within 3
+-- levels', create intelligent logic that handles the attack logic hardcoded into the plugin"): Polestar Questing's built-in
+-- level rules above, plus one party rule. In party mode, while another living party member stands within PARTY_NEAR yd, a mob
+-- LEVEL_UP_HEALTHY above is taken on health alone (something already attacking no longer forbids it: two players share the
+-- fight). party_near counts those members from the object list, cached PARTY_NEAR_TTL s.
+targeting.PARTY_NEAR = 30
+targeting.PARTY_NEAR_TTL = 0.5
+targeting._party_near = { t = -1e9, n = 0 }
+
+--- Living party members (not me) within PARTY_NEAR yd (flat), in party mode only; 0 otherwise.
+function targeting.party_near(player)
+    local s = package.loaded["settings"]
+    if not (type(s) == "table" and type(s.party_mode) == "function" and s.party_mode() == 1) then return 0 end
+    local c = targeting._party_near
+    local now = izi.now()
+    if type(now) == "number" and now >= c.t and now - c.t < targeting.PARTY_NEAR_TTL then return c.n end
+    c.t = type(now) == "number" and now or c.t
+    local n = 0
+    local my_guid = indexable(player) and call(player.get_guid, player) or nil
+    local pos = indexable(player) and call(player.get_position, player) or nil
+    local list = pos and all_objects() or nil
+    if type(list) == "table" then
+        for i = 1, #list do
+            local u = list[i]
+            if is_party_player(u, my_guid) and call(u.is_dead_or_ghost, u) ~= true then
+                local up = call(u.get_position, u)
+                if up and (up.x - pos.x) ^ 2 + (up.y - pos.y) ^ 2 <= targeting.PARTY_NEAR ^ 2 then n = n + 1 end
+            end
+        end
+    end
+    c.n = n
+    return n
+end
+
 --- Too high to fight: more than LEVEL_CAP levels above the player.
 function targeting.too_high(player, unit)
     local my_lvl = call(player.get_level, player)
@@ -660,7 +740,6 @@ function targeting.find_mobs(player, mobs, range, pve_only, opts)
     end
     local skip_reach = opts.skip_reach == true
     local my_level = safe(function() return player:get_level() end) or 1
-    local band = gui.attack_level_band()
     local untapped = true                    -- 0.1.65: always (the "Skip Tapped Mobs" box is gone)
     for i = 1, #list do
         local u = list[i]
@@ -687,19 +766,18 @@ function targeting.find_mobs(player, mobs, range, pve_only, opts)
                     local lvl = call(u.get_level, u) or 1
                     local diff = lvl - my_level
                     local level_ok = true
-                    -- 1.9.2: opts.no_band (path_threats) - the menu's level band
-                    -- does not apply; path_policy uses the travel level limits.
-                    if type(band) == "number" and opts.no_band ~= true then
-                        level_ok = diff >= -band and diff <= band
-                    end
-                    -- Incidental pulls ignore enemies five or more levels below.
-                    -- Explicit objective mobs and defensive scans retain their own rules.
-                    if diff <= -5 and (opts.path_policy or not (type(mobs) == "table" and #mobs > 0)) then
-                        level_ok = false
-                    end
-                    if (opts.path_policy and (lvl <= 0 or diff >= 5))
-                        or (not opts.path_policy and diff > LEVEL_CAP) then
-                        level_ok = false
+                    local explicit = type(mobs) == "table" and #mobs > 0
+                    if opts.path_policy then
+                        -- travel encounters: the travel level limits
+                        if diff <= -5 or lvl <= 0 or diff >= 5 then level_ok = false end
+                    elseif opts.no_band == true then
+                        -- 1.9.2: opts.no_band (path_threats): incidental enemies five or more levels below are
+                        -- ignored, nothing past LEVEL_CAP (0.1.39: the "Attack Any Level" box is gone)
+                        if (diff <= -5 and not explicit) or diff > LEVEL_CAP then level_ok = false end
+                    else
+                        -- 0.1.36: the built-in level rules (targeting.level_fit)
+                        local wanted = explicit or call(u.is_quest_unit, u) == true
+                        level_ok = diff <= LEVEL_CAP and targeting.level_fit(player, u, my_level, lvl, wanted)
                     end
                     -- 2.268.0: no elites unless the profile names this npc
                     if level_ok and not (type(mobs) == "table" and #mobs > 0)

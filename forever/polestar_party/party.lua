@@ -1549,8 +1549,10 @@ local function sync_share(me, lead, members, now)
         if not P.share_since or now < P.share_since then P.share_since = now end
         local heard = false
         for _, m in ipairs(type(members) == "table" and members or {}) do
-            local rec = type(m) == "table" and m.key ~= nil and wire.get(m.key) or nil
-            if type(rec) == "table" and type(rec.u_at) == "number" and now >= rec.u_at and now - rec.u_at <= C.MFPARTY_GRACE then
+            -- 0.2.77 (audit A6): only a real MFParty ADDON line counts (wire.mfparty_fresh); a whispered [MF] status line
+            -- (party/pchat, source "chat") made the leader believe MFParty shared and stop sharing itself
+            if type(m) == "table" and m.key ~= nil and type(wire.mfparty_fresh) == "function"
+                and wire.mfparty_fresh(m.key, now, C.MFPARTY_GRACE) then
                 heard = true
                 break
             end

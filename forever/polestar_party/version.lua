@@ -365,12 +365,23 @@
 -- 13 %. movement/swim no longer samples the dry spot while dead or a ghost (the ghost walks ON the water: "dry ground 0 yd
 -- away"); with no dry spot >= 3 yd away, or after the 60 s swim back, resting waits in the water for natural regen to 80 %
 -- (150 s at most, no new pull; resting.water_plan). tests/test_polestar_water_rest_0194.lua. Untested in game.
+-- 0.2.77 (GUI audit 2026-12-13, user: docs/POLESTAR_PARTY_GUI_AUDIT_2026-12-13.md): General tab - "Attack Any Level",
+-- "Attack within 5 levels" and "Attack within 3 levels" removed; targeting.level_fit holds Polestar Questing's built-in level rules
+-- (grey level, quest wants and quest-icon units, trivial mobs, +2 always, +3 when healthy and unattacked) plus the party rule
+-- (+3 on health alone while a living party member is within 30 yd). Party tab - one "Enable Party Logic (Leader and Follower)"
+-- checkbox replaces the twelve party-logic boxes and the Party mode button (it mirrors the per-character party_mode). Status,
+-- quest, step lines and the leader's commands are whispered to each online party member (names from the party roster) instead of
+-- posted in party chat; a command to one member goes to that member only; data lines are not whispered where MFParty already
+-- reaches both ends; [MF] whispers never reach Auto Reply and are read only from party members. Fixes: the leader's own quest share
+-- no longer stops on a whispered status line (only a real MFParty addon line counts, wire.mfparty_fresh); the Do Not Sell list's
+-- bag reads moved out of the window callback (dns.tick); the GUI error line names Polestar Party.
+-- tests/test_polestar_party_attack_whisper_0277.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.76",
+    version = "0.2.77",
     folder = "Polestar_Party",
 }

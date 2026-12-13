@@ -1,6 +1,6 @@
 -- ============================================================================
 -- Master Farmer - Polestar Party
--- gui_party: the Party tab - the party mode switch and the status rows (required as "party/gui_party")
+-- gui_party: the Party tab - the party mode hint and the status rows (required as "party/gui_party")
 -- ============================================================================
 -- Runs only inside the product window's existing callback: gui.lua draws the Party tab through ui.lua's on_tab_head / on_tab. This
 -- file registers no callback of its own.
@@ -20,11 +20,10 @@
 --       Order: [Party: <state>], Leader row, one row per other member, Quests counts, then the wait reason or the current action.
 --   gui_party.cut_utf8(text, max_chars)  whole UTF-8 characters, "..." at the cut
 --   gui_party.fit(measure, text, max_w)  the longest whole-character prefix + "..." whose measured width fits; measure(text) -> pixels
---   gui_party.draw_head(win, x, y, w, hooks) -> height   the mode button and its hint (the tab head)
+--   gui_party.draw_head(win, x, y, w, hooks) -> height   the party mode hint (the tab head; 0.2.77: the mode is the Enable Party
+--                                                         Logic checkbox, the button is gone)
 --   gui_party.draw(win, x, y, w, hooks)      -> height   the status rows (the tab body; 0.2.49: the leash slider is gone)
---       hooks = { button = fn(win, x, y, w, h, label) -> clicked,   (gui.lua: Menu:draw_launcher)
---                 defer  = fn(fn),                                  (gui.lua: Menu:defer - the click runs on the update tick)
---                 status = fn() -> party.status() }                 (tests; the default reads require("party").status())
+--       hooks = { status = fn() -> party.status(), now = fn() }    (tests; the default reads require("party").status(), izi.now)
 --   gui_party.reset()
 --
 -- Text is measured with window:get_text_size_custom and drawn with window:render_text_custom_size in the same font and size
@@ -39,7 +38,6 @@ M.NAME_MAX = 24            -- most characters of a character name shown (a sanit
 M.FONT_SIZE = 16           -- the product theme's small font size (ui.lua small_font_size)
 M.LINE = 20                -- row pitch in pixels
 M.MARGIN = 24              -- right margin kept free (scroll bar)
-M.BUTTON_H = 28
 M.ELLIPSIS = "..."
 
 local S = { fit_cache = {}, fit_count = 0 }
@@ -310,43 +308,25 @@ function M.reset()
     colors = {}
 end
 
+--- 0.2.77: the Party mode button is gone - the "Enable Party Logic" checkbox below (gui.lua, party/opts.LOGIC_ID) switches the
+--- mode. The head shows the mode as a hint only; it reads settings, draws text, and never writes anything.
 function M.draw_head(win, x, y, w, hooks)
     hooks = type(hooks) == "table" and hooks or {}
     x, y, w = x or 0, y or 0, w or 400
     local s = settings_mod()
     local loaded = s ~= nil and type(s.is_loaded) == "function" and s.is_loaded() == true
     local on = s ~= nil and type(s.party_mode) == "function" and s.party_mode() == 1
-    local label
-    if not loaded then
-        label = "Party mode: waiting for the character"
-    elseif on then
-        label = "Party mode: ON (click to switch off)"
-    else
-        label = "Party mode: OFF (click to switch on)"
-    end
-    local clicked = false
-    if type(hooks.button) == "function" then
-        local ok, res = pcall(hooks.button, win, x + 12, y + 4, math.max(60, w - 38), M.BUTTON_H, label)
-        if ok then clicked = res == true else report("button", res) end
-    end
-    if clicked and loaded and type(hooks.defer) == "function" then
-        local target = on and 0 or 1
-        hooks.defer(function()
-            local st = settings_mod()
-            if st and loaded then st.set_party_mode(target) end
-        end)
-    end
     local lines = {}
     if not loaded then
         lines[1] = { text = "Settings are read when the character is in the world.", color = "muted" }
     elseif not on then
-        lines[1] = { text = "Off: questing alone, exactly as Polestar Questing.", color = "muted" }
+        lines[1] = { text = "Party logic OFF: questing alone, exactly as Polestar Questing.", color = "muted" }
     else
-        lines[1] = { text = "On: the party quests together.", color = "ok" }
+        lines[1] = { text = "Party logic ON: the party quests together.", color = "ok" }
         lines[2] = { text = "Form the group and set its leader in the game before Start.", color = "muted" }
     end
-    local used = paint(win, x + 12, y + 4 + M.BUTTON_H + 6, math.max(60, w - 14), lines, "head")
-    return 4 + M.BUTTON_H + 6 + used + 8
+    local used = paint(win, x + 12, y + 6, math.max(60, w - 14), lines, "head")
+    return 6 + used + 8
 end
 
 function M.draw(win, x, y, w, hooks)

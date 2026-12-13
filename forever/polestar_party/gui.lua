@@ -230,21 +230,9 @@ menu:slider_int("mfz_pull_radius", 10, 50, 50, {
     tab = "general",           -- 1.2.195: "grind" was never drawn
     tooltip = "Guide 'grind to level / XP' steps: enemies within this many yards of the character are pulled.",
 })
-menu:checkbox("mfz_atk_any", false, {
-    label = "Attack Any Level",
-    tab = "general",
-    tooltip = "No level band of your own when the bot picks enemies; very low and much higher level enemies are still skipped. Only one level option can be on.",
-})
-menu:checkbox("mfz_atk_5", false, {
-    label = "Attack within 5 levels",
-    tab = "general",
-    tooltip = "When the bot picks enemies: up to 5 levels below or above you (enemies 5 or more below are only taken when a quest names them). Only one level option can be on.",
-})
-menu:checkbox("mfz_atk_3", true, {
-    label = "Attack within 3 levels",
-    tab = "general",
-    tooltip = "When the bot picks enemies: up to 3 levels below or above you. Only one level option can be on.",
-})
+-- 0.2.77 (user 2026-12-13): "Attack Any Level", "Attack within 5 levels" and "Attack within 3 levels" (mfz_atk_any / _5 / _3)
+-- are removed with their sync / band functions; targeting.level_fit holds the built-in level rules
+-- (Polestar Questing 0.1.36 / 0.1.39, plus the party rule targeting.party_near).
 -- 1.2.200: flee.lua
 menu:checkbox("mfz_flee", true, {
     label = "Flee When Overwhelmed",
@@ -611,7 +599,7 @@ add_class_slider(class_ids.DRUID, "sp_aoe", 2, 6, 3, "Area of effect at enemies"
 -- a control of the tab that is not listed follows at the end.
 menu:set_layout("general", {
     "#Travel", "mfz_mount", "mfz_always_fly", "mfz_learn_fp", "mfz_mage_teleport", "mfz_jump_fences", "mfz_astar", "mfz_minimap_walk",
-    "#Combat", "mfz_pull_radius", "mfz_atk_any", "mfz_atk_5", "mfz_atk_3", "mfz_grind_questing",
+    "#Combat", "mfz_pull_radius", "mfz_grind_questing",
     "mfz_death_blacklist_count", "mfz_flee",
     "#Looting and gathering", "mfz_loot", "mfz_mining", "mfz_herbing", "mfz_gather_range", "mfz_quest_item_range",
     "mfz_quest_target_range", "mfz_esp",
@@ -669,9 +657,6 @@ local aliases = {
     auto_equip = "mfz_auto_equip",
     equip_weapons = "mfz_equip_weapons",
     equip_debug = "mfz_debug_logging",
-    atk_any = "mfz_atk_any",
-    atk_5 = "mfz_atk_5",
-    atk_3 = "mfz_atk_3",
 }
 
 local slider_aliases = {
@@ -858,64 +843,6 @@ end
 gui.is_on = is_on
 gui.set_on = set_on
 
-local ATK_IDS = {
-    any = "mfz_atk_any",
-    five = "mfz_atk_5",
-    three = "mfz_atk_3",
-}
-local last_atk_mode = "three"
-
-local function apply_atk_mode(mode)
-    if mode ~= "any" and mode ~= "five" and mode ~= "three" then
-        mode = "three"
-    end
-    last_atk_mode = mode
-    menu:set(ATK_IDS.any, mode == "any")
-    menu:set(ATK_IDS.five, mode == "five")
-    menu:set(ATK_IDS.three, mode == "three")
-end
-
-function gui.sync_attack_level()
-    local any = menu:get(ATK_IDS.any) == true
-    local five = menu:get(ATK_IDS.five) == true
-    local three = menu:get(ATK_IDS.three) == true
-    local n = (any and 1 or 0) + (five and 1 or 0) + (three and 1 or 0)
-    if n == 1 then
-        if any then
-            last_atk_mode = "any"
-        elseif five then
-            last_atk_mode = "five"
-        else
-            last_atk_mode = "three"
-        end
-        return
-    end
-    if n == 0 then
-        apply_atk_mode(last_atk_mode)
-        return
-    end
-    if any and last_atk_mode ~= "any" then
-        apply_atk_mode("any")
-    elseif five and last_atk_mode ~= "five" then
-        apply_atk_mode("five")
-    elseif three and last_atk_mode ~= "three" then
-        apply_atk_mode("three")
-    else
-        apply_atk_mode(last_atk_mode)
-    end
-end
-
-function gui.attack_level_band()
-    gui.sync_attack_level()
-    if menu:get(ATK_IDS.any) == true then
-        return nil
-    end
-    if menu:get(ATK_IDS.five) == true then
-        return 5
-    end
-    return 3
-end
-
 --- "Protect class reagents" (Vendor tab). On unless the box reads unticked: a box that cannot be read keeps the reagents.
 function gui.reagents_protected()
     return menu:get("mfz_protect_reagents") ~= false
@@ -1061,6 +988,11 @@ function gui.refresh_view(player)
         end
     end)
     view.target_line = line
+    do  -- 0.2.77 (audit A7, as Polestar Questing 0.1.33 audit API-08): the Do Not Sell list's bag / item reads run here, not in
+        -- the window callback; dns.tick reports its own refresh errors once (dns.lua report)
+        local dns_mod = package.loaded["dns"]
+        if type(dns_mod) == "table" and type(dns_mod.tick) == "function" then pcall(dns_mod.tick, player, now) end
+    end
     if (now - view.slow_t) >= VIEW_SLOW then
         view.slow_t = now
         pcall(function() view.map = core.game_ui.get_current_map_id() end)
@@ -1458,8 +1390,8 @@ end
 function gui.process_keybinds()
     -- unticking Rotation Only ends the hold, so ticking it again runs it
     if rotation_held and menu:get("mfz_rotation_only") ~= true then rotation_held = false end
-    gui.sync_attack_level()
     gui.sync_activity()
+    gui.sync_party_logic()                   -- 0.2.77: the Party tab's one logic box <-> settings.party_mode
     -- audit 1.19.0: each key set polled once per frame (was twice: 18 native reads a frame)
     local d_enable, d_pause = key_is_down(KEY_CODES.enable), key_is_down(KEY_CODES.pause)
     local d_stop, d_gui = key_is_down(KEY_CODES.stop), key_is_down(KEY_CODES.show_gui)
@@ -2104,23 +2036,27 @@ menu:on_tab("navigation", function(win, x, y, w, h)
     return below - y + 24
 end)
 
--- Polestar Party tab. The mode switch is drawn as a button (the mode lives in settings.lua, so there is no second saved copy);
--- the click runs on the next update tick. party/gui_party draws only inside this window's callback.
--- Phase 3 (D7, user 2026-12-12): the Party tab's controls - who leads, and which party logic runs on this client (party/opts
--- reads them; core.menu elements are saved by the loader). The leader name is free text, so it lives in this character's
--- settings file (party/opts), set with the button below the box. The command buttons send the leader's [MF] C lines.
+-- Polestar Party tab. party/gui_party draws only inside this window's callback.
+-- Phase 3 (D7, user 2026-12-12): who leads (Role, Leader name) and the leader's command buttons. The leader name is free text,
+-- so it lives in this character's settings file (party/opts), set with the button below the box.
+-- 0.2.77 (user 2026-12-13): ONE checkbox (popts.LOGIC_ID) replaces the twelve party-logic boxes and the Party mode button; it
+-- mirrors this character's settings.party_mode (gui.sync_party_logic, update tick). Commands and status go by whisper to the
+-- party members read from the party (party/pchat).
 do
     local okO, popts = pcall(require, "party/opts")
     if okO and type(popts) == "table" then
+        menu:checkbox(popts.LOGIC_ID, false, { label = popts.LOGIC_LABEL, tab = "party", tooltip = popts.LOGIC_TIP })
         menu:combobox(popts.ROLE_ID, 1, popts.ROLES, {
             label = "Role",
             tab = "party",
-            tooltip = "Auto: the game group's leader leads (a 2-person party: the other member, else the Leader name below). Leader / Follower force this client's role.",
+            tooltip = "Auto: the game group's leader leads (a 2-person party: the other member; a leader's whispered status "
+                .. "names it; else the Leader name below). Leader / Follower force this client's role.",
         })
         menu:text_input(popts.LEADER_INPUT_ID, false, {
             label = "Leader name",
             tab = "party",
-            tooltip = "The character that leads when the game cannot tell (Auto) or for a Follower. Type it, then click Set Leader Name.",
+            tooltip = "Only needed when the leader cannot be read from the party (a Follower in a group of three or more whose "
+                .. "leader runs neither this product nor MFParty). Type it, then click Set Leader Name.",
         })
         menu:button("mfpp_party_leader_set", {
             label = "Set Leader Name",
@@ -2138,12 +2074,8 @@ do
                     or ("[Master Farmer - Polestar Party] Leader name not set: " .. tostring(why)))
             end,
         })
-        local layout = { "#Role", popts.ROLE_ID, popts.LEADER_INPUT_ID, "mfpp_party_leader_set", "#Party Logic" }
-        for _, b in ipairs(popts.BOXES) do
-            menu:checkbox(b.id, true, { label = b.label, tab = "party", tooltip = b.tip })
-            layout[#layout + 1] = b.id
-        end
-        layout[#layout + 1] = "#Leader Commands (party chat)"
+        local layout = { "#Party Logic", popts.LOGIC_ID, "#Role", popts.ROLE_ID, popts.LEADER_INPUT_ID, "mfpp_party_leader_set" }
+        layout[#layout + 1] = "#Leader Commands (whisper)"
         for _, c in ipairs({ { "come", "Come", "Every follower walks to the leader now." },
             { "wait", "Wait", "Every follower stops and defends where it stands (2 minutes, or until Go)." },
             { "go", "Go", "Ends a Wait or Stop." }, { "rest", "Rest", "Every follower eats and drinks to full." },
@@ -2153,7 +2085,7 @@ do
             menu:button(id, {
                 label = c[2],
                 tab = "party",
-                tooltip = c[3] .. " Sent in party chat; only a follower whose leader is this client acts on it.",
+                tooltip = c[3] .. " Whispered to every party member; only a follower whose leader is this client acts on it.",
                 on_click = function()
                     local okc, pc = pcall(require, "party/pchat")
                     if okc and type(pc) == "table" then pc.command(c[1]) end
@@ -2164,6 +2096,29 @@ do
         menu:set_layout("party", layout)
     else
         require("actlog").console_error("[Master Farmer - Polestar Party] Party tab options failed: " .. tostring(popts))
+    end
+end
+
+-- 0.2.77: the Enable Party Logic box <-> settings.party_mode (per character). A new settings load (a character's file read)
+-- copies the saved mode into the box; a mode changed elsewhere is copied too; otherwise a change of the box is saved as the mode.
+-- Runs in the update tick (gui.process_keybinds), never in a draw callback.
+local party_logic = { load = nil, mode = nil }
+function gui.sync_party_logic()
+    local okO, popts = pcall(require, "party/opts")
+    local s = package.loaded["settings"]
+    if not okO or type(popts) ~= "table" or type(s) ~= "table" or type(s.is_loaded) ~= "function" or s.is_loaded() ~= true then
+        return
+    end
+    local mode_on = s.party_mode() == 1
+    local lid = type(s.load_id) == "function" and s.load_id() or nil
+    local box = menu:get(popts.LOGIC_ID)
+    if lid ~= party_logic.load or mode_on ~= party_logic.mode then
+        party_logic.load, party_logic.mode = lid, mode_on
+        if box ~= mode_on then menu:set(popts.LOGIC_ID, mode_on) end
+        return
+    end
+    if type(box) == "boolean" and box ~= mode_on then
+        if s.set_party_mode(box and 1 or 0) then party_logic.mode = box end
     end
 end
 
@@ -2432,12 +2387,10 @@ function gui.draw()
     end
     dprobe("gui:menu.draw")
     local ok, err = pcall(draw_menu)
-    dprobe("gui:sync_attack_level")
-    gui.sync_attack_level()
     dprobe("gui:done")
     if not ok then
         if menu.minimized == true then menu:set_minimized(false) end
-        require("actlog").console_error("[Master Farmer - Polestar Questing] GUI draw failed: " .. tostring(err))
+        require("actlog").console_error("[Master Farmer - Polestar Party] GUI draw failed: " .. tostring(err))
     end
 end
 

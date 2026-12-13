@@ -111,6 +111,8 @@ end
 handlers.AUTOEQUIP_BIND_CONFIRM = confirm_equip
 handlers.EQUIP_BIND_CONFIRM = confirm_equip
 handlers.CHAT_MSG_WHISPER = function(args)
+    -- Polestar Party 0.2.77: the party's [MF] whispers (party/pchat) are consumed first - Auto Reply never answers them
+    if require("party/pchat").on_whisper(args) == true then return end
     local reply = package.loaded["auto_reply"]
     if type(reply) == "table" and type(reply.on_whisper) == "function" then
         reply.on_whisper(args)
@@ -127,7 +129,8 @@ handlers.CHAT_MSG_ADDON = function(args)
     end
     require("party/pswire").on_addon(args)
 end
--- Phase 3 (D7, D11): party chat status lines and commands (party/pchat), the answers to the leader's quest share in system
+-- Phase 3 (D7, D11): [MF] lines of older clients and Polestar's own lines in party chat (party/pchat; 0.2.77: our own status
+-- and commands go by whisper, CHAT_MSG_WHISPER above), the answers to the leader's quest share in system
 -- chat, and group invites from strangers (party/strangers). Each handler only decodes and queues.
 handlers.CHAT_MSG_PARTY = function(args) require("party/pchat").on_party(args) end
 handlers.CHAT_MSG_PARTY_LEADER = function(args) require("party/pchat").on_party(args) end

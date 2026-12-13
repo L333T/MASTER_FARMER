@@ -1,18 +1,21 @@
 -- ============================================================================
 -- Master Farmer - Polestar Party
--- opts: the Party tab's switches, the role choice and the leader name (required as "party/opts")
+-- opts: the Party tab's one logic switch, the role choice and the leader name (required as "party/opts")
 -- ============================================================================
 -- Phase 3 of docs/POLESTAR_NEXT_IMPROVEMENTS_2026-12-12.md (user 2026-12-12, D7: "Implement a Extra source that is coded into
 -- the Polestar Party Questing. Edit the Polestar Party Questing 'Party' tab adding all required UI elements that can dictate the
 -- Leader or Follower enable/disable required party logic that a companion addon would provide").
 --
--- gui.lua creates the elements (core.menu.checkbox / combobox, ids M.BOXES[i].id and M.ROLE_ID: saved by the loader). This file
--- only READS them, through gui.is_on / gui.combo, so every party module asks one place:
---   opts.on(key)          -> boolean   a Party tab switch (default on while the GUI is not loaded: tests, early ticks)
+-- 0.2.77 (user 2026-12-13: "simplify the checkbox options for leader and follower use a single checkbox to enable all of the
+-- logic"): ONE checkbox, M.LOGIC_ID "Enable Party Logic (Leader and Follower)", replaces the twelve Phase 3 switches AND the
+-- Party mode button. gui.sync_party_logic (update tick) keeps it equal to this character's settings.party_mode(): each settings
+-- load copies the saved mode into the box, a click on the box writes the mode back. Which half runs - leader or follower - is
+-- chosen by the Role (Auto = the game group's leader) as before; every key below answers the one box.
+--   opts.on(key)          -> boolean   the box for a known key (true while the GUI is not loaded: tests, early ticks); an
+--                                      unknown key is true
 --   opts.role()           -> "auto" | "leader" | "follower"
 --   opts.leader_name()    -> string    "" when none; kept in this character's settings file (a text_input keeps no free text)
 --   opts.set_leader_name(text) -> true | false, why
--- A box off means that logic does not run on this client.
 -- ============================================================================
 
 local M = {}
@@ -23,35 +26,15 @@ M.ROLE_KEYS = { "auto", "leader", "follower" }
 M.LEADER_INPUT_ID = "mfpp_party_leader_input"
 M.NAME_MAX = 48
 
--- key, element id, label, tooltip; all on by default
-M.BOXES = {
-    { key = "chat_status", id = "mfpp_pc_status", label = "Post status in party chat",
-      tip = "Each client posts compact [MF] lines in party chat: its level / health / mana while a member is out of range, quest progress, its Polestar step and the leader's commands. Replaces the MFParty addon." },
-    { key = "chat_cmds", id = "mfpp_pc_cmds", label = "Accept party commands",
-      tip = "A follower acts on the leader's [MF] C lines: come, wait, go, rest, sync, stop. The leader's buttons below (or a typed line) send them." },
-    { key = "read_pswire", id = "mfpp_pc_pswire", label = "Read Polestar's party messages",
-      tip = "Read the hidden 'Polestar' addon messages members running Polestar send (quest progress, live step, level, hand-ins)." },
-    { key = "read_pschat", id = "mfpp_pc_pschat", label = "Read Polestar's party-chat lines",
-      tip = "Read Polestar's '{rt1} Polestar:' party chat lines (objective counts, ready to turn in, a looted quest starter)." },
-    { key = "lead_wait", id = "mfpp_pl_wait", label = "Leader: wait for followers",
-      tip = "The leader waits for a follower who is far, dead, resting, looting or handing in. Off: the leader goes on (it still helps a follower in combat)." },
-    { key = "lead_hold", id = "mfpp_pl_hold", label = "Leader: follow Polestar's group hold",
-      tip = "While Polestar holds the step 'For <member>:', the leader helps that member and never skips the step." },
-    { key = "lead_share", id = "mfpp_pl_share", label = "Leader: share step quests",
-      tip = "The leader shares the Polestar step's quests with members who lack them." },
-    { key = "fol_follow", id = "mfpp_pf_follow", label = "Follower: follow the leader",
-      tip = "The follower follows and catches up with the leader. Off: this client quests on its own Polestar guide." },
-    { key = "fol_assist", id = "mfpp_pf_assist", label = "Follower: assist the leader's target",
-      tip = "The follower attacks the leader's target first." },
-    { key = "fol_accept", id = "mfpp_pf_accept", label = "Follower: accept shared quests",
-      tip = "The follower accepts quests and escort confirmations its party offers." },
-    { key = "decline", id = "mfpp_p_decline", label = "Decline invites from outside the party",
-      tip = "While the bot runs, a group invite from a player who is not in your party is declined (Polestar Group Finder strangers included). Form the group before Start." },
-    { key = "mfparty", id = "mfpp_p_mfparty", label = "Use MFParty addon data when present",
-      tip = "Read the MFParty companion addon's hidden messages too. Not needed any more: the party chat lines carry the same data." },
-}
-M.BY_KEY = {}
-for _, b in ipairs(M.BOXES) do M.BY_KEY[b.key] = b end
+M.LOGIC_ID = "mfpp_party_logic"
+M.LOGIC_LABEL = "Enable Party Logic (Leader and Follower)"
+M.LOGIC_TIP = "On: the party quests together. The leader guides, waits for followers, shares the step's quests and sends "
+    .. "commands; followers follow, assist the leader's target, accept shared quests and obey commands. Every client whispers "
+    .. "its status to the other party members (names read from the party) and reads Polestar's and MFParty's party data. "
+    .. "Invites from outside the party are declined. Off: questing alone, exactly as Polestar Questing. Saved per character."
+-- the keys the party modules ask (each was a box of its own before 0.2.77); all follow M.LOGIC_ID
+M.KEYS = { chat_status = true, chat_cmds = true, read_pswire = true, read_pschat = true, lead_wait = true, lead_hold = true,
+    lead_share = true, fol_follow = true, fol_assist = true, fol_accept = true, decline = true, mfparty = true }
 
 local name = ""
 
@@ -61,13 +44,12 @@ local function gui_mod()
 end
 
 function M.on(key)
-    local b = M.BY_KEY[key]
-    if not b then return true end
+    if not M.KEYS[key] then return true end
     local g = gui_mod()
     if not g or type(g.get_menu) ~= "function" then return true end
     local okm, menu = pcall(g.get_menu)
     if not okm or type(menu) ~= "table" or type(menu.get) ~= "function" then return true end
-    local ok, v = pcall(menu.get, menu, b.id)
+    local ok, v = pcall(menu.get, menu, M.LOGIC_ID)
     if ok and type(v) == "boolean" then return v end
     return true
 end

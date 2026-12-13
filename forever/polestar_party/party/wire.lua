@@ -28,6 +28,9 @@
 --       max_age seconds (default C.RESULT_MAX_AGE = 300; "older" = now - received > max_age, exactly max_age is still fresh).
 --       With no numeric `now` the age is not checked. Consumers must read results through this call, never through
 --       `.results` directly: a stored result never expires on its own (party/quests reads only wire.result).
+--   wire.mfparty_fresh(key [, now [, max_age]]) -> boolean   0.2.77: a MFParty ADDON line (source "mfparty", stamped
+--                               mfparty_at) from `key` within max_age s (default C.MFPARTY_GRACE); [MF] whisper / chat lines
+--                               never count
 --   wire.forget(key)            drop the record of one member (key as for wire.get)
 --   wire.prune(live_keys)       keep only the records of members still in the party, and drop, inside the surviving records, the
 --                               results about members that left. live_keys is a set { [key] = true } or an array { key, ... }
@@ -264,8 +267,20 @@ function wire.on_line(text, sender, now, source)
     local o = record_for(key, now)
     o.at = now
     o.source = source or "mfparty"
+    if o.source == "mfparty" then o.mfparty_at = now end     -- 0.2.77: only a real MFParty addon line proves the addon runs
     apply(o, kind, fields, now)
     return true
+end
+
+--- 0.2.77: did `key` send a MFParty addon line (not a whispered / party-chat [MF] line) within max_age s (default
+--- C.MFPARTY_GRACE)? A member whose client runs MFParty has its prefix registered, so it receives the addon's hidden lines.
+function wire.mfparty_fresh(key, now, max_age)
+    if type(key) ~= "string" or key == "" then return false end
+    local o = wire.get(key)
+    if type(o) ~= "table" or type(o.mfparty_at) ~= "number" then return false end
+    now = type(now) == "number" and now or clock()
+    max_age = type(max_age) == "number" and max_age or C.MFPARTY_GRACE
+    return now >= o.mfparty_at and now - o.mfparty_at <= max_age
 end
 
 --- The record of `key` (created when missing), for the decoders that write fields directly (party/pswire, party/pchat).
