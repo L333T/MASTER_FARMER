@@ -13,6 +13,13 @@ local adaptive_on = true       -- 0.63.0: the Spells tab's Adaptive Rotation box
 -- Unticked on the Spells tab it is never cast. pack_size / in_tick: the pack of the running tick.
 rotation.BLAST, rotation.BLAST_PACK = "Arcane Blast", 2
 local pack_size, in_tick = 0, false
+-- 0.79.0 (user 2026-12-13, Polestar Party Mage rotation): mage_rotation.engine_holds - the engine skips its copies of the
+-- spells mage_rotation.lua casts itself (Ice Lance, Arcane Missiles, Cold Snap, wards) and Polestar's Fire Blast /
+-- Fireball waits, in a combat tick only
+local mage_hold = nil
+function rotation.set_mage_hold(fn)
+    mage_hold = type(fn) == "function" and fn or nil
+end
 -- 0.71.0: spell names the engine leaves to Auto Dungeon's own area dispatcher (rotation.set_owned_area)
 local owned_area = {}
 -- 0.67.0 (audit R1): the engine's damage order is one list for every Mage (Ice Lance, Fire Blast, Frostbolt,
@@ -146,6 +153,7 @@ local function load_engine()
             if in_tick and not aoe_ok and rotation.area_spell(name) then return false end
             -- 0.71.0: area spells Auto Dungeon casts itself (aoe_dispatch, Rank 1 to save mana) are held in the engine
             if in_tick and owned_area[name] then return false end
+            if in_tick and mage_hold and mage_hold(name) == true then return false end      -- 0.79.0
             if name == rotation.BLAST then return rotation.blast_on(picks.state(name)) end
             return is_enabled(name, ...)
         end

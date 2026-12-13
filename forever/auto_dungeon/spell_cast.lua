@@ -331,6 +331,21 @@ function M.target(spell, id, target, message)
     return sent, reason
 end
 
+-- 0.79.0 (Polestar Party shatter rules, mage_rotation.tail): an instant sent OVER the Mage's own cast or channel - Ice
+-- Lance at the end of a Frostbolt cast (the client queues it) or over an Arcane Missiles channel once Fingers of Frost is
+-- up (the instant ends the channel). Not through the queue: the queue never sends while casting.
+function M.over_cast(spell, id, target, message)
+    if not spell or not valid(target) then return false end
+    local me = local_player()
+    if not valid(me) then return false end
+    if checked(spell.is_learned, spell) ~= true or checked(spell.cooldown_up, spell) ~= true then return false end
+    if checked(spell.is_castable_to_unit, spell, target,
+        { skip_casting = true, skip_channeling = true, skip_moving = true }) ~= true then return false end
+    if checked(core.input.cast_target_spell, id, target) ~= true then return false end
+    normal_at, wand_guid = checked(core.time) or normal_at, nil
+    return true
+end
+
 function M.position(spell, id, center, opts, message, target)
     if mage.reserved() then return false end
     -- Both rotation paths already selected a world point. Validate that exact

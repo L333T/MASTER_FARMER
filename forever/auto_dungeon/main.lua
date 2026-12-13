@@ -891,6 +891,8 @@ encounter.wand_pick = require("wand_pick")
 encounter.enemy_scan = require("enemy_scan")
 encounter.mage_aoe = require("mage_aoe")            -- 0.71.0: Rank 1 area spells, complete Blizzard channels
 encounter.ranks = require("mage_ranks")             -- 0.75.0: mana-aware Mage spell ranks
+encounter.mage_rotation = require("mage_rotation")  -- 0.79.0: the Polestar Party Mage rotation
+encounter.scrolls = require("scrolls")              -- 0.79.0: Polestar Party's scroll use
 encounter.tactics = require("party_tactics")      -- 0.70.0: shared kicks, enemy prediction, sight-aware picks
 encounter.rotation_options.options(core.menu)
 -- 0.13.0 (user: "a Navigation tab with the same logic as Zygor Forever's"): destinations.lua
@@ -1166,10 +1168,76 @@ function encounter.preferred()
     return false
 end
 
+-- 0.79.0 (user 2026-12-13): the Polestar Party Mage rotation (mage_rotation.lua). One context per tick; the spells it
+-- wants go out through the rotation's own cast path (cast(): eligibility, pull / immunity / sight / facing gates, the
+-- walk handoff), a damage spell at the rank mage_ranks picks (lower ranks at or below 25 % mana).
+function encounter.mage_ctx(me, target, pack, now)
+    local memo = encounter.mage_ctx_memo
+    if memo and memo.now == now and memo.me == me and memo.target == target then return memo.c end
+    if current_class ~= 8 then encounter.mage_ctx_memo = nil return nil end
+    local c = encounter.mage_rotation.context({ me = me, target = target, pack = pack or {}, izi = izi,
+        enums = require("common/enums"), now_ms = safe(core.game_time), fleeing = encounter.fleeing,
+        controlled = encounter.controlled,
+        ticked = function(name) return not opt.spells_tab.off(name) end })
+    encounter.mage_ctx_memo = { now = now, me = me, target = target, c = c }
+    return c
+end
+--- the units of threat rows ({ unit = ... })
+function encounter.rows_units(rows)
+    local out = {}
+    for _, row in ipairs(rows or {}) do if type(row) == "table" and row.unit then out[#out + 1] = row.unit end end
+    return out
+end
+function encounter.mage_priority(me, target, pack, now)
+    local c = encounter.mage_ctx(me, target, pack, now)
+    if not c or not target then return nil end
+    local MR = encounter.mage_rotation
+    for _, name in ipairs(MR.wanted(c)) do
+        local ids = c.learned(name)
+        if type(ids) == "table" and #ids > 0 then
+            local id = MR.RANKED[name] and encounter.ranks.enabled and encounter.rank_choice(ids, 1, name) or ids[#ids]
+            local result = cast({ id }, MR.SELF[name] and me or target, me, now)
+            if result then
+                if result == "cast" then encounter.log_event("mage.priority", { spell = name, id = id }) end
+                return result
+            end
+        end
+    end
+    return nil
+end
+--- 0.79.0: during our own cast / channel - Ice Lance at the tail of a Frostbolt on a shatter target, or over an Arcane
+--- Missiles channel once Fingers of Frost is up (sent over the cast: spell_cast.over_cast)
+function encounter.mage_tail(me, target, pack, now)
+    local c = encounter.mage_ctx(me, target, pack, now)
+    if not c then return nil end
+    local MR = encounter.mage_rotation
+    local cast_id = unit(me, "get_active_cast_or_channel_id")
+    local frostbolt, missiles = false, false
+    for _, id in ipairs(MR.FAMILIES["Frostbolt"]) do frostbolt = frostbolt or id == cast_id end
+    for _, id in ipairs(MR.FAMILIES["Arcane Missiles"]) do missiles = missiles or id == cast_id end
+    local why = MR.tail(c, { cast_id = cast_id, rem_ms = unit(me, "get_channeling_or_casting_remaining_ms"),
+        frostbolt = frostbolt, missiles = missiles })
+    if not why then return nil end
+    local ids = c.learned("Ice Lance")
+    local id = type(ids) == "table" and ids[#ids]
+    local spell = id and safe(izi.spell, id)
+    local sent = spell and opt.casting.over_cast(spell, id, target, "Ice Lance (shatter)") == true
+    encounter.log_event("mage.shatter", { reason = why, id = id, sent = sent == true })
+    return sent and (why == "tail" and "Ice Lance at the end of Frostbolt" or "Ice Lance over Arcane Missiles") or nil
+end
+
 function encounter.auto_rotate(me, target, origin, now, melee, pack, attackers)
     if melee and encounter.in_melee(me, target, origin) then
         if not nav.release() then return true end
         melee_attack(me, target, now)
+    end
+    -- 0.79.0: the Polestar Party Mage priority first; the engine skips the spells it owns (quest_rotation.set_mage_hold)
+    if current_class == 8 then
+        local mc = encounter.mage_ctx(me, target, pack, now)
+        safe(encounter.rotation.set_mage_hold, mc and function(name) return encounter.mage_rotation.engine_holds(mc, name) end or nil)
+        if mc and not melee and encounter.mage_priority(me, target, pack, now) then return true end
+    else
+        safe(encounter.rotation.set_mage_hold, nil)
     end
     local acted, err = encounter.rotation.tick(me, target, pack, false, attackers, true)
     if err then note("rotation", "Shared Zygor rotation could not load: " .. err) end
@@ -2931,7 +2999,7 @@ end
 -- reach and goes on casting. Blink is left out: it jumps along the facing, and turning is not
 -- done during a walk (AGENTS.md section 5). No Nova while a crowd-controlled enemy stands in
 -- its radius (the Nova's damage would break it) or while it is on cooldown.
-encounter.NOVA_IDS = { 27088, 10230, 6131, 865, 122 }       -- Frost Nova ranks, highest first
+encounter.NOVA_IDS = { 1310354, 1220855, 27088, 10230, 6131, 865, 122 }   -- Frost Nova ranks, highest first (0.79.0: + Forever)
 encounter.NOVA_YD, encounter.NOVA_CLEAR_YD, encounter.NOVA_BACKOFF_S = 8, 12, 6
 -- Mage (2026-12-02, user: "Evocation when mana is below 5% and in combat"): in combat with the
 -- Mage's mana under 5% Evocation (channel, restores mana) is cast on the Mage. A walk of ours is
@@ -2965,6 +3033,23 @@ end
 function encounter.tank_beyond(me, yards)
     local pos, here = encounter.tank_pos(), unit(me, "get_position")
     return pos ~= nil and here ~= nil and distance(here, pos) > yards * yards
+end
+-- 0.79.0 (user 2026-12-13: "Add the scroll usage polestar_party logic"): scrolls.lua uses the looted / deciphered
+-- scrolls (stat scrolls for every class; Mage familiars, imbues, weapon upgrades, Minor Evocation, Cryoblast, creature
+-- debuffs). Never while eating / drinking or setting up a cast; a scroll with a cast time waits until we stand.
+function encounter.scrolls_tick(me, now)
+    if not alive(me) or unit(me, "is_mounted") == true or unit(me, "is_on_taxi") == true then return nil end
+    if not encounter.scrolls_ready then
+        encounter.scrolls_ready = true
+        encounter.scrolls.setup({
+            busy = function(player) return encounter.mid_meal(player) or encounter.mage_drinking(player)
+                or opt.casting.settling(player, now) end,
+            area_safe = function(u) return encounter.aoe_safe(u) end,
+            log = function(text) encounter.log_event("scroll", { text = text }) end,
+        })
+    end
+    if safe(encounter.scrolls.tick, me) == true then return "Using a scroll" end
+    return nil
 end
 function encounter.mana_agate(me, now, engine_owned)
     local action, label = encounter.mana_agate_core(me, now, engine_owned)
@@ -3013,6 +3098,13 @@ function encounter.mage_evocation(me)
     if unit(me, "is_channelling_spell") == true or unit(me, "is_casting_spell") == true then return "Channelling Evocation" end
     local gcd = unit(me, "gcd_remains")
     if type(gcd) == "number" and gcd > 0 then return nil end      -- only off the global cooldown
+    -- 0.79.0 (Polestar Party mage.oom_plan): no Evocation channel while 2+ enemies are free on us, or one is in melee
+    local evoc_ctx = encounter.mage_ctx(me, unit(me, "get_target"), safe(izi.enemies, 40) or {}, safe(core.time) or 0)
+    local blocked, why = encounter.mage_rotation.evoc_blocked(evoc_ctx)
+    if blocked then
+        note("evoc_wait", "Evocation waits: " .. tostring(why) .. ".")
+        return nil
+    end
     local spell = safe(izi.spell, encounter.EVOCATION_ID)
     if not spell or not eligible(spell, me, true) or not opt.casting.target_ready(me, me, encounter.EVOCATION_ID) then return nil end
     if unit(me, "is_moving") ~= false or nav.movement_pending() then
@@ -3069,7 +3161,10 @@ function encounter.mage_escape(me, leader, origin, safe_point, now, key, threats
     end
     local held = encounter.nova
     if held and now >= held.until_at then held = nil encounter.nova = nil end
-    if not held and nearest then
+    -- 0.79.0 (Polestar Party ice_lance.lua rule 6): a Fingers of Frost charge goes into Ice Lance before Frost Nova,
+    -- unless kiting a melee enemy
+    local waits = nearest and not held and encounter.mage_rotation.nova_waits(encounter.mage_ctx(me, unit(me, "get_target"), encounter.rows_units(threats), now))
+    if not held and nearest and not waits then
         for _, other in ipairs(safe(izi.enemies, 10) or {}) do
             if encounter.controlled(other) then return nil end       -- Nova's damage breaks it
         end
@@ -3587,6 +3682,8 @@ local function update()
     if running and not impaired and unit(me, "is_in_combat") == false then
         local action, label = encounter.mana_agate(me, now, instance == "party" or instance == "raid")
         if action then return act(action, label) end
+        local scroll = encounter.scrolls_tick(me, now)                   -- 0.79.0
+        if scroll then return act("item", scroll) end
     end
     if traveling then
         if running then encounter.outdoor.observe() end
@@ -3855,6 +3952,11 @@ local function update()
             return act("heal", "Cancelled a heal that was no longer needed")
         end
         encounter.utility(me,target,pack,now)
+        -- 0.79.0: Ice Lance at the tail of a Frostbolt / over Arcane Missiles (Polestar Party shatter rules)
+        if current_class == 8 and target then
+            local shatter = encounter.mage_tail(me, target, pack, now)
+            if shatter then return act("cast", shatter) end
+        end
         return act("cast", "Casting")
     end
     -- 0.62.0: a stationary spell was queued and has not started yet: no walk may turn us away before it goes out
@@ -3935,6 +4037,8 @@ local function update()
     if healing then return act("heal", "Healing " .. (unit(patient, "get_name") or "an ally")) end
     local gem_action, gem_label = encounter.mana_agate(me, now, true)
     if gem_action then return act(gem_action, gem_label) end
+    local scroll = encounter.scrolls_tick(me, now)                       -- 0.79.0: Minor Evocation, Cryoblast...
+    if scroll then return act("item", scroll) end
     local evoking = encounter.mage_evocation(me)
     if evoking then return act("cast", evoking) end
     if encounter.phase == "combat" and encounter.nearby_loot(me,origin,now) then return act("loot", "Looting") end
@@ -4309,7 +4413,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.78.0"
+local AD_VERSION = "0.79.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -4532,7 +4636,7 @@ menu:adopt("slider_int", "auto_dungeon_tune_kick_danger", opt.tune_kick_danger, 
 menu:adopt("checkbox", "auto_dungeon_mage_aoe_rank1", opt.mage_aoe_rank1, { tab = "spells",
     label = "Mana-Saving Spell Ranks (Mage)",
     visible_if = function() return current_class == 8 end,
-    tooltip = "Mage: every damage and area spell picks its rank each cast for the most damage your mana can pay for: the top rank while your mana lasts the fight, a lower rank only when it would not, the cheapest rank that still kills a nearly dead target, and never below half your ranks. Off: always the highest learned rank. A Blizzard starts only when it can channel all 8 seconds: the tank stands still, nothing is attacking you, you stand outside the circle and within the tank's leash, and enough of the pack has health left. Off: the highest learned rank." })
+    tooltip = "Mage: every damage and area spell picks its rank each cast: the top rank while your mana is above 25%, the cheapest rank that still kills a nearly dead target, and at 25% mana or less a lower rank for the most damage your mana can pay for - never below half your ranks. Off: always the highest learned rank. A Blizzard starts only when it can channel all 8 seconds: the tank stands still, nothing is attacking you, you stand outside the circle and within the tank's leash, and enough of the pack has health left. Off: the highest learned rank." })
 menu:adopt("checkbox", "auto_dungeon_mage_poly", opt.mage_poly, { tab = "spells",
     label = "Polymorph Adds (Mage)",
     tooltip = "Keeps one Polymorph on an add the tank is not fighting: healers and casters first, then an enemy attacking a party member. Humanoids, beasts and critters only; never the tank's target, a skull / cross, a boss or an immune enemy; only with 2 or more enemies and no other crowd control up. Re-casts when it breaks. Area spells never hit it." })

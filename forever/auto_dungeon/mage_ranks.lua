@@ -14,13 +14,19 @@
 --   3. no damage figures (tooltip unread): mana tiers.
 -- Never below FLOOR of the ranks (a rank 1 Frostbolt at level 37 is no DPS), except a kill shot.
 -- Pure: main.lua hands in what it reads (update) and the engine wrapper / aoe_dispatch ask pick().
+--
+-- 0.79.0 (user 2026-12-13: "Keep the use of lower rank spells and cast lower rank spells for mana pool management when
+-- player mana pool is =< 25%"): above LOW_PCT mana every cast goes at the TOP rank (the Polestar rotation's full DPS),
+-- except the kill shot (a cheaper rank that still kills costs no damage). At or below LOW_PCT the mana budget and the
+-- low-mana tiers step the rank down, never below FLOOR of the ranks.
 local M = {}
 
 M.SHARE = 0.35          -- our part of the pack's damage in a 5-man group
 M.RESERVE = 0.10        -- mana kept back for Frost Nova / Blink / Counterspell / Ice Block
 M.KILL_MARGIN = 1.15    -- tooltip damage is an average: a kill shot needs this much over the target's health
 M.FLOOR = 0.5           -- never below this part of the learned ranks (rounded up)
-M.TIERS = { { 50, 0 }, { 35, 1 }, { 20, 2 }, { 0, 3 } }   -- { mana % at or above, ranks below the top }
+M.LOW_PCT = 25          -- 0.79.0: lower ranks only at or below this mana %
+M.TIERS = { { 20, 1 }, { 10, 2 }, { 0, 3 } }   -- at or below LOW_PCT: { mana % at or above, ranks below the top }
 
 M.enabled, M.ctx = false, nil
 
@@ -58,6 +64,8 @@ function M.pick(ranks, hits, ctx)
         end
     end
     local mana, mana_max = tonumber(ctx.mana) or 0, tonumber(ctx.mana_max) or 0
+    local pct = mana_max > 0 and mana * 100 / mana_max or 100
+    if pct > M.LOW_PCT then return ranks[n], "top" end          -- 0.79.0: full rank above 25 % mana
     local spare = mana - mana_max * M.RESERVE
     if type(ctx.pack_hp) == "number" and ctx.pack_hp > 0 and mana_max > 0 then
         local known = true
@@ -70,7 +78,6 @@ function M.pick(ranks, hits, ctx)
         end
         if known then return ranks[floor], "floor" end
     end
-    local pct = mana_max > 0 and mana * 100 / mana_max or 100
     for _, tier in ipairs(M.TIERS) do
         if pct >= tier[1] then return ranks[math.max(floor, n - tier[2])], tier[2] == 0 and "top" or "tier" end
     end
