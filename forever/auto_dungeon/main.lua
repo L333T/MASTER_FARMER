@@ -1081,8 +1081,18 @@ function encounter.death_run(me, instance)
 end
 
 
+--- 0.87.0: the followed DPS's target once it fights - alive, attackable by us and already in combat (never a pull)
+function encounter.followed_fight(me, followed)
+    if unit(followed, "is_in_combat") ~= true then return nil end
+    local target = unit(followed, "get_target")
+    if not alive(target) or unit(me, "can_attack", target) ~= true or unit(target, "is_in_combat") ~= true then return nil end
+    note("followed_fight", "The DPS we follow is fighting: attacking its target.")
+    return target
+end
 -- 0.86.0: the DPS of our own kind to follow (dps_follow.lua), or nil (box off, we are a tank, none in the party)
 encounter.dps_follow = require("dps_follow")
+-- 0.87.0 (follow audit M5): field.follow_point asks AXIOM whether a stand spot is walkable and on the leader's floor
+field.spot_check = function(point, floor_z) return nav.spot_ok(point, floor_z) end
 function encounter.dps_leader(me, members, origin)
     if opt.follow_dps:get_state() ~= true then return nil end
     for _, ally in ipairs(members or {}) do encounter.dps_follow.observe(unit, alive, ally) end
@@ -1150,6 +1160,14 @@ function encounter.tank_lead(leader)
     if not leader or unit(leader, "is_moving") ~= true or field.airborne(leader) == true then return 0 end
     return field.lead_yd(unit(leader, "get_movement_speed"))
 end
+-- 0.87.0 (follow audit Phase 4, M6): close in a straight line but far to walk (a wall, a hairpin, a balcony):
+-- AXIOM's walking distance (nav.route_gap, find_distance) over `near_yd` + WALLED_EXTRA_YD is not "near"
+encounter.WALLED_EXTRA_YD = 10
+function encounter.walled(origin, there, near_yd)
+    if not origin or not there then return false end
+    local walk = nav.route_gap(origin, there)
+    return type(walk) == "number" and walk > near_yd + encounter.WALLED_EXTRA_YD
+end
 function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, key, me)
     local hold = encounter.follow_hold(minimum, maximum)
     local there = leader and unit(leader, "get_position")
@@ -1167,7 +1185,8 @@ function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, k
     -- 0.14.0: only on our floor - a leader on the floor above / below is never "close enough"
     -- and not across a hairpin's wall (field.near reads the trail)
     local start_yd = lead > 0 and hold or maximum + encounter.FOLLOW_SLACK
-    if leader and not nav.following() and field.near(leader, origin, start_yd, now) then
+    local walled = encounter.walled(origin, there, start_yd)                  -- 0.87.0: M6
+    if leader and not nav.following() and field.near(leader, origin, start_yd, now) and not walled then
         nav.release()
         return
     end
@@ -1176,7 +1195,7 @@ function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, k
     -- 0.61.0: AXIOM ends a walk within nav.ARRIVE_YD (5 yd) of its goal; aimed at the band itself the walk
     -- "arrived" 5 yd short, stood until the tank was `maximum` away again, and fell behind a walking tank
     local point, why, route, landing_at = field.follow_point(leader, origin, math.max(2, minimum - nav.ARRIVE_YD), maximum,
-        safe_point, now, encounter.spread, calm and encounter.danger or nil, hold, lead)
+        safe_point, now, encounter.spread, calm and encounter.danger or nil, hold, lead, walled)
     -- 0.14.0: the leader is in the air (a jump or a drop) - a walk of ours goes on, none starts
     if not point and why == "wait" then return end
     -- a goal well below us while drops are off (health / combat, nav.drop_limit): AXIOM walks
@@ -3892,6 +3911,10 @@ local function update()
         note("tuning", "An area spell pulled aggro. " .. tostring(status) .. " " .. tostring(values) .. ".")
     end
     local target = encounter.assist(me, tank, now, ids)
+    -- 0.87.0 (user 2026-12-14: "When the party member being followed enters combat then move player as needed to be in
+    -- range of the spell to be cast"): no tank target, and the DPS we follow is fighting -> its (engaged) target. The
+    -- usual range walk below (encounter.position: spell range, cast-view refusals) then brings us into range.
+    if not target and encounter.following_dps then target = encounter.followed_fight(me, encounter.following_dps) end
     local danger, caster, pack, attackers, threats, hostiles = field.observe_enemies(
         ids, origin, unit(encounter.focus_unit, "get_guid") or unit(target, "get_guid"), unit(me, "get_guid"))
     encounter.last_pack = pack                     -- 0.48.0: the Mage engine's area casts are learned from too
@@ -3946,6 +3969,7 @@ local function update()
     local safe_point = encounter.whirlwind_safe(hostiles, field.make_safe(danger,origin,false))
     field.remember(members,safe_point,now)
     encounter.danger, encounter.spread = danger, decisions.spread_offset(unit(me, "get_guid"), ids)
+    nav.set_zones(danger, origin)                  -- 0.87.0 (follow audit M7): unpulled enemies as AXIOM avoid_zones
     if not in_instance then
         if transfer:get_state() and unit(me,"is_in_combat") == false then
             return act("travel", travel(origin,me))
@@ -4513,7 +4537,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.86.0"
+local AD_VERSION = "0.87.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")

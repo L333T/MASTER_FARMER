@@ -326,11 +326,15 @@ end
 -- keeps the walk going and AXIOM's re-aimed move_to never stops (walk-commands: "A new place does not stop the walk").
 -- Logs 2026-12-12/13: a follow walk aimed at a stale spot behind a running tank arrived, stopped, and the gap grew.
 M.LEAD_S, M.LEAD_MAX_YD = 0.75, 6
+--- 0.87.0 (M5): the stand spots tried round a standing leader, radians off its back; M.spot_check is set by main.lua
+M.SPOT_TURNS = { 0, math.pi / 3, -math.pi / 3 }
+M.spot_check = nil
 function M.lead_yd(speed)
     if type(speed) ~= "number" or speed ~= speed or speed <= 0 then return 0 end
     return math.min(M.LEAD_MAX_YD, speed * M.LEAD_S)
 end
-local function follow_point(ally, origin, minimum, maximum, safe_point, now, spread, danger, hold, lead)
+-- 0.87.0 (M6): `walled` = AXIOM's walk to the leader is much longer than the straight line: never "near"
+local function follow_point(ally, origin, minimum, maximum, safe_point, now, spread, danger, hold, lead, walled)
     local pos, guid = unit(ally, "get_position"), unit(ally, "get_guid")
     if not finite(pos) or not guid then return end
     lead = (type(lead) == "number" and lead > 0) and lead or 0
@@ -338,7 +342,7 @@ local function follow_point(ally, origin, minimum, maximum, safe_point, now, spr
     local separation = math.sqrt(distance(origin, pos))
     -- 0.50.0: `hold` (encounter.follow_hold): we are close enough within `hold` yd and the goal is
     -- between `minimum` and `hold` (plus the spread), so one walk covers the band instead of 2 yd of it
-    if maximum > 0 and lead == 0 and M.near(ally, origin, hold or maximum, now) then return end
+    if maximum > 0 and lead == 0 and not walled and M.near(ally, origin, hold or maximum, now) then return end
     local spacing = math.max(minimum, math.min(maximum, ((hold and minimum + hold or minimum + maximum) / 2) + (spread or 0)))
     -- 0.84.0: measured from where the leader will be
     local trail_min, trail_spacing = math.max(0, minimum - lead), math.max(0, spacing - lead)
@@ -434,8 +438,17 @@ local function follow_point(ally, origin, minimum, maximum, safe_point, now, spr
         -- (away from where it faces), not the point on the line to wherever we stand now
         local facing = unit(ally, "get_rotation")
         if type(facing) == "number" and facing == facing and math.abs(facing) < 1e4 then
-            local bx, by = pos.x - math.cos(facing) * spacing, pos.y - math.sin(facing) * spacing
-            if safe_point(bx, by, pos.z) then return vec3.new(bx, by, pos.z) end
+            -- 0.87.0 (follow audit Phase 4, M5): behind, then 60 degrees to either side of the back; a spot AXIOM
+            -- says is unreachable or on another floor (M.spot_check -> nav.spot_ok: false) is skipped, an unknown
+            -- answer (nil) keeps the old choice
+            for _, turn in ipairs(M.SPOT_TURNS) do
+                local a = facing + turn
+                local bx, by = pos.x - math.cos(a) * spacing, pos.y - math.sin(a) * spacing
+                if safe_point(bx, by, pos.z)
+                    and not (M.spot_check and M.spot_check({ x = bx, y = by, z = pos.z }, pos.z) == false) then
+                    return vec3.new(bx, by, pos.z)
+                end
+            end
         end
         local fraction = spacing / math.max(separation, 0.01)
         local x = pos.x + (origin.x - pos.x) * fraction

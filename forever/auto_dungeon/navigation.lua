@@ -237,6 +237,42 @@ local function avoid_ring(_, info)
 end
 nav.avoid_ring = avoid_ring
 
+-- 0.87.0 (follow audit Phase 4, M8): a walk along the tank's trail goes where the tank already walked without a pull,
+-- at its level, so AXIOM's ring (20 yd +- level difference, + 2; walk-options) is capped at TRAIL_RING_YD there.
+-- Elsewhere (chases, trips, area-spell walks) the full ring stays.
+nav.TRAIL_RING_YD = 12
+local function trail_ring(u, info)
+    local full = avoid_ring(u, info)
+    return math.max(AVOID_RING_MIN, math.min(full, nav.TRAIL_RING_YD))
+end
+nav.trail_ring = trail_ring
+
+-- 0.87.0 (M7): enemies not yet fighting (field.observe_enemies `danger`) go to AXIOM as avoid_zones (walk-options:
+-- AxiomAvoidZone { x, y, z, radius, cost 1-1000, keep_away }; a cost, not a wall), so a move_to routes round them
+-- instead of nav.audit stopping a walk that crosses the danger map (kept as the last check). Nearest ZONE_MAX within
+-- ZONE_SCAN_YD of us; radius = field's 10 yd unpulled ring. follow_path documents no avoid_zones: move_to only.
+nav.ZONE_MAX, nav.ZONE_SCAN_YD, nav.ZONE_RADIUS, nav.ZONE_COST = 16, 60, 10, 25
+local zones = nil
+local spots, spot_count, gap_q = {}, 0, nil       -- 0.87.0: nav.spot_ok / nav.route_gap answers (declared before nav.forget)
+function nav.set_zones(danger, origin)
+    zones = nil
+    if not policy or type(danger) ~= "table" or type(origin) ~= "table" then return end
+    local rows = {}
+    for _, p in ipairs(danger) do
+        if type(p) == "table" and type(p.x) == "number" and type(p.y) == "number" and type(p.z) == "number" then
+            local d2 = (p.x - origin.x) ^ 2 + (p.y - origin.y) ^ 2 + (p.z - origin.z) ^ 2
+            if d2 <= nav.ZONE_SCAN_YD ^ 2 then rows[#rows + 1] = { d2 = d2, p = p } end
+        end
+    end
+    table.sort(rows, function(a, b) return a.d2 < b.d2 end)
+    for i = 1, math.min(#rows, nav.ZONE_MAX) do
+        local p = rows[i].p
+        zones = zones or {}
+        zones[i] = { x = p.x, y = p.y, z = p.z, radius = nav.ZONE_RADIUS, cost = nav.ZONE_COST, keep_away = true }
+    end
+end
+function nav.zones() return zones end
+
 --- Set once per update: in a dungeon, health fraction (nil = unknown), in combat.
 function nav.set_policy(in_instance, health, in_combat)
     if not in_instance then policy = nil return end
@@ -255,10 +291,11 @@ end
 --- 0.64.0 (user: "find doorways inside dungeons and avoid running into walls"): no_direct = true - AXIOM's
 --- close-range direct steering walks a move_to within 10 yd straight; walk-options: "Pass no_direct = true when
 --- your own data says the straight line is wrong (it crosses a door ...)". Indoors every walk takes its route.
-function nav.walk_options()
+function nav.walk_options(trail)
     if not policy then return nil end
-    return { avoid_mobs = true, avoid_ring = avoid_ring, jump_fences = true,
-        jump_heights = nav.drop_limit(), drop_pick = "least_hp", mount = false, no_direct = true }
+    return { avoid_mobs = true, avoid_ring = trail and trail_ring or avoid_ring, jump_fences = true,
+        jump_heights = nav.drop_limit(), drop_pick = "least_hp", mount = false, no_direct = true,
+        avoid_zones = zones }                                                     -- 0.87.0: M8 ring, M7 zones
 end
 
 --- 0.14.0: what a failure cache entry for a move_to depends on - in a dungeon, its drop budget.
@@ -270,12 +307,13 @@ end
 --- 0.14.0: forget every cached failure (a map or instance change).
 function nav.forget()
     unreachable = {}
+    spots, spot_count, gap_q, zones = {}, 0, nil, nil      -- 0.87.0: another map's answers
 end
 
 --- follow_path documents only avoid_mobs / avoid_ring.
 local function path_options()
     if not policy then return nil end
-    return { avoid_mobs = true, avoid_ring = avoid_ring }
+    return { avoid_mobs = true, avoid_ring = trail_ring }      -- 0.87.0 (M8): follow_path walks only the tank's trail
 end
 
 -- AXIOM's own recovery (navigating.recovering.*, repathing, awaiting_path;
@@ -643,7 +681,7 @@ end
 
 --- move_to options for the drop leg: the dungeon walk options with drop_mode "shortcut" while drops are allowed.
 function nav.drop_options()
-    local o = nav.walk_options()
+    local o = nav.walk_options(true)
     if not o or o.jump_heights == false then return o end
     local copy = {}
     for k, v in pairs(o) do copy[k] = v end
@@ -720,7 +758,7 @@ function nav.follow(origin, goal, safe_point, now, valid, chase, route, landing_
     end
     local sent_ok
     if by_route then sent_ok = send(c, "follow_path", route, ended, path_options())
-    else sent_ok = send(c, "move_to", point, ended, drop_leg and nav.drop_options() or nav.walk_options()) end
+    else sent_ok = send(c, "move_to", point, ended, drop_leg and nav.drop_options() or nav.walk_options(chase ~= true)) end
     if not sent_ok then
         if fresh and walk == active then walk = nil end
         return false
@@ -1070,6 +1108,59 @@ function nav.path_length(origin, goal, done)
         end
         done(length)
     end, { allow_partial = false })
+end
+
+-- 0.87.0 (follow audit Phase 4, M5): is a stand spot walkable and on the tank's floor? One check_spots query per
+-- 3 yd bucket of the spot (questions: check_spots; AxiomSpotResult reachable / floor / gave_up), kept SPOT_TTL s.
+-- true: reachable with its floor within SPOT_FLOOR_DZ of `floor_z`; false: unreachable or another floor; nil while
+-- unknown (asked, pending, inconclusive "gave_up", or no client) - the caller then keeps its old choice.
+nav.SPOT_TTL, nav.SPOT_FLOOR_DZ = 10, 2.5
+function nav.spot_ok(point, floor_z)
+    local c = client()
+    if not point or not c or type(c.check_spots) ~= "function" or not available(c) then return nil end
+    local k = tostring(c) .. ":" .. math.floor(point.x / 3) .. "," .. math.floor(point.y / 3) .. "," .. math.floor(point.z / 3)
+    local t = clock()
+    local e = spots[k]
+    if e and t - e.at < nav.SPOT_TTL then
+        if e.floor == nil then return e.ok end
+        return e.ok and math.abs(e.floor - (tonumber(floor_z) or e.floor)) <= nav.SPOT_FLOOR_DZ
+    end
+    if spot_count > 128 then spots, spot_count = {}, 0 end
+    e = { at = t }
+    spots[k], spot_count = e, spot_count + 1
+    if not send(c, "check_spots", { { x = point.x, y = point.y, z = point.z } }, function(ok, rows)
+        if spots[k] ~= e then return end
+        local r = ok == true and type(rows) == "table" and rows[1] or nil
+        if type(r) ~= "table" or r.gave_up == true then e.ok = nil
+        else e.ok, e.floor = r.reachable == true, tonumber(r.floor) end
+        e.at = clock()
+    end) then
+        spots[k] = nil
+        return nil
+    end
+    return nil
+end
+function nav.forget_spots() spots, spot_count = {}, 0 end
+
+-- 0.87.0 (M6): the walking distance to a goal (find_distance, questions: find_distance; AxiomDistanceResult distance /
+-- reached), asked at most once per ROUTE_GAP_S and only while the goal stays within ROUTE_GAP_DRIFT of the asked one.
+-- nil while unknown. A tank 12 yd away through a wall but 60 yd round a hairpin answers 60.
+nav.ROUTE_GAP_S, nav.ROUTE_GAP_DRIFT = 1, 3
+function nav.route_gap(origin, goal)
+    local c = client()
+    if not origin or not goal or not c or type(c.find_distance) ~= "function" or not available(c) then return nil end
+    local t = clock()
+    local q = gap_q
+    local fresh = q and q.client == c and (q.goal.x - goal.x) ^ 2 + (q.goal.y - goal.y) ^ 2 + (q.goal.z - goal.z) ^ 2
+        <= nav.ROUTE_GAP_DRIFT ^ 2
+    if fresh and t - q.at < nav.ROUTE_GAP_S then return q.yd end
+    local entry = { client = c, at = t, goal = { x = goal.x, y = goal.y, z = goal.z }, yd = fresh and q.yd or nil }
+    gap_q = entry
+    send(c, "find_distance", { x = origin.x, y = origin.y, z = origin.z }, entry.goal, function(ok, r)
+        if gap_q ~= entry then return end
+        entry.yd = (ok == true and type(r) == "table" and r.reached == true) and tonumber(r.distance) or nil
+    end)
+    return entry.yd
 end
 
 --- done(heights): the ground heights AXIOM knows at point, nearest to point.z first.
