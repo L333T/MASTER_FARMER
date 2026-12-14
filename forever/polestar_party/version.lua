@@ -413,12 +413,15 @@
 -- while eating / drinking or mounted; recast when missing or under 60 s left, a lower rank replaced at once (dampen.lua,
 -- Polestar Party only). managems.lua already held all four gems (Ruby 8008/10054, Citrine 8007/10053, Jade 5513/3552, Agate
 -- 5514/759) - unchanged. tests/test_polestar_party_dampen_0283.lua. Mock tests only; untested in game.
+-- 0.2.84 (user 2026-12-14: "if a better rank exists then do not attempt to cast buff"): Dampen Magic is not cast while the
+-- player holds a higher rank than its best learned one (another Mage's) or a Dampen Magic aura of unknown rank
+-- (dampen.better_held). tests/test_polestar_party_dampen_0284.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.83",
+    version = "0.2.84",
     folder = "Polestar_Party",
 }

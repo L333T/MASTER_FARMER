@@ -13,6 +13,10 @@
 -- API (live stubs): izi.get_player / izi.spell(id) / spell:is_learned, game_object:get_class, is_dead_or_ghost,
 -- is_in_combat, is_mounted, is_casting, is_channeling, buff_up(spec), buff_remains(spec) (seconds, >= 0); the cast goes
 -- through spellcheck.cast_safe (the core API path managems.lua conjures with).
+-- 0.2.84 (user 2026-12-14, as Auto Dungeon 0.84.0: "Check if players or self has better rank of the buff ... if a better
+-- rank exists then do not attempt to cast buff"): a HIGHER rank than our best learned one (from another Mage), or a
+-- Dampen Magic aura whose id is not one of RANKS (strength unreadable), counts as up - the game would refuse our lower
+-- rank ("A more powerful spell is already active"). Aura rows: auras.buff_rows (buff_manager cache / get_buffs).
 -- One action per update: tick() returns true when it cast (main.lua then ends the update).
 -- ============================================================================
 
@@ -47,12 +51,29 @@ local function izi()
     return izi_mod or nil
 end
 
+M.RANK_AT = {}
+for at, id in ipairs(M.RANKS) do M.RANK_AT[id] = at end
+
+--- 0.2.84: is a Dampen Magic at least as strong as RANKS[at] on the player? rows: buff rows { buff_name, buff_id }.
+--- A higher listed rank, or the name with an id outside RANKS (unknown strength), covers it.
+function M.better_held(rows, at)
+    if type(rows) ~= "table" then return false end
+    for _, row in ipairs(rows) do
+        if type(row) == "table" and row.buff_name == M.NAME then
+            local held = M.RANK_AT[row.buff_id]
+            if held == nil or held < at then return true end
+        end
+    end
+    return false
+end
+
 --- The rank to cast, or nil. api.learned(id) -> bool, api.remains(id) -> seconds of that aura on the player (0 = absent,
---- nil = unreadable). busy: never cast.
+--- nil = unreadable), api.rows() -> the player's buff rows (optional). busy: never cast.
 function M.plan(api, busy)
     if busy then return nil end
-    for _, id in ipairs(M.RANKS) do
+    for at, id in ipairs(M.RANKS) do
         if api.learned(id) == true then
+            if api.rows and M.better_held(api.rows(), at) then return nil end   -- 0.2.84
             local left = api.remains(id)
             if type(left) ~= "number" then return nil end      -- unreadable: never spam the cast
             if left < M.REFRESH_S then return id end
@@ -96,6 +117,11 @@ function M.tick(player)
         remains = function(rank)
             if safe(function() return player:buff_up(rank) end) ~= true then return 0 end
             return tonumber(safe(function() return player:buff_remains(rank) end))
+        end,
+        rows = function()                                                         -- 0.2.84
+            local ok, au = pcall(require, "auras")
+            if not ok or type(au) ~= "table" or type(au.buff_rows) ~= "function" then return nil end
+            return safe(function() return au.buff_rows(player) end)
         end,
     }, busy)
     if not id then return false end
