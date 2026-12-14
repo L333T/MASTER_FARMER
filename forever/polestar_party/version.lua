@@ -408,12 +408,17 @@
 -- while Fingers of Frost is up; a proc during the channel ends it with Ice Lance (ice_lance.lua IL.missiles_break). Ice Lance
 -- finishes a fleeing mob or one at 20% health or less. Cone of Cold on a mob that reached the Mage; AoE Cone of Cold ->
 -- Flamestrike -> Blizzard. tests/test_polestar_frost_0282.lua. Mock tests only; untested in game.
+-- 0.2.83 (user 2026-12-14: "Add the Dampen Magic and ensure the Gem logic in polestar_party has all mana gem ID's"): a Mage
+-- keeps its highest learned Dampen Magic rank (10174 / 10173 / 8451 / 8450 / 604) on itself - out of combat, after looting, not
+-- while eating / drinking or mounted; recast when missing or under 60 s left, a lower rank replaced at once (dampen.lua,
+-- Polestar Party only). managems.lua already held all four gems (Ruby 8008/10054, Citrine 8007/10053, Jade 5513/3552, Agate
+-- 5514/759) - unchanged. tests/test_polestar_party_dampen_0283.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.82",
+    version = "0.2.83",
     folder = "Polestar_Party",
 }

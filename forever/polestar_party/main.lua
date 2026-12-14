@@ -90,6 +90,7 @@ local PLUGIN_MODULES = {
     "managems",                                    -- 1.8.2: Mage mana gems
     "comprehend",                                  -- 1.2.172: decipher looted scrolls (mage)
     "scrolls",                                     -- 1.2.182: use looted / deciphered scrolls
+    "dampen",                                      -- Party 0.2.83: Mage Dampen Magic upkeep
     "sleepbag",                                    -- 0.1.2: Cozy Sleeping Bag for Well-Rested
     "runes", "quest/near_turnin",                  -- 0.1.74 / Party 0.2.53: Rune of Teleportation restock, nearby turn-ins
     "mailtake",                                    -- 0.1.93 / Party 0.2.75: a step's collect item taken from the mail
@@ -1031,6 +1032,16 @@ local function on_update()
                 scrolls_error_logged = true
                 pcall(core.log_error, "[Master Farmer - Polestar Party] scrolls: " .. tostring(acted))
             end
+        end
+    end
+    -- Polestar Party 0.2.83 (user 2026-12-14): a Mage keeps its highest learned Dampen Magic rank up (dampen.lua; out of
+    -- combat, after looting, never while eating / drinking or mounted)
+    do
+        local ok_dm, dm = need("dampen")
+        if ok_dm and type(dm) == "table" and type(dm.tick) == "function" then
+            probe("u:dampen")
+            local ok_t, acted = guarded("dampen.tick", dm.tick, player)
+            if ok_t and acted == true then return end
         end
     end
     -- 1.2.177: talent points on the guide's recommended build (off unless "Auto Talents" is ticked)
