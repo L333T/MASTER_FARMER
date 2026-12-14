@@ -597,12 +597,66 @@ function nav.bends(origin, route, goal)
     return false
 end
 
+-- 0.85.0 (follow audit Phase 3, M3 "carrot"): every follow_path call is a NEW walk (walk-commands), so a bending
+-- trail used to restart the walk every 0.6 s / 3 yd, and follow_path takes no drop / jump options. A trail of
+-- CARROT_MAX_YD or less is walked instead by ONE move_to, re-aimed (no stop) at the farthest trail sample that the
+-- straight line from us reaches without leaving the trail by BEND_YD (the tank walked it: no wall between), or the
+-- sample after it once we are within CARROT_NEAR_YD of it (AXIOM routes that corner itself, no_direct inside).
+-- A longer catch-up keeps the one follow_path over the whole trail.
+-- M4: a landing sample (the tank dropped or jumped, field.lua) ends the carrot: the takeoff -> landing leg is a
+-- move_to to the landing with drop_mode "shortcut" (AxiomAPI OPTIONS_AND_RESULTS: "shortcut if >=3 yd saved"),
+-- inside the health drop allowance (nav.drop_limit; false = no drops, AXIOM walks round).
+nav.CARROT_MAX_YD, nav.CARROT_NEAR_YD = 30, 7
+local function flat_yd(a, b) return math.sqrt((a.x - b.x) ^ 2 + (a.y - b.y) ^ 2) end
+
+--- yards along `route` from `origin` (flat)
+function nav.trail_yd(origin, route)
+    if type(route) ~= "table" or not origin then return 0 end
+    local total, from = 0, origin
+    for _, p in ipairs(route) do total, from = total + flat_yd(from, p), p end
+    return total
+end
+
+--- The carrot: route index and point. landing_at caps it (the drop leg is walked on its own).
+function nav.carrot(origin, route, landing_at)
+    if type(route) ~= "table" or #route == 0 or not origin then return nil end
+    local limit = math.min(#route, landing_at or #route)
+    local best, limit2 = 1, nav.BEND_YD * nav.BEND_YD
+    for i = 2, limit do
+        -- every sample before route[i] within BEND_YD (flat) of the line origin -> route[i]
+        local goal, ax, ay = route[i], origin.x, origin.y
+        local dx, dy = goal.x - ax, goal.y - ay
+        local length2 = dx * dx + dy * dy
+        local off = false
+        for k = 1, i - 1 do
+            local px, py = route[k].x - ax, route[k].y - ay
+            local t = length2 > 0 and math.max(0, math.min(1, (px * dx + py * dy) / length2)) or 0
+            local ox, oy = px - t * dx, py - t * dy
+            if ox * ox + oy * oy >= limit2 then off = true break end
+        end
+        if off then break end
+        best = i
+    end
+    if best < limit and flat_yd(origin, route[best]) < nav.CARROT_NEAR_YD then best = best + 1 end
+    return best, route[best]
+end
+
+--- move_to options for the drop leg: the dungeon walk options with drop_mode "shortcut" while drops are allowed.
+function nav.drop_options()
+    local o = nav.walk_options()
+    if not o or o.jump_heights == false then return o end
+    local copy = {}
+    for k, v in pairs(o) do copy[k] = v end
+    copy.drop_mode = "shortcut"
+    return copy
+end
+
 -- chase: the same one re-aimed walk, used to get behind an enemy (0.10.3); it counts as a
 -- chase, so a fight does not drop it the way it drops a follow walk.
 -- 0.43.0 (user: "follow the tank's exact path, do not run into enemy aggro range"): with `route` (the
 -- tank's trail samples in order, field.follow_point) the walk is AXIOM follow_path over those points
 -- (avoid_mobs + avoid_ring), not a move_to that may cut across the corner.
-function nav.follow(origin, goal, safe_point, now, valid, chase, route)
+function nav.follow(origin, goal, safe_point, now, valid, chase, route, landing_at)
     if impaired then return false end                 -- 0.12.0: cannot move now
     local c = client()
     if not c or not goal or not safe_point(goal.x, goal.y, goal.z) then return false end
@@ -612,11 +666,22 @@ function nav.follow(origin, goal, safe_point, now, valid, chase, route)
     if request and request.client == c then return false end         -- a path walk is being planned
     local point = { x = goal.x, y = goal.y, z = goal.z }
     local by_route = chase ~= true and nav.bends(origin, route, point)      -- 0.60.0
+    -- 0.85.0 (M3 / M4): a short trail or one with a drop is walked by the re-aimed carrot move_to
+    local drop_leg = false
+    if chase ~= true and type(route) == "table" and #route >= 1
+        and ((by_route and nav.trail_yd(origin, route) <= nav.CARROT_MAX_YD) or landing_at) then
+        local at, carrot = nav.carrot(origin, route, landing_at)
+        if carrot then
+            point = { x = carrot.x, y = carrot.y, z = carrot.z }
+            drop_leg = landing_at ~= nil and at == landing_at
+            by_route = false
+        end
+    end
     if walk and nav.foreign(c, walk) then walk = nil return false end   -- 0.67.0: never re-aim another's walk
     if walk then
         if not walk.follow then return false end                       -- a chase / path walk keeps going
         walk.valid = valid
-        local dx, dy, dz = goal.x - walk.goal.x, goal.y - walk.goal.y, goal.z - walk.goal.z
+        local dx, dy, dz = point.x - walk.goal.x, point.y - walk.goal.y, point.z - walk.goal.z   -- 0.85.0: the carrot
         local moved2 = dx*dx + dy*dy + dz*dz
         local move = (chase == true) and FOLLOW_MOVE or FOLLOW_REAIM
         if now - walk.sent < RE_AIM_S or moved2 < move * move then return true end
@@ -646,6 +711,7 @@ function nav.follow(origin, goal, safe_point, now, valid, chase, route)
     active.aim = (active.aim or 0) + 1
     local aim = active.aim
     active.points = by_route and route or nil
+    active.drop_leg = drop_leg
     local function ended(ok, reason)
         -- the callback is the latest walk command's: this walk has ended
         if walk ~= active or active.aim ~= aim then return end
@@ -654,7 +720,7 @@ function nav.follow(origin, goal, safe_point, now, valid, chase, route)
     end
     local sent_ok
     if by_route then sent_ok = send(c, "follow_path", route, ended, path_options())
-    else sent_ok = send(c, "move_to", point, ended, nav.walk_options()) end
+    else sent_ok = send(c, "move_to", point, ended, drop_leg and nav.drop_options() or nav.walk_options()) end
     if not sent_ok then
         if fresh and walk == active then walk = nil end
         return false

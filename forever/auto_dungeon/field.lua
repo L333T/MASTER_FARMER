@@ -398,20 +398,29 @@ local function follow_point(ally, origin, minimum, maximum, safe_point, now, spr
     if chosen then
         -- 0.43.0 (user: "follow the tank's exact path"): the samples between our place on the trail and
         -- the goal, in order, so the walk goes where the tank went and not straight across
-        local route = {}
+        -- 0.85.0 (follow audit Phase 3, M4): a landing sample (the tank dropped or jumped) is always kept, and its
+        -- index in the route is returned 4th, so nav.follow walks the takeoff -> landing leg with move_to's drop options
+        local route, landing_at = {}, nil
         if mine > 0 and chosen_i then
             local from = fresh[mine].point
             for i = mine + 1, chosen_i do
                 local p = fresh[i].point
-                if math.abs(p.z - origin.z) <= 40 and (distance(from, p) >= M.ROUTE_STEP_YD ^ 2 or i == chosen_i)
+                local landing = fresh[i].landing == true
+                if math.abs(p.z - origin.z) <= 40
+                    and (distance(from, p) >= M.ROUTE_STEP_YD ^ 2 or i == chosen_i or landing)
                     and safe_point(p.x, p.y, p.z) then
                     route[#route + 1] = p
+                    if landing and not landing_at then landing_at = #route end
                     from = p
                 end
             end
-            while #route > M.ROUTE_MAX do table.remove(route, 1) end
+            while #route > M.ROUTE_MAX do
+                table.remove(route, 1)
+                if landing_at then landing_at = landing_at > 1 and landing_at - 1 or nil end
+            end
         end
-        return chosen, nil, #route >= 2 and route or nil
+        if #route < 2 then return chosen, nil, nil, nil end
+        return chosen, nil, route, landing_at
     end
     -- on the trail with nothing usable within the lookahead: the next usable sample ahead of
     -- us, never a straight line to the leader (that may cross a wall or a gap)

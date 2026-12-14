@@ -26,7 +26,11 @@ if not okh or type(spell_helper) ~= "table" then spell_helper = nil end
 -- authority. spell:is_castable_to_position / is_castable_to_unit are the
 -- real, final gate before any cast is sent.
 local MAX_RANGE = 40
-local REPOSITION_RANGE = 15
+-- 0.86.0 (user 2026-12-14: "follow a casting DPS ... With intelligent combat movement logic to get within frost nova,
+-- arcane explosion and other spells"): 30 yd (was 15). A caster following a ranged DPS stands at casting range from
+-- the pack; a self-centred area spell (Arcane Explosion, Consecration, Thunder Clap ...) now walks in from there. The
+-- walk still needs 2+ enemies on the tank and a spot that hits the spell's minimum (coverage), as before.
+local REPOSITION_RANGE = 30
 -- 0.54.0 (user: "Change Blizzard logic to be castable from the spells max range instead of the previous 20
 -- yard setting"): 0.49.0's 20 yd Blizzard cap is gone; every ground spell uses spell.maximum_range.
 
@@ -506,4 +510,5 @@ function M.try_aoe(ctx)
     return false
 end
 
+M.REPOSITION_RANGE = REPOSITION_RANGE
 return M

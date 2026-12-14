@@ -72,6 +72,8 @@ local opt = {
     accept_invites = core.menu.checkbox(false, "auto_dungeon_accept_invites"),
     accept_lfg = core.menu.checkbox(false, "auto_dungeon_accept_lfg"),
     follow_tank = core.menu.checkbox(false, "auto_dungeon_follow_tank"),
+    -- 0.86.0 (user 2026-12-14: "Edit following logic to follow a DPS ..."): on by default
+    follow_dps = core.menu.checkbox(true, "auto_dungeon_follow_dps"),
     healer_mana = core.menu.slider_int(0, 100, 40, "auto_dungeon_healer_dps_mana"),
     -- 0.12.0 (user: "Enable Interrupts" checkbox, on by default, saved)
     interrupts = core.menu.checkbox(true, "auto_dungeon_interrupts"),
@@ -1079,6 +1081,14 @@ function encounter.death_run(me, instance)
 end
 
 
+-- 0.86.0: the DPS of our own kind to follow (dps_follow.lua), or nil (box off, we are a tank, none in the party)
+encounter.dps_follow = require("dps_follow")
+function encounter.dps_leader(me, members, origin)
+    if opt.follow_dps:get_state() ~= true then return nil end
+    for _, ally in ipairs(members or {}) do encounter.dps_follow.observe(unit, alive, ally) end
+    local kind = encounter.dps_follow.own_kind(profiles.select(current_class, current_spec))
+    return encounter.dps_follow.pick(unit, alive, members, origin, kind, unit(me, "get_guid"))
+end
 function encounter.track_tank(leader, assigned, now)
     leader, encounter.last_tank = decisions.track_tank(leader, assigned, encounter.last_tank, now)
     return leader
@@ -1165,7 +1175,7 @@ function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, k
     local calm = encounter.phase ~= "combat"
     -- 0.61.0: AXIOM ends a walk within nav.ARRIVE_YD (5 yd) of its goal; aimed at the band itself the walk
     -- "arrived" 5 yd short, stood until the tank was `maximum` away again, and fell behind a walking tank
-    local point, why, route = field.follow_point(leader, origin, math.max(2, minimum - nav.ARRIVE_YD), maximum,
+    local point, why, route, landing_at = field.follow_point(leader, origin, math.max(2, minimum - nav.ARRIVE_YD), maximum,
         safe_point, now, encounter.spread, calm and encounter.danger or nil, hold, lead)
     -- 0.14.0: the leader is in the air (a jump or a drop) - a walk of ours goes on, none starts
     if not point and why == "wait" then return end
@@ -1188,7 +1198,7 @@ function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, k
             return encounter.last_tank == last and core.time() - last.seen_at <= 12 and distance(player_pos, last.point) > 4^2
         end
         return unit(leader, "get_position") ~= nil
-    end, nil, route)
+    end, nil, route, landing_at)                                              -- 0.85.0: M3 / M4
 end
 
 -- 0.63.0 (user: "intelligent casting logic to choose the spell order for single, multi-target and Racials
@@ -3850,6 +3860,7 @@ local function update()
         encounter.phase, encounter.pull_target, encounter.fallback_guid = nil, nil, nil
         encounter.runner, encounter.flee_sample = nil, nil
         encounter.last_tank = nil
+        encounter.dps_follow.reset()               -- 0.86.0: kinds seen and the DPS followed belong to the old map
         encounter.rest_latched, encounter.opener, encounter.recall_until = false, nil, nil
         encounter.poly.reset()                     -- 0.67.0: a sheep of the old map is gone
         encounter.mage_aoe.reset()                 -- 0.71.0: a channel of the old map is over
@@ -3860,8 +3871,13 @@ local function update()
     if not members then nav.release() return act("wait", "No party members found") end
     local follow_tank = opt.follow_tank:get_state() == true
     local leader, injured, named, tank_guess = field.priorities(members, origin, in_instance, follow_tank)
+    -- 0.86.0 (user 2026-12-14: "follow a DPS, If your class is a casting class then follow a casting DPS, if class is
+    -- a melee class then follow a melee DPS"): a Follow Priority name still wins; no matching DPS = the tank as before
+    local dps = not named and encounter.dps_leader(me, members, origin) or nil
+    if dps then leader = dps end
+    encounter.following_dps = dps
     if in_instance or (follow_tank and assigned_tank) then
-        leader = encounter.track_tank(leader, not named and assigned_tank or nil, now)
+        leader = encounter.track_tank(leader, not named and not dps and assigned_tank or nil, now)
     end
     -- The enemy is always the TANK's target (the assigned tank, else the tank
     -- guess), even while a follow-priority name is being followed.
@@ -4497,7 +4513,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.84.0"
+local AD_VERSION = "0.86.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -4592,6 +4608,11 @@ menu:adopt("checkbox", "auto_dungeon_adaptive", opt.adaptive, { tab = "spells", 
         .. "casts a spell that kills the target now first and skips DoTs and cooldowns in fights too short for them. "
         .. "Untick for the plain built-in order." })
 
+menu:adopt("checkbox", "auto_dungeon_follow_dps", opt.follow_dps, { tab = "party",
+    label = "Follow A DPS Of My Kind",
+    tooltip = "Casters (and healers) follow a casting / ranged DPS, melee follow a melee DPS (the game's Damage role, else "
+        .. "class; Shaman and Druid are judged by how close they fight). Comes before Follow The Party Tank; a "
+        .. "Follow Priority name still wins. No such DPS in the party: the tank is followed." })
 menu:adopt("checkbox", "auto_dungeon_follow_tank", opt.follow_tank, { tab = "party",
     label = "Follow The Party Tank",
     tooltip = "Follow the group's tank (its assigned Tank role, else the tank guess) everywhere, ahead of the Follow priority names." })
@@ -4754,7 +4775,7 @@ do
         "auto_dungeon_cc_helper", "auto_dungeon_interrupts",
         "#Resting", "auto_dungeon_rest",
         "#Death And Danger", "auto_dungeon_death_run", "auto_dungeon_corpse_run", "auto_dungeon_flee" })
-    menu:set_layout("party", { "#Following", "auto_dungeon_follow_tank", "auto_dungeon_follow_names",
+    menu:set_layout("party", { "#Following", "auto_dungeon_follow_dps", "auto_dungeon_follow_tank", "auto_dungeon_follow_names",
         "#Group", "auto_dungeon_accept_invites", "auto_dungeon_accept_lfg", "auto_dungeon_buff_party",
         "auto_dungeon_auto_reply" })
     -- 0.55.0 (user: "in the 'Combat' Tab only show the sliders for the player class"): every Combat tab row is
