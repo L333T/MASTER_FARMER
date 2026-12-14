@@ -270,6 +270,12 @@ local function underground(p, mp, key, t)
         if ok1 and type(top) == "number" and top ~= 0 and top - p.z > UNDER_YD then
             local ok2, floor = pcall(coords_lib.get_terrain_height, coords_lib, p.x, p.y, (p.z - mp.z) + 1)
             v = ok2 and type(floor) == "number" and math.abs(floor - p.z) > UNDER_FLOOR_YD or false
+            -- 3.24.1: the terrain reads no building floor (WSG tunnels, flag rooms) - a down ray must find
+            -- nothing under it as well; no answer counts as a floor (never left out on a guess)
+            if v then
+                local okf, fl = pcall(H.floor_below, p)
+                v = okf and fl == false
+            end
         end
     end
     if key then st.under[key] = { t = t, v = v } end

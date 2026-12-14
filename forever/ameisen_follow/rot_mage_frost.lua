@@ -199,6 +199,20 @@ local function cast_at_me(e, me, ci)
     return same(m(e.unit, "get_target"), me)
 end
 
+--- 3.24.1 (log 2026-12-13 21:19: no ward in two matches, no line saying why): why a ward did not go out
+--- for an enemy cast at us, or nil when the school is not Fire / Frost (nothing to say).
+function E.ward_skip(me, ci, school, ward)
+    if not school then
+        if type(ci.id) ~= "number" then return "no spell id for the cast" end
+        local oks, sch = pcall(core.spell_book.get_spell_school, ci.id)
+        return string.format("school %s of %s is neither Fire nor Frost", tostring(oks and sch or "?"), tostring(ci.name))
+    end
+    if H.aura(me, ward) then return ward .. " already up" end
+    if not H.known(ward) then return ward .. " not learned or its Spells-tab box is off" end
+    if not H.ready(ward, me) then return ward .. " on cooldown (it shares the cooldown with the other ward) or no mana" end
+    return ward .. " refused by the game"
+end
+
 --- Frost / Fire Ward against an enemy Frost / Fire cast at us.
 local function wards(ctx, me)
     for _, e in ipairs(enemies(ctx)) do
@@ -210,6 +224,12 @@ local function wards(ctx, me)
                 if ward and not H.aura(me, ward) and cast(ward, me, nil, "incoming " .. school .. ": " .. tostring(ci.name)) then
                     E.stats.wards = E.stats.wards + 1
                     return true
+                end
+                local why = E.ward_skip(me, ci, school, ward)
+                if why and type(H.log) == "function" then
+                    E.stats.ward_skips = (E.stats.ward_skips or 0) + 1
+                    pcall(H.log, "ward_skip_" .. tostring(ci.name), 5, "no ward for %s's %s at us: %s",
+                        tostring(m(e.unit, "get_name") or "?"), tostring(ci.name), why)
                 end
             end
         end

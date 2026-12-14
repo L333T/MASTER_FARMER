@@ -233,7 +233,12 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- warrior or Paladin then follow Hunter"): pvp.lua M._carrier_first - a held target gives way at once to the enemy
 -- flag carrier in reach, then to an enemy on our carrier; pick_pack - our carrier first (unchanged), then a
 -- LEADER: a raid Warrior / Paladin, else a raid Hunter (kept while still of the best tier), then the raid pack.
-plugin["version"] = "3.24.0"
+-- 3.24.1 (log 2026-12-13 21:19, 3.22.0: an ally beside us and two enemies in the WSG flag-room tunnel were left
+-- out as "under the ground"; no Frost / Fire Ward in two matches and no line saying why): pvp_rot H.floor_below
+-- - a short ray straight down (WmoCollision | Terrain, the line-of-sight reading) must find nothing under the
+-- player as well, no answer = kept; rot_mage_frost E.ward_skip logs why a ward did not go out for an enemy
+-- cast at us (school, already up, not learned / box off, cooldown / mana, refused).
+plugin["version"] = "3.24.1"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 

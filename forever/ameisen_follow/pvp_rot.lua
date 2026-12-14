@@ -186,6 +186,28 @@ local function ray_clear(me, target)
     return true, ok == true and type(clear) == "boolean"
 end
 
+-- 3.24.1 FLOOR RAY (log 2026-12-13 21:19: an ally beside us and two enemies in the WSG flag-room tunnel were
+-- called "under the ground" - coords_helper:get_terrain_height reads the terrain, not building floors): a short
+-- ray straight down from FLOOR_UP yd above `p` to FLOOR_DOWN yd below it, the same flags and reading as the
+-- line-of-sight ray (WmoCollision | Terrain; false = something hit). true = a floor under it, false = nothing
+-- under it, nil = no answer (the rays are off, no trace_line, no vec3).
+H.FLOOR_UP, H.FLOOR_DOWN = 1.5, 4
+function H.floor_below(p)
+    if not H.LOS_TRACE or type(p) ~= "table" or type(p.x) ~= "number" or type(p.z) ~= "number" then return nil end
+    local flags = trace_flags()
+    local graphics = core and core.graphics
+    if not flags or type(graphics) ~= "table" or type(graphics.trace_line) ~= "function" then return nil end
+    eye(p)                                                          -- loads vec3_lib
+    if not vec3_lib then return nil end
+    local ok1, a = pcall(vec3_lib.new, p.x, p.y, p.z + H.FLOOR_UP)
+    local ok2, b = pcall(vec3_lib.new, p.x, p.y, p.z - H.FLOOR_DOWN)
+    if not (ok1 and ok2 and a and b) then return nil end
+    local ok, clear = pcall(graphics.trace_line, a, b, flags)
+    H.stats_los.rays = H.stats_los.rays + 1
+    if not ok or type(clear) ~= "boolean" then return nil end
+    return clear == false
+end
+
 -- 2.23.0 LINE OF SIGHT BY THE GAME (restedXP_questing 4.14.0 improvement 12,
 -- the user's OK 2026-10-24 for game rays): after the model-loaded check (the
 -- crash rule stays), the game's own answer - izi me:los_to(target), else
