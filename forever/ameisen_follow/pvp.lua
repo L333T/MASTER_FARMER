@@ -277,6 +277,34 @@ local function underground(p, mp, key, t)
 end
 M._underground = underground
 
+-- 3.23.0 (user 2026-12-13: "Use prediction logic to attempt to predict if enemy target is within =< 5 yards
+-- of casting range then predict location"): an enemy no more than PREDICT_YD outside our casting band and
+-- moving (over PREDICT_MIN_SPEED yd/s) is approached at the spot it will be in after the lead time (the time
+-- we need to close the gap at RUN_YDS plus PREDICT_BASE_S, at most PREDICT_MAX_S) - only when that spot is
+-- farther from us than the enemy is now (it runs or strafes away); one coming at us walks into range on its
+-- own and keeps the plain approach (a point past us would back us off).
+local VEL_MIN_S, VEL_MAX_S = 0.2, 0.6
+local PREDICT_YD, PREDICT_MIN_SPEED, PREDICT_BASE_S, PREDICT_MAX_S, RUN_YDS = 5, 1.0, 0.4, 1.5, 7
+M.PREDICT_YD = PREDICT_YD
+function M.predict(me, row, cap)
+    if not row or not row.pos or type(row.vx) ~= "number" or type(cap) ~= "number" or cap <= 0 then return nil end
+    local gap = (tonumber(row.dist) or 0) - cap
+    if gap <= 0 or gap > PREDICT_YD then return nil end
+    local speed = math.sqrt(row.vx * row.vx + row.vy * row.vy)
+    if speed < PREDICT_MIN_SPEED then return nil end
+    local mp = m(me, "get_position")
+    if not mp then return nil end
+    local lead = math.min(PREDICT_MAX_S, PREDICT_BASE_S + gap / RUN_YDS)
+    local pp = { x = row.pos.x + row.vx * lead, y = row.pos.y + row.vy * lead, z = row.pos.z or 0 }
+    local now_d = math.sqrt((row.pos.x - mp.x) ^ 2 + (row.pos.y - mp.y) ^ 2)
+    local then_d = math.sqrt((pp.x - mp.x) ^ 2 + (pp.y - mp.y) ^ 2)
+    if then_d <= now_d then return nil end
+    M.stats.predicted = (M.stats.predicted or 0) + 1
+    ilog.write("predict_" .. tostring(row.guid), 3, "%s %.0f yd outside range, %.1f yd/s - heading for where it will be in %.1f s",
+        tostring(m(row.unit, "get_name") or "?"), gap, speed, lead)
+    return pp, lead
+end
+
 local function scan(me, t)
     if t - st.scan_t < SCAN_S then return false end
     st.scan_t = t
@@ -287,7 +315,7 @@ local function scan(me, t)
     local mp = m(me, "get_position")
     if not mp then return end
     local hostile = helper_enemies(mp)
-    local enemies, allies, prev = {}, {}, {}
+    local enemies, allies, prev, epos = {}, {}, {}, {}
     for i = 1, #list do
         local u = list[i]
         if u and m(u, "is_player") == true and not follow.same(u, me) and alive(u) then
@@ -302,6 +330,12 @@ local function scan(me, t)
                     row.opening = before ~= nil and d > before + 0.3     -- 2.65.0: really moving away
                     prev[tostring(g)] = d
                     bgpaths.observe(g, p, t)     -- 2.11.0
+                    -- 3.23.0: velocity (yd/s) over an anchor VEL_MIN_S..VEL_MAX_S old (scan jitter averaged out)
+                    local q = st.epos and st.epos[tostring(g)]
+                    if q and t - q.t >= VEL_MIN_S then
+                        row.vx, row.vy = (p.x - q.x) / (t - q.t), (p.y - q.y) / (t - q.t)
+                    end
+                    epos[tostring(g)] = (q and t - q.t < VEL_MAX_S) and q or { x = p.x, y = p.y, t = t }
                 end
                 -- 2.14.0: the helper list adds enemies; the unit's own answers decide the rest
                 local is_enemy = (hostile ~= nil and g ~= nil and hostile[tostring(g)] == true)
@@ -341,7 +375,7 @@ local function scan(me, t)
         if a.party ~= b.party then return a.party == true end
         return a.dist < b.dist
     end)
-    st.enemies, st.allies, st.prev, st.ppos = enemies, allies, prev, ppos
+    st.enemies, st.allies, st.prev, st.ppos, st.epos = enemies, allies, prev, ppos, epos
     return true
 end
 
@@ -524,6 +558,37 @@ local function flags(me)
         end
     end
 end
+-- 3.24.0 (user 2026-12-13: "When ally has flag then always follow and protect the flag carrier, if enemy target
+-- has flag then always attack enemy target that's carrying flag"): a held target gives way at once to the enemy
+-- flag carrier in reach, then to an enemy on our carrier in reach (unless the held one is on our carrier too).
+local function on_our_fc(e)
+    local fc = st.fc_any
+    if not e or not fc or not fc.pos or not e.pos then return false end
+    return math.sqrt((e.pos.x - fc.pos.x) ^ 2 + (e.pos.y - fc.pos.y) ^ 2) <= FC_GUARD_YD
+        or follow.same(m(e.unit, "get_target"), fc.unit)
+end
+function M._carrier_first(cur, inr)
+    if not cur then return false end
+    local function in_list(g)
+        for _, e in ipairs(inr or {}) do if tostring(e.guid) == tostring(g) then return e end end
+        return nil
+    end
+    local efc = st.efc and in_list(st.efc.guid)
+    if efc then
+        if tostring(cur.guid) == tostring(efc.guid) then return false end
+        ilog.write("fcfirst_" .. tostring(efc.guid), 3, "enemy flag carrier %s in reach - leaving %s for it",
+            tostring(m(efc.unit, "get_name") or "?"), tostring(m(cur.unit, "get_name") or "?"))
+        return true
+    end
+    local thr = st.fc_threat and in_list(st.fc_threat.guid)
+    if thr and tostring(cur.guid) ~= tostring(thr.guid) and not on_our_fc(cur) then
+        ilog.write("fcfirst_" .. tostring(thr.guid), 3, "%s is on our flag carrier - leaving %s for it",
+            tostring(m(thr.unit, "get_name") or "?"), tostring(m(cur.unit, "get_name") or "?"))
+        return true
+    end
+    return false
+end
+
 function M.flag_carrier() return st.fc end
 function M.flag_carrier_any() return st.fc_any end
 function M.fc_threat() return st.fc_threat end
@@ -1008,11 +1073,46 @@ local function pack_distance(ally, t)
     return ally.dist
 end
 
+-- 3.24.0 (user 2026-12-13: "navigate and follow a warrior or paladin, If raid has no warrior or Paladin then
+-- follow Hunter looking for enemy targets to attack"): with no carrier of ours to escort, the pack to follow is a
+-- LEADER - a raid Warrior or Paladin, else a raid Hunter (alive, not banned); the best-scored one of the best
+-- class tier (ally_score: in combat, moving, allies near it, the nearer). A leader is kept while it is still of
+-- the best tier in sight; only then the 3.20.0 raid pack. Enemies are leashed to the leader (off_leash).
+local LEAD_TIER = { [1] = 1, [2] = 1, [3] = 2 }      -- Warrior, Paladin; Hunter
+M.LEAD_TIER = LEAD_TIER
+local function class_lead(t)
+    local best, bs, btier, cur = nil, nil, nil, nil
+    for _, a in ipairs(st.allies) do
+        local tier = LEAD_TIER[tonumber(a.class_id) or -1]
+        local key = a.guid ~= nil and tostring(a.guid) or nil
+        if tier and a.party == true and a.pos and alive(a.unit) and not (key and (st.ally_ban[key] or 0) > t) then
+            local sc = ally_score(a)
+            if not btier or tier < btier or (tier == btier and sc > bs) then best, bs, btier = a, sc, tier end
+            if key and key == st.lead_guid then cur = a end
+        end
+    end
+    if cur and LEAD_TIER[tonumber(cur.class_id)] == btier then return cur end
+    if best and tostring(best.guid) ~= tostring(st.lead_guid) then
+        ilog.write("lead_" .. tostring(best.guid), 5, "following %s %s (%.0f yd) - %s", btier == 1 and "the" or "the Hunter",
+            tostring(m(best.unit, "get_name") or "?"), best.dist,
+            btier == 1 and "a Warrior / Paladin in the raid" or "no Warrior or Paladin in the raid")
+    end
+    st.lead_guid = best and best.guid or nil
+    return best
+end
+M._class_lead = class_lead
+
 local function pick_pack(t)
     local fc = st.fc or st.fc_any                         -- 2.30.0: our carrier up to FC_SEEK_YD
     if fc and fc.pos and not st.carrying then
         st.pack = { members = { fc }, n = 1 + (fc.nearby or 0), center = fc.pos, unit = fc.unit,
             pos = fc.pos, guid = fc.guid, fc = true }
+        return st.pack
+    end
+    local lead = (M.CLASS_LEAD and not st.carrying) and class_lead(t) or nil      -- 3.24.0
+    if lead then
+        st.pack = { members = { lead }, n = 1 + (lead.nearby or 0), center = lead.pos, unit = lead.unit,
+            pos = lead.pos, guid = lead.guid, lead = lead.class_id }
         return st.pack
     end
     local list, moving, holding = {}, {}, {}
@@ -1196,6 +1296,7 @@ M._flee_check = flee_check
 -- nearby) - kept only behind M.PACK_FOLLOW = false (the older tests); the product follows
 -- the raid pack.
 M.PACK_FOLLOW = true
+M.CLASS_LEAD = true          -- 3.24.0: follow a Warrior / Paladin, else a Hunter (pick_pack)
 local function legacy_regroup(me, t, fighting, engage, rot)
     local reach = st.reach
     -- 2.3.6: an enemy within casting range: every follow / roam walk paused now
@@ -1477,6 +1578,7 @@ local function tick_inner(me, t)
         end
         if #inr > 0 then
             local cur = locked
+            if cur and M._carrier_first(cur, inr) then cur = nil end              -- 3.24.0
             local pick
             if cur then
                 pick = cur
@@ -1788,7 +1890,8 @@ local function tick_inner(me, t)
                 return "guarding"
             end
         end
-        local ready, moving = navsm.combat({ unit = row.unit, pos = row.pos, in_reach = hold_here, sight = hold_here, maxr = maxr,
+        local aim = (not hold_here) and M.predict(me, row, cap) or nil          -- 3.23.0
+        local ready, moving = navsm.combat({ unit = row.unit, pos = aim or row.pos, in_reach = hold_here, sight = hold_here, maxr = maxr,
             melee = maxr <= 0, enemies = st.enemies, dist = row.dist, reach = reach, approach = goal_d,
             cap = cap, strict_range = strict }, t)      -- 2.66.0: the attacking band navsm checks the claim against
         if ready and hold_here then
@@ -2005,6 +2108,7 @@ function M.reset()
     st.pick_t, st.ally_guid, st.ally_pos, st.ally_still_t = -1e9, nil, nil, nil
     st.finish_pick_t = nil
     st.under, st.seen_t, coords_lib = {}, {}, nil                    -- 3.22.0
+    st.lead_guid = nil                                               -- 3.24.0
     st.pack, st.pack_since = nil, -1e9
     st.fc, st.fc_any, st.fc_threat, st.efc, st.carrying = nil, nil, nil, nil, false
     st.attack_now = false

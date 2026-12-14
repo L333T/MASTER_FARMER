@@ -406,7 +406,7 @@ core.register_on_game_event_callback(function(name, args)
 end)
 
 core.log("[Auto BG] loaded - set the battlemaster (Battleground tab), then Start")
-ilog.info("Auto BG 3.22.0 loaded (Axiom Navigation) - log %s", tostring(ilog.path()))
+ilog.info("Auto BG 3.24.0 loaded (Axiom Navigation) - log %s", tostring(ilog.path()))
 
 return {
     on_unload = function()

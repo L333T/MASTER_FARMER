@@ -44,6 +44,13 @@
 -- away from the nearest enemy.
 -- ============================================================================
 
+-- 3.23.0 (user 2026-12-13): "use Cold Snap, to instantly take spells off GCD when Burst DPS is needed or
+-- needed to escape a melee attack" - Cold Snap (off the global cooldown) resets the Frost cooldowns:
+-- ESCAPE = Frost Nova down with a melee in Nova range and (low health, Blink down, or the melee is on us);
+-- BURST = Icy Veins down (not up) while the target is under BURST_HP %, then Icy Veins at once; Icy Veins
+-- itself goes out when ready on a target under ICY_VEINS_HP %. "uses Evocation when mana =< 10% and player
+-- not in combat and no enemy targets in spell range" - E.upkeep: out of combat, standing, mana <= EVO_OOC_PCT,
+-- no enemy player within EVO_RANGE_YD.
 local follow = require("follow")
 local H = require("pvp_rot")
 local A = require("rot_mage_arcane")
@@ -67,6 +74,10 @@ E.ICE_BLOCK_HP = 20
 E.LANCE_TAIL = 0.8             -- Frostbolt progress at which the queued Ice Lance goes out
 E.FINISH_HP = 20               -- Fire Blast only under this target health
 E.COLD_SNAP_HP = 70
+E.BURST_HP = 40
+E.ICY_VEINS_HP = 60
+E.EVO_OOC_PCT = 10
+E.EVO_RANGE_YD = 36
 E.WARD_YD = 40                 -- an enemy casting Fire / Frost at us within this range
 E.CS_YD = 30
 E.BLINK_TURN_S = 1.5           -- s the turn away may take before the Blink is given up
@@ -86,7 +97,7 @@ E.HELD = { ["Frost Nova"] = true, ["Frostbite"] = true, ["Freeze"] = true, ["Ent
 E.SLOWED = { ["Frostbolt"] = true, ["Cone of Cold"] = true, ["Chilled"] = true, ["Blizzard"] = true,
     ["Frost Shock"] = true, ["Hamstring"] = true, ["Crippling Poison"] = true, ["Wing Clip"] = true }
 
-E.stats = { casts = 0, lance_tail = 0, blink_away = 0, kites = 0, wards = 0, kicks = 0, racials = 0 }
+E.stats = { casts = 0, lance_tail = 0, blink_away = 0, kites = 0, wards = 0, kicks = 0, racials = 0, cold_snaps = 0 }
 
 local st = { poly_t = -1e9, away = nil }
 
@@ -121,6 +132,40 @@ local function melee_within(ctx, yd)
     end
     return best
 end
+
+--- Cold Snap: the Frost cooldowns are ready again (our own records forgotten too).
+local function cold_snap(me, why)
+    if not cast("Cold Snap", me, nil, why) then return false end
+    E.stats.cold_snaps = E.stats.cold_snaps + 1
+    if type(H.forget_cooldown) == "function" then
+        for _, n in ipairs({ "Frost Nova", "Cone of Cold", "Ice Block", "Ice Barrier", "Icy Veins", "Ice Lance" }) do
+            pcall(H.forget_cooldown, n)
+        end
+    end
+    return true
+end
+
+--- Burst: Icy Veins on a target going down; Cold Snap brings it back when it is spent.
+local function burst(ctx, me, tgt)
+    if not tgt or not H.known("Icy Veins") or H.aura(me, "Icy Veins") then return false end
+    local hp = H.hp(tgt)
+    if hp <= E.ICY_VEINS_HP and cast("Icy Veins", me, nil, string.format("burst: target at %.0f%%", hp)) then return true end
+    if hp <= E.BURST_HP and not H.ready("Icy Veins", me)
+        and cold_snap(me, string.format("burst: Icy Veins again, target at %.0f%%", hp)) then return true end
+    return false
+end
+
+--- Enemy players within `yd` (pvp's scan), 0 when there is no scan.
+local function enemies_within(yd)
+    local pv = package.loaded["pvp"]
+    local list = pv and type(pv.enemies) == "function" and pv.enemies() or nil
+    local n = 0
+    for _, e in ipairs(type(list) == "table" and list or {}) do
+        if (tonumber(e.dist) or 999) <= yd and m(e.unit, "is_dead") ~= true then n = n + 1 end
+    end
+    return n
+end
+E._enemies_within = enemies_within
 
 local function nearest_enemy(ctx)
     local best = nil
@@ -273,6 +318,14 @@ function E.upkeep(me, fighting)
     if fighting and not H.aura(me, "Ice Barrier") and cast("Ice Barrier", me, nil, "fight: absorb, no pushback") then
         return true
     end
+    -- 3.23.0: Evocation out of combat with nobody in spell range
+    if not fighting and m(me, "is_in_combat") ~= true and m(me, "is_moving") ~= true then
+        local mp = A._mana_pct(me)
+        if mp and mp <= E.EVO_OOC_PCT and enemies_within(E.EVO_RANGE_YD) == 0
+            and cast("Evocation", me, nil, string.format("mana %.0f%%, out of combat, no enemy within %d yd", mp, E.EVO_RANGE_YD)) then
+            return true
+        end
+    end
     return false
 end
 
@@ -311,13 +364,9 @@ local function control(ctx, me, tgt, t)
     -- Frost Nova the melee on us (Cold Snap brings it back)
     if close and close.dist <= E.FROST_NOVA_YD and not frozen(close.unit) and not A._cc_near(ctx, E.AOE_SAFE_YD) then
         if cast("Frost Nova", me, nil, "melee on us: root, then Blink away") then return true end
-        if H.known("Frost Nova") and not H.ready("Frost Nova", me) and H.hp(me) < E.COLD_SNAP_HP
-            and cast("Cold Snap", me, nil, "Frost Nova again") then
-            if type(H.forget_cooldown) == "function" then
-                for _, n in ipairs({ "Frost Nova", "Cone of Cold", "Ice Block", "Ice Barrier", "Ice Lance" }) do
-                    H.forget_cooldown(n)
-                end
-            end
+        if H.known("Frost Nova") and not H.ready("Frost Nova", me)
+            and (H.hp(me) < E.COLD_SNAP_HP or not H.ready("Blink", me) or same(m(close.unit, "get_target"), me))
+            and cold_snap(me, "escape the melee: Frost Nova again") then
             return true
         end
     end
@@ -400,6 +449,7 @@ function E.tick(ctx)
     if ctx.in_combat and polymorph(ctx, me, tgt, t) then return true end
     if ctx.in_combat and A._mana(ctx, me, t) then return true end
     if not tgt then return false end
+    if ctx.in_combat and burst(ctx, me, tgt) then return true end              -- 3.23.0
 
     -- 6. Shatter / Fingers of Frost (ahead of Missile Barrage)
     local fof = stacks(me, "Fingers of Frost")
@@ -446,6 +496,7 @@ E.spells = {
     ["Cold Snap"] = true, ["Cone of Cold"] = true, ["Counterspell"] = true, ["Polymorph"] = true,
     ["Ice Lance"] = true, ["Frostbolt"] = true, ["Arcane Missiles"] = true, ["Fire Blast"] = true,
     ["Evocation"] = true, ["Frost Ward"] = true, ["Fire Ward"] = true, ["Escape Artist"] = true,
+    ["Icy Veins"] = true,
 }
 
 return E

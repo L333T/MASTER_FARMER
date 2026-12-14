@@ -220,7 +220,20 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- in range AND in sight; players under the ground (coords_helper:get_terrain_height from above lands over
 -- 6 yd above them and no floor under their feet) are left out of the scan - never targeted, chased or
 -- followed; skipped while the rays are off for the session.
-plugin["version"] = "3.22.0"
+-- 3.23.0 (user 2026-12-13: navigation "ensure LoS before stopping to run combat routine", "predict if enemy target
+-- is within =< 5 yards of casting range then predict location"; Frost "Cold Snap ... Burst DPS ... or ... escape a
+-- melee attack", "Evocation when mana =< 10% and player not in combat and no enemy targets in spell range"):
+-- pvp.lua scan keeps each enemy's velocity; M.predict aims the approach at where an enemy 0-5 yd outside the
+-- casting band will be (lead 0.4-1.5 s) when it runs or strafes away; the stop for the combat routine still
+-- needs reach AND line of sight (pinned). rot_mage_frost: Cold Snap to escape (Nova down + melee in Nova range +
+-- low hp / Blink down / the melee on us) and to burst (Icy Veins spent, target <= 40 %), Icy Veins on a target
+-- <= 60 %; Evocation out of combat at <= 10 % mana with no enemy within 36 yd, standing.
+-- 3.24.0 (user 2026-12-13: "When ally has flag then always follow and protect the flag carrier, if enemy target
+-- has flag then always attack enemy target that's carrying flag ... follow a warrior or paladin, If raid has no
+-- warrior or Paladin then follow Hunter"): pvp.lua M._carrier_first - a held target gives way at once to the enemy
+-- flag carrier in reach, then to an enemy on our carrier; pick_pack - our carrier first (unchanged), then a
+-- LEADER: a raid Warrior / Paladin, else a raid Hunter (kept while still of the best tier), then the raid pack.
+plugin["version"] = "3.24.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 
