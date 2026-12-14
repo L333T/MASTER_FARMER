@@ -1,1 +1,341 @@
-return(function(...)local G={")UVk8Yur";"|KNM1QzXK2er0l+VJSi4Ry3A=","|ZRHGSsDKRuT/Fgu7bbDUEuF8WurKJlVF0zOwMsu9";"|bWusROVf";"|S7e3HO==",")LDVid\\lcHV]\'LHq";"|6nYCmPsd","))dhBNB`ted3H2QI-,M0&BAV%Kua>2XZLO",")Y&@scb.",")?a-P3",")OeJk#\"b@\\N:T>#,[B",");gktUngL0;",")S^;A(-_aVa2+0";")5&","|naHDMR/pYAVVljz=";"|rZxQ2gCF";")Q.#-osV<H\"IjgEaLgr\\Qg-Kb`0QClq-)No[Ot%fd","|3WCyFi83yp0hBZX0X2HKztgq3jDhKxV2D/Z7Tkyt","))3o5F#V^7@","|lN==",")6,\"UK>GX@4p_U)tN6-H^oH-HWfR<D;!\'at$l%OMZ",")EEB\"DIlf(GiFhMB%N\"?(V:at$#O6D4UA0Z([0&";"|sXbT+/Hq92RdNuQTWi3=","|q0LFqO==",")a--mi<[5+","|35nYMwOP/injtkdx/e03dD8+";")+\\L3oI-B%P","|6T9aQmCHNypxDZuuoY/Z7iTu5d5j3Hn=";")@B","|JIe3MbVjGuq1",")W7n3c\\3\'\'L";")l?ZZ<D#VX,";")AcirYr\'A","|rpaNq85NyTZWWpaMmkzbLRPPYO==";"|F7uSVwMilN==",")u(49fBnCL/L*m5)YKDHX";"|bGw+r5sikzolxSJa","|kPqfFO==",")rTAWM_>_qsD7EKbnEBr+H,(]QfS[\'A!hT!3,Do<";"),D:O4U$]Ku2=0-s1dB[8!Xk3oEOXB";"|+bWpqryIaQdJzO==";"|/PpGFHJ=","|5ALL",")`Juk*8lE)qCbB0";")fMABb",")6Ym;^DU98$p$W5o:_\\,LS?lAOW)Ha,g[]8/IVp&d";")9H(hVg2JFE/ce%&udAa^d@/!.85r\']M,*@";"|wN==";"|IEG2ZIaGuL6/bVBiw+aXMN==";"|bgjZerFq";"|LBpW4i86xnHJ3N==","|IE5aE+cKkN==";"|m+bN6zXS4rcluBoh1aGssT==";")Q6D;c0J]\\";")c0p#H2qZ";")OlR2HE79Vd3j-","|";"|vOWn2ib=",")uG0jbmC(nNm9r#%P\'(9%b:_t7C9\'",")\"K";"|z/Xbum3j8ccBWoCzdTG1fJ==",")Vc^Jq7eo-";"|bkTefXJP+neVWzk7ou+SJUVkMka/AcvAmqAO";"|YN==";")(;P#44Sg%Do,&W28[.GAO=<P&BfFo48Y",")+-k*Qh\"e%+",")#;DVm#TH,s%$I!23A.OUh4q,ad]P(Pr8\'BN0#r";")IKm4e$am^-";"|9cXx3cHabxO=";")_%?FNLC5gO]\"cpBlM-4ZM0;\\","|JfupvdEnN7K1jVC7Erx1eg4T36tncHfrcMN=";")rldjog\"+m5CbC+Gc!I]/*Ts9eB\\og\\p\\VQ",")0Y`7dg_,%,L@6IuAJdJZ;u@";")[kMm5","|GERD/6mfcD+grNst",")\"2d2Q+r9a1mQq)<";")H)5a%[lIdB;?\\(1**eX5\"I]H*LA]qo_.E0:5+cZ";")T%\\4/2-\\A*","|tf/qtdW7x3GxLJr8GkZVO5k67N==";")Rq8q?dB/8GS(l]Na!17lT<@:8N4Y3ZM`";"|LeEt9JM6OGtsreO8Ve7RdKXDRZvy6h1n3pJ=";")W1t-Ds!O,V&J]UurG[O,\\7cJ.#h","|tpOGyx6OD78=",")-\"cEcBb>s\\",")V2pbKX1_>$6O(ZH_/jAf]`rB^`ap`Ums",")`IbuHjaaF\'LLf-";")?ocNer::g,";"|3UV5TIC132KNIuusc5Ytmbb=";")6jB-!*Rq\\G",")]-5$tO8E[GmXsiaM^[1V^+";"|3SfS1SXyfYl=",")gINkC6Qr%hLV&+)Q?";")crEm#<`H$+";"|ZTw0wm4s1sScIrID0i1z2ero1O==";"|c907s2FAiDN=",")uM/`JZk^ho","|FY9KNhfKUN==";")Y-U.J",")Fh_jh3/.ZU#55,&GrKeKo#[h",")0NKcj;5h%K",")sA@CbEP`,^2DcUOm-O/b\"ii[=CgTN_:3@K";"|Urxz6IYVQTn8o6Wg","|kdttbN==","|C/qymWetXsc8xu1cK3QS3wwAuO==",")nM6S#tK","|m6OE6LMGUf64VXWyedH66dT9ZJ==","|Q6GPiaT9zw9kl7yeWT2vPKSLZJ==",")ucD)[hM",")P(rV*AI0";"|UwViegsq5T==",")Ei0f3";"|wzz3uD/T84soviZ8";")*j[p`M.","|EqURPjmnlN==",")uc<GUl0qQmh#Z&Y]=3\\G";"|W1jdXXDq";"|Ds1NAkKYHqojK05h";")LHhcs=Bg";")cX`:C]W!s\"","|7n8dv3NN",")ANd0D0\"+OsJV!)`\\o:a","|2usSI2lwEOtisW/sS22UvvCPSV6HhGbPG5nBgJ3jXJ==","|Fg7/erz=","|PAYzsTh12Q34Ucs7MY3rnAf=",")1TFU(U<N]>@KkO:-$!Aao$l;$!!)BITdt&=-YY9";")%M>jo7a0GK/=T";"|FFsvtqOn",")`1/7?$WW%,rdNN?$q)2@7d?+RF.";"|ny+VMdvQr2b=","|+F06uJ==",")eQ12=eI",")g6uV&9GCgBM8o";"|cwbzE4ry";")]4";")m\'I*WL,r]";"))EcF(O^GD\'!tBj7D2FhW[?IgR9aM";")K:%6_asu8@m#Uh3O<7(=UBEU9ECO84()\'i@&!";"|1cSZ1+biI/0qWcxNNnT7",")`QnGA_gK","|TX6xDAt0KiW4kT==","|THy1MiSA",")R[i7XA(s"}local function m(Y)return G[Y-(1356062241-1031113)%13686535]end for Y,x in ipairs({{384711972%5270027,-259142-(-259284)},{1943467051%9254605;1977424739%8635042},{143280779%(4464182853%22811604);-25486-(-25628)}})do while x[51743-329092472%3826055]<x[2002682002%16021456]do G[x[455599145%8135699]],G[x[640607-640605]],x[166677-(313965-(-811129+958418))],x[-905654-(-905656)]=G[x[-1019536+1019538]],G[x[(((-61665+-1088001)-(-596994))+68247)+484426]],x[(2590711838-((-80910+-390643)-(-211454)))%15422452]+((-990013+1028746)-38732),x[(600522972-(-1038830))%(518987+(1485743-(-668878)))]-(247117+-247116)end end do local Y=math.floor local x=type local e=table.insert local k=table.concat local b=string.char local g=string.sub local N=G local m={I=((10495598627462%(132855393049-(-431106)))%710414047)%2898896;t=27771591%122883,j=860895-(657883-(-202991));["1"]=956581-956550,P=954436-954397,G=804654-804597;["4"]=269504+-269444;e=-425407-(-425434);q=105779-105742;E=-674516-(-606600-67942);b=932159+((336264+(-825062-(-219298)))+-662631);a=1538823163%13617904;O=937582-937566,k=-446155+446179;B=-715169+715215;S=-106175-(-106219),l=(385842+(524326835-3307428807%(864040824%17686269)))%7941887,Z=(685005+743450944)%12002192;L=888370+-888352;h=(((-611798-(-526914-63093))-686746)+299374878%1798578)-102359;C=466293-466290;o=404104977%((147493754%1348839-(1274235990-45384)%(648636328%13815458))+6182652);r=1226246626%12386329;["+"]=-399116-(-399159),s=-1042969-(-1042986);["8"]=-530582+530586,["6"]=177302-177295,J=-765030+765078,F=146499119%((-1018862+12282736)-(10535-(-789118)));c=27177325%5435461,V=-478583+478644;T=-997725-(-997725),X=-111955-(-111969);u=42363150%14121045;["7"]=296867+-296818;["0"]=-685804+685839;p=872902+-872851,i=645895-645854,["5"]=737606805%9834757,d=-866567-(-166790+-699831),x=-691386+691405,["3"]=2547291912%(-781000+13267725);w=485020797%9327322;n=(-947083+(2493754-771619))+(239518-1014534);["2"]=963429-((-172877+-168105)+1304410),z=287858348%(4329011-(-904777)),N=-650484+650516,["/"]=-515486-(-515533),v=-719825-(1005325+(-1150281-574919));U=-593010+593033,Q=((1700479-829138)+-1246589)+375261;g=27727186%109162;y=278391-278381;H=555876-555854,W=-659716-(-659778);m=68029+-68027;R=(61577556-(-1125346-(-604233)))%509005;A=438472-438432;M=85060015%714790;K=293315405%4377841;["9"]=-930516+930558,Y=-356068+356097,f=1146998052%(509529089%13461057);D=2450428154%12313709}local i=string.len local W={["]"]=251329-251309;["%"]=(-299912+783351)+-483373;Q=-1008724+1008804,[";"]=(-426890-(-1006910))+-580005;H=343614349%12726455;["("]=491271-(1331795-840583),["-"]=-925518-(-925565);N=(-796422+989046)+-192619;["6"]=852881+-852813,["?"]=996684-423922655%(331531+3051877),["#"]=-101464+101542,S=-227023+227027,u=-222986+2642725026%11010425;K=970257-970209,b=-80152-(-80205),[":"]=(366438+-1022619)+656223;o=-621841+621884;["3"]=-172416+(169568-(-2918));["\""]=2460389969%9763452,R=(-1123145-(-931937))+191246,["@"]=2927625187%16264584,[">"]=(139396+(48797538-2041643890%9073302))%(-1028068+(4464424-(-48352)));["7"]=365103546%(13417340-(-625103)),["*"]=-573788-(-399308+-174540);V=961731931%4293446,["1"]=1030160+-1030128,["\\"]=-848811-(-848836);X=41914357%234158,D=117700+((-679438+((-384114+95307)+681675277%13893573))+-39642);J=1965611780%16244725;["/"]=1601077522%15696838;["2"]=576558+-576519,["."]=105344534%(2366459-(1310708-490063))+-229098,O=377007+-376930;["9"]=924382+-924337;Y=(18309905163%76298129-(1549287-753353))%(763811627%7685428);e=((320490-562883)+-788285)-(-1030754),T=778433179%(-903931+12185571),g=-1047460+(470399-(-577063));["0"]=(400755+1006393953)%10169643;["`"]=-467015-(-467045);B=598150+(470080+(-469384-598777)),a=158993+-158983;[")"]=285132669%13577745,d=(820432-(176707799883%((889086402-632257660%3175950)-836166))%(777734+3442587))-379570,["["]=421213+-421164,["4"]=-66742+66763,["&"]=-812060-(-812066);n=1521790581%9881757;["$"]=968397+-968336,p=((462088449-(-27669))%((-1642873-(-644824))+4941933)+-1501814)-(-820198),["!"]=335523-335514,W=775146450%13841900;["="]=645703-645668;A=-303212+303220;P=2145805966%9289203,["8"]=-860931-(-860968),q=444294977%((2227524758-((1569529-371853)-170393))%9563687-779982),F=236781863%12462201,j=394610+-394598,U=1039228694%9992583,f=258339+(548681-807002);["^"]=-178869-(-178886);[","]=501516-501437,["+"]=597932+-597875;m=577458+-577404;k=127416446%1745430,t=325101-325090;_=-74529+74581,r=-933783-(-933797),h=995864+-995801;E=86418+(-942316+855931),L=-142074+142110,["5"]=430592-430585;M=-488618+123984796%(10158106-(-133240));C=2809896127%12544179;I=130877-(962754+-831918);Z=951036+-950978;G=-167898-(-167920);["\'"]=179682+(-1110935-(-931336)),i=1546096188%(-842294+10753167),c=90161022%3606438;l=97339-97305;["<"]=-790149+790220;s=(1685255950%16195326+-1086675)-(132573+((-546266+-710335)-(-979318)))}for G=(892556-893336)-(-781),#N,796346+-796345 do local s=N[G]if x(s)=="string"then local x=g(s,94914-94913,-107950+107951)if x=="|"then s=g(s,556649603%8308203)local x=i(s)local W={}local K=431241+-431240 local O=955761-955761 local t=-948376+948376 while K<=x do local k=g(s,K,K)local N=m[k]if N then O=O+N*((711171-711107)^((((861006+-755192)+-105811)-t)))t=t+(319617+-319616)if t==-191338-(-410870-(-219528))then t=-768687+768687 local x=Y(O/(-792530-(-858066)))local k=Y((O%(464774-399238))/(-210022-(-210278)))local g=O%(373327+-373071)e(W,b(x,k,g))O=1202690320%11564330 end elseif k=="="then e(W,b(Y(O/(93768320%1673264))))if K>=x or g(s,K+((441317-684591)-(-141719+-101556)),K+403069701%3303850)~="="then e(W,b(Y((O%(1092330-1026794))/(411024486%3067345))))end break end K=K+(386545-386544)end N[G]=k(W)elseif x==")"then s=g(s,-148436+(-416741-(723006+(-22680+-1265505))))local x=i(s)local m={}local K=216076141%((4188786102-(-1004489))%18656191)while K<=x do local k=(x-K)+(795609+(52294+-847902))local N=k>=-8565-(-483539+(-353518+637449221)%9501802)and 656349-656344 or k local G=-1034510-(-1034510)local i=N>-555115-(-555116)for Y=-695335-(-695335),-1009663-(-1009667),2451169441%((220512934438%4900582567)%21953531)do local x if Y<N then local e=g(s,K+Y,K+Y)x=W[e]if not x then i=false break end else x=1567896180%16332251 end G=G*((146152807-936742)%((-943852+488558)+14976892))+x end if i then local x=Y(G/(1441935891%30322525))%(-462959+(1459518-2563075823%13700960))local k=Y(G/(207387229%1867763))%(332256330%11457106)local g=Y(G/(727511-727255))%(9141509%831023)local i=G%(-330210-(-330466))if N==((-110070-((((-426470-285894)+4085239455%17528624)+-499973)-(-388205)))+862771518)%((-1513740-(-685238))+(-38892+16267671))then e(m,b(x,k,g,i))elseif N==(-272038+880826167)%7044433 then e(m,b(x,k,g))elseif N==589387+-589384 then e(m,b(x,k))elseif N==264787+(2308725982%16139831+-994934)then e(m,b(x))end end K=K+N end N[G]=k(m)end end end end local g,N do local Y=table[m(-744157+808349)]local x=string[m(-661155-(-725400))]local e=(((-260580+(1035795-432998))-771248)+(-327274+664877))-(-91430)local k=math[m(-493920+558180)]local b={}local G={}local i=math[m(-912089-(-976354))]local W=646364-646364 for Y=891475037%13109927,(629006830792%2981121965)%12431874,682822+(190319-873140)do b[Y]=Y end repeat local e=k(608826+(-955029-(80544-426748)),#b)local g=Y(b,e)G[g]=x(g-(-576117+576118))until#b==(1042991-11945)+-1031046 local s={}local function K()if#s==(-981662+157911461376%(-350080+2924882049))%11687893 then W=((W*((43275016308%(973746+216727173544%985134761))%13226041)+(-728359+10919986260396)))%(289887+((-330424-(-174430))+35184371954939))repeat e=(e*(873354+-873311))%((-409702+1256864)-846905)until e~=206825-206824 local Y=e%(1270236776%10081244)local x=(-999302+999315)-((e-Y))/(241634-241602)local k=(i(W/(175362+(-977555-(-802195)))^x)%((-480641+778690527777)%(4301728912-(-465976))))/(784253-784251)^Y local b=i((k%(349288811%2686837))*(799230343411%4296947979))+i(k)local g=b%(553728+-488192)local N=((b-g))/(353225+-287689)s={g%((4603529-(-584719))%140216),((g-g%(72569236%(-658703+(496476592-(-937229))%3995252))))/(647700634%14080443),N%(-327089-(-327345));((N-N%(3581895328%15990603)))/(1107053048%8261588)}end local Y=#s local x=s[Y]s[Y]=nil return x end local O={}N=setmetatable({},{[m(-154345-(-218597))]=O;[m(27739631%149597)]=nil})function g(Y,x)local k=O if(k[x])then return x else s={}local b=G W=x%(446172+35184371642660)e=x%(749957472%(964481986%((-429983+44764553%(5034538832%24835102))-(-409509)))+-72393)+(-371538-(-784158+412618))local g=#Y k[x]=m(1844394947%8345388)local N=-759792+759901 local i=m(-56612-(-899994-(-779183)))for x=709762051%((-647917+83915693869%518080026)%15611958),g,554007-554006 do N=(((string[m(-976559-(-1040739))](Y,x)+K())+N))%((868618+2492782106)%15883124)i=i..b[N+((107196+59411)+-166606)]end k[x]=i end return x end end local Y={}local x={}function Y.loaded(Y)return x[Y]or nil end Y[N[g(m((219191+-181683)+26703),(-874897+20133617751375)-(-18657+(((458795644-534396)-356389)%3009870+424779)))]]={[N[g(m((264969752-21405)%16555255),2.8368446446826e+14%8865139583117)]]=true,[N[g(m(914087-849786),18586822431247-(417051+(-405232-((280727-345670)+191162))))]]=true,[N[g(m(56319+7983),570226+21200758691629)]]=true,[N[g(m(1123248603%4820534),34750837533431-(-839128))]]=true,[N[g(m(52226+2970604426%16057256),(873507+27092375414745)-(-456463))]]=true;[N[g(m((60743911316%430895417)%5103521),198124+213899308073)]]=true;[N[g(m((-241530+3282493650)%(154069392%3829341+12837252)),((874902+(-842650+(235913753%13826806+(17097983155807-(-142098)))))-976766)-(-852510+1652748))]]=true}local function e(e)if Y[N[g(m(-163362+227604),85734+24830068323437)]][e]then return nil end local k=x[e]if k~=nil then return k or nil end local b,G=pcall(require,e)if b and type(G)==N[g(m(1795441950%8757940),5354046636618-(-538185))]then x[e]=G return G end x[e]=false return nil end function Y.spell_helper()return e(N[g(m(135754279%3990885),-389401+5937192411729)])end function Y.cooldown_tracker()return e(N[g(m(-528313-(-592577)),-19692+7063785810231)])end function Y.pvp_helper()return e(N[g(m(43872634%3369879),565785+23271545319225)])end function Y.unit_helper()return e(N[g(m(829359-765146),4114876230462-(-203950))])end function Y.evade_helper()return e(N[g(m(831145+-766902),32069400456521-749091)])end function Y.health_prediction()return e(N[g(m(1102854505%11986850),(744073-926254)+15562147695044)])end function Y.combat_forecast()return e(N[g(m(320118-255909),19146599271030-(-910460))])end function Y.spell_prediction()return e(N[g(m(-181440+((-575708-209956)-(-1031323))),28843632668251-798364)])end function Y.spell_queue()return e(N[g(m(-747899+812122),34130587000954-76934)])end function Y.buff_manager()return e(N[g(m(217157141%3808648),22757669845977-(-204870))])end function Y.target_selector()return e(N[g(m((186824+-650920)-(-528383)),-333056+22623729236687)])end function Y.allow(x,e,k)if type(x)~=N[g(m(-220759-(-285017)),15973191503108-(-71249))]then return true end local b=Y[N[g(m(66333446%960423),184570+15659428957667)]]()if b and(type(b[N[g(m((615124+-850369)+299477),(433112+(-636928-((-1413119-((-817767-598225)-(-506099)))+273690)))+12584307127938)]])==N[g(m(864807337%(748205+4221583)),-570504+14938274236992)]and e)then local Y,G=pcall(b[N[g(m(442666302%(2304594-363357)),(-887970-150983)+5224469202581)]],b,x,e,k or e,true,false)if Y and G==false then return false end end return true end local function k(x,...)local e=Y[N[g(m(2088003495%9405132),14351173254287-(-329303))]]()if not e or type(e[x])~=N[g(m(1254714679%(1629106237%10135238)),1042441+(8820976665278-(139849+799794)))]then return nil end local k,b=pcall(e[x],e,...)if not k or type(b)~=N[g(m((185633955121%((13940289543400%(11194578761416%101769034996))%770928372-(37627-(-288539))))%4855057),-992598+10300980021894)]then return nil end return b end function Y.defensive_up(Y)if not Y then return nil end return k(N[g(m((98044-(-944469))+(-320836+(-1174672-(-517274)))),-62661+(20501452416268-121820))],Y)end function Y.kick_up(Y,x)if not Y or not x then return nil end return k(N[g(m(-88853+153133),(10792261491007-292747)-680672)],Y,x,false)end function Y.remaining_cd(x,e)local k=Y[N[g(m((360858-1031143)-(451567+-1186055)),7230713199732-210551)]]()if not k or not x or type(k[N[g(m(-875004+939205),11579065889591-483895)]])~=N[g(m(-345612-(-409908)),16235674023316-(392732-436584))]then return nil end local b,G=pcall(k[N[g(m((731814+(459446+-2120857))-(-993875)),-317120+3771320107391)]],k,x,e)return((b and type(G)==N[g(m(1401837871%14303813),244481+23374618019500)]))and G or nil end function Y.try_queue(x,e,k)local b=Y[N[g(m(1518450684%9258454),3.7304238226406e+14%6908192449322)]]()if not b or type(x)~=N[g(m(-481671-(-545971)),20933361720457-2829301218%12351867)]or type(b[N[g(m(-115038-(-179253)),32697090812754-(-591058))]])~=N[g(m(-386541+450751),21822079279957-(303917-169418))]then return false end local G=pcall(b[N[g(m(429205153%(4807112-(-125543))),2868812189063-(-598982))]],b,x,e,2140566942%(10928869-784002),k or N[g(m(356208+-292041),16109756770939-(-12005))],true)return G==true end function Y.immune(x)local e=Y[N[g(m(-954497-(-1018690)),22368930818644-(-139106-569525))]]()if not e or not x or type(e[N[g(m(1901169455%9850286),7530876231275-1563)]])~=N[g(m(-300596+364822),23684993448890-264810)]then return false end local k,b=pcall(e[N[g(m((-727390+-206276)+997861),30989500861698-(-263313))]],e,x)return k and b==true end function Y.purge_ok(x)local e=Y[N[g(m(-956941-(-668099+-353116)),18293962309819-398500)]]()if not e or not x or type(e[N[g(m(-869943-(-934197)),24428152428293-196318)]])~=N[g(m(86857013%(928733-528766)),13432649820122-(-848254))]then return true end local k,b=pcall(e[N[g(m(81777-17598),(493386+-1331015)+((25977994969021-((404597-(-618045))-147985))-194767))]],e,x,256363-255863)if k and(type(b)==N[g(m(((-77314+19064307781)%(910156+1361221566))%8122478),48997260573481%(9799454433387-(-225288)))]and b[N[g(m((-424588+2666773821)%15063757),((83854-505224)-193524)+24687696272048)]]==false)then return false end return true end function Y.already_slow(x)local e=Y[N[g(m(-878529-(-942826)),18450695503197-(1078793699%7704947+-181248))]]()if not e or not x or type(e[N[g(m(((2191483097-(-996535))-185379)%10099425+-654751),(-652315+1274078)+4668085111750)]])~=N[g(m(793552-(497860+231459)),(-431203+(1001861+25677332358717))-(820162+((778914+-178185)+-2393777)))]then return false end local k,b=pcall(e[N[g(m(946368699%15771741),722233+(838041+7448990787313))]],e,x,.2)return k and b==true end local b=nil function Y.breakable_cc(x)local e=Y[N[g(m(288014952%4644367),(21251514038722-636722)-(-902286-(-693834)))]]()if not e or not x or type(e[N[g(m(-599327-(-663563)),231587+(4332276716954-(-1024229)))]])~=N[g(m(1342712861%(-682220+7900761)),(8750753461889-(-423219))-372109)]then return nil end if b==nil then b=false local Y=e[N[g(m(783422+-719185),(14302161273995-(-633052))-775339)]]if type(Y)==N[g(m(841160749%10783288),31491+5724553063345)]and type(Y[N[g(m(-412489-(-476693)),33337569652973-537460)]])==N[g(m(-106915+171084),(((-1031189-(-292937))-150686)+608785)+16920102008775)]then local x,e=pcall(Y[N[g(m(-251332+((-921977+581092393)-767429)%5312729),-707707+((-738666+(143720297774%(736719+2612466612))%(423407+13746435))+11024304371180))]],Y[N[g(m(1686940319%7058059),-784930+20356981065979)]],Y[N[g(m(773220+-709048),-582064+27901080931953)]],Y[N[g(m(864902985%8648388),(-512602+128222)+21249540074822)]],Y[N[g(m(436795-372539),25608455044736-(946666101%8758309-245582))]])if x and type(e)==N[g(m(-678974+743236),-79322+(126738+22937998906867))]then b=e end end end if not b then return nil end local k,G=pcall(e[N[g(m(667242-602994),-95195+16823473989541)]],e,x,b)if not k then return nil end return G==true end function Y.controlled(x)local e=Y[N[g(m(775201-710919),6824875425651-((50748-397933)+673929))]]()if not e or not x or type(e[N[g(m(-808810-(-873051)),19873623017392-5580)]])~=N[g(m((114871+(657738+(956688+-2609042)))-(-943976)),(-502232+1218275)+((-567905+19611053884338)-358425218%(1050701-(-415305))))]then return false end local k,b=pcall(e[N[g(m(762171-697925),28743424248404-(-215796))]],e,x)return k and b==true end function Y.ground_ok(x)local e=Y[N[g(m(529446+(206683-671839)),-392360+6731965628013)]]()if not e or type(x)~=N[g(m(((-136598-720606)+1425613)-504136),(-226458+14777985669829)-1773730440%15151758)]or type(e[N[g(m(-320839-(-385134)),9569888328387-182405)]])~=N[g(m((898480+146825)-981085),600496+13299822672315)]then return true end local k,b=pcall(e[N[g(m(1551142574%15827330),8689391916037-(-151149))]],e,(require(N[g(m(460148-395864),(27913374197576-403700)-63712)]))[N[g(m((706508648347%2826072387)%13412189),(616800+-882920)+24531573725053)]](x))if k and b==false then return false end return true end function Y.needs_heal(x)if not x then return false end local e=Y[N[g(m(-714142-(690875+-1469316)),(383394+17981211310845)-(-56952))]]()if e and(type(e[N[g(m(3440031857%14956381),-329299+23037489698764)]])==N[g(m(608004+-543775),14149462230655-904288148%4263048)]and not Y[N[g(m(-311216-(-375424)),617786+22476388893058)]][N[g(m(-966642-(-699978+-330852)),-347989+18844185610814)]])then local Y,k=pcall(e[N[g(m(511123015%(2240213519%14719874)),(786179+-404137)+33665688672908)]],e,x,((-339582+-288414)+1230548874)%5466315)if Y and(type(k)==N[g(m(197768-(-802918+1690090302)%12512251),456392+34026529144522)]and k<.4)then return true end end local k=Y[N[g(m(315150-250864),-996354+31416844762541)]]()if k and type(k[N[g(m(495109716%(-1033017+3533247)),16727505930371-(-370897-106898))]])==N[g(m(-641386-(-705559)),1026082+(27881810761380-(2470-(-593438+292970))))]then local Y,e=pcall(k[N[g(m(201910915%1253706),-354095+(27695950055898-612694))]],k,x,342075+-342072)local b=tonumber((require(N[g(m(-702036+766327),-894176+11137406324798)]))[N[g(m(804938272%6191339),2080697502797-((890772+586901)-731824))]](x,N[g(m(3712556709%14501924),(-285007-526888)+16460808796209)]))or 830145-830145 if Y and(type(e)==N[g(m(643111+(-653489+74661)),33259265736795-(-318813))]and(b>72798-72798 and e>=b*.35))then return true end end return false end function Y.hurt_unit(x,e)if Y[N[g(m(1145820697%11232907),12259734001731-(-604304))]](x)then return x end if type(e)~=N[g(m(965972-901725),(-110530+(26992401929694-452617))-(-489666))]then return nil end for x=-260145-(-260146),#e,1530608481%9566303 do local k=e[x]if k and(k[N[g(m(-884821-(877097+(-2640397-(-814226)))),-317144+25613193311992)]]and(((k[N[g(m(((-46471+838260)+-1041246)-(-313729)),1006552+(-171138+18203324050488))]]or(2278284912-728912)%14234725))<=102951079%6844189-288204 and Y[N[g(m((287855+13440)-237027),22961744438702-(-18827))]](k[N[g(m((-789890+1058739)+-204633),4155337496733-(-819815))]])))then return k[N[g(m(27892639%5565670),(-336611+30424642739534)-651227)]]end end return nil end function Y.burst_ok(x,e)local k=Y[N[g(m(626079562%6879289),19440339349547-3949)]]()if not k or type(k[N[g(m(758360-694136),20113307582181-(-780888))]])~=N[g(m(-714618-(-29727-749129)),11824708072061-935801)]or type(k[N[g(m(296858-232688),-537620+1263803514473)]])~=N[g(m(365196+-300925),6596076113564-(-433434))]then return true end local b=k[N[g(m(-892704-(-956891)),13356566191202-363200)]]and k[N[g(m((36888-492378)+519656),-195832+6026134381045)]][N[g(m(882281684%(-310739+4180114)),765418+1372074430586)]]if b==nil then return true end local G,i=pcall(k[N[g(m(568681400%4150490),6373562662190-460762)]],k,b,N[g(m(841499577%3807400),-875903+4071197021841)],e or N[g(m((174070-(404752+-1171182))+-876270),(34153+18553733466698)-(-125063))])if not G or type(i)~=N[g(m(-846598+910879),513059+(-53352+9194749834107))]then return true end local W,s=pcall(k[N[g(m(452291+-388109),-512778+31547262297353)]],k,i,x,true)if W and s==false then return false end return true end function Y.predicted_in_range(x,e,k)if type(k)~=N[g(m(584326-520151),-948207+10532098737316)]or not x or not e then return true end local b=Y[N[g(m(186285-122107),(35014356604191-(-437951))-(-80311))]]()if not b or type(b[N[g(m(-144244-(-208456)),(647082+8404149917933)-(3309790693%15043812+-348857))]])~=N[g(m(389849-325588),581099+(819285+17113852488264))]then return true end local G,i=pcall(b[N[g(m(728123-663902),33314925384262-(-314536))]],b,e,461386+-461385.5)if not G or type(i)~=N[g(m(274354-210061),963958+(26959977021729-148591))]or type(i[N[g(m(-423435+487606),932666+28584390024270)]])~=N[g(m(308104+-243829),27377316853598-(-312659))]then return true end local W=(require(N[g(m(1017849-953561),(17905826431368-(-547318))-(211189+(-359555+139572759616%1203344448)%(3726039746%16677188)))]))[N[g(m(-351861+1353067337%5498582),1720912310557-(597150+-79966))]](x,N[g(m(326365+-262148),(-41834+32831760486720)-76129)])if type(W)~=N[g(m((1288715963-(-897956))%(13380579-612760)),13703520453462-(-804074))]or type(W[N[g(m(801833+-737535),61455446%10237188+14538336572204)]])~=N[g(m(2725650247%13426532),-415181+(-388578+8783982342599))]then return true end local s,K=i[N[g(m((-153425+717586)-499955),(1049170-488531)+(13754305307691-(-928142)))]]-W[N[g(m(1013985790%10786400),549119+9064111363806)]],i[N[g(m(-337585-(-401787)),786439+((10336925149873-(-330900))-(939717-480382)))]]-W[N[g(m(2565642886%(15958461-121556)),18047022068631-(2169350436-761333)%8742119)]]return math[N[g(m(444565230%1932613),26020326983386-1146)]](s*s+K*K)<=k+(39335+(-443556-(-404229)))end return Y end)(...)
+-- ============================================================================
+-- Auto BG - sense.lua
+-- Situational answers from the Core helper modules. Every module is optional:
+-- a missing require, or a call that fails, leaves the rotation on its own
+-- rules. Nothing here casts.
+-- ============================================================================
+-- Verified in sylvanas_api/.api (colon calls, matching the stub headers):
+--   common/utility/spell_helper          is_spell_castable
+--   common/utility/cooldown_tracker      is_spell_ready
+--   common/utility/pvp_helper            is_damage_immune, is_purgeable,
+--                                        is_slow, is_crowd_controlled
+--   common/utility/unit_helper           get_health_percentage_inc
+--   common/utility/evade_helper          is_point_safe
+--   common/modules/health_prediction     get_incoming_damage
+--   common/modules/combat_forecast       enum.SHORT, get_min_combat_length,
+--                                        is_valid_forecast_logic
+--   common/modules/spell_prediction      get_future_position
+--   common/modules/spell_queue           queue_spell_target
+-- spell_sequence_helper is not called. Its entries require an izi_spell
+-- (common/utility/spell_sequence_helper.lua). Auto BG casts with Core.
+-- ============================================================================
+-- 2.13.8 (crashes 2026-10-22 18:09, 2026-10-23 15:35 and 16:44, each within
+-- ~3 s of leave_battlefield, no WoW report; Auto BG itself makes no game call
+-- then): the game closed on 4 of 7 battleground exits once these helpers were
+-- in (2.12.3), 1 of 7 before them and 0 of 19 on 2.3.6. The modules in
+-- TRACKING keep battleground units (and raw aura pointers) from one frame to
+-- the next and read them from their own callbacks, outside Auto BG's quiet
+-- window, while the battleground's objects are freed. They are never loaded
+-- now; their answers fall back to the rotation's own rules, as when a module
+-- is missing. unit_helper:get_health_percentage_inc is health prediction too.
+-- ============================================================================
+
+local sense = {}
+
+local cache = {}
+-- Loaded references only: cleanup must never require a new shared helper.
+function sense.loaded(path) return cache[path] or nil end
+
+-- 2.21.0 (user: "Use this API for combat logic, any player class" - the Cooldown Tracker):
+-- cooldown_tracker is loaded again, for ENEMY questions only (a defensive or a kick still
+-- available); its line-of-sight option is never asked for (no rays). If battleground exits
+-- start crashing again, it is the first module to put back on this list.
+-- 2.26.1 (crash 2026-10-25 ~05:52 on 2.26.0: the game closed right after leave_battlefield,
+-- no WoW report - the 2.13.x signature, clean since 2.13.8 until the tracker came back):
+-- cooldown_tracker is back on the list. sense.defensive_up / kick_up answer nil, so the
+-- burst is not held for a defensive and the fake-cast treats a kick as ready (2.20 rules).
+sense.TRACKING = {
+    ["common/utility/cooldown_tracker"] = true,
+    ["common/modules/health_prediction"] = true,
+    ["common/modules/combat_forecast"] = true,
+    ["common/modules/spell_prediction"] = true,
+    ["common/modules/spell_queue"] = true,
+    ["common/modules/buff_manager"] = true,
+    ["common/modules/target_selector"] = true,
+}
+
+local function mod(path)
+    if sense.TRACKING[path] then return nil end         -- 2.13.8: never loaded
+    local hit = cache[path]
+    if hit ~= nil then return hit or nil end
+    local ok, m = pcall(require, path)
+    if ok and type(m) == "table" then
+        cache[path] = m
+        return m
+    end
+    cache[path] = false
+    return nil
+end
+
+function sense.spell_helper() return mod("common/utility/spell_helper") end
+function sense.cooldown_tracker() return mod("common/utility/cooldown_tracker") end
+function sense.pvp_helper() return mod("common/utility/pvp_helper") end
+function sense.unit_helper() return mod("common/utility/unit_helper") end
+function sense.evade_helper() return mod("common/utility/evade_helper") end
+function sense.health_prediction() return mod("common/modules/health_prediction") end
+function sense.combat_forecast() return mod("common/modules/combat_forecast") end
+function sense.spell_prediction() return mod("common/modules/spell_prediction") end
+function sense.spell_queue() return mod("common/modules/spell_queue") end
+function sense.buff_manager() return mod("common/modules/buff_manager") end
+function sense.target_selector() return mod("common/modules/target_selector") end
+
+--- True when no helper refuses the cast. is_spell_in_line_of_sight is not
+--- called (Auto BG already treats a refused cast as its line-of-sight signal).
+function sense.allow(spell_id, me, target)
+    if type(spell_id) ~= "number" then return true end
+    local sh = sense.spell_helper()
+    if sh and type(sh.is_spell_castable) == "function" and me then
+        local ok, yes = pcall(sh.is_spell_castable, sh, spell_id, me, target or me, true, false)
+        if ok and yes == false then return false end
+    end
+    -- 2.21.0: no cooldown_tracker:is_spell_ready for our own spells - it answers for its
+    -- whitelist only (999 s for any other spell); our own cooldown logic judges ours
+    return true
+end
+
+--- 2.21.0 Cooldown Tracker (enemy side). Each answers true / false, or nil when the
+--- module cannot (absent, or the call failed) - callers keep their old rule then.
+local function tracker_call(name, ...)
+    local cd = sense.cooldown_tracker()
+    if not cd or type(cd[name]) ~= "function" then return nil end
+    local ok, v = pcall(cd[name], cd, ...)
+    if not ok or type(v) ~= "boolean" then return nil end
+    return v
+end
+--- A major defensive of `unit` still off cooldown (Divine Shield, Ice Block, Cloak ...).
+function sense.defensive_up(unit)
+    if not unit then return nil end
+    return tracker_call("has_any_relevant_defensive_up", unit)
+end
+--- `caster` has an interrupt off cooldown that reaches `target` (no line-of-sight ray).
+function sense.kick_up(caster, target)
+    if not caster or not target then return nil end
+    return tracker_call("has_any_kick_up", caster, target, false)
+end
+--- Seconds left on `spell_id` for `unit` (999: not that unit's spell), or nil.
+function sense.remaining_cd(unit, spell_id)
+    local cd = sense.cooldown_tracker()
+    if not cd or not unit or type(cd.get_remaining_cooldown) ~= "function" then return nil end
+    local ok, v = pcall(cd.get_remaining_cooldown, cd, unit, spell_id)
+    return (ok and type(v) == "number") and v or nil
+end
+
+--- Queue the spell instead of casting it here. False when the module is absent
+--- (the caller casts with core.input).
+function sense.try_queue(spell_id, target, why)
+    local sq = sense.spell_queue()
+    if not sq or type(spell_id) ~= "number" or type(sq.queue_spell_target) ~= "function" then return false end
+    local ok = pcall(sq.queue_spell_target, sq, spell_id, target, 5, why or "auto_bg", true)
+    return ok == true
+end
+
+function sense.immune(unit)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p.is_damage_immune) ~= "function" then return false end
+    local ok, yes = pcall(p.is_damage_immune, p, unit)
+    return ok and yes == true
+end
+
+--- False only when pvp_helper reports the unit has nothing worth purging.
+function sense.purge_ok(unit)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p.is_purgeable) ~= "function" then return true end
+    local ok, info = pcall(p.is_purgeable, p, unit, 500)
+    if ok and type(info) == "table" and info.is_purgeable == false then return false end
+    return true
+end
+
+function sense.already_slow(unit)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p.is_slow) ~= "function" then return false end
+    local ok, yes = pcall(p.is_slow, p, unit, 0.2)
+    return ok and yes == true
+end
+
+--- 2.20.0: a crowd control that damage breaks (Polymorph, Sap, Blind, Repentance, ...) or
+--- Cyclone, read from pvp_helper:is_crowd_controlled with its own cc_flags (the flag
+--- numbers are never written here). nil when the module cannot answer.
+local breakable_flags = nil
+function sense.breakable_cc(unit)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p.is_crowd_controlled) ~= "function" then return nil end
+    if breakable_flags == nil then
+        breakable_flags = false
+        local cf = p.cc_flags
+        if type(cf) == "table" and type(cf.combine) == "function" then
+            -- 3.11.1 (API audit): cc_flags.combine is fun(...: number): number, a dot call on
+            -- the flag NUMBERS (enums.lua) - the colon call with names never answered
+            local ok, f = pcall(cf.combine, cf.INCAPACITATE, cf.DISORIENT, cf.SAP, cf.CYCLONE)
+            if ok and type(f) == "number" then breakable_flags = f end
+        end
+    end
+    if not breakable_flags then return nil end
+    local ok, yes = pcall(p.is_crowd_controlled, p, unit, breakable_flags)
+    if not ok then return nil end
+    return yes == true
+end
+
+-- 3.15.0 ENHANCEMENT TARGET SCORE (user 2026-12-13: "use the intelligent targeting Sylvanas
+-- API" -> pvp_helper). Live stub common/utility/pvp_helper.lua (colon calls):
+--   is_damage_immune(unit, type_flags?, min_remaining_ms?) -> boolean, number, number
+--   get_damage_reduction_mult(unit, type_flags?, min_remaining_ms?) -> number (0.8 = 20 % less)
+--   is_crowd_controlled(unit, type_flags?, min_remaining_ms?, source_filter?) -> boolean, ...
+--   is_slow(unit, threshold?, min_remaining_ms?, source_filter?) -> boolean, number, number
+--   is_melee(unit) -> boolean;  has_burst_active(unit, min_remaining_ms?) -> boolean
+-- Flags come from the module's own tables (common/enums.lua cc_flags / damage_type_flags,
+-- combine is a DOT call on the flag numbers). Each answer is nil when the module cannot.
+local function ph_call(name, unit, ...)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p[name]) ~= "function" then return nil end
+    local ok, a, b = pcall(p[name], p, unit, ...)
+    if not ok then return nil end
+    return a, b
+end
+
+local function phys_flag()
+    local p = sense.pvp_helper()
+    local df = p and p.damage_type_flags
+    return type(df) == "table" and type(df.PHYSICAL) == "number" and df.PHYSICAL or nil
+end
+
+--- Immune to physical damage (Blessing of Protection, Ice Block, Divine Shield ...): true / false / nil.
+function sense.phys_immune(unit)
+    local f = phys_flag()
+    if not f then return nil end
+    local yes = ph_call("is_damage_immune", unit, f)
+    if yes == nil then return nil end
+    return yes == true
+end
+
+--- Physical damage taken multiplier (1 = none reduced), or nil.
+function sense.phys_mult(unit)
+    local f = phys_flag()
+    if not f then return nil end
+    local v = ph_call("get_damage_reduction_mult", unit, f)
+    return type(v) == "number" and v or nil
+end
+
+local hard_flags = nil
+--- Stunned or rooted (free melee hits; damage does not break it): true / false / nil.
+function sense.hard_cc(unit)
+    local p = sense.pvp_helper()
+    if not p then return nil end
+    if hard_flags == nil then
+        hard_flags = false
+        local cf = p.cc_flags
+        if type(cf) == "table" and type(cf.combine) == "function"
+            and type(cf.STUN) == "number" and type(cf.ROOT) == "number" then
+            local ok, f = pcall(cf.combine, cf.STUN, cf.ROOT)
+            if ok and type(f) == "number" then hard_flags = f end
+        end
+    end
+    if not hard_flags then return nil end
+    local yes = ph_call("is_crowd_controlled", unit, hard_flags)
+    if yes == nil then return nil end
+    return yes == true
+end
+
+--- Slowed by `threshold` (0.3 = 30 %) or more: true / false / nil.
+function sense.slowed(unit, threshold)
+    local yes = ph_call("is_slow", unit, threshold or 0.3)
+    if yes == nil then return nil end
+    return yes == true
+end
+
+--- A melee player (pvp_helper's own class / spec answer): true / false / nil.
+function sense.melee(unit)
+    local yes = ph_call("is_melee", unit)
+    if yes == nil then return nil end
+    return yes == true
+end
+
+--- An offensive burst buff is up on `unit`: true / false / nil.
+function sense.burst(unit)
+    local yes = ph_call("has_burst_active", unit)
+    if yes == nil then return nil end
+    return yes == true
+end
+
+--- pvp_helper's purgeable buff of `unit` (its name), or nil.
+function sense.purgeable_name(unit)
+    local info = ph_call("is_purgeable", unit, 500)
+    if type(info) ~= "table" or info.is_purgeable ~= true or type(info.table) ~= "table" then return nil end
+    local n = info.table.buff_name
+    return type(n) == "string" and n ~= "" and n or nil
+end
+
+function sense.controlled(unit)
+    local p = sense.pvp_helper()
+    if not p or not unit or type(p.is_crowd_controlled) ~= "function" then return false end
+    local ok, yes = pcall(p.is_crowd_controlled, p, unit)
+    return ok and yes == true
+end
+
+function sense.ground_ok(pos)
+    local ev = sense.evade_helper()
+    if not ev or type(pos) ~= "table" or type(ev.is_point_safe) ~= "function" then return true end
+    local ok, yes = pcall(ev.is_point_safe, ev, require("follow").vec3(pos))     -- 3.11.1: point: vec3
+    if ok and yes == false then return false end
+    return true
+end
+
+--- True only when a helper says this unit will be low. Never true from
+--- current health alone (the rotation already heals on that).
+function sense.needs_heal(unit)
+    if not unit then return false end
+    local uh = sense.unit_helper()
+    if uh and type(uh.get_health_percentage_inc) == "function" and not sense.TRACKING["common/modules/health_prediction"] then
+        local ok, pct = pcall(uh.get_health_percentage_inc, uh, unit, 3)
+        if ok and type(pct) == "number" and pct < 0.40 then return true end
+    end
+    local hp = sense.health_prediction()
+    if hp and type(hp.get_incoming_damage) == "function" then
+        local ok, dmg = pcall(hp.get_incoming_damage, hp, unit, 3)
+        local mx = tonumber(require("follow").m(unit, "get_max_health")) or 0
+        if ok and type(dmg) == "number" and mx > 0 and dmg >= mx * 0.35 then return true end
+    end
+    return false
+end
+
+--- The unit to heal (self first, then a nearby ally), or nil.
+function sense.hurt_unit(me, allies)
+    if sense.needs_heal(me) then return me end
+    if type(allies) ~= "table" then return nil end
+    for i = 1, #allies do
+        local row = allies[i]
+        if row and row.unit and (row.dist or 0) <= 40 and sense.needs_heal(row.unit) then
+            return row.unit
+        end
+    end
+    return nil
+end
+
+--- False only when combat_forecast says the burst will not fit the fight.
+function sense.burst_ok(unit, spell_name)
+    local cf = sense.combat_forecast()
+    if not cf or type(cf.get_min_combat_length) ~= "function" or type(cf.is_valid_forecast_logic) ~= "function" then
+        return true
+    end
+    local mode = cf.enum and cf.enum.SHORT
+    if mode == nil then return true end
+    local ok, n = pcall(cf.get_min_combat_length, cf, mode, "auto_bg", spell_name or "Elemental Mastery")
+    if not ok or type(n) ~= "number" then return true end
+    local ok2, yes = pcall(cf.is_valid_forecast_logic, cf, n, unit, true)
+    if ok2 and yes == false then return false end
+    return true
+end
+
+--- False when the unit's predicted spot in 0.5 s is beyond max_range + 8.
+function sense.predicted_in_range(me, target, max_range)
+    if type(max_range) ~= "number" or not me or not target then return true end
+    local sp = sense.spell_prediction()
+    if not sp or type(sp.get_future_position) ~= "function" then return true end
+    local ok, pos = pcall(sp.get_future_position, sp, target, 0.5)
+    if not ok or type(pos) ~= "table" or type(pos.x) ~= "number" then return true end
+    local mp = require("follow").m(me, "get_position")
+    if type(mp) ~= "table" or type(mp.x) ~= "number" then return true end
+    local dx, dy = pos.x - mp.x, pos.y - mp.y
+    return math.sqrt(dx * dx + dy * dy) <= max_range + 8
+end
+
+return sense
