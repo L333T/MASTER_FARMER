@@ -44,6 +44,47 @@ function M.held_gem(api)
     end
 end
 
+-- 0.81.0 (user 2026-12-14: "When Mana Pool is =< 30% then use the mana gem"): every rank's gem, best first.
+-- Agate 759 -> 5514, Jade 3552 -> 5513, Citrine 10053 -> 8007, Ruby 10054 -> 8008 (2 min cooldown each).
+M.GEM_USE_MANA = 0.30
+M.GEM_NAMES = { [8008] = "Mana Ruby", [8007] = "Mana Citrine", [5513] = "Mana Jade", [5514] = "Mana Agate" }
+
+--- Every mana gem held, best first: a list of item ids (empty when none). api.count(item_id).
+function M.held_gems(api)
+    local list = {}
+    for _, tier in ipairs(M.TIERS.gem) do
+        local n = api.count(tier.item)
+        if type(n) == "number" and n > 0 then list[#list + 1] = tier.item end
+    end
+    return list
+end
+
+--- true when mana is at or below GEM_USE_MANA of the pool.
+function M.gem_due(mana, maximum)
+    return type(mana) == "number" and type(maximum) == "number" and maximum > 0
+        and mana <= maximum * M.GEM_USE_MANA
+end
+
+-- 0.82.0 (user 2026-12-14: "if player class is Mage and Dampen Mage spell is known then always keep the highest
+-- rank active on player"): Dampen Magic ranks, highest first (Forever: 10174 lvl 60 ... 604 lvl 12).
+M.DAMPEN = { 10174, 10173, 8451, 8450, 604 }
+M.DAMPEN_REFRESH_S = 60   -- renew the highest rank with less than this left (the buff lasts 10 min)
+
+--- The Dampen Magic rank to cast on ourselves, or nil. api.learned(spell_id), api.remains(spell_id) = seconds
+--- left of that aura on us (0 when absent). ctx = { busy }. Only the highest learned rank counts as up: a lower
+--- rank still running (learned a new rank) is replaced at once.
+function M.dampen_plan(api, ctx)
+    if ctx.busy then return nil end
+    for _, id in ipairs(M.DAMPEN) do
+        if api.learned(id) then
+            local left = api.remains(id)
+            if type(left) ~= "number" then return nil end      -- unreadable: never spam the cast
+            if left < M.DAMPEN_REFRESH_S then return id end
+            return nil
+        end
+    end
+end
+
 --- ctx = { now, mana (0-1), free_slots, no_gem (the engine conjures gems itself), busy (moving, casting, mounted, in combat, eating or drinking) }.
 --- Returns "gem" | "water" | "food" and the spell id to cast, or nil. Gems first, then water, then food.
 function M.plan(api, ctx)

@@ -3011,17 +3011,17 @@ function encounter.mana_agate_core(me, now, engine_owned)
         or unit(me, "is_channelling_spell") == true or now < (encounter.agate_check or 0) then return end
     encounter.agate_check = now + 0.5
     -- 0.30.0: the best gem held is the one used; conjuring the best one is mage_supplies' job (below)
-    local held = encounter.supplies.held_gem({ count = function(item_id) local it = safe(izi.item, item_id) return it and safe(it.count, it) end })
-    local gem = safe(izi.item, held or 5514)
-    local count = held and gem and safe(gem.count, gem) or 0
-    if type(count) ~= "number" or count < 0 then return end
-    if encounter.mid_meal(me) or encounter.mage_drinking(me) then return end
-    if count > 0 then
-        local mana, maximum = unit(me, "get_power", 0), unit(me, "get_max_power", 0)
-        if type(mana) == "number" and type(maximum) == "number" and maximum > 0 and 2*mana < maximum
-            and now >= (encounter.agate_used or 0) and use_item(gem, false) then
+    -- 0.81.0 (user: "When Mana Pool is =< 30% then use the mana gem"): at or below 30 % mana (was under 50 %),
+    -- the held gems are tried best first, so a gem on its 2 min cooldown passes to the next one held.
+    if encounter.mid_meal(me) or encounter.mage_drinking(me) or now < (encounter.agate_used or 0) then return end
+    local mana, maximum = unit(me, "get_power", 0), unit(me, "get_max_power", 0)
+    if not encounter.supplies.gem_due(mana, maximum) then return end
+    local held = encounter.supplies.held_gems({ count = function(item_id) local it = safe(izi.item, item_id) return it and safe(it.count, it) end })
+    for _, item_id in ipairs(held) do
+        local gem = safe(izi.item, item_id)
+        if gem and use_item(gem, false) then
             encounter.agate_used = now + 3
-            return "item", "Using Mana Agate"
+            return "item", "Using " .. (encounter.supplies.GEM_NAMES[item_id] or "Mana Gem")
         end
     end
 end
@@ -3051,8 +3051,35 @@ function encounter.scrolls_tick(me, now)
     if safe(encounter.scrolls.tick, me) == true then return "Using a scroll" end
     return nil
 end
+-- 0.82.0 (user 2026-12-14: "if player class is Mage and Dampen Mage spell is known then always keep the highest
+-- rank active on player"): out of combat the highest learned Dampen Magic rank is cast on us when it is missing
+-- or has under mage_supplies.DAMPEN_REFRESH_S left. Instant, so a walk is not stopped for it; never mid-fight
+-- (no global cooldown taken from the rotation), never while eating / drinking, mounted or on a taxi.
+function encounter.dampen_magic(me, now)
+    if unit(me, "get_class") ~= 8 or not alive(me) or now < (encounter.dampen_next or 0) then return end
+    encounter.dampen_next = now + 0.5
+    local busy = unit(me, "is_in_combat") ~= false or unit(me, "is_mounted") == true or unit(me, "is_on_taxi") == true
+        or unit(me, "is_casting_spell") == true or unit(me, "is_channelling_spell") == true
+        or encounter.mid_meal(me) or encounter.mage_drinking(me)
+    local id = encounter.supplies.dampen_plan({
+        learned = function(spell_id) local s = safe(izi.spell, spell_id) return s ~= nil and safe(s.is_learned, s) == true end,
+        remains = function(spell_id)
+            if unit(me, "buff_up", spell_id) ~= true then return 0 end
+            return unit(me, "buff_remains", spell_id)
+        end,
+    }, { busy = busy })
+    if not id then return end
+    local spell = safe(izi.spell, id)
+    if not eligible(spell, me, true) then return end
+    if opt.casting.target(spell, id, me, "Dampen Magic") then
+        encounter.dampen_next = now + 3
+        return "cast", "Casting Dampen Magic"
+    end
+end
 function encounter.mana_agate(me, now, engine_owned)
     local action, label = encounter.mana_agate_core(me, now, engine_owned)
+    if action then return action, label end
+    action, label = encounter.dampen_magic(me, now)
     if action then return action, label end
     if unit(me, "get_class") ~= 8 or not alive(me) or now < (encounter.supply_check or 0) then return end
     encounter.supply_check = now + 0.5
@@ -4422,7 +4449,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.80.0"
+local AD_VERSION = "0.82.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
