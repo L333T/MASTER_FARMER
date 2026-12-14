@@ -96,9 +96,137 @@ local function journal_mount()
     return nil
 end
 
+-- ----------------------------------------------------------------------------
+-- 3.25.0 MOUNT LIST (user 2026-12-14: "scan and return a mount list ... a checkbox beside each
+-- mount allowing the player to enable only 1 of the mounts known to use when player should use
+-- mount. every player class should use this logic including Shaman"). Core API only:
+-- core.spell_book.get_mount_count() / get_mount_info(i) -> mount_info { mount_name, spell_id,
+-- mount_id, is_active, is_usable, mount_type } (core.lua 5851-5870) and core.input.mount(i).
+-- Scanned on the UPDATE tick (M.list_tick), drawn from the cached rows (window.lua Navigation tab).
+-- Each mount has a saved box "auto_bg_mount_<mount_id>" (core.menu.checkbox, created once per
+-- mount); ticking one unticks every other one. A ticked mount is used by EVERY class - before the
+-- class mount spells, a druid's Travel Form and a Shaman's Ghost Wolf. Nothing ticked, or the
+-- ticked mount not usable now: the old order (class spell / Ghost Wolf / Travel Form / bag item /
+-- first usable mount) is kept, so the bot still rides.
+-- ----------------------------------------------------------------------------
+local LIST_GAP = 10.0
+local list = { rows = {}, by_id = {}, t = -1e9, want = true, chosen_note = nil }
+M.MOUNT_BOX_PREFIX = "auto_bg_mount_"
+
+local function box_on(row)
+    if not row or not row.box then return false end
+    local ok, on = pcall(function() return row.box:get_state() end)
+    return ok and on == true
+end
+
+--- Scan the game's mount list now. Rows keep their box across scans; a mount once seen usable
+--- stays listed for the session (is_usable may change with the place). Returns the rows.
+function M.scan_list()
+    local okc, n = pcall(core.spell_book.get_mount_count)
+    if not okc or type(n) ~= "number" then n = 0 end
+    local seen = {}
+    for i = 1, n do
+        local ok, info = pcall(core.spell_book.get_mount_info, i)
+        if ok and type(info) == "table" and type(info.mount_id) == "number" then
+            local id = info.mount_id
+            local row = list.by_id[id]
+            if info.is_usable == true or info.is_active == true or row then
+                if not row then
+                    row = { mount_id = id }
+                    local okb, box = pcall(core.menu.checkbox, false, M.MOUNT_BOX_PREFIX .. tostring(id))
+                    row.box = okb and box or nil
+                    list.by_id[id] = row
+                end
+                row.index = i
+                row.name = type(info.mount_name) == "string" and info.mount_name ~= "" and info.mount_name
+                    or ("Mount " .. tostring(id))
+                row.spell_id = info.spell_id
+                row.mount_type = info.mount_type
+                row.usable = info.is_usable == true
+                row.active = info.is_active == true
+                seen[id] = true
+            end
+        end
+    end
+    local rows = {}
+    for id, row in pairs(list.by_id) do
+        if not seen[id] then row.index, row.usable, row.active = nil, false, false end
+        rows[#rows + 1] = row
+    end
+    table.sort(rows, function(a, b)
+        if a.name ~= b.name then return tostring(a.name) < tostring(b.name) end
+        return a.mount_id < b.mount_id
+    end)
+    -- only one box may stay ticked (a saved file from before, or two ticked in the Core menu)
+    local first
+    for i = 1, #rows do
+        if box_on(rows[i]) then
+            if first then pcall(function() rows[i].box:set(false) end) else first = rows[i] end
+        end
+    end
+    list.rows = rows
+    return rows
+end
+
+--- Update tick: rescan every LIST_GAP s or when asked (M.request_list).
+function M.list_tick(t)
+    t = t or now()
+    if list.want or t - list.t >= LIST_GAP then
+        list.want, list.t = false, t
+        M.scan_list()
+    end
+end
+
+function M.request_list() list.want = true end
+
+--- The cached rows for the window (no game call).
+function M.mount_rows() return list.rows end
+
+--- Tick `mount_id` and untick every other mount; a second click on the ticked one unticks it.
+--- Returns the new state of that mount's box.
+function M.choose(mount_id)
+    mount_id = tonumber(mount_id)
+    local row = mount_id and list.by_id[mount_id]
+    if not row or not row.box then return nil end
+    local on = not box_on(row)
+    for id, other in pairs(list.by_id) do
+        if id ~= mount_id and other.box and box_on(other) then pcall(function() other.box:set(false) end) end
+    end
+    pcall(function() row.box:set(on) end)
+    st.found, st.found_t = nil, -1e9
+    ilog.info("mount: %s %s", tostring(row.name), on and "chosen - every class rides it" or "no longer chosen")
+    return on
+end
+
+--- The ticked mount row, or nil.
+function M.chosen_row()
+    for _, row in pairs(list.by_id) do
+        if box_on(row) then return row end
+    end
+    return nil
+end
+
+--- The ticked mount as a mount entry { kind = "journal", value = index } when usable now, else nil.
+local function chosen_mount()
+    local row = M.chosen_row()
+    if not row then list.chosen_note = nil return nil end
+    if row.index and row.usable then
+        list.chosen_note = nil
+        return { kind = "journal", value = row.index, label = row.name, chosen = true }
+    end
+    if list.chosen_note ~= row.mount_id then
+        list.chosen_note = row.mount_id
+        ilog.info("mount: chosen %s is not usable now - the usual mount is used", tostring(row.name))
+    end
+    return nil
+end
+M._chosen_mount = chosen_mount
+
 --- The mount to use: { kind = "spell" | "item" | "journal", value } or nil.
 function M.find(me, t)
     t = t or now()
+    local pick = chosen_mount()
+    if pick then return pick end
     if t - st.found_t < CACHE_S then return st.found end
     st.found_t, st.found = t, nil
     for _, name in ipairs(CLASS_SPELLS[m(me, "get_class")] or {}) do
@@ -189,7 +317,9 @@ function M.step(me, t, axiom_held)
     if m(me, "is_indoors") == true or m(me, "is_outdoors") == false then return false end
     if t < indoor_until then return false end
     if m(me, "is_casting_spell") == true or m(me, "is_channelling_spell") == true then return true end
-    if m(me, "get_class") == CLASS_DRUID then
+    -- 3.25.0: a ticked mount comes first for every class (Druid and Shaman included)
+    local chosen = chosen_mount()
+    if not chosen and m(me, "get_class") == CLASS_DRUID then
         local tf = spells.find_name("Travel Form")
         if tf and not shifted(me, tf) and t - st.shift_t > 2 then
             st.shift_t = t
@@ -197,7 +327,7 @@ function M.step(me, t, axiom_held)
         end
         return false
     end
-    local mt = wolf and { kind = "wolf", value = GHOST_WOLF, label = "Ghost Wolf" } or M.find(me, t)
+    local mt = chosen or (wolf and { kind = "wolf", value = GHOST_WOLF, label = "Ghost Wolf" }) or M.find(me, t)
     if not mt then
         st.off_until = t + 60
         return false

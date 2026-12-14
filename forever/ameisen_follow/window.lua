@@ -39,7 +39,7 @@ local bmtravel = require("bmtravel")
 
 local window = {}
 
-local VERSION = "3.24.1"
+local VERSION = "3.25.0"
 local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
 local ROW = 32
 local GAP = 7
@@ -318,7 +318,40 @@ mf:on_tab("nav", function(win, x, y, w, h, self)
     text(win, x + 2, y, COL_MUTE, "AXIOM measures the walk to each battlemaster on this continent and takes the")
     text(win, x + 2, y + 18, COL_MUTE, "shortest; ships, zeppelins, the tram and lifts are used where quicker (travel_to).")
     text(win, x + 2, y + 36, COL_MUTE, "Only while Auto BG is stopped. Start or Stop ends the trip.")
-    return y + 58 - y0
+    y = y + 66
+    -- 3.25.0 MOUNTS: the game's mount list (mount.lua M.scan_list on the update tick), one tick box
+    -- per mount, only one ticked; a click queues "mount_pick:<mount_id>" (main.lua)
+    local mrows = require("mount").mount_rows()
+    text(win, x + 2, y, COL_HEAD, string.format("Mounts  (%d)", #mrows))
+    if self:draw_action(win, { label = "Rescan Mounts" }, x + w - 190, y - 6, 180, 28) then
+        menu.push_action("mount_rescan")
+    end
+    text(win, x + 2, y + 20, COL_MUTE, "Tick one mount: every class rides it, Shaman and Druid included. None ticked = the usual mount.")
+    y = y + 44
+    if #mrows == 0 then
+        text(win, x + 10, y, COL_WARN, "No usable mount found in the game's mount list.")
+        return y + 24 - y0
+    end
+    for i = 1, #mrows do
+        local row = mrows[i]
+        local okb, on = pcall(function() return row.box and row.box:get_state() end)
+        on = okb and on == true
+        local rmin, rmax = vec2.new(x + 10, y), vec2.new(x + w - 10, y + SPELL_ROW - 2)
+        if self:rect_hovered(win, rmin, rmax) then
+            pcall(function() win:render_rect_filled(rmin, rmax, color.new(52, 58, 72, 120), 3.0) end)
+        end
+        local bmin, bmax = vec2.new(x + 16, y + 3), vec2.new(x + 28, y + 15)
+        pcall(function()
+            win:render_rect_filled(bmin, bmax, on and color.new(90, 210, 110, 220) or color.new(38, 40, 48, 220), 2.0)
+            win:render_rect(bmin, bmax, color.new(120, 130, 150, 220), 2.0, 1.0)
+        end)
+        text_fit(win, x + 36, y + 2, on and COL_TEXT or COL_MUTE, tostring(row.name), 15, w - 170)
+        local note = on and "in use" or (row.usable and "" or "not usable now")
+        text(win, x + w - 120, y + 2, on and COL_ON or COL_MUTE, note)
+        if self:rect_clicked(win, rmin, rmax) then menu.push_action("mount_pick:" .. tostring(row.mount_id)) end
+        y = y + SPELL_ROW
+    end
+    return y + 6 - y0
 end)
 
 mf:on_tab("general", function(win, x, y, w, h, self)

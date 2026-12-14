@@ -132,6 +132,11 @@ local function run_action(name)
             if row then bmtravel.start({ row = row, running = bg.running() }) end
         end
     end
+    -- 3.25.0: the Navigation tab's mount list - tick one mount (every other one is unticked)
+    if not fn and type(name) == "string" and name:sub(1, 11) == "mount_pick:" then
+        fn = function() require("mount").choose(name:sub(12)) end
+    end
+    if not fn and name == "mount_rescan" then fn = function() require("mount").request_list() end end
     if not fn and type(name) == "string" and name:sub(1, 10) == "bm_forget:" then
         fn = function() bg.forget_history(tonumber(name:sub(11))) end
     end
@@ -301,6 +306,7 @@ local function on_update()
     if mmb_pressed() then run_action("bg_stop") end
     -- 2.56.0: the spellbook rescan is an action too - not through the leave hold
     if not bg.match_over() then spells.tick(t) end
+    if not bg.match_over() then require("mount").list_tick(t) end   -- 3.25.0: the mount list
     if not bg.match_over() then tick_auto_start(t) end
     -- Drain deferred movement releases, then stop all movement ticks throughout
     -- the completed-match quiet period and world-transfer wait.
@@ -406,7 +412,7 @@ core.register_on_game_event_callback(function(name, args)
 end)
 
 core.log("[Auto BG] loaded - set the battlemaster (Battleground tab), then Start")
-ilog.info("Auto BG 3.24.1 loaded (Axiom Navigation) - log %s", tostring(ilog.path()))
+ilog.info("Auto BG 3.25.0 loaded (Axiom Navigation) - log %s", tostring(ilog.path()))
 
 return {
     on_unload = function()

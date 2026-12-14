@@ -238,7 +238,12 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- - a short ray straight down (WmoCollision | Terrain, the line-of-sight reading) must find nothing under the
 -- player as well, no answer = kept; rot_mage_frost E.ward_skip logs why a ward did not go out for an enemy
 -- cast at us (school, already up, not learned / box off, cooldown / mana, refused).
-plugin["version"] = "3.24.1"
+-- 3.25.0 (user 2026-12-14: mount list with one tick box per mount, only one enabled, used by every class
+-- including Shaman): mount.lua scans core.spell_book.get_mount_count / get_mount_info on the update tick;
+-- the Navigation tab lists the mounts with a saved box each ("auto_bg_mount_<mount_id>"); ticking one
+-- unticks the rest. The ticked mount (core.input.mount by its current index) comes before class mount
+-- spells, Ghost Wolf and Travel Form; nothing ticked or not usable now keeps the old order.
+plugin["version"] = "3.25.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 
