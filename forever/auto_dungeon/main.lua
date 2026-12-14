@@ -452,6 +452,41 @@ local function support_cast(ids, ally, me, now)
     return result ~= nil
 end
 
+-- 0.88.0 (user 2026-12-14: "Spell casting is not casting correctly Mage class"; logs 2026-12-14: Arcane Intellect sent to
+-- one member 103 times in a 0.82.0 session, 15 in 6 minutes on 0.87.0 - every 3 s): a party buff that was sent but is
+-- still not on the member BUFF_CHECK_S later counts a miss (out of range, out of sight, an aura id the game reports
+-- differently ...). After BUFF_MISSES misses that buff waits BUFF_HOLD_S for that member, logged once as buff.miss.
+opt.BUFF_CHECK_S, opt.BUFF_MISSES, opt.BUFF_HOLD_S = 2.5, 2, 60
+opt.buff_tries = {}
+function opt.buff_key(ally, name) return tostring(unit(ally, "get_guid")) .. "|" .. tostring(name) end
+--- may `name` be sent to `ally` now? (up = buff_up now)
+function opt.buff_allowed(ally, name, up, now)
+    local key = opt.buff_key(ally, name)
+    local e = opt.buff_tries[key]
+    if not e then return true end
+    if up == true then opt.buff_tries[key] = nil return true end
+    if e.hold_until then
+        if now < e.hold_until then return false end
+        opt.buff_tries[key] = nil
+        return true
+    end
+    if e.sent_at and now - e.sent_at >= opt.BUFF_CHECK_S then
+        e.misses, e.sent_at = (e.misses or 0) + 1, nil
+        if e.misses >= opt.BUFF_MISSES then
+            e.hold_until = now + opt.BUFF_HOLD_S
+            safe(opt.log.event, "buff.miss", { spell = name, target = unit(ally, "get_name"), misses = e.misses,
+                hold_s = opt.BUFF_HOLD_S, yd = e.yd })
+            return false
+        end
+    end
+    return true
+end
+function opt.buff_sent(ally, name, now, yd)
+    local key = opt.buff_key(ally, name)
+    local e = opt.buff_tries[key] or {}
+    e.sent_at, e.yd = now, yd
+    opt.buff_tries[key] = e
+end
 local function support(me, members, origin, now)
     if now < next_supply then return false end
     next_supply = now + 3
@@ -466,11 +501,15 @@ local function support(me, members, origin, now)
                     local up = alive(ally) and unit(ally, "buff_up", buff.auras)
                     local left = up == true and unit(ally, "buff_remains", buff.auras)
                     local fading = type(left) == "number" and left > 0 and left < require("buff_rank").REFRESH_S
+                    local there = unit(ally, "get_position")
+                    local yd = there and origin and math.floor(math.sqrt(distance(origin, there)) + 0.5) or nil
                     if ((up == false
                         and not require("buff_rank").held(unit, ally, buff.name, buff.rank, buff_spells.rank_of, now, opt.log.event))
-                        or fading) and support_cast({id}, ally, me, now) then
+                        or fading) and opt.buff_allowed(ally, buff.name, up, now)     -- 0.88.0
+                        and support_cast({id}, ally, me, now) then
+                        if not fading then opt.buff_sent(ally, buff.name, now, yd) end
                         safe(opt.log.event, "buff.cast", { spell = buff.name, id = id, rank = buff.rank,
-                            target = unit(ally, "get_name"), renew_s = fading and math.floor(left) or nil })
+                            target = unit(ally, "get_name"), renew_s = fading and math.floor(left) or nil, yd = yd })
                         return true
                     end
                 end
@@ -1156,7 +1195,12 @@ end
 encounter.FOLLOW_FAR_YD = 500
 --- 0.84.0 (follow audit Phase 2, M1): yards the tank covers in field.LEAD_S while it walks (0 standing, in the air or
 --- unreadable). game_object:is_moving / get_movement_speed (live stub game_object.lua).
+--- 0.88.0 (user 2026-12-14: "Spell casting is not casting correctly Mage class"; log 15:13-15:19): never in a fight. The
+--- tank keeps moving while it fights, so the lead (walk from `hold` yd, never "near") restarted a follow walk the
+--- fight's stop had just ended, every few ticks: act=follow in 10% of combat snapshots (0.84.0: 1%) with the tank 9-15 yd
+--- away and the target 16-30 yd, walking instead of casting.
 function encounter.tank_lead(leader)
+    if encounter.phase == "combat" then return 0 end
     if not leader or unit(leader, "is_moving") ~= true or field.airborne(leader) == true then return 0 end
     return field.lead_yd(unit(leader, "get_movement_speed"))
 end
@@ -3880,6 +3924,7 @@ local function update()
         encounter.runner, encounter.flee_sample = nil, nil
         encounter.last_tank = nil
         encounter.dps_follow.reset()               -- 0.86.0: kinds seen and the DPS followed belong to the old map
+        opt.buff_tries = {}                        -- 0.88.0
         encounter.rest_latched, encounter.opener, encounter.recall_until = false, nil, nil
         encounter.poly.reset()                     -- 0.67.0: a sheep of the old map is gone
         encounter.mage_aoe.reset()                 -- 0.71.0: a channel of the old map is over
@@ -4537,7 +4582,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.87.0"
+local AD_VERSION = "0.88.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")

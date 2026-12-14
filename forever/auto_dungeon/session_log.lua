@@ -25,7 +25,7 @@ M.FLUSH_S = 1.0
 M.RATE_S = 5.0
 M.MAX_LINES = 20000
 -- categories logged at WARN / ERROR when no level is given
-M.LEVELS = { error = "ERROR", cancel = "WARN", ["blizzard.partial"] = "WARN", ["blizzard.never"] = "WARN",
+M.LEVELS = { error = "ERROR", cancel = "WARN", ["buff.miss"] = "WARN", ["blizzard.partial"] = "WARN", ["blizzard.never"] = "WARN",
     warn = "WARN", ["nav.stuck_detected"] = "WARN", ["nav.path_failed"] = "WARN", ["nav.failed"] = "WARN" }
 
 M.LEGEND = {
@@ -46,6 +46,8 @@ M.LEGEND = {
     "#   nav.*     AXIOM walk trouble while our walk runs: nav.stuck_detected / stuck_recovered / deviation_detected /",
     "#             path_failed / failed (walk kind, our position, goal and tank distance in yd)",
     "#   cancel    our own cast / channel cancel and why;  rate  game calls sent in the last window",
+    "#             (nav_stop_by_<file>:<line> = the code line that asked for each walk stop)",
+    "#   buff.miss a party buff sent twice never showed on the member: held for that member (hold_s)",
     "#   error     a code error (reported once per site);  log  session start / stop / summary",
     "# Reading tips: grep one category ('aoe.' / 'blizzard.' / 'WARN' / 'ERROR'); the STATE line just before an",
     "# event shows the situation it was decided in; a file without 'session stop' ended with the game.",

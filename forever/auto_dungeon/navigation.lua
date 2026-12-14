@@ -392,6 +392,14 @@ function nav.foreign(c, active)
     local dx, dy, dz = there.x - active.goal.x, there.y - active.goal.y, (there.z or active.goal.z) - active.goal.z
     return dx * dx + dy * dy + dz * dz > nav.FOREIGN_YD * nav.FOREIGN_YD
 end
+--- 0.88.0: "<file>:<line>" of the code that called nav.release (two levels up: stop_site <- release <- caller)
+function nav.stop_site()
+    if type(debug) ~= "table" or type(debug.getinfo) ~= "function" then return nil end
+    local ok, info = pcall(debug.getinfo, 4, "Sl")
+    if not ok or type(info) ~= "table" or type(info.currentline) ~= "number" then return nil end
+    local file = tostring(info.short_src or "?"):match("([^/\\]+)$") or "?"
+    return file:gsub("%.lua$", "") .. ":" .. info.currentline
+end
 function nav.release(force)
     epoch = epoch + 1
     request, sight = nil, nil
@@ -413,7 +421,13 @@ function nav.release(force)
         local t = clock()
         if not force and active.stop_at and t >= active.stop_at and t - active.stop_at < nav.STOP_GAP_S then return false end
         active.stop_at = t
-        if send_rate and send_rate.note then send_rate.note("nav_stop") end
+        if send_rate and send_rate.note then
+            send_rate.note("nav_stop")
+            -- 0.88.0 (log 2026-12-14: nav_stop=45 per 5 s around Nova Packs approaches, caller unknown): the calling
+            -- line goes to the rate line too (nav_stop_by_<file>:<line>), when the debug library is available
+            local site = nav.stop_site()
+            if site then send_rate.note("nav_stop_by_" .. site) end
+        end
         if active.trip then active.stopping = true end
         call(c, "stop")
         if idle(c) then
