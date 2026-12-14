@@ -245,6 +245,38 @@ local function helper_enemies(mp)
     return set
 end
 
+-- 3.22.0 (user 2026-12-13: "ensure the players are not underground"): a player is UNDERGROUND when the
+-- ground cast from high above it (coords_helper:get_terrain_height, extra = its z - ours + UNDER_TOP_YD) lies
+-- over UNDER_YD above it AND no floor is under its feet (the same cast from just above it lands over
+-- UNDER_FLOOR_YD away). Someone under a bridge or a building floor stands on a floor and is not. Enemies
+-- underground are left out of the scan (never targeted, chased or walked to); allies underground are not
+-- followed. Only within UNDER_SCAN_YD, once per player per UNDER_TTL s, and never while the rays are off
+-- (pvp_rot H.LOS_TRACE - the shared client-health flag). No answer = not underground.
+local UNDER_YD, UNDER_FLOOR_YD, UNDER_TOP_YD, UNDER_SCAN_YD, UNDER_TTL = 6, 3, 40, 80, 1.0
+M.UNDER_YD, M.UNDER_FLOOR_YD, M.UNDER_SCAN_YD = UNDER_YD, UNDER_FLOOR_YD, UNDER_SCAN_YD
+local coords_lib = nil
+local function underground(p, mp, key, t)
+    if not H.LOS_TRACE or type(p) ~= "table" or type(p.z) ~= "number" or type(mp) ~= "table" then return false end
+    st.under = st.under or {}
+    local c = key and st.under[key]
+    if c and t - c.t < UNDER_TTL then return c.v end
+    if coords_lib == nil then
+        local okc, lib = pcall(require, "common/utility/coords_helper")
+        coords_lib = (okc and type(lib) == "table" and type(lib.get_terrain_height) == "function") and lib or false
+    end
+    local v = false
+    if coords_lib then
+        local ok1, top = pcall(coords_lib.get_terrain_height, coords_lib, p.x, p.y, (p.z - mp.z) + UNDER_TOP_YD)
+        if ok1 and type(top) == "number" and top ~= 0 and top - p.z > UNDER_YD then
+            local ok2, floor = pcall(coords_lib.get_terrain_height, coords_lib, p.x, p.y, (p.z - mp.z) + 1)
+            v = ok2 and type(floor) == "number" and math.abs(floor - p.z) > UNDER_FLOOR_YD or false
+        end
+    end
+    if key then st.under[key] = { t = t, v = v } end
+    return v
+end
+M._underground = underground
+
 local function scan(me, t)
     if t - st.scan_t < SCAN_S then return false end
     st.scan_t = t
@@ -276,7 +308,12 @@ local function scan(me, t)
                     or m(me, "can_attack", u) == true or m(me, "is_enemy_with", u) == true
                 local friend = not is_enemy and m(me, "is_friend_with", u)
                 if friend == nil and not is_enemy then friend = true end     -- a client without is_friend_with
-                if is_enemy then
+                local under = d <= UNDER_SCAN_YD and underground(p, mp, g ~= nil and tostring(g) or nil, t)
+                if under then                                               -- 3.22.0
+                    M.stats.underground = (M.stats.underground or 0) + 1
+                    ilog.write("under_" .. tostring(g), 10, "%s %s at %.0f yd is under the ground - left out",
+                        is_enemy and "enemy" or "ally", tostring(m(u, "get_name") or "?"), d)
+                elseif is_enemy then
                     enemies[#enemies + 1] = row
                 elseif friend == true then
                     local nm = m(u, "get_name")
@@ -594,6 +631,73 @@ local function on_the_way(e, engage_yd, route)
     return e.pos ~= nil and route_dist(e.pos, route) <= ROUTE_SEARCH_YD
 end
 
+-- 3.21.0 (user 2026-12-13: "intelligently choose movements to defend flag carrier, Stay with party attack
+-- with party, attack a close enemy target that has no allies"): a TACTICAL pick among fresh candidates (a
+-- held target is never replaced by it). PARTY FOCUS = the enemy FOCUS_MIN+ raid members target; LONE = an
+-- enemy within LONE_PICK_YD with no other enemy player within LONE_YD of it. Only a focus or lone enemy is
+-- returned (nil otherwise, and the older rules decide). Score: focus 30 per member, lone 25, missing
+-- health 0.2 per %, distance -0.3 per yd. The flag carriers (enemy carrier, enemies on ours) stay first.
+-- 3.22.0 (user 2026-12-13: "Ensure player doesnt attempt to target or attack enemy targets that is not in
+-- LoS of the player"): within SIGHT_GATE_YD (the loaded-model distance the line-of-sight check answers at)
+-- a NEW target must be in sight (pvp_rot H.in_sight: the game's own answer, else the world ray), and a held
+-- target that stayed out of sight for LOS_DROP_S is dropped - the bot does not hunt behind walls. Farther
+-- enemies are only walked toward; the game target is selected only in range AND in sight, and every cast
+-- still passes H.ready's own sight check.
+local SIGHT_GATE_YD, LOS_DROP_S = 45, 2.5
+M.SIGHT_GATE_YD, M.LOS_DROP_S = SIGHT_GATE_YD, LOS_DROP_S
+local function seen(me, e)
+    if not e or not e.unit then return false end
+    if (tonumber(e.dist) or 999) > SIGHT_GATE_YD then return true end
+    local ok, v = pcall(H.in_sight, me, e.unit, nil)
+    return not ok or v ~= false
+end
+--- Out of sight (inside the gate) for over LOS_DROP_S? Tracks when each target was last seen.
+local function los_lost(me, e, t)
+    if not e then return false end
+    st.seen_t = st.seen_t or {}
+    local k = tostring(e.guid)
+    if seen(me, e) then st.seen_t[k] = t return false end
+    if not st.seen_t[k] then st.seen_t[k] = t end
+    return t - st.seen_t[k] > LOS_DROP_S
+end
+M._seen = seen
+M._los_lost = los_lost
+
+local FOCUS_MIN, LONE_YD, LONE_PICK_YD = 2, 15, 30
+M.FOCUS_MIN, M.LONE_YD, M.LONE_PICK_YD = FOCUS_MIN, LONE_YD, LONE_PICK_YD
+local function tactic_pick(rows)
+    local best, bscore, bwhy = nil, nil, nil
+    for _, e in ipairs(rows or {}) do
+        local g = tostring(e.guid)
+        local focus = 0
+        for _, a in ipairs(st.allies or {}) do
+            if a.party == true and a.unit and m(a.unit, "is_dead") ~= true then
+                local at = m(a.unit, "get_target")
+                if at and tostring(m(at, "get_guid")) == g then focus = focus + 1 end
+            end
+        end
+        local others = 0
+        if e.pos then
+            for _, o in ipairs(st.enemies or {}) do
+                if o ~= e and o.pos and tostring(o.guid) ~= g
+                    and math.sqrt((o.pos.x - e.pos.x) ^ 2 + (o.pos.y - e.pos.y) ^ 2) <= LONE_YD then others = others + 1 end
+            end
+        end
+        local lone = others == 0 and (e.dist or 99) <= LONE_PICK_YD
+        if focus >= FOCUS_MIN or lone then
+            local score = (focus >= FOCUS_MIN and focus * 30 or 0) + (lone and 25 or 0)
+                + (100 - H.hp(e.unit)) * 0.2 - (e.dist or 0) * 0.3
+            if not bscore or score > bscore then
+                best, bscore = e, score
+                bwhy = (focus >= FOCUS_MIN and string.format("party focus (%d on it)", focus) or "")
+                    .. ((focus >= FOCUS_MIN and lone) and ", " or "") .. (lone and "alone - no ally of its within 15 yd" or "")
+            end
+        end
+    end
+    return best, bwhy
+end
+M._tactic_pick = tactic_pick
+
 local function choose(me, t, engage, reach)
     local engage_yd = tonumber(engage) or 50           -- 2.30.0: the slider, before the scan range
     engage = math.max(engage or 0, M.ENEMY_SCAN_YD)
@@ -611,10 +715,16 @@ local function choose(me, t, engage, reach)
             tostring(m(cur.unit, "get_name") or "?"), cur.dist, PACK_LEASH_KEEP_YD)
         cur = nil
     end
+    if cur and los_lost(me, cur, t) then                                 -- 3.22.0
+        ilog.write("losdrop_" .. tostring(cur.guid), 10, "%s at %.0f yd out of line of sight for %.1f s - dropped",
+            tostring(m(cur.unit, "get_name") or "?"), cur.dist, LOS_DROP_S)
+        M.stats.los_drops = (M.stats.los_drops or 0) + 1
+        cur = nil
+    end
     if cur then return cur end -- keep a valid chase target; in-range replacements are handled first
     local candidates = {}
     for _, e in ipairs(st.enemies) do
-        if H.attackable(me, e.unit) and not navsm.unreachable(e.guid)
+        if H.attackable(me, e.unit) and not navsm.unreachable(e.guid) and seen(me, e)
             and (not route or on_the_way(e, engage_yd, route))
             and not off_leash(e, reach, PACK_LEASH_YD) then candidates[#candidates + 1] = e end
     end
@@ -627,6 +737,15 @@ local function choose(me, t, engage, reach)
         local near = {}
         for _, e in ipairs(candidates) do if e.dist <= PICK_YD then near[#near + 1] = e end end
         local best = rot_pick(me, near, M.kill_hp_for(#near))
+        if not best then                                          -- 3.21.0: party focus / a lone enemy
+            local tp, why = tactic_pick(near)
+            if tp then
+                st.pick_t = t
+                ilog.write("tpick_" .. tostring(tp.guid), 3, "target %s at %.0f yd: %s",
+                    tostring(m(tp.unit, "get_name") or "?"), tp.dist, why)
+                return tp
+            end
+        end
         if best then
             st.pick_t = t
             ilog.write("rpick_" .. tostring(best.guid), 3, "scored pick %s at %.0f yd (of %d within %d yd)",
@@ -1294,7 +1413,7 @@ local function tick_inner(me, t)
         if locked then
             reaches(locked) -- refresh geometry for the retained target
             if not H.attackable(me, locked.unit) or navsm.unreachable(locked.guid)
-                or locked.dist > M.ENEMY_SCAN_YD + KEEP_EXTRA then locked = nil end
+                or locked.dist > M.ENEMY_SCAN_YD + KEEP_EXTRA or M._los_lost(me, locked, t) then locked = nil end
         end
         -- Finish a vulnerable enemy we can hit now instead of chasing a healthy
         -- target. Once finishing one, keep it until dead, protected or out of reach.
@@ -1395,6 +1514,8 @@ local function tick_inner(me, t)
             local efc_r = st.efc and find(inr, st.efc.guid) or nil
             local thr_r = st.fc_threat and find(inr, st.fc_threat.guid) or nil
             local pri = efc_r or thr_r or kill or healer
+            local tac, tac_why = nil, nil
+            if not cur and not pri then tac, tac_why = tactic_pick(inr) pri = tac end     -- 3.21.0
             -- 3.15.0: a rotation that scores targets (Enhancement: pvp_helper) replaces the
             -- kill / healer pick; the flag carriers still come first
             if not cur and not efc_r and not thr_r then
@@ -1403,6 +1524,7 @@ local function tick_inner(me, t)
             end
             if not cur and pri and pri ~= pick then
                 local why = (pri == efc_r and "the enemy flag carrier") or (pri == thr_r and "on our flag carrier")
+                    or (pri == tac and tac_why)
                     or (kill and string.format("a kill target at %.0f%% (bar %.0f%%, %d in reach)", H.hp(pri.unit),
                     kill_bar, #inr)) or "casting a heal"
                 ilog.write("pri_" .. tostring(pri.guid), 3, "target %s: %s", tostring(m(pri.unit, "get_name") or "?"), why)
@@ -1587,7 +1709,8 @@ local function tick_inner(me, t)
         -- updates later. The call below in the fighting branch is left exactly
         -- as it was, for the case where the pick changes while standing still.
         if in_reach and m(me, "is_mounted") ~= true and not mount.in_travel_form(me)
-            and not follow.same(m(me, "get_target"), row.unit) then
+            and not follow.same(m(me, "get_target"), row.unit)
+            and H.in_sight(me, row.unit, oid or nuke) == true then              -- 3.22.0: never through a wall
             if select_enemy(row) then
                 M.stats.early_targets = (M.stats.early_targets or 0) + 1
                 ilog.write("target_" .. tostring(row.guid), 2, "target %s at %.0f yd (in the opener band)",
@@ -1881,6 +2004,7 @@ function M.reset()
     st.target, st.target_guid, st.enemies, st.allies, st.prev, st.scan_t = nil, nil, {}, {}, {}, -1e9
     st.pick_t, st.ally_guid, st.ally_pos, st.ally_still_t = -1e9, nil, nil, nil
     st.finish_pick_t = nil
+    st.under, st.seen_t, coords_lib = {}, {}, nil                    -- 3.22.0
     st.pack, st.pack_since = nil, -1e9
     st.fc, st.fc_any, st.fc_threat, st.efc, st.carrying = nil, nil, nil, nil, false
     st.attack_now = false

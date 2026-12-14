@@ -30,6 +30,18 @@
 --   8. Moving: instants only (Ice Lance on frozen / FoF, Fire Blast finisher, Cone)
 --   9. Filler: Frostbolt; Fire Blast only as a finisher (it shares Ice Lance's 8 s cooldown)
 --  10. Mana: gems, potions, Evocation with nobody close
+--
+-- 3.21.0 (user 2026-12-13): "Counterspell to interrupt enemy player spells" - any interruptible
+-- enemy cast within 30 yd (heal > crowd control at us > a cast at us > the target's > any other);
+-- "Frost Ward, and Fire Ward when player has incoming Frost or Fire damage, Cast instantly" - an
+-- enemy within WARD_YD casting a Frost / Fire spell (core.spell_book.get_spell_school +
+-- enums.spell_schools_flags.contains) at us -> that ward, ahead of everything but the Ice Lance tail;
+-- "Prevent enemy targets from getting within melee distance ... frost nova and cast blink, ... face
+-- player away from enemy targets then cast blink" - Nova a melee in range, then navsm.face_away and
+-- Blink once facing away; a melee at the door with Nova down -> Blink away too; "Always use Racials
+-- during combat ... Eureka! spellID: 1259817 ... Escape Artist spellid: 20589 to break aura and blink
+-- away" - Eureka! in combat (its name read from the id), Escape Artist when rooted / snared, then Blink
+-- away from the nearest enemy.
 -- ============================================================================
 
 local follow = require("follow")
@@ -55,6 +67,16 @@ E.ICE_BLOCK_HP = 20
 E.LANCE_TAIL = 0.8             -- Frostbolt progress at which the queued Ice Lance goes out
 E.FINISH_HP = 20               -- Fire Blast only under this target health
 E.COLD_SNAP_HP = 70
+E.WARD_YD = 40                 -- an enemy casting Fire / Frost at us within this range
+E.CS_YD = 30
+E.BLINK_TURN_S = 1.5           -- s the turn away may take before the Blink is given up
+E.EUREKA_ID = 1259817          -- Gnome racial (user); its name is read from the spell book
+E.ESCAPE_ARTIST_ID = 20589
+E.SNARES = { ["Hamstring"] = true, ["Crippling Poison"] = true, ["Wing Clip"] = true, ["Frost Shock"] = true,
+    ["Frostbolt"] = true, ["Cone of Cold"] = true, ["Chilled"] = true, ["Concussive Shot"] = true,
+    ["Entangling Roots"] = true, ["Frost Nova"] = true, ["Frostbite"] = true, ["Improved Hamstring"] = true,
+    ["Freezing Trap"] = true, ["Frost Trap Aura"] = true, ["Earthbind"] = true, ["Mind Flay"] = true,
+    ["Piercing Howl"] = true, ["Dazed"] = true }
 
 E.ARMORS = { "Mage Armor", "Ice Armor", "Frost Armor" }
 E.MELEE_CLASS = { [1] = true, [2] = true, [4] = true, [11] = true }
@@ -64,9 +86,9 @@ E.HELD = { ["Frost Nova"] = true, ["Frostbite"] = true, ["Freeze"] = true, ["Ent
 E.SLOWED = { ["Frostbolt"] = true, ["Cone of Cold"] = true, ["Chilled"] = true, ["Blizzard"] = true,
     ["Frost Shock"] = true, ["Hamstring"] = true, ["Crippling Poison"] = true, ["Wing Clip"] = true }
 
-E.stats = { casts = 0, lance_tail = 0, blink_away = 0, kites = 0 }
+E.stats = { casts = 0, lance_tail = 0, blink_away = 0, kites = 0, wards = 0, kicks = 0, racials = 0 }
 
-local st = { poly_t = -1e9 }
+local st = { poly_t = -1e9, away = nil }
 
 local function cast(name, me, target, why)
     if H.cast(name, me, target, why) then
@@ -98,6 +120,118 @@ local function melee_within(ctx, yd)
         if melee(e) and (e.dist or 99) <= yd and (not best or e.dist < best.dist) then best = e end
     end
     return best
+end
+
+local function nearest_enemy(ctx)
+    local best = nil
+    for _, e in ipairs(enemies(ctx)) do
+        if not best or (e.dist or 99) < (best.dist or 99) then best = e end
+    end
+    return best
+end
+
+--- "fire" / "frost" / nil: the school of spell `id` (core.spell_book.get_spell_school, common/enums).
+function E.school_of(id)
+    if type(id) ~= "number" then return nil end
+    local oke, en = pcall(require, "common/enums")
+    local F = oke and type(en) == "table" and en.spell_schools_flags or nil
+    if type(F) ~= "table" or type(F.contains) ~= "function" then return nil end
+    local oks, sch = pcall(core.spell_book.get_spell_school, id)
+    sch = oks and tonumber(sch) or nil
+    if not sch or sch <= 0 then return nil end
+    for key, nm in pairs({ fire = "Fire", frost = "Frost" }) do
+        if type(F[nm]) == "number" then
+            local okc, yes = pcall(F.contains, sch, F[nm])
+            if okc and yes == true then return key end
+        end
+    end
+    return nil
+end
+
+--- Is enemy row `e` casting at me (the cast's target, else its own target is me)?
+local function cast_at_me(e, me, ci)
+    if ci.at_me then return true end
+    return same(m(e.unit, "get_target"), me)
+end
+
+--- Frost / Fire Ward against an enemy Frost / Fire cast at us.
+local function wards(ctx, me)
+    for _, e in ipairs(enemies(ctx)) do
+        if (e.dist or 99) <= E.WARD_YD then
+            local ci = H.cast_info(e.unit, me)
+            if ci and cast_at_me(e, me, ci) then
+                local school = E.school_of(ci.id)
+                local ward = school == "fire" and "Fire Ward" or school == "frost" and "Frost Ward" or nil
+                if ward and not H.aura(me, ward) and cast(ward, me, nil, "incoming " .. school .. ": " .. tostring(ci.name)) then
+                    E.stats.wards = E.stats.wards + 1
+                    return true
+                end
+            end
+        end
+    end
+    return false
+end
+
+--- Counterspell: any interruptible enemy cast in range - heal, CC at us, a cast at us, the target's, any.
+local function counterspell(ctx, me, tgt)
+    local best, rank, why = nil, 99, nil
+    for _, e in ipairs(enemies(ctx)) do
+        if (e.dist or 99) <= E.CS_YD then
+            local ci = H.cast_info(e.unit, me)
+            if ci and ci.interruptible and ci.name ~= "" then
+                local r = (H.HEAL_NAMES[ci.name] and 1) or (A.CC_CASTS and A.CC_CASTS[ci.name] and cast_at_me(e, me, ci) and 2)
+                    or (cast_at_me(e, me, ci) and 3) or (same(e.unit, tgt) and 4) or 5
+                if r < rank then best, rank, why = e.unit, r, ci.name end
+            end
+        end
+    end
+    if best and cast("Counterspell", me, best, "interrupt: " .. tostring(why)) then
+        E.stats.kicks = E.stats.kicks + 1
+        return true
+    end
+    return false
+end
+
+--- Turn away from `from` (navsm.face_away) and Blink once facing away. True while turning (the tick
+--- is held for it, at most BLINK_TURN_S), or when Blink went out.
+local function blink_away(me, from, why, t)
+    if not from or not from.unit or not H.ready("Blink", me) then st.away = nil return false end
+    local c = A._facing_cos(me, from.unit)
+    if c ~= nil and c <= E.AWAY_COS then
+        if cast("Blink", me, nil, why) then
+            E.stats.blink_away = E.stats.blink_away + 1
+            st.away = nil
+            return true
+        end
+        return false
+    end
+    if not st.away or st.away.guid ~= tostring(from.guid) then st.away = { guid = tostring(from.guid), t = t } end
+    if t - st.away.t > E.BLINK_TURN_S then return false end
+    local nv = package.loaded["navsm"]
+    local p = m(from.unit, "get_position") or from.pos
+    if nv and type(nv.face_away) == "function" and p then pcall(nv.face_away, p, E.BLINK_TURN_S) end
+    return true
+end
+E._blink_away = blink_away
+
+--- Am I rooted, snared or trapped?
+local function snared(me)
+    return A._held(me) or H.any_aura(me, E.SNARES, true) ~= nil
+end
+
+--- Racials in combat: Eureka! (id 1259817, name from the spell book); Escape Artist out of a root / snare.
+local function racials(ctx, me, t)
+    if snared(me) and cast("Escape Artist", me, nil, "rooted / snared: break it, then Blink away") then
+        st.after_escape = t
+        E.stats.racials = E.stats.racials + 1
+        return true
+    end
+    local okn, eureka = pcall(core.spell_book.get_spell_name, E.EUREKA_ID)
+    if okn and type(eureka) == "string" and eureka ~= "" and cast(eureka, me, nil, "racial in combat") then
+        E.stats.racials = E.stats.racials + 1
+        return true
+    end
+    return false
 end
 
 --- How far our own Frostbolt cast is (0..1), or nil when we are not casting one.
@@ -157,8 +291,18 @@ function E.kite(me, ctx_enemies)
 end
 
 -- ----------------------------------------------------- control / peel ---
-local function control(ctx, me, tgt)
+local function control(ctx, me, tgt, t)
     local close = melee_within(ctx, E.MELEE_YD)
+    -- after Escape Artist: Blink away from the nearest enemy
+    if st.after_escape and t - st.after_escape < 3 then
+        if blink_away(me, nearest_enemy(ctx), "away after Escape Artist", t) then return true end
+    else
+        st.after_escape = nil
+    end
+    -- a melee frozen beside us (our Frost Nova): turn away and Blink out of its reach
+    local nova_held = melee_within(ctx, E.FROST_NOVA_YD + 1)
+    if nova_held and frozen(nova_held.unit) and not A._held(me)
+        and blink_away(me, nova_held, "Frost Nova held it - away from the melee", t) then return true end
     -- held with melee beside us: Blink out (not facing it)
     if close and A._held(me) then
         local c = A._facing_cos(me, close.unit)
@@ -166,7 +310,7 @@ local function control(ctx, me, tgt)
     end
     -- Frost Nova the melee on us (Cold Snap brings it back)
     if close and close.dist <= E.FROST_NOVA_YD and not frozen(close.unit) and not A._cc_near(ctx, E.AOE_SAFE_YD) then
-        if cast("Frost Nova", me, nil, "melee on us: root, then away to max range") then return true end
+        if cast("Frost Nova", me, nil, "melee on us: root, then Blink away") then return true end
         if H.known("Frost Nova") and not H.ready("Frost Nova", me) and H.hp(me) < E.COLD_SNAP_HP
             and cast("Cold Snap", me, nil, "Frost Nova again") then
             if type(H.forget_cooldown) == "function" then
@@ -192,6 +336,9 @@ local function control(ctx, me, tgt)
         local c = A._facing_cos(me, close.unit)
         if c ~= nil and c >= E.CONE_ANGLE and cast("Cone of Cold", me, nil, "slow the melee in front") then return true end
     end
+    -- a melee at the door, Nova down and Cone spent or behind us: Blink away before it is in melee reach
+    if close and not frozen(close.unit) and not H.ready("Frost Nova", me) and not A._held(me)
+        and blink_away(me, close, "melee closing, Frost Nova down - away", t) then return true end
     return false
 end
 
@@ -244,10 +391,12 @@ function E.tick(ctx)
     if H.casting(me) then return false end
 
     if E.upkeep(me, ctx.in_combat == true and tgt ~= nil) then return true end
+    if ctx.in_combat and wards(ctx, me) then return true end                      -- 3.21.0: instant, first
     if ctx.in_combat and H.hp(me) < E.ICE_BLOCK_HP and melee_within(ctx, 30)
         and not H.aura(me, "Ice Block") and cast("Ice Block", me, nil, "low - immune and reset") then return true end
-    if ctx.in_combat and control(ctx, me, tgt) then return true end
-    if ctx.in_combat and A._counterspell(ctx, me, tgt) then return true end
+    if ctx.in_combat and control(ctx, me, tgt, t) then return true end
+    if ctx.in_combat and counterspell(ctx, me, tgt) then return true end
+    if ctx.in_combat and racials(ctx, me, t) then return true end
     if ctx.in_combat and polymorph(ctx, me, tgt, t) then return true end
     if ctx.in_combat and A._mana(ctx, me, t) then return true end
     if not tgt then return false end
@@ -287,7 +436,7 @@ function E.trinket_gate(ctx)
 end
 
 function E.reset()
-    st = { poly_t = -1e9 }
+    st = { poly_t = -1e9, away = nil }
     if type(A.reset) == "function" then A.reset() end
 end
 
@@ -296,7 +445,7 @@ E.spells = {
     ["Ice Barrier"] = true, ["Ice Block"] = true, ["Blink"] = true, ["Frost Nova"] = true,
     ["Cold Snap"] = true, ["Cone of Cold"] = true, ["Counterspell"] = true, ["Polymorph"] = true,
     ["Ice Lance"] = true, ["Frostbolt"] = true, ["Arcane Missiles"] = true, ["Fire Blast"] = true,
-    ["Evocation"] = true,
+    ["Evocation"] = true, ["Frost Ward"] = true, ["Fire Ward"] = true, ["Escape Artist"] = true,
 }
 
 return E

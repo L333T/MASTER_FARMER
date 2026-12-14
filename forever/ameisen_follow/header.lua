@@ -205,7 +205,22 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- while within 8 yd of where it was last in reach (LOCK_GRACE_S / LOCK_SLACK_YD; 2.97 kept).
 -- Capping (installed addon) reads UI widgets, map POIs and CHAT_MSG_BG_SYSTEM_* - none is delivered by
 -- the Sylvanas core (stub core.lua:146 event list), so no Capping data is read at run time.
-plugin["version"] = "3.20.0"
+-- 3.21.0 (user 2026-12-13: movement "defend flag carrier, Stay with party attack with party, attack a close
+-- enemy target that has no allies"; Frost Mage Counterspell / Frost + Fire Ward / Nova then Blink facing away /
+-- racials Eureka! 1259817 + Escape Artist 20589): pvp.lua tactic_pick - a fresh target is the PARTY FOCUS (2+
+-- raid members target it) or a LONE enemy (no enemy player within 15 yd, within 30 yd), after the flag
+-- carriers, kill targets and healers; the 3.20.0 keeps / grace stay. rot_mage_frost: wards on an enemy
+-- Fire / Frost cast at us (get_spell_school), Counterspell any interruptible cast within 30 yd, Nova then
+-- navsm.face_away + Blink once facing away (1.5 s turn limit), Blink away from a melee with Nova and Cone
+-- spent, Escape Artist out of a root / snare then Blink away, Eureka! in combat. spells.lua scans both
+-- racial ids and starts their boxes ON. navsm.face_away turns only in the combat hold (never mid-walk).
+-- 3.22.0 (user 2026-12-13: "Ensure player doesnt attempt to target or attack enemy targets that is not in LoS
+-- of the player, ensure the players are not underground"): pvp.lua - within 45 yd a new target must be in line
+-- of sight (H.in_sight), a held target out of sight for 2.5 s is dropped, the game target is selected only
+-- in range AND in sight; players under the ground (coords_helper:get_terrain_height from above lands over
+-- 6 yd above them and no floor under their feet) are left out of the scan - never targeted, chased or
+-- followed; skipped while the rays are off for the session.
+plugin["version"] = "3.22.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 

@@ -242,9 +242,15 @@ local function base_cd_ms(id)
     return 0
 end
 
+-- 3.21.0: racials whose box starts ON (see EXTRA_IDS below)
+local ON_IDS = { [1259817] = "cooldown", [20589] = "racial" }
+
 ---Role and default box state for a family. First matching rule wins.
 local function classify(fam)
     local n = fam.name
+    for _, rid in ipairs(fam.ranks or {}) do
+        if ON_IDS[rid] then return ON_IDS[rid], true end         -- 3.21.0: Eureka! / Escape Artist on
+    end
     if PVP_ON[n] then return PVP_ON[n], true end
     if PVP_ON[n] == false then return "none", false end
     for i = 1, #HEALS do
@@ -288,6 +294,11 @@ local function tbc_ids()
     return probe.ids(safe(function() return me:get_class() end), safe(function() return me:get_race_id() end))
 end
 
+-- 3.21.0 (user 2026-12-13: "Always use Racials during combat ... Eureka! spellID: 1259817 ... Escape
+-- Artist spellid: 20589"): asked about by id on every scan (data/tbc_spells is shared with the frozen
+-- products and is not edited), and their boxes start ON.
+local EXTRA_IDS = { 1259817, 20589 }
+
 local function scan()
     local raw = safe(function() return core.spell_book.get_spells() end)
     if type(raw) ~= "table" then return end
@@ -295,6 +306,10 @@ local function scan()
     for _, id in pairs(raw) do
         id = tonumber(id)
         if id and not in_cand[id] then in_cand[id] = true; cand[#cand + 1] = id end
+    end
+    for i = 1, #EXTRA_IDS do
+        local id = EXTRA_IDS[i]
+        if not in_cand[id] then in_cand[id] = true; cand[#cand + 1] = id end
     end
     local tids = tbc_ids()
     if tids then

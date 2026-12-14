@@ -1867,6 +1867,17 @@ function M.follow(ally_unit, ally_name, t)
 end
 
 --- Nothing to walk to (no ally, an enemy near, resting, mounting): follow off, walk stopped.
+-- 3.21.0: face away from `pos` (a table with x / y) for `secs` s while holding in combat. Only the
+-- combat hold turns (never during a walk, AGENTS.md section 5); the caller casts once it reads the facing.
+local away = { pos = nil, till = -1e9 }
+function M.face_away(pos, secs)
+    if type(pos) ~= "table" or type(pos.x) ~= "number" or type(pos.y) ~= "number" then return false end
+    local okt, t = pcall(core.time)
+    away.pos, away.till = { x = pos.x, y = pos.y, z = pos.z }, (okt and t or 0) + (tonumber(secs) or 1.5)
+    return true
+end
+function M.facing_away() return away.pos ~= nil end
+
 function M.hold_idle(why)
     local c = client()
     unlock()                                 -- 2.7.1: no look lock / cast pause left behind
@@ -1949,8 +1960,31 @@ function M.combat(o, t)
         if not S.moving(c) then
             -- 2.11.2: look_at_position holds a vec3 copy - nothing goes stale
             local fp = o.pos and m(o.unit, "is_valid") == true and xyz(o.pos) or nil
+            -- 3.21.0 FACE AWAY (rot_mage_frost: Blink away from a melee): while asked, the look point is
+            -- mirrored through the player - straight away from `away.pos` - and taken at once (no turn rate)
+            local away_on = away.pos ~= nil and t < away.till
+            if away_on then
+                local mp0 = m(p, "get_position")
+                if mp0 then
+                    local dx0, dy0 = mp0.x - away.pos.x, mp0.y - away.pos.y
+                    local l0 = math.sqrt(dx0 * dx0 + dy0 * dy0)
+                    if l0 > 0.1 then
+                        fp = { x = mp0.x + dx0 / l0 * 10, y = mp0.y + dy0 / l0 * 10, z = mp0.z or fp and fp.z or 0 }
+                    end
+                end
+            elseif away.pos then
+                away.pos = nil
+            end
             if not fp then
                 unlock()
+            elseif away_on then
+                local v = fp
+                if vec3 and type(vec3.new) == "function" then
+                    local okv, vv = pcall(vec3.new, fp.x, fp.y, fp.z)
+                    if okv and vv then v = vv end
+                end
+                look.t, look.angle = t, nil
+                look.locked = mh_call("look_at_position", LOOK_LOCK, 0, v)
             elseif t - look.t >= LOOK_REFRESH then
                 local mp = m(p, "get_position")
                 if mp then

@@ -39,7 +39,7 @@ local bmtravel = require("bmtravel")
 
 local window = {}
 
-local VERSION = "3.20.0"
+local VERSION = "3.22.0"
 local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
 local ROW = 32
 local GAP = 7
