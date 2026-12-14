@@ -86,6 +86,9 @@ local ROAM_S, ROAM_MAX_S, ROAM_MIN_YD = 6, 12, 15    -- 2.3.5 / 2.5.0: idle 6 s 
 local CLUSTER_YD, STICKY, FOLLOW_SLACK = 20, 15, 4
 local ROSTER_S = 2.0
 local KEEP_EXTRA = 10
+local LOCK_GRACE_S = 4                   -- 3.20.0: s a target lock outlives its last in-reach update
+local LOCK_SLACK_YD = 8                  -- 3.20.0: ...while no more than this past where it was in reach
+M.LOCK_GRACE_S, M.LOCK_SLACK_YD = LOCK_GRACE_S, LOCK_SLACK_YD
 -- Visible raid carriers remain eligible beyond ordinary follow distances.
 -- 2.11.3 PATHING INTO CASTING RANGE - HARDCODED (user: "HARDCODE the settings for
 -- pathing into casting range of enemy target"). No menu slider and no class / spec
@@ -801,6 +804,14 @@ end
 -- eats / drinks there; seated, it gets up only when the pack is past REST_LEAVE_YD.
 local PACK_IN_YD, PACK_OUT_YD, PACK_KEEP_YD = 6, 10, 25
 local PACK_FIGHT_YD, PACK_FIGHT_PTS, PACK_FIGHT_MAX = 30, 60, 4
+-- 3.20.0 (user 2026-12-13: "Check logs player swapping pathing too much not completing a path"; log
+-- 2026-12-13 20:09 WSG: a new 1-player "pack" every 3-4 s, alternating ends of the map 200-360 yd away,
+-- every swap a new walk). The followed ally (its GUID) is kept for KEEP_MIN_S whatever its pack size or
+-- state; after that a pack replaces it only with PACK_SWITCH_PTS more score (half a member: a pack one
+-- bigger still wins, a lone ally only when 100 yd nearer); the
+-- distance counts PACK_DIST_PTS per yd (was 0.2: 300 yd cost 60, less than one enemy at the cluster).
+local PACK_SWITCH_PTS, PACK_DIST_PTS = 50, 0.5
+M.PACK_SWITCH_PTS, M.PACK_DIST_PTS = PACK_SWITCH_PTS, PACK_DIST_PTS
 local HOLD_RECENT_S = 45
 local REST_NEAR_YD, REST_LEAVE_YD = 8, 20
 M.PACK_IN_YD, M.PACK_OUT_YD, M.HOLD_RECENT_S = PACK_IN_YD, PACK_OUT_YD, HOLD_RECENT_S
@@ -900,25 +911,57 @@ local function pick_pack(t)
     if #list == 0 then list, priority = holding, "holding" end
     if #list == 0 then st.pack = nil return nil end
     local prev = st.pack
-    -- the 30 s rule: the pack followed is kept while 2+ members are still near its centre
-    if prev and prev.center and prev.priority == priority and not prev.fc and t - (st.pack_since or -1e9) < KEEP_MIN_S then
-        local near = {}
-        for _, a in ipairs(list) do if flat(a.pos, prev.center) <= CLUSTER_YD then near[#near + 1] = a end end
-        if #near >= 2 then
-            st.pack = make_pack(near)
-            st.pack.priority = priority
-            st.pack.fight = fight_at(st.pack.center)
-            return st.pack
-        end
-    end
-    local best, bscore, bfight = nil, nil, 0
-    for _, a in ipairs(list) do
+    local function score_of(a)
         local members = {}
         for _, b in ipairs(list) do if flat(a.pos, b.pos) <= CLUSTER_YD then members[#members + 1] = b end end
         local fight = fight_at(a.pos)                             -- 2.64.0: enemies at this cluster
         -- the size first, then the fight there, then the nearer
-        local score = #members * 100 + fight * PACK_FIGHT_PTS - pack_distance(a, t) * 0.2
+        return #members * 100 + fight * PACK_FIGHT_PTS - pack_distance(a, t) * PACK_DIST_PTS, members, fight
+    end
+    -- 3.20.0 the followed ally: found again by GUID in any of the three lists (fighting, moving, holding)
+    -- every candidate ally once (list may BE the moving / holding table)
+    local all, seen = {}, {}
+    for _, l in ipairs({ list, moving, holding }) do
+        for _, a in ipairs(l) do
+            local k = tostring(a.guid)
+            if not seen[k] then seen[k] = true all[#all + 1] = a end
+        end
+    end
+    local anchor = nil
+    if prev and prev.guid and not prev.fc then
+        -- 2.93: a fight takes priority at once - while allies fight, only a fighting ally is kept
+        for _, l in ipairs({ priority == "combat" and list or all }) do
+            for _, a in ipairs(l) do
+                if tostring(a.guid) == tostring(prev.guid) then anchor = a break end
+            end
+            if anchor then break end
+        end
+    end
+    local function keep(a)
+        local members = {}
+        for _, b in ipairs(all) do if flat(a.pos, b.pos) <= CLUSTER_YD then members[#members + 1] = b end end
+        local kp = make_pack(members)
+        kp.unit, kp.pos, kp.guid = a.unit, a.pos, a.guid          -- the same ally stays the goal
+        kp.priority, kp.fight = priority, fight_at(a.pos)
+        st.pack = kp
+        return kp
+    end
+    -- the 30 s rule: the ally followed is kept (alone or not, fighting or not) while it is in sight
+    if anchor and t - (st.pack_since or -1e9) < KEEP_MIN_S then return keep(anchor) end
+    local best, bscore, bfight = nil, nil, 0
+    for _, a in ipairs(list) do
+        local score, members, fight = score_of(a)
         if not bscore or score > bscore then best, bscore, bfight = members, score, fight end
+    end
+    -- after it: only a clearly better pack replaces the ally followed (one more member's worth)
+    if anchor then
+        local kn = 0
+        for _, b in ipairs(all) do if flat(anchor.pos, b.pos) <= CLUSTER_YD then kn = kn + 1 end end
+        local kscore = kn * 100 + fight_at(anchor.pos) * PACK_FIGHT_PTS - pack_distance(anchor, t) * PACK_DIST_PTS
+        if not bscore or bscore < kscore + PACK_SWITCH_PTS then
+            st.pack_since = t                                     -- another KEEP_MIN_S with it
+            return keep(anchor)
+        end
     end
     local pack = make_pack(best)
     pack.fight, pack.priority = bfight, priority
@@ -1279,7 +1322,16 @@ local function tick_inner(me, t)
         -- A chase lock must not carry us past an enemy we can fight here.
         -- Preserve the lock while it is attackable from this position; otherwise
         -- let the normal in-range ranking choose the encounter before travelling.
-        if locked and not reaches(locked) then
+        -- 3.20.0 (same log: a new target every 2-3 s, each "out of reach or sight" at 36-39 yd): the
+        -- lock is kept LOCK_GRACE_S after it was last in reach - a caster at max range and a strafing
+        -- enemy cross the band edge every few updates; only a lock out of reach that long gives way
+        -- (2.97 still holds: an enemy that ran LOCK_SLACK_YD past where it was last in reach is let go)
+        if locked and reaches(locked) then
+            st.lock_ok_guid, st.lock_ok_t, st.lock_ok_dist = tostring(locked.guid), t, locked.dist
+        end
+        local in_grace = locked and st.lock_ok_guid == tostring(locked.guid)
+            and t - (st.lock_ok_t or -1e9) < LOCK_GRACE_S and locked.dist <= (st.lock_ok_dist or 0) + LOCK_SLACK_YD
+        if locked and not in_grace and not reaches(locked) then
             for _, e in ipairs(st.enemies) do
                 if not navsm.unreachable(e.guid) and reaches(e) then
                     locked = nil

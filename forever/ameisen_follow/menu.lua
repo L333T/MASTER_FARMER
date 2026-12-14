@@ -169,8 +169,8 @@ function menu.render()
             w.trinkets:render("Use trinkets", "On-use trinkets in combat; the PvP trinket breaks crowd control")
             w.astar:render("Approach A* (off-mesh enemies)", "When AXIOM cannot reach an enemy player within 15 yards (off its navmesh), "
                 .. "search a short local path with game raycasts and close in through AXIOM. On by default.")
-            w.anti_afk:render("Anti-AFK", "A short forward nudge after 60 s standing still "
-                .. "(never in combat, casting or walking)")
+            w.anti_afk:render("Anti-AFK", "Clears the AFK status every 30 s (core.input.clear_afk) "
+                .. "while Auto BG runs")
             -- 2.29.0: no Follow distance - the bot moves with the raid pack (pvp.lua RAID PACK)
             w.mount_over:render("Mount over (yd)", "Mount before walking farther than this")
         end)

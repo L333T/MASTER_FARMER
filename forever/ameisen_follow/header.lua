@@ -188,7 +188,24 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- Cone of Cold on an unslowed melee in front; Counterspell; Polymorph (healer healing, second melee or
 -- second enemy on us); Shatter Ice Lance; FoF x2 Frostbolt then Ice Lance; FoF before Missile Barrage;
 -- Frostbolt filler; Fire Blast only under 20 % (shares Ice Lance's cooldown); mana gems / Evocation.
-plugin["version"] = "3.17.0"
+-- 3.18.0 (user 2026-12-13: "Edit auto_bg GUI adjust the look to match the polestar_party GUI. Edit the pop-up
+-- window to a smaller size, and scales correctly when game window is smaller"): window.lua uses Polestar
+-- Party's tab palette (gold / mute / blue heads) and its spell list (tick rows, row click toggles). The stats
+-- pop-up is Polestar's mini window: 236 x 132 at 1080 p (was 300 x 200), scaled by min(w/1920, h/1080)
+-- between 0.7 and 1 (2.72 GREW it on small screens), kept on screen, Stop + GUI (main window beside it).
+-- 3.19.0 (user 2026-12-13: "Edit the Anti-Afk logic to use ... core.input.clear_afk", then "Replace the
+-- nudge"): afk.lua calls core.input.clear_afk() every 30 s while Auto BG runs; the forward-key nudge is gone.
+-- The live stub marks clear_afk deprecated (the client re-raises the flag; only real input resets the kick timer).
+-- 3.20.0 (user 2026-12-13: "Check logs player swapping pathing too much not completing a path"; log
+-- 001multi/.../session_2026-12-13_20-09-34.log, WSG on 3.14.0): (1) the raid pack flipped every 3-4 s
+-- between lone allies at opposite ends (200-360 yd) because the 30 s keep needed 2+ members near the old
+-- centre AND an unchanged state - pvp.lua pick_pack now keeps the followed ally by GUID for 30 s (a fight
+-- still takes over at once, 2.93), then switches only for 50 more score, and distance counts 0.5 / yd.
+-- (2) the target flipped every 2-3 s at the 36 yd band edge - the lock now survives 4 s out of reach
+-- while within 8 yd of where it was last in reach (LOCK_GRACE_S / LOCK_SLACK_YD; 2.97 kept).
+-- Capping (installed addon) reads UI widgets, map POIs and CHAT_MSG_BG_SYSTEM_* - none is delivered by
+-- the Sylvanas core (stub core.lua:146 event list), so no Capping data is read at run time.
+plugin["version"] = "3.20.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 

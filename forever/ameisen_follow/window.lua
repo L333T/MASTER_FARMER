@@ -39,16 +39,19 @@ local bmtravel = require("bmtravel")
 
 local window = {}
 
-local VERSION = "3.17.0"
+local VERSION = "3.20.0"
 local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
 local ROW = 32
 local GAP = 7
 
-local COL_TEXT = color.new(250, 248, 255, 255)   -- 3.12.0: Polestar theme text_primary
-local COL_MUTE = color.new(199, 194, 213, 255)   -- text_secondary
-local COL_ON   = color.new(80, 200, 90, 255)     -- success
-local COL_OFF  = color.new(210, 70, 70, 255)     -- danger
-local COL_GOLD = color.new(201, 176, 255, 255)   -- accent (section titles)
+-- 3.18.0 (user 2026-12-13: "adjust the look to match the polestar_party GUI"): Polestar Party's
+-- tab palette (gui.lua class tab / mini pop-up): gold text, muted grey, blue section heads
+local COL_TEXT = color.new(232, 222, 196, 255)   -- Polestar gold (spell names, values)
+local COL_MUTE = color.new(150, 142, 128, 255)   -- Polestar mute (labels, notes)
+local COL_ON   = color.new(90, 210, 110, 255)    -- Polestar ok_col
+local COL_OFF  = color.new(230, 120, 120, 255)   -- Polestar stopped red
+local COL_HEAD = color.new(96, 150, 235, 255)    -- Polestar section head blue
+local COL_WARN = color.new(220, 176, 56, 255)    -- Polestar warn
 
 local TABS = {
     { id = "general",  label = "General" },
@@ -102,7 +105,7 @@ mf:adopt("combobox", "auto_bg_battleground", W.battleground, { tab = "bg", label
 mf:adopt("slider_int", "auto_bg_accept_wait", W.accept_wait, { tab = "bg", label = "Accept Delay (s)",
     min = 0, max = 60, tooltip = "Seconds the Enter Battle pop-up waits before it is accepted. 0 = at once" })
 mf:adopt("checkbox", "auto_bg_anti_afk", W.anti_afk, { tab = "general", label = "Anti-AFK",
-    tooltip = "A short forward nudge after 60 s standing still (never in combat, casting or walking)" })
+    tooltip = "Clears the AFK status every 30 s (core.input.clear_afk) while Auto BG runs. No key is pressed" })
 -- Completed matches leave after shutdown and a continuous idle hold; no manual exit toggle.
 
 mf:adopt("checkbox", "auto_bg_trinkets", W.trinkets, { tab = "combat", label = "Use Trinkets",
@@ -178,7 +181,7 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     -- 3.13.0 (user: "Add previous NPC battle masters into the 'Battleground' Tab"): the
     -- battlemasters set before (bg.history, newest first). Use makes one current again;
     -- Forget drops it from the list. Both are queued actions run on the update tick.
-    text(win, x + 2, y + 6, COL_GOLD, "Previous Battlemasters")
+    text(win, x + 2, y + 6, COL_HEAD, "Previous Battlemasters")
     y = y + 28
     local hist = st.bm_history or {}
     if #hist == 0 then
@@ -204,7 +207,7 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     -- with AXIOM (bmtravel, the Navigation tab's trip) and sets that battlemaster on arrival -
     -- its map is read there. Auto BG must be stopped; the side is the Navigation tab's Faction.
     y = y + 10
-    text(win, x + 2, y + 6, COL_GOLD, "City Battlemasters")
+    text(win, x + 2, y + 6, COL_HEAD, "City Battlemasters")
     local side = st.bm_side
     text(win, x + 190, y + 7, COL_MUTE, side == "H" and "Horde" or side == "A" and "Alliance"
         or "side unknown - choose the Faction on the Navigation tab")
@@ -236,50 +239,57 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     return y + 30 - y0
 end)
 
+-- 3.18.0: Polestar Party's spell list - one row per spell: a tick box, the name, on / off at the
+-- right, the row lit under the mouse; a click on the row toggles it (queued action, as before)
+local SPELL_ROW, SPELL_HEAD = 22, 24
 mf:on_tab("spells", function(win, x, y, w, h, self)
     local y0 = y
     local st = menu.status()
-    text(win, x + 2, y + 6, st.dedicated and COL_ON or COL_GOLD, st.spec)
-    y = y + 26
-    if self:draw_action(win, { label = "Rescan Spellbook" }, x, y + 4, 180, 30) then
+    local rows = spells.rotation_rows()
+    local ticked = 0
+    for i = 1, #rows do if spells.enabled(rows[i]) then ticked = ticked + 1 end end
+    text(win, x + 10, y + 6, st.dedicated and COL_ON or COL_WARN,
+        after_colon(st.spec) .. (#rows > 0 and string.format(" - %d of %d spells ticked", ticked, #rows) or ""))
+    if self:draw_action(win, { label = "Rescan Spellbook" }, x + w - 190, y, 180, 28) then
         menu.push_action("rescan")
     end
-    y = y + 42
-    text(win, x + 2, y, COL_MUTE, "Current rotation spells only. ON allows use; OFF blocks rotation use.")
-    text(win, x + 2, y + 18, COL_MUTE, "The rotation chooses timing, range and targets. Enabling a spell does not force a cast.")
-    y = y + 44
-    local rows = spells.rotation_rows()
+    text(win, x + 10, y + 26, COL_MUTE, "Click a spell to tick or untick it. The rotation still picks timing, range and targets.")
+    y = y + 50
     if #rows == 0 then
-        text(win, x + 2, y, COL_MUTE, "No rotation spells available yet. Waiting for the player and spellbook.")
+        text(win, x + 10, y, COL_WARN, "No rotation spells yet - waiting for the player and spellbook.")
         return y + 24 - y0
     end
-    local bw = math.floor((w - GAP) / 2)
-    local function draw_rows(list, y0r)
+    local function draw_rows(list)
         for i = 1, #list do
             local fam = list[i]
-            local k = i - 1
-            local cx = (k % 2 == 0) and x or (x + bw + GAP)
-            local cy = y0r + math.floor(k / 2) * (ROW + GAP)
-            local en = spells.enabled(fam)
-            local label = (en and "ON  " or "OFF  ") .. fam.name
-            if self:draw_action(win, { label = label, style = en and "start" or nil }, cx, cy, bw, ROW) then
-                menu.push_action("spell:" .. tostring(fam.key))
+            local on = spells.enabled(fam)
+            local rmin, rmax = vec2.new(x + 10, y), vec2.new(x + w - 10, y + SPELL_ROW - 2)
+            if self:rect_hovered(win, rmin, rmax) then
+                pcall(function() win:render_rect_filled(rmin, rmax, color.new(52, 58, 72, 120), 3.0) end)
             end
+            local bmin, bmax = vec2.new(x + 16, y + 3), vec2.new(x + 28, y + 15)
+            pcall(function()
+                win:render_rect_filled(bmin, bmax, on and color.new(90, 210, 110, 220) or color.new(38, 40, 48, 220), 2.0)
+                win:render_rect(bmin, bmax, color.new(120, 130, 150, 220), 2.0, 1.0)
+            end)
+            text(win, x + 36, y + 2, on and COL_TEXT or COL_MUTE, tostring(fam.name))
+            text(win, x + w - 52, y + 2, on and COL_ON or COL_MUTE, on and "on" or "off")
+            if self:rect_clicked(win, rmin, rmax) then menu.push_action("spell:" .. tostring(fam.key)) end
+            y = y + SPELL_ROW
         end
-        return y0r + math.ceil(#list / 2) * (ROW + GAP)
     end
     -- 2.11.0: a Shaman's book is drawn in groups. Other classes stay one list.
     local sections = spells.sections()
     if sections then
-        for s = 1, #sections do
-            text(win, x + 2, y + 4, COL_GOLD, sections[s].title)
-            y = y + 22
-            y = draw_rows(sections[s].rows, y)
+        for si = 1, #sections do
+            text(win, x + 10, y + 2, COL_HEAD, string.format("%s  (%d)", sections[si].title, #sections[si].rows))
+            y = y + SPELL_HEAD
+            draw_rows(sections[si].rows)
             y = y + 6
         end
         return y - y0
     end
-    y = draw_rows(rows, y)
+    draw_rows(rows)
     return y - y0
 end)
 
@@ -297,7 +307,7 @@ mf:on_tab("nav", function(win, x, y, w, h, self)
     text(win, x + 2, y, busy and COL_ON or COL_TEXT, tostring(st.trip_status or bmtravel.status))
     y = y + 20
     if st.trip_target then
-        text(win, x + 2, y, COL_GOLD, "Destination: " .. tostring(st.trip_target))
+        text(win, x + 2, y, COL_HEAD, "Destination: " .. tostring(st.trip_target))
         y = y + 20
     end
     if st.trip_progress then
@@ -320,7 +330,7 @@ mf:on_tab("general", function(win, x, y, w, h, self)
         { "State", after_colon(st.state), COL_TEXT },
         { "Battlemaster", after_colon(st.bm), st.bm_set and COL_ON or COL_OFF },
         { "Battleground", tostring(st.battleground or menu.battleground_name()), COL_TEXT },
-        { "Rotation", after_colon(st.spec), st.dedicated and COL_ON or COL_GOLD },
+        { "Rotation", after_colon(st.spec), st.dedicated and COL_ON or COL_HEAD },
         { "Navigation", after_colon(st.nav), st.nav_ok and COL_ON or COL_OFF },
         { "Battles", after_colon(st.score), COL_TEXT },
     }
@@ -365,11 +375,27 @@ mf:set_actions({
 })
 
 -- ------------------------------------------------------------ stats pop-up --
-local POP_W, POP_H = 300, 200
-local pop = { win = core.menu.window("auto_bg_stats_popup"), on = false, was_running = false, shown = false, closing = false }
+-- 3.18.0 (user 2026-12-13: "Edit the pop-up window to a smaller size, and scales correctly when
+-- game window is smaller"): Polestar Party's mini status window - 236 x 132 at a 1080 p game
+-- window, shrunk with the window (never grown: the 2.72 rule made it LARGER on small screens),
+-- kept on screen. Stop (red) and GUI (blue, the main window beside the pop-up) as in Polestar;
+-- X stops Auto BG and closes the product as before.
+local POP_W, POP_H = 236, 132
+local POP_REF_W, POP_REF_H = 1920, 1080          -- the screen the base size is drawn for
+local POP_MIN_SCALE = 0.7                        -- below this the 14 px text stops being readable
+local pop = { win = core.menu.window("auto_bg_stats_popup"), on = false, was_running = false, shown = false,
+    closing = false, show_main = false, forced = false }
 pcall(function() pop.win:set_initial_size(vec2.new(POP_W, POP_H)) end)
-pcall(function() pop.win:set_initial_position(vec2.new(80, 180)) end)
+pcall(function() pop.win:set_initial_position(vec2.new(80, 40)) end)    -- clear of the main window
 window.pop = pop
+
+--- The pop-up's scale for this screen: 1 at 1920 x 1080 and above, smaller with the game window.
+function window.pop_scale(screen)
+    local sx = screen and tonumber(screen.x) or nil
+    local sy = screen and tonumber(screen.y) or nil
+    if not sx or not sy or sx <= 0 or sy <= 0 or sx ~= sx or sy ~= sy then return 1 end
+    return math.max(POP_MIN_SCALE, math.min(1, sx / POP_REF_W, sy / POP_REF_H))
+end
 
 local function fmt_elapsed(sec)
     sec = math.max(0, math.floor(sec or 0))
@@ -384,9 +410,25 @@ local function hide_pop()
 end
 
 local function restore_main()
-    pop.on = false
+    pop.on, pop.show_main = false, false
     hide_pop()
     menu.set_show_window(true)
+end
+
+--- Keep the pop-up's title on screen (a saved spot from a larger game window): force it back once.
+local function keep_on_screen(win, screen, w, h)
+    if pop.forced then
+        pcall(function() win:stop_forcing_position() end)
+        pop.forced = false
+    end
+    if not screen or type(screen.x) ~= "number" or screen.x < 200 or screen.y < 200 then return end
+    local okp, p = pcall(function() return win:get_position() end)
+    if not okp or type(p) ~= "table" or type(p.x) ~= "number" then return end
+    if p.x >= 0 and p.y >= 0 and p.x + w <= screen.x and p.y + h <= screen.y then return end
+    local nx = math.max(0, math.min(p.x, screen.x - w))
+    local ny = math.max(0, math.min(p.y, screen.y - h))
+    pcall(function() win:force_next_begin_window_pos(vec2.new(nx, ny)) end)
+    pop.forced = true
 end
 
 local function draw_pop()
@@ -397,29 +439,28 @@ local function draw_pop()
         pop.shown = true
     end
     -- Popup-local scale; never change the player's global WoW uiScale CVar.
-    -- Keep text readable: never shrink below the physical-pixel layout.
     local ok_screen, screen = pcall(core.graphics.get_screen_size)
-    local height = ok_screen and screen and tonumber(screen.y) or 768
-    if not height or height <= 0 or height ~= height then height = 768 end
-    local scale = math.max(1, 768 / math.min(height, 1200)) -- readable physical-pixel minimum
-    local function pos(x, y) return vec2.new(math.floor(x * scale + 0.5), math.floor(y * scale + 0.5)) end
+    if not ok_screen then screen = nil end
+    local scale = window.pop_scale(screen)
+    local function px(v) return math.floor(v * scale + 0.5) end
+    local function pos(x, y) return vec2.new(px(x), px(y)) end
+    keep_on_screen(win, screen, px(POP_W), px(POP_H))
     pcall(function() win:force_window_size(pos(POP_W, POP_H)) end)
     pcall(function() win:set_next_window_padding(vec2.new(0, 0)) end)
     local st = menu.status()
     local c = st.counts or { kills = 0, deaths = 0, joined = 0, played = 0, won = 0, total = {} }
     local okt, t = pcall(core.time)
     local elapsed = c.since and okt and fmt_elapsed(t - c.since) or "00:00:00"
-    local close, stop = false, false
-    local function label(x, y, size, col, value)
-        win:render_text_custom_size(FONT_SMALL, pos(x, y), col, size * scale, tostring(value))
+    local close, stop, gui = false, false, false
+    local TS = 14                                    -- base text size (Polestar's small font)
+    local function label(x, y, col, value, size)
+        win:render_text_custom_size(FONT_SMALL, pos(x, y), col, (size or TS) * scale, tostring(value))
     end
-    local function fit(value, size, width)
-        local value = tostring(value or "-")
-        local function too_wide(str)
-            return win:get_text_size_custom(FONT_SMALL, size * scale, str).x > width * scale
-        end
-        if not too_wide(value) then return value end
-        while #value > 0 and too_wide(value .. "...") do
+    local function wide(value, size) return win:get_text_size_custom(FONT_SMALL, (size or TS) * scale, value).x / scale end
+    local function fit(value, width)
+        value = tostring(value or "-")
+        if wide(value) <= width then return value end
+        while #value > 0 and wide(value .. "...") > width do
             -- Trim one UTF-8 codepoint, keeping localized player names valid.
             local start = #value
             while start > 1 and value:byte(start) >= 128 and value:byte(start) < 192 do start = start - 1 end
@@ -427,41 +468,44 @@ local function draw_pop()
         end
         return value .. "..."
     end
+    local function button(x0, y0, x1, y1, fill, lit, edge, text_s)
+        local bmin, bmax = pos(x0, y0), pos(x1, y1)
+        local hover = win:is_mouse_hovering_rect(bmin, bmax) == true
+        win:render_rect_filled(bmin, bmax, hover and lit or fill, 4.0 * scale)
+        win:render_rect(bmin, bmax, edge, 4.0 * scale, 1.0)
+        label((x0 + x1) / 2 - wide(text_s) / 2, y0 + 5, COL_TEXT, text_s)
+        return win:is_rect_clicked(bmin, bmax) == true
+    end
     win:begin(WE.window_resizing_flags.NO_RESIZE, false,
-        color.new(20, 24, 32, 160), color.new(76, 87, 106, 150), WE.window_cross_visuals.NO_CROSS,
+        color.new(22, 24, 30, 240), color.new(96, 150, 235, 200), WE.window_cross_visuals.NO_CROSS,
         function()
-            label(12, 7, 18, COL_GOLD, "Master Farmer - Auto BG")
-            local xmin, xmax = pos(270, 5), pos(294, 29)
-            local xhover = win:is_mouse_hovering_rect(xmin, xmax)
-            if xhover then win:render_rect_filled(xmin, xmax, color.new(107, 47, 56, 165), 5 * scale) end
-            label(276, 6, 20, xhover and COL_TEXT or COL_MUTE, "X")
-            close = win:is_rect_clicked(xmin, xmax)
-            label(12, 36, 18, COL_MUTE, "Run Time")
-            label(164, 32, 24, COL_ON, elapsed)
-            label(12, 63, 20, COL_GOLD, fit(st.player_name or "Player", 20, 276))
-            label(12, 89, 18, COL_TEXT, fit(st.state_short or "-", 18, 276))
-            label(12, 120, 18, COL_MUTE, "Won/Lost")
+            label(10, 6, COL_MUTE, "Master Farmer - Auto BG")
+            close = button(POP_W - 32, 5, POP_W - 8, 25, color.new(19, 53, 70, 255), color.new(107, 47, 56, 255),
+                color.new(96, 150, 235, 200), "X")
+            label(10, 28, COL_MUTE, "Run Time")
+            label(86, 28, st.running and COL_ON or COL_OFF, elapsed)
+            label(10, 46, COL_TEXT, fit(st.player_name or "Player", POP_W - 20))
+            label(10, 64, COL_MUTE, fit(st.state_short or "-", POP_W - 20))
+            label(10, 82, COL_MUTE, "Won/Lost")
             local wins, losses = tostring(c.won or 0), tostring(c.lost or 0)
-            local value_size = 26
-            local x = 164
-            label(x, 114, value_size, COL_ON, wins)
-            x = x + win:get_text_size_custom(FONT_SMALL, value_size * scale, wins).x / scale
-            label(x, 114, value_size, COL_MUTE, "-")
-            x = x + win:get_text_size_custom(FONT_SMALL, value_size * scale, "-").x / scale
-            label(x, 114, value_size, COL_OFF, losses)
-            local bmin, bmax = pos(12, 158), pos(288, 190)
-            local hover = win:is_mouse_hovering_rect(bmin, bmax)
-            win:render_rect_filled(bmin, bmax, hover and color.new(173, 61, 73, 175) or color.new(126, 43, 55, 125), 7 * scale)
-            win:render_rect(bmin, bmax, color.new(210, 96, 105, 165), 7 * scale, scale)
-            local size = win:get_text_size_custom(FONT_SMALL, 20 * scale, "Stop")
-            label((POP_W - size.x / scale) / 2, 163, 20, COL_TEXT, "Stop")
-            stop = win:is_rect_clicked(bmin, bmax)
+            local x = 86
+            label(x, 82, COL_ON, wins)
+            x = x + wide(wins) + 3
+            label(x, 82, COL_MUTE, "-")
+            x = x + wide("-") + 3
+            label(x, 82, COL_OFF, losses)
+            stop = button(10, 102, POP_W / 2 - 4, POP_H - 6, color.new(160, 50, 50, 230), color.new(200, 70, 70, 240),
+                color.new(230, 120, 120, 255), "Stop")
+            gui = button(POP_W / 2 + 4, 102, POP_W - 10, POP_H - 6, color.new(19, 53, 70, 255), color.new(37, 98, 127, 255),
+                color.new(96, 150, 235, 200), pop.show_main and "Hide GUI" or "GUI")
         end)
     if close then
         pop.closing = true
         menu.push_action("bg_stop")
     elseif stop then
         menu.push_action("bg_stop") -- settings return only after the update stops Auto BG
+    elseif gui then
+        pop.show_main = not pop.show_main      -- the main window beside the pop-up; nothing is stopped
     end
 end
 
@@ -478,8 +522,9 @@ local function pop_tick()
         hide_pop()
         return false
     end
-    mf:set_visible(false)
     draw_pop()
+    if pop.show_main then return false end      -- 3.18.0: GUI button - the main window is drawn as well
+    mf:set_visible(false)
     return true
 end
 
@@ -494,8 +539,8 @@ function window.render()
         talent_popup.observe(nil, true)
         return
     end
-    talent_popup.render()
-    if not menu.show_window() then
+    if not pop.on then talent_popup.render() else talent_popup.observe(nil, true) end
+    if not menu.show_window() and not pop.show_main then
         mf:set_visible(false)
         return
     end
@@ -512,7 +557,7 @@ end
 -- Called on update after queued Stop has completed, never from render.
 function window.after_update(running)
     if not pop.closing or running then return end
-    pop.closing, pop.on, pop.was_running = false, false, false
+    pop.closing, pop.on, pop.was_running, pop.show_main = false, false, false, false
     mf:set_visible(false)
     hide_pop()
     menu.set_show_window(false)
