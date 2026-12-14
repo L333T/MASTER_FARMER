@@ -320,15 +320,28 @@ function M.near(ally, origin, yards, now)
     return along <= 2 * math.max(yards, 1)
 end
 
-local function follow_point(ally, origin, minimum, maximum, safe_point, now, spread, danger, hold)
+-- 0.84.0 (follow audit Phase 2, M1 "lead the tank"): `lead` = yards the WALKING leader covers in the next LEAD_S
+-- (caller: encounter.catch_up). The goal is `spacing` behind where the leader will be, so along the trail it sits
+-- `lead` yd nearer the leader (never past its newest sample), and a walking leader is never "near" here - the caller
+-- keeps the walk going and AXIOM's re-aimed move_to never stops (walk-commands: "A new place does not stop the walk").
+-- Logs 2026-12-12/13: a follow walk aimed at a stale spot behind a running tank arrived, stopped, and the gap grew.
+M.LEAD_S, M.LEAD_MAX_YD = 0.75, 6
+function M.lead_yd(speed)
+    if type(speed) ~= "number" or speed ~= speed or speed <= 0 then return 0 end
+    return math.min(M.LEAD_MAX_YD, speed * M.LEAD_S)
+end
+local function follow_point(ally, origin, minimum, maximum, safe_point, now, spread, danger, hold, lead)
     local pos, guid = unit(ally, "get_position"), unit(ally, "get_guid")
     if not finite(pos) or not guid then return end
+    lead = (type(lead) == "number" and lead > 0) and lead or 0
     local same_floor = math.abs(pos.z - origin.z) <= M.FLOOR_DZ
     local separation = math.sqrt(distance(origin, pos))
     -- 0.50.0: `hold` (encounter.follow_hold): we are close enough within `hold` yd and the goal is
     -- between `minimum` and `hold` (plus the spread), so one walk covers the band instead of 2 yd of it
-    if maximum > 0 and M.near(ally, origin, hold or maximum, now) then return end
+    if maximum > 0 and lead == 0 and M.near(ally, origin, hold or maximum, now) then return end
     local spacing = math.max(minimum, math.min(maximum, ((hold and minimum + hold or minimum + maximum) / 2) + (spread or 0)))
+    -- 0.84.0: measured from where the leader will be
+    local trail_min, trail_spacing = math.max(0, minimum - lead), math.max(0, spacing - lead)
     local list = trails[guid] or {}
     local fresh = {}
     for _, sample in ipairs(list) do
@@ -377,9 +390,9 @@ local function follow_point(ally, origin, minimum, maximum, safe_point, now, spr
         along = along + math.sqrt(distance(previous, p))
         previous = p
         -- never closer to the leader than `minimum` yd of trail (not onto the tank's own spot)
-        if along >= minimum and (ahead[i] or 0) <= limit and usable(fresh[i]) then
+        if along >= trail_min and (ahead[i] or 0) <= limit and usable(fresh[i]) then
             chosen, chosen_i = fresh[i].point, i
-            if along >= spacing then break end
+            if along >= trail_spacing then break end
         end
     end
     if chosen then

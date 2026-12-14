@@ -363,6 +363,14 @@ function opt.buff_held(u, id, now)
     return require("buff_rank").held(unit, u, name, (buff_spells.rank_of or {})[id] or 0, buff_spells.rank_of, now,
         opt.log.event)
 end
+--- 0.84.0 (user 2026-12-14: "Check if players or self has better rank of the buff attempting to cast onto self or party
+--- members, if a better rank exists then do not attempt to cast buff"): the rank check covers a self row, a cast on us,
+--- AND a buff-family spell (spell_catalog buffs: every learned rank of a buff) aimed at a party member. Heals and HoTs are not
+--- buff-family spells and keep their refresh.
+function opt.buff_target(row, recipient, me, id)
+    if (row and row.self) or recipient == me then return true end
+    return type(buff_spells) == "table" and type(buff_spells.ranks) == "table" and buff_spells.ranks[id] ~= nil
+end
 local function cast(ids, target, me, now, allow, keep_moving)
     if not target then return nil end
     -- Moving: an eligible spell that can be cast on the move goes first, so the
@@ -374,7 +382,7 @@ local function cast(ids, target, me, now, allow, keep_moving)
             local recipient = row and row.self and me or target
             local spell = (not allow or allow(id)) and safe(izi.spell, id)
             if not (row and row.self and unit(me,"buff_up",id) == true) and eligible(spell, recipient, true)
-                and not (spell and (row and row.self or recipient == me) and opt.buff_held and opt.buff_held(recipient, id, now))   -- 0.74.0
+                and not (spell and opt.buff_held and opt.buff_target(row, recipient, me, id) and opt.buff_held(recipient, id, now))   -- 0.74.0 / 0.84.0
                 and safe(spell.is_usable_while_moving, spell) == true
                 and opt.swing_allows(me, spell, id, recipient) and opt.pull_safe(me, id, recipient)
                 and opt.view_try(me, recipient, id, now)                 -- 0.56.0: not at a unit out of sight
@@ -390,7 +398,7 @@ local function cast(ids, target, me, now, allow, keep_moving)
         local recipient = row and row.self and me or target
         local spell = (not allow or allow(id)) and safe(izi.spell, id)
         if not (row and row.self and unit(me,"buff_up",id) == true) and eligible(spell, recipient, true)
-            and not (spell and (row and row.self or recipient == me) and opt.buff_held and opt.buff_held(recipient, id, now))   -- 0.74.0
+            and not (spell and opt.buff_held and opt.buff_target(row, recipient, me, id) and opt.buff_held(recipient, id, now))   -- 0.74.0 / 0.84.0
             and opt.swing_allows(me, spell, id, recipient) and opt.pull_safe(me, id, recipient)
             and opt.view_try(me, recipient, id, now)                     -- 0.56.0: not at a unit out of sight
             and opt.casting.facing_ready(me, spell, id, recipient)
@@ -1123,13 +1131,33 @@ function encounter.leashed_spot(leader, x, y, z)
     if not there then return true end
     return distance({ x = x, y = y, z = z }, there) <= (encounter.COMBAT_LEASH_YD + encounter.LEASH_SLACK_YD) ^ 2
 end
+-- 0.84.0 (follow audit Phase 2, M10): the game shows units only within view range, so a tank reported farther than
+-- FOLLOW_FAR_YD is on another map (log 2026-12-12 20:19-20:21: tank_yd 1900+, a follow walk sent toward it)
+encounter.FOLLOW_FAR_YD = 500
+--- 0.84.0 (follow audit Phase 2, M1): yards the tank covers in field.LEAD_S while it walks (0 standing, in the air or
+--- unreadable). game_object:is_moving / get_movement_speed (live stub game_object.lua).
+function encounter.tank_lead(leader)
+    if not leader or unit(leader, "is_moving") ~= true or field.airborne(leader) == true then return 0 end
+    return field.lead_yd(unit(leader, "get_movement_speed"))
+end
 function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, key, me)
     local hold = encounter.follow_hold(minimum, maximum)
+    local there = leader and unit(leader, "get_position")
+    if there and origin and distance(origin, there) > encounter.FOLLOW_FAR_YD ^ 2 then      -- 0.84.0: M10
+        note("tank_far", "The tank is on another map (beyond view range): not following it.")
+        if nav.following() then nav.release() end
+        return
+    end
+    -- 0.84.0 (M1): while the tank walks a walk starts once we are `hold` yd behind (not maximum + slack) and a
+    -- walk under way is kept: the goal leads the tank (field.follow_point `lead`), re-aimed without a stop. The
+    -- 0.78.0 2 yd slack (user: no small jitter steps) stays for a STANDING tank.
+    local lead = encounter.tank_lead(leader)
     -- 0.11.0 (user: "allow more distance before starting a move, so movement is smoother and
     -- less choppy"): standing, a walk starts only FOLLOW_SLACK yd past the follow range
     -- 0.14.0: only on our floor - a leader on the floor above / below is never "close enough"
     -- and not across a hairpin's wall (field.near reads the trail)
-    if leader and not nav.following() and field.near(leader, origin, maximum + encounter.FOLLOW_SLACK, now) then
+    local start_yd = lead > 0 and hold or maximum + encounter.FOLLOW_SLACK
+    if leader and not nav.following() and field.near(leader, origin, start_yd, now) then
         nav.release()
         return
     end
@@ -1138,7 +1166,7 @@ function encounter.catch_up(leader, origin, minimum, maximum, safe_point, now, k
     -- 0.61.0: AXIOM ends a walk within nav.ARRIVE_YD (5 yd) of its goal; aimed at the band itself the walk
     -- "arrived" 5 yd short, stood until the tank was `maximum` away again, and fell behind a walking tank
     local point, why, route = field.follow_point(leader, origin, math.max(2, minimum - nav.ARRIVE_YD), maximum,
-        safe_point, now, encounter.spread, calm and encounter.danger or nil, hold)
+        safe_point, now, encounter.spread, calm and encounter.danger or nil, hold, lead)
     -- 0.14.0: the leader is in the air (a jump or a drop) - a walk of ours goes on, none starts
     if not point and why == "wait" then return end
     -- a goal well below us while drops are off (health / combat, nav.drop_limit): AXIOM walks
@@ -3068,8 +3096,11 @@ function encounter.dampen_magic(me, now)
     local id = encounter.supplies.dampen_plan({
         learned = function(spell_id) local s = safe(izi.spell, spell_id) return s ~= nil and safe(s.is_learned, s) == true end,
         remains = function(spell_id)
-            if unit(me, "buff_up", spell_id) ~= true then return 0 end
-            return unit(me, "buff_remains", spell_id)
+            if unit(me, "buff_up", spell_id) == true then return unit(me, "buff_remains", spell_id) end
+            -- 0.84.0 (user: "if a better rank exists then do not attempt to cast"): a higher Dampen Magic rank from
+            -- another Mage (or one whose rank cannot be read) counts as up for good - our lower rank would be refused
+            if opt.buff_held(me, spell_id, now) then return math.huge end
+            return 0
         end,
     }, { busy = busy })
     if not id then return end
@@ -4466,7 +4497,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.83.0"
+local AD_VERSION = "0.84.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
