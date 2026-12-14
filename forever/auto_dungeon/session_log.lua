@@ -26,7 +26,7 @@ M.RATE_S = 5.0
 M.MAX_LINES = 20000
 -- categories logged at WARN / ERROR when no level is given
 M.LEVELS = { error = "ERROR", cancel = "WARN", ["blizzard.partial"] = "WARN", ["blizzard.never"] = "WARN",
-    warn = "WARN" }
+    warn = "WARN", ["nav.stuck_detected"] = "WARN", ["nav.path_failed"] = "WARN", ["nav.failed"] = "WARN" }
 
 M.LEGEND = {
     "# Auto Dungeon session log, format v2 (written for reading by people and by AI assistants)",
@@ -43,6 +43,8 @@ M.LEGEND = {
     "#   buff.*    buffs: buff.cast (spell, rank, target), buff.skip (a same-type buff at least as strong is held)",
     "#   range.*   range.need: a cast attempt sent nothing, the target stood past every offered spell's range (walking in)",
     "#   target.*  target.switch when the attacked enemy changes, with the reason",
+    "#   nav.*     AXIOM walk trouble while our walk runs: nav.stuck_detected / stuck_recovered / deviation_detected /",
+    "#             path_failed / failed (walk kind, our position, goal and tank distance in yd)",
     "#   cancel    our own cast / channel cancel and why;  rate  game calls sent in the last window",
     "#   error     a code error (reported once per site);  log  session start / stop / summary",
     "# Reading tips: grep one category ('aoe.' / 'blizzard.' / 'WARN' / 'ERROR'); the STATE line just before an",

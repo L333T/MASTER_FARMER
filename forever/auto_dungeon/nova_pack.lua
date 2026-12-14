@@ -35,6 +35,7 @@ M.MIN_PACK = 2         -- a pack is at least this many held enemies
 -- centre could stop 9 yd out, past NOVA_YD, and the pass timed out after APPROACH_S with nothing cast
 M.APPROACH_YD = 1      -- the approach aims this far short of the pack's centre
 M.APPROACH_S, M.RETRY_S = 4, 6
+M.WALK_WAIT_S = 1.0   -- 0.83.0: the longest an approach waits for its walk to start
 -- 0.68.0 (user: "Move player less distance backward"): 1.25 s for 5 yd (was 2.5 s for 10 yd), jump still at 0.75 s
 M.SETTLE_S, M.BACKPEDAL_S, M.JUMP_AT = 1.5, 1.25, 0.75   -- 0.56.0: Zygor / Polestar Frost Nova backpedal
 M.LINE_WAIT_S = 1.0   -- 0.64.0: how long the wall check of the way back may take before the backpedal is skipped
@@ -219,10 +220,18 @@ function M.tick(ctx)
     local goal = point_from(ctx, pack.center, origin, M.APPROACH_YD)
     if not goal then drop(ctx, now, true) return nil, "no approach point" end
     if ctx.walk(goal, function() return state ~= nil and state.stage == "approach" end) then
-        state.walked = true
+        state.walked, state.refused_since = true, nil
         return "Nova Packs: moving into Frost Nova range"
     end
-    return "Nova Packs: moving into Frost Nova range"
+    -- 0.83.0 (follow audit F1, logs 2026-12-12/13: "moving into Frost Nova range" with moving=false for 2-6 s and
+    -- 38-51 walk stops per 5 s): a walk that cannot start is waited for at most WALK_WAIT_S, then the pass is given up
+    -- for RETRY_S, and the status says it waits - it no longer claims a walk that is not happening
+    state.refused_since = state.refused_since or now
+    if now - state.refused_since > M.WALK_WAIT_S then
+        drop(ctx, now, true)
+        return nil, "walk refused"
+    end
+    return "Nova Packs: waiting to walk"
 end
 
 return M

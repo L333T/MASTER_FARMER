@@ -887,6 +887,7 @@ local encounter = { rotation = require("quest_rotation") }
 -- rotation_options.lua, on the Spells tab's Rotation group under their saved ids
 encounter.rotation_options = require("rotation_options")
 encounter.supplies = require("mage_supplies")
+nav.on_event = function(name, info) return encounter.nav_event(name, info) end   -- 0.83.0: follow audit M9
 encounter.wand_pick = require("wand_pick")
 encounter.enemy_scan = require("enemy_scan")
 encounter.mage_aoe = require("mage_aoe")            -- 0.71.0: Rank 1 area spells, complete Blizzard channels
@@ -2654,7 +2655,10 @@ encounter.LOOT_YD, encounter.LOOT_FOUGHT_YD = 35, 60         -- 0.53.0
 -- 0.61.0 (user: "not looting quickly enough ... falling behind the tank"): a corpse is looted only within
 -- LOOT_TANK_YD of the tank; one being looted is left when the walking tank is LOOT_LEAVE_YD from us.
 -- LOOT_DIRECT_YD: the last stretch to a corpse is a straight move_direct step.
-encounter.LOOT_TANK_YD, encounter.LOOT_LEAVE_YD, encounter.LOOT_DIRECT_YD = 30, 35, 7
+-- 0.83.0 (follow audit F2, logs 2026-12-12/13: tank 12-76 yd ahead in 25-55 % of idle snapshots; at equal run speed a gap
+-- opened while the tank walks only closes when it stops): while the tank walks, a corpse within 15 yd of it (was 30) and
+-- the loot left when the tank is 20 yd from us (was 35). The 5 yd between them keeps the 0.66.0 no-flip-flop margin.
+encounter.LOOT_TANK_YD, encounter.LOOT_LEAVE_YD, encounter.LOOT_DIRECT_YD = 15, 20, 7
 
 --- The tank's position, or nil (unknown, or we are the tank).
 function encounter.tank_pos()
@@ -3488,6 +3492,16 @@ encounter.LOG_STATE_S, encounter.LOG_STATE_IDLE_S, encounter.LOG_WAIT_S = 2, 10,
 encounter.log_throttle = {}
 --- one structured event (session_log.event); spell ids get their name and Mage rank; aoe.wait (decided every tick)
 --- is written when its reason changes or every LOG_WAIT_S
+-- 0.83.0 (follow audit M9): AXIOM walk events of our walks go to the session log as nav.<event> lines (nav.on_event is
+-- pointed here beside encounter.supplies)
+function encounter.nav_event(name, info)
+    local me = safe(izi.me)
+    local here, tank = me and unit(me, "get_position"), encounter.tank_pos()
+    local function yd(a, b) return (a and b) and math.floor(math.sqrt(distance(a, b)) * 10 + 0.5) / 10 or nil end
+    encounter.log_event("nav." .. name, { kind = info.kind, retarget = info.retarget,
+        pos = here and string.format("(%.1f,%.1f,%.1f)", here.x, here.y, here.z) or nil,
+        goal_yd = yd(here, info.goal), tank_yd = yd(here, tank) })
+end
 function encounter.log_event(name, fields, level)
     fields = type(fields) == "table" and fields or {}
     if name == "aoe.wait" then
@@ -4285,7 +4299,10 @@ local function update()
         if activity.kind ~= "attack" then act("combat", "In combat with " .. target_name) end
         return
     end
-    if not target and unit(me,"is_in_combat") == false and support(me,members,origin,now) then
+    -- 0.83.0 (follow audit F2, log 15:52:12: a buff cast, then the follow resumed behind the walking tank): buffs, the
+    -- soulstone and supply items wait while the tank walks (encounter.party_moving, as the conjures already do)
+    if not target and unit(me,"is_in_combat") == false and not encounter.party_moving(now)
+        and support(me,members,origin,now) then
         return act("buff", "Buffing the group / using supplies")
     end
     encounter.catch_up(leader, origin, follow_min, follow_max, safe_point, now, key, me)
@@ -4449,7 +4466,7 @@ end
 -- that belong to Auto Dungeon (party roster, dungeons, spell order, bag
 -- items) are drawn per tab with the same theme. Starting any action (Start,
 -- Go To Party, a dungeon trip) opens the status pop-up and hides the window.
-local AD_VERSION = "0.82.0"
+local AD_VERSION = "0.83.0"
 encounter.version = AD_VERSION                     -- 0.71.0: the session log's context line
 safe(opt.log.start, "Auto Dungeon " .. AD_VERSION)
 local enums = require("common/enums")
@@ -5682,7 +5699,11 @@ function encounter.nova_packs_tick(me, tank, origin, pack, safe_point, now)
         end,
         cast = function(spell, id) return opt.casting.target(spell, id, me, "Frost Nova") and true or false end,
         walk = function(goal, valid)
-            if not nav.chasing() and (nav.owns_movement() or nav.movement_pending()) and not nav.release() then return false end
+            -- 0.83.0 (follow audit F1): our own follow walk is re-aimed into the approach (nav.follow re-aims a follow
+            -- walk, AXIOM move_to "a new place does not stop the walk"); only another kind of walk of ours is stopped
+            -- first. Stopping the follow walk each tick sent a stop every 0.25 s while AXIOM read "navigating".
+            if not nav.chasing() and not nav.following() and (nav.owns_movement() or nav.movement_pending())
+                and not nav.release() then return false end
             local ok = nav.follow(origin, vec3.new(goal.x, goal.y, goal.z), safe_point, now, valid, true)
             return ok
         end,

@@ -148,6 +148,34 @@ function nav.refresh_client()
         call(c, "off", state.owner)
         state.owner = nil
     end
+    -- 0.83.0 (follow audit M9): AXIOM's own walk trouble, reported to nav.on_event while a walk of OURS runs (the client
+    -- is shared). Registered apart from the events above: one name this AXIOM does not know never drops the others.
+    if state.owner then
+        for _, name in ipairs(nav.WALK_EVENTS) do
+            call(c, "on", name, function(data)
+                if signals == state and client() == c and walk and walk.client == c then nav.note_event(name, walk, data) end
+            end, state.owner)
+        end
+    end
+end
+
+-- 0.83.0 (follow audit M9): events (AxiomAPI sources/events: stuck_detected, stuck_recovered, deviation_detected,
+-- path_failed, failed; payloads undocumented) handed to nav.on_event(name, info) at most once per EVENT_GAP_S per name.
+-- info = { kind = "follow" | "chase" | "catch_up" | "trip" | "path", goal = {x, y, z} | nil, retarget = data.retarget }.
+nav.WALK_EVENTS = { "stuck_detected", "stuck_recovered", "deviation_detected", "path_failed", "failed" }
+nav.EVENT_GAP_S = 2
+nav.on_event = nil
+local event_at = {}
+function nav.note_event(name, active, data)
+    local t = type(core) == "table" and type(core.time) == "function" and core.time() or 0
+    if event_at[name] and t - event_at[name] < nav.EVENT_GAP_S then return false end
+    event_at[name] = t
+    local kind = active.trip and "trip" or active.chase and "chase" or active.follow and "follow"
+        or active.catch_up and "catch_up" or "path"
+    local info = { kind = kind, goal = active.goal,
+        retarget = type(data) == "table" and data.retarget == true or nil }
+    if type(nav.on_event) == "function" then pcall(nav.on_event, name, info) end
+    return true
 end
 
 local function query_blocked(c, now)
