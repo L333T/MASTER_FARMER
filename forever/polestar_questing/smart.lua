@@ -2031,11 +2031,38 @@ function DRAIN.falling()
     return (izi.now() - DRAIN.fell_t) < DRAIN.S
 end
 smart._drain = DRAIN                                   -- tests
+-- PP 0.2.98 / PQ 0.1.107 (user 2026-12-15: "rotation should never stop if player is out of range to cast a shorter range spell
+-- when target is frozen ... continue to cast Frostbolt until target is in range to cast Ice Lance"; logs 2026-12-14/15: 17 of 40
+-- "nothing cast for 3-4 s" lines read "Frostbolt: target dies before the cast lands" beside "Ice Lance: cast refused / GCD" at
+-- 12-34 yd): the skip leaves the kill to an INSTANT - so it holds only while one can go out now (DIES.instant_ready: an enabled
+-- instant damage spell, its own rule true, off cooldown, the target in its reach), and never once nothing was cast for
+-- DIES.IDLE_S s. Otherwise the cast-time spell goes out: Frostbolt keeps casting until Ice Lance is in range.
+local DIES = { IDLE_S = 1.5, ROLES = { "execute", "finisher", "proc", "damage", "filler" } }
+function DIES.instant_ready(skip)
+    for _, role in ipairs(DIES.ROLES) do
+        local bucket = built.by_role[role]
+        for i = 1, #(bucket or {}) do
+            local e = bucket[i]
+            if e ~= skip and not e.self and usable(e) then
+                local sp = spell_of(e)
+                local ct = sp and tonumber(safe(function() return cast_seconds(sp) end)) or nil
+                if ct == 0 and (tonumber(c.cd_left(e.name)) or 0) <= 0
+                    and (e.def.when == nil or safe(e.def.when, c) == true) and in_reach(e, T) then
+                    return true, e.name
+                end
+            end
+        end
+    end
+    return false
+end
+smart._dies = DIES                                     -- tests
 local function dies_before(e)
     if not T then return false end
     local hp = c.thp()
     if type(hp) ~= "number" or hp > TTD_HP then return false end
     if not DRAIN.falling() then return false end       -- 2026-12-05: nothing is draining it
+    if no_cast.since ~= nil and izi.now() - no_cast.since >= DIES.IDLE_S then return false end   -- 0.2.98: never a stall
+    if not DIES.instant_ready(e) then return false end  -- 0.2.98: no instant can finish it now - cast this one
     local sp = spell_of(e)
     local ct = sp and tonumber(safe(function() return cast_seconds(sp) end)) or 0
     -- 2.274.0: health_prediction's incoming damage kills it first (adapt.lua)

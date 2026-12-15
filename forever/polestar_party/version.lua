@@ -496,12 +496,17 @@
 -- nearest mob an open kill / collect goal of the live step needs (quest in the log, not held), within 50 yd of the player, gets
 -- the skull (game_object:set_target_marker_index(8)) and is engaged; otherwise the goal and its waypoints go on. Not in combat,
 -- an NPC dialog or a travel leg. tests/test_polestar_target_search_0297.lua. Untested in game.
+-- PP 0.2.98 / PQ 0.1.107 (user 2026-12-15: "rotation should never stop if player is out of range to cast a shorter range spell when
+-- target is frozen ... continue to cast Frostbolt until target is in range to cast Ice Lance"): smart.lua dies_before - the
+-- "target dies before the cast lands" skip of a cast-time spell holds only while an instant can go out now (DIES.instant_ready:
+-- enabled, its rule true, off cooldown, in reach) and never after 1.5 s with nothing cast (logs: 17 of 40 "nothing cast for
+-- 3-4 s" were that skip beside a refused / out-of-range Ice Lance). tests/test_polestar_casting_fixes.lua R1. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.97",
+    version = "0.2.98",
     folder = "Polestar_Party",
 }
