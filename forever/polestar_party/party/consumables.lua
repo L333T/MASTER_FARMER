@@ -62,6 +62,9 @@ M.ELIXIRS = {                               -- group "crit": Mongoose, Owl and G
     { id = 250341, aura = 1250948, lvl = 55, key = "mageblood", name = "Greater Mageblood Elixir", on = true },
     { id = 250337, aura = 1250940, lvl = 55, key = "owl", name = "Elixir of the Owl", on = true, group = "crit" },
     { id = 250329, aura = 1250920, lvl = 55, key = "phalanx", name = "Elixir of the Phalanx", on = true },
+    -- PP 0.3.0 (user 2026-12-15): Elixir of the Sages, +18 Intellect and Spirit for 1 hour, requires level 38; item 13447 ->
+    -- use effect and player buff 17535 (wowhead Forever item / spell tooltips; Polestar_Codex Items3.lua 13447 level 38)
+    { id = 13447, aura = 17535, lvl = 38, key = "sages", name = "Elixir of the Sages", on = true },
     { id = 9264, aura = 11474, lvl = 40, key = "shadow_power", name = "Elixir of Shadow Power", on = false },
     { id = 21546, aura = 1310077, lvl = 40, key = "holy_power", name = "Elixir of Holy Power", on = false },
     { id = 13452, aura = 17538, lvl = 46, key = "mongoose", name = "Elixir of the Mongoose", on = false, group = "crit" },

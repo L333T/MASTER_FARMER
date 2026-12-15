@@ -505,12 +505,15 @@
 -- party.lua mod() asks a missing module again only every 200 calls (4.3 million failed requires per run), the guarded unit
 -- calls of party.lua / party/assist / party/roster / party/follow make no closure per call, party/wire.key remembers its
 -- answers per local realm. Same results; tests/test_polestar_party_speed_0299.lua. Untested in game.
+-- PP 0.3.0 (user 2026-12-15: "Add into the Elixir list: 'Elixir of the Sages' ItemID: 13447 Req. level 38"): party/consumables
+-- M.ELIXIRS gains Elixir of the Sages (item 13447, player buff 17535 - wowhead Forever tooltips; level 38), on by default, after
+-- Phalanx; its Resting-tab box is mfz_cons_elixir_sages. tests/test_polestar_sages_0300.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.99",
+    version = "0.3.0",
     folder = "Polestar_Party",
 }
