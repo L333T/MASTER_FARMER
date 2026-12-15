@@ -1774,7 +1774,7 @@ local function step_lead(player, me, lead, members, now)
     })
     if not ok then report("stepsync.tick", who) return nil end
     if type(who) == "table" then
-        set_note("Party: " .. tostring(who.name) .. " is behind on the guide - it leads now")
+        set_note("Party: " .. tostring(who.name) .. " is behind on the guide - asking the game to make it the leader")
         P.handed_at = now
     end
     return who, why

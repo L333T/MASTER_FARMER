@@ -69,6 +69,13 @@ K.HOP_BLOCK = 600         -- s a hop that did not take 3 times is left alone
 K.TAXI_MIN = 20           -- yd/s: faster than any mount
 K.TAXI_MAX = 80           -- yd/s: more is a teleport / loading-screen jump, not a flight
 K.TAXI_HOLD = 4           -- s after the last fast sample the leader still counts as flying
+-- 0.2.94 (audit docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md E2, log 2026-12-15 00:29: the leader flew Nijel's Point ->
+-- Auberdine for 4 min 45 s; 24 s in, one slow / stale sample of its position ended the wait and the follower walked 6032 yd
+-- after a leader in the air): once a flight was seen, the leader is "landed" only after its samples stayed below TAXI_MIN for
+-- LAND_S s, or its [MF] T line says "-" (pchat / party/ride: the leader's own flight, resent every 15 s). A fresh T line
+-- "taxi" from the leader always counts as flying. FLY_MAX caps the wait.
+K.LAND_S = 8
+K.FLY_MAX = 900
 K.UNSURE_S = 30           -- s added to a Hearthstone whose bind no landing confirmed
 K.TRIP_RIDES = { wait = true, board = true, stand = true, to_exit = true, at_exit = true, step_off = true }   -- never stopped
 
@@ -181,14 +188,27 @@ function K:sample(leader, now)
     self.sampled = now
     if prev and finite(prev_t) and now > prev_t and now - prev_t <= 5 and prev.c == self.target.c then
         local v = flat(prev, self.target) / (now - prev_t)
-        if v >= K.TAXI_MIN and v <= K.TAXI_MAX then self.lead_fly_t = now end
+        if v >= K.TAXI_MIN and v <= K.TAXI_MAX then
+            self.lead_fly_t, self.lead_slow_t = now, nil
+        elseif v < K.TAXI_MIN and self.lead_fly_t then
+            self.lead_slow_t = self.lead_slow_t or now
+        end
     end
     return self.target
 end
 
 --- 0.2.69: is the leader on a flight path (fast samples within TAXI_HOLD s)?
-function K:leader_flying(now)
-    return finite(self.lead_fly_t) and now >= self.lead_fly_t and now - self.lead_fly_t <= K.TAXI_HOLD
+--- 0.2.94: also while the leader's own T line says "taxi", and after a fast sample until LAND_S s of slow samples (a single
+--- slow or stale sample is no landing); "why" names the signal: "line" | "samples".
+function K:leader_flying(now, leader)
+    local line = call(self.deps.leader_taxi, leader, now)
+    if line == true then return true, "line" end
+    if not finite(self.lead_fly_t) or now < self.lead_fly_t then return false end
+    if line == false then return now - self.lead_fly_t <= K.TAXI_HOLD, "samples" end    -- the leader's line says "-": landed
+    if now - self.lead_fly_t <= K.TAXI_HOLD then return true, "samples" end
+    if now - self.lead_fly_t > K.FLY_MAX then return false end
+    if finite(self.lead_slow_t) and now >= self.lead_slow_t and now - self.lead_slow_t >= K.LAND_S then return false end
+    return true, "samples"
 end
 
 --- AXIOM find_distance, at most every MEASURE_GAP s and only after the leader moved MEASURE_MOVE yd from the last measure.
@@ -347,16 +367,23 @@ function K:tick(player, leader, now)
         self:note("Party: the leader's position is unknown")
         return false
     end
-    if self:leader_flying(now) then                                               -- 0.2.69
-        if not self.fly_said then
-            self.fly_said = true
-            self:trail("catch-up: the leader is on a flight path - waiting for the landing before choosing the way")
+    local flying, fly_why = self:leader_flying(now, leader)
+    if flying then                                                                 -- 0.2.69
+        if self.fly_said ~= fly_why then
+            self.fly_said = fly_why
+            self:trail("catch-up: the leader is on a flight path (%s) - waiting for the landing before choosing the way",
+                fly_why == "line" and "its own T line says taxi" or "its position moves at flight speed")
         end
         if self.sent then call(D.stop) self.sent = nil end
         self:note("Party: the leader is on a flight - waiting for the landing")
         return true
     end
+    if self.fly_said then
+        self:trail("catch-up: the leader landed (%s) - choosing the way to it", self.lead_slow_t
+            and string.format("slow for %.0f s", now - self.lead_slow_t) or "its T line says it no longer flies")
+    end
     self.fly_said = nil
+    self.lead_fly_t, self.lead_slow_t = nil, nil
     local here = call(D.my_pos, player)
     if not here then return false end
     local mine = call(D.my_continent, here)
@@ -460,6 +487,18 @@ function K.bind(locate)
         local tr = mod("quest/travel")
         if tr and type(tr.in_flight) == "function" then return tr.in_flight(player) == true end
         return false
+    end
+    --- 0.2.94: the leader's own [MF] T line: true = a fresh "taxi" line, false = a fresh "-" / trip line or none stored
+    --- after one was seen, nil = nothing known (party/ride keeps the record in party/wire as o.trip; "-" clears it)
+    D.leader_taxi = function(leader, now)
+        if type(leader) ~= "table" or type(leader.key) ~= "string" then return nil end
+        local wire = mod("party/wire")
+        local o = wire and type(wire.get) == "function" and wire.get(leader.key) or nil
+        if type(o) ~= "table" then return nil end
+        local t = o.trip
+        if type(t) == "table" and t.kind == "taxi" and finite(t.at) and now >= t.at and now - t.at <= 45 then return true end
+        if finite(o.trip_none_at) and now >= o.trip_none_at and now - o.trip_none_at <= 45 then return false end
+        return nil
     end
     D.fly = function(player, target)
         local tr = mod("quest/travel")

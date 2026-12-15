@@ -479,12 +479,17 @@
 -- counter / completion / result item, bounded retry, cleared on objective change, death, reload and unload. quest/engine_use
 -- asks it through package.loaded (inert in Polestar Questing); quest/engine (PP) works a "Catch" kill goal as its item use;
 -- gearscore.table_at. tests/test_polestar_quest_item_use_0293.lua. Mock tests only; untested in game.
+-- PP 0.2.94 (user 2026-12-15: "Yes, fix E1 and E2" of docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md): party/stepsync
+-- promotes by the bare name on Forever (get_party_members' realm is the surname there) and counts a hand-over only when the
+-- game confirms it (is_leader false within 10 s), else back-off and a stop after 3 failures; party/catchup keeps waiting for a
+-- flying leader until LAND_S s of slow samples or its T line "-", and always while its T line says taxi; party/pchat logs each
+-- T line change and the roster keys behind "not in the party". tests/test_polestar_party_audit_0294.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.93",
+    version = "0.2.94",
     folder = "Polestar_Party",
 }

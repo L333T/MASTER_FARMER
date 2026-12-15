@@ -369,8 +369,15 @@ local function take_mf(body, key, sender, now, source)
         if not t then return false end
         local o = wire.record(key, now)
         if not o then return false end
-        if t.none then o.trip = nil else t.at = now o.trip = t end
+        if t.none then o.trip = nil o.trip_none_at = now else t.at = now o.trip = t o.trip_none_at = nil end
         S.trips = S.trips + 1
+        -- 0.2.94 (audit E2: the follower stored no T line and nothing showed why): each change of a member's trip is said once
+        local said = t.none and "-" or string.format("%s %.0f %.0f", tostring(t.kind), t.x or 0, t.y or 0)
+        S.trip_said = S.trip_said or {}
+        if S.trip_said[key] ~= said then
+            S.trip_said[key] = said
+            trail("whisper: T line from %s (%s): %s", key, tostring(source), said)
+        end
         return true
     end
     local cmd, rest = body:match("^C%s+(%a+)%s*(.*)$")
@@ -383,6 +390,14 @@ local function take_mf(body, key, sender, now, source)
     end
     if wire.on_line((body:gsub("~", "|")), sender, now, source) then S.read = S.read + 1 return true end
     return false
+end
+
+--- 0.2.94: the roster keys whispers are matched against, for the "not in the party" trail ("none yet" before the first roster)
+function M.member_list()
+    local out = {}
+    for k in pairs(S.member_keys or {}) do out[#out + 1] = tostring(k) end
+    table.sort(out)
+    return #out > 0 and table.concat(out, ", ") or "none yet"
 end
 
 --- CHAT_MSG_WHISPER (0.2.77; event callback: decode and queue only). true = the line is the party's [MF] data and was consumed
@@ -399,7 +414,7 @@ function M.on_whisper(args, now)
         S.stranger = S.stranger + 1
         if not S.reported["stranger:" .. key] then
             S.reported["stranger:" .. key] = true
-            trail("whisper: [MF] line from %s, who is not in the party - ignored", key)
+            trail("whisper: [MF] line from %s, who is not in the party - ignored (members: %s)", key, M.member_list())
         end
         return true
     end

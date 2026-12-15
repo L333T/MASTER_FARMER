@@ -26,8 +26,16 @@ local M = {}
 M.HOLD = 20          -- s a member must stay behind before the lead moves
 M.GAP = 120          -- s between two hand-overs from this client
 M.MIN_STEPS = 1      -- steps behind that count
+-- 0.2.94 (audit docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md E1: 33 promotes of "Mister-Bisket" answered true, the lead
+-- never moved): core.party.promote answers true when the client was ASKED (core.lua:3980); the game then says who leads and
+-- core.party.is_leader (core.lua:3971) reads it, through roster.leader -> ctx.lead. A hand-over is confirmed only when I stop
+-- leading within CONFIRM_S; otherwise it failed: the next try waits GAP * 2^fails, and after MAX_FAILS failures for the same
+-- behind-state (member, its step, my step) no more tries until that state changes.
+M.CONFIRM_S = 10
+M.MAX_FAILS = 3
+M.BACKOFF_MAX = 1800
 
-local S = { since = {}, last = -1e9, said = nil }
+local S = { since = {}, last = -1e9, said = nil, pending = nil, fails = 0, block_until = -1e9, stopped = nil }
 
 local reported = {}
 local function report(where, err)
@@ -69,9 +77,26 @@ function M.furthest_behind(my_gid, my_step, peers)
     return best and best.m or nil, best_step
 end
 
-local function promote_name(m)
+local function forever()
+    return type(MASTER_FARMER) == "table" and MASTER_FARMER.game_id == "forever"
+end
+
+--- The unit's surname (game_object:get_surname, game_object.lua:321: on Forever UnitName's second value is the surname, and
+--- get_party_members puts it in `realm`), or "".
+local function surname(m)
+    local u = type(m) == "table" and m.unit or nil
+    if u == nil then return "" end
+    local ok, v = pcall(function() return u:get_surname() end)
+    return ok and type(v) == "string" and v or ""
+end
+
+--- The name core.party.promote is given. 0.2.94 (audit E1): on Forever the roster's `realm` is the member's SURNAME
+--- ("Mister" + "Bisket"), and "Mister-Bisket" names a Name-Realm nobody has - the bare name is sent there. Elsewhere a
+--- cross-realm member stays "Name-Realm".
+function M.promote_name(m)
     local name = tostring(m.name or "")
     local realm = tostring(m.realm or "")
+    if realm == "" or forever() or (realm ~= "" and surname(m) == realm) then return name end
     local okw, wire = pcall(require, "party/wire")
     local mine = okw and type(wire) == "table" and type(wire.local_realm) == "function" and wire.local_realm() or ""
     if realm ~= "" and realm ~= mine then return name .. "-" .. realm end
@@ -83,7 +108,27 @@ end
 function M.tick(ctx)
     if type(ctx) ~= "table" or type(ctx.me) ~= "table" or type(ctx.lead) ~= "table" or ctx.lead.key ~= ctx.me.key then
         S.since = {}
+        if S.pending and type(ctx) == "table" and type(ctx.lead) == "table" then
+            trail("stepsync: lead hand-over to %s confirmed (the game says I no longer lead)", S.pending.name)
+            S.pending, S.fails, S.stopped = nil, 0, nil
+        end
         return nil, "not leader"
+    end
+    local now0 = ctx.now or 0
+    if S.pending then
+        if now0 >= S.pending.t and now0 - S.pending.t < M.CONFIRM_S then return nil, "confirming" end
+        S.fails = S.fails + 1
+        local wait = math.min(M.BACKOFF_MAX, M.GAP * 2 ^ S.fails)
+        S.block_until = now0 + wait
+        trail("stepsync: lead hand-over to %s did not take effect in %d s (I still lead) - failure %d of %d, next try in %d s",
+            S.pending.name, M.CONFIRM_S, S.fails, M.MAX_FAILS, wait)
+        if S.fails >= M.MAX_FAILS then
+            S.stopped = S.pending.state
+            trail("stepsync: %d hand-overs to %s did not take effect - no more tries until its guide step or mine changes",
+                S.fails, S.pending.name)
+        end
+        S.pending = nil
+        return nil, "not confirmed"
     end
     local okr, opts = pcall(require, "party/opts")
     local role = okr and type(opts) == "table" and type(opts.role) == "function" and opts.role() or "auto"
@@ -111,6 +156,12 @@ function M.tick(ctx)
         trail("stepsync: %s is behind on the guide (step %d, mine %d)", tostring(m.name), at, step)
     end
     if now - S.since[m.key] < M.HOLD then return nil, "behind, waiting" end
+    local state = m.key .. "#" .. at .. "#" .. step
+    if S.stopped then
+        if S.stopped == state then return nil, "hand-over failed" end
+        S.stopped, S.fails = nil, 0
+    end
+    if now < S.block_until then return nil, "hand-over back-off" end
     if now - S.last < M.GAP and now >= S.last then return nil, "hand-over gap" end
     if ctx.in_combat and (ctx.in_combat(ctx.me) or ctx.in_combat(m)) then return nil, "combat" end
     if ctx.dead and (ctx.dead(ctx.me) or ctx.dead(m)) then return nil, "dead" end
@@ -118,7 +169,7 @@ function M.tick(ctx)
     if busy then return nil, tostring(busy) end
     local party = type(core) == "table" and core.party or nil
     if type(party) ~= "table" or type(party.promote) ~= "function" then report("promote", "core.party.promote missing") return nil, "no api" end
-    local name = promote_name(m)
+    local name = M.promote_name(m)
     if name == "" then return nil, "no name" end
     S.last = now
     local ok, res = pcall(party.promote, name)
@@ -126,10 +177,11 @@ function M.tick(ctx)
     trail("stepsync: lead to %s (guide step %d, mine %d) -> %s", name, at, step, tostring(res))
     if res ~= true then return nil, "refused" end
     S.since = {}
+    S.pending = { name = name, t = now, state = state }
     return m, "promoted"
 end
 
-function M.reset() S.since, S.last, S.said = {}, -1e9, nil end
+function M.reset() S.since, S.last, S.said, S.pending, S.fails, S.block_until, S.stopped = {}, -1e9, nil, nil, 0, -1e9, nil end
 M._S = S
 
 return M
