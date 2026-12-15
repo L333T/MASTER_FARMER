@@ -648,7 +648,14 @@ local function on_update()
                     end
                 end
             end
-            if not urgent then return end
+            if not urgent then
+                -- Polestar Party 0.2.85: the leader whispers its live ship / tram / lift trip while the trip holds the update
+                if gui.is_started() then
+                    local pt = package.loaded["party"]
+                    if type(pt) == "table" and type(pt.trip_pump) == "function" then guarded("party.trip_pump", pt.trip_pump) end
+                end
+                return
+            end
         end
     end
     -- 2.198.0: the loot burst runs every frame (attempts one frame apart).
@@ -904,6 +911,11 @@ local function on_update()
     end
     if on_flight then
         state.set_note("Travel", "On a flight")
+        -- Polestar Party 0.2.85: the leader whispers its live flight even while this update ends here (party/ride)
+        if gui.is_started() then
+            local pt = package.loaded["party"]
+            if type(pt) == "table" and type(pt.trip_pump) == "function" then guarded("party.trip_pump", pt.trip_pump) end
+        end
         return
     end
     -- The 360-degree enemy scan (2.95.0): attack list + avoid list / danger map.

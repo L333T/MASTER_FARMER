@@ -20,6 +20,9 @@
 --            [MF] Q~D~<quest>:<cur>/<max>,...;...   quest changes, Q_DEBOUNCE s after the first; Q~S~ a full snapshot
 --            [MF] G~<guide id>~<live step>          the live Polestar step on change
 --            [MF] C <command> [name]                the leader's commands: come, wait, go, rest, sync, stop
+--            [MF] T~trip|taxi~<map>~<x>~<y>~<z> / T~-   0.2.85: the LEADER's live ship / tram / lift trip or flight (party/ride),
+--                                                   on change and every ride.RESEND s while it lasts; always whispered (MFParty
+--                                                   has no such line); stored as wire.record(sender).trip = { kind, map, x, y, z, at }
 --          No status line is sent while "Enable Party Logic" is off; commands go out only from the leader.
 -- READING  CHAT_MSG_WHISPER (0.2.77, pchat.on_whisper, routed by events.lua BEFORE Auto Reply): args[1] text, args[2] sender
 --          "Name-Realm" (the whisper-event-args note: the sender is args[2]). A [MF] whisper is always consumed (Auto Reply never
@@ -72,6 +75,7 @@ local S
 function M.reset()
     S = { queue = {}, last_send = -1e9, last_u = -1e9, u_sig = nil, g_sig = nil, q_last = nil, q_pending = {}, q_first = nil,
         q_read = -1e9, need_snapshot = true, in_cmds = {}, cmd = nil, push = nil, far_since = {}, come_at = {}, me_key = nil,
+        t_sig = nil, t_at = -1e9, trips = 0,
         sent = 0, read = 0, ps_read = 0, results = 0, last_line = nil, last_cmd = nil, reported = {},
         recipients = {}, member_keys = {}, whispered = 0, skipped_mfparty = 0, stranger = 0 }
 end
@@ -127,6 +131,22 @@ function M.queue(line, tag)
     return true
 end
 
+--- 0.2.85: queue a line AHEAD of the waiting data lines (behind a line already being whispered): the leader's trip line must
+--- reach the followers before the ship leaves. A waiting line of the same tag is dropped.
+function M.queue_front(line, tag)
+    if type(line) ~= "string" or line == "" then return false end
+    local text = M.TAG .. line:gsub("|", "~")
+    if #text > M.MAX then return false end
+    for i = #S.queue, 1, -1 do
+        local e = S.queue[i]
+        if tag and e.tag == tag and not e.started then table.remove(S.queue, i) end
+    end
+    if #S.queue >= M.QUEUE_MAX then table.remove(S.queue) end
+    local at = (S.queue[1] and S.queue[1].started) and 2 or 1
+    table.insert(S.queue, at, { text = text, tag = tag })
+    return true
+end
+
 --- A member's whisper name: "Name" on my realm, "Name-Realm" across realms (party_member.realm is "" on the same realm).
 function M.whisper_name(m)
     if type(m) ~= "table" or type(m.name) ~= "string" or m.name == "" then return nil end
@@ -160,7 +180,7 @@ local function targets_of(e, now)
         if e.to ~= nil then
             local t = tostring(e.to):lower()
             if r.bare:lower() == t or r.name:lower() == t or r.key:lower() == wire.key(e.to):lower() then out[#out + 1] = r end
-        elseif e.tag == "cmd" or not mfparty_carries(r.key, now) then
+        elseif e.tag == "cmd" or e.tag == "T" or not mfparty_carries(r.key, now) then     -- 0.2.85: MFParty has no T line
             out[#out + 1] = r
         else
             S.skipped_mfparty = S.skipped_mfparty + 1
@@ -343,6 +363,16 @@ end
 
 --- One [MF] body from `key` (`sender` as the event gave it): a command is queued for tick, a data line goes to wire.
 local function take_mf(body, key, sender, now, source)
+    if body:sub(1, 2) == "T~" or body:sub(1, 2) == "T|" then           -- 0.2.85: the leader's trip (party/ride)
+        local okr, ride = pcall(require, "party/ride")
+        local t = okr and type(ride) == "table" and ride.parse(body:sub(3)) or nil
+        if not t then return false end
+        local o = wire.record(key, now)
+        if not o then return false end
+        if t.none then o.trip = nil else t.at = now o.trip = t end
+        S.trips = S.trips + 1
+        return true
+    end
     local cmd, rest = body:match("^C%s+(%a+)%s*(.*)$")
     if cmd then
         cmd = cmd:lower()
@@ -507,6 +537,33 @@ local function auto_come(ctx)
     end
 end
 
+-- ---- 0.2.85: the leader's trip (party/ride) ----------------------------------------------------------------------------------
+--- Leader: whisper my live ship / tram / lift trip or flight on a change, and an active one again every ride.RESEND s; one "T|-"
+--- when it ends. Sent whatever "chat_status" says: the followers board the same transport from it.
+function M.trip_tick(now)
+    S.trip_at = now
+    local okr, ride = pcall(require, "party/ride")
+    if not okr or type(ride) ~= "table" then return end
+    local ok, t = pcall(ride.leader_trip)
+    if not ok then report("leader_trip", t) t = nil end
+    local line = ride.line(t)
+    if line == "T|-" and S.t_sig == nil then return end              -- nothing ridden, nothing said yet
+    if line ~= S.t_sig or (line ~= "T|-" and now - S.t_at >= ride.RESEND) then
+        M.queue_front(line, "T")
+        if line ~= S.t_sig then trail("whisper: my trip -> %s", line) end
+        S.t_sig, S.t_at = line, now
+        if line == "T|-" then S.t_sig = nil end
+    end
+end
+
+--- 0.2.85: main.lua ends its update before party.tick while an AXIOM trip or a flight runs: the leader's trip line (and the
+--- queue) still go out from there (party.trip_pump).
+function M.trip_pump(now)
+    if type(now) ~= "number" then return false end
+    if now - (S.trip_at or -1e9) >= M.STATE_GAP then M.trip_tick(now) end
+    return pump(now)
+end
+
 -- ---- the tick -----------------------------------------------------------------------------------------------------------
 --- ctx = { now, player, me, lead, members, leading, dist = fn(member) -> yards|nil }
 function M.tick(ctx)
@@ -538,13 +595,14 @@ function M.tick(ctx)
         quest_tick(now)
         auto_come(ctx)
     end
+    if ctx.leading and now - (S.trip_at or -1e9) >= M.STATE_GAP then M.trip_tick(now) end
     return pump(now)
 end
 
 function M.status()
     return { sent = S.sent, read = S.read, ps_read = S.ps_read, results = S.results, last_line = S.last_line,
         last_cmd = S.last_cmd, cmd = S.cmd, waiting = #S.queue, whispered = S.whispered, recipients = #S.recipients,
-        skipped_mfparty = S.skipped_mfparty, stranger = S.stranger }
+        skipped_mfparty = S.skipped_mfparty, stranger = S.stranger, trips = S.trips, trip_line = S.t_sig }
 end
 
 function M._state() return S end

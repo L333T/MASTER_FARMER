@@ -82,6 +82,7 @@ local quests = require("party/quests")
 local assist = require("party/assist")
 local lifecycle = require("party/lifecycle")
 local catchup = require("party/catchup")
+local ride = require("party/ride")            -- 0.2.85: the same ship / tram / lift trip or flight as the leader
 
 local party = {}
 
@@ -324,6 +325,7 @@ end
 
 --- Undo what the follower side started: our walk, the preferred target, the follow state, the owner claims.
 local function follower_cleanup()
+    if P.RD then pcall(P.RD.release, P.RD) end         -- 0.2.85: a ride of ours still on foot
     stop_own_follow()
     if P.F then P.F:reset() end
     if P.preferred_guid then
@@ -1195,6 +1197,39 @@ local function end_catchup()
     P.catching = false
 end
 
+-- ---- 0.2.85: the leader's ship / tram / lift trip or flight (party/ride) -----------------------------------------------------------
+local function ride_module()
+    if not P.RD then P.RD = ride.new(ride.bind()) end
+    return P.RD
+end
+party._ride_module = ride_module
+
+--- Stop a ride of ours that is still on foot (a ride on a deck goes on) and forget it.
+local function end_ride()
+    if P.RD then
+        local ok, err = pcall(P.RD.release, P.RD)
+        if not ok then report("ride.release", err) end
+    end
+end
+
+--- main.lua ends its update before party.tick while an AXIOM trip or a flight runs: a LEADER still whispers its trip line.
+function party.trip_pump()
+    if not P.active or type(P.me) ~= "table" or type(P.lead) ~= "table" then return false end
+    if P.lead.key ~= P.me.key then
+        -- a follower on its ride: the leader's line gone, a trip still on foot is stopped (a ride on a deck goes on)
+        if P.RD then
+            local ok, err = pcall(P.RD.watch, P.RD, P.lead, clock())
+            if not ok then report("ride.watch", err) end
+        end
+        return false
+    end
+    local pc = mod("party/pchat")
+    if not pc or type(pc.trip_pump) ~= "function" then return false end
+    local ok, err = pcall(pc.trip_pump, clock())
+    if not ok then report("pchat.trip_pump", err) return false end
+    return true
+end
+
 local function act_follower(player, d, me, lead, members, now)
     local qe = mod("quest/engine")
     if d.action == "recover" then
@@ -1291,6 +1326,21 @@ local function act_follower(player, d, me, lead, members, now)
             set_note("Party: " .. tostring(d.reason) .. " - place unknown, holding")
         end
         return true
+    end
+    -- 0.2.85 (user 2026-12-14; log 2026-12-12 09:19: the follower's move_to toward the leader on the ship's deck ended "nearest
+    -- reachable floor reached" on the dock): the leader rides a ship / zeppelin / the tram / a lift or flies - the follower takes
+    -- the same AXIOM trip (AXIOM boards the same transport) or the flight to the same landing, at any distance (party/ride)
+    do
+        local RD = ride_module()
+        local ok, owns = pcall(RD.tick, RD, player, lead, now)
+        if not ok then
+            report("ride.tick", owns)
+        elseif owns == true then
+            if P.walk then stop_own_follow() if P.F then P.F:finished() end end
+            owner.release("interact")
+            if P.catching then end_catchup() end
+            return true
+        end
     end
     if d.action == "catchup" then
         -- 0.2.49: the quickest way to the leader's position (party/catchup); our follow walk is stopped first
@@ -1982,6 +2032,7 @@ end
 function party.on_unload()
     set_pull(false)
     end_catchup()
+    end_ride()
     if P.active then
         stop_own_follow()
         local tg = mod("targeting")

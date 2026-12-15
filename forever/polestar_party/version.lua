@@ -416,12 +416,21 @@
 -- 0.2.84 (user 2026-12-14: "if a better rank exists then do not attempt to cast buff"): Dampen Magic is not cast while the
 -- player holds a higher rank than its best learned one (another Mage's) or a Dampen Magic aura of unknown rank
 -- (dampen.better_held). tests/test_polestar_party_dampen_0284.lua. Mock tests only; untested in game.
+-- 0.2.85 (user 2026-12-14: "Edit the follower logic to correctly take Trams, boats and flight paths to get to the leaders
+-- location as quickly as possible. Follower doesnt correctly get on a boat."; log 2026-12-12 09:19: the follower's move_to toward
+-- the leader on the ship's deck ended on the dock): the LEADER whispers its live trip ([MF] T line, party/pchat) - an AXIOM trip
+-- to another map or one at a dock / on a ship, zeppelin, the tram or a lift, or a flight path's landing node - also while the
+-- trip / flight holds the update (party.trip_pump from main.lua). The FOLLOWER (party/ride, before the catch-up and the follow)
+-- sends AXIOM's travel_to to the SAME place, so AXIOM walks to the same dock / station, boards the same transport and gets off
+-- where the leader does; a flight goes to the leader's landing through the known flight points (quest/travel far_travel,
+-- TR.flight_dest added - shared with Polestar Questing). A ride is never stopped on a deck; one still on foot stops when the
+-- leader's trip ends. tests/test_polestar_party_ride_0285.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.84",
+    version = "0.2.85",
     folder = "Polestar_Party",
 }
