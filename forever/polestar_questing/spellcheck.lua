@@ -407,16 +407,57 @@ end
 --- Use item `item` (izi item or id) on the player - core API. Not while
 --- casting, and not while moving unless opts.skip_moving (food and drink
 --- cannot be used on the move), as Slave Pens' coreapi.lua.
+-- PQ 0.1.102 / PP 0.2.91 (party log 2026-12-14 22:06:16-22:06:28: the level 32 leader at 34 % health got "Your level is too
+-- low to use that item" (ERR_SCALING_STAT_ITEM_LEVEL_TOO_LOW) 116 times in 12 s - izi.best_health_potion_id named a potion
+-- above its level and healing.lua used it every tick). An item the client refuses within ITEM_REFUSE_S of its use, for its
+-- level or as unusable, is not used again for ITEM_BAN_S (said once); one item is used at most every ITEM_GAP_S.
+M.ITEM_REFUSE_S, M.ITEM_BAN_S, M.ITEM_GAP_S = 1.0, 1800, 1.0
+M.ITEM_REFUSALS = { "level is too low", "too low to use", "can't use that item", "cannot use that item", "you can't use that",
+    "requires level" }
+M.item_ban, M.item_last = {}, nil
+
+local function item_refused(t)
+    local last = M.item_last
+    if not last then return end
+    local okE, ev = pcall(require, "events")
+    if not okE or type(ev) ~= "table" or type(ev.last_ui_error) ~= "function" then return end
+    local okL, text, at = pcall(ev.last_ui_error)
+    if not okL or type(text) ~= "string" or type(at) ~= "number" then return end
+    if at < last.t or at - last.t > M.ITEM_REFUSE_S then return end
+    local low = text:lower()
+    for _, k in ipairs(M.ITEM_REFUSALS) do
+        if low:find(k, 1, true) then
+            M.item_ban[last.id] = t + M.ITEM_BAN_S
+            M.item_last = nil
+            pcall(function() require("errorlog").trail("spell", "item %d refused by the client (%s) - not used for %d s",
+                last.id, text, M.ITEM_BAN_S) end)
+            return
+        end
+    end
+end
+
+function M.item_banned(id)
+    local u = M.item_ban[id]
+    return type(u) == "number" and u > now()
+end
+
 function M.use_item(item, opts)
     local id = M.id_of(item)
     local me = local_player()
     if not id or not me then return false end
+    local t = now()
+    item_refused(t)
+    if M.item_banned(id) then return false end
+    local last = M.item_last
+    if last and last.id == id and t - last.t < M.ITEM_GAP_S and t >= last.t then return false end
     local o = type(opts) == "table" and opts or {}
     if busy(me) then return false end
     if o.skip_moving ~= true and call(me.is_moving, me) == true then return false end
     local okc, cd = pcall(me.get_item_cooldown, me, id)
     if okc and type(cd) == "number" and cd > 0 then return false end
-    return call(core.input.use_item, id) == true
+    local ok = call(core.input.use_item, id) == true
+    if ok then M.item_last = { id = id, t = t } end
+    return ok
 end
 
 --- 2.311.0: NO LINE-OF-SIGHT RAYS ON A CAST. izi unit / position casts run

@@ -733,7 +733,9 @@ tick_inner = function(player)
                 e.unflag_t = e.unflag_t or now
                 if now - e.unflag_t >= UNFLAG_S then gone, why = true, "already looted" end
             elseif not can and e.seen_lootable then
-                gone, why = true, "already looted"
+                -- PQ 0.1.102 / PP 0.2.91 (party log 2026-12-14: 50 "already looted after 1-4 loot request(s)" were the bot's own
+                -- loots - the other member never saw those corpses): after my own requests the flag going off means I looted it
+                gone, why = true, (e.calls or 0) > 0 and "looted" or "already looted"
             -- Nothing on it, in so many words, once the flag has had its grace.
             elseif (now - e.added) > FLAG_GRACE and empty(obj) and not (can and e.mine and (e.fires or 0) == 0) then
                 gone, why = true, "empty"

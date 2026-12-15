@@ -458,12 +458,16 @@
 -- spec by talent points; equip.lua equips when the score gains >= 1 % (Polestar's gear.minUpgrade default), weaker ring /
 -- trinket slot named, weapons as Polestar QoL/Equip.lua; quest rewards (equip.rate) scored the same way; the item-level rule
 -- stays the fallback. tests/test_polestar_gearscore_0290.lua. Mock tests only; untested in game.
+-- PQ 0.1.102 / PP 0.2.91 (party log review 2026-12-14, two Mages, 1 hour in Desolace): spellcheck.use_item stops using an item the
+-- client refuses within 1 s ("Your level is too low to use that item" 116 times in 12 s - a potion above the level, used every
+-- tick at low health) for 30 min, and uses one item at most once a second; loot.lua names a corpse whose flag went off after my
+-- own loot requests "looted", not "already looted". tests/test_polestar_item_refusal_0291.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.90",
+    version = "0.2.91",
     folder = "Polestar_Party",
 }
