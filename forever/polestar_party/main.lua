@@ -682,6 +682,14 @@ local function on_update()
         or safe(function() return player:is_in_combat() end) ~= false) then
         gather.cancel()
     end
+    do  -- 0.2.95 (audit L3): hours with no local player are said once and shown in the status (party/noplayer)
+        local okn, np = pcall(require, "party/noplayer")
+        if okn and type(np) == "table" and type(np.tick) == "function" then
+            local valid = player ~= nil and safe(function() return player:is_valid() end) == true
+            local okt, note = guarded("noplayer.tick", np.tick, now_t, valid)
+            if okt and note and state then state.set_note("Start", note) end
+        end
+    end
     if not player or safe(function() return player:is_valid() end) ~= true then
         return
     end
@@ -1480,6 +1488,7 @@ require("actlog").console(string.format("[Master Farmer - Polestar Party] v%s lo
 -- the event callback) and gui.lua (session) all read it.
 local function on_unload()
     do local cs = package.loaded["party/consumables"] if type(cs) == "table" and type(cs.reset) == "function" then guarded("consumables.reset", cs.reset) end end
+    do local np = package.loaded["party/noplayer"] if type(np) == "table" and type(np.reset) == "function" then guarded("noplayer.reset", np.reset) end end
     do local up = package.loaded["party/useplan"] if type(up) == "table" and type(up.reset) == "function" then guarded("useplan.reset", up.reset) end end
     do local pm = package.loaded["party"] if type(pm) == "table" and type(pm.on_unload) == "function" then guarded("party.on_unload", pm.on_unload) end end
     local destinations = package.loaded["movement/destinations"]

@@ -628,12 +628,16 @@
 -- counter / completion / result item, bounded retry, cleared on objective change, death, reload and unload. quest/engine_use
 -- asks it through package.loaded (inert in Polestar Questing); quest/engine (PP) works a "Catch" kill goal as its item use;
 -- gearscore.table_at. tests/test_polestar_quest_item_use_0293.lua. Mock tests only; untested in game.
+-- PQ 0.1.105 (user 2026-12-15, Polestar Party audit L2, shared with PP 0.2.95): movement/nav_holds reads the steep hold before a walk start is counted for every walk issue_walk would hold
+-- (guide walks came in as direct and skipped it: 115 counted starts in 12 s), and quest/engine holds a stalled goal whose waypoint
+-- is held as too steep instead of walking there again.
+-- tests/test_polestar_party_audit_0295.lua. Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.104",
+    version = "0.1.105",
     folder = "Polestar_Questing",
 }

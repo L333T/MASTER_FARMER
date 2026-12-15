@@ -307,7 +307,12 @@ function N.nav_to(dest, direct, mode)
     local k = key_of(x, y)
     local fe = NS.fails_at[k]
     if fe and fe.n > 0 and (R.now() - fe.t) < 5 and (NS.fail.offmesh or NS.fail.give_up) then return false end
-    if not direct and N.steep_held(x, y) then                 -- 0.1.70: a goal given up for steep ground stays held
+    -- PP 0.2.95 / PQ 0.1.105 (audit docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md L2: 115 and 116 "starts" in 12 s toward a turn-in
+    -- given up as too steep): guide walks come here with direct = true (waypoint_walk), skipped this hold, were counted as walk
+    -- starts below and then refused by issue_walk's own steep hold every tick. The hold is now read here for every walk
+    -- issue_walk would hold (all but combat / flee / elevator / boat), before a start is counted.
+    if (not direct or (mode ~= "combat" and mode ~= "flee" and mode ~= "elevator" and mode ~= "boat"))
+        and N.steep_held(x, y) then                           -- 0.1.70: a goal given up for steep ground stays held
         stats.refused = stats.refused + 1
         return false
     end

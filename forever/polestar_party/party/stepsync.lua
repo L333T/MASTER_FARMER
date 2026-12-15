@@ -34,8 +34,13 @@ M.MIN_STEPS = 1      -- steps behind that count
 M.CONFIRM_S = 10
 M.MAX_FAILS = 3
 M.BACKOFF_MAX = 1800
+-- 0.2.95 (audit L1: the follower's own step "item Kodo Kombobulator" stood all night; the follower never runs the guide and the
+-- hand-over never took): after MAX_FAILS unconfirmed hand-overs the leader WAITS at its own step (M.hold_for -> party.lua "Leader
+-- waits") while that member is still behind, at most STOP_HOLD s - long enough to promote it by hand - then quests on.
+M.STOP_HOLD = 600
 
-local S = { since = {}, last = -1e9, said = nil, pending = nil, fails = 0, block_until = -1e9, stopped = nil }
+local S = { since = {}, last = -1e9, said = nil, pending = nil, fails = 0, block_until = -1e9, stopped = nil,
+    hold = nil }
 
 local reported = {}
 local function report(where, err)
@@ -112,6 +117,7 @@ function M.tick(ctx)
             trail("stepsync: lead hand-over to %s confirmed (the game says I no longer lead)", S.pending.name)
             S.pending, S.fails, S.stopped = nil, 0, nil
         end
+        S.hold = nil
         return nil, "not leader"
     end
     local now0 = ctx.now or 0
@@ -124,6 +130,7 @@ function M.tick(ctx)
             S.pending.name, M.CONFIRM_S, S.fails, M.MAX_FAILS, wait)
         if S.fails >= M.MAX_FAILS then
             S.stopped = S.pending.state
+            S.hold = { name = S.pending.who or S.pending.name, t = now0, said = false }
             trail("stepsync: %d hand-overs to %s did not take effect - no more tries until its guide step or mine changes",
                 S.fails, S.pending.name)
         end
@@ -132,10 +139,10 @@ function M.tick(ctx)
     end
     local okr, opts = pcall(require, "party/opts")
     local role = okr and type(opts) == "table" and type(opts.role) == "function" and opts.role() or "auto"
-    if role ~= "auto" then return nil, "role " .. tostring(role) end
+    if role ~= "auto" then S.hold = nil return nil, "role " .. tostring(role) end
     local now = ctx.now or 0
     local gid, step = M.my_step()
-    if not gid then return nil, "no guide" end
+    if not gid then S.hold = nil return nil, "no guide" end
     local peers = {}
     for _, m in ipairs(ctx.members or {}) do
         if type(m) == "table" and m.is_self ~= true and m.online ~= false and m.key ~= nil then
@@ -149,7 +156,11 @@ function M.tick(ctx)
     local live = {}
     if m then live[m.key] = true end
     for k in pairs(S.since) do if not live[k] then S.since[k] = nil end end
-    if not m then S.said = nil return nil, "nobody behind" end
+    if not m then
+        if S.hold then trail("stepsync: %s is no longer behind - the leader quests on", S.hold.name) end
+        S.said, S.hold, S.stopped = nil, nil, nil
+        return nil, "nobody behind"
+    end
     S.since[m.key] = S.since[m.key] or now
     if S.said ~= m.key .. "#" .. at .. "#" .. step then
         S.said = m.key .. "#" .. at .. "#" .. step
@@ -159,7 +170,7 @@ function M.tick(ctx)
     local state = m.key .. "#" .. at .. "#" .. step
     if S.stopped then
         if S.stopped == state then return nil, "hand-over failed" end
-        S.stopped, S.fails = nil, 0
+        S.stopped, S.fails, S.hold = nil, 0, nil
     end
     if now < S.block_until then return nil, "hand-over back-off" end
     if now - S.last < M.GAP and now >= S.last then return nil, "hand-over gap" end
@@ -177,11 +188,27 @@ function M.tick(ctx)
     trail("stepsync: lead to %s (guide step %d, mine %d) -> %s", name, at, step, tostring(res))
     if res ~= true then return nil, "refused" end
     S.since = {}
-    S.pending = { name = name, t = now, state = state }
+    S.pending = { name = name, who = tostring(m.name or name), t = now, state = state }
     return m, "promoted"
 end
 
-function M.reset() S.since, S.last, S.said, S.pending, S.fails, S.block_until, S.stopped = {}, -1e9, nil, nil, 0, -1e9, nil end
+--- 0.2.95 (L1): the name of the member the leader waits for after failed hand-overs, or nil (none, or STOP_HOLD s are over).
+function M.hold_for(now)
+    local h = S.hold
+    if type(h) ~= "table" or type(now) ~= "number" then return nil end
+    if now < h.t or now - h.t >= M.STOP_HOLD then
+        if not h.over then
+            h.over = true
+            trail("stepsync: waited %d s for %s at my step - questing on (promote it by hand to let it catch up)", M.STOP_HOLD, h.name)
+        end
+        return nil
+    end
+    return h.name
+end
+
+function M.reset()
+    S.since, S.last, S.said, S.pending, S.fails, S.block_until, S.stopped, S.hold = {}, -1e9, nil, nil, 0, -1e9, nil, nil
+end
 M._S = S
 
 return M

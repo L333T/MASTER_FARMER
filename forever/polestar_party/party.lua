@@ -1634,6 +1634,20 @@ local function act(player, d, me, lead, members, now)
             return true
         end
         if buff_tick(player, me, members, now) then return true end
+        -- 0.2.95 (audit L1): hand-overs to a member behind on the guide failed - wait at my step (party/stepsync.hold_for)
+        local okh, held = pcall(stepsync.hold_for, now)
+        if not okh then report("stepsync.hold_for", held) held = nil end
+        if held and party.opt("step_lead") then
+            local qe = mod("quest/engine")
+            if qe and type(qe.party_fight) == "function" and qe.party_fight(player, "Party: defending") == true then return true end
+            if own_walk() then
+                local mv = mod("movement")
+                local ok, err = pcall(mv.nav_stop)
+                if not ok then report("nav_stop", err) end
+            end
+            set_note("Leader waits: " .. tostring(held) .. " is behind on the guide (the lead hand-over did not take effect)")
+            return true
+        end
         return false
     end
     return act_follower(player, d, me, lead, members, now)

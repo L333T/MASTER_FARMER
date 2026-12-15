@@ -1819,6 +1819,20 @@ local function dialog_goal(player, goal, kind, wps, label)
             movement.nav_stop()
             return true
         end
+        -- PP 0.2.95 / PQ 0.1.105 (audit docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md L2: the Nijel's Point turn-in at z 164,
+        -- given up as too steep, was walked again by each recovery - 115 counted starts in 12 s, 3 times): a waypoint movement/nav
+        -- holds as too steep is not walked again; the goal is held at once (the step watchdog still owns the skip)
+        local okn, NV = pcall(require, "movement/nav")
+        local okh, steep = false, false
+        if okn and type(NV) == "table" and type(NV.steep_held) == "function" and wp_t and wp_t.x and wp_t.y then
+            okh, steep = pcall(NV.steep_held, wp_t.x, wp_t.y)
+        end
+        if okh and steep == true then
+            trail("quest", "%s: its waypoint is held as too steep to walk - holding the goal, no walk again", tostring(label))
+            movement.nav_stop()
+            guide.hold_goal(guide.step_num(), goal.index, "blocked: the way there is too steep")
+            return true
+        end
         recover_stall(now, goal, label)
         return true
     end

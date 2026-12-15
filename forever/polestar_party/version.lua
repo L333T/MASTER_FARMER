@@ -484,12 +484,17 @@
 -- game confirms it (is_leader false within 10 s), else back-off and a stop after 3 failures; party/catchup keeps waiting for a
 -- flying leader until LAND_S s of slow samples or its T line "-", and always while its T line says taxi; party/pchat logs each
 -- T line change and the roster keys behind "not in the party". tests/test_polestar_party_audit_0294.lua. Untested in game.
+-- PP 0.2.95 (user 2026-12-15: "Fix L1, L2 and L3 too" of docs/POLESTAR_PARTY_TWO_CLIENT_AUDIT_2026-12-15.md): L1 party/stepsync
+-- - after 3 unconfirmed hand-overs the leader waits at its step for the member behind, 600 s at most (Leader waits note); L2 movement/nav_holds reads the steep hold before a walk start is counted for every walk issue_walk would hold
+-- (guide walks came in as direct and skipped it: 115 counted starts in 12 s), and quest/engine holds a stalled goal whose waypoint
+-- is held as too steep instead of walking there again; L3 party/noplayer - 5 min with no local player is said once and shown in the
+-- status. tests/test_polestar_party_audit_0295.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.94",
+    version = "0.2.95",
     folder = "Polestar_Party",
 }
