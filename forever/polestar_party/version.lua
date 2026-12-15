@@ -489,12 +489,14 @@
 -- (guide walks came in as direct and skipped it: 115 counted starts in 12 s), and quest/engine holds a stalled goal whose waypoint
 -- is held as too steep instead of walking there again; L3 party/noplayer - 5 min with no local player is said once and shown in the
 -- status. tests/test_polestar_party_audit_0295.lua. Untested in game.
+-- PP 0.2.96 (user 2026-12-15: "Change the 'Well Fed' UI Enable/Disable name to 'Use Food Buffs'"): the Resting tab box
+-- mfz_cons_food reads "Use Food Buffs" (was "Keep Well Fed"); same id, saved value and behaviour. tests/test_polestar_party_food_label_0296.lua.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.95",
+    version = "0.2.96",
     folder = "Polestar_Party",
 }

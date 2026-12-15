@@ -224,10 +224,12 @@ menu:slider_int("mfz_mp_pot", 5, 50, 20, {
 })
 
 -- PP 0.2.92 (user 2026-12-15, docs/FOREVER_CONSUMABLES_CLAUDE_PROMPT.txt): Well Fed food, flasks and elixirs (party/consumables)
+-- PP 0.2.96 (user 2026-12-15: "Change the 'Well Fed' UI Enable/Disable name to 'Use Food Buffs'"): label only; the id and its
+-- saved value are kept
 menu:checkbox("mfz_cons_food", true, {
-    label = "Keep Well Fed",
+    label = "Use Food Buffs",
     tab = "healing",
-    tooltip = "Out of combat and standing still, eat Baked Salmon, Lobster Stew, Nightfin Soup or Spotted Yellowtail when Well Fed is missing, and wait the full 15 seconds. These meals are never eaten as ordinary rest food.",
+    tooltip = "Keep the Well Fed food buff up: out of combat and standing still, eat Baked Salmon, Lobster Stew, Nightfin Soup or Spotted Yellowtail when Well Fed is missing, and wait the full 15 seconds. These meals are never eaten as ordinary rest food.",
 })
 menu:checkbox("mfz_cons_flasks", true, {
     label = "Use Flasks",
