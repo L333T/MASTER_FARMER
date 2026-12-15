@@ -447,12 +447,17 @@
 -- "turnin 1437" all session and failed the accepts of 1438 / 1439. (3) party/quests is_complete: a quest with no objectives
 -- (game list and Polestar_QuestDB) is ready to hand in. tests/test_polestar_party_loot_turnin_0288.lua. Mock tests only;
 -- untested in game.
+-- 0.2.89 (user 2026-12-14: "keep the Party members on the same quests at the same time, If one player is behind then change party
+-- leader to that player and catch up on quests"): party/stepsync.lua - the leader compares its Polestar live step with each
+-- member's (G line); a member on the same guide behind for 20 s, nobody fighting / dead / on a trip / looting -> the leader hands
+-- it the group lead (core.party.promote); it quests its own steps while the ahead member follows and helps; at most one hand-over
+-- per 120 s from a client; Role Auto only. tests/test_polestar_party_stepsync_0289.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.88",
+    version = "0.2.89",
     folder = "Polestar_Party",
 }

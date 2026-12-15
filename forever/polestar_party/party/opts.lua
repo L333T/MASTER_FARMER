@@ -34,7 +34,8 @@ M.LOGIC_TIP = "On: the party quests together. The leader guides, waits for follo
     .. "Invites from outside the party are declined. Off: questing alone, exactly as Polestar Questing. Saved per character."
 -- the keys the party modules ask (each was a box of its own before 0.2.77); all follow M.LOGIC_ID
 M.KEYS = { chat_status = true, chat_cmds = true, read_pswire = true, read_pschat = true, lead_wait = true, lead_hold = true,
-    lead_share = true, fol_follow = true, fol_assist = true, fol_accept = true, decline = true, mfparty = true }
+    lead_share = true, fol_follow = true, fol_assist = true, fol_accept = true, decline = true, mfparty = true,
+    step_lead = true }       -- 0.2.89: the member behind in the Polestar guide leads (party/stepsync)
 
 local name = ""
 

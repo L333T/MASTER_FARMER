@@ -84,6 +84,7 @@ local lifecycle = require("party/lifecycle")
 local catchup = require("party/catchup")
 local ride = require("party/ride")            -- 0.2.85: the same ship / tram / lift trip or flight as the leader
 require("party/lootshare")                    -- 0.2.88: loot.lua asks it (package.loaded) who loots a corpse
+local stepsync = require("party/stepsync")    -- 0.2.89: the member furthest behind in the Polestar guide leads
 
 local party = {}
 
@@ -1749,6 +1750,36 @@ local function refresh_dists(me, members, now)
     P.dists = out
 end
 
+--- 0.2.89 (user 2026-12-14: "If one player is behind then change party leader to that player and catch up on quests"): the
+--- leader hands the group lead to the member furthest behind in the Polestar guide (party/stepsync); not while anyone fights,
+--- is dead, a ship / flight trip runs, or corpses wait to be looted.
+local function step_lead(player, me, lead, members, now)
+    if not party.opt("step_lead") then return nil end
+    local ok, who, why = pcall(stepsync.tick, {
+        me = me, lead = lead, members = members, now = now, player = player,
+        wire_get = function(key) return wire.get(key) end,
+        in_combat = function(m) return in_combat(m) == true end,
+        dead = function(m) local o = observed(m) return type(o) == "table" and o.dead == true end,
+        busy = function()
+            local trip = ride.leader_trip()
+            if trip then return "trip" end
+            local lt = mod("loot")
+            if lt and type(lt.has_work) == "function" then
+                local okl, w = pcall(lt.has_work, player)
+                if okl and w then return "looting" end
+            end
+            return nil
+        end,
+    })
+    if not ok then report("stepsync.tick", who) return nil end
+    if type(who) == "table" then
+        set_note("Party: " .. tostring(who.name) .. " is behind on the guide - it leads now")
+        P.handed_at = now
+    end
+    return who, why
+end
+party._step_lead = step_lead
+
 function party.tick(player)
     local s = mod("settings")
     local on = s ~= nil and type(s.party_mode) == "function" and s.party_mode() == 1
@@ -1789,6 +1820,7 @@ function party.tick(player)
     P.active = true
     refresh_dists(me, members, now)
     track_bodies(members, now)
+    step_lead(player, me, lead, members, now)
 
     if lifecycle.take_quest_event() or not P.quest_at or now < P.quest_at or now - P.quest_at >= party.QUEST_TICK_GAP then
         P.quest_at = now
