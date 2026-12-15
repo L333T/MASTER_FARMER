@@ -425,12 +425,17 @@
 -- where the leader does; a flight goes to the leader's landing through the known flight points (quest/travel far_travel,
 -- TR.flight_dest added - shared with Polestar Questing). A ride is never stopped on a deck; one still on foot stops when the
 -- leader's trip ends. tests/test_polestar_party_ride_0285.lua. Mock tests only; untested in game.
+-- 0.2.86 (user 2026-12-14: "Correct Follower continiously attempting to cast a lower level buff spell when higher level buff is
+-- active"; log 2026-12-14 18:58-19:13: the level-32 follower sent Arcane Intellect to the level-38 leader 51 times, refused 82 times
+-- "A more powerful spell is already active"): the party buff (party.lua buff_tick) now reads the client's refusal after its cast,
+-- as the self-buff upkeep does, and leaves that member alone 600 s (party.buff_refused); the member's buff names go to the trail
+-- once. tests/test_polestar_party_buff_refusal_0286.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.85",
+    version = "0.2.86",
     folder = "Polestar_Party",
 }

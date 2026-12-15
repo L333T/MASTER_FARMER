@@ -89,7 +89,8 @@ local party = {}
 party.QUEST_TICK_GAP = 0.5     -- seconds between two quests.tick calls (its leader watch), unless an offer was queued
 party.DIST_GAP = 0.5           -- seconds between two refreshes of the member distances the status panel shows
 party.CACHE_GAP = 1.0          -- seconds a holdings list / finish distance / targets-near answer is reused
-party.BUFF = { GAP = 4, FAIL = 300, MANA = 30, CHECK = 1 }   -- per-GUID retry gap, skip after a failed cast, min mana %, check gap
+party.BUFF = { GAP = 4, FAIL = 300, MANA = 30, CHECK = 1,   -- per-GUID retry gap, skip after a failed cast, min mana %, check gap
+    STRONGER = 600, REFUSE_S = 3 }   -- 0.2.86: a member the client refused as "more powerful spell" is left alone STRONGER s
 party.INTERACT_DONE = 30       -- seconds an object we used is not asked again
 party.LOOT_DONE = 120          -- seconds a corpse we handed to loot.lua is not handed again
 party.TURNIN_DONE = 30         -- seconds a hand-in that ended is not tried again
@@ -752,7 +753,41 @@ end
 -- ---- actions ------------------------------------------------------------------------------------------------------------------
 --- Arcane Intellect (the class module's list) on members missing it: out of combat, in line of sight, one cast per CHECK s.
 --- A member is not asked again for BUFF.GAP s after a cast, BUFF.FAIL s after a failed one.
+-- 0.2.86 (user 2026-12-14; log 2026-12-14 18:58-19:13: the level-32 follower cast Arcane Intellect on the level-38 leader 51 times
+-- and the client answered "A more powerful spell is already active" 82 times - a retry every 4 s, because cast_safe answers true
+-- when the cast is SENT and the refusal comes back as a UI error). The leader's buff is one the name check (Arcane Intellect /
+-- Arcane Brilliance) does not know - its own self-buff was refused the same way (smart._upk.check_refusal held it). Now the
+-- party cast is held the same way: a "more powerful" refusal (events.since("stronger_at")) within REFUSE_S s of our cast leaves
+-- that member alone STRONGER s, and the member's buff names are written to the trail once so the next log names the buff.
+function party.buff_refused(now)
+    local last = P.buff_last
+    if type(last) ~= "table" then return false end
+    local ev = mod("events")
+    -- the refusal must land inside REFUSE_S s of our cast (a later one is the self-buff upkeep's or another cast's)
+    if ev and type(ev.since) == "function" and ev.since("stronger_at", last.t) == true
+        and ev.since("stronger_at", last.t + party.BUFF.REFUSE_S) ~= true then
+        P.buff_next[last.guid] = now + party.BUFF.STRONGER
+        P.buff_last = nil
+        local names = {}
+        local list = ucall(last.unit, "get_buffs")
+        for _, b in ipairs(type(list) == "table" and list or {}) do
+            if indexable(b) then
+                local okn, n = pcall(function() return b.buff_name end)
+                local oki, id = pcall(function() return b.buff_id end)
+                if okn and type(n) == "string" then names[#names + 1] = n .. (oki and type(id) == "number" and ("#" .. id) or "") end
+            end
+        end
+        trail("Arcane Intellect (%s) on %s refused - a more powerful spell is active; not cast on it again for %d s. Its buffs: %s",
+            tostring(last.spell), tostring(last.name or last.guid), party.BUFF.STRONGER,
+            #names > 0 and table.concat(names, ", ") or "unreadable")
+        return true
+    end
+    if now < last.t or now - last.t > party.BUFF.REFUSE_S then P.buff_last = nil end
+    return false
+end
+
 local function buff_tick(player, me, members, now)
+    party.buff_refused(now)
     if P.buff_at and now < P.buff_at and now >= P.buff_at - party.BUFF.CHECK then return false end
     P.buff_at = now + party.BUFF.CHECK
     if ucall(player, "is_in_combat") == true or ucall(player, "is_channeling_or_casting") == true
@@ -792,6 +827,9 @@ local function buff_tick(player, me, members, now)
                     if not okc then report("cast_safe", res) end
                     if okc and res == true then
                         P.buff_next[guid] = now + party.BUFF.GAP
+                        local who
+                        for _, m in ipairs(others) do if m.unit == unit then who = m.name break end end
+                        P.buff_last = { guid = guid, t = now, unit = unit, spell = spell_id, name = who }   -- 0.2.86
                         set_note("Arcane Intellect on a party member")
                         return true
                     end
@@ -803,6 +841,9 @@ local function buff_tick(player, me, members, now)
     end
     return false
 end
+
+party._buff_tick = buff_tick                          -- 0.2.86: tests
+party._runtime = function() return P end
 
 --- Hand over a kill target to the engine: targeting.set_current(unit, "kill") unless it is already the current kill.
 local function set_kill(unit)
