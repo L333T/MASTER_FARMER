@@ -63,6 +63,10 @@ M.HEARTH_CAST_S = 12        -- 10 s cast + a little; after this a failed hearth 
 M.STILL_YD = 8              -- 0.1.55: within this of one spot ...
 M.LAND_S = 20               -- 0.1.55: s after the cast ended before a hearth counts as failed
 M.STAND_WAIT_S = 6          -- 0.1.55: s the hearth waits for the player to stand before using it anyway
+-- 0.2.87 (log 2026-12-14 19:21:01-19:31:57, leader): the bot was stopped for 11 minutes - main.lua does not tick this file
+-- while stopped, so the Stop reset below never ran - and 2 s after Start "stuck for 11 min ... using the Hearthstone".
+-- A gap of more than GAP_S s between two ticks (a stop, a loading screen, a paused client) starts both clocks again.
+M.GAP_S = 10
 
 local st = { t0 = nil, best = nil, dest = nil, last = nil, last_t = nil, idle_t = nil,
     acting = nil, act_t = 0, sent_t = -1e9, cast_seen = false,
@@ -199,6 +203,11 @@ function M.tick(player)
         st.still, st.still_t = nil, nil
         return false
     end
+    if st.acting == nil and st.tick_t and (now - st.tick_t > M.GAP_S or now < st.tick_t) then
+        reset(now)
+        st.still, st.still_t, st.held_t = nil, nil, nil
+    end
+    st.tick_t = now
     local here = safe(function() return player:get_position() end)
     if not here or type(here.x) ~= "number" then return false end
 

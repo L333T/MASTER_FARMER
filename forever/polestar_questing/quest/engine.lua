@@ -401,6 +401,13 @@ local function fight_unit(player, unit, note)
         movement.set_approach_target(nil)
     end
     probe("f:combat_engage")
+    -- 0.2.87 (log 2026-12-14 20:23:13-20:23:24): a target already marked unreachable started a walk in combat_engage and was
+    -- released right after it on every tick (the party handed it back each time) - ask first, start nothing.
+    if state.is_unreachable and state.is_unreachable(state.target.guid) then
+        release_combat()
+        state.set_note("Quest", "Skip unreachable")
+        return false
+    end
     if not movement.combat_engage(player, unit, yards) then
         if state.is_unreachable and state.is_unreachable(state.target.guid) then
             release_combat()

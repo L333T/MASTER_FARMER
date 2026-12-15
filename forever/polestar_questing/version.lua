@@ -596,12 +596,17 @@
 -- while Fingers of Frost is up; a proc during the channel ends it with Ice Lance (ice_lance.lua IL.missiles_break). Ice Lance
 -- finishes a fleeing mob or one at 20% health or less. Cone of Cold on a mob that reached the Mage; AoE Cone of Cold ->
 -- Flamestrike -> Blizzard. tests/test_polestar_frost_0282.lua. Mock tests only; untested in game.
+-- 0.1.100 / Polestar Party 0.2.87 (user 2026-12-14: "when swimming in combat player jumping repeatedly"; logs 2026-12-14): the
+-- combat chase (movement/combat chase_walk) keeps a combat walk AXIOM still plans (movement/nav N.sent_walk) instead of sending it
+-- again every tick, and in the water re-paths only after 8 yd and 2 s; the quest engine asks state.is_unreachable before
+-- combat_engage starts a walk; longstuck restarts its clocks after a 10 s tick gap (a Hearthstone 2 s after a Start that followed
+-- an 11-minute stop). tests/test_polestar_party_swim_chase_0287.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.99",
+    version = "0.1.100",
     folder = "Polestar_Questing",
 }

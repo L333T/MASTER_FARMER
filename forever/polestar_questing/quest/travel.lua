@@ -349,6 +349,12 @@ end
 --- flight, the bot's or not. A take-off of ours is also tracked: in the air, or
 --- moving faster than a character can run; it ends FLY_LANDED seconds after the
 --- movement stops.
+--- Polestar Party 0.2.85: the flight node name a take-off of ours is flying to (g_flight.dest), nil when none - the party
+--- leader whispers it so a follower takes the same flight (party/ride).
+function TR.flight_dest()
+    return g_flight and g_flight.dest or nil
+end
+
 function TR.in_flight(player)
     if not player then return false end
     if not g_flight then return airborne.on_taxi(player) end
