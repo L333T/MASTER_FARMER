@@ -255,6 +255,14 @@ function N.mode() return N.busy() and NS.cur.mode or nil end
 --- 0.1.66: a walk of ours was sent and has not ended yet (its done callback not run) and is younger than `secs` (default 5):
 --- AXIOM may move the player in the next frames even while its motion state still reads idle (the sight walk of the
 --- 2026-12-09 log: Frostbolt sent 0.6 s after the request, "Can't do that while moving").
+--- 0.2.87: the walk this product sent last while its done callback has not run: x, y, mode and its age in s; nil when none.
+--- N.destination / N.mode read nil until AXIOM reports motion, so a chase that only asked those re-sent its walk every tick
+--- while AXIOM was still planning it (log 2026-12-14 20:23:13: 3 sight walks a second).
+function N.sent_walk()
+    if NS.cur.x == nil or NS.cur.done ~= false or type(NS.cur.t) ~= "number" then return nil end
+    return NS.cur.x, NS.cur.y, NS.cur.mode, R.now() - NS.cur.t
+end
+
 function N.walk_pending(secs)
     return NS.cur.x ~= nil and NS.cur.done == false and type(NS.cur.t) == "number"
         and (R.now() - NS.cur.t) < (tonumber(secs) or 5)

@@ -77,6 +77,12 @@ local DEFAULT_MELEE_DANGER = 8
 local BEHIND_DEG, BEHIND_YD, FRONT_GAP, FRONT_TIME = 110, 12, 6.0, 2.0
 local FLEE_SPEED, FLEE_SPEED_HURT, FLEE_HURT_HP, FLEE_HOLD = 1.5, 0.5, 35, 4.0
 local FLEE_CHASE_GAP, FLEE_CHASE_REPATH = 0.25, 1.0
+-- 0.2.87 (user 2026-12-14: "when swimming in combat player jumping repeatedly"; log 20:23:13-20:23:24, follower at the
+-- water's surface: a sight walk to the same crab 3 times a second): a combat walk this chase sent is kept while AXIOM still
+-- plans it (C.SENT_HOLD s), and in the water a chase re-paths only after SWIM_CHASE_REPATH yd and SWIM_CHASE_GAP s - every
+-- new AXIOM swim walk dives or rises again, which the player sees as a hop.
+C.SENT_HOLD = 3.0
+C.SWIM_CHASE_REPATH, C.SWIM_CHASE_GAP = 8.0, 2.0
 local FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX = 6, 60      -- 0.1.83: yd inside the cast range a caster keeps; chase limit
 C.FLEE_RANGED_MARGIN, C.FLEE_FOLLOW_MAX = FLEE_RANGED_MARGIN, FLEE_FOLLOW_MAX
 local PENDING_MAX = 3.0        -- audit 1.19.0: s a kite / flee answer is waited for (a lost callback held it forever)
@@ -303,8 +309,18 @@ local function chase_walk(unit, t, running, melee, los, reach)
     local tx, ty = R.xyz(pos)
     local gx, gy = N.destination()
     local chasing = N.mode() == "combat" and N.busy()
-    local moved = (not gx or not tx) or R.dist2(gx, gy, tx, ty) > (running and FLEE_CHASE_REPATH or CHASE_REPATH)
-    if not chasing or (moved and (t - (st.chase_t or 0)) >= (running and FLEE_CHASE_GAP or CHASE_GAP)) then
+    if not chasing and type(N.sent_walk) == "function" then
+        local sx, sy, smode, sage = N.sent_walk()
+        if sx and smode == "combat" and type(sage) == "number" and sage < C.SENT_HOLD then chasing, gx, gy = true, sx, sy end
+    end
+    local repath, gap = running and FLEE_CHASE_REPATH or CHASE_REPATH, running and FLEE_CHASE_GAP or CHASE_GAP
+    local sw = package.loaded["movement/swim"]
+    if type(sw) == "table" and type(sw.swimming) == "function" then
+        local oks, wet = pcall(sw.swimming)
+        if oks and wet == true then repath, gap = math.max(repath, C.SWIM_CHASE_REPATH), math.max(gap, C.SWIM_CHASE_GAP) end
+    end
+    local moved = (not gx or not tx) or R.dist2(gx, gy, tx, ty) > repath
+    if not chasing or (moved and (t - (st.chase_t or 0)) >= gap) then
         st.chase_t = t
         -- 0.1.61 (R2): ranged and out of sight - the nearest spot that sees the target (AXIOM move_to_sight)
         if melee or los or not N.sight_walk(pos, reach) then

@@ -117,6 +117,17 @@ local function module(name)
     return nil
 end
 
+--- 0.2.87: a unit this client marked unreachable (state.mark_unreachable: no way closer, no spot that sees it - the crab 26 yd
+--- under the water in the 2026-12-14 20:23 log) is not handed to the engine again while the mark lasts.
+local function unreachable(u)
+    local st = package.loaded["state"]
+    local g = guid_of(u)
+    if type(st) ~= "table" or type(st.is_unreachable) ~= "function" or g == nil then return false end
+    local ok, v = pcall(st.is_unreachable, g)
+    return ok and v == true
+end
+assist._unreachable = unreachable
+
 -- ---- the leader's target ---------------------------------------------------------------------------------------------------
 function assist.preferred_target(me, leader, R, focus)
     local lim = limits(R)
@@ -140,6 +151,7 @@ function assist.preferred_target(me, leader, R, focus)
     local guid, my_guid = guid_of(target), guid_of(mine)
     if guid == nil or my_guid == nil or guid == my_guid then return nil end
     if call(mine, "can_attack", target) ~= true then return nil end
+    if unreachable(target) then return nil end
     -- a polymorphed target is left alone while others fight (rotations/mage party Polymorph): not the party's focus
     local tgm = package.loaded["targeting"]
     if type(tgm) == "table" and type(tgm.is_polymorphed) == "function" then
@@ -186,7 +198,7 @@ function assist.attacker_of(me, member, R)
                 end
                 local d_me = call(mine, "distance_to", u)
                 local d_them = call(theirs, "distance_to", u)
-                if not poly and type(d_me) == "number" and d_me <= lim.from_me and type(d_them) == "number" and d_them <= lim.leader
+                if not poly and not unreachable(u) and type(d_me) == "number" and d_me <= lim.from_me and type(d_them) == "number" and d_them <= lim.leader
                     and (best_d == nil or d_them < best_d) then
                     best, best_d = u, d_them
                 end
@@ -262,7 +274,7 @@ function assist.party_focus(me, members, lead, R)
                 end
                 local d_me = call(mine, "distance_to", u)
                 local d_v = call(victim, "distance_to", u)
-                if not poly and type(d_me) == "number" and d_me <= lim.from_me and type(d_v) == "number" and d_v <= lim.leader then
+                if not poly and not unreachable(u) and type(d_me) == "number" and d_me <= lim.from_me and type(d_v) == "number" and d_v <= lim.leader then
                     local g = guid_of(u)
                     if g ~= nil and not found[g] then
                         found[g] = u

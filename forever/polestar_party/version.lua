@@ -430,12 +430,20 @@
 -- "A more powerful spell is already active"): the party buff (party.lua buff_tick) now reads the client's refusal after its cast,
 -- as the self-buff upkeep does, and leaves that member alone 600 s (party.buff_refused); the member's buff names go to the trail
 -- once. tests/test_polestar_party_buff_refusal_0286.lua. Mock tests only; untested in game.
+-- 0.2.87 (user 2026-12-14: "Fix Leader and Follower when swimming in combat player jumping repeatedly"; logs 2026-12-14 18:46 leader,
+-- 19:21 follower): (1) movement/combat chase_walk keeps a combat walk it sent while AXIOM still plans it (nav N.sent_walk) - the
+-- follower at the water's surface sent a sight walk to the same crab 3 times a second (143 in the session, the leader 8 in 2 s on
+-- land), and every new AXIOM swim walk dives or rises again; in the water the chase re-paths only after 8 yd and 2 s. (2) the
+-- quest engine asks state.is_unreachable BEFORE combat_engage starts a walk, and party/assist never hands an unreachable unit
+-- (preferred_target, party_focus, leader_choice) to the engine - the crab 26 yd under the water was re-offered every tick.
+-- (3) longstuck restarts its clocks after a tick gap of 10 s: 2 s after a Start that followed an 11-minute stop the leader
+-- used the Hearthstone ("stuck for 11 min"). tests/test_polestar_party_swim_chase_0287.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.86",
+    version = "0.2.87",
     folder = "Polestar_Party",
 }
