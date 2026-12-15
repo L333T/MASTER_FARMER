@@ -401,6 +401,85 @@ local function hands_conflict(player, loc)
     return false
 end
 
+-- ----------------------------------------------------------------------------
+-- POLESTAR'S GEAR SCORE (PQ 0.1.101 / PP 0.2.90)
+-- ----------------------------------------------------------------------------
+-- User 2026-12-14: "Edit the Auto-Equip logic to equip the Polestar Questing addon suggestions". gearscore.lua works out
+-- Polestar's own score (its spec weights, read from the installed Polestar/Gear files, on the game's item stats). With a score
+-- for the candidate and for what is worn, the upgrade test is Polestar's: the best slot is an empty one, else the lowest
+-- score; the candidate goes on when it gains at least gearscore.MIN_UPGRADE_PCT (1 %, Polestar's gear.minUpgrade default).
+-- Weapons as Polestar QoL/Equip.lua: with a two-hander worn an off-hand piece stays in the bags and a one-hander must beat
+-- the two-hander alone; a two-hander must beat main hand + off hand (the off hand scored as an off hand). Without a score
+-- (no Polestar files, no stats yet) the item-level rule below decides, as before.
+local PS = { cache_t = -1e9 }
+
+--- { w = weights, spec, class } for the player, refreshed every 30 s; nil when Polestar's weights cannot be read.
+function PS.ctx(player)
+    local now = izi.now()
+    if PS.cache and now - PS.cache_t < 30 and now >= PS.cache_t then return PS.cache or nil end
+    PS.cache_t, PS.cache = now, false
+    local okg, gs = pcall(require, "gearscore")
+    local okp, ps = pcall(require, "psdata")
+    if not okg or type(gs) ~= "table" or not okp or type(ps) ~= "table" then return nil end
+    local cid = safe(function() return player:get_class() end)
+    local cls = type(cid) == "number" and ps.CLASS and ps.CLASS[cid] or nil
+    local lvl = safe(function() return player:get_level() end)
+    if not cls then return nil end
+    local okw, w, spec = pcall(gs.weights, cls, lvl)
+    if not okw or type(w) ~= "table" then return nil end
+    PS.cache = { w = w, spec = spec, class = cls, gs = gs }
+    return PS.cache
+end
+
+--- The bag item's stats as Polestar's (its link when (bag, slot) really holds item_id - the random suffix counts - else the
+--- base item), or nil.
+function PS.bag_stats(c, bag, slot, item_id)
+    local link = safe(function() return core.inventory.get_container_item_link(bag, slot) end)
+    local verified = type(link) == "string" and tonumber(link:match("item:(%d+)")) == item_id
+    if not verified then link = "item:" .. tostring(item_id) end
+    local raw = safe(function() return core.inventory.get_item_stats(link) end)
+    return c.gs.stats(raw), verified
+end
+
+--- The score of what is worn in `slot`: number, or nil for an empty slot, or false when it cannot be read.
+function PS.worn(c, player, slot, as_offhand)
+    local info = equipped_info(player, slot)
+    if not info then return nil end
+    local st = c.gs.stats(safe(function() return core.inventory.get_inventory_item_stats(slot) end))
+    if not st then return false end
+    return c.gs.score(st, info.equip_loc, c.w, as_offhand) or false
+end
+
+--- Polestar's decision for a candidate: slot, cur_score (nil = empty), cand_score | nil, why. `false` slot = no score.
+function PS.judge(c, player, loc, slots, cand_stats)
+    local gs = c.gs
+    if loc == "INVTYPE_2HWEAPON" then
+        local mh = PS.worn(c, player, SLOT.MAINHAND)
+        local oh = PS.worn(c, player, SLOT.OFFHAND, true)
+        if mh == false or oh == false then return false end
+        local cur = (mh or oh) and ((mh or 0) + (oh or 0)) or nil
+        local cand = gs.score(cand_stats, loc, c.w)
+        local ok, pct = gs.upgrade(cand, cur)
+        if ok then return SLOT.MAINHAND, cur, cand, pct end
+        return nil, cur, cand
+    end
+    local two = equipped_loc(player, SLOT.MAINHAND) == "INVTYPE_2HWEAPON"
+    if two and OFFHAND_LOCS[loc] then return nil, nil, nil, nil, "an off-hand piece stays in the bags while a two-hander is worn" end
+    local best, best_cur
+    for i = 1, #slots do
+        local s = slots[i]
+        local cur = PS.worn(c, player, s, s == SLOT.OFFHAND)
+        if cur == false then return false end
+        if cur == nil then best, best_cur = s, nil break end
+        if best == nil or cur < best_cur then best, best_cur = s, cur end
+    end
+    if not best then return nil end
+    local cand = gs.score(cand_stats, loc, c.w, best == SLOT.OFFHAND)
+    local ok, pct = gs.upgrade(cand, best_cur)
+    if ok then return best, best_cur, cand, pct end
+    return nil, best_cur, cand
+end
+
 -- 0.1.79 / Party 0.2.59 (user 2026-12-11: "DO NOT implement any TBC code"): the 1.8.0 TBC item score (equip_tbc.lua,
 -- the guide's stat weights) is gone - the item-level rule below decides on Forever, as it always did.
 -- 1.8.0 (Item-Upgrades.lua 105-106, 340-341: a guide "equipped" item scores
@@ -512,7 +591,11 @@ local function find_upgrade(player)
                     end
                 end
                 local weapon_slot = slots and WEAPON_SLOT_SET[slots[1]] == true
-                if slots and weapon_slot and (izi.now() < weapon_until or hands_conflict(player, loc)) then
+                local psc = slots and PS.ctx(player) or nil
+                local cand_stats, verified
+                if psc then cand_stats, verified = PS.bag_stats(psc, entry.bag, entry.slot, item_id) end
+                if not cand_stats then psc = nil end
+                if slots and weapon_slot and (izi.now() < weapon_until or (not psc and hands_conflict(player, loc))) then
                     slots = nil
                 end
                 if slots then
@@ -521,7 +604,29 @@ local function find_upgrade(player)
                         local red = equip.tooltip_block(entry.bag, entry.slot)
                         if red then usable, why_not = false, "tooltip: " .. red end
                     end
-                    if usable then
+                    local judged = false
+                    if usable and psc then
+                        local slot, cur_s, cand_s, pct, why_ps = PS.judge(psc, player, loc, slots, cand_stats)
+                        if slot ~= false then
+                            judged = true
+                            if slot and quest_worn(player, slot) then slot = nil end
+                            if slot then
+                                local name = info.name or ("item " .. tostring(item_id))
+                                local why = string.format("Polestar %s score %.2f vs %s%s", tostring(psc.spec), cand_s or 0,
+                                    cur_s and string.format("%.2f", cur_s) or "empty slot", pct and string.format(", +%.0f%%", pct) or "")
+                                return entry.bag, entry.slot, name .. " (" .. why .. ")", item_id, weapon_slot, slot, verified
+                            end
+                            local key = "ps:" .. tostring(item_id)
+                            if rejected_logs[key] == nil then
+                                rejected_logs[key] = true
+                                require("actlog").event("equip", "keep", string.format("%s kept out: %s", tostring(info.name or item_id),
+                                    why_ps or string.format("Polestar %s score %.2f, worn %s", tostring(psc.spec), cand_s or 0,
+                                    cur_s and string.format("%.2f", cur_s) or "-")), { item_id = item_id, spec = psc.spec,
+                                    cand = cand_s, cur = cur_s })
+                            end
+                        end
+                    end
+                    if usable and not judged then
                         local slot, cur = pick_slot(player, slots)
                         if slot and quest_worn(player, slot) then slot = nil end     -- 1.8.0
                         if slot then
@@ -1004,7 +1109,7 @@ function equip.tick(player)
     end
     last_scan = now
 
-    local bag, slot, label, item_id, weapon_slot = find_upgrade(player)
+    local bag, slot, label, item_id, weapon_slot, dest, verified = find_upgrade(player)
     if not bag then
         return false
     end
@@ -1019,6 +1124,15 @@ function equip.tick(player)
     -- By item id (2.80.0): the bag-slot pair is wrong for the backpack on
     -- this client (see bags.use_id). The slot is the fallback only when the
     -- id is unknown.
+    -- PQ 0.1.101 / PP 0.2.90: Polestar's slot (the weaker ring / trinket, the off hand) is named when the bag slot is
+    -- known to hold the item; the game's own choice (use) would put a ring on the first finger.
+    if dest and verified and (dest == SLOT.FINGER2 or dest == SLOT.TRINKET2 or dest == SLOT.OFFHAND) then
+        local ok, on = pcall(core.input.equip_container_item, bag, slot, dest)
+        if ok and on == true then return true end
+        local pend = safe(function() return core.game_ui.get_pending_equip_slot() end)
+        if type(pend) == "number" and pend >= 0 then return true end      -- bind-on-equip: answered next tick
+        pcall(core.input.clear_cursor)
+    end
     if not (type(item_id) == "number" and bags.use_id(item_id)) then
         bags.use(bag, slot)
     end
@@ -1179,7 +1293,19 @@ function equip.rate(player, info, link)
     else
         local cur_slot = pick_slot(player, slots)
         local cur = cur_slot and equipped_info(player, cur_slot) or nil
-        local better, note = better_than(info, cur)
+        local better, note = nil, nil
+        -- PQ 0.1.101 / PP 0.2.90: a reward link is scored as Polestar does (its weights on the game's stats)
+        local psc = type(link) == "string" and PS.ctx(player) or nil
+        local st = psc and psc.gs.stats(safe(function() return core.inventory.get_item_stats(link) end)) or nil
+        if st and type(info.equip_loc) == "string" then
+            local s, cur_s, cand_s, pct = PS.judge(psc, player, info.equip_loc, slots, st)
+            if s ~= false then
+                better = s ~= nil
+                score_delta = (cand_s or 0) - (cur_s or 0)
+                note = better and string.format("Polestar upgrade %+.2f%s", score_delta, pct and string.format(" (+%.0f%%)", pct) or "") or nil
+            end
+        end
+        if better == nil then better, note = better_than(info, cur) end
         if better then
             tier, reason = 3, note or "upgrade"
         else

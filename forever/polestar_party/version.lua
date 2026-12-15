@@ -452,12 +452,18 @@
 -- member's (G line); a member on the same guide behind for 20 s, nobody fighting / dead / on a trip / looting -> the leader hands
 -- it the group lead (core.party.promote); it quests its own steps while the ahead member follows and helps; at most one hand-over
 -- per 120 s from a client; Role Auto only. tests/test_polestar_party_stepsync_0289.lua. Mock tests only; untested in game.
+-- PQ 0.1.101 / PP 0.2.90 (user 2026-12-14: "Edit the Auto-Equip logic to equip the Polestar Questing addon suggestions"):
+-- gearscore.lua - Polestar's own gear score: its spec stat weights (Polestar/Gear/SpecData.lua questing bands, Weights.lua),
+-- read as text from the installed addon, on the game's item stats (core.inventory.get_item_stats / get_inventory_item_stats);
+-- spec by talent points; equip.lua equips when the score gains >= 1 % (Polestar's gear.minUpgrade default), weaker ring /
+-- trinket slot named, weapons as Polestar QoL/Equip.lua; quest rewards (equip.rate) scored the same way; the item-level rule
+-- stays the fallback. tests/test_polestar_gearscore_0290.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.89",
+    version = "0.2.90",
     folder = "Polestar_Party",
 }

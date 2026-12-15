@@ -601,12 +601,18 @@
 -- again every tick, and in the water re-paths only after 8 yd and 2 s; the quest engine asks state.is_unreachable before
 -- combat_engage starts a walk; longstuck restarts its clocks after a 10 s tick gap (a Hearthstone 2 s after a Start that followed
 -- an 11-minute stop). tests/test_polestar_party_swim_chase_0287.lua. Mock tests only; untested in game.
+-- PQ 0.1.101 / PP 0.2.90 (user 2026-12-14: "Edit the Auto-Equip logic to equip the Polestar Questing addon suggestions"):
+-- gearscore.lua - Polestar's own gear score: its spec stat weights (Polestar/Gear/SpecData.lua questing bands, Weights.lua),
+-- read as text from the installed addon, on the game's item stats (core.inventory.get_item_stats / get_inventory_item_stats);
+-- spec by talent points; equip.lua equips when the score gains >= 1 % (Polestar's gear.minUpgrade default), weaker ring /
+-- trinket slot named, weapons as Polestar QoL/Equip.lua; quest rewards (equip.rate) scored the same way; the item-level rule
+-- stays the fallback. tests/test_polestar_gearscore_0290.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.100",
+    version = "0.1.101",
     folder = "Polestar_Questing",
 }

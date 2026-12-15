@@ -699,6 +699,25 @@ tick_inner = function(player)
         elseif e.fires >= MAX_FIRES and (now - e.fired_t) > SETTLE then
             why = "attempts used up"
         end
+        -- Polestar Party 0.2.88 (user 2026-12-14: "the closest party member to the enemy corpse should loot the target while the
+        -- other party member continues"): party/lootshare, loaded only by Polestar Party, names the member that loots it; a
+        -- corpse another member loots leaves my queue (remembered as done) and I go on. Asked once per corpse.
+        if why == nil and not e.share_done then
+            local ls = package.loaded["party/lootshare"]
+            if type(ls) == "table" and type(ls.claim) == "function" then
+                local okc, who = pcall(ls.claim, player, e, obj)
+                if not okc then
+                    e.share_done = true
+                    elog_probe("loot:share_error")
+                elseif type(who) == "string" then
+                    why = "party member " .. who .. " is closer - it loots, I go on"
+                elseif who ~= false then
+                    e.share_done = true
+                end
+            else
+                e.share_done = true
+            end
+        end
         local gone = why ~= nil
         local can = (not gone) and obj ~= nil and lootable(obj)      -- 1.25.0: nil while not listed yet
         if can then
