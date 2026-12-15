@@ -48,6 +48,7 @@ M.TAG = "[MF] "
 M.GAP = 0.6             -- 0.2.77: seconds between two whispers (one line to three members takes 1.8 s)
 M.MAX = 255
 M.U_GAP = 30
+M.G_GAP = 30            -- 0.3.4: the G line is resent this often (stepsync.STEP_MAX_AGE is 90 s)
 M.Q_DEBOUNCE = 3
 M.Q_READ_GAP = 2
 M.QUEUE_MAX = 8
@@ -177,6 +178,13 @@ local function mfparty_carries(key, now)
     return wire.mfparty_fresh(S.me_key, now) and wire.mfparty_fresh(key, now)
 end
 
+--- 0.3.4: does my own MFParty addon already carry the step's quest work (its echoed G line had a hint)?
+local function mfparty_hints(now)
+    if not S.me_key or type(wire.get) ~= "function" or not mfparty_carries(S.me_key, now) then return false end
+    local o = wire.get(S.me_key)
+    return type(o) == "table" and type(o.hint) == "table"
+end
+
 --- The whisper targets of a queue entry: a command to one member -> that member; a data line -> every recipient that
 --- MFParty does not already reach; a command to everyone -> every recipient.
 local function targets_of(e, now)
@@ -185,7 +193,8 @@ local function targets_of(e, now)
         if e.to ~= nil then
             local t = tostring(e.to):lower()
             if r.bare:lower() == t or r.name:lower() == t or r.key:lower() == wire.key(e.to):lower() then out[#out + 1] = r end
-        elseif e.tag == "cmd" or e.tag == "T" or not mfparty_carries(r.key, now) then     -- 0.2.85: MFParty has no T line
+        elseif e.tag == "cmd" or e.tag == "T" or not mfparty_carries(r.key, now)     -- 0.2.85: MFParty has no T line
+            or (e.tag == "G" and select(2, tostring(e.text):gsub("~", "")) >= 4 and not mfparty_hints(now)) then          -- 0.3.4: an MFParty before 0.4.1 sends no work
             out[#out + 1] = r
         else
             S.skipped_mfparty = S.skipped_mfparty + 1
@@ -339,7 +348,16 @@ local function g_line()
     local step = type(g) == "table" and tonumber(g.live_step) or nil
     gid = gid:gsub("[%c|~]", "")
     if gid == "" or #gid > 48 or not step or step < 1 then return nil end
-    return string.format("G|%s|%d", gid, math.floor(step))
+    step = math.floor(step)
+    -- 0.3.4 (audit C): the step's quest work, so the leader places my step in ITS plan of the guide (party/stephint)
+    local okh, sh = pcall(require, "party/stephint")
+    local n, work
+    if okh and type(sh) == "table" and type(sh.fields) == "function" then
+        local okf, a, b = pcall(sh.fields, step)
+        if okf then n, work = a, b else report("stephint", a) end
+    end
+    if n and work then return string.format("G|%s|%d|%s|%s", gid, step, n, work) end
+    return string.format("G|%s|%d", gid, step)
 end
 
 -- ---- reading ------------------------------------------------------------------------------------------------------------
@@ -630,7 +648,11 @@ function M.tick(ctx)
             S.u_sig, S.last_u = usig, now
         end
         local g = g_line()
-        if g and g ~= S.g_sig then M.queue(g, "G") S.g_sig = g end
+        -- 0.3.4 (audit D): the step is resent every G_GAP s too - stepsync forgets a step older than its STEP_MAX_AGE
+        if g and (g ~= S.g_sig or now - (S.g_at or -1e9) >= M.G_GAP) then
+            M.queue(g, "G")
+            S.g_sig, S.g_at = g, now
+        end
         quest_tick(now)
         auto_come(ctx)
     end

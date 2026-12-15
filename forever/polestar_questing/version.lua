@@ -647,12 +647,17 @@
 -- are never put there - their clocks fell back to core.time, lootroll's izi.me was nil); movement/nav_replan N.travel_to and
 -- nav_holds N.trip_to leave the reason a trip was not sent in N.trip_refusal, and the quest engine's "on another continent"
 -- pause logs and shows it (the 10:31 Menethil dock pause sent no travel_to and said nothing). Untested in game.
+-- PQ 0.1.109 (shared with PP 0.3.4, user 2026-12-15 "Fix A-E" after the 12-15 PP/MFParty audit): psdata.talent_builds also
+-- reads Polestar 0.5's packed Talents/Builds.lua (T.Register("MAGE", [=[ N<node>|<entry>|...|<name> ... B<key>|<spec>|<split>|
+-- <url>|<node>:<rank>,... ]=]); the first build is Polestar's default) - with 0.5.0.1 no build was read and no talent was spent,
+-- without a word; a builds file nothing can be read from is now logged once. gearscore names the cause when Polestar 0.5+ ships
+-- no Gear/SpecData.lua or Gear/Weights.lua (the item-level rule decides). Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.108",
+    version = "0.1.109",
     folder = "Polestar_Questing",
 }

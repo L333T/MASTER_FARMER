@@ -38,9 +38,14 @@ M.BACKOFF_MAX = 1800
 -- hand-over never took): after MAX_FAILS unconfirmed hand-overs the leader WAITS at its own step (M.hold_for -> party.lua "Leader
 -- waits") while that member is still behind, at most STOP_HOLD s - long enough to promote it by hand - then quests on.
 M.STOP_HOLD = 600
+-- 0.3.4 (audit 2026-12-15 C/D): a step report older than STEP_MAX_AGE s is not used (MFParty resends G every 20 s, the [MF]
+-- line every 30 s; a member that closed its guide stops sending), and a member's step is never compared by its number: its
+-- quest work (G line hint) is placed in MY plan of the guide (party/stephint), since Polestar plans a guide per character.
+-- A member whose step cannot be placed is not behind (logged once per member and step).
+M.STEP_MAX_AGE = 90
 
 local S = { since = {}, last = -1e9, said = nil, pending = nil, fails = 0, block_until = -1e9, stopped = nil,
-    hold = nil }
+    hold = nil, unplaced = {} }
 
 local reported = {}
 local function report(where, err)
@@ -108,6 +113,25 @@ function M.promote_name(m)
     return name
 end
 
+--- 0.3.4: member record `rec` -> its live step in MY plan of the guide, or nil and why ("old", "no work", "not found").
+--- `place(hint, near, now)` (optional, tests) replaces party/stephint.place.
+function M.place(rec, now, place)
+    if type(rec) ~= "table" or type(rec.step) ~= "number" then return nil, "no step" end
+    if type(rec.step_at) ~= "number" or type(now) ~= "number" or now < rec.step_at or now - rec.step_at > M.STEP_MAX_AGE then
+        return nil, "old"
+    end
+    if type(rec.hint) ~= "table" then return nil, "no work" end
+    if place == nil then
+        local ok, sh = pcall(require, "party/stephint")
+        if not ok or type(sh) ~= "table" or type(sh.place) ~= "function" then report("stephint", sh) return nil, "no work" end
+        place = sh.place
+    end
+    local ok, at = pcall(place, rec.hint, rec.step, now)
+    if not ok then report("place", at) return nil, "not found" end
+    if type(at) ~= "number" then return nil, "not found" end
+    return at
+end
+
 --- The leader's tick. ctx = { me, lead, members, now, player, wire_get(key), busy() -> reason|nil, in_combat(m), dead(m) }.
 --- Returns the member promoted (a table) when the lead was handed over this tick, else nil, and a reason string.
 function M.tick(ctx)
@@ -147,8 +171,20 @@ function M.tick(ctx)
     for _, m in ipairs(ctx.members or {}) do
         if type(m) == "table" and m.is_self ~= true and m.online ~= false and m.key ~= nil then
             local rec = ctx.wire_get and ctx.wire_get(m.key) or nil
-            if type(rec) == "table" and rec.guide_id ~= nil and type(rec.step) == "number" then
-                peers[#peers + 1] = { m = m, gid = tostring(rec.guide_id), step = rec.step }
+            if type(rec) == "table" and rec.guide_id ~= nil and type(rec.step) == "number" and tostring(rec.guide_id) == gid then
+                local at, why = M.place(rec, now, ctx.place)
+                if at then
+                    S.unplaced[m.key] = nil
+                    peers[#peers + 1] = { m = m, gid = gid, step = at }
+                elseif why ~= "old" then
+                    local sig = tostring(rec.step) .. "#" .. why
+                    if S.unplaced[m.key] ~= sig then
+                        S.unplaced[m.key] = sig
+                        trail("stepsync: %s's step %d cannot be placed in my plan of the guide (%s) - not compared, no hand-over",
+                            tostring(m.name), rec.step, why == "no work" and "its line carries no quest work: MFParty 0.4.1+ or the [MF] line"
+                            or "no step of mine has its quest work")
+                    end
+                end
             end
         end
     end
@@ -164,7 +200,7 @@ function M.tick(ctx)
     S.since[m.key] = S.since[m.key] or now
     if S.said ~= m.key .. "#" .. at .. "#" .. step then
         S.said = m.key .. "#" .. at .. "#" .. step
-        trail("stepsync: %s is behind on the guide (step %d, mine %d)", tostring(m.name), at, step)
+        trail("stepsync: %s is behind on the guide (its step is my step %d, mine %d)", tostring(m.name), at, step)
     end
     if now - S.since[m.key] < M.HOLD then return nil, "behind, waiting" end
     local state = m.key .. "#" .. at .. "#" .. step
@@ -216,6 +252,7 @@ end
 
 function M.reset()
     S.since, S.last, S.said, S.pending, S.fails, S.block_until, S.stopped, S.hold = {}, -1e9, nil, nil, 0, -1e9, nil, nil
+    S.unplaced = {}
 end
 M._S = S
 

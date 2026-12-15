@@ -76,6 +76,18 @@ local function questBody(body, allowEmpty)
     end
 end
 
+-- G (0.4.1+): the step's quest work, Polestar's "2K" hint: a<quest> accept, t<quest> hand-in, w<quest> other work,
+-- comma-separated, at most 40.
+local function workList(s)
+    if type(s) ~= "string" or s == "" then return false end
+    local n = 0
+    for x in (s .. ","):gmatch("([^,]*),") do
+        n = n + 1
+        if n > 40 or not x:match("^[atw]%d+$") or #x > 10 then return false end
+    end
+    return true
+end
+
 local CHECK = {
     H = function(f) return #f == 1 and f[1] ~= "" and #f[1] <= 16 end,
     U = function(f)
@@ -83,7 +95,10 @@ local CHECK = {
             and uint(f[3]) and uint(f[4]) and uint(f[5], 1000) and uint(f[6], 1000) and (f[7] == "0" or f[7] == "1")
             and uint(f[8], 100)
     end,
-    G = function(f) return #f == 2 and f[1] ~= "" and #f[1] <= 48 and uint(f[2]) and tonumber(f[2]) >= 1 end,
+    G = function(f)
+        if not ((#f == 2 or #f == 4) and f[1] ~= "" and #f[1] <= 48 and uint(f[2]) and tonumber(f[2]) >= 1) then return false end
+        return #f == 2 or (uint(f[3], 3) and workList(f[4]))
+    end,
     Q = function(f)
         return #f == 2 and (f[1] == "S" or f[1] == "D") and questBody(f[2], f[1] == "S")
     end,
@@ -234,6 +249,25 @@ local function apply_quests(o, body, replace)
     end
 end
 
+--- 0.3.4 (audit C/D): a member's guide step from any transport. `hint` ({ ahead, work }, party/stephint) is the step's quest
+--- work; a line without one keeps the hint only for the same guide and step (the MFParty and [MF] lines of one step may
+--- differ in carrying it), and any other step drops it. guide nil / step < 1 (no guide, Polestar's "1P|0") clears the step.
+function wire.set_step(o, guide, step, hint, now)
+    if type(o) ~= "table" then return end
+    step = tonumber(step)
+    if type(guide) ~= "string" or guide == "" or not step or step < 1 then
+        o.guide_id, o.step, o.hint = nil, nil, nil
+        o.step_at = now
+        return
+    end
+    if hint ~= nil then
+        o.hint = hint
+    elseif o.guide_id ~= guide or o.step ~= step then
+        o.hint = nil
+    end
+    o.guide_id, o.step, o.step_at = guide, step, now
+end
+
 local function apply(o, kind, f, now)
     if kind == "H" then
         o.addon_version = f[1]
@@ -245,7 +279,12 @@ local function apply(o, kind, f, now)
         o.lead = f[9] == "1"
         o.u_at = now
     elseif kind == "G" then
-        o.guide_id, o.step, o.step_at = f[1], tonumber(f[2]), now
+        local hint = nil
+        if f[4] then
+            hint = { ahead = tonumber(f[3]), work = {} }
+            for x in (f[4] .. ","):gmatch("([^,]*),") do hint.work[#hint.work + 1] = x end
+        end
+        wire.set_step(o, f[1], tonumber(f[2]), hint, now)
     elseif kind == "Q" then
         apply_quests(o, f[2], f[1] == "S")
         if f[1] == "S" then o.quests_snapshot = true o.snapshot_at = now end

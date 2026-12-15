@@ -188,7 +188,12 @@ function M.data()
         mana_per_int = number_after(w, "Gear.MANA_PER_INT") or 15,
     }
     if next(d.questing) == nil and next(d.dungeon) == nil and next(d.authored) == nil then
-        say("data", "no stat weights read from Polestar/Gear - the item-level rule decides")
+        if spec == nil and w == nil and type(ps.root) == "function" and ps.root() then
+            -- Polestar 0.5 removed Gear/SpecData.lua and Gear/Weights.lua (its Gear.lua: weights come from ForeverLevelingBiS)
+            say("data", "this Polestar has no Gear/SpecData.lua or Gear/Weights.lua (0.5+ ships no stat weights) - the item-level rule decides")
+        else
+            say("data", "no stat weights read from Polestar/Gear - the item-level rule decides")
+        end
         S.data = false
         return nil
     end

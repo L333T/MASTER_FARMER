@@ -206,6 +206,42 @@ end
 -- Talent builds
 -- ---------------------------------------------------------------------------------------------------------------------
 
+--- One class of Polestar 0.5's packed Talents/Builds.lua (its Talents.lua unpackClass): node lines
+--- "N<node>|<entry>|<max>|<spell>|<tab>|<row>|<col>|<name>" and build lines "B<key>|<spec>|<split>|<url>|<node>:<rank>,...",
+--- one pick per point. The first build is Polestar's default (Talents.lua: `return data.builds[1], "default"`).
+function M.unpack_builds(body)
+    local names, index, node_of, node_name, builds = {}, {}, {}, {}, {}
+    for line in gmatch(body or "", "[^\r\n]+") do
+        local tag = sub(line, 1, 1)
+        if tag == "N" then
+            local node, entry, name = match(line, "^N(%d+)|(%d+)|%d+|%d+|%d+|%d+|%d+|(.*)$")
+            if node and name ~= "" then
+                node = tonumber(node)
+                node_name[node] = name
+                if not index[name] then
+                    names[#names + 1] = name
+                    index[name] = #names
+                    node_of[name] = { node = node, entry = tonumber(entry) }
+                end
+            end
+        end
+    end
+    for line in gmatch(body or "", "[^\r\n]+") do
+        if sub(line, 1, 1) == "B" then
+            local key, rest = match(line, "^B([^|]*)|%d+|[^|]*|[^|]*|(.*)$")
+            if key then
+                local order = {}
+                for node in gmatch(rest, "(%d+):%d+") do
+                    local n = node_name[tonumber(node)]
+                    if n and index[n] then order[#order + 1] = index[n] end
+                end
+                if #order > 0 then builds[#builds + 1] = { name = key, suggested = #builds == 0, order = order } end
+            end
+        end
+    end
+    return { names = names, builds = builds, node_of = node_of }
+end
+
 --- Polestar's talent builds for a class id, in talents.lua's shape: { names = { name, ... }, builds = { { name, suggested,
 --- order = { index into names per point } } }, node_of = { [name] = { node, entry } } }, or nil.
 function M.talent_builds(class_id)
@@ -254,7 +290,13 @@ function M.talent_builds(class_id)
                         end
                     end
                     S.builds[token] = { names = names, builds = builds, node_of = node_of }
+                else
+                    local ptoken, body = match(block, "^T%.Register%(%s*\"(%u+)\"%s*,%s*%[=%[(.-)%]=%]")
+                    if ptoken then S.builds[ptoken] = M.unpack_builds(body) end
                 end
+            end
+            if next(S.builds) == nil then
+                say("builds", "Talents/Builds.lua has no build this version can read - talents are not spent")
             end
         end
     end

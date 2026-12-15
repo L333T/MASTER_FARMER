@@ -131,14 +131,27 @@ function M.on_addon(args, now)
     if not o then return false end
     o.quests = o.quests or {}
     if kind == "Q" then
+        -- 0.3.4 (audit E): Polestar writes a quest without objectives as "33:" ({}: no completion marker), MFParty as "C"
+        -- when it is ready to hand in. While the member's MFParty is fresh its "C" stands: an empty Polestar entry never
+        -- turns a ready quest back into an open one (party.lua wire_complete).
+        local before = o.quests
+        local keep_c = type(wire.mfparty_fresh) == "function" and wire.mfparty_fresh(wire.key(sender), o.at)
         if d.replace then
             o.quests = {}
             o.quests_snapshot = true
             o.snapshot_at = o.at
         end
-        for id, v in pairs(d.quests) do o.quests[id] = v end
+        for id, v in pairs(d.quests) do
+            if keep_c and type(v) == "table" and #v == 0 and before[id] == "C" then
+                o.quests[id] = "C"
+            else
+                o.quests[id] = v
+            end
+        end
     elseif kind == "P" then
-        if d.step >= 1 and d.guide ~= "" then o.guide_id, o.step, o.step_at = d.guide, d.step, o.at end
+        -- 0.3.4 (audit D): "1P|0" (no live step) clears the member's step instead of leaving the last one standing
+        if type(wire.set_step) == "function" then wire.set_step(o, d.guide, d.step, nil, o.at)
+        elseif d.step >= 1 and d.guide ~= "" then o.guide_id, o.step, o.step_at = d.guide, d.step, o.at end
     elseif kind == "U" then
         o.level, o.xp, o.ps_u_at = d.level, d.xp, o.at
         if d.class_id then o.class_id = d.class_id end

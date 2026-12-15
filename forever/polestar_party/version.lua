@@ -539,12 +539,23 @@
 --   * DISTANCE: a member's MFParty map position in another zone of my continent has a distance (10:55:59 the travel gate held a
 --     flight for a member "at an unknown distance").
 -- tests/test_polestar_party_lead_0303.lua, tests/test_mfparty_addon.lua. Untested in game.
+-- PP 0.3.4 (user 2026-12-15 "Fix A-E" after the 12-15 PP/MFParty audit; MFParty 0.4.1):
+--   A/B (shared with PQ 0.1.109): Polestar 0.5 talent builds read (psdata.unpack_builds); missing Gear weights logged by cause.
+--   C: party/stephint.lua - the G line carries the live step's quest work (Polestar's own "2K" hint: a/t/w<quest>, or the next
+--     step's n steps on): G|<guide>|<step>|<n>|<work> from MFParty 0.4.1 (Polestar Party.MyPos().hint) and the [MF] line;
+--     stepsync places a member's step in MY plan of the guide by it (Polestar plans a guide per character, so the raw numbers
+--     of two characters are not comparable) and never compares the numbers; an unplaceable step is logged once, no hand-over.
+--     The [MF] G line still goes while my MFParty sends no work (before 0.4.1).
+--   D: stepsync ignores a step report older than STEP_MAX_AGE (90 s); the [MF] G line is resent every 30 s; Polestar's
+--     "1P|0" clears the member's step (wire.set_step).
+--   E: a Polestar "33:" entry ({}: no completion marker) never overwrites the member's fresh MFParty "C" (ready to hand in).
+-- tests/test_polestar_party_audit_fixes_0304.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.3.3",
+    version = "0.3.4",
     folder = "Polestar_Party",
 }
