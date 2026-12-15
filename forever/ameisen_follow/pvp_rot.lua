@@ -25,6 +25,8 @@ local spellcheck = require("spellcheck")
 local ilog = require("ialog")
 
 local H = {}
+-- 3.27.0: English names of client-named spells and auras (Korean client support, locale.lua)
+H.LOC = require("locale")
 local m = follow.m
 
 H.last = ""
@@ -120,7 +122,7 @@ H.last_target_guid = nil
 function H.on_error(text)
     if type(text) ~= "string" then return end
     local s = text:lower()
-    if s:find("line of sight", 1, true) and H.last_target_guid ~= nil then
+    if H.LOC.has_word(s, "err_los") and H.last_target_guid ~= nil then     -- 3.27.0: English and Korean text
         los_block[tostring(H.last_target_guid)] = now_s() + LOS_BLOCK
     end
 end
@@ -319,7 +321,7 @@ H.LONG_REACH_YD = 36
 function H.max_range(id)
     local ok, r = pcall(core.spell_book.get_spell_max_range, id)
     r = (ok and type(r) == "number" and r > 0) and r or nil
-    local okn, name = pcall(core.spell_book.get_spell_name, id)
+    local okn, name = pcall(H.LOC.spell_name, id)
     if okn and H.LONG_REACH[name] and (not r or H.LONG_REACH_YD > r) then r = H.LONG_REACH_YD end
     return r
 end
@@ -663,7 +665,7 @@ local function aura_from_cache(u, name, debuffs)
     if not ok or type(cache) ~= "table" then return nil end
     for i = 1, #cache do
         local a = cache[i]
-        if type(a) == "table" and a.buff_name == name and a.is_active ~= false then return a end
+        if type(a) == "table" and H.LOC.aura_name(a) == name and a.is_active ~= false then return a end
     end
     return nil
 end
@@ -686,7 +688,7 @@ end
 
 function H.aura(u, name, debuffs, mine, me)
     for _, a in ipairs(aura_list(u, debuffs)) do
-        if type(a) == "table" and a.buff_name == name then return a end
+        if type(a) == "table" and H.LOC.aura_name(a) == name then return a end
     end
     return aura_from_cache(u, name, debuffs)
 end
@@ -694,7 +696,7 @@ end
 --- Any aura of `u` whose name is a key of `set`.
 function H.any_aura(u, set, debuffs)
     for _, a in ipairs(aura_list(u, debuffs)) do
-        if type(a) == "table" and set[a.buff_name] then return a end
+        if type(a) == "table" and set[H.LOC.aura_name(a)] then return a end
     end
     return nil
 end
@@ -713,7 +715,7 @@ end
 function H.cast_info(u, who)
     if not H.casting(u) then return nil end
     local id = m(u, "get_active_spell_id") or m(u, "get_active_channel_spell_id")
-    local name = id and select(2, pcall(core.spell_book.get_spell_name, id)) or nil
+    local name = id and H.LOC.spell_name(id) or nil
     local tgt = m(u, "get_active_spell_target")
     return {
         id = id, name = type(name) == "string" and name or "",
@@ -777,12 +779,16 @@ local function scan_trinkets(me, t)
             local sid = (ok and type(sp) == "table" and tonumber(sp.spell_id)) or 0
             if sid > 0 or sname ~= "" then
                 local name = tostring(m(obj, "get_name") or ("item " .. id))
-                trinket.slots[slot] = { id = id, name = name, pvp = sname == "PvP Trinket"
-                    or name:find("^Insignia of the") ~= nil or name:find("^Medallion of the") ~= nil }
+                -- 3.27.0: by spell id on a Korean client (H.LOC.name_of: 42292 = PvP Trinket), and the
+                -- Insignia / Medallion item names in English or Korean (locale WORDS pvp_trinket_item)
+                trinket.slots[slot] = { id = id, name = name, pvp = H.LOC.name_of(sid, sname) == "PvP Trinket"
+                    or H.LOC.has_word(string.lower(name), "pvp_trinket_item") }
             end
         end
     end
 end
+
+H._scan_trinkets, H._trinket = scan_trinkets, trinket    -- 3.27.0: read by the tests
 
 local function controlled(me)
     local loc = m(me, "get_loss_of_control_info")

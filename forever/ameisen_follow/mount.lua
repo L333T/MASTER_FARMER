@@ -50,13 +50,11 @@ local bad = {}
 -- against the mount (it was the place, not the mount).
 local INDOOR_S = 10
 local indoor_until = 0
-local MOUNT_ERRORS = { "can't mount", "cannot mount", "mount here", "outdoors", "outside", "indoors",
-    "while swimming" }
+-- 3.27.0: the client's words (MOUNT_ERRORS / ITEM_REFUSED / MOVING) are locale.lua WORDS err_mount /
+-- err_item / err_moving, English and Korean together - the client's language is not the window's.
 -- 2.1.0 (21:24 log): "You can't use that here." for item 260759 at every try in
 -- Warsong Gulch - the ITEM is refused there (not the place): skipped, the next
 -- mount source is tried. "Can't do that while moving": retried 0.5 s later.
-local ITEM_REFUSED = { "can't use that here", "cannot use that here" }
-local MOVING = { "while moving" }
 M.stats = { casts = 0 }
 
 local m = follow.m
@@ -298,7 +296,7 @@ end
 --- 2.13.4: the Shaman in Ghost Wolf form?
 local function in_wolf(me)
     for _, b in ipairs(m(me, "get_buffs") or {}) do
-        if type(b) == "table" and (b.buff_id == GHOST_WOLF or b.buff_name == "Ghost Wolf") then return true end
+        if type(b) == "table" and (b.buff_id == GHOST_WOLF or require("locale").aura_name(b) == "Ghost Wolf") then return true end
     end
     return false
 end
@@ -314,7 +312,7 @@ local TRAVEL_IDS = { [GHOST_WOLF] = true, [783] = true, [1066] = true }
 --- The travel-form aura on `me` this tick (Ghost Wolf / Travel Form / Aquatic Form), or nil.
 local function travel_aura(me)
     for _, b in ipairs(m(me, "get_buffs") or {}) do
-        if type(b) == "table" and (TRAVEL_IDS[b.buff_id] or TRAVEL_FORMS[b.buff_name]) then return b end
+        if type(b) == "table" and (TRAVEL_IDS[b.buff_id] or TRAVEL_FORMS[require("locale").aura_name(b)]) then return b end
     end
     return nil
 end
@@ -332,7 +330,7 @@ local function shifted(me, id)
     local buffs = m(me, "get_buffs")
     if type(buffs) ~= "table" then return false end
     for _, b in ipairs(buffs) do
-        if type(b) == "table" and (b.buff_id == id or b.buff_name == "Travel Form") then return true end
+        if type(b) == "table" and (b.buff_id == id or require("locale").aura_name(b) == "Travel Form") then return true end
     end
     return false
 end
@@ -441,30 +439,25 @@ function M.on_error(text, t)
     if type(text) ~= "string" or not st.pending then return false end
     local s = text:lower()
     t = t or now()
-    for _, k in ipairs(MOVING) do
-        if s:find(k, 1, true) then
-            st.pending, st.hold, st.tries = nil, t + 0.5, 0
-            return true
-        end
+    local L = require("locale")
+    if L.has_word(s, "err_moving") then
+        st.pending, st.hold, st.tries = nil, t + 0.5, 0
+        return true
     end
-    for _, k in ipairs(ITEM_REFUSED) do
-        if s:find(k, 1, true) then
-            if st.found and st.found.kind ~= "journal" then
-                bad[st.found.kind .. tostring(st.found.value)] = true
-                ilog.info("mount: %s refused here (%s) - skipped, trying the next mount", tostring(st.found.label), text)
-            end
-            st.pending, st.hold, st.tries, st.found, st.found_t = nil, 0, 0, nil, -1e9
-            return true
+    if L.has_word(s, "err_item") then
+        if st.found and st.found.kind ~= "journal" then
+            bad[st.found.kind .. tostring(st.found.value)] = true
+            ilog.info("mount: %s refused here (%s) - skipped, trying the next mount", tostring(st.found.label), text)
         end
+        st.pending, st.hold, st.tries, st.found, st.found_t = nil, 0, 0, nil, -1e9
+        return true
     end
-    for _, k in ipairs(MOUNT_ERRORS) do
-        if s:find(k, 1, true) then
-            t = t or now()
-            indoor_until = t + INDOOR_S
-            st.pending, st.hold, st.tries = nil, 0, 0          -- not the mount's fault
-            ilog.info("mount refused here (%s) - no mounting for %d s", text, INDOOR_S)
-            return true
-        end
+    if L.has_word(s, "err_mount") then
+        t = t or now()
+        indoor_until = t + INDOOR_S
+        st.pending, st.hold, st.tries = nil, 0, 0          -- not the mount's fault
+        ilog.info("mount refused here (%s) - no mounting for %d s", text, INDOOR_S)
+        return true
     end
     return false
 end

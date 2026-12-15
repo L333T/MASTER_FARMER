@@ -15,6 +15,9 @@
 local follow = require("follow")
 
 local spells = {}
+-- 3.27.0: a family is named in ENGLISH (L.name_of by spell id on a Korean client) so the
+-- rotations, roles and saved box ids are the same in both languages; fam.display is the client's name.
+spells.LOC = require("locale")
 
 local WAIT_SEC = 5.0
 local SCAN_GAP = 60.0
@@ -325,8 +328,9 @@ local function scan()
     for i = 1, #cand do
         local id = cand[i]
         if id and id > 0 and safe(function() return core.spell_book.is_spell_learned(id) end) == true then
-            local name = safe(function() return core.spell_book.get_spell_name(id) end)
-            if type(name) == "string" and name ~= "" and not string.find(name, "^Spell %d") then
+            local cname = safe(function() return core.spell_book.get_spell_name(id) end)
+            if type(cname) == "string" and cname ~= "" and not string.find(cname, "^Spell %d") then
+                local name = spells.LOC.name_of(id, cname)
                 -- HIGHEST RANK ONLY (1.4.1): one family per spell NAME. Grouping
                 -- by base id listed every rank on clients where each rank is its
                 -- own base (Frostbolt 1..14 as fourteen rows). Every learned rank
@@ -340,7 +344,7 @@ local function scan()
                     seen[key] = fam
                 end
                 fam.ranks[#fam.ranks + 1] = id
-                if id > fam.id then fam.id = id end
+                if id > fam.id then fam.id, fam.display = id, cname end
             end
         end
     end

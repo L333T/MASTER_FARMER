@@ -42,7 +42,7 @@ end
 
 local function has_aura(me, name)
     for _, a in ipairs(m(me, "get_buffs") or {}) do
-        if type(a) == "table" and a.buff_name == name then return true end
+        if type(a) == "table" and require("locale").aura_name(a) == name then return true end
     end
     return false
 end
@@ -62,7 +62,8 @@ local function bag_food(t)
         if type(id) == "number" and id > 0 and not seen[id] then
             seen[id] = true
             local oks, sp = pcall(core.quests.get_item_spell, id)
-            local kind = oks and type(sp) == "table" and FOOD_SPELLS[sp.spell_name] or nil
+            -- 3.27.0: the English name by id / alias (a Korean client names it 음식 / 음료)
+            local kind = oks and type(sp) == "table" and FOOD_SPELLS[require("locale").name_of(sp.spell_id, sp.spell_name)] or nil
             if kind then st.items[#st.items + 1] = { id = id, kind = kind } end
         end
     end
@@ -134,5 +135,6 @@ end
 function M.seated(me) return has_aura(me, "Food") or has_aura(me, "Drink") end
 
 function M.reset() st.active, st.use_t, st.items = false, -1e9, nil end
+M._bag_food = bag_food            -- 3.27.0: read by the tests (Korean food names)
 
 return M

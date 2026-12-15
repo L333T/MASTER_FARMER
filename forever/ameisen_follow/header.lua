@@ -257,7 +257,15 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- Bolt, Stormstrike, one shock (Earth Shock Rank 1 kicks, Frost to stay in melee, Flame DoT, Earth damage in
 -- the Stormstrike window), Rage of the Farseer on a clean connect, early Purge, Grounding / Tremor, Ghost Wolf
 -- for flags and runners, Cure Poison / Disease; Searing Totem / Fire Nova no longer cast.
-plugin["version"] = "3.26.0"
+-- 3.27.0 (user 2026-12-15, docs/FOREVER_AUTO_BG_KOREAN_PLAN.md): Korean WoW Forever client support.
+-- locale.lua + locales/enUS.lua / koKR.lua - the window, native menu, stats and talent pop-ups, status lines
+-- and the raid rogue message in English or Korean (Settings tab: Language, saved id auto_bg_language; no
+-- declared API reports the game's text language, so it is not picked automatically - docs/API_REQUESTS.md).
+-- Gameplay does not depend on that choice: a client-named spell or aura that is not plain ASCII is turned
+-- into its English name by id (data/spell_en.lua, tools/gen_auto_bg_spell_en.py), so spell families, box
+-- ids, ranks, rotations and aura checks are the same on a Korean client; client error and gossip words are
+-- matched in both languages; "Same as queue" travels by the queue's battleground id.
+plugin["version"] = "3.27.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 

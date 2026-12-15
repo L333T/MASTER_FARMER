@@ -100,12 +100,12 @@ local function purge_once(me, tgt, t, set)
     -- the first buff of `set` on it that this engagement has not purged yet
     local a = nil
     for _, b in ipairs(m(tgt, "get_buffs") or {}) do
-        if type(b) == "table" and (set or K.PURGE)[b.buff_name] and not (rec and rec.buffs[b.buff_name]) then a = b break end
+        if type(b) == "table" and (set or K.PURGE)[H.LOC.aura_name(b)] and not (rec and rec.buffs[H.LOC.aura_name(b)]) then a = b break end
     end
     if not a then return false end
-    if not H.cast("Purge", me, tgt, "strip " .. tostring(a.buff_name)) then return false end
+    if not H.cast("Purge", me, tgt, "strip " .. tostring(H.LOC.aura_name(a))) then return false end
     rec = rec or { buffs = {} }
-    rec.seen, rec.buffs[a.buff_name] = t, true
+    rec.seen, rec.buffs[H.LOC.aura_name(a)] = t, true
     purged[g] = rec
     purge_t = t
     return true
@@ -398,7 +398,7 @@ end
 --- 2.13.3: a Rogue poison on `u` (aura name with its rank, matched by prefix).
 local function poisoned(u)
     for _, a in ipairs(m(u, "get_debuffs") or {}) do
-        local n = type(a) == "table" and a.buff_name
+        local n = type(a) == "table" and H.LOC.aura_name(a)
         if type(n) == "string" then
             for _, pfx in ipairs(K.POISONS) do if n:sub(1, #pfx) == pfx then return n end end
         end

@@ -260,7 +260,7 @@ end
 function sense.purgeable_name(unit)
     local info = ph_call("is_purgeable", unit, 500)
     if type(info) ~= "table" or info.is_purgeable ~= true or type(info.table) ~= "table" then return nil end
-    local n = info.table.buff_name
+    local n = require("locale").aura_name(info.table)
     return type(n) == "string" and n ~= "" and n or nil
 end
 

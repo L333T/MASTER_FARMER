@@ -291,7 +291,7 @@ local function racials(ctx, me, t)
         E.stats.racials = E.stats.racials + 1
         return true
     end
-    local okn, eureka = pcall(core.spell_book.get_spell_name, E.EUREKA_ID)
+    local okn, eureka = pcall(require("locale").spell_name, E.EUREKA_ID)
     if okn and type(eureka) == "string" and eureka ~= "" and cast(eureka, me, nil, "racial in combat") then
         E.stats.racials = E.stats.racials + 1
         return true
@@ -305,7 +305,7 @@ local function frostbolt_progress(me)
     local id = m(me, "get_active_spell_id")
     local fb = H.id and H.id("Frostbolt")
     if not id or (fb and id ~= fb) then
-        local okn, n = pcall(core.spell_book.get_spell_name, id)
+        local okn, n = pcall(require("locale").spell_name, id)
         if not okn or n ~= "Frostbolt" then return nil end
     end
     local s0, s1 = m(me, "get_active_spell_cast_start_time"), m(me, "get_active_spell_cast_end_time")

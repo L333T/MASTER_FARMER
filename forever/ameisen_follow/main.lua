@@ -98,7 +98,7 @@ local ACTIONS = {
     bg_stop   = function() bmtravel.cancel("Travel stopped.") bg.stop() end,
     nav_go    = function()
         bmtravel.start({ faction = menu.nav_faction_index(), bg = menu.nav_bg_index(),
-            queue_name = menu.battleground_name(), running = bg.running() })
+            queue_name = menu.battleground_name(), queue_id = menu.battleground_id(), running = bg.running() })
     end,
     nav_stop  = function() bmtravel.cancel("Travel stopped.") end,
     bg_pause  = function() bg.toggle_pause() end,
@@ -275,6 +275,8 @@ end
 local function on_update()
     require("actions").begin_frame(not (bg.quiet() or bg.match_over()))
     local t = now()
+    -- 3.27.0: the display language (Settings tab Language box); read here, applied by window / menu on draw
+    pcall(function() require("locale").set_index(menu.language_index()) end)
     -- LOADING SCREEN (2.0.3): right after leave_battlefield / accept_battlefield_port
     -- nothing at all is read or sent; after that, nothing until the player reads valid.
     -- clicks first: Stop / Pause work during a loading screen too

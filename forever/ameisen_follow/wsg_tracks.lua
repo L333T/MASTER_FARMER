@@ -117,7 +117,7 @@ end
 -- ----------------------------------------------------------------------------
 local function preparation(me)
     for _, a in ipairs(m(me, "get_buffs") or {}) do
-        if type(a) == "table" and a.buff_name == "Preparation" then return true end
+        if type(a) == "table" and require("locale").aura_name(a) == "Preparation" then return true end
     end
     return false
 end

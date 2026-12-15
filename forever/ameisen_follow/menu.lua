@@ -12,6 +12,7 @@
 local color = require("common/color")
 
 local spells = require("spells")
+local L = require("locale")       -- 3.27.0: display language
 
 local menu = {}
 
@@ -20,6 +21,9 @@ local menu = {}
 -- 7 Eye of the Storm) - join_battlefield takes this id, not a list position.
 menu.BATTLEGROUNDS = { "Warsong Gulch", "Arathi Basin", "Alterac Valley", "Eye of the Storm" }
 menu.BATTLEGROUND_IDS = { 2, 3, 1, 7 }
+-- 3.27.0: the boxes SHOW these keys in the display language; BATTLEGROUNDS stays the English
+-- name the product logs and decides with (the saved value is the index, unchanged).
+menu.BATTLEGROUND_KEYS = { "bg.wsg", "bg.ab", "bg.av", "bg.eots" }
 
 local w = {
     tree       = core.menu.tree_node(),
@@ -51,6 +55,8 @@ local w = {
     nav_bg     = core.menu.combobox(1, "auto_bg_nav_bg"),
     nav_faction = core.menu.combobox(1, "auto_bg_nav_faction"),
     nav_set_bm = core.menu.checkbox(true, "auto_bg_nav_set_bm"),
+    -- 3.27.0 (docs/FOREVER_AUTO_BG_KOREAN_PLAN.md): display language, 1 English, 2 Korean (locale.lua L.IDS)
+    language   = core.menu.combobox(1, "auto_bg_language"),
 }
 
 local COL_TEXT = color.new(225, 225, 225, 255)
@@ -100,6 +106,7 @@ function menu.show_window() return state_of(w.show_win, true) end
 function menu.nav_bg_index() return get(w.nav_bg, "number", 1) end
 function menu.nav_faction_index() return get(w.nav_faction, "number", 1) end
 function menu.nav_set_bm() return state_of(w.nav_set_bm, true) end
+function menu.language_index() return get(w.language, "number", 1) end
 function menu.set_show_window(v) set(w.show_win, v == true) end
 --- Automatic combat values from role.lua; mount is a separate travel preference.
 function menu.set_distances(d)
@@ -122,6 +129,13 @@ end
 function menu.action_value(name) return action_values[name] end
 
 function menu.status() return status end
+
+--- 3.27.0: the queue box's items in the display language (rebuilt when the language changes).
+local bg_items, bg_items_gen = nil, -1
+function menu.battleground_items()
+    if bg_items_gen ~= L.gen or not bg_items then bg_items, bg_items_gen = L.list(menu.BATTLEGROUND_KEYS), L.gen end
+    return bg_items
+end
 function menu.set_status(s) for k, v in pairs(s) do status[k] = v end end
 function menu.widgets() return w end
 
@@ -142,44 +156,44 @@ end
 --- menu stays empty as before.
 function menu.render_reopen()
     if menu.show_window() then return end
-    w.tree:render("Auto BG (WoW Forever)", function()
-        w.show_win:render("Show window", "Bring the Auto BG control window back")
+    w.tree:render(L.t("menu.title"), function()
+        w.show_win:render(L.t("menu.show"), L.t("menu.reopen_tip"))
+        w.language:render(L.t("w.language"), L.LABELS, L.t("w.language_tip"))
     end)
 end
 
 function menu.render()
-    w.tree:render("Auto BG (WoW Forever)", function()
-        w.show_win:render("Show window", "The Auto BG control window")
+    w.tree:render(L.t("menu.title"), function()
+        w.show_win:render(L.t("menu.show"), L.t("menu.show_tip"))
+        w.language:render(L.t("w.language"), L.LABELS, L.t("w.language_tip"))
         if status.running then
-            if clicked(w.stop, "Stop") then menu.push_action("bg_stop") end
-            if clicked(w.pause, status.paused and "Resume" or "Pause") then menu.push_action("bg_pause") end
+            if clicked(w.stop, L.t("act.stop")) then menu.push_action("bg_stop") end
+            if clicked(w.pause, status.paused and L.t("act.resume") or L.t("act.pause")) then menu.push_action("bg_pause") end
         else
-            if clicked(w.start, "Start") then menu.push_action("bg_start") end
+            if clicked(w.start, L.t("act.start")) then menu.push_action("bg_start") end
         end
-        w.st_state:render(status.state, COL_TEXT)
-        w.st_bm:render(status.bm, status.bm_set and COL_OK or COL_BAD)
-        w.st_spec:render(status.spec, status.dedicated and COL_OK or COL_HEAD)
-        w.st_nav:render(status.nav, status.nav_ok and COL_OK or COL_BAD)
-        w.st_score:render(status.score, COL_TEXT)
-        w.bg_tree:render("Battleground", function()
-            if clicked(w.set_bm, "Set Battlemaster from Target") then menu.push_action("bg_set_bm") end
-            w.battleground:render("Battleground", menu.BATTLEGROUNDS, "The battleground Join Battle queues for")
-            w.auto_start:render("Auto Load / Auto Start", "Start automatically after the product has safely initialized")
-            w.accept_wait:render("Accept delay (s)", "Seconds the Enter Battle pop-up waits before it is accepted. 0 = at once")
-            w.trinkets:render("Use trinkets", "On-use trinkets in combat; the PvP trinket breaks crowd control")
-            w.astar:render("Approach A* (off-mesh enemies)", "When AXIOM cannot reach an enemy player within 15 yards (off its navmesh), "
-                .. "search a short local path with game raycasts and close in through AXIOM. On by default.")
-            w.anti_afk:render("Anti-AFK", "Clears the AFK status every 30 s (core.input.clear_afk) "
-                .. "while Auto BG runs")
+        w.st_state:render(L.note(status.state), COL_TEXT)
+        w.st_bm:render(L.note(status.bm), status.bm_set and COL_OK or COL_BAD)
+        w.st_spec:render(L.note(status.spec), status.dedicated and COL_OK or COL_HEAD)
+        w.st_nav:render(L.note(status.nav), status.nav_ok and COL_OK or COL_BAD)
+        w.st_score:render(L.note(status.score), COL_TEXT)
+        w.bg_tree:render(L.t("menu.bg_tree"), function()
+            if clicked(w.set_bm, L.t("bgtab.set_bm")) then menu.push_action("bg_set_bm") end
+            w.battleground:render(L.t("w.battleground"), menu.battleground_items(), L.t("w.battleground_tip"))
+            w.auto_start:render(L.t("w.auto_start"), L.t("menu.auto_start_tip"))
+            w.accept_wait:render(L.t("menu.accept"), L.t("w.accept_tip"))
+            w.trinkets:render(L.t("menu.trinkets"), L.t("w.trinkets_tip"))
+            w.astar:render(L.t("menu.astar"), L.t("menu.astar_tip"))
+            w.anti_afk:render(L.t("w.anti_afk"), L.t("menu.anti_afk_tip"))
             -- 2.29.0: no Follow distance - the bot moves with the raid pack (pvp.lua RAID PACK)
-            w.mount_over:render("Mount over (yd)", "Mount before walking farther than this")
+            w.mount_over:render(L.t("menu.mount_over"), L.t("w.mount_over_tip"))
         end)
-        w.spell_tree:render("Spells (rotation permissions)", function()
-            if clicked(w.rescan, "Rescan Spellbook") then menu.push_action("rescan") end
+        w.spell_tree:render(L.t("menu.spell_tree"), function()
+            if clicked(w.rescan, L.t("spells.rescan")) then menu.push_action("rescan") end
             local rows = spells.rotation_rows()
             for i = 1, #rows do
                 local fam = rows[i]
-                if fam.box then pcall(function() fam.box:render(fam.name, "Allow the rotation to use this spell when its conditions are met; enabling does not force a cast") end) end
+                if fam.box then pcall(function() fam.box:render(fam.display or fam.name, L.t("menu.spell_tip")) end) end
             end
         end)
     end)

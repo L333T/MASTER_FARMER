@@ -78,8 +78,8 @@ function C.tick(t, gates_open, enemies)
     st.start_t = st.start_t or t
     if st.announced or t - st.start_t < C.ANNOUNCE_AT then return false end
     st.announced = true                                    -- once per match, sent or not
-    local msg = string.format("Enemy rogues seen so far: %d (of %d enemy players seen). Watch for stealth.",
-        st.rogues, st.enemies)
+    -- 3.27.0: in the display language (locale.lua chat.rogues); same timing, channel and counts
+    local msg = require("locale").t("chat.rogues", st.rogues, st.enemies)
     if not send(msg, "RAID") then
         ilog.write("chat_announce_fail", 60, "the rogue count could not be sent")
         return false

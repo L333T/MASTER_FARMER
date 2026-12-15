@@ -36,10 +36,11 @@ local menu = require("menu")
 local spells = require("spells")
 local talent_popup = require("talent_popup")
 local bmtravel = require("bmtravel")
+local L = require("locale")            -- 3.27.0: display language (Korean client support)
 
 local window = {}
 
-local VERSION = "3.26.0"
+local VERSION = "3.27.0"
 local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
 local ROW = 32
 local GAP = 7
@@ -125,9 +126,34 @@ mf:adopt("checkbox", "auto_bg_nav_set_bm", W.nav_set_bm, { tab = "nav", label = 
     tooltip = "On arrival the battlemaster becomes Auto BG's, so Start queues there without targeting it" })
 mf:adopt("checkbox", "auto_bg_show_window", W.show_win, { tab = "settings", label = "Show Window",
     tooltip = "The Auto BG window. Hidden, it comes back from the Core menu entry Auto BG (WoW Forever)" })
+-- 3.27.0 (docs/FOREVER_AUTO_BG_KOREAN_PLAN.md): the display language. No declared API reports the game's
+-- text language, so the player picks it; saved by the client under its own id like every other box.
+mf:adopt("combobox", "auto_bg_language", W.language, { tab = "settings", label = "Language",
+    items = L.LABELS, tooltip = "Language of the Auto BG window, pop-ups and raid message" })
+
+-- 3.27.0: every adopted widget's label / tooltip key (and its items, for the boxes), applied in place
+-- when the language changes (window.apply_locale) - ids, saved values and indices are untouched.
+window.WIDGET_KEYS = {
+    auto_bg_auto_start = { "w.auto_start", "w.auto_start_tip" },
+    auto_bg_battleground = { "w.battleground", "w.battleground_tip", menu.BATTLEGROUND_KEYS },
+    auto_bg_accept_wait = { "w.accept", "w.accept_tip" },
+    auto_bg_anti_afk = { "w.anti_afk", "w.anti_afk_tip" },
+    auto_bg_trinkets = { "w.trinkets", "w.trinkets_tip" },
+    auto_bg_approach_astar = { "w.astar", "w.astar_tip" },
+    auto_bg_mount_yd = { "w.mount_over", "w.mount_over_tip" },
+    auto_bg_nav_bg = { "w.nav_bg", "w.nav_bg_tip", bmtravel.BG_LABEL_KEYS },
+    auto_bg_nav_faction = { "w.nav_faction", "w.nav_faction_tip", bmtravel.FACTION_KEYS },
+    auto_bg_nav_set_bm = { "w.nav_set_bm", "w.nav_set_bm_tip" },
+    auto_bg_show_window = { "w.show_window", "w.show_window_tip" },
+    auto_bg_language = { "w.language", "w.language_tip" },
+}
+window.TAB_KEYS = { general = "tab.general", bg = "tab.bg", spells = "tab.spells", combat = "tab.combat",
+    settings = "tab.settings", nav = "tab.nav" }
+window.STATUS_KEYS = { "gen.state", "gen.bm", "gen.rotation", "gen.nav", "gen.battles" }
 
 -- ---------------------------------------------------------- custom draws --
-local function after_colon(s) return (tostring(s or "-"):gsub("^[^:]*:%s*", "")) end
+-- 3.27.0: the value after "Label: ", in the display language (L.note: English unchanged)
+local function after_colon(s) return L.note((tostring(s or "-"):gsub("^[^:]*:%s*", ""))) end
 local function text(win, x, y, c, s)
     if type(s) ~= "string" or s == "" then return end
     pcall(function() win:render_text(FONT_SMALL, vec2.new(x, y), c, s) end)
@@ -157,25 +183,26 @@ end
 
 -- 3.26.0: the battleground info table (data/bg_info.lua). Returns the height drawn.
 -- Kept on `window` (no new top-level locals: the build's 60-upvalue limit).
-window.BG_INFO_COLS = {      -- { header, share of the width }
-    { "Battleground", 0.21 }, { "Level", 0.08 }, { "Format", 0.09 }, { "Win Condition", 0.36 },
-    { "Marks W / L", 0.12 }, { "Rank W / L", 0.14 },
+window.BG_INFO_COLS = {      -- { header key, share of the width }
+    { "info.col_bg", 0.21 }, { "info.col_level", 0.08 }, { "info.col_format", 0.09 }, { "info.col_win", 0.36 },
+    { "info.col_marks", 0.12 }, { "info.col_rank", 0.14 },
 }
 function window.bg_info_cells(r)
-    return { r.name, r.level_text or tostring(r.min_level), r.format, r.win,
+    return { L.t_or("bg." .. tostring(r.key), r.name), r.level_text or tostring(r.min_level), r.format,
+        L.t_or("info.win." .. tostring(r.key), r.win),
         string.format("%d / %d", r.marks_win or 0, r.marks_loss or 0),
-        r.rank and string.format("Yes (%d / %d)", r.rank_win or 0, r.rank_loss or 0) or "No" }
+        r.rank and L.t("info.yes", r.rank_win or 0, r.rank_loss or 0) or L.t("info.no") }
 end
 function window.bg_info_table(win, x, y, w, level)
     local y0 = y
     local okr, rows = pcall(require, "data/bg_info")
     if not okr or type(rows) ~= "table" then return 0 end
     local cols = window.BG_INFO_COLS
-    text(win, x + 2, y + 6, COL_HEAD, "Battlegrounds")
+    text(win, x + 2, y + 6, COL_HEAD, L.t("info.title"))
     y = y + 28
     local cx, acc = {}, 0
     for i, c in ipairs(cols) do cx[i] = x + 2 + math.floor(acc * w) acc = acc + c[2] end
-    for i, c in ipairs(cols) do text_fit(win, cx[i], y, COL_MUTE, c[1], 15, math.floor(c[2] * w) - 6) end
+    for i, c in ipairs(cols) do text_fit(win, cx[i], y, COL_MUTE, L.t(c[1]), 15, math.floor(c[2] * w) - 6) end
     y = y + 22
     for _, r in ipairs(rows) do
         local open = type(level) ~= "number" or level >= (r.min_level or 0)
@@ -186,7 +213,7 @@ function window.bg_info_table(win, x, y, w, level)
         y = y + 22
     end
     if type(level) == "number" then
-        text(win, x + 2, y + 2, COL_MUTE, string.format("Grey: above your level (%d).", level))
+        text(win, x + 2, y + 2, COL_MUTE, L.t("info.grey", level))
         y = y + 22
     end
     return y + 8 - y0
@@ -195,24 +222,24 @@ end
 mf:on_tab("bg", function(win, x, y, w, h, self)
     local y0 = y
     local st = menu.status()
-    if self:draw_action(win, { label = "Set Battlemaster from Target", style = "start" }, x, y + 4, 280, ROW) then
+    if self:draw_action(win, { label = L.t("bgtab.set_bm"), style = "start" }, x, y + 4, 280, ROW) then
         menu.push_action("bg_set_bm")
     end
-    text(win, x + 296, y + 12, st.bm_set and COL_ON or COL_OFF, st.bm)
+    text(win, x + 296, y + 12, st.bm_set and COL_ON or COL_OFF, L.note(st.bm))
     y = y + ROW + GAP + 6
-    text(win, x + 2, y, COL_MUTE, "Target the battlemaster NPC and press the button, or travel to one from the Navigation tab.")
-    text(win, x + 2, y + 18, COL_MUTE, "Start: walk to it, queue, accept, fight, leave when the match ends, then queue again.")
+    text(win, x + 2, y, COL_MUTE, L.t("bgtab.help1"))
+    text(win, x + 2, y + 18, COL_MUTE, L.t("bgtab.help2"))
     y = y + 48
     -- 2.57.0 (user: "Add this API into auto_bg so the player knows which saved
     -- routes to use"): the team from core.game_ui.get_battlefield_arena_faction
     -- and the saved set it selects. Green once the game has answered.
-    text(win, x + 2, y + 4, st.team_known and COL_ON or COL_MUTE, tostring(st.team or "Team: -"))
+    text(win, x + 2, y + 4, st.team_known and COL_ON or COL_MUTE, L.note(tostring(st.team or "Team: -")))
     y = y + 22
     -- 2.59.0: the match clock (core.game_ui.get_battlefield_run_time - nil on
     -- Retail, so "-" when the client does not answer), and how the last one ended.
-    local clock = st.clock and ("Match time: " .. tostring(st.clock)) or "Match time: -"
+    local clock = st.clock and L.t("bgtab.clock", tostring(st.clock)) or L.t("bgtab.clock_none")
     text(win, x + 2, y + 4, st.clock and COL_ON or COL_MUTE, clock)
-    text(win, x + 236, y + 4, COL_MUTE, "Last: " .. tostring(st.outcome or "-")
+    text(win, x + 236, y + 4, COL_MUTE, L.t("bgtab.last", L.note(tostring(st.outcome or "-")))
         .. (st.ran and ("  (" .. tostring(st.ran) .. ")") or ""))
     y = y + ROW
     -- 3.26.0 (user 2026-12-15: "Add the following information for the available battlegrounds"):
@@ -222,11 +249,11 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     -- 3.13.0 (user: "Add previous NPC battle masters into the 'Battleground' Tab"): the
     -- battlemasters set before (bg.history, newest first). Use makes one current again;
     -- Forget drops it from the list. Both are queued actions run on the update tick.
-    text(win, x + 2, y + 6, COL_HEAD, "Previous Battlemasters")
+    text(win, x + 2, y + 6, COL_HEAD, L.t("bgtab.prev"))
     y = y + 28
     local hist = st.bm_history or {}
     if #hist == 0 then
-        text(win, x + 2, y, COL_MUTE, "None yet - every battlemaster you set is listed here.")
+        text(win, x + 2, y, COL_MUTE, L.t("bgtab.prev_none"))
         y = y + 24
     end
     local use_w, forget_w = 90, 90
@@ -234,11 +261,11 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
         local row = hist[i]
         local bx = x + w - use_w - forget_w - 8
         text_fit(win, x + 2, y + 7, row.current and COL_ON or COL_TEXT,
-            row.label .. (row.current and "  (current)" or ""), 15, bx - x - 12)
-        if not row.current and self:draw_action(win, { label = "Use", style = "start" }, bx, y + 2, use_w, ROW - 4) then
+            row.label .. (row.current and L.t("bgtab.current") or ""), 15, bx - x - 12)
+        if not row.current and self:draw_action(win, { label = L.t("bgtab.use"), style = "start" }, bx, y + 2, use_w, ROW - 4) then
             menu.push_action("bm_use:" .. i)
         end
-        if self:draw_action(win, { label = "Forget" }, bx + use_w + 8, y + 2, forget_w, ROW - 4) then
+        if self:draw_action(win, { label = L.t("bgtab.forget") }, bx + use_w + 8, y + 2, forget_w, ROW - 4) then
             menu.push_action("bm_forget:" .. i)
         end
         y = y + ROW
@@ -248,16 +275,16 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     -- with AXIOM (bmtravel, the Navigation tab's trip) and sets that battlemaster on arrival -
     -- its map is read there. Auto BG must be stopped; the side is the Navigation tab's Faction.
     y = y + 10
-    text(win, x + 2, y + 6, COL_HEAD, "City Battlemasters")
+    text(win, x + 2, y + 6, COL_HEAD, L.t("bgtab.cities"))
     local side = st.bm_side
-    text(win, x + 190, y + 7, COL_MUTE, side == "H" and "Horde" or side == "A" and "Alliance"
-        or "side unknown - choose the Faction on the Navigation tab")
+    text(win, x + 190, y + 7, COL_MUTE, side == "H" and L.t("faction.horde") or side == "A" and L.t("faction.alliance")
+        or L.t("bgtab.side_unknown"))
     y = y + 28
     if side ~= "A" and side ~= "H" then return y - y0 end
-    local short = { wsg = "WSG", ab = "AB", av = "AV", di = "DI" }
+    
     local city_w, gap = 130, 6
     for _, c in ipairs(bmtravel.cities(side)) do
-        text(win, x + 2, y + 8, COL_TEXT, c.city)
+        text(win, x + 2, y + 8, COL_TEXT, L.t_or("city." .. tostring(c.city), c.city))
         local n = math.max(1, #c.rows)
         local bw = math.floor((w - city_w - gap * (n - 1)) / n)
         for j, r in ipairs(c.rows) do
@@ -265,7 +292,7 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
             local here = st.bm_npc == r.npc
             -- the label in the theme's own button font and size (ui.lua draw_action), cut to the button
             local th = self.theme or {}
-            local label = fit_text(win, short[r.bg] .. ": " .. r.name, th.small_font_size or 16, bw - 12, th.font_small)
+            local label = fit_text(win, L.t_or("bg.short." .. tostring(r.bg), tostring(r.bg)) .. ": " .. r.name, th.small_font_size or 16, bw - 12, th.font_small)
             if self:draw_action(win, { label = label, style = here and "start" or nil },
                 bx, y + 2, bw, ROW - 4) then
                 menu.push_action("bm_go:" .. tostring(r.npc))
@@ -274,8 +301,8 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
         y = y + ROW
     end
     text_fit(win, x + 2, y + 6, st.trip_active and COL_ON or COL_MUTE,
-        st.trip_active and (tostring(st.trip_status) .. (st.trip_progress and ("  |  " .. tostring(st.trip_progress)) or ""))
-            or "Click a battlemaster to travel there; it becomes Auto BG's battlemaster on arrival (Auto BG stopped).",
+        st.trip_active and (L.note(tostring(st.trip_status)) .. (st.trip_progress and ("  |  " .. tostring(st.trip_progress)) or ""))
+            or L.t("bgtab.city_hint"),
         15, w - 4)
     return y + 30 - y0
 end)
@@ -290,14 +317,14 @@ mf:on_tab("spells", function(win, x, y, w, h, self)
     local ticked = 0
     for i = 1, #rows do if spells.enabled(rows[i]) then ticked = ticked + 1 end end
     text(win, x + 10, y + 6, st.dedicated and COL_ON or COL_WARN,
-        after_colon(st.spec) .. (#rows > 0 and string.format(" - %d of %d spells ticked", ticked, #rows) or ""))
-    if self:draw_action(win, { label = "Rescan Spellbook" }, x + w - 190, y, 180, 28) then
+        after_colon(st.spec) .. (#rows > 0 and L.t("spells.count", ticked, #rows) or ""))
+    if self:draw_action(win, { label = L.t("spells.rescan") }, x + w - 190, y, 180, 28) then
         menu.push_action("rescan")
     end
-    text(win, x + 10, y + 26, COL_MUTE, "Click a spell to tick or untick it. The rotation still picks timing, range and targets.")
+    text(win, x + 10, y + 26, COL_MUTE, L.t("spells.help"))
     y = y + 50
     if #rows == 0 then
-        text(win, x + 10, y, COL_WARN, "No rotation spells yet - waiting for the player and spellbook.")
+        text(win, x + 10, y, COL_WARN, L.t("spells.none"))
         return y + 24 - y0
     end
     local function draw_rows(list)
@@ -313,8 +340,8 @@ mf:on_tab("spells", function(win, x, y, w, h, self)
                 win:render_rect_filled(bmin, bmax, on and color.new(90, 210, 110, 220) or color.new(38, 40, 48, 220), 2.0)
                 win:render_rect(bmin, bmax, color.new(120, 130, 150, 220), 2.0, 1.0)
             end)
-            text(win, x + 36, y + 2, on and COL_TEXT or COL_MUTE, tostring(fam.name))
-            text(win, x + w - 52, y + 2, on and COL_ON or COL_MUTE, on and "on" or "off")
+            text(win, x + 36, y + 2, on and COL_TEXT or COL_MUTE, tostring(fam.display or fam.name))
+            text(win, x + w - 52, y + 2, on and COL_ON or COL_MUTE, on and L.t("spells.on") or L.t("spells.off"))
             if self:rect_clicked(win, rmin, rmax) then menu.push_action("spell:" .. tostring(fam.key)) end
             y = y + SPELL_ROW
         end
@@ -323,7 +350,7 @@ mf:on_tab("spells", function(win, x, y, w, h, self)
     local sections = spells.sections()
     if sections then
         for si = 1, #sections do
-            text(win, x + 10, y + 2, COL_HEAD, string.format("%s  (%d)", sections[si].title, #sections[si].rows))
+            text(win, x + 10, y + 2, COL_HEAD, string.format("%s  (%d)", L.t_or("group." .. sections[si].title, sections[si].title), #sections[si].rows))
             y = y + SPELL_HEAD
             draw_rows(sections[si].rows)
             y = y + 6
@@ -338,17 +365,17 @@ mf:on_tab("nav", function(win, x, y, w, h, self)
     local y0 = y
     local st = menu.status()
     local busy = st.trip_active == true
-    if self:draw_action(win, { label = "Travel to Battlemaster", style = "start" }, x, y + 4, 260, ROW) then
+    if self:draw_action(win, { label = L.t("nav.travel"), style = "start" }, x, y + 4, 260, ROW) then
         menu.push_action("nav_go")
     end
-    if self:draw_action(win, { label = "Stop Travel", style = busy and "stop" or nil }, x + 272, y + 4, 160, ROW) then
+    if self:draw_action(win, { label = L.t("nav.stop"), style = busy and "stop" or nil }, x + 272, y + 4, 160, ROW) then
         menu.push_action("nav_stop")
     end
     y = y + ROW + GAP + 6
-    text(win, x + 2, y, busy and COL_ON or COL_TEXT, tostring(st.trip_status or bmtravel.status))
+    text(win, x + 2, y, busy and COL_ON or COL_TEXT, L.note(tostring(st.trip_status or bmtravel.status)))
     y = y + 20
     if st.trip_target then
-        text(win, x + 2, y, COL_HEAD, "Destination: " .. tostring(st.trip_target))
+        text(win, x + 2, y, COL_HEAD, L.t("nav.dest", tostring(st.trip_target)))
         y = y + 20
     end
     if st.trip_progress then
@@ -356,21 +383,21 @@ mf:on_tab("nav", function(win, x, y, w, h, self)
         y = y + 20
     end
     y = y + 8
-    text(win, x + 2, y, COL_MUTE, "AXIOM measures the walk to each battlemaster on this continent and takes the")
-    text(win, x + 2, y + 18, COL_MUTE, "shortest; ships, zeppelins, the tram and lifts are used where quicker (travel_to).")
-    text(win, x + 2, y + 36, COL_MUTE, "Only while Auto BG is stopped. Start or Stop ends the trip.")
+    text(win, x + 2, y, COL_MUTE, L.t("nav.help1"))
+    text(win, x + 2, y + 18, COL_MUTE, L.t("nav.help2"))
+    text(win, x + 2, y + 36, COL_MUTE, L.t("nav.help3"))
     y = y + 66
     -- 3.25.0 MOUNTS: the game's mount list (mount.lua M.scan_list on the update tick), one tick box
     -- per mount, only one ticked; a click queues "mount_pick:<mount_id>" (main.lua)
     local mrows = require("mount").mount_rows()
-    text(win, x + 2, y, COL_HEAD, string.format("Mounts  (%d)", #mrows))
-    if self:draw_action(win, { label = "Rescan Mounts" }, x + w - 190, y - 6, 180, 28) then
+    text(win, x + 2, y, COL_HEAD, L.t("nav.mounts", #mrows))
+    if self:draw_action(win, { label = L.t("nav.rescan_mounts") }, x + w - 190, y - 6, 180, 28) then
         menu.push_action("mount_rescan")
     end
-    text(win, x + 2, y + 20, COL_MUTE, "Tick one mount: every class rides it, Shaman and Druid included. None ticked = the usual mount.")
+    text(win, x + 2, y + 20, COL_MUTE, L.t("nav.mount_help"))
     y = y + 44
     if #mrows == 0 then
-        text(win, x + 10, y, COL_WARN, "No usable mount found in the game's mount list.")
+        text(win, x + 10, y, COL_WARN, L.t("nav.no_mount"))
         return y + 24 - y0
     end
     for i = 1, #mrows do
@@ -387,7 +414,7 @@ mf:on_tab("nav", function(win, x, y, w, h, self)
             win:render_rect(bmin, bmax, color.new(120, 130, 150, 220), 2.0, 1.0)
         end)
         text_fit(win, x + 36, y + 2, on and COL_TEXT or COL_MUTE, tostring(row.name), 15, w - 170)
-        local note = on and "in use" or (row.usable and "" or "not usable now")
+        local note = on and L.t("nav.in_use") or (row.usable and "" or L.t("nav.not_usable"))
         text(win, x + w - 120, y + 2, on and COL_ON or COL_MUTE, note)
         if self:rect_clicked(win, rmin, rmax) then menu.push_action("mount_pick:" .. tostring(row.mount_id)) end
         y = y + SPELL_ROW
@@ -398,15 +425,15 @@ end)
 mf:on_tab("general", function(win, x, y, w, h, self)
     local y0 = y
     local st = menu.status()
-    text(win, x + 2, y + 6, COL_ON, st.autostart_note or "Auto Start disabled")
+    text(win, x + 2, y + 6, COL_ON, L.note(st.autostart_note or "Auto Start disabled"))
     y = y + 32
     local rows = {
-        { "State", after_colon(st.state), COL_TEXT },
-        { "Battlemaster", after_colon(st.bm), st.bm_set and COL_ON or COL_OFF },
-        { "Battleground", tostring(st.battleground or menu.battleground_name()), COL_TEXT },
-        { "Rotation", after_colon(st.spec), st.dedicated and COL_ON or COL_HEAD },
-        { "Navigation", after_colon(st.nav), st.nav_ok and COL_ON or COL_OFF },
-        { "Battles", after_colon(st.score), COL_TEXT },
+        { L.t("gen.state"), after_colon(st.state), COL_TEXT },
+        { L.t("gen.bm"), after_colon(st.bm), st.bm_set and COL_ON or COL_OFF },
+        { L.t("gen.bg"), L.t(menu.BATTLEGROUND_KEYS[menu.battleground_index()] or "bg.wsg"), COL_TEXT },
+        { L.t("gen.rotation"), after_colon(st.spec), st.dedicated and COL_ON or COL_HEAD },
+        { L.t("gen.nav"), after_colon(st.nav), st.nav_ok and COL_ON or COL_OFF },
+        { L.t("gen.battles"), after_colon(st.score), COL_TEXT },
     }
     for i = 1, #rows do
         text(win, x + 2, y, COL_MUTE, rows[i][1])
@@ -414,20 +441,20 @@ mf:on_tab("general", function(win, x, y, w, h, self)
         y = y + 22
     end
     y = y + 8
-    text(win, x + 2, y, COL_MUTE, "Start queues at the battlemaster, fights, follows the objectives and the raid,")
-    text(win, x + 2, y + 18, COL_MUTE, "leaves when the match ends and queues again. Middle mouse stops.")
+    text(win, x + 2, y, COL_MUTE, L.t("gen.help1"))
+    text(win, x + 2, y + 18, COL_MUTE, L.t("gen.help2"))
     return y + 44 - y0
 end)
 
 mf:on_tab("combat", function(win, x, y, w, h, self)
-    text(win, x + 2, y + 6, COL_MUTE, "Combat range is automatic: melee reach or the current spell's range.")
-    text(win, x + 2, y + 24, COL_MUTE, "Casters approach 5 yd inside spell range. Raid spacing is automatic.")
+    text(win, x + 2, y + 6, COL_MUTE, L.t("combat.help1"))
+    text(win, x + 2, y + 24, COL_MUTE, L.t("combat.help2"))
     return 48
 end)
 
 mf:on_tab("settings", function(win, x, y, w, h, self)
-    text(win, x + 2, y + 6, COL_MUTE, "Auto BG walks with AXIOM Navigation (WoW Forever). Spell permissions are on the Spells tab.")
-    text(win, x + 2, y + 24, COL_MUTE, "Settings are saved by the game client under their own ids.")
+    text(win, x + 2, y + 6, COL_MUTE, L.t("settings.help1"))
+    text(win, x + 2, y + 24, COL_MUTE, L.t("settings.help2"))
     return 48
 end)
 
@@ -556,11 +583,11 @@ local function draw_pop()
             label(10, 6, COL_MUTE, "Master Farmer - Auto BG")
             close = button(POP_W - 32, 5, POP_W - 8, 25, color.new(19, 53, 70, 255), color.new(107, 47, 56, 255),
                 color.new(96, 150, 235, 200), "X")
-            label(10, 28, COL_MUTE, "Run Time")
+            label(10, 28, COL_MUTE, L.t("pop.run_time"))
             label(86, 28, st.running and COL_ON or COL_OFF, elapsed)
-            label(10, 46, COL_TEXT, fit(st.player_name or "Player", POP_W - 20))
-            label(10, 64, COL_MUTE, fit(st.state_short or "-", POP_W - 20))
-            label(10, 82, COL_MUTE, "Won/Lost")
+            label(10, 46, COL_TEXT, fit(st.player_name or L.t("pop.player"), POP_W - 20))
+            label(10, 64, COL_MUTE, fit(L.note(st.state_short or "-"), POP_W - 20))
+            label(10, 82, COL_MUTE, L.t("pop.won_lost"))
             local wins, losses = tostring(c.won or 0), tostring(c.lost or 0)
             local x = 86
             label(x, 82, COL_ON, wins)
@@ -569,9 +596,9 @@ local function draw_pop()
             x = x + wide("-") + 3
             label(x, 82, COL_OFF, losses)
             stop = button(10, 102, POP_W / 2 - 4, POP_H - 6, color.new(160, 50, 50, 230), color.new(200, 70, 70, 240),
-                color.new(230, 120, 120, 255), "Stop")
+                color.new(230, 120, 120, 255), L.t("pop.stop"))
             gui = button(POP_W / 2 + 4, 102, POP_W - 10, POP_H - 6, color.new(19, 53, 70, 255), color.new(37, 98, 127, 255),
-                color.new(96, 150, 235, 200), pop.show_main and "Hide GUI" or "GUI")
+                color.new(96, 150, 235, 200), pop.show_main and L.t("pop.hide_gui") or L.t("pop.gui"))
         end)
     if close then
         pop.closing = true
@@ -608,7 +635,41 @@ function window.run_deferred()
     mf:run_deferred()
 end
 
+--- 3.27.0: tab, header, widget, status and close-button texts in the display language, refreshed
+--- in place once per language change (no widget is created again; ids and saved values stay).
+window.loc_gen = -1
+function window.apply_locale()
+    if window.loc_gen == L.gen then return false end
+    window.loc_gen = L.gen
+    local tabs = {}
+    for i = 1, #TABS do tabs[i] = { id = TABS[i].id, label = L.t(window.TAB_KEYS[TABS[i].id] or TABS[i].id) } end
+    pcall(function() mf:set_tabs(tabs) end)
+    mf.header_text = L.t("win.header")
+    mf.subtitle = L.t("win.header")
+    mf.header_hints = { { key = L.t("win.hint_mmb"), command = L.t("win.hint_stop") },
+        { key = L.t("win.hint_bm"), command = L.t("win.hint_bg_tab") } }
+    mf.status_title = L.t("win.status")
+    if type(mf.config) == "table" then
+        mf.config.close_tooltip = L.t("win.close_tip")
+        mf.config.minimize_word = L.t("win.minimize")
+    end
+    local els = type(mf.elements) == "table" and mf.elements or {}
+    for id, keys in pairs(window.WIDGET_KEYS) do
+        local rec = els[id]
+        if rec then
+            rec.label, rec.tooltip = L.t(keys[1]), L.t(keys[2])
+            if keys[3] then rec.items = L.list(keys[3]) end
+        end
+    end
+    local items = type(mf.status_items) == "table" and mf.status_items or {}
+    for i = 1, #items do
+        if window.STATUS_KEYS[i] then items[i].label = L.t(window.STATUS_KEYS[i]) end
+    end
+    return true
+end
+
 function window.render()
+    pcall(window.apply_locale)
     if pop_tick() then
         talent_popup.observe(nil, true)
         return
@@ -623,8 +684,10 @@ function window.render()
     -- 3.13.0: the action labels follow the run (as Auto Dungeon): Running / Resume
     local st = menu.status()
     local start_btn, pause_btn = mf.actions and mf.actions[1], mf.actions and mf.actions[2]
-    if start_btn then start_btn.label = (st.running and not st.paused) and "Running" or "Start" end
-    if pause_btn then pause_btn.label = st.paused and "Resume" or "Pause" end
+    if start_btn then start_btn.label = (st.running and not st.paused) and L.t("act.running") or L.t("act.start") end
+    if pause_btn then pause_btn.label = st.paused and L.t("act.resume") or L.t("act.pause") end
+    local stop_btn = mf.actions and mf.actions[3]
+    if stop_btn then stop_btn.label = L.t("act.stop") end
     mf:draw()
 end
 

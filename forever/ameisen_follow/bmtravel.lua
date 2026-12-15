@@ -40,9 +40,15 @@ local M = {}
 M.BATTLEGROUNDS = { "Same as queue", "Warsong Gulch", "Arathi Basin", "Alterac Valley", "Darkspear Islands" }
 M.BG_KEYS = { false, "wsg", "ab", "av", "di" }
 M.FACTIONS = { "Auto (from race)", "Alliance", "Horde" }
+-- 3.27.0: the boxes' display keys (locale.lua), same order as BATTLEGROUNDS / FACTIONS
+M.BG_LABEL_KEYS = { "bg.same", "bg.wsg", "bg.ab", "bg.av", "bg.di" }
+M.FACTION_KEYS = { "faction.auto", "faction.alliance", "faction.horde" }
 M.BG_NAMES = { wsg = "Warsong Gulch", ab = "Arathi Basin", av = "Alterac Valley", di = "Darkspear Islands" }
 local NAME_KEY = {}
 for k, v in pairs(M.BG_NAMES) do NAME_KEY[v] = k end
+-- 3.27.0: "Same as queue" by the queue's battleground id (menu.BATTLEGROUND_IDS), not its label -
+-- the label is translated. Eye of the Storm (7) has no battlemaster row here: no key.
+M.QUEUE_KEY = { [2] = "wsg", [3] = "ab", [1] = "av" }
 
 -- Horde playable race ids (unit:get_race_id); every other race is Alliance.
 M.HORDE_RACES = {
@@ -107,9 +113,10 @@ function M.side(me, choice)
 end
 
 --- The battleground key from the Battleground box index, or from the queue's name on "Same as queue".
-function M.bg_key(choice, queue_name)
+function M.bg_key(choice, queue_name, queue_id)
     local key = M.BG_KEYS[choice or 1]
     if key then return key end
+    if queue_id ~= nil then return M.QUEUE_KEY[tonumber(queue_id)] end
     return NAME_KEY[tostring(queue_name or "")]
 end
 
@@ -151,7 +158,7 @@ end
 function M.active() return trip ~= nil end
 function M.stage() return trip and trip.stage or nil end
 
---- opts: { faction = index, bg = index, queue_name = string, running = bool }
+--- opts: { faction = index, bg = index, queue_name = string, queue_id = number, running = bool }
 function M.start(opts)
     opts = opts or {}
     if opts.running then
@@ -160,7 +167,7 @@ function M.start(opts)
     end
     M.cancel()
     trip = { stage = "plan", started = now(), faction = opts.faction or 1, bg = opts.bg or 1,
-        queue_name = opts.queue_name,
+        queue_name = opts.queue_name, queue_id = opts.queue_id,
         -- 3.14.0: the Battleground tab's city list - this battlemaster (a data row), set on arrival
         pick = type(opts.row) == "table" and opts.row or nil }
     M.target, M.progress = nil, nil
@@ -215,7 +222,7 @@ local function plan(current, c, me, t)
     end
     local side = M.side(me, current.faction)
     if not side then finish("Cannot read the character's race - choose the Faction.") return end
-    local key = M.bg_key(current.bg, current.queue_name)
+    local key = M.bg_key(current.bg, current.queue_name, current.queue_id)
     if not key then
         finish("No battlemaster known for " .. tostring(current.queue_name or "this battleground")
             .. " - choose the Battleground.")

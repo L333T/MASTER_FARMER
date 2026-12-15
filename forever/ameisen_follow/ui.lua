@@ -2624,7 +2624,7 @@ function Menu:draw_title_button(win, minimize)
         win:render_line(vec2.new(a.x + 11, a.y + 11), vec2.new(b.x - 11, b.y - 11), t.text_primary, 2.5)
         win:render_line(vec2.new(a.x + 11, b.y - 11), vec2.new(b.x - 11, a.y + 11), t.text_primary, 2.5)
     end
-    local tip = minimize and ("Minimize " .. self.config.restore_label) or self.config.close_tooltip
+    local tip = minimize and ((self.config.minimize_word or "Minimize ") .. self.config.restore_label) or self.config.close_tooltip
     if over and win == self.window and tip then win:render_tooltip_text_only(tip, t.text_primary) end
     block_drag(win, a, b)
     return clicked(win, a, b)
@@ -2817,7 +2817,7 @@ function Menu:draw()
 
                 local has_status = type(self.status_items) == "table" and #self.status_items > 0
                 if has_status then
-                    self:draw_status(win, left_x + left_w + gap, left_y, right_w, panel_h, "Status")
+                    self:draw_status(win, left_x + left_w + gap, left_y, right_w, panel_h, self.status_title or "Status")
                 else
                     self:draw_panel(win, left_x + left_w + gap, left_y, right_w, panel_h, nil)
                 end

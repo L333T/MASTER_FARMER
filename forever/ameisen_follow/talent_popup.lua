@@ -34,8 +34,10 @@ K.CACHE_DIR = "master_farmer/auto_bg_talents"
 -- talent-tab order. Restoration (Shaman 3) has no recommended PvP popup.
 K.BUILDS = {
     [7] = {
-        [1] = { title = "Recommended Elemental Shaman Talents", file = "sham-ele.png", w = 774, h = 560 },
-        [2] = { title = "Recommended Enhancement Shaman Talents", file = "sham-enhance.png", w = 774, h = 565 },
+        -- 3.27.0: title_key in the display language; the Korean title also carries the image's English
+        -- tree names and point totals (정기 / 고양 / 복원) - the PNGs are not edited
+        [1] = { title = "Recommended Elemental Shaman Talents", title_key = "talent.ele", file = "sham-ele.png", w = 774, h = 560 },
+        [2] = { title = "Recommended Enhancement Shaman Talents", title_key = "talent.enh", file = "sham-enhance.png", w = 774, h = 565 },
     },
 }
 
@@ -171,7 +173,7 @@ function M.render()
     win:begin(WE.window_resizing_flags.NO_RESIZE, false,
         color.new(20, 24, 32, 210), color.new(76, 87, 106, 170), WE.window_cross_visuals.NO_CROSS,
         function()
-            label(K.PAD, 10, 16, K.GOLD, row.title)
+            label(K.PAD, 10, 16, K.GOLD, row.title_key and require("locale").t(row.title_key) or row.title)
             local xmin, xmax = pos(win_w - 32, 8), pos(win_w - 10, 32)
             local xhover = win:is_mouse_hovering_rect(xmin, xmax)
             if xhover then win:render_rect_filled(xmin, xmax, K.XBG, 5 * scale) end
@@ -185,9 +187,9 @@ function M.render()
                 pcall(core.graphics.draw_texture, img.id, vec2.new(ox, oy),
                     img_w * scale, img_h * scale, K.WHITE, true)
             elseif img == false then
-                label(K.PAD, K.TITLE_H + 12, 14, K.MUTE, "Talent image failed to load.")
+                label(K.PAD, K.TITLE_H + 12, 14, K.MUTE, require("locale").t("talent.failed"))
             else
-                label(K.PAD, K.TITLE_H + 12, 14, K.MUTE, "Loading talent build...")
+                label(K.PAD, K.TITLE_H + 12, 14, K.MUTE, require("locale").t("talent.loading"))
             end
         end)
     if close then

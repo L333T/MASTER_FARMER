@@ -141,7 +141,7 @@ local function dist(me, u) return follow.dist(me, u) or 99 end
 --- Maelstrom Weapon stacks on us (buff.count; 1 when the aura reads without a count).
 function N.mw_stacks(me)
     for _, a in ipairs(m(me, "get_buffs") or {}) do
-        if type(a) == "table" and (a.buff_id == K.MW_ID or a.buff_name == K.MW_NAME) then
+        if type(a) == "table" and (a.buff_id == K.MW_ID or H.LOC.aura_name(a) == K.MW_NAME) then
             return tonumber(a.count) or 1
         end
     end
@@ -156,8 +156,9 @@ local function purge_once(me, tgt, t, set)
     local rec = purged[g]
     local name = nil
     for _, b in ipairs(m(tgt, "get_buffs") or {}) do
-        if type(b) == "table" and (set or K.PURGE)[b.buff_name] and not (rec and rec.buffs[b.buff_name]) then
-            name = b.buff_name
+        local bn = type(b) == "table" and H.LOC.aura_name(b) or nil
+        if bn and (set or K.PURGE)[bn] and not (rec and rec.buffs[bn]) then
+            name = bn
             break
         end
     end
@@ -307,7 +308,7 @@ function N.affliction(me)
                 if a.type == BUFF_TYPE.POISON then return "poison", a.buff_name end
                 if a.type == BUFF_TYPE.DISEASE then return "disease", a.buff_name end
             end
-            local n = a.buff_name
+            local n = H.LOC.aura_name(a)
             if type(n) == "string" then
                 for _, pfx in ipairs(K.POISON_NAMES) do if n:sub(1, #pfx) == pfx then return "poison", n end end
             end

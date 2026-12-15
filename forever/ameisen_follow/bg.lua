@@ -699,7 +699,8 @@ local function pick_gossip()
     if not ok or type(opts_list) ~= "table" then return false end
     for _, o in ipairs(opts_list) do
         local name, kind = string.lower(tostring(o.name or "")), string.lower(tostring(o.gossip_type or ""))
-        if kind:find("battle", 1, true) or name:find("battle", 1, true) or name:find("join", 1, true) then
+        -- 3.27.0: gossip_type first (structured), then the option text in English or Korean (locale WORDS)
+        if kind:find("battle", 1, true) or require("locale").has_word(name, "gossip") then
             pcall(core.quests.select_gossip_option, o.gossip_option_id)
             ilog.info("battlemaster gossip: %s", tostring(o.name))
             return true
@@ -732,6 +733,8 @@ local function log_slots()
         ilog.info("queue slots: %s", line)
     end
 end
+
+M._pick_gossip = pick_gossip          -- 3.27.0: read by the tests (Korean gossip)
 
 local function gossip_shown()
     local ok, shown = pcall(core.quests.is_gossip_frame_shown)
