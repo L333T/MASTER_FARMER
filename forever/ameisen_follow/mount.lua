@@ -109,6 +109,14 @@ end
 -- ticked mount not usable now: the old order (class spell / Ghost Wolf / Travel Form / bag item /
 -- first usable mount) is kept, so the bot still rides.
 -- ----------------------------------------------------------------------------
+-- 3.26.0: the preferred mounts (PREFERRED MOUNTS below), defined before the list scan reads them
+M.PREFERRED = {
+    { id = 1309405, name = "Veteran Adventurer's Loyal Companion" },
+    { id = 1298450, name = "White Kodo" },
+}
+local PREFERRED_ID = {}
+for _, p in ipairs(M.PREFERRED) do PREFERRED_ID[p.id] = p end
+M.PREFERRED_ID = PREFERRED_ID
 local LIST_GAP = 10.0
 local list = { rows = {}, by_id = {}, t = -1e9, want = true, chosen_note = nil }
 M.MOUNT_BOX_PREFIX = "auto_bg_mount_"
@@ -130,7 +138,8 @@ function M.scan_list()
         if ok and type(info) == "table" and type(info.mount_id) == "number" then
             local id = info.mount_id
             local row = list.by_id[id]
-            if info.is_usable == true or info.is_active == true or row then
+            local pref = PREFERRED_ID[tonumber(info.spell_id) or -1] or PREFERRED_ID[id]     -- 3.26.0
+            if info.is_usable == true or info.is_active == true or row or pref then
                 if not row then
                     row = { mount_id = id }
                     local okb, box = pcall(core.menu.checkbox, false, M.MOUNT_BOX_PREFIX .. tostring(id))
@@ -222,10 +231,56 @@ local function chosen_mount()
 end
 M._chosen_mount = chosen_mount
 
+-- ----------------------------------------------------------------------------
+-- 3.26.0 PREFERRED MOUNTS (user 2026-12-15: "Ensure these mounts are useable: Veteran Adventurer's
+-- Loyal Companion: 1309405, White Kodo: 1298450"). Each id is matched in the game's mount list
+-- against mount_info.spell_id OR mount_info.mount_id (core.lua 5854-5860) and cast there with
+-- core.input.mount(index) when is_usable; else, when core.spell_book.is_spell_learned(id), cast as
+-- a spell. Order: a ticked mount (3.25.0), then these (in this order), then Ghost Wolf / Travel
+-- Form / class mount spells / bag item / first usable mount. Always listed on the Navigation tab
+-- once the game's mount list has them, usable now or not.
+-- ----------------------------------------------------------------------------
+
+--- The first preferred mount usable now: { kind = "journal" | "spell", value, label } or nil.
+--- The game's list is read at most every PREF_CACHE_S (M.step runs every update while mounting).
+local PREF_CACHE_S = 2.0
+local pref = { t = -1e9, v = nil }
+local function preferred_mount()
+    local t = now()
+    if t - pref.t < PREF_CACHE_S then return pref.v end
+    pref.t, pref.v = t, nil
+    local okc, n = pcall(core.spell_book.get_mount_count)
+    local found = {}
+    if okc and type(n) == "number" then
+        for i = 1, n do
+            local ok, info = pcall(core.spell_book.get_mount_info, i)
+            if ok and type(info) == "table" and info.is_usable == true then
+                local p = PREFERRED_ID[tonumber(info.spell_id) or -1] or PREFERRED_ID[tonumber(info.mount_id) or -1]
+                if p and not found[p.id] then found[p.id] = i end
+            end
+        end
+    end
+    for _, p in ipairs(M.PREFERRED) do
+        if found[p.id] then
+            pref.v = { kind = "journal", value = found[p.id], label = p.name, preferred = true }
+            return pref.v
+        end
+        if not bad["spell" .. p.id] then
+            local okl, learned = pcall(core.spell_book.is_spell_learned, p.id)
+            if okl and learned == true then
+                pref.v = { kind = "spell", value = p.id, label = p.name, preferred = true }
+                return pref.v
+            end
+        end
+    end
+    return nil
+end
+M._preferred_mount = preferred_mount
+
 --- The mount to use: { kind = "spell" | "item" | "journal", value } or nil.
 function M.find(me, t)
     t = t or now()
-    local pick = chosen_mount()
+    local pick = chosen_mount() or preferred_mount()          -- 3.26.0: the preferred mounts next
     if pick then return pick end
     if t - st.found_t < CACHE_S then return st.found end
     st.found_t, st.found = t, nil
@@ -299,11 +354,12 @@ function M.step(me, t, axiom_held)
         st.tries = st.tries + 1
         if st.tries >= 3 then
             st.tries, st.off_until = 0, t + 20
-            if st.found and st.found.kind ~= "journal" then
-                bad[st.found.kind .. tostring(st.found.value)] = true
-                ilog.info("mount: %s brought no mount 3 times - skipped from now on", tostring(st.found.label))
+            local tried = st.tried or st.found                 -- 3.26.0: the mount really cast
+            if tried and tried.kind ~= "journal" and tried.kind ~= "wolf" then
+                bad[tried.kind .. tostring(tried.value)] = true
+                ilog.info("mount: %s brought no mount 3 times - skipped from now on", tostring(tried.label))
             end
-            st.found, st.found_t = nil, -1e9
+            st.found, st.found_t, st.tried, pref.t = nil, -1e9, nil, -1e9
             ilog.info("mount: 3 tries without a mount - walking for 20 s")
             return false
         end
@@ -318,7 +374,7 @@ function M.step(me, t, axiom_held)
     if t < indoor_until then return false end
     if m(me, "is_casting_spell") == true or m(me, "is_channelling_spell") == true then return true end
     -- 3.25.0: a ticked mount comes first for every class (Druid and Shaman included)
-    local chosen = chosen_mount()
+    local chosen = chosen_mount() or preferred_mount()       -- 3.26.0: preferred before forms
     if not chosen and m(me, "get_class") == CLASS_DRUID then
         local tf = spells.find_name("Travel Form")
         if tf and not shifted(me, tf) and t - st.shift_t > 2 then
@@ -346,6 +402,7 @@ function M.step(me, t, axiom_held)
         return true
     end
     st.pending, st.hold = t, t + HOLD               -- 2.9.0: pending BEFORE the attempt (navsm start hold)
+    st.tried = mt                                   -- 3.26.0: banned after 3 failures, whichever source
     local sent, reason
     if mt.kind == "spell" or mt.kind == "wolf" then
         sent, reason = require("actions").send("mount", mt.value, core.input.cast_target_spell, mt.value, me)
@@ -472,6 +529,16 @@ local function enemy_close(me, yd)
     return false
 end
 
+-- 3.26.0 TRIP HINT (Alterac Valley): following a raid member a few yards ahead is a short walk,
+-- but the trip (to the AV objective) is long - pvp.lua sets the trip length for HINT_S and
+-- want_ride measures the longer of the two against "Mount over (yd)".
+M.HINT_S = 2.0
+local hint = { yd = 0, t = -1e9 }
+M._hint = hint
+function M.hint_trip(yd, t)
+    hint.yd, hint.t = tonumber(yd) or 0, t or now()
+end
+
 --- Should the walk to `goal` (why = navsm's label) be sent with mount = true?
 function M.want_ride(me, goal, why, t)
     t = t or now()
@@ -483,6 +550,7 @@ function M.want_ride(me, goal, why, t)
     local p = m(me, "get_position")
     if not p then return false end
     local d = math.sqrt((goal.x - p.x) ^ 2 + (goal.y - p.y) ^ 2)
+    if t - hint.t < M.HINT_S and hint.yd > d then d = hint.yd end          -- 3.26.0: the AV trip
     if d <= (tonumber(over_fn()) or 60) then return false end
     if m(me, "get_class") == CLASS_DRUID then return spells.find_name("Travel Form") ~= nil end
     return wolf_known(me) or M.find(me, t) ~= nil
@@ -537,6 +605,7 @@ end
 
 function M.reset()
     st.pending, st.hold, st.tries, st.off_until, st.found, st.found_t = nil, 0, 0, 0, nil, -1e9
+    st.tried, pref.t, pref.v, hint.yd, hint.t = nil, -1e9, nil, 0, -1e9
     ride.here, ride.here_t, ride.off, ride.off_t = nil, -1e9, nil, -1e9
 end
 

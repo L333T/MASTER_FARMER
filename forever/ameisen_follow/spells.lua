@@ -160,6 +160,9 @@ local PVP_ON = {
     ["Stoneskin Totem"] = "utility", ["Windwall Totem"] = "utility", ["Frost Resistance Totem"] = "utility",
     -- 2.13.6: Ghost Wolf (the melee disengage) and Water Shield (low mana)
     ["Ghost Wolf"] = "utility", ["Water Shield"] = "utility",
+    -- 3.26.0 (Enhancement PvP): cleansing totem / self cures, the defensive shield swap
+    ["Disease Cleansing Totem"] = "utility", ["Cure Poison"] = "utility", ["Cure Disease"] = "utility",
+    ["Cure Toxins"] = "utility", ["Earth Shield"] = "utility",
     -- 2.2.4: never Grace of Air (the user's choice) - its box defaults off
     ["Grace of Air Totem"] = false,
     -- 2.3.9: the Mage rotation (rot_mage_arcane) - on although PvE rules turn them off

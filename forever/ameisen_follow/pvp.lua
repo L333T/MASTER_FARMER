@@ -1115,6 +1115,22 @@ local function pick_pack(t)
             pos = fc.pos, guid = fc.guid, fc = true }
         return st.pack
     end
+    -- 3.26.0 (user 2026-12-15): in Alterac Valley the raid member IN FRONT of us moving toward the
+    -- AV objective (av.lua A.lead) is followed; the trip length to the objective keeps the ride
+    if not st.carrying then
+        local AV = require("av")
+        if AV.active() then
+            local mp = m(follow.me(), "get_position")
+            local lead = AV.lead(st.allies, mp, t, alive)
+            if lead then
+                local goal = AV.goal()
+                if goal and mp then mount.hint_trip(AV.flat(mp, goal), t) end
+                st.pack = { members = { lead }, n = 1 + (lead.nearby or 0), center = lead.pos, unit = lead.unit,
+                    pos = lead.pos, guid = lead.guid, av_lead = true, row = lead }
+                return st.pack
+            end
+        end
+    end
     local lead = (M.CLASS_LEAD and not st.carrying) and class_lead(t) or nil      -- 3.24.0
     if lead then
         st.pack = { members = { lead }, n = 1 + (lead.nearby or 0), center = lead.pos, unit = lead.unit,
@@ -1374,6 +1390,28 @@ local function legacy_regroup(me, t, fighting, engage, rot)
     return "regroup"
 end
 
+-- 3.26.0 (user 2026-12-15: "Engage enemy targets with other raid members DO NOT attack a large group
+-- alone"): an enemy standing with LARGE_GROUP or more enemy players (itself included, within GROUP_YD
+-- of it) is attacked only with support - raid members within SUPPORT_YD of us, so that we are no more
+-- than one fewer than them (and never with nobody). Flag carriers / enemies on our carrier are always
+-- taken; an enemy already hitting us in reach is fought back. Otherwise the bot goes back to the raid
+-- (its pack / AV leader) or holds, and attacks when the raid is there.
+M.GROUP_YD, M.LARGE_GROUP, M.SUPPORT_YD = 15, 3, 30
+function M._outnumbered(me, row)
+    if not row or not row.pos or flagged(row) then return false, 0, 0 end
+    local group = 0
+    for _, e in ipairs(st.enemies) do
+        if e.pos and alive(e.unit) and flat(e.pos, row.pos) <= M.GROUP_YD then group = group + 1 end
+    end
+    if not find(st.enemies, row.guid) then group = group + 1 end         -- the game target, not scanned
+    if group < M.LARGE_GROUP then return false, group, 0 end
+    local allies = 0
+    for _, a in ipairs(st.allies) do
+        if a.party == true and alive(a.unit) and (tonumber(a.dist) or 999) <= M.SUPPORT_YD then allies = allies + 1 end
+    end
+    return (allies == 0 or allies + 1 < group - 1), group, allies
+end
+
 local function tick_inner(me, t)
     if scan(me, t) then flags(me) end -- carrier aura scan shares the visible-object cadence
     -- Carrier destinations survive target switches and temporary attack immunity.
@@ -1431,6 +1469,27 @@ local function tick_inner(me, t)
         st.target, st.target_guid = nil, nil
     end
 
+    -- 3.26.0 ALTERAC VALLEY (av.lua): the gates open - out of the start cave first, nothing else
+    -- (resting, healing, following) until outside; outside, the chosen / preferred mount before
+    -- following the raid member in front toward the objective
+    local AV = require("av")
+    local in_av = AV.active()
+    local prep = in_av and H.aura(me, "Preparation") ~= nil
+    if in_av then
+        local bgm = package.loaded["bg"]
+        local okn, no = false, nil
+        if type(bgm) == "table" and type(bgm.match_no) == "function" then okn, no = pcall(bgm.match_no) end
+        AV.match(okn and no or "?")
+        local goal, e1 = AV.goal(), st.enemies[1]
+        local fight_here = e1 ~= nil and e1.dist <= (tonumber(reach) or 30) and H.attackable(me, e1.unit)
+        if goal and not fight_here and not H.casting(me) and AV.in_cave(me, t, prep) then
+            navsm.route_to(goal, "AV objective: out of the cave", t)
+            upkeep(me)
+            M.stats.av_cave = (M.stats.av_cave or 0) + 1
+            st.note = "Alterac Valley - out of the cave first"
+            return "av_cave"
+        end
+    end
     -- 3.10.0: the raid pack read before targeting, so the pack leash (off_leash) is current
     if M.PACK_FOLLOW then pick_pack(t) end
     -- 2.4.0 (user #9): health or mana under 10 %, out of combat and no enemy
@@ -1757,6 +1816,28 @@ local function tick_inner(me, t)
             end
         end
     end
+    -- 3.26.0: never a large enemy group alone (M._outnumbered) - back to the raid until it is here
+    if row then
+        local outn, grp, ally_n = M._outnumbered(me, row)
+        local hit_back = st.attack_now and follow.same(m(row.unit, "get_target"), me)
+        if outn and not hit_back then
+            M.stats.outnumbered = (M.stats.outnumbered or 0) + 1
+            ilog.write("outnumbered_" .. tostring(row.guid), 5,
+                "%s is with %d enemy players and %d raid members are near me - not attacking a large group alone",
+                tostring(m(row.unit, "get_name") or "?"), grp, ally_n)
+            st.target, st.target_guid = nil, nil
+            local pk = M.PACK_FOLLOW and st.pack or nil
+            local mp = m(me, "get_position")
+            if pk and pk.pos and mp and flat(mp, pk.pos) > PACK_IN_YD and not H.casting(me) then
+                navsm.route_to(pk.pos, "large enemy group - back to the raid", t, pk.unit)
+            else
+                navsm.hold_idle("large enemy group - waiting for the raid")
+            end
+            upkeep(me)
+            st.note = string.format("%d enemies together - waiting for the raid (%d near)", grp, ally_n)
+            return "outnumbered"
+        end
+    end
     if row then
         if tostring(row.guid) ~= tostring(st.target_guid) and tostring(row.guid) ~= tostring(st.logged_guid) then
             st.logged_guid = row.guid
@@ -2015,6 +2096,9 @@ local function tick_inner(me, t)
     local mp = m(me, "get_position")
     local dc = mp and flat(mp, pack.pos) or 99
     local stop_distance, resume_distance = PACK_IN_YD, PACK_OUT_YD     -- 3.10.0: every pack, not 10 / 13 yd
+    -- 3.26.0: an AV leader on the move is never waited for - walk where it will be (av.lua A.aim)
+    local av_moving = pack.av_lead and pack.row and (pack.row.moving == true or pack.row.moved_recently == true)
+    if av_moving then stop_distance, resume_distance = 2, 2 end
     if dc <= stop_distance or (not st.following and dc <= resume_distance) then
         st.following = false
         navsm.hold_idle("in the raid pack")
@@ -2032,6 +2116,22 @@ local function tick_inner(me, t)
     -- (the goal is the member nearest the centre - it moves with them; navsm retargets at
     -- most once a second, Sentinel re-plans without stopping)
     -- 3.0.0: Sentinel move_to the pack (navsm.route_to) - choose() searches the walk for enemies
+    if pack.av_lead then
+        -- not mounted yet and the trip is long: the walk heads for the objective (the leader's own way)
+        -- with mount = true (mount.hint_trip / want_ride), so AXIOM stops at the first outdoor get-on
+        -- point (mount_here) and mount.ride_tick casts the chosen / preferred mount - never a walk we stop
+        -- (the 3.16.0 rule); mounted, the leader is followed
+        local goal = AV.goal()
+        if goal and not fighting and AV.want_mount(me, mp, opts.mount_over(), M.enemy_within) then
+            mount.hint_trip(flat(mp, goal), t)
+            navsm.route_to(goal, "AV objective (mount up, then follow the raid)", t)
+            st.note = string.format("Alterac Valley - riding out behind %s", tostring(m(pack.unit, "get_name") or "?"))
+            return "av_ride"
+        end
+        navsm.route_to(av_moving and AV.aim(pack.row) or pack.pos, "AV lead (raid member toward the objective)", t, pack.unit)
+        st.note = string.format("Alterac Valley - following %s  %.0f yd", tostring(m(pack.unit, "get_name") or "?"), dc)
+        return fighting and "regroup_combat" or "av_follow"
+    end
     navsm.route_to(pack.pos, pack.fc and "the flag carrier" or "raid pack", t, pack.unit)
     st.note = pack.fc and string.format("To the flag carrier %s  %.0f yd", tostring(m(pack.unit, "get_name") or "?"), dc)
         or string.format("To the raid pack (%d players)  %.0f yd", pack.n, dc)
@@ -2115,6 +2215,8 @@ function M.reset()
     st.finish_pick_t = nil
     st.under, st.seen_t, coords_lib = {}, {}, nil                    -- 3.22.0
     st.lead_guid = nil                                               -- 3.24.0
+    local av = package.loaded["av"]
+    if type(av) == "table" and type(av.reset) == "function" then av.reset() end      -- 3.26.0
     st.pack, st.pack_since = nil, -1e9
     st.fc, st.fc_any, st.fc_threat, st.efc, st.carrying = nil, nil, nil, nil, false
     st.attack_now = false

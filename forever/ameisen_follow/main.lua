@@ -219,6 +219,7 @@ local function refresh(me)
         counts = bg.counts(),           -- 2.0.1: the stats pop-up (read on render, no game call)
         state_short = bg.paused() and "Paused" or bg.note(),
         player_name = me and follow.m(me, "get_name") or "Player",
+        player_level = me and tonumber(follow.m(me, "get_level")) or false,    -- 3.26.0: the BG info table
         battleground = menu.battleground_name(),
         queue_state = select(2, bg.queue_status()),
     })

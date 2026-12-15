@@ -243,7 +243,21 @@ plugin["name"] = "Auto BG (WoW Forever)"
 -- the Navigation tab lists the mounts with a saved box each ("auto_bg_mount_<mount_id>"); ticking one
 -- unticks the rest. The ticked mount (core.input.mount by its current index) comes before class mount
 -- spells, Ghost Wolf and Travel Form; nothing ticked or not usable now keeps the old order.
-plugin["version"] = "3.25.0"
+-- 3.26.0 (user 2026-12-15): (1) data/bg_info.lua - level, format, win condition, marks and rank points of
+-- Warsong Gulch, Arathi Basin, Darkspear Islands and Alterac Valley, a table on the Battleground tab (rows
+-- above the character's level greyed). (2) av.lua - Alterac Valley: out of the start cave first (AXIOM walk to
+-- the objective while indoors / near the start, nothing else runs), then the chosen / preferred mount outdoors
+-- and the raid member IN FRONT moving toward the objective is followed (led by its velocity; the trip length
+-- keeps AXIOM's ride, mount.hint_trip). (3) pvp.lua M._outnumbered - never a large enemy group (3+ together)
+-- alone: back to the raid until we are no more than one fewer (flag carriers and an enemy hitting us in reach
+-- excepted). (4) mount.lua PREFERRED - Veteran Adventurer's Loyal Companion 1309405 and White Kodo 1298450
+-- (mount list spell_id / mount_id, else a learned spell) after a ticked mount, before Ghost Wolf / class
+-- mounts. (5) rot_shaman_enhancement.lua - the user's Enhancement PvP logic: Windfury Weapon, Lightning Shield
+-- with defensive Earth / Water swaps, Windfury + Strength of Earth anchor totems, 5-stack Maelstrom Lightning
+-- Bolt, Stormstrike, one shock (Earth Shock Rank 1 kicks, Frost to stay in melee, Flame DoT, Earth damage in
+-- the Stormstrike window), Rage of the Farseer on a clean connect, early Purge, Grounding / Tremor, Ghost Wolf
+-- for flags and runners, Cure Poison / Disease; Searing Totem / Fire Nova no longer cast.
+plugin["version"] = "3.26.0"
 plugin["author"] = "1stblizz"
 plugin["load"] = true
 

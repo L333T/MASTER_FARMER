@@ -39,7 +39,7 @@ local bmtravel = require("bmtravel")
 
 local window = {}
 
-local VERSION = "3.25.0"
+local VERSION = "3.26.0"
 local FONT_SMALL = enums.window_enums.font_id.FONT_SMALL
 local ROW = 32
 local GAP = 7
@@ -155,6 +155,43 @@ local function text_fit(win, x, y, c, s, size, width)
     pcall(function() win:render_text_custom_size(FONT_SMALL, vec2.new(x, y), c, size, s) end)
 end
 
+-- 3.26.0: the battleground info table (data/bg_info.lua). Returns the height drawn.
+-- Kept on `window` (no new top-level locals: the build's 60-upvalue limit).
+window.BG_INFO_COLS = {      -- { header, share of the width }
+    { "Battleground", 0.21 }, { "Level", 0.08 }, { "Format", 0.09 }, { "Win Condition", 0.36 },
+    { "Marks W / L", 0.12 }, { "Rank W / L", 0.14 },
+}
+function window.bg_info_cells(r)
+    return { r.name, r.level_text or tostring(r.min_level), r.format, r.win,
+        string.format("%d / %d", r.marks_win or 0, r.marks_loss or 0),
+        r.rank and string.format("Yes (%d / %d)", r.rank_win or 0, r.rank_loss or 0) or "No" }
+end
+function window.bg_info_table(win, x, y, w, level)
+    local y0 = y
+    local okr, rows = pcall(require, "data/bg_info")
+    if not okr or type(rows) ~= "table" then return 0 end
+    local cols = window.BG_INFO_COLS
+    text(win, x + 2, y + 6, COL_HEAD, "Battlegrounds")
+    y = y + 28
+    local cx, acc = {}, 0
+    for i, c in ipairs(cols) do cx[i] = x + 2 + math.floor(acc * w) acc = acc + c[2] end
+    for i, c in ipairs(cols) do text_fit(win, cx[i], y, COL_MUTE, c[1], 15, math.floor(c[2] * w) - 6) end
+    y = y + 22
+    for _, r in ipairs(rows) do
+        local open = type(level) ~= "number" or level >= (r.min_level or 0)
+        local cells = window.bg_info_cells(r)
+        for i, c in ipairs(cols) do
+            text_fit(win, cx[i], y, open and COL_TEXT or COL_MUTE, cells[i], 15, math.floor(c[2] * w) - 6)
+        end
+        y = y + 22
+    end
+    if type(level) == "number" then
+        text(win, x + 2, y + 2, COL_MUTE, string.format("Grey: above your level (%d).", level))
+        y = y + 22
+    end
+    return y + 8 - y0
+end
+
 mf:on_tab("bg", function(win, x, y, w, h, self)
     local y0 = y
     local st = menu.status()
@@ -178,6 +215,10 @@ mf:on_tab("bg", function(win, x, y, w, h, self)
     text(win, x + 236, y + 4, COL_MUTE, "Last: " .. tostring(st.outcome or "-")
         .. (st.ran and ("  (" .. tostring(st.ran) .. ")") or ""))
     y = y + ROW
+    -- 3.26.0 (user 2026-12-15: "Add the following information for the available battlegrounds"):
+    -- data/bg_info.lua - level, format, win condition, marks and rank points per battleground.
+    -- A battleground above the character's level is greyed (status.player_level, no game call here).
+    y = y + window.bg_info_table(win, x, y, w, st.player_level)
     -- 3.13.0 (user: "Add previous NPC battle masters into the 'Battleground' Tab"): the
     -- battlemasters set before (bg.history, newest first). Use makes one current again;
     -- Forget drops it from the list. Both are queued actions run on the update tick.
