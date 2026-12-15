@@ -124,11 +124,23 @@ local function report(where, err)
 end
 
 --- A product module, loaded when first needed (the party layer is required lazily by main.lua; tests put fakes here).
+--- PP 0.2.99 (user 2026-12-15: "speed it up" - tests/test_polestar_party_harness.lua ran ~120 s, at the suite's limit): a module
+--- that is not there is asked again only every MOD_RETRY calls (the harness made 4.3 million failed requires of
+--- data/consumables, quest/polestar and movement/combat, each a raised and caught error). package.loaded is still read first
+--- on every call, so a module loaded later (or a test fake) is seen at once.
+party.MOD_RETRY = 200
+party._mod_miss = {}
 local function mod(name)
     local m = package.loaded[name]
     if m == nil then
+        local miss = party._mod_miss
+        local left = miss[name]
+        if left ~= nil and left > 0 then
+            miss[name] = left - 1
+            return nil
+        end
         local ok, r = pcall(require, name)
-        if ok then m = r end
+        if ok then m, miss[name] = r, nil else miss[name] = party.MOD_RETRY end
     end
     return type(m) == "table" and m or nil
 end
@@ -139,9 +151,13 @@ local function indexable(v)
 end
 
 --- A guarded call on a unit: the value or nil (a unit can go invalid between two lines).
+-- PP 0.2.99 (speed): no closure per call - the method is read with pcall(index_of) and called with pcall(f, unit, ...);
+-- the same value, and the same report when the read or the call fails
+local function index_of(t, k) return t[k] end
 local function ucall(unit, method, ...)
     if not indexable(unit) then return nil end
-    local ok, value = pcall(function(...) return unit[method](unit, ...) end, ...)
+    local ok, value = pcall(index_of, unit, method)
+    if ok then ok, value = pcall(value, unit, ...) end
     if ok then return value end
     report("unit." .. method, value)
     return nil

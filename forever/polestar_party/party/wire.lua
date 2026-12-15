@@ -141,8 +141,23 @@ end
 --- One key per player: "Name-Realm". A same-realm player is "Name" in a roster and "Name" or "Name-Localrealm" as a
 --- sender, and all of those give the local realm's key. With no local realm known a bare name stays bare.
 --- The name may carry the realm itself ("Bob-Proudmoore"); an explicit realm argument wins over it.
+-- PP 0.2.99 (speed: 7% of the party harness): each answer is remembered per local realm, name and realm (at most KEY_MAX
+-- names, then the memo starts over) - the same inputs give the same key
+local KEY_MEMO, KEY_MAX = { mine = nil, n = 0, by = {} }, 2000
+local key_of
 function wire.key(name, realm)
     if type(name) ~= "string" then return "" end
+    if realm ~= nil and type(realm) ~= "string" then return key_of(name, realm) end   -- an odd realm value: not remembered
+    local mine = wire.local_realm()
+    if KEY_MEMO.mine ~= mine or KEY_MEMO.n > KEY_MAX then KEY_MEMO.mine, KEY_MEMO.n, KEY_MEMO.by = mine, 0, {} end
+    local rk = type(realm) == "string" and realm or ""
+    local row = KEY_MEMO.by[name]
+    if row == nil then row = {} KEY_MEMO.by[name] = row KEY_MEMO.n = KEY_MEMO.n + 1 end
+    local k = row[rk]
+    if k == nil then k = key_of(name, realm) row[rk] = k end
+    return k
+end
+key_of = function(name, realm)
     local base, suffix = name:match("^([^%-]+)%-(.+)$")
     if not base then
         -- 2026-12-05 (probe log): a character here is "Mister Bisket" (a space) in an addon sender and a system message, while
@@ -369,6 +384,7 @@ end
 function wire.reset()
     seen, seen_count = {}, 0
     local_realm_cache = nil
+    KEY_MEMO.mine, KEY_MEMO.n, KEY_MEMO.by = nil, 0, {}
 end
 
 --- The record table, for tests.

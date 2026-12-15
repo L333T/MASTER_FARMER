@@ -109,9 +109,11 @@ local function indexable(v)
 end
 
 --- A call on a unit, guarded: the value or nil.
+-- PP 0.2.99 (speed): the method is read without a closure per call
+local function index_of(t, k) return t[k] end
 local function unit_call(unit, method)
     if not indexable(unit) then return nil end
-    local okf, fn = pcall(function() return unit[method] end)
+    local okf, fn = pcall(index_of, unit, method)
     if not okf then report("unit." .. method, fn) return nil end
     if type(fn) ~= "function" then return nil end
     local ok, value = pcall(fn, unit)

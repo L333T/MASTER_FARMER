@@ -87,9 +87,13 @@ local function indexable(v)
 end
 
 --- A call on a game object, guarded: the value or nil. A unit that went invalid throws here; that is reported once per method.
+-- PP 0.2.99 (speed): no closure per call - the method is read with pcall(index_of) and called with pcall(f, unit, ...);
+-- the same value, and the same report when the read or the call fails
+local function index_of(t, k) return t[k] end
 local function call(unit, method, ...)
     if not indexable(unit) then return nil end
-    local ok, value = pcall(function(...) return unit[method](unit, ...) end, ...)
+    local ok, value = pcall(index_of, unit, method)
+    if ok then ok, value = pcall(value, unit, ...) end
     if ok then return value end
     report("unit." .. method, value)
     return nil

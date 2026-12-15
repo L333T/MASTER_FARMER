@@ -501,12 +501,16 @@
 -- "target dies before the cast lands" skip of a cast-time spell holds only while an instant can go out now (DIES.instant_ready:
 -- enabled, its rule true, off cooldown, in reach) and never after 1.5 s with nothing cast (logs: 17 of 40 "nothing cast for
 -- 3-4 s" were that skip beside a refused / out-of-range Ice Lance). tests/test_polestar_casting_fixes.lua R1. Untested in game.
+-- PP 0.2.99 (user 2026-12-15: "speed it up" - tests/test_polestar_party_harness.lua took ~120 s, the suite's limit; now ~78 s):
+-- party.lua mod() asks a missing module again only every 200 calls (4.3 million failed requires per run), the guarded unit
+-- calls of party.lua / party/assist / party/roster / party/follow make no closure per call, party/wire.key remembers its
+-- answers per local realm. Same results; tests/test_polestar_party_speed_0299.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.98",
+    version = "0.2.99",
     folder = "Polestar_Party",
 }
