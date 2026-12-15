@@ -4289,6 +4289,19 @@ tick_inner = function(player)
         return
     end
 
+    -- PP 0.2.97 / PQ 0.1.106 (user 2026-12-15): Polestar's target button, automatically - once a second the nearest mob an open
+    -- kill / collect goal of the step needs, within quest/pstarget.RANGE of the player, gets the skull and is engaged; otherwise
+    -- the goal and its waypoints go on below
+    do
+        local okt, PT = pcall(require, "quest/pstarget")
+        if okt and type(PT) == "table" and type(PT.tick) == "function" then
+            local okr, hit = pcall(PT.tick, player, { kind = kind, label = label, in_dialog = g_in_dialog, engage = engage })
+            if not okr then
+                if not PT._err_said then PT._err_said = true pcall(core.log_error, "pstarget.tick: " .. tostring(hit)) end
+            elseif hit == true then return end
+        end
+    end
+
     -- QUEST TRAINER STEPS (2.149.0): questing follows the step. A guide
     -- ".train" / ".trainer" goal asks trainer.lua for a visit now (the
     -- every-3-levels rule is only for visits the bot decides on itself),

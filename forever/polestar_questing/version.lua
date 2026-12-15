@@ -632,12 +632,17 @@
 -- (guide walks came in as direct and skipped it: 115 counted starts in 12 s), and quest/engine holds a stalled goal whose waypoint
 -- is held as too steep instead of walking there again.
 -- tests/test_polestar_party_audit_0295.lua. Untested in game.
+-- PQ 0.1.106 / PP 0.2.97 (user 2026-12-15: "automatically use the Polestar Addon targeting ... once every second and navigate to the
+-- skull target and attack"): new quest/pstarget.lua (shared) - Polestar's target button run by the engine once a second: the
+-- nearest mob an open kill / collect goal of the live step needs (quest in the log, not held), within 50 yd of the player, gets
+-- the skull (game_object:set_target_marker_index(8)) and is engaged; otherwise the goal and its waypoints go on. Not in combat,
+-- an NPC dialog or a travel leg. tests/test_polestar_target_search_0297.lua. Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.105",
+    version = "0.1.106",
     folder = "Polestar_Questing",
 }

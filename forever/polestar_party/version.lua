@@ -491,12 +491,17 @@
 -- status. tests/test_polestar_party_audit_0295.lua. Untested in game.
 -- PP 0.2.96 (user 2026-12-15: "Change the 'Well Fed' UI Enable/Disable name to 'Use Food Buffs'"): the Resting tab box
 -- mfz_cons_food reads "Use Food Buffs" (was "Keep Well Fed"); same id, saved value and behaviour. tests/test_polestar_party_food_label_0296.lua.
+-- PP 0.2.97 / PQ 0.1.106 (user 2026-12-15: "automatically use the Polestar Addon targeting ... once every second and navigate to the
+-- skull target and attack"): new quest/pstarget.lua (shared) - Polestar's target button run by the engine once a second: the
+-- nearest mob an open kill / collect goal of the live step needs (quest in the log, not held), within 50 yd of the player, gets
+-- the skull (game_object:set_target_marker_index(8)) and is engaged; otherwise the goal and its waypoints go on. Not in combat,
+-- an NPC dialog or a travel leg. tests/test_polestar_target_search_0297.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.96",
+    version = "0.2.97",
     folder = "Polestar_Party",
 }
