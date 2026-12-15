@@ -342,7 +342,7 @@ function M.draw(win, x, y, w, hooks)
             now = okn and v or nil
         end
         if type(now) ~= "number" then
-            local izi = package.loaded["common/izi_sdk"]
+            local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
             local okn, v = pcall(function() return izi.now() end)
             now = okn and v or nil
         end

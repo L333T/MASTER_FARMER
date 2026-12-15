@@ -140,7 +140,7 @@ local function report(where, err)
 end
 
 local function clock()
-    local izi = package.loaded["common/izi_sdk"]
+    local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
     if type(izi) == "table" and type(izi.now) == "function" then
         local ok, t = pcall(izi.now)
         if ok and type(t) == "number" then return t end

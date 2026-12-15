@@ -180,7 +180,7 @@ local seen = {}
 local seen_count = 0
 
 local function clock()
-    local izi = package.loaded["common/izi_sdk"]
+    local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
     if type(izi) ~= "table" then
         local ok, mod = pcall(require, "common/izi_sdk")
         izi = ok and mod or nil

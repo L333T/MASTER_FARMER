@@ -101,8 +101,13 @@ local function opt(key)
     return not okv or v ~= false
 end
 
+-- PP 0.3.2 (user 2026-12-15 "Follower still not taking taxi"; logs 10:18:32 / 10:24:09): under the Master Farmer app a product
+-- has its OWN package.loaded (LAUNCHER/App/app/products.lua env.require) and a host library such as common/izi_sdk is loaded by
+-- the host require, never into it - this clock read only package.loaded and answered 0 in game, every [MF] T line was stamped
+-- at = 0 and party/ride (and the catch-up) dropped it as older than RD.FRESH s: the follower never took the leader's flight.
+-- The module is now asked through require when it is not in package.loaded (the same answer as party.lua's clock).
 local function clock()
-    local izi = package.loaded["common/izi_sdk"]
+    local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
     if type(izi) == "table" and type(izi.now) == "function" then
         local ok, t = pcall(izi.now)
         if ok and type(t) == "number" then return t end

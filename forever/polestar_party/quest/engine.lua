@@ -3351,9 +3351,16 @@ IS.walk_route = function(player, goal, kind, wps, label)
             if IS.walk_boat(player, map_id) then return end            -- 1.2.32
             if IS.walk_portal(player, map_id) then return end          -- 1.7.6
             movement.nav_stop()
+            -- PP 0.3.2 / PQ 0.1.108: why AXIOM's trip there was not sent (movement/nav_replan N.trip_refusal), once per reason
+            local nv = package.loaded["movement/nav"]
+            local why = type(nv) == "table" and nv.trip_refusal or nil
+            if why and IS.trip_why_said ~= why then
+                IS.trip_why_said = why
+                trail("quest", "step %d on another continent: AXIOM trip not sent - %s", guide.step_num(), tostring(why))
+            end
             state.set_note("Quest", string.format("PAUSED: Polestar step %d is on another continent (%s, map %s) - travel there "
-                .. "(boat / zeppelin / portal); the bot carries on when you arrive", guide.step_num(),
-                tostring(title or "?"), tostring(map_id)))
+                .. "(boat / zeppelin / portal); the bot carries on when you arrive%s", guide.step_num(),
+                tostring(title or "?"), tostring(map_id), why and (" [trip not sent: " .. tostring(why) .. "]") or ""))
             return
         end
     end

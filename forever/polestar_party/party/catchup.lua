@@ -75,6 +75,14 @@ K.TAXI_HOLD = 4           -- s after the last fast sample the leader still count
 -- LAND_S s, or its [MF] T line says "-" (pchat / party/ride: the leader's own flight, resent every 15 s). A fresh T line
 -- "taxi" from the leader always counts as flying. FLY_MAX caps the wait.
 K.LAND_S = 8
+-- PP 0.3.2 (log 2026-12-15 10:24:18-10:24:45: the leader flew Sentinel Hill -> Menethil Harbor out of object range; its map
+-- position refreshes in jumps, so two samples 0.5 s apart were either the SAME point (0 yd/s - counted as "slow") or a jump of
+-- 100+ yd (over TAXI_MAX - ignored); 8 s of unchanged samples read as "landed (slow for 8 s)" and the follower walked after a
+-- leader in the air, "walk restart storm" toward each new map point): during a flight an UNCHANGED sample (under STILL_YD) is
+-- no news - it only lands the leader after STILL_LAND s - and a jump of up to FLY_JUMP yd is the flight catching up.
+K.STILL_YD = 0.5
+K.STILL_LAND = 30
+K.FLY_JUMP = 250
 K.FLY_MAX = 900
 K.UNSURE_S = 30           -- s added to a Hearthstone whose bind no landing confirmed
 K.TRIP_RIDES = { wait = true, board = true, stand = true, to_exit = true, at_exit = true, step_off = true }   -- never stopped
@@ -187,11 +195,16 @@ function K:sample(leader, now)
     self.target = { x = loc.x, y = loc.y, z = finite(loc.z) and loc.z or nil, c = loc.c }
     self.sampled = now
     if prev and finite(prev_t) and now > prev_t and now - prev_t <= 5 and prev.c == self.target.c then
-        local v = flat(prev, self.target) / (now - prev_t)
-        if v >= K.TAXI_MIN and v <= K.TAXI_MAX then
-            self.lead_fly_t, self.lead_slow_t = now, nil
+        local moved = flat(prev, self.target)
+        local v = moved / (now - prev_t)
+        if (v >= K.TAXI_MIN and v <= K.TAXI_MAX) or (self.lead_fly_t and v > K.TAXI_MAX and moved <= K.FLY_JUMP) then
+            self.lead_fly_t, self.lead_slow_t, self.lead_still_t = now, nil, nil
         elseif v < K.TAXI_MIN and self.lead_fly_t then
-            self.lead_slow_t = self.lead_slow_t or now
+            if moved < K.STILL_YD then                                         -- 0.3.2: an unchanged map point is no news
+                self.lead_still_t = self.lead_still_t or now
+            else
+                self.lead_slow_t = self.lead_slow_t or now
+            end
         end
     end
     return self.target
@@ -208,6 +221,7 @@ function K:leader_flying(now, leader)
     if now - self.lead_fly_t <= K.TAXI_HOLD then return true, "samples" end
     if now - self.lead_fly_t > K.FLY_MAX then return false end
     if finite(self.lead_slow_t) and now >= self.lead_slow_t and now - self.lead_slow_t >= K.LAND_S then return false end
+    if finite(self.lead_still_t) and now >= self.lead_still_t and now - self.lead_still_t >= K.STILL_LAND then return false end
     return true, "samples"
 end
 
@@ -380,10 +394,12 @@ function K:tick(player, leader, now)
     end
     if self.fly_said then
         self:trail("catch-up: the leader landed (%s) - choosing the way to it", self.lead_slow_t
-            and string.format("slow for %.0f s", now - self.lead_slow_t) or "its T line says it no longer flies")
+            and string.format("slow for %.0f s", now - self.lead_slow_t)
+            or (self.lead_still_t and string.format("standing for %.0f s", now - self.lead_still_t))
+            or "its T line says it no longer flies")
     end
     self.fly_said = nil
-    self.lead_fly_t, self.lead_slow_t = nil, nil
+    self.lead_fly_t, self.lead_slow_t, self.lead_still_t = nil, nil, nil
     local here = call(D.my_pos, player)
     if not here then return false end
     local mine = call(D.my_continent, here)

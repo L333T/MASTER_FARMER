@@ -642,12 +642,17 @@
 -- "target dies before the cast lands" skip of a cast-time spell holds only while an instant can go out now (DIES.instant_ready:
 -- enabled, its rule true, off cooldown, in reach) and never after 1.5 s with nothing cast (logs: 17 of 40 "nothing cast for
 -- 3-4 s" were that skip beside a refused / out-of-range Ice Lance). tests/test_polestar_casting_fixes.lua R1. Untested in game.
+-- PQ 0.1.108 (shared with PP 0.3.2, log 2026-12-15): escape / kite / lootroll / counterspell read common/izi_sdk and
+-- common/enums through require when the product's own package.loaded lacks them (under the Master Farmer app host libraries
+-- are never put there - their clocks fell back to core.time, lootroll's izi.me was nil); movement/nav_replan N.travel_to and
+-- nav_holds N.trip_to leave the reason a trip was not sent in N.trip_refusal, and the quest engine's "on another continent"
+-- pause logs and shows it (the 10:31 Menethil dock pause sent no travel_to and said nothing). Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.107",
+    version = "0.1.108",
     folder = "Polestar_Questing",
 }

@@ -82,8 +82,8 @@ function N.trip_to(dest)
     local x, y, z = R.xyz(dest)
     local okm, map = pcall(function() return dest.map_id end)
     if type(x) ~= "number" or type(y) ~= "number" or not okm or type(map) ~= "number" then return false end
-    if EL.active() or BT.active() then return false end
-    if not S.travel_supported(N.client()) then return false end
+    if EL.active() or BT.active() then N.trip_refusal = "a lift / boat run of ours is active" return false end
+    if not S.travel_supported(N.client()) then N.trip_refusal = "AXIOM travel_to is not supported here" return false end
     return N.travel_to({ x = x, y = y, z = tonumber(z) or 0, map_id = map }) == true
 end
 

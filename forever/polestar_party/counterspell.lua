@@ -99,7 +99,7 @@ function CS.enabled()
 end
 
 local function is_mage(player)
-    local enums = package.loaded["common/enums"]
+    local enums = (package.loaded["common/enums"] or select(2, pcall(require, "common/enums")))
     local mage_id = type(enums) == "table" and type(enums.class_id) == "table" and enums.class_id.MAGE or 8
     return call(player, "get_class") == mage_id
 end

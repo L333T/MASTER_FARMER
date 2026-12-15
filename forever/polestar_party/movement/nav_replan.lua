@@ -327,22 +327,32 @@ function N.travel_phase()
     return status and status.phase or nil
 end
 
+-- PP 0.3.2 / PQ 0.1.108 (log 2026-12-15 10:31: the leader stood at the Menethil Harbor dock, its goal in Theramore, and the
+-- quest engine paused "on another continent" for 90 s with no travel_to sent and no reason logged): every refusal of a trip
+-- now leaves its reason in N.trip_refusal (nil after a trip was sent), read by the quest engine's pause note.
+N.trip_refusal = nil
 function N.travel_to(place, done)
+    local function no(why) N.trip_refusal = why return false end
     if not S.travel_active() then
         local ok, map = pcall(core.get_map_id)
         local x, y, z = R.here()
         if ok and map == place.map_id and x and R.dist3(x, y, z, place.x, place.y, place.z) <= 5 then
-            return false
+            return no("already at the place")
         end
     end
     local c = N.client()
-    if not S.travel_ready(c, place) or not S.server_up(c) or start_blocked(c, "guide") or R.backpedal_until or R.turning then return false end
+    if not S.travel_ready(c, place) then return no("AXIOM travel_to not ready (no client / version / the same trip failed < 60 s ago)") end
+    if not S.server_up(c) then return no("AXIOM server not available") end
+    local held = start_blocked(c, "guide")
+    if held then return no(tostring(held)) end
+    if R.backpedal_until or R.turning then return no("backing up / turning") end
     if not S.travel_active() and N.busy() then
         N.stop("Axiom transport handoff")
-        if N.busy() then return false end
+        if N.busy() then return no("the walk before it is still stopping") end
     end
     travel_stop.fn = nil
-    return S.travel_to(c, place, done)
+    if S.travel_to(c, place, done) then N.trip_refusal = nil return true end
+    return no("AXIOM refused the travel_to command")
 end
 
 N.travel_active = S.travel_active

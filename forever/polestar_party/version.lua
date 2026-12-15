@@ -508,12 +508,33 @@
 -- PP 0.3.0 (user 2026-12-15: "Add into the Elixir list: 'Elixir of the Sages' ItemID: 13447 Req. level 38"): party/consumables
 -- M.ELIXIRS gains Elixir of the Sages (item 13447, player buff 17535 - wowhead Forever tooltips; level 38), on by default, after
 -- Phalanx; its Resting-tab box is mfz_cons_elixir_sages. tests/test_polestar_sages_0300.lua. Untested in game.
+-- PP 0.3.1 (user 2026-12-15: "Edit logic of the follower attacking enemy targets when UI 'Grind while questing' is disabled.
+-- When enabled Follower or Leader should only attack enemy targets the player will get XP from, ignoring Grey targets unless
+-- they are a Polestar Addon target"; logs 10:20:11-10:21:19: the level 39 follower pulled grey Goretusks the level 34 leader had
+-- only selected): party/assist.may_engage - a target the leader / a member picked is taken only when it is in combat on me, that
+-- member or a pet ("defend"), wears Polestar's skull or is named by the live step's kill / collect goals ("polestar"), or -
+-- Grind while Questing ticked - is above my grey level (assist.grey_level, the Classic / TBC rule; "xp"); else a "party target:
+-- ... left alone" trail line. The leader's own pulls already stay above grey (path band -3..+3, Grind-to-XP steps 5 below).
+-- tests/test_polestar_party_grey_0301.lua. Untested in game.
+-- PP 0.3.2 (user 2026-12-15: "Follower still not taking taxi. Edit Follower logic allow the player to have no minimum distance
+-- to the Leader. Check logs search for navigation issues and implement logic to correct Leader/Follower/Auto"; logs
+-- 10:15-10:34 both clients):
+--   * TAXI: under the Master Farmer app a product has its own package.loaded and host libraries never land in it; party/pchat's
+--     clock read only package.loaded["common/izi_sdk"] and answered 0, so every [MF] T line was stamped at = 0 and party/ride
+--     dropped it as stale - no "ride:" line in any follower log, the follower never took the leader's flight (10:18:32,
+--     10:24:09). pchat, wire, quests, gui_party (and the shared escape / kite / lootroll / counterspell) now fall back to require.
+--   * CATCH-UP: an unchanged map position of a flying leader is no longer "slow" (8 s of them read as "landed" at 10:24:45 and
+--     the follower walked after a leader in the air); a jump up to K.FLY_JUMP during a flight counts as flying.
+--   * FOLLOW: no minimum distance - the follow walk aims at the leader (FOLLOW_KEEP 0, was 4 yd short) and starts behind a
+--     walking leader beyond 3.5 yd (FOLLOW_TRAIL, was 8).
+--   * LEADER: the "on another continent" pause logs and shows why AXIOM's trip was not sent (N.trip_refusal).
+-- tests/test_polestar_party_taxi_0302.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.3.0",
+    version = "0.3.2",
     folder = "Polestar_Party",
 }

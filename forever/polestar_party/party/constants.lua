@@ -28,8 +28,14 @@
 
 local C = {
     FOLLOW_START = 15,       -- 0.2.49: a follower farther than this from the leader walks to it; the leader's wait releases within it
-    FOLLOW_KEEP = 4,         -- 0.2.49: the follow walk aims this far short of the leader (AXIOM "Follow your target": KEEP_YD 4)
-    FOLLOW_TRAIL = 8,        -- 0.2.49: behind a WALKING leader a follower starts beyond this (it can not close a gap at the same speed)
+    -- PP 0.3.2 (user 2026-12-15: "Edit Follower logic allow the player to have no minimum distance to the Leader"; logs
+    -- 10:16-10:24: the follower trailed a walking leader at 7-9 yd and stopped 6.5 yd short of a standing one): the follow walk
+    -- aims AT the leader (was 4 yd short) and is stopped within STOP_NEAR of it; behind a walking leader it starts beyond 3.5 yd (was 8): just
+    -- outside AXIOM's ~3 yd arrival, so a walk that just arrived where the leader was does not restart at once (stop-and-go,
+    -- tests/test_polestar_party_pursuit_0246.lua). FOLLOW_START (15) stays: a follower that stands within it of a STANDING leader
+    -- does not start a walk - that is no minimum distance, the follower may stand anywhere up to the leader.
+    FOLLOW_KEEP = 0,         -- 0.2.49: the follow walk aims this far short of the leader (0.3.2: at the leader)
+    FOLLOW_TRAIL = 3.5,      -- 0.2.49: behind a WALKING leader a follower starts beyond this (0.3.2: 3.5, was 8)
     LEADER_MOVING = 2,       -- 0.2.49: yards per second: a leader moving at least this fast is walking
     MOTION_KEEP = 1.0,       -- 0.2.49: seconds a leader still counts as walking after its last observed motion
     FAR = 30,                -- 0.2.49: a follower farther than this drops its own business (turn-in / accept / do) and follows

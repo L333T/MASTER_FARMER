@@ -17,7 +17,7 @@ local M = { queue = {}, sent = {} }
 M.MAX_AGE = 50            -- s: a queued roll older than this is dropped (the client's timer is 60 s)
 
 local function now()
-    local izi = package.loaded["common/izi_sdk"]
+    local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
     if type(izi) == "table" and type(izi.now) == "function" then
         local ok, t = pcall(izi.now)
         if ok and type(t) == "number" then return t end
@@ -54,7 +54,7 @@ local function tier_of(id)
     if type(eq) ~= "table" or type(eq.info_of) ~= "function" or type(eq.rate) ~= "function" then return nil end
     local okl, link = pcall(function() return core.game_ui.get_loot_roll_item_link(id) end)
     if not okl or type(link) ~= "string" then return nil end
-    local izi = package.loaded["common/izi_sdk"]
+    local izi = (package.loaded["common/izi_sdk"] or select(2, pcall(require, "common/izi_sdk")))
     local me = type(izi) == "table" and type(izi.me) == "function" and select(2, pcall(izi.me)) or nil
     local okr, rating = pcall(function() return eq.rate(me, eq.info_of(link), link) end)
     return okr and type(rating) == "table" and rating.tier or nil

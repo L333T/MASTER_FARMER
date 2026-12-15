@@ -16,6 +16,8 @@
 --       chased; it was only bounded by LEASH_FAR = 40 yd from me before), and is not me. It NEVER overrides a mob that is already attacking me: while targeting.attackers(me.unit) > 0 (or
 --       cannot be asked) the answer is nil, and the product's own selection keeps its choice. The caller hands a non-nil answer to
 --       targeting.set_preferred(unit) and clears it with targeting.set_preferred(nil).
+--       PP 0.3.1: only a target assist.may_engage allows (in combat on me / the leader, a Polestar target, or - Grind while
+--       Questing ticked - not grey for me); a mob the leader has only selected is not pulled.
 --
 --   assist.attacker_of(me, member, R)    -> game_object | nil   (0.2.39) the nearest enemy in combat whose target is that member
 --       or its pet (targeting.area_units), attackable by me, in the same ranges as preferred_target, not polymorphed
@@ -132,6 +134,89 @@ local function unreachable(u)
 end
 assist._unreachable = unreachable
 
+-- ---- PP 0.3.1: which of the leader's / a member's targets I may take -------------------------------------------------------
+-- (user 2026-12-15: "Edit logic of the follower attacking enemy targets when UI 'Grind while questing' is disabled. When enabled
+-- Follower or Leader should only attack enemy targets the player will get XP from, ignoring Grey targets unless they are a
+-- Polestar Addon target"; logs 10:20:11-10:21:19: the level 39 follower took the level 34 leader's merely SELECTED Great Goretusk
+-- / Goretusks - grey to both - as "the leader's target", pulled them, and the leader joined to protect it.)
+-- A target someone else picked is taken only when:
+--   1. "defend": it is in combat on me, on that member or on one of our pets (never leave a party member alone with a mob), or
+--   2. "polestar": Polestar wants it - it wears Polestar's skull (quest/pstarget marks with raid icon 8, seen by the whole party)
+--      or the live step's kill / collect goals name it (quest/guide.targets: npc ids, exact names), or
+--   3. "xp": Grind while Questing is ticked and it is not grey for me (assist.grey_level).
+-- Otherwise ("grind off" / "grey") it is left alone: a mob only the leader has selected is not pulled.
+assist.SKULL = 8
+
+--- The highest mob level that is grey (no experience) for a character of `level` - the Classic / TBC rule.
+function assist.grey_level(level)
+    level = tonumber(level)
+    if not level or level <= 5 then return 0 end
+    if level <= 39 then return level - math.floor(level / 10) - 5 end
+    if level <= 59 then return level - math.floor(level / 5) - 1 end
+    return level - 9
+end
+
+local function grind_on()
+    local tg = package.loaded["targeting"]
+    if type(tg) ~= "table" or type(tg.grind_questing) ~= "function" then return false end
+    local ok, on = pcall(tg.grind_questing)
+    return ok and on == true
+end
+
+--- Polestar wants this unit: its skull, or the live step's kill / collect goal ids / names.
+function assist.polestar_target(u)
+    if call(u, "get_target_marker_index") == assist.SKULL then return true end
+    local g = package.loaded["quest/guide"]
+    if type(g) ~= "table" or type(g.targets) ~= "function" then return false end
+    local ok, ids, names = pcall(g.targets)
+    if not ok then report("guide.targets", ids) return false end
+    local id = call(u, "get_npc_id")
+    if type(ids) == "table" and id ~= nil and ids[id] == true then return true end
+    local nm = call(u, "get_name")
+    return type(names) == "table" and type(nm) == "string" and names[nm] == true
+end
+
+--- Is the unit in combat on one of these units (or their pets)?
+local function on_us(u, units)
+    if call(u, "is_in_combat") ~= true then return false end
+    local tg = guid_of(call(u, "get_target"))
+    if tg == nil then return false end
+    for _, x in ipairs(units) do
+        if valid(x) then
+            if guid_of(x) == tg then return true end
+            local okf, has_pet = pcall(function() return type(x.get_pet) == "function" end)
+            local pet = okf and has_pet and call(x, "get_pet") or nil
+            if valid(pet) and guid_of(pet) == tg then return true end
+        end
+    end
+    return false
+end
+
+--- May I (unit `mine`) attack `target` that `other` (the leader or a member) picked? true/false, reason (see above).
+function assist.may_engage(mine, target, other)
+    if on_us(target, { mine, other }) then return true, "defend" end
+    if assist.polestar_target(target) then return true, "polestar" end
+    if not grind_on() then return false, "grind off" end
+    local lvl, my = tonumber(call(target, "get_level")), tonumber(call(mine, "get_level"))
+    -- an unknown level (or -1, a skull-level mob) is never grey
+    if lvl == nil or my == nil or lvl <= 0 or lvl > assist.grey_level(my) then return true, "xp" end
+    return false, "grey"
+end
+
+--- One trail line per refused unit and reason (the log shows why the follower did not join).
+local refused_said = nil
+local function said_refusal(u, why)
+    local key = tostring(guid_of(u)) .. why
+    if refused_said == key then return end
+    refused_said = key
+    local el = package.loaded["errorlog"]
+    if type(el) == "table" and type(el.trail) == "function" then
+        pcall(el.trail, "party", "party target: %s left alone - %s (lvl %s)", tostring(call(u, "get_name")), why,
+            tostring(call(u, "get_level")))
+    end
+end
+assist._said_refusal = said_refusal
+
 -- ---- the leader's target ---------------------------------------------------------------------------------------------------
 function assist.preferred_target(me, leader, R, focus)
     local lim = limits(R)
@@ -162,6 +247,9 @@ function assist.preferred_target(me, leader, R, focus)
         local okp, sheep = pcall(tgm.is_polymorphed, target)
         if okp and sheep == true then return nil end
     end
+    -- PP 0.3.1: a mob the leader only selected is not pulled - see assist.may_engage
+    local may, why = assist.may_engage(mine, target, theirs)
+    if not may then said_refusal(target, why) return nil end
     local d = call(mine, "distance_to", target)
     if type(d) ~= "number" or d > lim.from_me then return nil end
     local dl = call(theirs, "distance_to", target)
@@ -505,6 +593,7 @@ end
 --- Forget the once-per-place error reports (a new session / tests).
 function assist.reset()
     reported = {}
+    refused_said = nil
 end
 
 return assist
