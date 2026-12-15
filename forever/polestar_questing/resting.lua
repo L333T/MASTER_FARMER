@@ -467,13 +467,19 @@ local function level_note(player, kind)
     return need and string.format(" (the %s carried needs level %d)", kind, need) or ""
 end
 
+-- PP 0.2.92: the Well Fed meals belong to Polestar Party's party/consumables (package.loaded only there) - never rest food
+local function reserved(id)
+    local c = package.loaded["party/consumables"]
+    return type(c) == "table" and type(c.RESERVED) == "table" and c.RESERVED[id] == true
+end
+
 local function has_usable(ids)
     if type(ids) ~= "table" then
         return false
     end
     local carried = bag_present()
     for i = 1, #ids do
-        local item = (carried == nil or carried[ids[i]]) and level_ok(ids[i]) and item_of(ids[i]) or nil
+        local item = (carried == nil or carried[ids[i]]) and not reserved(ids[i]) and level_ok(ids[i]) and item_of(ids[i]) or nil
         if item then
             local count = safe(function() return item:count() end) or 0
             local ready = safe(function() return item:cooldown_up() end) == true
@@ -508,7 +514,7 @@ local function use_first(ids)
     local refused = nil
     local carried = bag_present()
     for i = 1, #ids do
-        local item = (carried == nil or carried[ids[i]]) and level_ok(ids[i]) and item_of(ids[i]) or nil
+        local item = (carried == nil or carried[ids[i]]) and not reserved(ids[i]) and level_ok(ids[i]) and item_of(ids[i]) or nil
         if item then
             local count = safe(function() return item:count() end) or 0
             local ready = safe(function() return item:cooldown_up() end) == true

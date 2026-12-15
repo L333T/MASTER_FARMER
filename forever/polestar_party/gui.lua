@@ -223,6 +223,42 @@ menu:slider_int("mfz_mp_pot", 5, 50, 20, {
     tooltip = "A mana potion is used below this mana.",
 })
 
+-- PP 0.2.92 (user 2026-12-15, docs/FOREVER_CONSUMABLES_CLAUDE_PROMPT.txt): Well Fed food, flasks and elixirs (party/consumables)
+menu:checkbox("mfz_cons_food", true, {
+    label = "Keep Well Fed",
+    tab = "healing",
+    tooltip = "Out of combat and standing still, eat Baked Salmon, Lobster Stew, Nightfin Soup or Spotted Yellowtail when Well Fed is missing, and wait the full 15 seconds. These meals are never eaten as ordinary rest food.",
+})
+menu:checkbox("mfz_cons_flasks", true, {
+    label = "Use Flasks",
+    tab = "healing",
+    tooltip = "When no flask is active, use the first ticked flask below that is in the bags. An active flask is never replaced.",
+})
+menu:checkbox("mfz_cons_elixirs", true, {
+    label = "Use Elixirs",
+    tab = "healing",
+    tooltip = "Drink each ticked elixir below when its own buff is gone and one is in the bags. Mongoose, Owl and Grizzly share one critical strike bonus: only one of them is kept up.",
+})
+do
+    local function flasks_on() return menu:get("mfz_cons_flasks") == true end
+    local function elixirs_on() return menu:get("mfz_cons_elixirs") == true end
+    local okC, cons = pcall(require, "party/consumables")
+    if okC and type(cons) == "table" then
+        for _, f in ipairs(cons.FLASKS) do
+            menu:checkbox(cons.opt_id("flask", f.key), f.on == true, {
+                label = f.name, tab = "healing", visible_if = flasks_on,
+                tooltip = string.format("Use %s (level %d) when the flask slot is empty. Higher in the list = tried first.", f.name, f.lvl),
+            })
+        end
+        for _, e in ipairs(cons.ELIXIRS) do
+            menu:checkbox(cons.opt_id("elixir", e.key), e.on == true, {
+                label = e.name, tab = "healing", visible_if = elixirs_on,
+                tooltip = string.format("Keep %s (level %d) up out of combat.", e.name, e.lvl),
+            })
+        end
+    end
+end
+
 -- 3.0.3: enemies are searched for within this many yards of the player
 -- (grinding, and guide "grind to N xp" steps)
 menu:slider_int("mfz_pull_radius", 10, 50, 50, {

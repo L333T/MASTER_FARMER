@@ -922,6 +922,20 @@ local function on_update()
     if targeting and type(targeting.scan_enemies) == "function" then
         guarded("targeting.scan_enemies", targeting.scan_enemies, player)
     end
+    -- PP 0.2.92 (user 2026-12-15, docs/FOREVER_CONSUMABLES_CLAUDE_PROMPT.txt): a Well Fed meal being eaten holds the update for
+    -- 15 uninterrupted seconds (party/consumables M.hold); combat, movement or death releases it, and in combat the urgent
+    -- potion check runs here, before flee, party help and the rotation can end the update
+    do
+        local ok_cs, cs = need("party/consumables")
+        if ok_cs and type(cs.hold) == "function" then
+            probe("u:consumables.hold")
+            local ok_h, held = guarded("consumables.hold", cs.hold, player)
+            if ok_h and held == true then
+                state.set_note("Rest", "Eating (Well Fed)")
+                return
+            end
+        end
+    end
     -- 1.2.200: a fight that would be lost is run from (flee.lua). While it runs
     -- nothing else walks or attacks; healing.tick still drinks combat potions.
     do
@@ -1068,6 +1082,15 @@ local function on_update()
     probe("u:conjure")
     if conjure and type(conjure.tick) == "function" and conjure.tick(player) then
         return
+    end
+    -- PP 0.2.92: out-of-combat upkeep - Well Fed food, the flask slot, each selected elixir; one use per update
+    do
+        local ok_cs, cs = need("party/consumables")
+        if ok_cs and type(cs.tick) == "function" then
+            probe("u:consumables")
+            local ok_t, used = guarded("consumables.tick", cs.tick, player)
+            if ok_t and used == true then return end
+        end
     end
     probe("u:healing")
     -- REST PROBE (2.193.0): time this call; a slow one writes a SPIKE line.
@@ -1456,6 +1479,7 @@ require("actlog").console(string.format("[Master Farmer - Polestar Party] v%s lo
 -- header.lua (session counter, meta), events.lua (event handlers, read by
 -- the event callback) and gui.lua (session) all read it.
 local function on_unload()
+    do local cs = package.loaded["party/consumables"] if type(cs) == "table" and type(cs.reset) == "function" then guarded("consumables.reset", cs.reset) end end
     do local pm = package.loaded["party"] if type(pm) == "table" and type(pm.on_unload) == "function" then guarded("party.on_unload", pm.on_unload) end end
     local destinations = package.loaded["movement/destinations"]
     if destinations then guarded("destinations.cancel", destinations.cancel) end

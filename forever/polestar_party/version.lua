@@ -462,12 +462,21 @@
 -- client refuses within 1 s ("Your level is too low to use that item" 116 times in 12 s - a potion above the level, used every
 -- tick at low health) for 30 min, and uses one item at most once a second; loot.lua names a corpse whose flag went off after my
 -- own loot requests "looted", not "already looted". tests/test_polestar_item_refusal_0291.lua. Mock tests only; untested in game.
+-- PQ 0.1.103 / PP 0.2.92 (user 2026-12-15: docs/FOREVER_CONSUMABLES_CLAUDE_PROMPT.txt, ids from docs/FOREVER_CONSUMABLES_REFERENCE.md):
+-- Polestar Party's party/consumables keeps Well Fed (1249520) with the four meals and holds 15 uninterrupted seconds (combat,
+-- movement or death release it), makes the combat potion decision from the seven reference potions (Major Rejuvenation when
+-- both resources are low, least-waste mana potion, biggest heal when critical, shared cooldown read live, one per decision),
+-- keeps one selected flask and each selected elixir up by its own aura (one crit elixir), one use at a time, confirmed by aura /
+-- cooldown / bag count, backed off on failure. Shared healing.lua / resting.lua hooks (package.loaded, inert in Polestar
+-- Questing): healing delegates the potion choice, resting never eats the Well Fed meals; the izi potion fallback now checks
+-- the item's level. Resting tab: Keep Well Fed, Use Flasks / Elixirs and one box per item. tests/test_polestar_consumables_0292.lua.
+-- Mock tests only; untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.91",
+    version = "0.2.92",
     folder = "Polestar_Party",
 }

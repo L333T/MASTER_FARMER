@@ -197,13 +197,29 @@ function healing.tick(player)
                 -- 2026-10-25 (items_db food_water.lua): a Healthstone first - its
                 -- cooldown is not the potions', so both can go in one fight
                 healthstone(player)
-                -- 2.312.0: core.input.use_item, not izi's potion use
-                local pid = safe(function() return izi.best_health_potion_id() end)
-                if pid then safe(function() return require("spellcheck").use_item(pid, { skip_moving = true }) end) end
             end
-            if has_mana and mana <= gui.slider("mp_pot", 20) then
-                local mid = safe(function() return izi.best_mana_potion_id() end)
-                if mid then safe(function() return require("spellcheck").use_item(mid, { skip_moving = true }) end) end
+            -- PP 0.2.92 (docs/FOREVER_CONSUMABLES_CLAUDE_PROMPT.txt): Polestar Party's party/consumables, loaded only there,
+            -- makes the potion decision from the Forever reference potions (one per decision, shared cooldown read live);
+            -- "used" / "wait" end it here, nil (no reference potion fits) leaves it to the izi choice below
+            local cons = package.loaded["party/consumables"]
+            local decided = nil
+            if type(cons) == "table" and type(cons.potion) == "function" then
+                decided = safe(function() return cons.potion(player, fc) end)
+            end
+            if decided == nil then
+                local function level_fits(id)
+                    local okB, bg = pcall(require, "bags")
+                    return not (okB and type(bg) == "table" and type(bg.level_ok) == "function") or bg.level_ok(player, id) ~= false
+                end
+                if hp <= hp_cut or (type(fc) == "number" and fc <= hp_cut) then
+                    -- 2.312.0: core.input.use_item, not izi's potion use
+                    local pid = safe(function() return izi.best_health_potion_id() end)
+                    if pid and level_fits(pid) then safe(function() return require("spellcheck").use_item(pid, { skip_moving = true }) end) end
+                end
+                if has_mana and mana <= gui.slider("mp_pot", 20) then
+                    local mid = safe(function() return izi.best_mana_potion_id() end)
+                    if mid and level_fits(mid) then safe(function() return require("spellcheck").use_item(mid, { skip_moving = true }) end) end
+                end
             end
         end
         return false
