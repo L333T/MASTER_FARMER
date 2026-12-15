@@ -1480,6 +1480,7 @@ require("actlog").console(string.format("[Master Farmer - Polestar Party] v%s lo
 -- the event callback) and gui.lua (session) all read it.
 local function on_unload()
     do local cs = package.loaded["party/consumables"] if type(cs) == "table" and type(cs.reset) == "function" then guarded("consumables.reset", cs.reset) end end
+    do local up = package.loaded["party/useplan"] if type(up) == "table" and type(up.reset) == "function" then guarded("useplan.reset", up.reset) end end
     do local pm = package.loaded["party"] if type(pm) == "table" and type(pm.on_unload) == "function" then guarded("party.on_unload", pm.on_unload) end end
     local destinations = package.loaded["movement/destinations"]
     if destinations then guarded("destinations.cancel", destinations.cancel) end

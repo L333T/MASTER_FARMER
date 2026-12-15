@@ -171,6 +171,36 @@ local function item_goal(player, goal, label, wps)
         state.set_note("Quest", "Guide: " .. tostring(label) .. " - the reagent " .. tostring(guide.short_reagent_name() or "") .. " is missing")
         return false
     end
+    -- PP 0.2.93 (docs/FOREVER_QUEST_ITEM_USE_CLAUDE_PROMPT.txt): Polestar Party's party/useplan (package.loaded, never loaded by
+    -- Polestar Questing) joins this use with the installed guide's evidence for its quest objective - the npc it is used on or
+    -- the site it is used at and its result - and confirms each use from the quest's own count. nil: no plan, the path below.
+    do
+        local up = package.loaded["party/useplan"]
+        if type(up) == "table" and type(up.run) == "function" then
+            local okr, r = pcall(up.run, {
+                player = player, goal = goal, entry = entry, id = id, label = label, wps = wps or guide.goal_waypoints(goal),
+                walk_to = walk_to, use = guide.use_bag_item, cooling = TK.item_cooling,
+                prepare = function(pl)
+                    local t = izi.now()
+                    if t < ES.g_act_until or not TK.prepare_item_use(pl) then return false end
+                    ES.g_act_until = t + math.max(ACT_GAP, 1)
+                    return true
+                end,
+                in_range = function(iid, unit)
+                    local h = TK.item_handle(iid)
+                    if not h or safe(function() return h:has_range() end) ~= true then return nil end
+                    return safe(function() return h:is_in_range(unit) end)
+                end,
+                note = function(text) state.set_note("Quest", "Guide: " .. tostring(text)) end,
+                hold = function(reason) guide.hold_goal(guide.step_num(), goal.index, reason) end,
+            })
+            if okr and r ~= nil then return r end
+            if not okr and not TK.useplan_err then
+                TK.useplan_err = true
+                trail("quest", "useplan error: %s", tostring(r))
+            end
+        end
+    end
     local qi = require("questitems")
     if type(qi.use_on) == "function" then
         local npcs, range, quests = qi.use_on(id)

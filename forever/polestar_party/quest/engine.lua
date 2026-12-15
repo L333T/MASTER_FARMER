@@ -2527,6 +2527,17 @@ local function npc_id_of(unit)
 end
 
 local function kill_goal(player, goal, kind, wps, label)
+    -- PP 0.2.93 (docs/FOREVER_QUEST_ITEM_USE_CLAUDE_PROMPT.txt, quest 6661 "Catch Deeprun Rat"): a kill goal whose objective the
+    -- guide gives to an item used on that npc (the step's use goal, same quest and objective) is that use, not a fight
+    do
+        local up = package.loaded["party/useplan"]
+        if type(up) == "table" and type(up.use_goal_for) == "function" then
+            local ug = safe(function() return up.use_goal_for(guide.goals(), goal) end)
+            if ug and guide.find_bag_item(ug) then
+                return item_goal(player, ug, label, guide.goal_waypoints(ug))
+            end
+        end
+    end
     local now = izi.now()
     if now < ES.g_scan_until then
         return false

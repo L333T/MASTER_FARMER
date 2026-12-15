@@ -620,12 +620,20 @@
 -- Questing): healing delegates the potion choice, resting never eats the Well Fed meals; the izi potion fallback now checks
 -- the item's level. Resting tab: Keep Well Fed, Use Flasks / Elixirs and one box per item. tests/test_polestar_consumables_0292.lua.
 -- Mock tests only; untested in game.
+-- PQ 0.1.104 / PP 0.2.93 (user 2026-12-15: docs/FOREVER_QUEST_ITEM_USE_CLAUDE_PROMPT.txt): Polestar Party's party/useplan reads
+-- the installed faction guides (escaped legs too) and joins each use goal with its step's goals of the same quest and objective:
+-- an item used on a live npc (a kill goal with its own action label - "Catch {npc:13016}", tame, cure; summon-then-kill goals
+-- stay fights) or at a linked collect goal's spot (Polestar pack format 8, same map and frame) with that goal's item as the
+-- result. The guide's use point is a search location only. One pending use, captured counts, credit only from the objective
+-- counter / completion / result item, bounded retry, cleared on objective change, death, reload and unload. quest/engine_use
+-- asks it through package.loaded (inert in Polestar Questing); quest/engine (PP) works a "Catch" kill goal as its item use;
+-- gearscore.table_at. tests/test_polestar_quest_item_use_0293.lua. Mock tests only; untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.103",
+    version = "0.1.104",
     folder = "Polestar_Questing",
 }

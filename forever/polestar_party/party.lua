@@ -84,6 +84,7 @@ local lifecycle = require("party/lifecycle")
 local catchup = require("party/catchup")
 local ride = require("party/ride")            -- 0.2.85: the same ship / tram / lift trip or flight as the leader
 require("party/lootshare")                    -- 0.2.88: loot.lua asks it (package.loaded) who loots a corpse
+require("party/useplan")                      -- 0.2.93: quest/engine_use + quest/engine ask it (package.loaded) how an item is used
 local stepsync = require("party/stepsync")    -- 0.2.89: the member furthest behind in the Polestar guide leads
 
 local party = {}

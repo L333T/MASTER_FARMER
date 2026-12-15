@@ -160,6 +160,12 @@ function M.literal(text, name)
     return t
 end
 
+--- PP 0.2.93: the table literal whose "{" is at position p of text (party/useplan reads guide steps with it), or nil.
+function M.table_at(text, p)
+    if type(text) ~= "string" or type(p) ~= "number" or text:sub(p, p) ~= "{" then return nil end
+    return (read_table(text, p))
+end
+
 local function number_after(text, name)
     if type(text) ~= "string" then return nil end
     return tonumber(match(text, name .. "%s*=%s*([%d%.]+)"))
