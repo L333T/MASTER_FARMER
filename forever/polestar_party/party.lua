@@ -392,8 +392,20 @@ local function position(m)
         if indexable(p) and type(p.x) == "number" and type(p.y) == "number" then return p.x, p.y, p.z, "unit" end
     end
     local loc = locator():locate(m)
-    if loc then return loc.x, loc.y, loc.z, loc.source end
+    if loc then return loc.x, loc.y, loc.z, loc.source, loc.continent end
     return nil
+end
+
+-- PP 0.3.3 (leader log 2026-12-15 10:55:59: "travel gate: holding flight Southshore - Mr is at an unknown distance away" -
+-- Mr in another zone of the same continent, its MFParty map position already turned into world yards): a map-only position
+-- on another map counts when it is on MY continent (a unit position is always on mine) or both map positions name the same
+-- continent; world yards span the whole continent.
+local function map_pair_ok(a, as, ac, b, bs, bc)
+    if not (as == "map" or bs == "map") then return true end
+    if a.map_id and a.map_id == b.map_id then return true end
+    if as == "map" and bs == "map" then return type(ac) == "number" and ac == bc and ac ~= 0 end
+    local c = as == "map" and ac or bc
+    return same_continent(nil, c) == true
 end
 
 local function dist(a, b)
@@ -411,10 +423,10 @@ local function dist(a, b)
         local d = ucall(a.unit, "distance_to", b.unit)
         if type(d) == "number" then return d end
     end
-    local ax, ay, _, as = position(a)
-    local bx, by, _, bs = position(b)
+    local ax, ay, _, as, ac = position(a)
+    local bx, by, _, bs, bc = position(b)
     if not ax or not bx then return nil end
-    if (as == "map" or bs == "map") and not (a.map_id and a.map_id == b.map_id) then return nil end
+    if not map_pair_ok(a, as, ac, b, bs, bc) then return nil end
     local dx, dy = ax - bx, ay - by
     return math.sqrt(dx * dx + dy * dy)
 end

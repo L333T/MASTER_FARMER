@@ -385,6 +385,7 @@ local function take_mf(body, key, sender, now, source)
         end
         return true
     end
+    if body:sub(1, 2) == "P~" then return true end            -- 0.3.3: the leader's promote line, for its own MFParty addon
     local cmd, rest = body:match("^C%s+(%a+)%s*(.*)$")
     if cmd then
         cmd = cmd:lower()
@@ -494,6 +495,24 @@ function M.command(kind, to)
     table.insert(S.queue, 1, { text = text, tag = "cmd", to = to })
     S.last_cmd = { kind = kind, to = to, sent = true }
     if kind == "sync" then S.need_snapshot, S.u_sig, S.g_sig = true, nil, nil end
+    return true
+end
+
+--- PP 0.3.3 (log 2026-12-15 10:53:14-10:53:24: core.party.promote("Mr") answered true and the lead never moved, as the
+--- "Mister-Bisket" promotes of 12-14 - the native promote does not take on this client): the leader also whispers
+--- "[MF] P~<name>" to the member it promotes. The leader's own MFParty addon (0.4.0+) sees that whisper go out
+--- (CHAT_MSG_WHISPER_INFORM) and calls the game's PromoteToLeader for that party member; the member's plugin ignores the line.
+--- Without the addon nothing changes (stepsync still confirms the hand-over through is_leader and backs off).
+function M.promote(name)
+    if type(name) ~= "string" or name == "" or name:find("[|~%c]") then return false end
+    local text = M.TAG .. "P~" .. name
+    if #text > M.MAX then return false end
+    for i = #S.queue, 1, -1 do
+        if S.queue[i].tag == "P" and not S.queue[i].started then table.remove(S.queue, i) end
+    end
+    if #S.queue >= M.QUEUE_MAX then table.remove(S.queue) end
+    local at = (S.queue[1] and S.queue[1].started) and 2 or 1
+    table.insert(S.queue, at, { text = text, tag = "P", to = name })
     return true
 end
 

@@ -185,7 +185,15 @@ function M.tick(ctx)
     S.last = now
     local ok, res = pcall(party.promote, name)
     if not ok then report("promote", res) return nil, "error" end
-    trail("stepsync: lead to %s (guide step %d, mine %d) -> %s", name, at, step, tostring(res))
+    -- 0.3.3: an accepted promote also goes through the leader's MFParty addon (party/pchat.promote: "[MF] P~<name>" ->
+    -- PromoteToLeader); a refused one (outside a group / not the leader, core.lua) is refused there too
+    local viaaddon = false
+    if res == true then
+        local okp, pc = pcall(require, "party/pchat")
+        viaaddon = okp and type(pc) == "table" and type(pc.promote) == "function" and pc.promote(tostring(m.name or name)) == true
+    end
+    trail("stepsync: lead to %s (guide step %d, mine %d) -> %s%s", name, at, step, tostring(res),
+        viaaddon and " (and asked of the MFParty addon)" or "")
     if res ~= true then return nil, "refused" end
     S.since = {}
     S.pending = { name = name, who = tostring(m.name or name), t = now, state = state }

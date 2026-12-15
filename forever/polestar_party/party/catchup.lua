@@ -80,6 +80,15 @@ K.LAND_S = 8
 -- 100+ yd (over TAXI_MAX - ignored); 8 s of unchanged samples read as "landed (slow for 8 s)" and the follower walked after a
 -- leader in the air, "walk restart storm" toward each new map point): during a flight an UNCHANGED sample (under STILL_YD) is
 -- no news - it only lands the leader after STILL_LAND s - and a jump of up to FLY_JUMP yd is the flight catching up.
+-- PP 0.3.3 (follower log 2026-12-15 10:41:18-10:41:35, 10:42:42 and 10:55:01: "walk stop requested: Axiom transport handoff"
+-- twice a second and a "walk restart storm" every 5 s, 548-5113 yd from the leader on the same continent): every tick tried
+-- AXIOM's travel_to first; travel_to stops a running walk of ours for the hand-over and is refused while that stop is under
+-- way, so the catch-up sent a new walk, which the next tick's travel_to stopped again. Now a leader on my continent nearer than
+-- TRIP_FAR yd is walked to (no trip tried, as the guide's own far trips, movement N.TRIP_FAR), and a trip refused while our
+-- walk is still stopping waits up to HANDOFF_S s for the stop instead of starting another walk.
+K.TRIP_FAR = 1500
+K.HANDOFF_S = 3
+K.TRIP_BLOCK = 30          -- s no trip is tried after a hand-over that never came (the walk goes on undisturbed)
 K.STILL_YD = 0.5
 K.STILL_LAND = 30
 K.FLY_JUMP = 250
@@ -151,6 +160,8 @@ function K:reset()
     self.blocked = {}                          -- hop key -> blocked until
     self.landed = {}                           -- hop key -> when it took
     self.fly_block = -1e9
+    self.handoff_t = nil                       -- 0.3.3: when a trip first waited for our walk's hand-over stop
+    self.trip_block_until = nil                -- 0.3.3: no trip tried before this (a hand-over that never came)
     self.pick = nil
     self.said = nil
 end
@@ -331,9 +342,29 @@ function K:go(target, same, now)
     local place = { x = target.x, y = target.y, z = target.z or 0, map_id = target.c }
     local kind = "travel"
     local ok = false
-    if call(D.travel_supported) == true and target.c ~= nil then
-        ok = call(D.travel_to, place) == true
+    local near = false
+    if same == true then
+        local here = call(D.my_pos)
+        near = type(here) == "table" and finite(here.x) and flat(here, target) < K.TRIP_FAR
     end
+    local blocked = finite(self.trip_block_until) and now < self.trip_block_until and same == true
+    if not near and not blocked and call(D.travel_supported) == true and target.c ~= nil then
+        ok = call(D.travel_to, place) == true
+        if ok then
+            self.handoff_t = nil
+        elseif call(D.is_moving) == true then
+            -- 0.3.3: the trip stopped our walk to take over and the stop is under way - no new walk meanwhile
+            self.handoff_t = self.handoff_t or now
+            if now >= self.handoff_t and now - self.handoff_t < K.HANDOFF_S then
+                self:note("Party: handing the walk over to AXIOM's trip")
+                return true
+            end
+            self.handoff_t, self.trip_block_until = nil, now + K.TRIP_BLOCK
+            self:trail(string.format("catch-up: AXIOM's trip did not take over in %d s - walking, no trip tried for %d s",
+                K.HANDOFF_S, K.TRIP_BLOCK))
+        end
+    end
+    if ok then self.handoff_t = nil end
     if not ok then
         if same == false then
             self:note("Party: the leader is on another continent - no trip available")

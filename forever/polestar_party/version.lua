@@ -529,12 +529,22 @@
 --     walking leader beyond 3.5 yd (FOLLOW_TRAIL, was 8).
 --   * LEADER: the "on another continent" pause logs and shows why AXIOM's trip was not sent (N.trip_refusal).
 -- tests/test_polestar_party_taxi_0302.lua. Untested in game.
+-- PP 0.3.3 (user 2026-12-15: "Examine Current logs, Correct polestar_party plugin and MFparty addon"; logs 10:15-10:58):
+--   * CATCH-UP storm (follower 10:41:18, 10:42:42, 10:55:01): each tick tried AXIOM's travel_to, which stopped our walk for the
+--     hand-over and was refused while the stop ran, so a new walk went out every tick ("walk restart storm"). A leader on my
+--     continent nearer than K.TRIP_FAR (1500) yd is walked to; a refused trip waits K.HANDOFF_S for our stop, then walks and
+--     tries no trip for K.TRIP_BLOCK s.
+--   * LEAD HAND-OVER (10:53:14: promote("Mr") -> true, the lead never moved): the leader also whispers "[MF] P~<name>"; its own
+--     MFParty addon 0.4.0 (Lead.lua) sees the whisper go out and calls PromoteToLeader for that member.
+--   * DISTANCE: a member's MFParty map position in another zone of my continent has a distance (10:55:59 the travel gate held a
+--     flight for a member "at an unknown distance").
+-- tests/test_polestar_party_lead_0303.lua, tests/test_mfparty_addon.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.3.2",
+    version = "0.3.3",
     folder = "Polestar_Party",
 }
