@@ -438,12 +438,21 @@
 -- (preferred_target, party_focus, leader_choice) to the engine - the crab 26 yd under the water was re-offered every tick.
 -- (3) longstuck restarts its clocks after a tick gap of 10 s: 2 s after a Start that followed an 11-minute stop the leader
 -- used the Hearthstone ("stuck for 11 min"). tests/test_polestar_party_swim_chase_0287.lua. Mock tests only; untested in game.
+-- 0.2.88 (user 2026-12-14: "Edit the looting logic, the closest party member to the enemy corpse should loot the target while the
+-- other party member continues. Ensure the Follower turns in quests when following"): (1) party/lootshare.lua - loot.lua asks it
+-- once per corpse: the nearest member that can loot now (online, alive, out of combat, own object within 40 yd) loots, a tie
+-- within 3 yd goes to the leader; the other drops the corpse and goes on; a corpse of an NPC that drops an objective item of my
+-- open quest is looted by me too. (2) follower hand-ins and pickups at quest OBJECTS (party.lua giver_of / find_giver_unit /
+-- at_giver): follower log 19:21-20:53 - quest 1437 ends at object 50961 and 1465 starts there; the follower knew only NPCs, kept
+-- "turnin 1437" all session and failed the accepts of 1438 / 1439. (3) party/quests is_complete: a quest with no objectives
+-- (game list and Polestar_QuestDB) is ready to hand in. tests/test_polestar_party_loot_turnin_0288.lua. Mock tests only;
+-- untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.2.87",
+    version = "0.2.88",
     folder = "Polestar_Party",
 }

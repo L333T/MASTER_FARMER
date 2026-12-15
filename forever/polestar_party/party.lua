@@ -83,6 +83,7 @@ local assist = require("party/assist")
 local lifecycle = require("party/lifecycle")
 local catchup = require("party/catchup")
 local ride = require("party/ride")            -- 0.2.85: the same ship / tram / lift trip or flight as the leader
+require("party/lootshare")                    -- 0.2.88: loot.lua asks it (package.loaded) who loots a corpse
 
 local party = {}
 
@@ -595,12 +596,83 @@ local function cached(kind, key, now, fn)
     return v
 end
 
+-- ---- 0.2.88: quest givers that are NPCs OR objects ------------------------------------------------------------------------
+-- (user 2026-12-14: "Ensure the Follower turns in quests when following"; follower log 2026-12-14 19:21-20:53: its own step read
+-- "turnin 1437" the whole session - Vahlarriel's Search ends at OBJECT 50961 (Polestar_QuestDB finish -50961), and the hand-in and
+-- the pickup knew only NPCs (shim.finish_npc / start_npc: nil), so 1437 was never handed in, 1465 (starts at that object) never
+-- taken, and the accepts of 1438 (20:08:55) and 1439 (20:52:04) at the next NPCs failed "no window opened".)
+--- The giver of quest q on `side` ("start" | "finish"): { kind = "npc" | "object", id, name, spawns } - an NPC first, else an
+--- object - or nil (an item start, an unknown quest).
+local function giver_of(q, side)
+    local shim = mod("data/shim")
+    if not shim or type(shim.quest) ~= "function" then return nil end
+    local ok, rec = pcall(shim.quest, q)
+    if not ok then report("shim.quest", rec) return nil end
+    local list = type(rec) == "table" and rec[side] or nil
+    if type(list) ~= "table" then return nil end
+    for _, kind in ipairs({ "npc", "object" }) do
+        for _, e in ipairs(list) do
+            if type(e) == "table" and e.kind == kind and type(shim[kind]) == "function" then
+                local okn, n = pcall(shim[kind], e.id)
+                if not okn then report("shim." .. kind, n) return nil end
+                return { kind = kind, id = e.id, name = type(n) == "table" and n.name or nil,
+                    spawns = type(n) == "table" and n.spawns or nil }
+            end
+        end
+    end
+    return nil
+end
+party._giver_of = giver_of
+
+--- The live giver in object range of me (80 yd), or nil: an NPC by id / name (quest/npc find), an object by name (the quest
+--- engine's own object search, quest/guide find_object with ground givers allowed).
+local function find_giver_unit(player, g)
+    if type(g) ~= "table" then return nil end
+    if g.kind == "object" then
+        local guide = mod("quest/guide")
+        if not guide or type(guide.find_object) ~= "function" or type(g.name) ~= "string" then return nil end
+        local ok, o = pcall(guide.find_object, player, 80, { npc = g.name, target = g.name }, nil, true)
+        if not ok then report("guide.find_object", o) return nil end
+        return o
+    end
+    local npc = mod("quest/npc")
+    if not npc or type(npc.find) ~= "function" then return nil end
+    local ok, u = pcall(npc.find, player, g.id, g.name, nil, 80)
+    if not ok then report("npc.find", u) return nil end
+    return u
+end
+party._find_giver_unit = find_giver_unit
+
+--- Walk to the giver; true once it is in reach (4 yd, as npc.at_npc). NPCs keep npc.at_npc; an object is walked to by its
+--- position (movement.nav_to) and the walk stopped in reach.
+party.OBJECT_REACH = 4
+local function at_giver(player, g, unit)
+    if g.kind ~= "object" then
+        local npc = mod("quest/npc")
+        if not npc or type(npc.at_npc) ~= "function" then return nil end
+        local ok, at = pcall(npc.at_npc, player, g.id, nil, g.name)
+        if not ok then report("npc.at_npc", at) return nil end
+        return at == true
+    end
+    local mv = mod("movement")
+    local d = ucall(player, "distance_to", unit)
+    if type(d) ~= "number" then return nil end
+    if d > party.OBJECT_REACH then
+        local p = ucall(unit, "get_position")
+        if mv and type(mv.nav_to) == "function" and indexable(p) then
+            local ok, err = pcall(mv.nav_to, p)
+            if not ok then report("movement.nav_to", err) end
+        end
+        return false
+    end
+    if mv and type(mv.nav_stop) == "function" then pcall(mv.nav_stop) end
+    return true
+end
+party._at_giver = at_giver
+
 local function finish_dist(q, now)
     return cached("finish", q, now, function()
-        local shim = mod("data/shim")
-        if not shim or type(shim.finish_npc) ~= "function" then return nil end
-        local ok, fin = pcall(shim.finish_npc, q)
-        if not ok then report("shim.finish_npc", fin) return nil end
+        local fin = giver_of(q, "finish")
         if type(fin) ~= "table" or type(fin.spawns) ~= "table" then return nil end
         local lx, ly = position(P.lead)
         if not lx then return nil end
@@ -623,17 +695,12 @@ end
 --- me (it may have walked off its spawn). nil when unknown.
 local function finish_dist_from(q, x, y)
     if type(x) ~= "number" or type(y) ~= "number" then return nil end
-    local shim = mod("data/shim")
-    if not shim or type(shim.finish_npc) ~= "function" then return nil end
-    local ok, fin = pcall(shim.finish_npc, q)
-    if not ok then report("shim.finish_npc", fin) return nil end
+    local fin = giver_of(q, "finish")
     if type(fin) ~= "table" then return nil end
     local best
-    local npc = mod("quest/npc")
-    if npc and type(npc.find) == "function" and P.me and valid(P.me.unit) and fin.id then
-        local okf, unit = pcall(npc.find, P.me.unit, fin.id, fin.name, nil, 80)
-        if not okf then report("npc.find", unit)
-        elseif unit then
+    if P.me and valid(P.me.unit) and fin.id then
+        local unit = find_giver_unit(P.me.unit, fin)
+        if unit then
             local p = ucall(unit, "get_position")
             if indexable(p) and type(p.x) == "number" and type(p.y) == "number" then
                 best = math.sqrt((p.x - x) ^ 2 + (p.y - y) ^ 2)
@@ -916,19 +983,7 @@ end
 
 --- The start NPC of a quest: { id, name, spawns } or nil (an object / item start, or an unknown quest).
 local function start_npc(q)
-    local shim = mod("data/shim")
-    if not shim or type(shim.quest) ~= "function" or type(shim.npc) ~= "function" then return nil end
-    local ok, rec = pcall(shim.quest, q)
-    if not ok then report("shim.quest", rec) return nil end
-    if type(rec) ~= "table" or type(rec.start) ~= "table" then return nil end
-    for _, e in ipairs(rec.start) do
-        if type(e) == "table" and e.kind == "npc" then
-            local okn, n = pcall(shim.npc, e.id)
-            if not okn then report("shim.npc", n) return nil end
-            return { id = e.id, name = type(n) == "table" and n.name or nil, spawns = type(n) == "table" and n.spawns or nil }
-        end
-    end
-    return nil
+    return giver_of(q, "start")                        -- 0.2.88: an object start too (quest 1465, object 50961)
 end
 
 --- A quest the leader holds that I do not, whose start NPC stands within ranges(L).turnin of the leader: the first one not
@@ -984,19 +1039,18 @@ local function accept(player, q, now)
     local npc = mod("quest/npc")
     local g = npc and start_npc(q) or nil
     if not g then clear_busy(q) return false end
-    local okf, unit = pcall(npc.find, player, g.id, g.name, nil, 80)
-    if not okf then report("npc.find", unit) clear_busy(q) return false end
+    local unit = find_giver_unit(player, g)
     if not unit then clear_busy(q) return false end
     if npc_off_leader(unit) then P.done[key] = now + party.TURNIN_DONE clear_busy(q) return false end
     if not owner.claim("interact", now) then return true end
     set_busy("accept", q, now)
-    local oka, at = pcall(npc.at_npc, player, g.id, nil, g.name)
-    if not oka then report("npc.at_npc", at) clear_busy(q) return false end
+    local at = at_giver(player, g, unit)
+    if at == nil then clear_busy(q) return false end
     if at ~= true then
-        set_note("Walking to the quest giver")
+        set_note(g.kind == "object" and "Walking to the quest object" or "Walking to the quest giver")
         return true
     end
-    local okt, res = pcall(npc.accept, player, q, g.name, g.id, unit)
+    local okt, res = pcall(npc.accept, player, q, g.name, g.kind == "npc" and g.id or nil, unit)
     if not okt then report("npc.accept", res) P.done[key] = now + party.TURNIN_DONE clear_busy(q) return false end
     if res ~= nil then P.done[key] = now + party.TURNIN_DONE clear_busy(q) end
     set_note("Accepting a quest")
@@ -1007,24 +1061,23 @@ end
 local function turnin(player, q, now)
     local key = "q:" .. tostring(q)
     if (P.done[key] or 0) > now then clear_busy(q) return false end
-    local shim, npc = mod("data/shim"), mod("quest/npc")
-    if not shim or type(shim.finish_npc) ~= "function" or not npc then return false end
-    local ok, fin = pcall(shim.finish_npc, q)
-    if not ok or type(fin) ~= "table" then return false end
-    local okf, unit = pcall(npc.find, player, fin.id, fin.name, nil, 80)
-    if not okf then report("npc.find", unit) return false end
+    local npc = mod("quest/npc")
+    if not npc then return false end
+    local fin = giver_of(q, "finish")                  -- 0.2.88: an NPC or an object (quest 1437 ends at object 50961)
+    if type(fin) ~= "table" then return false end
+    local unit = find_giver_unit(player, fin)
     if not unit then clear_busy(q) return false end
     -- 0.2.48: a finish NPC within C.TURNIN_NEAR of me is handed in at too (the leader follows me there)
     if npc_off_leader(unit) and not npc_near_me(unit) then P.done[key] = now + party.TURNIN_DONE clear_busy(q) return false end
     if not owner.claim("interact", now) then return true end
     set_busy("turnin", q, now)
-    local oka, at = pcall(npc.at_npc, player, fin.id, nil, fin.name)
-    if not oka then report("npc.at_npc", at) clear_busy(q) return false end
+    local at = at_giver(player, fin, unit)
+    if at == nil then clear_busy(q) return false end
     if at ~= true then
-        set_note("Walking to the quest's finish NPC")
+        set_note(fin.kind == "object" and "Walking to the quest's finish object" or "Walking to the quest's finish NPC")
         return true
     end
-    local okt, res = pcall(npc.turn_in, player, q, fin.name, fin.id, unit)
+    local okt, res = pcall(npc.turn_in, player, q, fin.name, fin.kind == "npc" and fin.id or nil, unit)
     if not okt then report("npc.turn_in", res) P.done[key] = now + party.TURNIN_DONE clear_busy(q) return false end
     if res ~= nil then P.done[key] = now + party.TURNIN_DONE clear_busy(q) end
     set_note("Handing in a shared quest")
@@ -1947,6 +2000,26 @@ function party.loot_held()
         if type(m) == "table" and m.key ~= P.me.key and m.online ~= false and in_combat(m) == true then return true end
     end
     return party.leader_holds()
+end
+
+--- 0.2.88 (user 2026-12-14: "the closest party member to the enemy corpse should loot the target while the other party member
+--- continues"): every online member as party/lootshare reads it - { key, name, me, leader, x, y, z, src, dead, combat }; nil when
+--- party logic is off or no party runs. src "unit" = the member's own object (exact); other sources are a map estimate.
+function party.loot_peers()
+    local s = mod("settings")
+    if not (s ~= nil and type(s.party_mode) == "function" and s.party_mode() == 1) then return nil end
+    if not P.active or type(P.me) ~= "table" then return nil end
+    local out = {}
+    for _, m in ipairs(P.members or {}) do
+        if type(m) == "table" and m.online ~= false and m.key ~= nil then
+            local x, y, z, src = position(m)
+            local seen = observed(m)
+            out[#out + 1] = { key = m.key, name = m.name or m.key, me = m.key == P.me.key,
+                leader = type(P.lead) == "table" and m.key == P.lead.key, x = x, y = y, z = z, src = src,
+                dead = type(seen) == "table" and seen.dead == true, combat = in_combat(m) == true }
+        end
+    end
+    return out
 end
 
 function party.leader_holds()

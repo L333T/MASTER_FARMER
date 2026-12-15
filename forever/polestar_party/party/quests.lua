@@ -197,8 +197,24 @@ local function own_ids()
     return out
 end
 
+--- 0.2.88 (follower log 2026-12-14: "turnin 1437" all session): a quest with NO objectives - none in the game's list and none in
+--- Polestar_QuestDB (a delivery / "find this person" quest such as Vahlarriel's Search) - is done once it is in the log: it is
+--- handed in at its finish giver. The game's is_quest_complete is not relied on for it.
+local function no_objectives(id)
+    local okc, objs = qcall("get_quest_objectives", id)
+    if okc and type(objs) == "table" and #objs > 0 then return false end
+    local okm, shim = pcall(require, "data/shim")
+    if not okm or type(shim) ~= "table" or type(shim.quest) ~= "function" then return false end
+    local okq, rec = pcall(shim.quest, id)
+    if not okq or type(rec) ~= "table" or type(rec.objectives) ~= "table" then return false end
+    return #rec.objectives == 0
+end
+quests._no_objectives = no_objectives
+
 local function is_complete(id)
     local ok, v = qcall("is_quest_complete", id)
+    if ok and v == true then return true end
+    if no_objectives(id) then return true end
     if ok and type(v) == "boolean" then return v end
     local okc, objs = qcall("get_quest_objectives", id)
     if not okc or type(objs) ~= "table" or #objs == 0 then return false end
