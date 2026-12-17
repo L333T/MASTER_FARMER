@@ -652,12 +652,18 @@
 -- <url>|<node>:<rank>,... ]=]); the first build is Polestar's default) - with 0.5.0.1 no build was read and no talent was spent,
 -- without a word; a builds file nothing can be read from is now logged once. gearscore names the cause when Polestar 0.5+ ships
 -- no Gear/SpecData.lua or Gear/Weights.lua (the item-level rule decides). Untested in game.
+-- PQ 0.1.110 (shared with PP 0.3.5, user 2026-12-16 "Fix all findings" of the navigation / Hearthstone review): bindhearth adds
+-- no Hearthstone of its own while Polestar's route plans the trip (PT.route_owns); one give-up for every hearth path; hearth goal
+-- skipped when the learned bind is over 500 yd from its place; travelgate (inert here) on every hearth path; Polestar's "Wait for
+-- your Hearthstone" leg waits; watchdog hearth after standing; lost AXIOM trips cleared; stale deferred stops dropped on a trip;
+-- longstuck sees a trip's walk; find_path / plan_route check the server. tests/test_polestar_party_nav_hearth_0305.lua.
+-- Untested in game.
 return {
     name = "Polestar Questing",
     short_tag = "PQ",
     description = "Polestar Questing - AFK questing on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.1.109",
+    version = "0.1.110",
     folder = "Polestar_Questing",
 }

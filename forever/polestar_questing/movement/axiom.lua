@@ -783,10 +783,32 @@ end
 
 --- Each update while a trip of ours runs: the height wait before the trip, and the height
 --- fix once the trip walks on its destination map.
+-- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, N5): a trip AXIOM ended without calling done (its own UI stop, a stop by
+-- another script) stayed "ours" for good - every walk was refused (nav_holds start_blocked) and movement.pulse returned
+-- early. get_travel() answers nil when no trip runs (AXIOM reference, 1.35): nil for TRAVEL_LOST s after the trip was
+-- sent ends it here, as a failed trip ("lost").
+S.TRAVEL_LOST = 5
 function S.travel_tick(c)
     local request = trip
     if not request or request.client ~= c or S.client() ~= c then return end
     local now = core.time()
+    local has_status = pcall(function() return type(c.get_travel) == "function" end) and type(c.get_travel) == "function"
+    if request.sent and has_status then
+        request.sent_t = request.sent_t or now
+        if S.travel_status(c) == nil then
+            request.none_t = request.none_t or now
+            if now - request.sent_t >= S.TRAVEL_LOST and now - request.none_t >= S.TRAVEL_LOST then
+                trip = nil
+                trip_result = { asked = request.asked, until_t = now + 60 }
+                pcall(core.log, "Axiom trip ended without a reply (get_travel shows none) - cleared")
+                local latest = request.done
+                if latest then pcall(latest, false, "lost", nil) end
+                return
+            end
+        else
+            request.none_t = nil
+        end
+    end
     if request.asking and now - request.asking > S.TRAVEL_Z_WAIT then
         request.asking = nil
         if not request.sent then
@@ -958,7 +980,9 @@ end
 --- `a` nil: from where the character stands (AXIOM docs: "Pass nil explicitly for current start").
 function S.find_path(c, a, b, cb, opts)
     if type(b) ~= "table" or type(cb) ~= "function" then return false end
-    if query_paused(c) then return false end
+    -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, N8; AGENTS 5: is_server_available before route requests): a retarget during
+    -- a walk skips nav_holds' start_blocked, so the query checks the server itself (server_up includes the listener pause)
+    if not S.server_up(c) then return false end
     local fr = package.loaded["actlog"]
     if fr then fr.note("axiom_find_path") end
     local accept = reply_guard(c, 35)
@@ -1013,6 +1037,7 @@ end
 -- Plan through explicit via points without moving the character.
 function S.plan_route(c, nodes, cb, walk_opts)
     if type(nodes) ~= "table" or #nodes < 2 then return false end
+    if not S.server_up(c) then return false end           -- PP 0.3.5 / PQ 0.1.110 (N8)
     nodes = copy_points(nodes)
     local accept = reply_guard(c)
     local started = core.time()

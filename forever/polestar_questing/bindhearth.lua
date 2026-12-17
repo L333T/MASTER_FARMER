@@ -167,6 +167,25 @@ function M.route_land(player, pos, dest)
         tostring(dest), pos.x, pos.y)
 end
 
+-- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H4): ONE give-up for every Hearthstone path (Polestar's hearth leg in
+-- quest/ps_travel, the old arrow-title leg in quest/travel, M.consider). Each kept its own 3 tries, so when one gave up for
+-- 10 minutes the next one tried again - up to 9 casts. Now a path that gives up blocks them all for BLOCK_S s.
+function M.give_up(now, why)
+    st.tries, st.block_until = 0, (tonumber(now) or izi.now()) + M.BLOCK_S
+    trail("%s - no Hearthstone for %d s", tostring(why), M.BLOCK_S)
+end
+function M.blocked(now)
+    return (tonumber(now) or izi.now()) < st.block_until
+end
+
+--- PP 0.3.5 / PQ 0.1.110 (H3): how far the learned bind is from `pos` (yd), or nil while no landing has shown the bind
+--- (a Polestar route hint is not enough to refuse a guide's hearth goal).
+function M.bind_distance(pos)
+    local b = st.bind
+    if type(b) ~= "table" or type(pos) ~= "table" or type(pos.x) ~= "number" or type(pos.y) ~= "number" then return nil end
+    return flat(b, pos)
+end
+
 --- 1.2.54: the quest engine asks before a far walk. True while the Hearthstone use owns the tick.
 function M.consider(player, goal, kind, wps, label)
     if kind == "hearth" or kind == "fly" or kind == "fpath" or kind == "confirm" then return false end
@@ -176,6 +195,21 @@ function M.consider(player, goal, kind, wps, label)
     if type(here) ~= "table" or type(here.x) ~= "number" then return false end
     local gp = wps[1].pos
     local now = izi.now()
+    -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H1): Polestar's own route to this goal already weighs the Hearthstone (and
+    -- leaves it out where its guide keeps it for a later hearth step) - the bot adds no hearth of its own on that trip
+    do
+        local pt = package.loaded["quest/ps_travel"]
+        if type(pt) == "table" and type(pt.route_owns) == "function" then
+            local okr, owns = pcall(pt.route_owns, player, gp)
+            if okr and owns == true then
+                if st.route_said ~= tostring(label) then
+                    st.route_said = tostring(label)
+                    trail("Polestar's route plans the trip to %s - its Hearthstone choice is used", tostring(label))
+                end
+                return false
+            end
+        end
+    end
     local key = tostring(label)
     if st.key ~= key then st.key, st.tries = key, 0 end
     if now < st.block_until then return false end
@@ -224,8 +258,7 @@ function M.consider(player, goal, kind, wps, label)
     local recall = M.recall_spell(player, cd)
     if cd > 0 and not recall then return false end
     if st.tries >= M.TRIES then
-        st.tries, st.block_until = 0, now + M.BLOCK_S
-        trail("the Hearthstone did not take %d times - walking for %d s", M.TRIES, M.BLOCK_S)
+        M.give_up(now, string.format("the Hearthstone did not take %d times - walking", M.TRIES))
         return false
     end
     local mv = require("movement")

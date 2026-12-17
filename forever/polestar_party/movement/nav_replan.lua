@@ -351,11 +351,30 @@ function N.travel_to(place, done)
         if N.busy() then return no("the walk before it is still stopping") end
     end
     travel_stop.fn = nil
-    if S.travel_to(c, place, done) then N.trip_refusal = nil return true end
+    if S.travel_to(c, place, done) then
+        -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, N6): a stop deferred for an EARLIER walk is not this trip's - the next
+        -- pulse sent it and ended the new trip at once
+        NS.stop_req = nil
+        N.trip_refusal = nil
+        return true
+    end
     return no("AXIOM refused the travel_to command")
 end
 
 N.travel_active = S.travel_active
+--- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, N7): where a trip of ours WALKS now - its asked place while get_travel's phase
+--- is "walk" on the place's own map - else nil. The handoff stop clears N.destination for a trip, so longstuck's 5-minute
+--- clock saw no goal during a trip's walk and never ran.
+function N.trip_walk_dest()
+    if not S.travel_active() then return nil end
+    local status = S.travel_status(N.client())
+    if type(status) ~= "table" or status.phase ~= "walk" then return nil end
+    local asked = type(S.trip_asked) == "function" and S.trip_asked() or nil
+    if type(asked) ~= "table" or type(asked.x) ~= "number" or type(asked.y) ~= "number" then return nil end
+    local ok, map = pcall(core.get_map_id)
+    if not ok or asked.map_id == nil or map ~= asked.map_id then return nil end
+    return asked.x, asked.y
+end
 --- 0.1.89: an AXIOM trip of ours runs and is not walking on land (get_travel phase: waiting for, riding or leaving a ship,
 --- the tram or a lift) - the quest engine's no-progress clock does not run then.
 function N.trip_riding()

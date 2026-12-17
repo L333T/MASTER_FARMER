@@ -280,10 +280,20 @@ function PT.route_leg(player)
     local now = izi.now()
     if now - RQ.t >= PT.ROUTE_GAP or now < RQ.t then
         RQ.t = now
-        RQ.leg, RQ.pos = nil, nil
+        RQ.leg, RQ.pos, RQ.finish = nil, nil, nil
         local r = ps.route()
         RQ.have = r ~= nil
         if r then
+            -- PP 0.3.5 / PQ 0.1.110: where the whole route ends (its last leg's last point), for PT.route_owns
+            local ok_e, e = pcall(function()
+                local last = r.legs[#r.legs]
+                local pts = type(last) == "table" and type(last.points) == "table" and last.points or nil
+                local p = pts and pts[#pts] or nil
+                if p and type(p.x) == "number" and type(p.y) == "number" and not (p.x == 0 and p.y == 0) then
+                    return { x = p.x, y = p.y }
+                end
+            end)
+            if ok_e then RQ.finish = e end
             local ok, leg, pos = pcall(PT.leg_from_route, r, player)
             if ok then RQ.leg, RQ.pos = leg, pos end
         end
@@ -296,6 +306,19 @@ end
 function PT.route_active(player)
     PT.route_leg(player)
     return RQ.have == true
+end
+
+--- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H1): True while Polestar's own route plans the trip to `goal` (its last point
+--- within PT.ROUTE_OWN yd of the goal). Polestar's planner (Nav/Travel.lua) already weighs the Hearthstone on that trip
+--- (HEARTH_MIN_TRIP 180 s, HEARTH_MARGIN 120 s against the cheapest way incl. flights; left out for a ghost, a quest timer,
+--- a guide step that keeps it for later, and Polestar's own Hearthstone option), so the bot adds no hearth of its own.
+PT.ROUTE_OWN = 150
+function PT.route_owns(player, goal)
+    PT.route_leg(player)
+    if RQ.have ~= true or type(goal) ~= "table" or type(goal.x) ~= "number" or type(goal.y) ~= "number" then return false end
+    local e = RQ.finish
+    if type(e) ~= "table" then return false end
+    return flat(e, goal) <= PT.ROUTE_OWN
 end
 
 --- The live travel leg: Polestar's route (get_route) first, else the arrow's text. leg, pos; nil when none.
@@ -982,7 +1005,13 @@ function PT.hearth_tick(player, kind, label)
         H.from = nil                                   -- interrupted: tried again below
     end
     local leg = PT.arrow_leg(player)
+    -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16): "Wait m:ss for your Hearthstone, then hearth to <place>" - Polestar's
+    -- planner found the wait plus the hearth quicker than any other way (Nav/Travel.lua hearthWait), so the bot waits
+    -- standing (out of combat) instead of walking off; a wait over PT.HEARTH_WAIT_MAX s is walked as before
+    if leg and leg.kind == "hearth_wait" then return PT.hearth_wait_tick(player, leg, now) end
     if not leg or leg.kind ~= "hearth" then H.tries = 0 return false end
+    local bh0 = mod("bindhearth")
+    if bh0 and type(bh0.blocked) == "function" and bh0.blocked(now) then return false end   -- H4: one give-up for all paths
     if now < H.block or now - H.landed < PT.TP_SETTLE then return false end
     if PT.timed_block("Hearthstone") then return false end                 -- Phase 2 (I10)
     if safe(function() return player:is_in_combat() end) == true then return false end
@@ -998,6 +1027,7 @@ function PT.hearth_tick(player, kind, label)
     if H.tries >= PT.TP_TRIES then
         H.tries, H.block = 0, now + PT.TP_BLOCK
         trail("travel", "the Hearthstone did not take %d times - walking for %d s", PT.TP_TRIES, PT.TP_BLOCK)
+        if bh and type(bh.give_up) == "function" then pcall(bh.give_up, now, "Polestar's hearth leg did not take") end
         return false
     end
     if safe(function() return player:is_mounted() end) == true then
@@ -1031,6 +1061,25 @@ function PT.hearth_tick(player, kind, label)
         end
     end
     C.state.set_note("Travel", "Hearth to " .. tostring(leg.dest))
+    return true
+end
+
+PT.HEARTH_WAIT_MAX = 300        -- s: a longer wait for the Hearthstone is walked (as the engine's hearth goal, IS.HEARTH_WAIT_MAX)
+function PT.hearth_wait_tick(player, leg, now)
+    H.tries = 0
+    if PT.timed_block("Hearthstone") then return false end
+    if safe(function() return player:is_in_combat() end) == true then return false end
+    if safe(function() return player:is_dead_or_ghost() end) == true then return false end
+    if PT.carried(player) then return false end
+    local bh = mod("bindhearth")
+    if bh and type(bh.blocked) == "function" and bh.blocked(now) then return false end
+    local bags = mod("bags")
+    if not bags or type(bags.count) ~= "function" or bags.count(PT.HEARTH_ID) <= 0 then return false end
+    local cd = safe(function() return player:get_item_cooldown(PT.HEARTH_ID) end)
+    if type(cd) ~= "number" or cd <= 0 or cd > PT.HEARTH_WAIT_MAX then return false end   -- ready: the next plan says "Hearth to"
+    C.movement.nav_stop()
+    C.state.set_note("Travel", string.format("Waiting %.0f s for the Hearthstone, then hearth to %s", math.max(cd, 0),
+        tostring(leg.dest)))
     return true
 end
 
@@ -1149,7 +1198,7 @@ function PT.tick(player, goal, kind, wps, label)
 end
 
 function PT._reset()
-    RQ.t, RQ.leg, RQ.pos, RQ.have = -1e9, nil, nil, false
+    RQ.t, RQ.leg, RQ.pos, RQ.have, RQ.finish = -1e9, nil, nil, false, nil
     K.loaded, K.guid, K.known, K.settled, K.dirty, K.map_read_at = false, nil, {}, {}, false, -1e9
     L.node, L.tries, L.block, L.opened, L.misses = nil, 0, {}, nil, 0
     T.key, T.tries, T.cast_t, T.from, T.block, T.landed, T.unknown = nil, 0, -1e9, nil, {}, {}, nil

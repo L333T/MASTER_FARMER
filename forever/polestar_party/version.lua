@@ -550,12 +550,27 @@
 --     "1P|0" clears the member's step (wire.set_step).
 --   E: a Polestar "33:" entry ({}: no completion marker) never overwrites the member's fresh MFParty "C" (ready to hand in).
 -- tests/test_polestar_party_audit_fixes_0304.lua. Untested in game.
+-- PP 0.3.5 (user 2026-12-16 "Fix all findings" of the navigation / Hearthstone review; shared files with PQ 0.1.110):
+--   H1 bindhearth.consider adds no Hearthstone of its own while Polestar's route (get_route) plans the trip to the goal
+--      (quest/ps_travel PT.route_owns: the route ends within 150 yd) - Polestar's planner weighs the stone (180 s / 120 s,
+--      the guide's keep-for-later, its own option); H2 the guide's hearth goal, the old arrow-title hearth, the 5-minute stuck
+--      hearth and the watchdog hearth wait for travelgate (a leader gathers its party); H3 a hearth goal whose learned bind is
+--      over 500 yd from the goal's place is skipped (Polestar Own.hearthElsewhere); H4 one give-up (bindhearth.give_up /
+--      blocked) for every hearth path, ghost / ship / timed-quest gates on the old arrow-title path; Polestar's "Wait m:ss for
+--      your Hearthstone" leg waits standing (up to 300 s) instead of walking off.
+--   party/catchup: N1 a find_distance ask unanswered for 20 s is given up (a dropped reply left `asking` set for good);
+--      N3 never stops a ship / tram ride when the leader takes a flight; N4 a trip is re-aimed only after the leader moved
+--      400 yd (was 30); a Hearthstone hop must save 120 s (Polestar HEARTH_MARGIN), a city teleport 30 s.
+--   N2 watchdog: the stuck Hearthstone is used once the player stands (or after 6 s), not in the nav_stop tick.
+--   N5 movement/axiom: a trip get_travel shows none of for 5 s is ended as "lost"; N6 N.travel_to drops a stop deferred for an
+--      earlier walk; N7 longstuck counts a trip's walk on its destination map; N8 find_path / plan_route check the server.
+-- tests/test_polestar_party_nav_hearth_0305.lua. Untested in game.
 return {
     name = "Polestar Party",
     short_tag = "PP",
     description = "Polestar Party - AFK party questing for Mages on WoW Forever driven by Polestar Guides",
     authors = "BLIZZ - Anthonyk",
     author = "BLIZZ - Anthonyk",
-    version = "0.3.4",
+    version = "0.3.5",
     folder = "Polestar_Party",
 }

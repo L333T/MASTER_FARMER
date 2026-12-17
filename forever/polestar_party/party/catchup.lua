@@ -94,6 +94,17 @@ K.STILL_LAND = 30
 K.FLY_JUMP = 250
 K.FLY_MAX = 900
 K.UNSURE_S = 30           -- s added to a Hearthstone whose bind no landing confirmed
+-- PP 0.3.5 (review 2026-12-16):
+--   ASK_TIMEOUT  N1: the adapter drops a find_distance reply after any stop / map change (movement/axiom S.invalidate), and the
+--                catch-up's own re-aim stop is one - `asking` stayed true and no walk was measured again until release, so a
+--                stale "no walk" answer let every hop beat walking. An ask unanswered for ASK_TIMEOUT s is given up.
+--   REAIM_TRIP   N4: AXIOM keeps a trip only for the same place (3 yd); a trip to another continent was stopped and planned
+--                again every REAIM (30) yd the leader moved. A trip is re-aimed only after the leader moved REAIM_TRIP yd.
+--   HEARTH_GAIN_S  the Hearthstone's hour-long cooldown is spent only when it saves Polestar's HEARTH_MARGIN (Nav/Travel.lua);
+--                a Mage city teleport keeps MIN_GAIN_S.
+K.ASK_TIMEOUT = 20
+K.REAIM_TRIP = 400
+K.HEARTH_GAIN_S = 120
 K.TRIP_RIDES = { wait = true, board = true, stand = true, to_exit = true, at_exit = true, step_off = true }   -- never stopped
 
 local function finite(n)
@@ -131,7 +142,8 @@ function K.choose(o)
         if type(h) == "table" and finite(h.x) and finite(h.y) and h.c ~= nil and h.c == o.leader.c
             and finite(o.leader.x) and finite(o.leader.y) then
             local eta = K.CAST_S + K.LOAD_S + flat(h, o.leader) * K.DETOUR / speed + (h.unsure and K.UNSURE_S or 0)
-            local beats_walk = walk_s == nil or eta + K.MIN_GAIN_S <= walk_s
+            local gain = h.kind == "hearth" and K.HEARTH_GAIN_S or K.MIN_GAIN_S
+            local beats_walk = walk_s == nil or eta + gain <= walk_s
             if beats_walk and (best_hop_s == nil or eta < best_hop_s) then
                 best_hop_s = eta
                 best = { method = h.kind, eta = eta, hop = h }
@@ -153,6 +165,7 @@ function K:reset()
     self.target, self.sampled = nil, nil       -- the leader's place { x, y, z|nil, c|nil } and when it was read
     self.m = nil                               -- the last walk measure { yd, how, at, x, y }
     self.asking = false
+    self.ask_t, self.ask_n = nil, (self.ask_n or 0) + 1   -- PP 0.3.5 (N1): when the open ask was sent; a reply to an older one is dropped
     self.sent = nil                            -- the place our walk / trip was sent to
     self.sent_kind = nil                       -- "travel" / "walk"
     self.hop = nil                             -- a cast hop being watched { key, kind, from, cast_t, seen, ended }
@@ -238,14 +251,22 @@ end
 
 --- AXIOM find_distance, at most every MEASURE_GAP s and only after the leader moved MEASURE_MOVE yd from the last measure.
 function K:measure(here, target, now)
-    if self.asking then return end
+    if self.asking then
+        -- PP 0.3.5 (N1): a reply the adapter dropped never comes - the ask is given up after ASK_TIMEOUT s
+        if finite(self.ask_t) and now >= self.ask_t and now - self.ask_t < K.ASK_TIMEOUT then return end
+        self.asking = false
+        self.m = nil                                   -- the old measure is no answer for where the leader is now
+    end
     local m = self.m
     if m and now - m.at < K.MEASURE_GAP then return end
     if m and flat(m, target) < K.MEASURE_MOVE and now - m.at < K.MEASURE_GAP * 4 then return end
     local asked_at = now
     local tx, ty = target.x, target.y
-    self.asking = true
+    self.asking, self.ask_t = true, now
+    self.ask_n = (self.ask_n or 0) + 1
+    local n = self.ask_n
     local sent = call(self.deps.measure, here, { x = target.x, y = target.y, z = target.z or 0 }, function(yd, how)
+        if n ~= self.ask_n then return end             -- a late reply to an ask already given up
         self.asking = false
         self.m = { yd = finite(yd) and yd or nil, how = how, at = asked_at, x = tx, y = ty }
     end)
@@ -333,7 +354,7 @@ function K:go(target, same, now)
             self:note("Party: riding to the leader (" .. tostring(phase) .. ")")
             return true
         end
-        if flat(self.sent, target) < K.REAIM then
+        if flat(self.sent, target) < (self.sent_kind == "travel" and K.REAIM_TRIP or K.REAIM) then   -- PP 0.3.5 (N4)
             self:note(string.format("Party: going to the leader (%s)", self.sent_kind == "travel" and "trip" or "walk"))
             return true
         end
@@ -419,7 +440,15 @@ function K:tick(player, leader, now)
             self:trail("catch-up: the leader is on a flight path (%s) - waiting for the landing before choosing the way",
                 fly_why == "line" and "its own T line says taxi" or "its position moves at flight speed")
         end
-        if self.sent then call(D.stop) self.sent = nil end
+        if self.sent then
+            -- PP 0.3.5 (N3): never stop a ride on a ship / tram / lift (as K:release and K:go)
+            if riding(call(D.trip_phase)) then
+                self:note("Party: riding on while the leader flies (" .. tostring(call(D.trip_phase)) .. ")")
+                return true
+            end
+            call(D.stop)
+            self.sent = nil
+        end
         self:note("Party: the leader is on a flight - waiting for the landing")
         return true
     end

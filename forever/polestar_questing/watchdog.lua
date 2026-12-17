@@ -198,6 +198,11 @@ local HEARTH_HOLD = 12.0
 local travel_since = 0
 local travel_anchor = nil
 local hearth_until = 0
+-- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, N2; AGENTS 5: a stationary cast waits for client:is_moving() == false): the use
+-- came in the same tick as nav_stop, and a deferred stop (path pending, leg under 1 s old) left the player walking - "can't do
+-- that while moving". Now the stop comes first and the stone is used once the player stands, or after STAND_WAIT s.
+local STAND_WAIT = 6.0
+local hearth_stop_t = nil
 
 local function travelling()
     local quest = loaded("quest/engine")
@@ -220,16 +225,54 @@ local function use_hearthstone(player)
         local left = safe(function() return item:cooldown_remains() end)
         return false, string.format("Hearthstone on cooldown (%s s)", tostring(left and math.floor(left) or "?"))
     end
-    local movement = req("movement")
-    if movement and type(movement.nav_stop) == "function" then
-        movement.nav_stop()
-    end
     -- 2.312.0: core.input.use_item, not izi's use_self
     local ok = safe(function() return require("spellcheck").use_item(HEARTHSTONE) end) == true
     return ok, ok and nil or "Hearthstone use was refused"
 end
 
+local function standing(player)
+    local movement = req("movement")
+    if movement and type(movement.is_moving) == "function" and safe(function() return movement.is_moving() end) ~= false then
+        return false
+    end
+    return safe(function() return player:is_moving() end) == false
+end
+
 local function travel_tick(player, now)
+    -- PP 0.3.5 / PQ 0.1.110 (N2): stopping before the Hearthstone
+    if hearth_stop_t then
+        if safe(function() return player:is_in_combat() end) == true then
+            hearth_stop_t, travel_since, travel_anchor = nil, 0, nil
+            return false
+        end
+        local movement = req("movement")
+        if movement and type(movement.nav_stop) == "function" then movement.nav_stop() end
+        if not standing(player) and now >= hearth_stop_t and now - hearth_stop_t < STAND_WAIT then
+            state.set_note("Watchdog", "Stopping to use the Hearthstone - stuck travelling")
+            return true
+        end
+        do  -- H2: a party leader gathers its party first (travelgate.lua, at most its own cap)
+            local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+            local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+            if held then
+                hearth_stop_t = now
+                state.set_note("Watchdog", "Waiting to use the Hearthstone - " .. held)
+                return true
+            end
+        end
+        hearth_stop_t = nil
+        local ok, why = use_hearthstone(player)
+        if ok then
+            log("Stuck travelling to a waypoint for %d minutes - using the Hearthstone.", math.floor(TRAVEL_STUCK / 60))
+            hearth_until = now + HEARTH_HOLD
+            state.set_note("Watchdog", "Hearthstone - stuck travelling")
+            return true
+        end
+        log("Stuck travelling to a waypoint for %d minutes, and %s - walking off to try another line.",
+            math.floor(TRAVEL_STUCK / 60), tostring(why))
+        walk_away(player)
+        return true
+    end
     -- A hearth cast in progress: stand still until it has had time to land.
     if now < hearth_until then
         -- A fight ends the hold (2.217.0): it claimed the tick for 12 s ahead
@@ -277,16 +320,10 @@ local function travel_tick(player, now)
         return false
     end
     travel_since, travel_anchor = 0, nil
-    local ok, why = use_hearthstone(player)
-    if ok then
-        log("Stuck travelling to a waypoint for %d minutes - using the Hearthstone.", math.floor(TRAVEL_STUCK / 60))
-        hearth_until = now + HEARTH_HOLD
-        state.set_note("Watchdog", "Hearthstone - stuck travelling")
-        return true
-    end
-    log("Stuck travelling to a waypoint for %d minutes, and %s - walking off to try another line.",
-        math.floor(TRAVEL_STUCK / 60), tostring(why))
-    walk_away(player)
+    hearth_stop_t = now                                   -- N2: stop first; the next ticks use the stone once standing
+    local movement = req("movement")
+    if movement and type(movement.nav_stop) == "function" then movement.nav_stop() end
+    state.set_note("Watchdog", "Stopping to use the Hearthstone - stuck travelling")
     return true
 end
 
@@ -333,7 +370,7 @@ end
 --- Forget the current stretch (bot stopped or restarted).
 function watchdog.reset()
     since, last_seen = 0, 0
-    travel_since, travel_anchor, hearth_until = 0, nil, 0
+    travel_since, travel_anchor, hearth_until, hearth_stop_t = 0, nil, 0, nil
 end
 
 return watchdog

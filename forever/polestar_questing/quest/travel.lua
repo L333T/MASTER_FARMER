@@ -1314,27 +1314,43 @@ function TR.route_hearth(player, goal, kind, label)
     end
     local now = izi.now()
     if now < g_hearth.block_until then return false end
+    local hearth = require("bindhearth")
+    -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H4): one give-up for every Hearthstone path (bindhearth.give_up)
+    if type(hearth.blocked) == "function" and hearth.blocked(now) then return false end
     if safe(function() return player:is_in_combat() end) == true then return false end
-    if safe(function() return player:is_dead() end) == true then return false end
+    if safe(function() return player:is_dead_or_ghost() end) == true then return false end   -- H4: a ghost cannot hearth
     if safe(function() return player:is_casting_spell() end) == true then
         state.set_note("Travel", "Casting the Hearthstone (the guide's route)")
         return true
     end
+    do  -- H4: the same gates as Polestar's hearth leg - no hearth on a ship, none while a timed quest runs
+        local pt = package.loaded["quest/ps_travel"]
+        if type(pt) == "table" and type(pt.carried) == "function" and pt.carried(player) then return false end
+        if type(pt) == "table" and type(pt.timed_block) == "function" and pt.timed_block("Hearthstone") then return false end
+    end
     local okb, bags = pcall(require, "bags")
     if not okb or type(bags) ~= "table" or bags.count(HEARTH_ID) <= 0 then return false end
     local cd = safe(function() return player:get_item_cooldown(HEARTH_ID) end)
-    local hearth = require("bindhearth")
     local recall = hearth.recall_spell(player, cd)
     if type(cd) == "number" and cd > 0 and not recall then return false end
     if g_hearth.tries >= 3 then
         g_hearth.tries, g_hearth.block_until = 0, now + HEARTH_BLOCK_S
         trail("travel", "the guide's route hearth: the Hearthstone did not take 3 times - walking for %d s", HEARTH_BLOCK_S)
+        if type(hearth.give_up) == "function" then pcall(hearth.give_up, now, "the guide's route hearth did not take") end
         return false
     end
     movement.nav_stop()
     if movement.is_moving() then
         state.set_note("Travel", "Stopping to use the Hearthstone (the guide's route)")
         return true
+    end
+    do  -- PP 0.3.5 / PQ 0.1.110 (H2): a party leader gathers its party first (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+        if held then
+            state.set_note("Travel", "Waiting to use the Hearthstone - " .. held)
+            return true
+        end
     end
     if now - g_hearth.used_t >= HEARTH_GAP then
         g_hearth.used_t = now

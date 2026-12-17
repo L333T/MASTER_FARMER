@@ -236,6 +236,18 @@ function M.tick(player)
             note("Stuck 5 min - Hearthstone cast, waiting to land")
             return true
         end
+        -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H2): a party leader gathers its party first (travelgate.lua, at most
+        -- its own cap); the start clock waits with it
+        if not st.cast_seen then
+            local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+            local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+            if held then
+                st.act_t = now
+                pcall(function() require("movement").nav_stop() end)
+                note("Stuck 5 min - waiting to use the Hearthstone - " .. held)
+                return true
+            end
+        end
         if now - st.act_t > M.HEARTH_CAST_S + M.STAND_WAIT_S then
             return give_up(now, "the Hearthstone did not start")
         end
@@ -266,6 +278,8 @@ function M.tick(player)
     local okn, N = pcall(require, "movement/nav")
     local dx, dy = nil, nil
     if okn and type(N) == "table" and type(N.destination) == "function" then dx, dy = N.destination() end
+    -- PP 0.3.5 / PQ 0.1.110 (N7): an AXIOM trip walking on its destination's map counts as the goal too
+    if not dx and okn and type(N) == "table" and type(N.trip_walk_dest) == "function" then dx, dy = N.trip_walk_dest() end
     if not dx then
         st.idle_t = st.idle_t or now
         if now - st.idle_t >= M.IDLE_S then

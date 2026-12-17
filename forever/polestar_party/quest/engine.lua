@@ -2930,12 +2930,21 @@ IS.HEARTH_ID = 6948
 IS.HEARTH_GAP = 15
 IS.HEARTH_WAIT_MAX = 300      -- 0.1.3: a longer cooldown skips the step
 IS.hearth = { key = nil, used_t = -1e9 }
-IS.hearth_goal = function(player, goal, label)
+-- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H3; Polestar Core/Engine.lua Own.hearthElsewhere #667): a bind LEARNED by a
+-- landing (bindhearth) more than HEARTH_ELSEWHERE yd from the hearth goal's place would land at another inn - the step is
+-- skipped and the next step's route (Polestar's planner: flights, boats) takes the bot there, as with a cooldown over 5 min
+IS.HEARTH_ELSEWHERE = 500
+IS.hearth_goal = function(player, goal, label, wps)
     local key = (guide.goal_key and guide.goal_key(goal) or (tostring(guide.step_num()) .. "|" .. tostring(goal.index)))
     if IS.hearth.key ~= key then IS.hearth.key, IS.hearth.used_t, IS.hearth.said = key, -1e9, nil end
     local now = izi.now()
     if safe(function() return player:is_casting_spell() end) == true then
         state.set_note("Quest", "Guide: casting Hearthstone")
+        return true
+    end
+    -- PP 0.3.5 / PQ 0.1.110 (H4): a ghost cannot use the Hearthstone (death.lua owns the run back)
+    if safe(function() return player:is_dead_or_ghost() end) == true then
+        state.set_note("Quest", "Guide: Hearthstone after the resurrection")
         return true
     end
     -- 0.1.3: a use in a fight is cancelled by the first hit; wait for it to end
@@ -2950,6 +2959,18 @@ IS.hearth_goal = function(player, goal, label)
     local cd = safe(function() return player:get_item_cooldown(IS.HEARTH_ID) end)
     local hearth = require("bindhearth")
     local recall = hearth.recall_spell(player, cd)
+    local place = type(wps) == "table" and wps[1] and wps[1].pos or nil
+    local away = type(hearth.bind_distance) == "function" and hearth.bind_distance(place) or nil
+    if type(away) == "number" and away > IS.HEARTH_ELSEWHERE then
+        local why = string.format("Hearthstone bound %.0f yd from the goal's inn", away)
+        if IS.hearth.said ~= why then
+            IS.hearth.said = why
+            trail("act", "%s - skipping '%s'", why, tostring(label))
+        end
+        if type(guide.skip_current) == "function" then guide.skip_current(why) end
+        state.set_note("Quest", "Guide: " .. why .. " - step skipped")
+        return true
+    end
     if not recall and (not have or (type(cd) == "number" and cd > IS.HEARTH_WAIT_MAX)) then
         local why = not have and "no Hearthstone in the bags"
             or string.format("Hearthstone on cooldown (%.0f min)", cd / 60)
@@ -2978,6 +2999,14 @@ IS.hearth_goal = function(player, goal, label)
     if movement.is_moving() then
         state.set_note("Quest", "Guide: stopping to use the Hearthstone")
         return true
+    end
+    do  -- PP 0.3.5 / PQ 0.1.110 (review 2026-12-16, H2): a party leader gathers its party first (travelgate.lua)
+        local tg = package.loaded["travelgate"] or select(2, pcall(require, "travelgate"))
+        local held = type(tg) == "table" and type(tg.blocked) == "function" and tg.blocked("hearth", "Hearthstone") or nil
+        if held then
+            state.set_note("Quest", "Guide: waiting to use the Hearthstone - " .. held)
+            return true
+        end
     end
     if now - IS.hearth.used_t >= IS.HEARTH_GAP then
         IS.hearth.used_t = now
@@ -4381,7 +4410,7 @@ tick_inner = function(player)
             return
         end
     elseif kind == "hearth" then
-        if IS.hearth_goal(player, goal, label) then
+        if IS.hearth_goal(player, goal, label, wps) then
             return
         end
     elseif kind == "confirm" then
